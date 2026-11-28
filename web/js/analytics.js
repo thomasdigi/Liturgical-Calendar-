@@ -6,7 +6,7 @@
 // Off unless the site has a GoatCounter code (config.json "analytics", set when the site is built:
 // see .github/workflows/pages.yml), off for browsers that ask not to be tracked (Do Not Track,
 // Global Privacy Control), off on a computer's own copy (localhost), and the reader can turn it off
-// in Settings → About.
+// (it was in Settings → About; a choice saved there before is still respected).
 import { store } from './util.js';
 
 let code = '';
@@ -45,9 +45,6 @@ export function trackEvent(name, { perSession = false } = {}) {
 
 export function initAnalytics(config) {
   code = /^[a-z0-9-]{2,50}$/.test(config?.analytics?.goatcounter ?? '') ? config.analytics.goatcounter : '';
-  const box = document.getElementById('analytics-on');
-  box.checked = store.get('analytics', 'on') === 'on';
-  box.onchange = () => store.set('analytics', box.checked ? 'on' : 'off');
   // Settings the reader uses, once a visit: what's worth improving.
   if (code) {
     trackEvent(`setting/app-language/${document.documentElement.lang}`, { perSession: true });

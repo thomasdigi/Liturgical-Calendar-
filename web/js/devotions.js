@@ -4,12 +4,13 @@
 // Each devotion can add a reminder to the phone's calendar (web/js/angelus.js makes the file).
 import { $, esc, isoToday, store } from './util.js';
 import { t, uiLang, UI_LANGS } from './ui.js';
-import { easter } from './wheel.js';
+import { adventStart, easter, seasonName } from './wheel.js';
+import { renderChant } from './chant.js';
 import { downloadIcs, weeklyIcs } from './angelus.js';
 import { trackEvent } from './analytics.js';
 
 /** The devotions that have their page (the others are still to come). */
-export const BUILT = new Set(['via-petri', 'angelus', 'mercy']);
+export const BUILT = new Set(['via-petri', 'angelus', 'mercy', 'rosary']);
 
 let mode = store.get('devotionLang', 'both'); // 'la' | 'native' | 'both'
 const native = () => uiLang(); // the app's language (en, de, fr, es, pt, or la)
@@ -77,50 +78,100 @@ function eastertide(today = isoToday()) {
   return today >= e.toISOString().slice(0, 10) && today <= end;
 }
 
+/** The Marian antiphon of the season: Alma Redemptoris Mater from Advent to the Purification,
+ * Ave Regina caelorum to Holy Week, Regina caeli in Eastertide, Salve Regina after Pentecost. */
+export function marianSeason(today = isoToday()) {
+  const y = +today.slice(0, 4);
+  if (eastertide(today)) return 'regina';
+  if (today >= adventStart(y) || today <= `${y}-02-02`) return 'alma';
+  if (today < easter(y)) return 'ave';
+  return 'salve';
+}
+const ANTIPHON_NAMES = { alma: 'Alma Redemptoris Mater', ave: 'Ave Regina caelorum', regina: 'Regina caeli', salve: 'Salve Regina' };
+
+let chantOn = store.get('angelusChant', 'off') === 'on';
+let tone = store.get('chantTone', 'simple');
+
+/** The Angelus, or in Eastertide the Regina Caeli; with the chant of the season's antiphon. */
 async function angelusPage(T) {
   const easterNow = eastertide();
-  const angelus = [{ h: T.ANGELUS_NAMES.angelus }, ...T.ANGELUS];
-  const regina = [{ h: T.ANGELUS_NAMES.regina }, ...T.REGINA_CAELI];
-  const order = easterNow ? [{ rubric: T.EASTERTIDE_NOW }, ...regina, ...angelus] : [...angelus, ...regina];
-  return blocks([{ rubric: T.ANGELUS_RUBRIC }, ...order], T);
+  const prayers = easterNow
+    ? [{ rubric: T.EASTERTIDE_NOW }, { h: T.ANGELUS_NAMES.regina }, ...T.REGINA_CAELI]
+    : [{ h: T.ANGELUS_NAMES.angelus }, ...T.ANGELUS];
+  const text = await blocks([{ rubric: T.ANGELUS_RUBRIC }, ...prayers], T);
+  const which = marianSeason();
+  let chant = '';
+  if (chantOn) {
+    const { ANTIPHONS } = await import('./devotions/antiphons.js');
+    chant = `<div class="dv-chant">
+      <div class="seg dv-tones" role="group" aria-label="${esc(t('Chant'))}">
+        <button type="button" data-tone="simple" aria-pressed="${tone === 'simple'}">${esc(t('Simple tone'))}</button>
+        <button type="button" data-tone="solemn" aria-pressed="${tone === 'solemn'}">${esc(t('Solemn tone'))}</button>
+      </div>
+      <h2 lang="la">${ANTIPHON_NAMES[which]}</h2>
+      ${which === 'regina' ? '' : `<p class="dv-rubric">${esc(t('The Marian antiphon of this season (the Angelus itself is not sung).'))}</p>`}
+      <pre class="GABC" lang="la">${esc(ANTIPHONS[which][tone])}</pre>
+    </div>`;
+  }
+  return `<p class="dv-chant-btn"><button type="button" data-chant aria-pressed="${chantOn}">♪ ${esc(t('Chant'))}</button></p>${chant}${chantOn && which === 'regina' ? '' : text}`;
 }
 
-let step = Math.max(0, +store.get('mercyStep', '0') || 0);
+/* ---------- the Chaplet and the Rosary: prayer by prayer, on the beads ---------- */
 
-function mercyPage(T) {
-  const steps = T.mercySteps();
-  if (step >= steps.length) step = 0;
-  const s = steps[step];
+const steps = { mercy: 0, rosary: 0 };
+for (const k of Object.keys(steps)) steps[k] = Math.max(0, +store.get(`${k}Step`, '0') || 0);
+let rosarySet = store.get('rosarySet', ''); // chosen by hand; otherwise the day's mysteries
+
+/** The day's mysteries (traditional days; the season for Sundays). */
+const todaysSet = (T) => T.mysteriesFor(new Date().getDay(), seasonName(isoToday()));
+const setNow = (T) => (rosarySet in T.MYSTERIES ? rosarySet : todaysSet(T));
+const stepsOf = (id, T) => (id === 'mercy' ? T.mercySteps() : T.rosarySteps(setNow(T)));
+
+function guidePage(id, T) {
+  const list = stepsOf(id, T);
+  if (steps[id] >= list.length) steps[id] = 0;
+  const at = steps[id];
+  const s = list[at];
   const [label, vars] = s.label;
-  const beads = steps.map((x, i) => {
-    const gap = (i === 4 || (x.decade && steps[i - 1]?.decade !== x.decade) || (x.closing && !steps[i - 1]?.closing)) ? ' gap' : '';
-    return `<button type="button" class="bead ${x.bead}${i === step ? ' now' : ''}${i < step ? ' done' : ''}${gap}" data-step="${i}" aria-label="${esc(fill(pick(x.label[0]), x.label[1]))}: ${esc(pick(x.name))}"${i === step ? ' aria-current="step"' : ''}></button>`;
+  // The beads: each step's beads together (a prayer said ten times lights its ten beads).
+  let prevDecade = 0, prevClosing = false;
+  const beads = list.map((x, i) => {
+    const gap = (x.decade && x.decade !== prevDecade) || (x.closing && !prevClosing) ? ' gap' : '';
+    if (x.beads.length) { prevDecade = x.decade ?? prevDecade; prevClosing = !!x.closing; }
+    const name = `${fill(pick(x.label[0]), x.label[1])}: ${pick(x.name)}`;
+    return x.beads.map((b, k) => `<button type="button" class="bead ${b}${i === at ? ' now' : ''}${i < at ? ' done' : ''}${k === 0 ? gap : ''}" data-step="${i}" aria-label="${esc(name)}"${i === at && k === 0 ? ' aria-current="step"' : ''}></button>`).join('');
   }).join('');
-  const last = step === steps.length - 1;
-  return `<p class="dv-rubric">${esc(pick(T.MERCY_LABELS.intro))}</p>
-    <div class="mercy-card" aria-live="polite">
+  const last = at === list.length - 1;
+  const intro = id === 'mercy' ? T.MERCY_LABELS.intro : T.ROSARY_LABELS.intro;
+  const sets = id === 'rosary'
+    ? `<div class="seg dv-sets" role="group" aria-label="${esc(t('Mysteries'))}">${Object.entries(T.MYSTERIES).map(([k, v]) =>
+      `<button type="button" data-set="${k}" aria-pressed="${k === setNow(T)}">${esc(pick(v.name))}</button>`).join('')}</div>` : '';
+  return `<p class="dv-rubric">${esc(pick(intro))}</p>${sets}
+    <div class="mercy-card${s.count ? ' many' : ''}" aria-live="polite">
       <p class="mercy-where">${esc(fill(pick(label), vars))}</p>
       ${s.text.la.startsWith(s.name.la) ? '' : pair(s.name, 'h2', 'mercy-name')}
+      ${s.note ? `<p class="dv-note">${esc(pick(s.note))}</p>` : ''}
+      ${s.count ? `<p class="dv-times"><span class="dv-count">×${s.count}</span> ${esc(fill(pick(T.TIMES), { count: s.count }))}</p>` : ''}
       ${pair(s.text, 'p', 'dv-prayer')}
     </div>
     <div class="mercy-nav">
-      <button type="button" id="mercy-back"${step === 0 ? ' disabled' : ''}>‹ ${esc(t('Back'))}</button>
+      <button type="button" id="mercy-back"${at === 0 ? ' disabled' : ''}>‹ ${esc(t('Back'))}</button>
       <button type="button" id="mercy-next" class="primary">${esc(last ? t('Start again') : t('Next'))}${last ? '' : ' ›'}</button>
     </div>
     <div class="mercy-beads" role="group" aria-label="${esc(t('Beads'))}">${beads}</div>`;
 }
 
 function goStep(n, T) {
-  const steps = T.mercySteps();
-  step = (n + steps.length) % steps.length;
-  store.set('mercyStep', String(step));
+  const list = stepsOf(current, T);
+  steps[current] = (n + list.length) % list.length;
+  store.set(`${current}Step`, String(steps[current]));
   draw();
   document.querySelector('.mercy-card')?.scrollIntoView({ block: 'nearest' });
 }
 
 /* ---------- the reminder (the phone's calendar) ---------- */
 
-const REMINDER_DEFAULT = { mercy: '15:00', 'via-petri': '20:00' };
+const REMINDER_DEFAULT = { mercy: '15:00', 'via-petri': '20:00', rosary: '19:00' };
 const DAYS = ['MO', 'TU', 'WE', 'TH', 'FR', 'SA', 'SU'];
 
 function syncReminder(id) {
@@ -145,7 +196,7 @@ export function initDevotions() {
     const days = [...document.querySelectorAll('#dv-days input:checked')].map((i) => i.value);
     if (!days.length) return;
     store.set(`reminder:${id}`, JSON.stringify({ time, days }));
-    const title = id === 'mercy' ? t('Divine Mercy') : 'Via Petri';
+    const title = id === 'mercy' ? t('Divine Mercy') : id === 'rosary' ? t('Rosary') : 'Via Petri';
     trackEvent(`feature/reminder/${id}`);
     downloadIcs(weeklyIcs({ id, title, note: title, time, days }), `${id}.ics`);
   };
@@ -154,13 +205,18 @@ export function initDevotions() {
     if (!T) return;
     const bead = e.target.closest('.bead');
     if (bead) return goStep(+bead.dataset.step, T);
-    if (e.target.closest('#mercy-next')) return goStep(step + 1, T);
-    if (e.target.closest('#mercy-back')) return goStep(step - 1, T);
+    if (e.target.closest('#mercy-next')) return goStep(steps[current] + 1, T);
+    if (e.target.closest('#mercy-back')) return goStep(steps[current] - 1, T);
+    if (e.target.closest('[data-chant]')) { chantOn = !chantOn; store.set('angelusChant', chantOn ? 'on' : 'off'); if (chantOn) trackEvent('feature/angelus-chant'); return draw(); }
+    const toneBtn = e.target.closest('[data-tone]');
+    if (toneBtn) { tone = toneBtn.dataset.tone; store.set('chantTone', tone); return draw(); }
+    const set = e.target.closest('[data-set]');
+    if (set) { rosarySet = set.dataset.set === todaysSet(T) ? '' : set.dataset.set; store.set('rosarySet', rosarySet); draw(); }
   });
   document.addEventListener('keydown', (e) => {
-    if (current !== 'mercy' || $('devotion').hidden || e.target.closest('input, select, textarea')) return;
-    if (e.key === 'ArrowRight') goStep(step + 1, texts);
-    if (e.key === 'ArrowLeft') goStep(step - 1, texts);
+    if (!(current in steps) || $('devotion').hidden || e.target.closest('input, select, textarea')) return;
+    if (e.key === 'ArrowRight') goStep(steps[current] + 1, texts);
+    if (e.key === 'ArrowLeft') goStep(steps[current] - 1, texts);
   });
 }
 
@@ -189,9 +245,10 @@ async function draw() {
   for (const b of document.querySelectorAll('#dv-langs button')) b.setAttribute('aria-pressed', String(b.dataset.dvlang === mode));
   texts ??= await import('./devotions/texts.js');
   const T = texts;
-  const html = id === 'via-petri' ? await blocks(T.VIA_PETRI, T) : id === 'angelus' ? await angelusPage(T) : mercyPage(T);
+  const html = id === 'via-petri' ? await blocks(T.VIA_PETRI, T) : id === 'angelus' ? await angelusPage(T) : guidePage(id, T);
   if (seq !== drawSeq) return;
   body.innerHTML = html;
   body.dataset.devotion = id;
   body.classList.toggle('both', mode === 'both' && uiLang() !== 'la');
+  if (body.querySelector('.GABC')) await renderChant(body);
 }

@@ -219,8 +219,8 @@ export const MERCY_LABELS = {
   },
   opening: { la: 'Initium', en: 'Opening', de: 'Eröffnung', fr: 'Ouverture', es: 'Inicio', pt: 'Abertura' },
   large: { la: 'Decas {n} · globulus maior', en: 'Decade {n} · the large bead', de: 'Gesätz {n} · die große Perle', fr: 'Dizaine {n} · le gros grain', es: 'Decena {n} · la cuenta grande', pt: 'Dezena {n} · a conta grande' },
-  small: { la: 'Decas {n} · {k} ex 10', en: 'Decade {n} · {k} of 10', de: 'Gesätz {n} · {k} von 10', fr: 'Dizaine {n} · {k} sur 10', es: 'Decena {n} · {k} de 10', pt: 'Dezena {n} · {k} de 10' },
-  closing: { la: 'Conclusio · {k} ex 3', en: 'Closing · {k} of 3', de: 'Abschluss · {k} von 3', fr: 'Conclusion · {k} sur 3', es: 'Conclusión · {k} de 3', pt: 'Conclusão · {k} de 3' },
+  small: { la: 'Decas {n} · globuli minores', en: 'Decade {n} · the small beads', de: 'Gesätz {n} · die kleinen Perlen', fr: 'Dizaine {n} · les petits grains', es: 'Decena {n} · las cuentas pequeñas', pt: 'Dezena {n} · as contas pequenas' },
+  closing: { la: 'Conclusio', en: 'Closing', de: 'Abschluss', fr: 'Conclusion', es: 'Conclusión', pt: 'Conclusão' },
   end: { la: 'Finis', en: 'The end', de: 'Ende', fr: 'Fin', es: 'Fin', pt: 'Fim' },
 };
 
@@ -230,21 +230,147 @@ export const MERCY_NAMES = {
   sanctus: { la: 'Sanctus Deus', en: 'Holy God', de: 'Heiliger Gott', fr: 'Dieu saint', es: 'Santo Dios', pt: 'Deus Santo' },
 };
 
-/** The Chaplet, prayer by prayer: { name, text, label, bead } (bead: 'cross' | 'large' | 'small'). */
+/** "Pray it 10 times": for a prayer said several times in a row (one step, its beads together). */
+export const TIMES = { la: 'Dicitur {count} vicibus.', en: 'Pray it {count} times.', de: '{count}-mal beten.', fr: 'À dire {count} fois.', es: 'Rezar {count} veces.', pt: 'Rezar {count} vezes.' };
+
+const many = (type, n) => Array.from({ length: n }, () => type);
+
+/**
+ * The Chaplet, step by step: { name, text, label, beads, count }. A prayer said several times in a
+ * row is one step (`count`), with all its beads. `beads`: 'cross' | 'large' | 'small' (none: on the chain).
+ */
 export function mercySteps() {
   const L = MERCY_LABELS;
   const steps = [
-    { name: NAMES.signum, text: SIGNUM, label: [L.opening], bead: 'cross' },
-    { name: NAMES.pater, text: PATER, label: [L.opening], bead: 'large' },
-    { name: NAMES.ave, text: AVE, label: [L.opening], bead: 'small' },
-    { name: NAMES.credo, text: CREDO, label: [L.opening], bead: 'cross' },
+    { name: NAMES.signum, text: SIGNUM, label: [L.opening], beads: ['cross'] },
+    { name: NAMES.pater, text: PATER, label: [L.opening], beads: ['large'] },
+    { name: NAMES.ave, text: AVE, label: [L.opening], beads: ['small'] },
+    { name: NAMES.credo, text: CREDO, label: [L.opening], beads: ['small'] },
   ];
   for (let n = 1; n <= 5; n++) {
-    steps.push({ name: MERCY_NAMES.eternal, text: MERCY.eternal, label: [L.large, { n }], bead: 'large', decade: n });
-    for (let k = 1; k <= 10; k++) steps.push({ name: MERCY_NAMES.passion, text: MERCY.passion, label: [L.small, { n, k }], bead: 'small', decade: n });
+    steps.push({ name: MERCY_NAMES.eternal, text: MERCY.eternal, label: [L.large, { n }], beads: ['large'], decade: n });
+    steps.push({ name: MERCY_NAMES.passion, text: MERCY.passion, label: [L.small, { n }], beads: many('small', 10), count: 10, decade: n });
   }
-  for (let k = 1; k <= 3; k++) steps.push({ name: MERCY_NAMES.sanctus, text: MERCY.sanctus, label: [L.closing, { k }], bead: 'cross', closing: true });
-  steps.push({ name: NAMES.signum, text: SIGNUM, label: [L.end], bead: 'cross', closing: true });
+  steps.push({ name: MERCY_NAMES.sanctus, text: MERCY.sanctus, label: [L.closing], beads: [], count: 3, closing: true });
+  steps.push({ name: NAMES.signum, text: SIGNUM, label: [L.end], beads: ['cross'], closing: true });
+  return steps;
+}
+
+/* ---------------- The Rosary ---------------- */
+
+const O_MI_IESU = {
+  la: 'O mi Iesu, dimitte nobis debita nostra, libera nos ab igne inferni, conduc in caelum omnes animas, praesertim illas quae maxime indigent misericordia tua.',
+  en: 'O my Jesus, forgive us our sins, save us from the fires of hell; lead all souls to heaven, especially those most in need of thy mercy.',
+  de: 'O mein Jesus, verzeih uns unsere Sünden, bewahre uns vor dem Feuer der Hölle, führe alle Seelen in den Himmel, besonders jene, die deiner Barmherzigkeit am meisten bedürfen.',
+  fr: 'Ô mon Jésus, pardonnez-nous nos péchés, préservez-nous du feu de l’enfer, conduisez au ciel toutes les âmes, surtout celles qui ont le plus besoin de votre miséricorde.',
+  es: 'Oh Jesús mío, perdona nuestros pecados, líbranos del fuego del infierno, lleva al cielo a todas las almas, especialmente a las más necesitadas de tu misericordia.',
+  pt: 'Ó meu Jesus, perdoai-nos, livrai-nos do fogo do inferno, levai as almas todas para o céu e socorrei principalmente as que mais precisarem.',
+};
+
+const SALVE_REGINA = {
+  la: 'Salve, Regina, Mater misericordiae, vita, dulcedo, et spes nostra, salve. Ad te clamamus, exsules filii Hevae. Ad te suspiramus, gementes et flentes in hac lacrimarum valle. Eia ergo, advocata nostra, illos tuos misericordes oculos ad nos converte. Et Iesum, benedictum fructum ventris tui, nobis post hoc exsilium ostende. O clemens, O pia, O dulcis Virgo Maria.\n℣. Ora pro nobis, sancta Dei Genetrix.\n℟. Ut digni efficiamur promissionibus Christi.',
+  en: 'Hail, holy Queen, Mother of mercy, our life, our sweetness and our hope. To thee do we cry, poor banished children of Eve. To thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, most gracious advocate, thine eyes of mercy toward us; and after this our exile show unto us the blessed fruit of thy womb, Jesus. O clement, O loving, O sweet Virgin Mary.\n℣. Pray for us, O holy Mother of God.\n℟. That we may be made worthy of the promises of Christ.',
+  de: 'Sei gegrüßt, o Königin, Mutter der Barmherzigkeit, unser Leben, unsre Wonne und unsere Hoffnung, sei gegrüßt! Zu dir rufen wir verbannte Kinder Evas; zu dir seufzen wir trauernd und weinend in diesem Tal der Tränen. Wohlan denn, unsre Fürsprecherin, wende deine barmherzigen Augen uns zu, und nach diesem Elend zeige uns Jesus, die gebenedeite Frucht deines Leibes. O gütige, o milde, o süße Jungfrau Maria.\n℣. Bitte für uns, heilige Gottesmutter,\n℟. auf dass wir würdig werden der Verheißungen Christi.',
+  fr: 'Salut, ô Reine, Mère de miséricorde, notre vie, notre douceur et notre espérance, salut ! Enfants d’Ève exilés, nous crions vers vous ; vers vous nous soupirons, gémissant et pleurant dans cette vallée de larmes. Ô vous, notre avocate, tournez vers nous vos regards miséricordieux. Et, après cet exil, montrez-nous Jésus, le fruit béni de vos entrailles. Ô clémente, ô miséricordieuse, ô douce Vierge Marie.\n℣. Priez pour nous, sainte Mère de Dieu,\n℟. Afin que nous devenions dignes des promesses du Christ.',
+  es: 'Dios te salve, Reina y Madre de misericordia, vida, dulzura y esperanza nuestra; Dios te salve. A ti llamamos los desterrados hijos de Eva; a ti suspiramos, gimiendo y llorando en este valle de lágrimas. Ea, pues, Señora, abogada nuestra, vuelve a nosotros esos tus ojos misericordiosos; y después de este destierro muéstranos a Jesús, fruto bendito de tu vientre. ¡Oh clementísima, oh piadosa, oh dulce Virgen María!\n℣. Ruega por nosotros, santa Madre de Dios.\n℟. Para que seamos dignos de alcanzar las promesas de Cristo.',
+  pt: 'Salve, Rainha, Mãe de misericórdia, vida, doçura e esperança nossa, salve! A vós bradamos, os degredados filhos de Eva; a vós suspiramos, gemendo e chorando neste vale de lágrimas. Eia, pois, advogada nossa, esses vossos olhos misericordiosos a nós volvei; e depois deste desterro mostrai-nos Jesus, bendito fruto do vosso ventre. Ó clemente, ó piedosa, ó doce sempre Virgem Maria.\n℣. Rogai por nós, santa Mãe de Deus.\n℟. Para que sejamos dignos das promessas de Cristo.',
+};
+
+const DEUS_CUIUS = {
+  la: 'Oremus. Deus, cuius Unigenitus per vitam, mortem et resurrectionem suam nobis salutis aeternae praemia comparavit: concede, quaesumus; ut haec mysteria sacratissimo beatae Mariae Virginis Rosario recolentes, et imitemur quod continent, et quod promittunt assequamur. Per eundem Christum Dominum nostrum.\n℟. Amen.',
+  en: 'Let us pray. O God, whose only-begotten Son, by his life, death and resurrection, hath purchased for us the rewards of eternal life: grant, we beseech thee, that, meditating upon these mysteries in the most holy Rosary of the Blessed Virgin Mary, we may both imitate what they contain and obtain what they promise. Through the same Christ our Lord.\n℟. Amen.',
+  de: 'Lasset uns beten. Gott, dein eingeborener Sohn hat uns durch sein Leben, seinen Tod und seine Auferstehung den Lohn des ewigen Heiles erworben: gib, so bitten wir, dass wir diese Geheimnisse im heiligsten Rosenkranz der seligen Jungfrau Maria betrachten, nachahmen, was sie enthalten, und erlangen, was sie verheißen. Durch denselben Christus, unsern Herrn.\n℟. Amen.',
+  fr: 'Prions. Ô Dieu, dont le Fils unique, par sa vie, sa mort et sa résurrection, nous a acquis les récompenses du salut éternel, accordez-nous, nous vous en prions, qu’en méditant ces mystères dans le très saint Rosaire de la bienheureuse Vierge Marie, nous imitions ce qu’ils contiennent et obtenions ce qu’ils promettent. Par le même Jésus-Christ notre Seigneur.\n℟. Amen.',
+  es: 'Oremos. Oh Dios, cuyo Unigénito, con su vida, muerte y resurrección, nos alcanzó el premio de la salvación eterna: concédenos, te rogamos, que, meditando estos misterios en el santísimo Rosario de la bienaventurada Virgen María, imitemos lo que contienen y alcancemos lo que prometen. Por el mismo Cristo nuestro Señor.\n℟. Amén.',
+  pt: 'Oremos. Ó Deus, cujo Filho Unigênito, por sua vida, morte e ressurreição, nos alcançou o prêmio da salvação eterna: concedei-nos, vos pedimos, que, meditando estes mistérios no sacratíssimo Rosário da bem-aventurada Virgem Maria, imitemos o que contêm e alcancemos o que prometem. Pelo mesmo Cristo, Senhor nosso.\n℟. Amém.',
+};
+
+const m = (la, en, de, fr, es, pt) => ({ la, en, de, fr, es, pt });
+
+/** The three sets of mysteries (the traditional fifteen). */
+export const MYSTERIES = {
+  joyful: {
+    name: m('Mysteria gaudiosa', 'The Joyful Mysteries', 'Die freudenreichen Geheimnisse', 'Les mystères joyeux', 'Los misterios gozosos', 'Os mistérios gozosos'),
+    list: [
+      m('Annuntiatio', 'The Annunciation', 'Die Verkündigung', 'L’Annonciation', 'La Anunciación', 'A Anunciação'),
+      m('Visitatio', 'The Visitation', 'Die Heimsuchung', 'La Visitation', 'La Visitación', 'A Visitação'),
+      m('Nativitas Domini', 'The Nativity', 'Die Geburt Jesu', 'La Nativité', 'El Nacimiento de Jesús', 'O Nascimento de Jesus'),
+      m('Praesentatio in Templo', 'The Presentation in the Temple', 'Die Darstellung im Tempel', 'La Présentation au Temple', 'La Presentación en el Templo', 'A Apresentação no Templo'),
+      m('Inventio in Templo', 'The Finding in the Temple', 'Die Wiederfindung im Tempel', 'Le Recouvrement au Temple', 'El Niño perdido y hallado en el Templo', 'O Encontro no Templo'),
+    ],
+  },
+  sorrowful: {
+    name: m('Mysteria dolorosa', 'The Sorrowful Mysteries', 'Die schmerzhaften Geheimnisse', 'Les mystères douloureux', 'Los misterios dolorosos', 'Os mistérios dolorosos'),
+    list: [
+      m('Agonia in horto', 'The Agony in the Garden', 'Die Todesangst am Ölberg', 'L’Agonie au jardin', 'La Oración en el huerto', 'A Agonia no horto'),
+      m('Flagellatio', 'The Scourging at the Pillar', 'Die Geißelung', 'La Flagellation', 'La Flagelación', 'A Flagelação'),
+      m('Coronatio spinis', 'The Crowning with Thorns', 'Die Dornenkrönung', 'Le Couronnement d’épines', 'La Coronación de espinas', 'A Coroação de espinhos'),
+      m('Baiulatio Crucis', 'The Carrying of the Cross', 'Die Kreuztragung', 'Le Portement de la Croix', 'Jesús con la Cruz a cuestas', 'Jesus carrega a Cruz'),
+      m('Crucifixio', 'The Crucifixion', 'Die Kreuzigung', 'La Crucifixion', 'La Crucifixión', 'A Crucifixão'),
+    ],
+  },
+  glorious: {
+    name: m('Mysteria gloriosa', 'The Glorious Mysteries', 'Die glorreichen Geheimnisse', 'Les mystères glorieux', 'Los misterios gloriosos', 'Os mistérios gloriosos'),
+    list: [
+      m('Resurrectio', 'The Resurrection', 'Die Auferstehung', 'La Résurrection', 'La Resurrección', 'A Ressurreição'),
+      m('Ascensio', 'The Ascension', 'Die Himmelfahrt', 'L’Ascension', 'La Ascensión', 'A Ascensão'),
+      m('Descensus Spiritus Sancti', 'The Descent of the Holy Ghost', 'Die Sendung des Heiligen Geistes', 'La Descente du Saint-Esprit', 'La Venida del Espíritu Santo', 'A Vinda do Espírito Santo'),
+      m('Assumptio', 'The Assumption', 'Die Aufnahme Mariens in den Himmel', 'L’Assomption', 'La Asunción', 'A Assunção'),
+      m('Coronatio Beatae Mariae Virginis', 'The Coronation of Our Lady', 'Die Krönung Mariens', 'Le Couronnement de la Vierge', 'La Coronación de la Virgen', 'A Coroação de Nossa Senhora'),
+    ],
+  },
+};
+
+export const ROSARY_LABELS = {
+  intro: m(
+    'Rosarium dicitur meditando mysteria vitae Christi et Mariae. Tange «Sequens» (vel globulos) ut ab oratione ad orationem procedas.',
+    'The Rosary is prayed while meditating on the mysteries of the life of Our Lord and Our Lady. Tap “Next” (or the beads) to go from prayer to prayer.',
+    'Der Rosenkranz wird gebetet, während man die Geheimnisse aus dem Leben Jesu und Mariens betrachtet. Tippen Sie auf „Weiter“ (oder auf die Perlen), um von Gebet zu Gebet zu gehen.',
+    'Le Rosaire se prie en méditant les mystères de la vie de Notre-Seigneur et de Notre-Dame. Touchez « Suivant » (ou les grains) pour passer d’une prière à l’autre.',
+    'El Rosario se reza meditando los misterios de la vida de Nuestro Señor y de Nuestra Señora. Toque «Siguiente» (o las cuentas) para pasar de una oración a otra.',
+    'O Rosário reza-se meditando os mistérios da vida de Nosso Senhor e de Nossa Senhora. Toque em «Seguinte» (ou nas contas) para passar de uma oração a outra.'),
+  opening: MERCY_LABELS.opening,
+  virtues: m('Pro augmento fidei, spei et caritatis', 'For an increase of faith, hope and charity', 'Um Vermehrung des Glaubens, der Hoffnung und der Liebe', 'Pour l’accroissement de la foi, de l’espérance et de la charité', 'Por el aumento de la fe, la esperanza y la caridad', 'Pelo aumento da fé, da esperança e da caridade'),
+  mystery: m('Mysterium {n}', 'Mystery {n}', 'Geheimnis {n}', 'Mystère {n}', 'Misterio {n}', 'Mistério {n}'),
+  closing: m('Conclusio', 'Closing', 'Abschluss', 'Conclusion', 'Conclusión', 'Conclusão'),
+  end: MERCY_LABELS.end,
+  gloria: m('Gloria Patri · O mi Iesu', 'Glory be · O my Jesus', 'Ehre sei dem Vater · O mein Jesus', 'Gloire au Père · Ô mon Jésus', 'Gloria · Oh Jesús mío', 'Glória · Ó meu Jesus'),
+};
+
+const SALVE_NAME = m('Salve Regina', 'Salve Regina', 'Salve Regina', 'Salve Regina', 'Salve Regina', 'Salve Regina');
+const join = (a, b) => Object.fromEntries(Object.keys(a).map((l) => [l, `${a[l]}\n${b[l]}`]));
+
+/** The traditional days: Joyful on Monday and Thursday, Sorrowful on Tuesday and Friday, Glorious
+ * on Wednesday, Saturday and Sunday; but on the Sundays of Advent to Septuagesima the Joyful, and on
+ * the Sundays of Septuagesima to Easter the Sorrowful. `season`: the wheel's season name. */
+export function mysteriesFor(weekday, season = '') {
+  if (weekday === 0) {
+    if (/Advent|Christmas|Epiphany/.test(season)) return 'joyful';
+    if (/Septuagesima|Lent|Passion|Holy Week/.test(season)) return 'sorrowful';
+    return 'glorious';
+  }
+  return ['glorious', 'joyful', 'sorrowful', 'glorious', 'joyful', 'sorrowful', 'glorious'][weekday];
+}
+
+export function rosarySteps(set = 'joyful') {
+  const L = ROSARY_LABELS;
+  const S = MYSTERIES[set];
+  const steps = [
+    { name: NAMES.signum, text: SIGNUM, label: [L.opening], beads: ['cross'] },
+    { name: NAMES.credo, text: CREDO, label: [L.opening], beads: [] },
+    { name: NAMES.pater, text: PATER, label: [L.opening], beads: ['large'] },
+    { name: NAMES.ave, text: AVE, label: [L.opening], beads: many('small', 3), count: 3, note: L.virtues },
+    { name: NAMES.gloria, text: GLORIA, label: [L.opening], beads: [] },
+  ];
+  S.list.forEach((mystery, i) => {
+    const n = i + 1;
+    steps.push({ name: mystery, text: PATER, label: [L.mystery, { n }], beads: ['large'], decade: n, note: NAMES.pater });
+    steps.push({ name: NAMES.ave, text: AVE, label: [L.mystery, { n }], beads: many('small', 10), count: 10, decade: n, note: mystery });
+    steps.push({ name: L.gloria, text: join(GLORIA, O_MI_IESU), label: [L.mystery, { n }], beads: [], decade: n });
+  });
+  steps.push({ name: SALVE_NAME, text: SALVE_REGINA, label: [L.closing], beads: ['cross'], closing: true });
+  steps.push({ name: NAMES.oremus, text: DEUS_CUIUS, label: [L.closing], beads: [], closing: true });
+  steps.push({ name: NAMES.signum, text: SIGNUM, label: [L.end], beads: [], closing: true });
   return steps;
 }
 

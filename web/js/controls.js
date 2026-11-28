@@ -23,6 +23,8 @@ export function syncControls() {
   $('devotion').hidden = state.page !== 'devotion';
   $('yearpage').hidden = state.page !== 'year';
   $('feastpage').hidden = state.page !== 'feast';
+  // The date, page and calendar choices: not on the pages that don't follow them.
+  document.querySelector('header.top').hidden = ['devotion', 'sacristan', 'votive'].includes(state.page);
   document.querySelectorAll('#page button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.page === state.page)));
   $('prev').setAttribute('aria-label', t('Previous day'));
   // Text size and reading mode
