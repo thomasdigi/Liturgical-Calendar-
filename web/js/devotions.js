@@ -234,7 +234,6 @@ async function draw() {
   const id = current;
   const seq = ++drawSeq;
   const built = BUILT.has(id);
-  $('devotion-soon').hidden = built;
   $('dv-langs').hidden = !built || uiLang() === 'la';
   syncReminder(id);
   const body = $('devotion-body');

@@ -360,8 +360,6 @@ export default {
  "Devotions": "Andachten",
  "Rosary": "Rosenkranz",
  "Divine Mercy": "Göttliche Barmherzigkeit",
- "Stations of the Cross": "Kreuzweg",
- "Under Construction": "Im Aufbau",
  "Write u as v (Dominus → Dominvs)": "u als v schreiben (Dominus → Dominvs)",
  "Write j as i (Jesus → Iesus)": "j als i schreiben (Jesus → Iesus)",
  "Chant is shown with the Latin only": "Der Choral wird nur mit dem Latein gezeigt",

@@ -360,8 +360,6 @@ export default {
  "Devotions": "Dévotions",
  "Rosary": "Rosaire",
  "Divine Mercy": "Miséricorde divine",
- "Stations of the Cross": "Chemin de croix",
- "Under Construction": "En construction",
  "Write u as v (Dominus → Dominvs)": "Écrire u comme v (Dominus → Dominvs)",
  "Write j as i (Jesus → Iesus)": "Écrire j comme i (Jesus → Iesus)",
  "Chant is shown with the Latin only": "Le chant s’affiche avec le latin seulement",

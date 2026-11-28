@@ -76,7 +76,7 @@ placeholder lines show while a text loads, and a missing day offers the nearest 
 
 **Top bar**: ☰ opens the menu (left panel), 🔍 the search, ⚙ the Settings (right panel). The menu
 has the **Sacristan** page and **Devotions** (Rosary, Divine Mercy, Stations of the Cross, Via Petri,
-Angelus; the Stations of the Cross are still under construction), **Votive Masses** and a Home item.
+Angelus), **Votive Masses** and a Home item.
 
 **Devotions** (`web/js/devotions.js`, texts in `web/js/devotions/`): the prayers in Latin, in the
 app's language, or both side by side (the switch at the top). **Via Petri**: twelve stations on the

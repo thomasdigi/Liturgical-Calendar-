@@ -255,7 +255,7 @@ function openFromYear(date) { state.page = 'day'; syncControls(); go(date); wind
 export let loadSeq = 0;
 
 /** The devotions in the menu. Latin names stay Latin in every language of the app. */
-export const DEVOTIONS = { rosary: 'Rosary', mercy: 'Divine Mercy', stations: 'Stations of the Cross', 'via-petri': 'Via Petri', angelus: 'Angelus' };
+export const DEVOTIONS = { rosary: 'Rosary', mercy: 'Divine Mercy', 'via-petri': 'Via Petri', angelus: 'Angelus' };
 const LATIN_NAMES = new Set(['via-petri', 'angelus']);
 function renderDevotion() {
   if (!(state.devotion in DEVOTIONS)) state.devotion = 'rosary';
