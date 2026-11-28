@@ -200,7 +200,7 @@ export function updateUrl() {
   if (state.page !== 'day') p.set('page', state.page);
   if (state.page === 'devotion') p.set('d', state.devotion);
   if (state.page === 'feast' && state.feastDate) p.set('f', state.feastDate);
-  if (state.page === 'votive') p.set('v', state.votive);
+  if (state.page === 'votive' && state.votive) p.set('v', state.votive);
   if (state.view === 'office') {
     p.set('hour', state.hour);
     if (state.office !== 'day') p.set('office', state.office);

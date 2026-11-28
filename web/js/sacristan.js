@@ -84,7 +84,7 @@ export async function renderSacristan() {
   const mark = (ok) => (ok ? '<span class="rule-ok" aria-hidden="true">✓</span>' : '<span class="rule-no" aria-hidden="true">⦸</span>');
   const rulesHtml = rules ? `
     <section class="ccard">
-      <h2>${t('Rules of the day')}</h2>
+      <h2>${t('Rubrics for the Day')}</h2>
       <ul class="rules">
         ${rules.masses.map((r) => `<li class="${r.ok ? 'ok' : 'no'}">${mark(r.ok)} <span class="sr">${t(r.ok ? 'Permitted' : 'Not permitted')}:</span> ${esc(t(r.name))}${r.note ? `<span class="rule-note">${esc(t(r.note))}</span>` : ''}</li>`).join('')}
       </ul>
@@ -113,6 +113,6 @@ export async function renderSacristan() {
         <button type="button" data-open="compline">${t('Compline')}</button>
       </p>
     </section>` : '';
-  out.innerHTML = `${fast}${massHtml}${rulesHtml}${officeHtml}
-    <p class="cnote-foot">${t('Summary drawn from Divinum Officium’s texts for this day. Votive Masses: the general rule for the day’s class; particular cases follow the rubrics.')}</p>`;
+  out.innerHTML = `${fast}${massHtml}${officeHtml}
+    <p class="cnote-foot">${t('Summary drawn from Divinum Officium’s texts for this day. Votive Masses: the general rule for the day’s class; particular cases follow the rubrics.')}</p>${rulesHtml}`;
 }

@@ -139,7 +139,7 @@ export async function init() {
   window.addEventListener('open-page', (e) => {
     state.page = e.detail.page;
     if (e.detail.devotion) state.devotion = e.detail.devotion;
-    if (e.detail.votive) state.votive = e.detail.votive;
+    if (e.detail.votive !== undefined) state.votive = e.detail.votive;
     syncControls(); load(); window.scrollTo(0, 0);
   });
   // Top bar: search opens (or closes) the search page; the menu opens the left panel.
@@ -433,7 +433,7 @@ initDevotions();
 // The Sacristan page's own day arrows (the top bar isn't shown there).
 $('sac-prev').onclick = () => go(shift(state.date, -1));
 $('sac-next').onclick = () => go(shift(state.date, 1));
-initVotive();
+initVotive((id) => { state.votive = id; syncControls(); load(); window.scrollTo(0, 0); });
 initBeforeOffice(() => load());
 // Hold a button: what it does (its data-tip, else its title or label, in the app's language).
 initLongPress((b) => (b.dataset.tip ? t(b.dataset.tip) : b.title || b.getAttribute('aria-label') || ''));
