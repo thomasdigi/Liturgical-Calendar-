@@ -1,6 +1,7 @@
 // Sacristan mode: everything a priest or sacristan needs about the liturgical day on one page (Mass: rank,
 // colour, Gloria, Credo, Preface, votive Masses…; Office: Matins, Lauds scheme, Vespers…).
 // The facts come from the day's index (`ordo`, computed at build time in src/ordo.ts).
+import { rulesOfDay } from './rules.js';
 import { fastMarks, fastText } from './calendar.js';
 import { fetchDay, summariesFor } from './data.js';
 import { comboLabel, shownLangId, state } from './state.js';
@@ -78,6 +79,18 @@ export async function renderSacristan() {
       </dl>
       <p class="clinks"><button type="button" data-open="mass">${t('Open the Mass')}</button></p>
     </section>` : '';
+  // Rules of the day (1962): the Masses that may be said, and notices.
+  const rules = m ? rulesOfDay(state.date, m.rank, state.version) : null;
+  const mark = (ok) => (ok ? '<span class="rule-ok" aria-hidden="true">✓</span>' : '<span class="rule-no" aria-hidden="true">⦸</span>');
+  const rulesHtml = rules ? `
+    <section class="ccard">
+      <h2>${t('Rules of the day')}</h2>
+      <ul class="rules">
+        ${rules.masses.map((r) => `<li class="${r.ok ? 'ok' : 'no'}">${mark(r.ok)} <span class="sr">${t(r.ok ? 'Permitted' : 'Not permitted')}:</span> ${esc(t(r.name))}${r.note ? `<span class="rule-note">${esc(t(r.note))}</span>` : ''}</li>`).join('')}
+      </ul>
+      ${rules.notices.map((n) => `<p class="rule-notice">${esc(t(n))}</p>`).join('')}
+      <p class="cnote-foot">${t('The general rules of the 1960 rubrics and the 1917 Code; the bishop’s permissions and local law are not taken into account.')}</p>
+    </section>` : '';
   const vespers = f ? (f.vespers.kind === 'first' ? t('First Vespers of {feast}', { feast: esc(f.vespers.of) }) : t('Second Vespers')) : '';
   const officeHtml = f ? `
     <section class="ccard">
@@ -100,6 +113,6 @@ export async function renderSacristan() {
         <button type="button" data-open="compline">${t('Compline')}</button>
       </p>
     </section>` : '';
-  out.innerHTML = `${fast}${massHtml}${officeHtml}
+  out.innerHTML = `${fast}${massHtml}${rulesHtml}${officeHtml}
     <p class="cnote-foot">${t('Summary drawn from Divinum Officium’s texts for this day. Votive Masses: the general rule for the day’s class; particular cases follow the rubrics.')}</p>`;
 }

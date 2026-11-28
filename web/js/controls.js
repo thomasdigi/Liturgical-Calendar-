@@ -23,6 +23,7 @@ export function syncControls() {
   $('devotion').hidden = state.page !== 'devotion';
   $('yearpage').hidden = state.page !== 'year';
   $('feastpage').hidden = state.page !== 'feast';
+  $('votivepage').hidden = state.page !== 'votive';
   // The date, page and calendar choices: not on the pages that don't follow them.
   document.querySelector('header.top').hidden = ['devotion', 'sacristan', 'votive'].includes(state.page);
   document.querySelectorAll('#page button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.page === state.page)));
@@ -199,6 +200,7 @@ export function updateUrl() {
   if (state.page !== 'day') p.set('page', state.page);
   if (state.page === 'devotion') p.set('d', state.devotion);
   if (state.page === 'feast' && state.feastDate) p.set('f', state.feastDate);
+  if (state.page === 'votive') p.set('v', state.votive);
   if (state.view === 'office') {
     p.set('hour', state.hour);
     if (state.office !== 'day') p.set('office', state.office);

@@ -23,6 +23,11 @@ function syncCalendarExport() {
     for (const el of [$(sub), $(dl)]) el.classList.toggle('disabled', !ok);
   }
   $('ical-status').textContent = '';
+  // The box for other websites (web/embed.html) for the calendar and version chosen.
+  const embed = new URL(`embed.html?calendar=${state.calendar}&version=${state.version}`, location.href).href;
+  $('embed-code').value = `<iframe src="${embed}" width="320" height="150" style="border:0" title="Today's feast"></iframe>`;
+  $('embed-preview').href = embed;
+  $('api-link').href = new URL('api.html', location.href).href;
 }
 
 /** Re-write the panel's own changing text (after a change of the app's language). */
@@ -64,11 +69,16 @@ export function initSettings() {
   menu.addEventListener('click', (e) => { if (e.target === menu) closeMenu(); });
   // Menu items open a page: the Sacristan page, or a devotion.
   menu.addEventListener('click', (e) => {
-    const b = e.target.closest('button[data-menu-page], button[data-devotion]');
+    const b = e.target.closest('button[data-menu-page], button[data-devotion], button[data-votive]');
     if (!b) return;
     closeMenu();
-    window.dispatchEvent(new CustomEvent('open-page', { detail: b.dataset.devotion ? { page: 'devotion', devotion: b.dataset.devotion } : { page: b.dataset.menuPage } }));
+    const detail = b.dataset.devotion ? { page: 'devotion', devotion: b.dataset.devotion }
+      : b.dataset.votive ? { page: 'votive', votive: b.dataset.votive } : { page: b.dataset.menuPage };
+    window.dispatchEvent(new CustomEvent('open-page', { detail }));
   });
+  $('embed-copy').onclick = async () => {
+    try { await navigator.clipboard.writeText($('embed-code').value); $('embed-copy').textContent = t('Link copied.'); } catch { $('embed-code').select(); }
+  };
   $('settings-close').onclick = close;
   // Tapping the dimmed area outside the panel closes it.
   panel.addEventListener('click', (e) => { if (e.target === panel) close(); });

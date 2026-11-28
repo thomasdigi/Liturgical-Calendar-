@@ -70,7 +70,7 @@
   <main>
     <!-- Sacristan mode: the day's Mass and Office facts on one page -->
     <section class="sacristan" id="sacristan" hidden aria-labelledby="sacristan-title">
-      <p class="weekday" id="sacristan-date"></p>
+      <p class="sacristan-nav"><button type="button" id="sac-prev" aria-label="Previous day">‹</button><span class="weekday" id="sacristan-date"></span><button type="button" id="sac-next" aria-label="Next day">›</button></p>
       <h1 class="title" id="sacristan-title"></h1>
       <p class="sacristan-combo" id="sacristan-combo"></p>
       <div id="sacristan-body"></div>
@@ -110,6 +110,18 @@
       <p class="msg" id="devotion-soon">Under Construction</p>
     </section>
 
+    <!-- A votive Mass or a Mass for the Dead (menu → Votive Masses; web/js/votivepage.js) -->
+    <section class="votivepage" id="votivepage" hidden aria-labelledby="votive-title">
+      <h1 id="votive-title"></h1>
+      <p class="meta" id="votive-meta"></p>
+      <div class="seg dv-langs" id="vt-langs" role="group" aria-label="Language of the prayers">
+        <button type="button" data-vtlang="latin" aria-pressed="false">Latin</button>
+        <button type="button" data-vtlang="vernacular" id="vt-native" aria-pressed="false"></button>
+        <button type="button" data-vtlang="both" aria-pressed="false">Both</button>
+      </div>
+      <article id="votive-text" class="text votive-text"></article>
+    </section>
+
     <!-- A feast's page: tap the feast's name on the day page (web/js/feastpage.js) -->
     <section class="feastpage" id="feastpage" hidden aria-labelledby="feast-title">
       <p class="feast-back"><button type="button" id="feast-back">‹ Back to the day</button></p>
@@ -139,6 +151,8 @@
       </div>
       <ol class="moveable" id="moveable"></ol>
       <p class="hint year-sundays" id="year-sundays"></p>
+      <h2 class="computus-title">Computus</h2>
+      <dl class="computus" id="computus"></dl>
     </section>
 
     <!-- Month view -->
@@ -308,6 +322,19 @@
           <button type="button" class="menu-item" data-devotion="via-petri" lang="la">Via Petri</button>
           <button type="button" class="menu-item" data-devotion="angelus" lang="la">Angelus</button>
         </details>
+        <details class="menu-group" id="votive-masses">
+          <summary>Votive Masses</summary>
+          <button type="button" class="menu-item" data-votive="bvm">Of Our Lady</button>
+          <button type="button" class="menu-item" data-votive="joseph">Of St Joseph</button>
+          <button type="button" class="menu-item" data-votive="passion">Of the Passion of Our Lord</button>
+          <button type="button" class="menu-item" data-votive="propaganda">For the Propagation of the Faith</button>
+          <button type="button" class="menu-item" data-votive="pope">For the Pope: the anniversary of his election</button>
+          <p class="menu-sub">Masses for the Dead</p>
+          <button type="button" class="menu-item" data-votive="requiem">Daily Mass for the Dead</button>
+          <button type="button" class="menu-item" data-votive="souls-1">All Souls: the first Mass</button>
+          <button type="button" class="menu-item" data-votive="souls-2">All Souls: the second Mass</button>
+          <button type="button" class="menu-item" data-votive="souls-3">All Souls: the third Mass</button>
+        </details>
       </nav>
     </div>
   </dialog>
@@ -373,6 +400,12 @@
             </select>
           </label>
         </details>
+      </section>
+
+      <section aria-labelledby="set-office">
+        <h3 id="set-office">Divine Office</h3>
+        <label class="check"><input type="checkbox" id="before-office"> Prayer before the Office (Aperi, Domine)</label>
+        <p class="hint">Shown before each Hour, as the Breviary gives it. Off unless chosen.</p>
       </section>
 
       <section aria-labelledby="set-a11y">
@@ -442,6 +475,14 @@
         <p class="hint"><b>iPhone:</b> tap Subscribe, then confirm in the Calendar app.
           <b>Android (Google Calendar):</b> tap Copy link; then, on a computer, open calendar.google.com → Other calendars + → From URL, and paste it.
           A subscribed calendar updates itself as new months are added; a downloaded one doesn't.</p>
+      </section>
+
+      <section aria-labelledby="set-embed">
+        <h3 id="set-embed">On your website</h3>
+        <p>A small box with today's feast, linking to its texts: copy this code into your page.</p>
+        <textarea id="embed-code" class="embed-code" rows="3" readonly aria-label="Code for your page"></textarea>
+        <p class="ical-buttons"><button type="button" id="embed-copy">Copy link</button> <a id="embed-preview" class="btn" target="_blank" rel="noopener">Preview</a></p>
+        <p class="hint">For programs: every calendar and text is also published as plain data. <a id="api-link" target="_blank" rel="noopener">Data for developers</a></p>
       </section>
 
       <!-- Print: only on the day page (the Mass or Hour) and the month page (the month's Ordo). -->

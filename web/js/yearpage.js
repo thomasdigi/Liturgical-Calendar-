@@ -1,6 +1,7 @@
 // The Year page: the whole liturgical year as a wheel with the moveable feasts marked, and an
 // Easter calculator: pick any year and see when Easter, Ash Wednesday, Pentecost… fall.
 // Computed (Gregorian Easter), so it works for any year from 1583, not only the dates on the site.
+import { computus } from './computus.js';
 import { state } from './state.js';
 import { $, esc } from './util.js';
 import { adventStart, easter, ringSvg, tapToDate } from './wheel.js';
@@ -64,6 +65,19 @@ export function renderYear(onOpen) {
   $('year-easter').textContent = `${t('Easter Sunday')}: ${fmtDate(easter(year), 'medium')}`;
   $('moveable').innerHTML = list.map((f) => `<li><button type="button" data-date="${f.date}">
       <span class="mv-n">${f.n ?? ''}</span><span class="mv-name">${esc(t(f.key))}</span><span class="mv-date">${esc(fmtDate(f.date, 'medium'))}</span></button></li>`).join('');
+  // The computus of the year (web/js/computus.js)
+  const c = computus(year);
+  $('computus').innerHTML = [
+    ['Dominical letter', c.dominical],
+    ['Golden number', c.golden],
+    ['Epact', c.epact],
+    ['Letter of the Martyrology', c.martyrology],
+    ['Paschal full moon', fmtDate(c.paschalFullMoon, 'long')],
+    ['Solar cycle', c.solarCycle],
+    ['Roman indiction', c.indiction],
+    ['Sundays after Epiphany', epiphanySundays],
+    ['Sundays after Pentecost', pentecostSundays],
+  ].map(([k, v]) => `<div><dt>${esc(t(k))}</dt><dd>${esc(String(v))}</dd></div>`).join('');
   $('year-sundays').textContent = t('{e} Sundays after Epiphany · {p} Sundays after Pentecost', { e: epiphanySundays, p: pentecostSundays });
   $('year-wheel').onclick = (e) => {
     const d = tapToDate(e, $('year-svg'), ring);

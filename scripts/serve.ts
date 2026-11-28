@@ -12,6 +12,7 @@ import { DATA_DIR, getDay } from '../src/day.ts';
 import { getMonth, getYear } from '../src/summary.ts';
 import { getSearchMonth } from '../src/search.ts';
 import { buildIcs } from '../src/ical.ts';
+import { buildVotiveMass, votiveMassPath, VOTIVE_MASSES, type VotiveMassId } from '../src/votivemass.ts';
 
 const WEB = resolve(import.meta.dirname, '../web');
 const EXSURGE = resolve(import.meta.dirname, '../vendor/divinum-officium/web/www/js/exsurge.js');
@@ -39,6 +40,15 @@ createServer(async (req, res) => {
     if (path === '/data/config.json') return sendJson(res, publicConfig());
     // No data/available.json here: the server can build anything.
     if (path === '/data/available.json') throw notFound();
+
+    // data/votive/<ver>/<lang>/<id>.json: a votive Mass (built if missing)
+    const vm = /^\/data\/votive\/([\w-]+)\/([\w-]+)\/([\w-]+)\.json$/.exec(path);
+    if (vm) {
+      if (!VOTIVE_MASSES.some((m) => m.id === vm[3])) throw notFound();
+      const [version, lang, id] = [getVersion(vm[1]).id as VersionId, getLanguage(vm[2]).id as LanguageId, vm[3] as VotiveMassId];
+      await buildVotiveMass(id, version, lang);
+      return sendJson(res, JSON.parse(await readFile(votiveMassPath(version, lang, id), 'utf8')));
+    }
 
     // data/<cal>/<ver>/summary/YYYY-MM.json
     const sm = /^\/data\/([\w-]+)\/([\w-]+)\/summary\/(\d{4}-\d{2})\.json$/.exec(path);

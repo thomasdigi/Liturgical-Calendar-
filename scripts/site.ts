@@ -53,7 +53,7 @@ if (!first) {
 
 await cp(DATA_DIR, resolve(DIST, 'data'), {
   recursive: true,
-  filter: (src) => !src.endsWith('.tmp'),
+  filter: (src) => !src.endsWith('.tmp') && !/[\/]data[\/]bibles([\/]|$)/.test(src), // (the devotions' Bibles: build input only)
 });
 await writeFile(resolve(DIST, 'data/config.json'), JSON.stringify(publicConfig()));
 

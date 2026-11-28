@@ -27,7 +27,7 @@ export async function renderPart(
   lang: LanguageId,
   calendar: CalendarId = 'general',
   missanumber = 1, // which Mass, on days with several (Christmas, All Souls, …)
-  votive?: string, // a votive office instead of the Office of the day (see VOTIVES)
+  votive?: string, // a votive office instead of the Office of the day (see VOTIVES); for the Mass, DO's votive Mass code (see VOTIVE_MASSES)
 ): Promise<string> {
   const v = doSettings(calendar, version);
   if (!v) throw new Error(`The ${calendar} calendar has no ${version} version`);
@@ -38,7 +38,7 @@ export async function renderPart(
 
   const [dir, script, params] =
     part === 'mass' || part === 'massFull'
-      ? ['missa', 'missa.pl', { date, version: v.mass ?? '', lang2, dioecesis, command: 'praySanctaMissa', Propers: part === 'mass' ? '1' : '', missanumber: String(missanumber) }]
+      ? ['missa', 'missa.pl', { date, version: v.mass ?? '', lang2, dioecesis, command: 'praySanctaMissa', Propers: part === 'mass' ? '1' : '', missanumber: String(missanumber), ...(votive ? { votive } : {}) }]
       : ['horas', 'officium.pl', { date1: date, version: v.office, lang2, dioecesis, command: getHour(part).command, ...(votive ? { votive: getVotive(votive).do } : {}) }];
 
   const cwd = resolve(CGI, dir);

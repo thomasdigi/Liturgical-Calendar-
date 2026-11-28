@@ -76,7 +76,7 @@ placeholder lines show while a text loads, and a missing day offers the nearest 
 
 **Top bar**: ☰ opens the menu (left panel), 🔍 the search, ⚙ the Settings (right panel). The menu
 has the **Sacristan** page and **Devotions** (Rosary, Divine Mercy, Stations of the Cross, Via Petri,
-Angelus; the Rosary and the Stations of the Cross are still under construction).
+Angelus; the Stations of the Cross are still under construction), **Votive Masses** and a Home item.
 
 **Devotions** (`web/js/devotions.js`, texts in `web/js/devotions/`): the prayers in Latin, in the
 app's language, or both side by side (the switch at the top). **Via Petri**: twelve stations on the
@@ -88,13 +88,29 @@ public-domain Bibles of github.com/scrollmapper/bible_databases. **Angelus**, wi
 Via Petri and Divine Mercy have a **reminder** at the time and on the days chosen, through the
 phone's calendar.
 
+**Rosary** and **Divine Mercy**: prayer by prayer on the beads; a prayer said several times in a row
+is one step with its beads lit together and "Pray it 10 times". The Rosary takes the day's
+mysteries (traditional days; Sundays by season) or the ones chosen. **Angelus**: the Regina Caeli
+instead in Eastertide; ♪ Chant shows the season's Marian antiphon (simple or solemn tone; from
+Divinum Officium's chant files, `npx tsx scripts/antiphons.ts`).
+
+**Votive Masses** (menu): Our Lady (its form for the season), St Joseph, the Passion, the
+Propagation of the Faith, the Pope; Masses for the Dead: the daily Requiem and the three Masses of
+All Souls. Built once per version and language (`src/votivemass.ts`, `data/votive/`).
+
+**Sacristan → Rules of the day** (1962): funeral, anniversary and daily Masses for the dead, the
+nuptial Mass, and notices such as the closing of the marriage season (`web/js/rules.js`).
+**Year → Computus**: dominical letter, golden number, epact, Martyrology letter, paschal full moon,
+solar cycle, indiction (`web/js/computus.js`). **Settings → Divine Office**: the prayer before the
+Office (Aperi, Domine), off by default. **Settings → On your website**: a small box with today's
+feast (`web/embed.html`); `web/api.html` describes the published data.
+
 **Psalm numbering** (Settings → Typography): the Vulgate's or the Hebrew one of most modern Bibles;
 headings, citations, verse numbers and the psalm search follow it (`web/js/psalms.js`).
 
 **Visit counts** (`web/js/analytics.js`): a cookie-free count of pages and features used, through
 GoatCounter, when the repository variable `GOATCOUNTER_CODE` is set (Settings → Secrets and
-variables → Actions → Variables). Off for Do Not Track / Global Privacy Control, and in Settings →
-About.
+variables → Actions → Variables). Off for Do Not Track / Global Privacy Control.
 **Search** finds feasts and saints as you type (English or Latin names: "St. Lucy", "Christmas";
 `web/js/feasts.js`) and, with the Search button, words in the texts.
 

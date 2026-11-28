@@ -145,6 +145,28 @@ export const VOTIVES = [
   { id: 'parvum', label: 'Little Office of Our Lady', do: 'C12', hours: 'all' },
   { id: 'sabbato', label: 'Our Lady on Saturday', do: 'C10', hours: 'all', saturdaysOnly: true },
 ] as const;
+/**
+ * Votive Masses and Masses for the Dead (menu → Votive Masses; built by src/votivemass.ts).
+ * `do`: DO's votive Mass code (web/www/missa/missa.dialog); `date`: the day it is rendered for
+ * (Our Lady's votive Mass changes with the season; All Souls' three Masses are on 2 November).
+ */
+export const VOTIVE_MASSES = [
+  // Of Our Lady: its five forms through the year
+  { id: 'bvm-advent', group: 'votive', label: 'Of Our Lady (Advent)', do: 'C11', date: '2026-12-10' },
+  { id: 'bvm-christmas', group: 'votive', label: 'Of Our Lady (Christmas to the Purification)', do: 'C11', date: '2026-01-08' },
+  { id: 'bvm-lent', group: 'votive', label: 'Of Our Lady (Purification to Easter)', do: 'C11', date: '2026-03-04' },
+  { id: 'bvm-easter', group: 'votive', label: 'Of Our Lady (Eastertide)', do: 'C11', date: '2026-04-29' },
+  { id: 'bvm-pentecost', group: 'votive', label: 'Of Our Lady (Pentecost to Advent)', do: 'C11', date: '2026-09-09' },
+  { id: 'joseph', group: 'votive', label: 'Of St Joseph', do: 'V4', date: '2026-09-09' },
+  { id: 'passion', group: 'votive', label: 'Of the Passion of Our Lord', do: 'V6', date: '2026-09-09' },
+  { id: 'propaganda', group: 'votive', label: 'For the Propagation of the Faith', do: 'Propaganda', date: '2026-09-09' },
+  { id: 'pope', group: 'votive', label: 'For the Pope: the anniversary of his election', do: 'Coronatio', date: '2026-09-09' },
+  // Masses for the Dead
+  { id: 'requiem', group: 'dead', label: 'Daily Mass for the Dead', do: 'C9', date: '2026-09-09' },
+  { id: 'souls-1', group: 'dead', label: 'All Souls: the first Mass', date: '2026-11-02', missanumber: 1 },
+  { id: 'souls-2', group: 'dead', label: 'All Souls: the second Mass', date: '2026-11-02', missanumber: 2 },
+  { id: 'souls-3', group: 'dead', label: 'All Souls: the third Mass', date: '2026-11-02', missanumber: 3 },
+] as const;
 export type VotiveId = (typeof VOTIVES)[number]['id'];
 export const getVotive = (id: string) => find(VOTIVES, id, 'votive office');
 /** The Hours a votive office has (and, for Our Lady on Saturday, only on Saturdays). */
@@ -213,6 +235,8 @@ export function publicConfig() {
     fallbackLanguage: FALLBACK_LANGUAGE,
     defaultLanguage: DEFAULT_LANGUAGE,
     hours: HOURS.map(({ id, label, latin }) => ({ id, label, latin })),
+    // Votive Masses and Masses for the Dead (src/votivemass.ts; built under data/votive/)
+    votiveMasses: VOTIVE_MASSES.map(({ id, group, label }) => ({ id, group, label })),
     votives: VOTIVES.map((v) => ({
       id: v.id,
       label: v.label,
