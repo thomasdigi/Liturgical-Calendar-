@@ -3,6 +3,7 @@
  *   npm run build -- 2026                                   whole year, everything
  *   npm run build -- 2026-12-01 2026-12-31
  *   npm run build -- 2026 --calendar general,usa --version 1962 --lang en,fr
+ *   npm run build -- 2026 --combos "1962:en,es,de;1906:en,es"   a language list for each version
  *   add --refresh to rebuild days that are already cached
  * Calendar/version pairs that don't exist (e.g. USA 1906) are skipped.
  * Days already in data/ are kept, not built again (unless --refresh).
@@ -37,7 +38,7 @@ import { buildVotiveMass, VOTIVE_MASSES } from '../src/votivemass.ts';
 import { languageOffers } from '../src/config.ts';
 
 const args = process.argv.slice(2);
-const FLAGS = ['--calendar', '--version', '--lang', '--votive'];
+const FLAGS = ['--calendar', '--version', '--lang', '--votive', '--combos'];
 const flag = (name: string) => {
   const i = args.indexOf(`--${name}`);
   return i >= 0 ? args[i + 1] : undefined;
@@ -61,8 +62,21 @@ to ??= from;
 const list = <T extends { id: string }>(name: string, all: readonly T[], get: (id: string) => T) =>
   (flag(name)?.split(',') ?? all.map((x) => x.id)).map((id) => get(id).id);
 const calendars = list('calendar', CALENDARS, getCalendar) as CalendarId[];
-const versions = list('version', VERSIONS, getVersion) as VersionId[];
-const langs = list('lang', LANGUAGES, getLanguage) as LanguageId[];
+let versions = list('version', VERSIONS, getVersion) as VersionId[];
+let langs = list('lang', LANGUAGES, getLanguage) as LanguageId[];
+// --combos "1962:en,es;1906:en": each version with its own languages (instead of every version in every language).
+const comboFlag = flag('combos');
+const langsByVersion = new Map<VersionId, LanguageId[]>();
+if (comboFlag) {
+  for (const part of comboFlag.split(';').map((x) => x.trim()).filter(Boolean)) {
+    const [v, l] = part.split(':');
+    langsByVersion.set(getVersion(v).id as VersionId, l.split(',').map((id) => getLanguage(id).id as LanguageId));
+  }
+  versions = [...langsByVersion.keys()];
+  langs = [...new Set([...langsByVersion.values()].flat())];
+}
+/** The languages built for a version. */
+const langsOf = (v: VersionId): LanguageId[] => langsByVersion.get(v) ?? langs;
 
 await mkdir(DATA_DIR, { recursive: true });
 await writeFile(resolve(DATA_DIR, 'config.json'), JSON.stringify(publicConfig()));
@@ -76,7 +90,7 @@ for (let d = new Date(`${from}T12:00:00Z`); d <= new Date(`${to}T12:00:00Z`); d.
   for (const calendar of calendars)
     for (const version of versions) {
       if (!doSettings(calendar, version)) continue;
-      for (const lang of langs) (lang === FALLBACK_LANGUAGE ? first : rest).push({ date, calendar, version, lang });
+      for (const lang of langsOf(version)) (lang === FALLBACK_LANGUAGE ? first : rest).push({ date, calendar, version, lang });
     }
 }
 
@@ -157,12 +171,12 @@ for (let d = new Date(`${from}T12:00:00Z`); d <= new Date(`${to}T12:00:00Z`); d.
   rangeMonths.add(d.toISOString().slice(0, 7));
 }
 // (Not the chant edition: its text is musical notation.)
-const searchLangs = [...new Set([FALLBACK_LANGUAGE as LanguageId, ...langs])].filter((l) => !isChant(l));
+const searchLangsOf = (v: VersionId) => [...new Set([FALLBACK_LANGUAGE as LanguageId, ...langsOf(v)])].filter((l) => !isChant(l));
 for (const calendar of calendars)
   for (const version of versions) {
     if (!doSettings(calendar, version)) continue;
     for (const month of rangeMonths)
-      for (const lang of searchLangs) {
+      for (const lang of searchLangsOf(version)) {
         try {
           await buildSearchMonth(calendar, version, lang, month, { onlyBuilt: true });
         } catch (e) {
@@ -171,7 +185,7 @@ for (const calendar of calendars)
         }
       }
   }
-console.log(`Search index: ${rangeMonths.size} month(s) × ${searchLangs.length} language(s) per calendar/version.`);
+console.log(`Search index: ${rangeMonths.size} month(s) per calendar/version/language.`);
 
 // Calendar files for phone/computer calendars (all days, and fast days only), for the built months.
 // SITE_URL (set by the publishing workflow) lets each event link back to its day.
@@ -196,7 +210,7 @@ console.log('Calendar files: calendar.ics and fasting.ics per calendar/version.'
 let votiveBuilt = 0;
 for (const version of versions) {
   if (!getVersion(version).mass) continue;
-  const vlangs = langs.filter((l) => !isChant(l) && languageOffers(l).mass);
+  const vlangs = langsOf(version).filter((l) => !isChant(l) && languageOffers(l).mass);
   const jobs = vlangs.flatMap((lang) => VOTIVE_MASSES.map((m) => ({ lang, id: m.id })));
   await Promise.all(Array.from({ length: workers * 2 }, async () => {
     for (let j = jobs.shift(); j; j = jobs.shift()) {
@@ -221,7 +235,7 @@ if (prune) {
     if (cal === 'votive') {
       for (const ver of await dirs(resolve(DATA_DIR, cal))) {
         if (!versions.includes(ver as VersionId)) { await remove(resolve(DATA_DIR, cal, ver)); continue; }
-        for (const l of await dirs(resolve(DATA_DIR, cal, ver))) if (!langs.includes(l as LanguageId)) await remove(resolve(DATA_DIR, cal, ver, l));
+        for (const l of await dirs(resolve(DATA_DIR, cal, ver))) if (!langsOf(ver as VersionId).includes(l as LanguageId)) await remove(resolve(DATA_DIR, cal, ver, l));
       }
       continue;
     }
@@ -234,7 +248,7 @@ if (prune) {
         const dir = resolve(base, folder);
         if (folder === 'summary' || folder === 'year') continue; // every version keeps these (feast pages)
         if (!builtVersion) { await remove(dir); continue; }
-        if (folder !== 'latin' && !langs.includes(folder as LanguageId)) { await remove(dir); continue; }
+        if (folder !== 'latin' && !langsOf(ver as VersionId).includes(folder as LanguageId)) { await remove(dir); continue; }
         for (const year of (await dirs(dir)).filter((y) => /^\d{4}$/.test(y)))
           for (const md of await dirs(resolve(dir, year))) {
             const date = `${year}-${md}`;
