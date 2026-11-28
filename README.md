@@ -282,3 +282,9 @@ day the first time it's asked for and caches it.
 
 To update the texts, run `git submodule update --remote vendor/divinum-officium`,
 then `npm run build -- <year> --refresh`.
+
+**What the site publishes** (`.github/workflows/pages.yml`): the whole current year. 1962, 1906 and
+1570 in English, Spanish and French; 1954, Dominican 1962 and Monastic 1963 in English; German and
+the chant for 1962; every votive Mass. `npm run build -- 2026 --combos "1962:en,es;1906:en"` builds
+any mix of versions and languages. The workflow stops if the site would pass about 950 MB
+(GitHub Pages allows 1 GB).

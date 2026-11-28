@@ -5,30 +5,29 @@
 # the dates forward. To choose different months, calendars or languages, run it from the Actions
 # tab ("Build and publish site" → Run workflow).
 #
-# Size: each psalm and prayer is stored once (scripts/site.ts), about a quarter of the old size:
-# a month of one language is roughly 2.5 MB with its search index. GitHub Pages sites should stay
-# under 1 GB; the defaults (three months, General 1962, eight languages plus the chant, all
-# votive offices) come to about 60 MB (before, about 600 MB).
+# Size: each psalm and prayer is stored once (scripts/site.ts). Roughly, a month of one version
+# costs 3 MB (its Latin) plus 3 MB for each language, with the search index. GitHub Pages sites
+# must stay under 1 GB, so the defaults below (the whole of the current year; 1962, 1906 and 1570
+# in English, Spanish and French; 1954, Dominican and Monastic in English; German and the chant
+# for 1962; every votive Mass and office) come to about 800 MB. The build stops with a message
+# if the site would be too big. To add more, take something away (a language, or months).
 name: Build and publish site
 
 on:
   workflow_dispatch:
     inputs:
       start:
-        description: First month to build (YYYY-MM); leave empty for the current month
+        description: First month to build (YYYY-MM); leave empty for January of the current year
         default: ''
       months:
         description: Number of months to build
-        default: '3'
+        default: '12'
       calendars:
         description: Calendars (general, usa, brazil)
         default: general
-      versions:
-        description: Versions (1962, 1954, 1906, 1570, op1962 = Dominican, m1963 = Monastic)
-        default: '1962'
-      languages:
-        description: Languages (en, la-bea, cs, da, de, es, fr, it, hu, hu-kaldi, nl, pl, pl-newer, pt, vi, uk, he; la-gabc is the chant notation)
-        default: en,la-bea,es,fr,de,it,pt,pl,la-gabc
+      combos:
+        description: 'Versions with their languages: "1962:en,es;1906:en" (versions 1962, 1954, 1906, 1570, op1962 = Dominican, m1963 = Monastic; languages en, la-bea, cs, da, de, es, fr, it, hu, hu-kaldi, nl, pl, pl-newer, pt, vi, uk, he; la-gabc is the chant notation)'
+        default: '1962:en,es,fr,de,la-gabc;1906:en,es,fr;1570:en,es,fr;1954:en;op1962:en;m1963:en'
       votives:
         description: Votive offices (dead, parvum, sabbato, or none)
         default: dead,parvum,sabbato
@@ -50,13 +49,12 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 330
     env:
       START: ${{ inputs.start || '' }}
-      MONTHS: ${{ inputs.months || '3' }}
+      MONTHS: ${{ inputs.months || '12' }}
       CALENDARS: ${{ inputs.calendars || 'general' }}
-      VERSIONS: ${{ inputs.versions || '1962' }}
-      LANGUAGES: ${{ inputs.languages || 'en,la-bea,es,fr,de,it,pt,pl,la-gabc' }}
+      COMBOS: ${{ inputs.combos || '1962:en,es,fr,de,la-gabc;1906:en,es,fr;1570:en,es,fr;1954:en;op1962:en;m1963:en' }}
       VOTIVE_OFFICES: ${{ inputs.votives || 'dead,parvum,sabbato' }}
       # Private visit counts (optional): your GoatCounter code, set as a repository variable
       # (Settings → Secrets and variables → Actions → Variables → GOATCOUNTER_CODE). Empty = off.
@@ -100,11 +98,11 @@ jobs:
 
       - name: Build texts
         run: |
-          if [ -n "$START" ]; then FROM="$START-01"; else FROM=$(date -u +%Y-%m-01); fi
+          if [ -n "$START" ]; then FROM="$START-01"; else FROM=$(date -u +%Y-01-01); fi
           TO=$(date -u -d "$FROM +${MONTHS} month -1 day" +%Y-%m-%d)
-          echo "Building $FROM to $TO: calendars=$CALENDARS versions=$VERSIONS languages=$LANGUAGES"
+          echo "Building $FROM to $TO: calendars=$CALENDARS combos=$COMBOS"
           # --prune: drop days and languages this build didn't ask for (keeps the kept copy small).
-          npm run build -- "$FROM" "$TO" --calendar "$CALENDARS" --version "$VERSIONS" --lang "$LANGUAGES" --votive "$VOTIVE_OFFICES" --prune
+          npm run build -- "$FROM" "$TO" --calendar "$CALENDARS" --combos "$COMBOS" --votive "$VOTIVE_OFFICES" --prune
 
       - name: Keep the days for next time
         uses: actions/cache/save@v4
@@ -114,6 +112,16 @@ jobs:
 
       - name: Assemble site
         run: npm run site
+
+      # GitHub Pages refuses a site over 1 GB: say so plainly here instead of failing at the end.
+      - name: Check the size
+        run: |
+          MB=$(du -sm dist | cut -f1)
+          echo "The site is $MB MB (GitHub Pages allows 1000 MB)."
+          if [ "$MB" -gt 950 ]; then
+            echo "::error::The site is $MB MB: too close to GitHub Pages' 1 GB limit. Run the workflow again with fewer languages, versions or months."
+            exit 1
+          fi
 
       - uses: actions/upload-pages-artifact@v5
         with:
