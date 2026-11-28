@@ -5,7 +5,7 @@
 //  - Texts (data/…): saved as they're read, and by "Save for offline" (web/js/offline.js),
 //    in the DATA cache. Served from there at once, refreshed in the background when online.
 //  - Site settings (data/config.json, data/available.json): network first.
-const SHELL = 'shell-v17';
+const SHELL = 'shell-v18';
 const DATA = 'data-v1'; // keep in step with web/js/offline.js
 
 const SHELL_FILES = [
@@ -18,6 +18,12 @@ const SHELL_FILES = [
   'icons/icon-192.png',
   'icons/icon-512.png',
   'icons/apple-touch-icon.png',
+  'icons/flags/us.png',
+  'icons/flags/de.png',
+  'icons/flags/qc.png',
+  'icons/flags/mx.png',
+  'icons/flags/br.png',
+  'icons/flags/va.png',
   'js/main.js',
   'js/util.js',
   'js/state.js',

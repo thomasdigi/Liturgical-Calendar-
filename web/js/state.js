@@ -26,7 +26,7 @@ export const state = {
   massN: Number(params.get('n')) || 1, // which Mass, on days with several
   page: ['month', 'year', 'search', 'sacristan', 'devotion', 'feast', 'votive'].includes(params.get('page')) ? params.get('page') : params.get('page') === 'clergy' ? 'sacristan' : 'day',
   devotion: params.get('d') || 'rosary', // which devotion page (from the menu)
-  votive: params.get('v') || 'bvm', // which votive Mass (menu → Votive Masses)
+  votive: params.get('v') || '', // which votive Mass ('' = the list of them; menu → Votive Masses)
   feastDate: params.get('f') || null, // the feast page: the feast of this date
   chant: store.get('chant', 'off') === 'on', // Gregorian notation in place of the Latin (Office)
   office: params.get('office') || 'day', // 'day' or a votive office id (dead, parvum, sabbato)

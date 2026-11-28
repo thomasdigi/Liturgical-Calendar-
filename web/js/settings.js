@@ -26,7 +26,7 @@ function syncCalendarExport() {
   // The box for other websites (web/embed.html) for the calendar and version chosen.
   const embed = new URL(`embed.html?calendar=${state.calendar}&version=${state.version}`, location.href).href;
   $('embed-code').value = `<iframe src="${embed}" width="320" height="150" style="border:0" title="Today's feast"></iframe>`;
-  $('embed-preview').href = embed;
+  $('embed-sample').dataset.src = embed;
   $('api-link').href = new URL('api.html', location.href).href;
 }
 
@@ -73,11 +73,24 @@ export function initSettings() {
     if (!b) return;
     closeMenu();
     const detail = b.dataset.devotion ? { page: 'devotion', devotion: b.dataset.devotion }
-      : b.dataset.votive ? { page: 'votive', votive: b.dataset.votive } : { page: b.dataset.menuPage };
+      : b.dataset.votive !== undefined ? { page: 'votive', votive: b.dataset.votive } : { page: b.dataset.menuPage };
     window.dispatchEvent(new CustomEvent('open-page', { detail }));
   });
+  // Add to your website: a pop-up explaining the box, with its code to copy.
+  $('embed-open').onclick = () => {
+    $('embed-status').textContent = '';
+    const sample = $('embed-sample');
+    if (sample.src !== sample.dataset.src) sample.src = sample.dataset.src;
+    $('embed-dialog').showModal();
+  };
   $('embed-copy').onclick = async () => {
-    try { await navigator.clipboard.writeText($('embed-code').value); $('embed-copy').textContent = t('Link copied.'); } catch { $('embed-code').select(); }
+    try {
+      await navigator.clipboard.writeText($('embed-code').value);
+      $('embed-status').textContent = t('Code copied.');
+    } catch {
+      $('embed-code').select(); // couldn't copy: selected, to copy by hand
+      $('embed-status').textContent = t('Select the code and copy it.');
+    }
   };
   $('settings-close').onclick = close;
   // Tapping the dimmed area outside the panel closes it.

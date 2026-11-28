@@ -120,7 +120,10 @@ async function angelusPage(T) {
 
 const steps = { mercy: 0, rosary: 0 };
 for (const k of Object.keys(steps)) steps[k] = Math.max(0, +store.get(`${k}Step`, '0') || 0);
-let rosarySet = store.get('rosarySet', ''); // chosen by hand; otherwise the day's mysteries
+// Mysteries chosen by hand count for that day only; otherwise today's (by the real date, not the
+// day open in the calendar).
+const picked = (() => { try { return JSON.parse(store.get('rosarySet', '{}')) || {}; } catch { return {}; } })();
+let rosarySet = picked.day === isoToday() ? picked.set : '';
 
 /** The day's mysteries (traditional days; the season for Sundays). */
 const todaysSet = (T) => T.mysteriesFor(new Date().getDay(), seasonName(isoToday()));
@@ -211,7 +214,7 @@ export function initDevotions() {
     const toneBtn = e.target.closest('[data-tone]');
     if (toneBtn) { tone = toneBtn.dataset.tone; store.set('chantTone', tone); return draw(); }
     const set = e.target.closest('[data-set]');
-    if (set) { rosarySet = set.dataset.set === todaysSet(T) ? '' : set.dataset.set; store.set('rosarySet', rosarySet); draw(); }
+    if (set) { rosarySet = set.dataset.set === todaysSet(T) ? '' : set.dataset.set; store.set('rosarySet', JSON.stringify({ set: rosarySet, day: isoToday() })); draw(); }
   });
   document.addEventListener('keydown', (e) => {
     if (!(current in steps) || $('devotion').hidden || e.target.closest('input, select, textarea')) return;

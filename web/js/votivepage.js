@@ -28,8 +28,28 @@ async function getJson(url) {
 }
 
 let seq = 0;
+/** The list of votive Masses (the page the menu opens). */
+const LIST = [
+  ['Votive Masses', ['bvm', 'joseph', 'passion', 'propaganda', 'pope']],
+  ['Masses for the Dead', ['requiem', 'souls-1', 'souls-2', 'souls-3']],
+];
+function renderList() {
+  $('votive-title').textContent = t('Votive Masses');
+  $('votive-meta').textContent = '';
+  $('votive-text').innerHTML = '';
+  $('vt-langs').hidden = true;
+  $('votive-back-p').hidden = true;
+  const label = (id) => (id === 'bvm' ? t('Of Our Lady') : t(config.votiveMasses?.find((m) => m.id === id)?.label ?? id));
+  $('votive-list').innerHTML = LIST.map(([head, ids], i) => `${i ? `<h2>${esc(t(head))}</h2>` : ''}<ul>${ids.map((id) =>
+    `<li><button type="button" data-open-votive="${id}">${esc(label(id))}<span aria-hidden="true">›</span></button></li>`).join('')}</ul>`).join('');
+}
+
 export async function renderVotive() {
   const mine = ++seq;
+  if (!state.votive) return renderList();
+  $('votive-list').innerHTML = '';
+  $('vt-langs').hidden = false;
+  $('votive-back-p').hidden = false;
   const id = state.votive === 'bvm' ? bvmForm() : state.votive;
   const entry = config.votiveMasses?.find((m) => m.id === id) ?? config.votiveMasses?.[0];
   const version = config.versions.find((v) => v.id === state.version)?.mass ? state.version : '1962';
@@ -60,7 +80,13 @@ export async function renderVotive() {
   out.className = `text votive-text ${display === 'both' ? 'both' : `only-${display}`}`;
 }
 
-export function initVotive() {
+export function initVotive(open) {
+  // A Mass from the list; the back button returns to the list.
+  $('votive-list').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-open-votive]');
+    if (b) open(b.dataset.openVotive);
+  });
+  $('votive-back').onclick = () => open('');
   for (const b of document.querySelectorAll('#vt-langs button')) {
     b.onclick = () => { display = b.dataset.vtlang; store.set('votiveDisplay', display); renderVotive(); };
   }

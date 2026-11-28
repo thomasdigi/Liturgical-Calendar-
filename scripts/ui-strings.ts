@@ -57,7 +57,7 @@ export const DYNAMIC = [
   'Tomorrow, no funeral Mass.',
   // votive Masses (src/config.ts VOTIVE_MASSES; Our Lady's shown as "Of Our Lady")
   'Of St Joseph', 'Of the Passion of Our Lord', 'For the Propagation of the Faith', 'For the Pope: the anniversary of his election',
-  'Daily Mass for the Dead', 'All Souls: the first Mass', 'All Souls: the second Mass', 'All Souls: the third Mass',
+  'Masses for the Dead', 'Daily Mass for the Dead', 'All Souls: the first Mass', 'All Souls: the second Mass', 'All Souls: the third Mass',
 ];
 
 /** The page's text, recorded as web/js/ui.js does (keep SKIP in step with it). */
