@@ -21,6 +21,8 @@ import { fmtDate, initUi, t } from './ui.js';
 import { initReport } from './report.js';
 import { initAngelus } from './angelus.js';
 import { initDevotions, renderDevotionBody } from './devotions.js';
+import { initVotive, renderVotive } from './votivepage.js';
+import { initBeforeOffice } from './beforeoffice.js';
 import { initAnalytics, trackEvent, trackPage } from './analytics.js';
 import { initPsalms } from './psalms.js';
 import { $, isoToday, monthOf, shift, store } from './util.js';
@@ -137,6 +139,7 @@ export async function init() {
   window.addEventListener('open-page', (e) => {
     state.page = e.detail.page;
     if (e.detail.devotion) state.devotion = e.detail.devotion;
+    if (e.detail.votive) state.votive = e.detail.votive;
     syncControls(); load(); window.scrollTo(0, 0);
   });
   // Top bar: search opens (or closes) the search page; the menu opens the left panel.
@@ -252,7 +255,7 @@ function openFromYear(date) { state.page = 'day'; syncControls(); go(date); wind
 export let loadSeq = 0;
 
 /** The devotions in the menu. Latin names stay Latin in every language of the app. */
-export const DEVOTIONS = { rosary: 'Rosary', mercy: 'Divine Mercy', stations: 'Stations of the Cross', 'via-petri': 'Via Petri', angelus: 'Angelus' };
+export const DEVOTIONS = { rosary: 'Rosary', mercy: 'Divine Mercy', 'via-petri': 'Via Petri', angelus: 'Angelus' };
 const LATIN_NAMES = new Set(['via-petri', 'angelus']);
 function renderDevotion() {
   if (!(state.devotion in DEVOTIONS)) state.devotion = 'rosary';
@@ -267,6 +270,7 @@ function renderDevotion() {
 function pageName() {
   if (state.page === 'day') return state.view === 'mass' ? 'day/mass' : `day/office/${state.office === 'day' ? state.hour : state.office}`;
   if (state.page === 'devotion') return `devotion/${state.devotion}`;
+  if (state.page === 'votive') return `votive/${state.votive}`;
   return state.page;
 }
 
@@ -289,6 +293,7 @@ export async function load() {
   if (state.page === 'devotion') { renderDevotion(); return; }
   if (state.page === 'year') { renderYear(openFromYear); return; }
   if (state.page === 'feast') { renderFeast(); return; }
+  if (state.page === 'votive') { renderVotive(); return; }
   renderWeek();
   const shown = shownLangId();
   const stopSkeleton = skeletonAfter($('text'));
@@ -425,6 +430,11 @@ initPsalms(() => { syncControls(); load(); });
 initReport();
 initAngelus();
 initDevotions();
+// The Sacristan page's own day arrows (the top bar isn't shown there).
+$('sac-prev').onclick = () => go(shift(state.date, -1));
+$('sac-next').onclick = () => go(shift(state.date, 1));
+initVotive();
+initBeforeOffice(() => load());
 // Hold a button: what it does (its data-tip, else its title or label, in the app's language).
 initLongPress((b) => (b.dataset.tip ? t(b.dataset.tip) : b.title || b.getAttribute('aria-label') || ''));
 initOffline();

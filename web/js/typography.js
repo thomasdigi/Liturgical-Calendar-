@@ -69,7 +69,8 @@ function applyFont() {
 }
 
 function sync() {
-  document.getElementById('font-select').value = opts.font;
+  document.querySelectorAll('#font button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.font === opts.font)));
+  document.getElementById('fontdrop').dataset.current = opts.font;
   document.querySelectorAll('#initials button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.initials === opts.initials)));
   document.getElementById('latin-accents').checked = !opts.accents;
   document.getElementById('latin-ligatures').checked = !opts.ligatures;
@@ -88,12 +89,13 @@ export function initTypography(rerender) {
       else for (const n of r.addedNodes) simplifyLatin(n.nodeType === 1 ? n : n.parentElement);
     }
   }).observe(document.body, { childList: true, subtree: true, characterData: true });
-  document.getElementById('font-select').onchange = (e) => {
-    opts.font = e.target.value;
+  document.querySelectorAll('#font button').forEach((b) => (b.onclick = () => {
+    opts.font = b.dataset.font;
     store.set('font', opts.font);
     applyFont();
     sync();
-  };
+    document.getElementById('fontdrop').open = false; // chosen: fold the list again
+  }));
   document.querySelectorAll('#initials button').forEach((b) => (b.onclick = () => {
     opts.initials = b.dataset.initials;
     store.set('initials', opts.initials);

@@ -730,6 +730,21 @@ body.comparing #layout { display: none; }
 .bead.gap { margin-left: 12px; }
 .bead.done { background: var(--muted); opacity: .55; }
 .bead.now { background: var(--accent); border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 30%, transparent); }
+.dv-note { font-style: italic; color: var(--muted); margin: 0 0 6px; }
+.dv-times { display: flex; align-items: center; gap: 8px; margin: 4px 0 10px; font: 600 14px var(--sans); color: var(--accent-ink); }
+.dv-count { display: inline-block; min-width: 38px; text-align: center; padding: 2px 8px; border-radius: 999px; background: var(--accent); color: var(--on-accent); }
+.mercy-card.many { border-color: var(--accent); box-shadow: inset 4px 0 0 var(--accent); }
+.dv-sets { display: flex; flex-wrap: wrap; margin: 6px 0 4px; font-family: var(--sans); }
+.dv-sets button { flex: 1 1 auto; border: 0; background: none; padding: 7px 10px; cursor: pointer; color: var(--muted); min-height: 36px; font: 14px var(--sans); }
+.dv-sets button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+.dv-chant-btn { text-align: center; margin: 0 0 8px; }
+.dv-chant-btn button { border: 1px solid var(--rule); border-radius: 999px; padding: 7px 16px; background: var(--paper); color: var(--ink); font: 15px var(--sans); cursor: pointer; min-height: 36px; }
+.dv-chant-btn button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.dv-chant { margin: 8px 0 24px; }
+.dv-tones { display: flex; margin: 0 auto 10px; width: fit-content; font-family: var(--sans); }
+.dv-tones button { border: 0; background: none; padding: 7px 14px; cursor: pointer; color: var(--muted); min-height: 36px; font: 14px var(--sans); }
+.dv-tones button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+.dv-chant .GCHANT svg { max-width: 100%; height: auto; }
 /* The reminder's time and days */
 .time-pick { display: flex; gap: 10px; align-items: center; font-size: 15px; margin: 8px 0; }
 .time-pick input { font: 16px var(--sans); padding: 4px 8px; border: 1px solid var(--rule); border-radius: 8px; background: var(--bg); color: var(--ink); }
@@ -765,6 +780,24 @@ body.comparing #layout { display: none; }
 
 /* Settings → Typography: the typeface menu, and a line in the chosen typeface */
 .font-select { display: block; }
+/* The typeface: a button showing the one chosen, opening the list (each typeface shown in itself) */
+.fontdrop > summary { list-style: none; display: flex; align-items: center; gap: 10px; padding: 8px 12px; border: 1px solid var(--rule); border-radius: 9px; background: var(--paper); cursor: pointer; }
+.fontdrop > summary::-webkit-details-marker { display: none; }
+.fontdrop .fd-cur { display: none; flex: 1; gap: 2px; }
+.fontdrop[data-current="classic"] .fd-cur[data-for="classic"], .fontdrop[data-current="alegreya"] .fd-cur[data-for="alegreya"],
+.fontdrop[data-current="sans"] .fd-cur[data-for="sans"], .fontdrop[data-current="gothic"] .fd-cur[data-for="gothic"] { display: grid; }
+.fd-arrow { color: var(--muted); transition: transform .15s; }
+.fontdrop[open] .fd-arrow { transform: rotate(180deg); }
+.fontdrop[open] > summary { margin-bottom: 6px; }
+.fontpick { display: grid; gap: 6px; }
+.fontpick button { display: grid; gap: 2px; text-align: left; padding: 8px 12px; border: 1px solid var(--rule); border-radius: 9px; background: var(--paper); color: var(--ink); cursor: pointer; }
+.fontpick button[aria-pressed="true"] { border-color: var(--accent-ink); box-shadow: inset 0 0 0 1px var(--accent-ink); }
+.fp-sample { font-size: 20px; line-height: 1.25; }
+.fp-classic { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+.fp-alegreya { font-family: "Alegreya", Georgia, serif; }
+.fp-sans { font-family: "Source Sans 3", system-ui, sans-serif; }
+.fp-gothic { font-family: "Grenze Gotisch", serif; }
+.fp-name { font: 12.5px var(--sans); color: var(--muted); }
 .font-select select { width: 100%; font: 15px var(--sans); padding: 8px 10px; border: 1px solid var(--rule); border-radius: 9px; background: var(--paper); color: var(--ink); }
 .fp-preview { margin: 8px 0 4px; font: 20px/1.4 var(--serif); }
 
@@ -895,3 +928,37 @@ kbd { display: inline-block; min-width: 1.6em; padding: 1px 5px; border: 1px sol
 /* Menus never wider than their space (wide typefaces such as OpenDyslexic) */
 select { max-width: 100%; min-width: 0; text-overflow: ellipsis; }
 .officebar .select, .settings .select { max-width: 100%; min-width: 0; }
+
+header.top[hidden] { display: none; }
+
+/* A votive Mass (web/js/votivepage.js) */
+.votivepage { max-width: 1100px; margin: 0 auto; padding: 28px 0 40px; }
+.votivepage[hidden] { display: none; }
+.votivepage > h1, .votivepage > .meta { text-align: center; }
+.votivepage > h1 { margin: 0 0 6px; font-size: clamp(22px, 4vw, 32px); }
+.votivepage .dv-langs { display: flex; width: fit-content; margin: 10px auto 18px; }
+.votive-text.only-latin .col.vn, .votive-text.only-vernacular .col.la { display: none; }
+.votive-text.both section { grid-template-columns: 1fr 1fr; gap: 8px 32px; max-width: none; }
+.votive-text.both .col.vn, .votive-text.only-vernacular .col.vn { padding-top: 0; border-top: 0; }
+@media (max-width: 560px) { .votive-text.both section { gap: 8px 14px; font-size: .94em; } }
+.menu-sub { margin: 10px 12px 2px 28px; font: 600 12.5px var(--sans); text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+
+/* Rules of the day (Sacristan page; web/js/rules.js) */
+.rules { list-style: none; padding: 0; margin: 4px 0 8px; display: grid; gap: 6px; }
+.rules li { display: grid; grid-template-columns: 22px 1fr; column-gap: 6px; font-family: var(--sans); font-size: 15px; }
+.rules li.no { color: var(--muted); }
+.rules .rule-note { grid-column: 2; font-size: 13px; color: var(--muted); }
+.rule-ok { color: var(--c-green, #2e7d32); font-weight: 700; }
+.rule-no { color: var(--rubric); }
+.rule-notice { border-left: 3px solid var(--rubric); padding: 6px 10px; margin: 8px 0; background: var(--paper); font-style: italic; }
+.sacristan-nav { display: flex; align-items: center; justify-content: center; gap: 12px; }
+.sacristan-nav button { border: 1px solid var(--rule); border-radius: 8px; background: var(--paper); color: var(--ink); min-width: 40px; min-height: 36px; font: 18px var(--sans); cursor: pointer; }
+
+/* The computus (Year page) */
+.computus-title { font: 600 13px var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 26px auto 8px; max-width: 520px; }
+.computus { max-width: 520px; margin: 0 auto; border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; background: var(--paper); font-family: var(--sans); }
+.computus > div { display: flex; justify-content: space-between; gap: 12px; padding: 11px 16px; }
+.computus > div + div { border-top: 1px solid var(--rule); }
+.computus dt { color: var(--ink); }
+.computus dd { margin: 0; font-weight: 600; text-align: right; }
+.embed-code { width: 100%; box-sizing: border-box; font: 12.5px ui-monospace, Menlo, monospace; padding: 8px; border: 1px solid var(--rule); border-radius: 8px; background: var(--bg); color: var(--ink); resize: vertical; }

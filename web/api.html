@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data for developers</title>
+<style>
+  :root { --bg: #fffdf8; --ink: #1f1b16; --muted: #6b6256; --rule: #e4ddd0; --code: #f3eee4; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #15130f; --ink: #ece6da; --muted: #a49a8b; --rule: #3a342b; --code: #221f19; } }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 60px; }
+  h1 { font: 600 28px Georgia, serif; } h2 { font: 600 19px Georgia, serif; margin-top: 30px; }
+  code, pre { background: var(--code); border-radius: 6px; font: 13.5px ui-monospace, Menlo, monospace; }
+  code { padding: 1px 5px; overflow-wrap: anywhere; } pre { padding: 12px; overflow-x: auto; }
+  p.hint { color: var(--muted); }
+  table { border-collapse: collapse; width: 100%; font-size: 14.5px; } td { border-top: 1px solid var(--rule); padding: 8px 6px; vertical-align: top; }
+</style>
+</head>
+<body>
+<main>
+<h1>Data for developers</h1>
+<p>Everything this site shows is published as plain files (JSON and iCalendar) that any program may read: no key, no sign-up. Paths are relative to the site's address. The texts come from <a href="https://www.divinumofficium.com/">Divinum Officium</a> (MIT License).</p>
+<p class="hint">Only the dates the site has built are there (this year and next); a missing file answers 404.</p>
+
+<h2>Settings: what exists</h2>
+<table>
+<tr><td><code>data/config.json</code></td><td>Calendars, versions, languages, Hours, votive offices and votive Masses: the ids used in the paths below.</td></tr>
+<tr><td><code>data/available.json</code></td><td>Which calendar/version/language combinations are built, and the first and last date.</td></tr>
+</table>
+
+<h2>The calendar</h2>
+<table>
+<tr><td><code>data/{calendar}/{version}/summary/{YYYY-MM}.json</code></td><td>Every day of a month: title, rank, liturgical colour, commemorations, fasting and abstinence.</td></tr>
+<tr><td><code>data/{calendar}/{version}/year/{YYYY}.json</code></td><td>The year's feasts, for finding a feast's dates.</td></tr>
+<tr><td><code>data/{calendar}/{version}/calendar.ics</code></td><td>The calendar for phone and computer calendars (subscribe to it).</td></tr>
+<tr><td><code>data/{calendar}/{version}/fasting.ics</code></td><td>The fast and abstinence days only.</td></tr>
+</table>
+<pre>curl https://&lt;this site&gt;/data/general/1962/summary/2026-12.json</pre>
+
+<h2>The texts</h2>
+<table>
+<tr><td><code>data/{calendar}/{version}/{lang}/{YYYY}/{MM-DD}/index.json</code></td><td>A day: its title, rank, colour, the Masses and Hours it has (<code>parts</code>), and the Sacristan summary (<code>ordo</code>).</td></tr>
+<tr><td><code>data/{calendar}/{version}/{lang}/{YYYY}/{MM-DD}/{part}.json</code></td><td>One Mass or Hour (<code>mass</code>, <code>massFull</code>, <code>matins</code> … <code>compline</code>): the translation's sections. The Latin is in the same path under <code>latin</code> instead of <code>{lang}</code>.</td></tr>
+<tr><td><code>data/votive/{version}/{lang}/{id}.json</code></td><td>A votive Mass or Mass for the Dead, Latin and translation together.</td></tr>
+</table>
+<p class="hint">Long texts that recur (a psalm, the Gloria Patri…) are stored once: a section's text may be a number pointing into the folder's <code>pack-….json</code> file. <code>js/packed.js</code> on this site shows how to read it.</p>
+
+<h2>A box for your website</h2>
+<p>Today's feast, with a link to its texts:</p>
+<pre>&lt;iframe src="https://&lt;this site&gt;/embed.html?calendar=general&amp;version=1962"
+        width="320" height="150" style="border:0" title="Today's feast"&gt;&lt;/iframe&gt;</pre>
+<p class="hint">Options: <code>calendar</code>, <code>version</code>, <code>lang</code> (the texts the link opens), <code>theme=dark</code>, <code>date=YYYY-MM-DD</code>.</p>
+</main>
+</body>
+</html>

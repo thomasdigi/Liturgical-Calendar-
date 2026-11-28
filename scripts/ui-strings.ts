@@ -43,11 +43,26 @@ export const DYNAMIC = [
   // the Year page's moveable feasts (web/js/yearpage.js)
   'Septuagesima Sunday', 'Passion Sunday', 'Palm Sunday', 'Easter Sunday', 'Ascension', 'Trinity Sunday', 'Corpus Christi',
   'Sacred Heart', 'Christ the King', 'First Sunday of Advent',
+  // the computus (web/js/yearpage.js)
+  'Dominical letter', 'Golden number', 'Epact', 'Letter of the Martyrology', 'Paschal full moon', 'Solar cycle',
+  'Roman indiction', 'Sundays after Epiphany', 'Sundays after Pentecost',
+  // rules of the day (web/js/rules.js)
+  'Funeral Mass', 'Anniversary Mass for the dead', 'Daily Mass for the dead', 'Nuptial Mass',
+  'Not on Sundays of the I class, holy days of obligation and the Sacred Triduum.', 'III or IV class day.',
+  'Only on days of the III or IV class.', 'Feria of the IV class.', 'Only on ferias of the IV class.',
+  'Closed time: no solemn nuptial blessing without the bishop’s permission.', 'Not on Sundays, holy days of obligation and I class days.',
+  'This evening the time for the solemnization of marriage closes (until Christmas Day inclusive).',
+  'The time for the solemnization of marriage opens again today.',
+  'Tomorrow, Ash Wednesday, the time for the solemnization of marriage closes (until Easter Sunday inclusive).',
+  'Tomorrow, no funeral Mass.',
+  // votive Masses (src/config.ts VOTIVE_MASSES; Our Lady's shown as "Of Our Lady")
+  'Of St Joseph', 'Of the Passion of Our Lord', 'For the Propagation of the Faith', 'For the Pope: the anniversary of his election',
+  'Daily Mass for the Dead', 'All Souls: the first Mass', 'All Souls: the second Mass', 'All Souls: the third Mass',
 ];
 
 /** The page's text, recorded as web/js/ui.js does (keep SKIP in step with it). */
 export function pageStrings(): string[] {
-  const SKIP = '#text, #month-list, #week, #results, #feastlist, #sacristan-body, #devotion-body, #dv-days, #hours, #masschoice, #outline, #jump, #wheel-svg, #info, select:not([data-t]), [lang="la"], .fp-sample, .initials-demo, .flagmenu-list, script, style, svg';
+  const SKIP = '#text, #month-list, #week, #results, #feastlist, #sacristan-body, #devotion-body, #dv-days, #votive-text, #votive-title, #votive-meta, #hours, #masschoice, #outline, #jump, #wheel-svg, #info, select:not([data-t]), [lang="la"], .fp-sample, .initials-demo, .flagmenu-list, script, style, svg';
   const $ = cheerio.load(readFileSync(resolve(WEB, 'index.html'), 'utf8'));
   const out = new Set<string>();
   const squash = (s: string) => s.replace(/\s+/g, ' ').trim();

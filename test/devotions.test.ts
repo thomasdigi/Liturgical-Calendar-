@@ -22,9 +22,14 @@ describe('devotions', () => {
       for (const l of LANGS) expect(READINGS[id][l]).toHaveLength(n);
     }
   });
-  it('counts the Chaplet: opening, five decades of 1 + 10, Holy God three times', () => {
+  it('groups the prayers said several times in a row', () => {
     const s = T.mercySteps();
-    expect(s).toHaveLength(4 + 5 * 11 + 3 + 1);
-    expect(s.filter((x: any) => x.text === T.MERCY.passion)).toHaveLength(50);
+    expect(s).toHaveLength(4 + 5 * 2 + 1 + 1);
+    expect(s.filter((x: any) => x.text === T.MERCY.passion).map((x: any) => x.count)).toEqual([10, 10, 10, 10, 10]);
+    expect(s.flatMap((x: any) => x.beads)).toHaveLength(4 + 5 * 11 + 1);
+    const r = T.rosarySteps('sorrowful');
+    expect(r.filter((x: any) => x.count === 10)).toHaveLength(5);
+    expect(T.mysteriesFor(5)).toBe('sorrowful');
+    expect(T.mysteriesFor(0, 'Advent')).toBe('joyful');
   });
 });

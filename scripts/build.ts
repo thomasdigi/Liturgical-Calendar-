@@ -33,6 +33,8 @@ import { DATA_DIR, getDay, indexPath } from '../src/day.ts';
 import { getMonth, getYear } from '../src/summary.ts';
 import { buildSearchMonth } from '../src/search.ts';
 import { buildIcs } from '../src/ical.ts';
+import { buildVotiveMass, VOTIVE_MASSES } from '../src/votivemass.ts';
+import { languageOffers } from '../src/config.ts';
 
 const args = process.argv.slice(2);
 const FLAGS = ['--calendar', '--version', '--lang', '--votive'];
@@ -190,6 +192,24 @@ for (const calendar of calendars)
     }
   }
 console.log('Calendar files: calendar.ics and fasting.ics per calendar/version.');
+// Votive Masses and Masses for the Dead (menu → Votive Masses): once per version and language.
+let votiveBuilt = 0;
+for (const version of versions) {
+  if (!getVersion(version).mass) continue;
+  const vlangs = langs.filter((l) => !isChant(l) && languageOffers(l).mass);
+  const jobs = vlangs.flatMap((lang) => VOTIVE_MASSES.map((m) => ({ lang, id: m.id })));
+  await Promise.all(Array.from({ length: workers * 2 }, async () => {
+    for (let j = jobs.shift(); j; j = jobs.shift()) {
+      try {
+        if (await buildVotiveMass(j.id, version, j.lang, { refresh })) votiveBuilt++;
+      } catch (e) {
+        failed++;
+        console.error(`FAILED votive Mass ${version} ${j.lang} ${j.id}: ${(e as Error).message}`);
+      }
+    }
+  }));
+}
+console.log(`Votive Masses: ${votiveBuilt} new.`);
 // --prune: keep only what this build asked for (see the top of this file).
 if (prune) {
   const dirs = async (p: string) => (existsSync(p) ? (await readdir(p, { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name) : []);
@@ -198,6 +218,14 @@ if (prune) {
   let removed = 0;
   const remove = async (p: string) => { await rm(p, { recursive: true, force: true }); removed++; };
   for (const cal of await dirs(DATA_DIR)) {
+    if (cal === 'votive') {
+      for (const ver of await dirs(resolve(DATA_DIR, cal))) {
+        if (!versions.includes(ver as VersionId)) { await remove(resolve(DATA_DIR, cal, ver)); continue; }
+        for (const l of await dirs(resolve(DATA_DIR, cal, ver))) if (!langs.includes(l as LanguageId)) await remove(resolve(DATA_DIR, cal, ver, l));
+      }
+      continue;
+    }
+    if (cal === 'bibles') continue; // the devotions' Bibles (scripts/scripture.ts), never published
     for (const ver of await dirs(resolve(DATA_DIR, cal))) {
       const base = resolve(DATA_DIR, cal, ver);
       if (!calendars.includes(cal as CalendarId)) { await remove(base); continue; }

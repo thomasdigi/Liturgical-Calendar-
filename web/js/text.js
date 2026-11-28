@@ -2,6 +2,7 @@
 import { updateUrl } from './controls.js';
 import { fetchDay, fetchPart, prefetchNeighbours, skeletonAfter } from './data.js';
 import { renderChant } from './chant.js';
+import { beforeOfficeHtml, prayerBeforeOn } from './beforeoffice.js';
 import { RANGE, altLangId, built, chantAvailable, chanting, comboLabel, config, currentPartId, day, lang, offers, officeHours, shownLangId, state } from './state.js';
 import { rememberPlace } from './lastread.js';
 import { offlineHint } from './offline.js';
@@ -162,7 +163,9 @@ export async function render() {
       <div class="cmp-col"><p class="cmp-label">${esc(comboLabel(state.cmpCalendar, state.cmpVersion))}</p>${right}</div>
     </div>`;
   } else {
-    $('text').innerHTML = title + sectionsHtml(part, altPart, L, notes, 's');
+    // The prayer before the Office, when chosen (Settings → Divine Office); not in chant.
+    const before = state.view !== 'mass' && !chanted && prayerBeforeOn() ? beforeOfficeHtml(L) : '';
+    $('text').innerHTML = title + before + sectionsHtml(part, altPart, L, notes, 's');
   }
   document.body.classList.toggle('comparing', state.compare);
   document.body.classList.toggle('chanting', chanted);
