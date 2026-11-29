@@ -102,9 +102,11 @@ jobs:
           TO=$(date -u -d "$FROM +${MONTHS} month -1 day" +%Y-%m-%d)
           echo "Building $FROM to $TO: calendars=$CALENDARS combos=$COMBOS"
           # --prune: drop days and languages this build didn't ask for (keeps the kept copy small).
-          npm run build -- "$FROM" "$TO" --calendar "$CALENDARS" --combos "$COMBOS" --votive "$VOTIVE_OFFICES" --prune
+          npm run build -- "$FROM" "$TO" --calendar "$CALENDARS" --combos "$COMBOS" --votive "$VOTIVE_OFFICES" --prune --tolerate 2
 
+      # (Also when the build above failed, so hours of work are not thrown away.)
       - name: Keep the days for next time
+        if: ${{ !cancelled() }}
         uses: actions/cache/save@v4
         with:
           path: data

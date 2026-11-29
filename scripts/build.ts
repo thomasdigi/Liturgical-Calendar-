@@ -4,6 +4,8 @@
  *   npm run build -- 2026-12-01 2026-12-31
  *   npm run build -- 2026 --calendar general,usa --version 1962 --lang en,fr
  *   npm run build -- 2026 --combos "1962:en,es,de;1906:en,es"   a language list for each version
+ *   add --tolerate 2 to carry on when up to 2% of the days fail (Divinum Officium itself stops on a few
+ *   days in some languages): those days are listed, left out, and the build still succeeds
  *   add --refresh to rebuild days that are already cached
  * Calendar/version pairs that don't exist (e.g. USA 1906) are skipped.
  * Days already in data/ are kept, not built again (unless --refresh).
@@ -38,7 +40,7 @@ import { buildVotiveMass, VOTIVE_MASSES } from '../src/votivemass.ts';
 import { languageOffers } from '../src/config.ts';
 
 const args = process.argv.slice(2);
-const FLAGS = ['--calendar', '--version', '--lang', '--votive', '--combos'];
+const FLAGS = ['--calendar', '--version', '--lang', '--votive', '--combos', '--tolerate'];
 const flag = (name: string) => {
   const i = args.indexOf(`--${name}`);
   return i >= 0 ? args[i + 1] : undefined;
@@ -97,6 +99,7 @@ for (let d = new Date(`${from}T12:00:00Z`); d <= new Date(`${to}T12:00:00Z`); d.
 let done = 0;
 let reused = 0; // days already in data/ (kept from an earlier build)
 let failed = 0;
+const failedDays: string[] = []; // the days Divinum Officium could not build (listed at the end)
 const total = first.length + rest.length;
 const started = Date.now();
 // Each job runs ~10 pages in parallel, so keep the job count modest.
@@ -115,6 +118,7 @@ async function runAll(jobs: Job[]) {
           }
         } catch (e) {
           failed++;
+          failedDays.push(`${job.date} ${job.calendar} ${job.version} ${job.lang}`);
           console.error(`FAILED ${job.date} ${job.calendar} ${job.version} ${job.lang}: ${(e as Error).message}`);
         }
       }
@@ -268,4 +272,8 @@ if (prune) {
 
 const secs = Math.round((Date.now() - started) / 1000);
 console.log(`Built ${done}/${total} day files in ${secs}s (${reused} kept from before, ${done - reused} new)${failed ? `, ${failed} failed` : ''}.`);
-process.exit(failed ? 1 : 0);
+if (failedDays.length) console.log(`Days left out (Divinum Officium failed on them):\n  ${failedDays.join('\n  ')}`);
+// --tolerate N: up to N% of the days may fail (they are left out; the viewer says "not available" for them).
+const tolerated = Number(flag('tolerate') ?? 0) / 100;
+const otherFailures = failed - failedDays.length; // summaries, indexes, search… are never tolerated
+process.exit(otherFailures > 0 || failedDays.length > Math.floor(total * tolerated) ? 1 : 0);
