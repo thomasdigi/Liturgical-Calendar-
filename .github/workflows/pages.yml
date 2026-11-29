@@ -116,9 +116,11 @@ jobs:
         run: npm run site
 
       # GitHub Pages refuses a site over 1 GB: say so plainly here instead of failing at the end.
+      # (The real size of the files, not the disk space they take: a disk rounds each of the many
+      # small files up to 4 KB, which would count the site about twice its size.)
       - name: Check the size
         run: |
-          MB=$(du -sm dist | cut -f1)
+          MB=$(du -sm --apparent-size dist | cut -f1)
           echo "The site is $MB MB (GitHub Pages allows 1000 MB)."
           if [ "$MB" -gt 950 ]; then
             echo "::error::The site is $MB MB: too close to GitHub Pages' 1 GB limit. Run the workflow again with fewer languages, versions or months."
