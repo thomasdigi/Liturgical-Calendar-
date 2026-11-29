@@ -8,9 +8,10 @@ import { adventStart, easter, seasonName } from './wheel.js';
 import { renderChant } from './chant.js';
 import { downloadIcs, weeklyIcs } from './angelus.js';
 import { trackEvent } from './analytics.js';
+import { state } from './state.js';
 
 /** The devotions that have their page (the others are still to come). */
-export const BUILT = new Set(['via-petri', 'angelus', 'mercy', 'rosary']);
+export const BUILT = new Set(['via-petri', 'angelus', 'mercy', 'rosary', 'stations', 'appendix']);
 
 let mode = store.get('devotionLang', 'both'); // 'la' | 'native' | 'both'
 const native = () => uiLang(); // the app's language (en, de, fr, es, pt, or la)
@@ -19,6 +20,15 @@ const native = () => uiLang(); // the app's language (en, de, fr, es, pt, or la)
 
 /** Lines of a prayer, with ℣. and ℟. in red. */
 const lines = (s) => esc(s).split('\n').map((l) => l.replace(/^(℣\.|℟\.)/, '<span class="vr">$1</span>')).join('<br>');
+
+/** Ready-made HTML (Divinum Officium's texts, web/js/devotions/appendix/), in the chosen language(s). */
+function pairHtml(text, tag = 'div', cls = '') {
+  const lang = native();
+  const one = (l) => `<${tag} class="${cls}" lang="${l}">${text[l] ?? text.en}</${tag}>`;
+  if (mode === 'la' || lang === 'la') return one('la');
+  if (mode === 'native' || text.la === text[lang]) return one(mode === 'native' ? lang : 'la');
+  return `<div class="dv-pair">${one('la')}${one(lang)}</div>`;
+}
 
 /** A text in the chosen language(s): Latin, the app's language, or the two side by side. */
 function pair(text, tag = 'div', cls = '') {
@@ -38,6 +48,7 @@ const BOOKS = {
   Matthew: { la: 'Matthaeus', en: 'Matthew', de: 'Matthäus', fr: 'Matthieu', es: 'Mateo', pt: 'Mateus' },
   Luke: { la: 'Lucas', en: 'Luke', de: 'Lukas', fr: 'Luc', es: 'Lucas', pt: 'Lucas' },
   John: { la: 'Ioannes', en: 'John', de: 'Johannes', fr: 'Jean', es: 'Juan', pt: 'João' },
+  'I Peter': { la: 'I Petri', en: '1 Peter', de: '1 Petrus', fr: '1 Pierre', es: '1 Pedro', pt: '1 Pedro' },
   Acts: { la: 'Actus Apostolorum', en: 'Acts', de: 'Apostelgeschichte', fr: 'Actes des Apôtres', es: 'Hechos de los Apóstoles', pt: 'Atos dos Apóstolos' },
 };
 const refText = (r, l) => `${BOOKS[r.book][l] ?? r.book} ${r.ch}${l === 'en' ? ':' : ', '}${r.v1}–${r.v2}`;
@@ -55,7 +66,8 @@ function reading(id, R) {
 async function blocks(list, T) {
   const R = list.some((b) => b.reading || b.sources) ? await import('./devotions/readings.js') : null;
   return list.map((b) => {
-    if (b.h) return pair(b.h, 'h2', b.station ? 'dv-station' : '');
+    if (b.h) return pair(b.h, b.small ? 'h3' : 'h2', b.station ? 'dv-station' : '');
+    if (b.html) return pairHtml(b.html, 'p', 'dv-prayer');
     if (b.rubric) return `<p class="dv-rubric">${esc(pick(b.rubric))}</p>`;
     if (b.prayer) return pair(b.prayer, 'p', 'dv-prayer');
     if (b.reading) return reading(b.reading, R);
@@ -70,6 +82,23 @@ async function blocks(list, T) {
 }
 
 /* ---------- the pages ---------- */
+
+/**
+ * The Breviary appendix: the list of its parts, or one part (with a button back to the list).
+ * The parts are Divinum Officium's texts, prepared by scripts/appendix.ts.
+ */
+async function appendixPage(T) {
+  const part = state.appendix;
+  const entry = T.APPENDIX.find(([id]) => id === part);
+  $('dv-langs').hidden = !entry || uiLang() === 'la';
+  if (!entry) {
+    return `<ul class="votive-list appendix-list">${T.APPENDIX.map(([id, name]) =>
+      `<li><button type="button" data-appendix="${id}"><span class="ap-name">${esc(pick(name))}<i lang="la">${esc(name.la)}</i></span><span aria-hidden="true">›</span></button></li>`).join('')}</ul>`;
+  }
+  const { default: list } = await import(`./devotions/appendix/${part}.js`);
+  return `<p class="feast-back"><button type="button" data-appendix="">‹ ${esc(t('Breviary appendix'))}</button></p>
+    ${pair(entry[1], 'h2', 'ap-title')}${await blocks(list, T)}`;
+}
 
 /** Eastertide for the Regina Caeli: Easter Sunday to the Saturday after Pentecost. */
 function eastertide(today = isoToday()) {
@@ -213,6 +242,8 @@ export function initDevotions() {
     if (e.target.closest('[data-chant]')) { chantOn = !chantOn; store.set('angelusChant', chantOn ? 'on' : 'off'); if (chantOn) trackEvent('feature/angelus-chant'); return draw(); }
     const toneBtn = e.target.closest('[data-tone]');
     if (toneBtn) { tone = toneBtn.dataset.tone; store.set('chantTone', tone); return draw(); }
+    const ap = e.target.closest('[data-appendix]');
+    if (ap) { window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: 'appendix', appendix: ap.dataset.appendix } })); return; }
     const set = e.target.closest('[data-set]');
     if (set) { rosarySet = set.dataset.set === todaysSet(T) ? '' : set.dataset.set; store.set('rosarySet', JSON.stringify({ set: rosarySet, day: isoToday() })); draw(); }
   });
@@ -247,7 +278,8 @@ async function draw() {
   for (const b of document.querySelectorAll('#dv-langs button')) b.setAttribute('aria-pressed', String(b.dataset.dvlang === mode));
   texts ??= await import('./devotions/texts.js');
   const T = texts;
-  const html = id === 'via-petri' ? await blocks(T.VIA_PETRI, T) : id === 'angelus' ? await angelusPage(T) : guidePage(id, T);
+  const html = id === 'via-petri' ? await blocks(T.VIA_PETRI, T) : id === 'angelus' ? await angelusPage(T)
+    : id === 'stations' ? await blocks(T.STATIONS_OF_THE_CROSS, T) : id === 'appendix' ? await appendixPage(T) : guidePage(id, T);
   if (seq !== drawSeq) return;
   body.innerHTML = html;
   body.dataset.devotion = id;

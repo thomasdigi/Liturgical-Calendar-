@@ -8,8 +8,9 @@
 # Size: each psalm and prayer is stored once (scripts/site.ts). Roughly, a month of one version
 # costs 3 MB (its Latin) plus 3 MB for each language, with the search index. GitHub Pages sites
 # must stay under 1 GB, so the defaults below (the whole of the current year; 1962, 1906 and 1570
-# in English, Spanish and French; 1954, Dominican and Monastic in English; German and the chant
-# for 1962; every votive Mass and office) come to about 800 MB. The build stops with a message
+# in English, Spanish and French; 1954, Dominican and Monastic in English; German, Italian,
+# Portuguese, Polish, Hebrew and the chant
+# for 1962; every votive Mass and office) come to about 600 MB. The build stops with a message
 # if the site would be too big. To add more, take something away (a language, or months).
 name: Build and publish site
 
@@ -27,7 +28,7 @@ on:
         default: general
       combos:
         description: 'Versions with their languages: "1962:en,es;1906:en" (versions 1962, 1954, 1906, 1570, op1962 = Dominican, m1963 = Monastic; languages en, la-bea, cs, da, de, es, fr, it, hu, hu-kaldi, nl, pl, pl-newer, pt, vi, uk, he; la-gabc is the chant notation)'
-        default: '1962:en,es,fr,de,la-gabc;1906:en,es,fr;1570:en,es,fr;1954:en;op1962:en;m1963:en'
+        default: '1962:en,es,fr,de,it,pt,pl,he,la-gabc;1906:en,es,fr;1570:en,es,fr;1954:en;op1962:en;m1963:en'
       votives:
         description: Votive offices (dead, parvum, sabbato, or none)
         default: dead,parvum,sabbato
@@ -54,7 +55,7 @@ jobs:
       START: ${{ inputs.start || '' }}
       MONTHS: ${{ inputs.months || '12' }}
       CALENDARS: ${{ inputs.calendars || 'general' }}
-      COMBOS: ${{ inputs.combos || '1962:en,es,fr,de,la-gabc;1906:en,es,fr;1570:en,es,fr;1954:en;op1962:en;m1963:en' }}
+      COMBOS: ${{ inputs.combos || '1962:en,es,fr,de,it,pt,pl,he,la-gabc;1906:en,es,fr;1570:en,es,fr;1954:en;op1962:en;m1963:en' }}
       VOTIVE_OFFICES: ${{ inputs.votives || 'dead,parvum,sabbato' }}
       # Private visit counts (optional): your GoatCounter code, set as a repository variable
       # (Settings → Secrets and variables → Actions → Variables → GOATCOUNTER_CODE). Empty = off.

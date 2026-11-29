@@ -73,7 +73,7 @@ export function convertPsalms(root) {
 }
 
 /** Where psalm numbers appear: the texts, search results, booklets, feast pages. */
-const AREAS = '#text, #results, #booklet-print, #feast-body';
+const AREAS = '#text, #results, #booklet-print, #feast-body, #devotion-body';
 
 export function initPsalms(rerender) {
   const sel = document.getElementById('psalm-numbering');

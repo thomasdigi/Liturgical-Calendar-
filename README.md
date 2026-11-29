@@ -94,6 +94,14 @@ mysteries (traditional days; Sundays by season) or the ones chosen. **Angelus**:
 instead in Eastertide; ♪ Chant shows the season's Marian antiphon (simple or solemn tone; from
 Divinum Officium's chant files, `npx tsx scripts/antiphons.ts`).
 
+**Stations of the Cross** (Devotions): the fourteen stations, each with *Adoramus te*, the
+scene in a line, and the Our Father, Hail Mary and Glory be. **Breviary appendix** (menu, last):
+before and after the Divine Office, preparation for and thanksgiving after Mass, the Seven
+Penitential Psalms and the Gradual Psalms, from Divinum Officium's texts (`npx tsx
+scripts/appendix.ts` writes `web/js/devotions/appendix/`). **Devotions in my calendar**
+(Settings, off by default): a line under the day's feast during the novenas and consecrations
+chosen (`web/js/novenas.js`).
+
 **Votive Masses** (menu): Our Lady (its form for the season), St Joseph, the Passion, the
 Propagation of the Faith, the Pope; Masses for the Dead: the daily Requiem and the three Masses of
 All Souls. Built once per version and language (`src/votivemass.ts`, `data/votive/`).
@@ -291,6 +299,6 @@ then `npm run build -- <year> --refresh`.
 
 **What the site publishes** (`.github/workflows/pages.yml`): the whole current year. 1962, 1906 and
 1570 in English, Spanish and French; 1954, Dominican 1962 and Monastic 1963 in English; German and
-the chant for 1962; every votive Mass. `npm run build -- 2026 --combos "1962:en,es;1906:en"` builds
+the chant, Italian, Portuguese, Polish and Hebrew for 1962; every votive Mass. `npm run build -- 2026 --combos "1962:en,es;1906:en"` builds
 any mix of versions and languages. The workflow stops if the site would pass about 950 MB
 (GitHub Pages allows 1 GB).

@@ -974,3 +974,11 @@ header.top[hidden] { display: none; }
 .embed-sample { display: block; width: 100%; max-width: 320px; height: 150px; border: 0; margin: 0 0 12px; }
 .embed-sample-label { margin-bottom: 6px !important; font: 600 13px var(--sans); color: var(--muted); }
 .dv-langs[hidden] { display: none; }
+.appendix-list .ap-name { display: grid; gap: 2px; }
+.appendix-list .ap-name i { font-size: 14px; color: var(--muted); }
+.devotion-body h3 { font: 600 14px var(--sans); text-transform: uppercase; letter-spacing: .05em; color: var(--rubric); margin: 22px 0 6px; }
+.devotion-body .dv-pair h3 { margin: 0; }
+.devotion-body sup { color: var(--rubric); font: 600 .62em var(--sans); margin-right: 2px; }
+.novenaline { margin: 6px 0 0; display: flex; flex-direction: column; align-items: center; gap: 2px; color: var(--accent-ink); font: italic 14px var(--sans); }
+.novenaline[hidden], .novena-list[hidden] { display: none; }
+.novena-list { border: 0; padding: 0; margin: 8px 0 0; display: grid; gap: 4px; }

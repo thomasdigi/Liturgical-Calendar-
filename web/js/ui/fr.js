@@ -515,5 +515,12 @@ export default {
  "Code copied.": "Code copié.",
  "Select the code and copy it.": "Sélectionnez le code et copiez-le.",
  "Today's feast": "La fête du jour",
- "Done": "Terminé"
+ "Done": "Terminé",
+ "Stations of the Cross": "Chemin de croix",
+ "Breviary appendix": "Appendice du Bréviaire",
+ "Devotions in my calendar": "Dévotions dans mon calendrier",
+ "Show novenas and consecrations on their days": "Afficher les neuvaines et consécrations à leurs jours",
+ "One quiet line under the day's feast: \"Today begins…\" on the first day, then the day of the novena. Off unless chosen.": "Une ligne discrète sous la fête du jour : « Aujourd’hui commence… » le premier jour, puis le jour de la neuvaine. Désactivé sauf si choisi.",
+ "Today begins: {name}": "Aujourd’hui commence : {name}",
+ "{name} · day {n} of {total}": "{name} · jour {n} sur {total}"
 };

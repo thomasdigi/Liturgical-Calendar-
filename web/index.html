@@ -232,6 +232,7 @@
       <p class="meta"><span class="swatch" id="swatch"></span><span id="rank"></span></p>
       <p class="comm" id="comm"></p>
       <p class="fastline" id="fastline" hidden></p>
+      <p class="novenaline" id="novenaline" hidden></p>
     </section>
 
     <nav class="week" id="week" aria-label="This week"></nav>
@@ -341,10 +342,12 @@
           <summary>Devotions</summary>
           <button type="button" class="menu-item" data-devotion="rosary">Rosary</button>
           <button type="button" class="menu-item" data-devotion="mercy">Divine Mercy</button>
+          <button type="button" class="menu-item" data-devotion="stations">Stations of the Cross</button>
           <button type="button" class="menu-item" data-devotion="via-petri" lang="la">Via Petri</button>
           <button type="button" class="menu-item" data-devotion="angelus" lang="la">Angelus</button>
         </details>
         <button type="button" class="menu-item" data-votive="">Votive Masses</button>
+        <button type="button" class="menu-item" data-devotion="appendix">Breviary appendix</button>
       </nav>
     </div>
   </dialog>
@@ -416,6 +419,13 @@
         <h3 id="set-office">Divine Office</h3>
         <label class="check"><input type="checkbox" id="before-office"> Prayer before the Office (Aperi, Domine)</label>
         <p class="hint">Shown before each Hour, as the Breviary gives it. Off unless chosen.</p>
+      </section>
+
+      <section aria-labelledby="set-novenas">
+        <h3 id="set-novenas">Devotions in my calendar</h3>
+        <label class="check"><input type="checkbox" id="novenas-on"> Show novenas and consecrations on their days</label>
+        <p class="hint">One quiet line under the day's feast: "Today begins…" on the first day, then the day of the novena. Off unless chosen.</p>
+        <fieldset class="novena-list" id="novena-list" hidden></fieldset>
       </section>
 
       <section aria-labelledby="set-a11y">
