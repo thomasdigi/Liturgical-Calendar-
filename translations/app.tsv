@@ -515,3 +515,10 @@ Code copied.	Code kopiert.	Code copié.	Código copiado.	Codex exscriptus.	Códi
 Select the code and copy it.	Markieren Sie den Code und kopieren Sie ihn.	Sélectionnez le code et copiez-le.	Seleccione el código y cópielo.	Codicem selige et exscribe.	Selecione o código e copie-o.
 Today's feast	Das heutige Fest	La fête du jour	La fiesta de hoy	Festum hodiernum	A festa de hoje
 Done	Fertig	Terminé	Listo	Factum	Concluído
+Stations of the Cross	Kreuzweg	Chemin de croix	Vía Crucis	Via Crucis	Via-Sacra
+Breviary appendix	Anhang des Breviers	Appendice du Bréviaire	Apéndice del Breviario	Appendix Breviarii	Apêndice do Breviário
+Devotions in my calendar	Andachten in meinem Kalender	Dévotions dans mon calendrier	Devociones en mi calendario	Devotiones in calendario meo	Devoções no meu calendário
+Show novenas and consecrations on their days	Novenen und Weihen an ihren Tagen anzeigen	Afficher les neuvaines et consécrations à leurs jours	Mostrar novenas y consagraciones en sus días	Novenas et consecrationes diebus suis ostendere	Mostrar novenas e consagrações nos seus dias
+One quiet line under the day's feast: "Today begins…" on the first day, then the day of the novena. Off unless chosen.	Eine dezente Zeile unter dem Fest des Tages: „Heute beginnt…“ am ersten Tag, danach der Tag der Novene. Aus, wenn nicht gewählt.	Une ligne discrète sous la fête du jour : « Aujourd’hui commence… » le premier jour, puis le jour de la neuvaine. Désactivé sauf si choisi.	Una línea discreta bajo la fiesta del día: «Hoy comienza…» el primer día, luego el día de la novena. Desactivado salvo que se elija.	Linea modesta sub festo diei: «Hodie incipit…» primo die, deinde dies novenae. Exstinctum nisi eligatur.	Uma linha discreta sob a festa do dia: «Hoje começa…» no primeiro dia, depois o dia da novena. Desligado se não for escolhido.
+Today begins: {name}	Heute beginnt: {name}	Aujourd’hui commence : {name}	Hoy comienza: {name}	Hodie incipit: {name}	Hoje começa: {name}
+{name} · day {n} of {total}	{name} · Tag {n} von {total}	{name} · jour {n} sur {total}	{name} · día {n} de {total}	{name} · dies {n} ex {total}	{name} · dia {n} de {total}

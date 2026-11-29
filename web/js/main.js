@@ -23,6 +23,7 @@ import { initAngelus } from './angelus.js';
 import { initDevotions, renderDevotionBody } from './devotions.js';
 import { initVotive, renderVotive } from './votivepage.js';
 import { initBeforeOffice } from './beforeoffice.js';
+import { initNovenas } from './novenas.js';
 import { initAnalytics, trackEvent, trackPage } from './analytics.js';
 import { initPsalms } from './psalms.js';
 import { $, isoToday, monthOf, shift, store } from './util.js';
@@ -138,7 +139,7 @@ export async function init() {
   // The menu (left panel) asks for a page: the Sacristan page or a devotion.
   window.addEventListener('open-page', (e) => {
     state.page = e.detail.page;
-    if (e.detail.devotion) state.devotion = e.detail.devotion;
+    if (e.detail.devotion) { state.devotion = e.detail.devotion; state.appendix = e.detail.appendix ?? ''; }
     if (e.detail.votive !== undefined) state.votive = e.detail.votive;
     syncControls(); load(); window.scrollTo(0, 0);
   });
@@ -255,7 +256,7 @@ function openFromYear(date) { state.page = 'day'; syncControls(); go(date); wind
 export let loadSeq = 0;
 
 /** The devotions in the menu. Latin names stay Latin in every language of the app. */
-export const DEVOTIONS = { rosary: 'Rosary', mercy: 'Divine Mercy', 'via-petri': 'Via Petri', angelus: 'Angelus' };
+export const DEVOTIONS = { rosary: 'Rosary', mercy: 'Divine Mercy', stations: 'Stations of the Cross', 'via-petri': 'Via Petri', angelus: 'Angelus', appendix: 'Breviary appendix' };
 const LATIN_NAMES = new Set(['via-petri', 'angelus']);
 function renderDevotion() {
   if (!(state.devotion in DEVOTIONS)) state.devotion = 'rosary';
@@ -424,7 +425,7 @@ document.addEventListener('keydown', (e) => {
 }, true);
 
 // The app's own language first: it notes the page's English before anything else changes it.
-initUi(() => { syncControls(); load(); syncSettingsText(); syncNetState(); });
+initUi(() => { syncControls(); load(); syncSettingsText(); syncNetState(); drawNovenaSettings?.(); });
 initTheme();
 initA11y();
 initTypography(() => { syncControls(); load(); });
@@ -437,6 +438,7 @@ $('sac-prev').onclick = () => go(shift(state.date, -1));
 $('sac-next').onclick = () => go(shift(state.date, 1));
 initVotive((id) => { state.votive = id; syncControls(); load(); window.scrollTo(0, 0); });
 initBeforeOffice(() => load());
+const drawNovenaSettings = initNovenas(() => load());
 // Hold a button: what it does (its data-tip, else its title or label, in the app's language).
 initLongPress((b) => (b.dataset.tip ? t(b.dataset.tip) : b.title || b.getAttribute('aria-label') || ''));
 initOffline();

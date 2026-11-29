@@ -14,18 +14,18 @@ const same = (s) => ({ la: s, en: s, de: s, fr: s, es: s, pt: s });
 /* ---------------- Via Petri ---------------- */
 
 const STATIONS = [
-  ['vp1', { la: 'Iesus vocat Petrum', en: 'Jesus calls Peter', de: 'Jesus beruft Petrus', fr: 'Jésus appelle Pierre', es: 'Jesús llama a Pedro', pt: 'Jesus chama Pedro' }],
-  ['vp2', { la: 'Petrus super aquas ambulat', en: 'Peter walks on the water', de: 'Petrus geht auf dem Wasser', fr: 'Pierre marche sur les eaux', es: 'Pedro camina sobre las aguas', pt: 'Pedro caminha sobre as águas' }],
-  ['vp3', { la: 'Petrus Christum confitetur et claves accipit', en: 'Peter confesses Christ and receives the keys', de: 'Petrus bekennt Christus und empfängt die Schlüssel', fr: 'Pierre confesse le Christ et reçoit les clefs', es: 'Pedro confiesa a Cristo y recibe las llaves', pt: 'Pedro confessa Cristo e recebe as chaves' }],
-  ['vp4', { la: 'Iesus lavat pedes Petri', en: 'Jesus washes Peter’s feet', de: 'Jesus wäscht Petrus die Füße', fr: 'Jésus lave les pieds de Pierre', es: 'Jesús lava los pies a Pedro', pt: 'Jesus lava os pés de Pedro' }],
-  ['vp5', { la: 'Petrus in Gethsemani dormit', en: 'Peter sleeps in Gethsemane', de: 'Petrus schläft in Getsemani', fr: 'Pierre s’endort à Gethsémani', es: 'Pedro duerme en Getsemaní', pt: 'Pedro dorme no Getsêmani' }],
-  ['vp6', { la: 'Petrus Iesum negat et flet amare', en: 'Peter denies Jesus and weeps bitterly', de: 'Petrus verleugnet Jesus und weint bitterlich', fr: 'Pierre renie Jésus et pleure amèrement', es: 'Pedro niega a Jesús y llora amargamente', pt: 'Pedro nega Jesus e chora amargamente' }],
-  ['vp7', { la: 'Petrus ad monumentum vacuum', en: 'Peter at the empty tomb', de: 'Petrus am leeren Grab', fr: 'Pierre au tombeau vide', es: 'Pedro ante el sepulcro vacío', pt: 'Pedro diante do sepulcro vazio' }],
-  ['vp8', { la: '«Pasce oves meas»', en: '“Feed my sheep”', de: '„Weide meine Schafe!“', fr: '« Pais mes brebis »', es: '«Apacienta mis ovejas»', pt: '«Apascenta as minhas ovelhas»' }],
-  ['vp9', { la: 'Petrus in die Pentecostes praedicat', en: 'Peter preaches on the day of Pentecost', de: 'Petrus predigt am Pfingsttag', fr: 'Pierre prêche le jour de la Pentecôte', es: 'Pedro predica el día de Pentecostés', pt: 'Pedro prega no dia de Pentecostes' }],
-  ['vp10', { la: 'Petrus claudum sanat', en: 'Peter heals the lame man', de: 'Petrus heilt den Gelähmten', fr: 'Pierre guérit le boiteux', es: 'Pedro cura al cojo', pt: 'Pedro cura o coxo' }],
-  ['vp11', { la: 'Angelus Petrum e carcere liberat', en: 'An angel frees Peter from prison', de: 'Ein Engel befreit Petrus aus dem Kerker', fr: 'Un ange délivre Pierre de la prison', es: 'Un ángel libra a Pedro de la cárcel', pt: 'Um anjo liberta Pedro da prisão' }],
-  ['vp12', { la: 'Petrus Christum usque ad martyrium sequitur', en: 'Peter follows Christ to martyrdom', de: 'Petrus folgt Christus bis ins Martyrium', fr: 'Pierre suit le Christ jusqu’au martyre', es: 'Pedro sigue a Cristo hasta el martirio', pt: 'Pedro segue Cristo até o martírio' }],
+  ['vp1', { la: 'Iesus occurrit Petro', en: 'Jesus meets Peter', de: 'Jesus begegnet Petrus', fr: 'Jésus rencontre Pierre', es: 'Jesús se encuentra con Pedro', pt: 'Jesus encontra Pedro' }],
+  ['vp2', { la: 'Petrus dubitat et timet', en: 'Peter doubts and fears', de: 'Petrus zweifelt und fürchtet sich', fr: 'Pierre doute et a peur', es: 'Pedro duda y teme', pt: 'Pedro duvida e tem medo' }],
+  ['vp3', { la: 'Petrus fidem suam profitetur', en: 'Peter professes his faith', de: 'Petrus bekennt seinen Glauben', fr: 'Pierre professe sa foi', es: 'Pedro profesa su fe', pt: 'Pedro professa a sua fé' }],
+  ['vp4', { la: 'Petrus se diligi sinit usque in finem', en: 'Peter allows himself to be loved unto the end', de: 'Petrus lässt sich lieben bis zur Vollendung', fr: 'Pierre se laisse aimer jusqu’au bout', es: 'Pedro se deja amar hasta el extremo', pt: 'Pedro deixa-se amar até o fim' }],
+  ['vp5', { la: 'Petrus Christum negat et flet', en: 'Peter denies Christ and weeps', de: 'Petrus verleugnet Christus und weint', fr: 'Pierre renie le Christ et pleure', es: 'Pedro niega a Cristo y llora', pt: 'Pedro nega Cristo e chora' }],
+  ['vp6', { la: 'Petrus et discipulus dilectus ad monumentum veniunt', en: 'Peter and the beloved disciple visit the tomb', de: 'Petrus und der Lieblingsjünger gehen zum Grab', fr: 'Pierre et le disciple bien-aimé vont au tombeau', es: 'Pedro y el discípulo amado visitan el sepulcro', pt: 'Pedro e o discípulo amado visitam o sepulcro' }],
+  ['vp7', { la: 'Petrus Christo resurgenti occurrit', en: 'Peter encounters the risen Christ', de: 'Petrus begegnet dem auferstandenen Christus', fr: 'Pierre rencontre le Christ ressuscité', es: 'Pedro se encuentra con Cristo resucitado', pt: 'Pedro encontra Cristo ressuscitado' }],
+  ['vp8', { la: 'Petrus claudum sanat ad Portam Speciosam templi', en: 'Peter heals the lame man at the Beautiful Gate of the Temple', de: 'Petrus heilt den Gelähmten an der Schönen Pforte des Tempels', fr: 'Pierre guérit le boiteux à la Belle-Porte du Temple', es: 'Pedro cura al cojo en la Puerta Hermosa del Templo', pt: 'Pedro cura o coxo na Porta Formosa do Templo' }],
+  ['vp9', { la: 'Petrus Spiritum Sanctum super gentes descendere videt', en: 'Peter witnesses the descent of the Holy Ghost upon the Gentiles', de: 'Petrus sieht den Heiligen Geist auf die Heiden herabkommen', fr: 'Pierre voit l’Esprit-Saint descendre sur les païens', es: 'Pedro presencia la venida del Espíritu Santo sobre los gentiles', pt: 'Pedro vê o Espírito Santo descer sobre os gentios' }],
+  ['vp10', { la: 'Petrus e carcere et de manu Herodis liberatur', en: 'Peter is delivered from prison and from Herod', de: 'Petrus wird aus dem Kerker und aus der Hand des Herodes befreit', fr: 'Pierre est délivré de la prison et d’Hérode', es: 'Pedro es librado de la cárcel y de Herodes', pt: 'Pedro é libertado da prisão e de Herodes' }],
+  ['vp11', { la: 'Petrus crucifigitur', en: 'Peter is crucified', de: 'Petrus wird gekreuzigt', fr: 'Pierre est crucifié', es: 'Pedro es crucificado', pt: 'Pedro é crucificado' }],
+  ['vp12', { la: 'Petrus in colle Vaticano sepelitur', en: 'Peter is buried upon the Vatican Hill', de: 'Petrus wird auf dem Vatikanischen Hügel begraben', fr: 'Pierre est enseveli sur la colline du Vatican', es: 'Pedro es sepultado en la colina Vaticana', pt: 'Pedro é sepultado na colina do Vaticano' }],
 ];
 
 const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
@@ -67,12 +67,12 @@ const H = {
 
 export const VIA_PETRI = [
   { rubric: {
-    la: 'Duodecim stationes de vita sancti Petri, a vocatione eius ad mare Galilaeae usque ad martyrium, ad modum Viae Crucis. In unaquaque statione legitur locus Scripturae, fit breve silentium, deinde dicuntur Pater noster, Ave Maria et Gloria Patri.',
-    en: 'Twelve stations on the life of St Peter, from his call by the Sea of Galilee to his martyrdom, after the manner of the Stations of the Cross. At each station, read the passage of Scripture, pause for a moment in silence, then pray an Our Father, a Hail Mary and a Glory be.',
-    de: 'Zwölf Stationen aus dem Leben des heiligen Petrus, von seiner Berufung am See von Galiläa bis zu seinem Martyrium, nach dem Vorbild des Kreuzwegs. Bei jeder Station die Schriftstelle lesen, einen Augenblick in Stille verweilen, dann ein Vater unser, ein Gegrüßet seist du, Maria und ein Ehre sei dem Vater beten.',
-    fr: 'Douze stations sur la vie de saint Pierre, de son appel au bord de la mer de Galilée jusqu’à son martyre, à la manière du chemin de croix. À chaque station, lire le passage de l’Écriture, faire un moment de silence, puis dire un Notre Père, un Je vous salue Marie et un Gloire au Père.',
-    es: 'Doce estaciones de la vida de san Pedro, desde su llamada a orillas del mar de Galilea hasta su martirio, a la manera del Vía Crucis. En cada estación, leer el pasaje de la Escritura, guardar un momento de silencio y rezar un Padre nuestro, un Ave María y un Gloria.',
-    pt: 'Doze estações da vida de São Pedro, desde o seu chamado junto ao mar da Galileia até o seu martírio, à maneira da Via-Sacra. Em cada estação, ler a passagem da Escritura, fazer um momento de silêncio e rezar um Pai-nosso, uma Ave-Maria e um Glória.',
+    la: 'Duodecim stationes de vita sancti Petri, a vocatione eius ad lacum Genesareth usque ad sepulcrum eius in colle Vaticano, ad modum Viae Crucis. In unaquaque statione legitur locus Scripturae, fit breve silentium, deinde dicuntur Pater noster, Ave Maria et Gloria Patri.',
+    en: 'Twelve stations on the life of St Peter, from his call by the Lake of Gennesaret to his tomb on the Vatican Hill, after the manner of the Stations of the Cross. At each station, read the passage of Scripture, pause for a moment in silence, then pray an Our Father, a Hail Mary and a Glory be.',
+    de: 'Zwölf Stationen aus dem Leben des heiligen Petrus, von seiner Berufung am See Genezareth bis zu seinem Grab auf dem Vatikanischen Hügel, nach dem Vorbild des Kreuzwegs. Bei jeder Station die Schriftstelle lesen, einen Augenblick in Stille verweilen, dann ein Vater unser, ein Gegrüßet seist du, Maria und ein Ehre sei dem Vater beten.',
+    fr: 'Douze stations sur la vie de saint Pierre, de son appel au bord du lac de Génésareth jusqu’à son tombeau sur la colline du Vatican, à la manière du chemin de croix. À chaque station, lire le passage de l’Écriture, faire un moment de silence, puis dire un Notre Père, un Je vous salue Marie et un Gloire au Père.',
+    es: 'Doce estaciones de la vida de san Pedro, desde su llamada a orillas del lago de Genesaret hasta su sepulcro en la colina Vaticana, a la manera del Vía Crucis. En cada estación, leer el pasaje de la Escritura, guardar un momento de silencio y rezar un Padre nuestro, un Ave María y un Gloria.',
+    pt: 'Doze estações da vida de São Pedro, desde o seu chamado junto ao lago de Genesaré até o seu sepulcro na colina do Vaticano, à maneira da Via-Sacra. Em cada estação, ler a passagem da Escritura, fazer um momento de silêncio e rezar um Pai-nosso, uma Ave-Maria e um Glória.',
   } },
   { h: H.opening },
   { prayer: SIGNUM },
@@ -375,3 +375,92 @@ export function rosarySteps(set = 'joyful') {
 }
 
 export const COMMON = { pater: [NAMES.pater, PATER], ave: [NAMES.ave, AVE], gloria: [NAMES.gloria, GLORIA], credo: [NAMES.credo, CREDO] };
+
+/* ---------------- The Stations of the Cross ---------------- */
+
+const SC = [
+  [m('Iesus morti damnatur', 'Jesus is condemned to death', 'Jesus wird zum Tode verurteilt', 'Jésus est condamné à mort', 'Jesús es condenado a muerte', 'Jesus é condenado à morte'),
+    m('Pilatus, timens populum, innocentem tradidit ut crucifigeretur.', 'Pilate, fearing the people, delivers the innocent One to be crucified.', 'Pilatus fürchtet das Volk und übergibt den Unschuldigen zur Kreuzigung.', 'Pilate, craignant le peuple, livre l’Innocent pour être crucifié.', 'Pilato, temiendo al pueblo, entrega al Inocente para ser crucificado.', 'Pilatos, temendo o povo, entrega o Inocente para ser crucificado.')],
+  [m('Iesus crucem baiulat', 'Jesus carries his cross', 'Jesus nimmt das Kreuz auf seine Schultern', 'Jésus est chargé de sa croix', 'Jesús carga con la cruz', 'Jesus carrega a cruz'),
+    m('Iesus crucem libenter suscipit pro peccatis nostris.', 'Jesus willingly takes up the cross for our sins.', 'Jesus nimmt das Kreuz bereitwillig auf sich für unsere Sünden.', 'Jésus accepte volontiers la croix pour nos péchés.', 'Jesús acepta de buen grado la cruz por nuestros pecados.', 'Jesus aceita de bom grado a cruz pelos nossos pecados.')],
+  [m('Iesus primo cadit', 'Jesus falls the first time', 'Jesus fällt zum ersten Mal unter dem Kreuz', 'Jésus tombe pour la première fois', 'Jesús cae por primera vez', 'Jesus cai pela primeira vez'),
+    m('Sub onere crucis Dominus cadit, et iterum surgit.', 'Under the weight of the cross the Lord falls, and rises again.', 'Unter der Last des Kreuzes fällt der Herr und steht wieder auf.', 'Sous le poids de la croix, le Seigneur tombe et se relève.', 'Bajo el peso de la cruz el Señor cae y se levanta de nuevo.', 'Sob o peso da cruz o Senhor cai e torna a levantar-se.')],
+  [m('Iesus Matri suae occurrit', 'Jesus meets his Mother', 'Jesus begegnet seiner Mutter', 'Jésus rencontre sa Mère', 'Jesús encuentra a su Madre', 'Jesus encontra sua Mãe'),
+    m('Mater dolorosa Filio suo in via occurrit.', 'The sorrowful Mother meets her Son on the way.', 'Die schmerzhafte Mutter begegnet ihrem Sohn auf dem Weg.', 'La Mère des douleurs rencontre son Fils sur le chemin.', 'La Madre dolorosa encuentra a su Hijo en el camino.', 'A Mãe dolorosa encontra o seu Filho no caminho.')],
+  [m('Simon Cyrenaeus Iesum adiuvat', 'Simon of Cyrene helps Jesus to carry the cross', 'Simon von Cyrene hilft Jesus das Kreuz tragen', 'Simon de Cyrène aide Jésus à porter sa croix', 'El Cireneo ayuda a Jesús a llevar la cruz', 'Simão Cireneu ajuda Jesus a carregar a cruz'),
+    m('Simon cogitur crucem tollere post Iesum.', 'Simon is compelled to carry the cross behind Jesus.', 'Simon wird gezwungen, das Kreuz hinter Jesus herzutragen.', 'Simon est contraint de porter la croix derrière Jésus.', 'Simón es obligado a llevar la cruz detrás de Jesús.', 'Simão é obrigado a levar a cruz atrás de Jesus.')],
+  [m('Veronica faciem Iesu abstergit', 'Veronica wipes the face of Jesus', 'Veronika reicht Jesus das Schweißtuch', 'Véronique essuie la face de Jésus', 'La Verónica enjuga el rostro de Jesús', 'Verônica enxuga o rosto de Jesus'),
+    m('Pia mulier faciem Domini linteo abstergit.', 'A devout woman wipes the face of the Lord with a cloth.', 'Eine fromme Frau trocknet mit einem Tuch das Antlitz des Herrn.', 'Une pieuse femme essuie avec un linge la face du Seigneur.', 'Una piadosa mujer enjuga con un lienzo el rostro del Señor.', 'Uma piedosa mulher enxuga com um pano o rosto do Senhor.')],
+  [m('Iesus iterum cadit', 'Jesus falls the second time', 'Jesus fällt zum zweiten Mal unter dem Kreuz', 'Jésus tombe pour la deuxième fois', 'Jesús cae por segunda vez', 'Jesus cai pela segunda vez'),
+    m('Iesus, viribus exhaustus, iterum cadit.', 'Jesus, his strength exhausted, falls again.', 'Jesus, von Kräften erschöpft, fällt abermals.', 'Jésus, à bout de forces, tombe de nouveau.', 'Jesús, agotadas sus fuerzas, cae de nuevo.', 'Jesus, sem forças, cai de novo.')],
+  [m('Iesus mulieres Ierusalem consolatur', 'Jesus consoles the women of Jerusalem', 'Jesus begegnet den weinenden Frauen', 'Jésus console les filles de Jérusalem', 'Jesús consuela a las mujeres de Jerusalén', 'Jesus consola as mulheres de Jerusalém'),
+    m('«Filiae Ierusalem, nolite flere super me, sed super vos ipsas flete.»', '“Daughters of Jerusalem, weep not over me, but weep for yourselves.”', '„Töchter Jerusalems, weint nicht über mich, weint über euch selbst.“', '« Filles de Jérusalem, ne pleurez pas sur moi, mais pleurez sur vous-mêmes. »', '«Hijas de Jerusalén, no lloréis por mí; llorad más bien por vosotras.»', '«Filhas de Jerusalém, não choreis por mim, chorai antes por vós mesmas.»')],
+  [m('Iesus tertio cadit', 'Jesus falls the third time', 'Jesus fällt zum dritten Mal unter dem Kreuz', 'Jésus tombe pour la troisième fois', 'Jesús cae por tercera vez', 'Jesus cai pela terceira vez'),
+    m('Prope Calvariae montem Iesus tertio cadit.', 'Near the hill of Calvary Jesus falls the third time.', 'Nahe dem Kalvarienberg fällt Jesus zum dritten Mal.', 'Près du Calvaire, Jésus tombe pour la troisième fois.', 'Cerca del Calvario Jesús cae por tercera vez.', 'Perto do Calvário Jesus cai pela terceira vez.')],
+  [m('Iesus vestibus spoliatur', 'Jesus is stripped of his garments', 'Jesus wird seiner Kleider beraubt', 'Jésus est dépouillé de ses vêtements', 'Jesús es despojado de sus vestiduras', 'Jesus é despojado de suas vestes'),
+    m('Milites vestimenta eius diviserunt, et super vestem eius miserunt sortem.', 'The soldiers divided his garments, and upon his vesture they cast lots.', 'Die Soldaten teilten seine Kleider und warfen das Los über sein Gewand.', 'Les soldats se partagèrent ses vêtements et tirèrent au sort sa tunique.', 'Los soldados se repartieron sus vestidos y echaron suertes sobre su túnica.', 'Os soldados repartiram as suas vestes e lançaram sortes sobre a sua túnica.')],
+  [m('Iesus cruci affigitur', 'Jesus is nailed to the cross', 'Jesus wird an das Kreuz genagelt', 'Jésus est cloué sur la croix', 'Jesús es clavado en la cruz', 'Jesus é pregado na cruz'),
+    m('«Pater, dimitte illis: non enim sciunt quid faciunt.»', '“Father, forgive them, for they know not what they do.”', '„Vater, vergib ihnen, denn sie wissen nicht, was sie tun.“', '« Père, pardonnez-leur, car ils ne savent ce qu’ils font. »', '«Padre, perdónalos, porque no saben lo que hacen.»', '«Pai, perdoai-lhes, porque não sabem o que fazem.»')],
+  [m('Iesus in cruce moritur', 'Jesus dies on the cross', 'Jesus stirbt am Kreuz', 'Jésus meurt sur la croix', 'Jesús muere en la cruz', 'Jesus morre na cruz'),
+    m('«Pater, in manus tuas commendo spiritum meum.» Et inclinato capite tradidit spiritum.', '“Father, into thy hands I commend my spirit.” And bowing his head, he gave up the ghost.', '„Vater, in deine Hände empfehle ich meinen Geist.“ Und er neigte das Haupt und gab den Geist auf.', '« Père, je remets mon esprit entre vos mains. » Et, inclinant la tête, il rendit l’esprit.', '«Padre, en tus manos encomiendo mi espíritu.» E inclinando la cabeza, entregó el espíritu.', '«Pai, em vossas mãos entrego o meu espírito.» E, inclinando a cabeça, entregou o espírito.')],
+  [m('Iesus de cruce deponitur', 'Jesus is taken down from the cross', 'Jesus wird vom Kreuz abgenommen', 'Jésus est descendu de la croix', 'Jesús es bajado de la cruz', 'Jesus é descido da cruz'),
+    m('Corpus Iesu de cruce depositum in sinu Matris collocatur.', 'The body of Jesus, taken down from the cross, is laid in the arms of his Mother.', 'Der Leib Jesu wird vom Kreuz abgenommen und in den Schoß seiner Mutter gelegt.', 'Le corps de Jésus, descendu de la croix, est déposé dans les bras de sa Mère.', 'El cuerpo de Jesús, bajado de la cruz, es puesto en los brazos de su Madre.', 'O corpo de Jesus, descido da cruz, é colocado nos braços de sua Mãe.')],
+  [m('Iesus in sepulcro ponitur', 'Jesus is laid in the tomb', 'Jesus wird ins Grab gelegt', 'Jésus est mis au tombeau', 'Jesús es sepultado', 'Jesus é sepultado'),
+    m('Ioseph et Nicodemus corpus Domini in sepulcro novo ponunt.', 'Joseph and Nicodemus lay the body of the Lord in a new tomb.', 'Josef und Nikodemus legen den Leib des Herrn in ein neues Grab.', 'Joseph et Nicodème déposent le corps du Seigneur dans un tombeau neuf.', 'José y Nicodemo ponen el cuerpo del Señor en un sepulcro nuevo.', 'José e Nicodemos depositam o corpo do Senhor num sepulcro novo.')],
+];
+
+const ADORAMUS = m(
+  '℣. Adoramus te, Christe, et benedicimus tibi.\n℟. Quia per sanctam crucem tuam redemisti mundum.',
+  '℣. We adore thee, O Christ, and we bless thee.\n℟. Because by thy holy cross thou hast redeemed the world.',
+  '℣. Wir beten dich an, Herr Jesus Christus, und preisen dich.\n℟. Denn durch dein heiliges Kreuz hast du die Welt erlöst.',
+  '℣. Nous vous adorons, ô Christ, et nous vous bénissons.\n℟. Parce que vous avez racheté le monde par votre sainte croix.',
+  '℣. Te adoramos, oh Cristo, y te bendecimos.\n℟. Que por tu santa cruz redimiste al mundo.',
+  '℣. Nós vos adoramos, Senhor Jesus Cristo, e vos bendizemos.\n℟. Porque pela vossa santa cruz remistes o mundo.');
+
+const SC_AFTER = m(
+  'Pater noster. Ave Maria. Gloria Patri.\n℣. Miserere nostri, Domine.\n℟. Miserere nostri.',
+  'Our Father. Hail Mary. Glory be.\n℣. Have mercy on us, O Lord.\n℟. Have mercy on us.',
+  'Vater unser. Gegrüßet seist du, Maria. Ehre sei dem Vater.\n℣. Erbarme dich unser, o Herr.\n℟. Erbarme dich unser.',
+  'Notre Père. Je vous salue, Marie. Gloire au Père.\n℣. Ayez pitié de nous, Seigneur.\n℟. Ayez pitié de nous.',
+  'Padre nuestro. Ave María. Gloria.\n℣. Ten piedad de nosotros, Señor.\n℟. Ten piedad de nosotros.',
+  'Pai nosso. Ave Maria. Glória ao Pai.\n℣. Tende piedade de nós, Senhor.\n℟. Tende piedade de nós.');
+
+export const STATIONS_OF_THE_CROSS = [
+  { rubric: m(
+    'Quattuordecim stationes Viae Crucis, Dominum sequentes a iudicio Pilati usque ad sepulcrum. In unaquaque statione Christus adoratur versiculo, breviter in silentio consideratur, deinde dicuntur Pater noster, Ave Maria et Gloria Patri.',
+    'The fourteen Stations of the Cross, following Our Lord from the judgement of Pilate to the tomb. At each station, adore Christ with the versicle, consider the scene for a moment in silence, then pray an Our Father, a Hail Mary and a Glory be.',
+    'Die vierzehn Stationen des Kreuzwegs, die dem Herrn vom Urteil des Pilatus bis zum Grab folgen. Bei jeder Station Christus mit dem Versikel anbeten, einen Augenblick in Stille betrachten, dann ein Vater unser, ein Gegrüßet seist du, Maria und ein Ehre sei dem Vater beten.',
+    'Les quatorze stations du chemin de croix, suivant Notre-Seigneur du jugement de Pilate jusqu’au tombeau. À chaque station, adorer le Christ par le verset, méditer un moment en silence, puis dire un Notre Père, un Je vous salue Marie et un Gloire au Père.',
+    'Las catorce estaciones del Vía Crucis, siguiendo a Nuestro Señor desde el juicio de Pilato hasta el sepulcro. En cada estación, adorar a Cristo con el versículo, meditar un momento en silencio y rezar un Padre nuestro, un Ave María y un Gloria.',
+    'As catorze estações da Via-Sacra, seguindo Nosso Senhor desde o julgamento de Pilatos até o sepulcro. Em cada estação, adorar Cristo com o versículo, meditar um momento em silêncio e rezar um Pai-nosso, uma Ave-Maria e um Glória.') },
+  { h: H.opening },
+  { prayer: SIGNUM },
+  ...SC.flatMap(([title, scene], n) => [
+    { h: Object.fromEntries(Object.entries(title).map(([l, s]) => [l, `${['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV'][n]}. ${s}`])), station: true },
+    { prayer: ADORAMUS },
+    { prayer: scene },
+    { prayer: SC_AFTER },
+  ]),
+  { h: H.closing },
+  { rubric: m(
+    'Pro intentione Summi Pontificis: Pater noster, Ave Maria, Gloria Patri.',
+    'For the intentions of the Holy Father: an Our Father, a Hail Mary and a Glory be.',
+    'Nach Meinung des Heiligen Vaters: ein Vater unser, ein Gegrüßet seist du, Maria und ein Ehre sei dem Vater.',
+    'Aux intentions du Souverain Pontife : un Notre Père, un Je vous salue Marie et un Gloire au Père.',
+    'Por las intenciones del Sumo Pontífice: un Padre nuestro, un Ave María y un Gloria.',
+    'Nas intenções do Sumo Pontífice: um Pai-nosso, uma Ave-Maria e um Glória.') },
+  { prayer: SIGNUM },
+  { h: H.prayers },
+  { prayers: ['pater', 'ave', 'gloria'] },
+];
+
+/* ---------------- The Breviary appendix (texts: web/js/devotions/appendix/, scripts/appendix.ts) ---------------- */
+
+export const APPENDIX = [
+  ['ante-officium', m('Ante Divinum Officium', 'Before the Divine Office', 'Vor dem Stundengebet', 'Avant l’Office divin', 'Antes del Oficio divino', 'Antes do Ofício divino')],
+  ['post-officium', m('Post Divinum Officium', 'After the Divine Office', 'Nach dem Stundengebet', 'Après l’Office divin', 'Después del Oficio divino', 'Depois do Ofício divino')],
+  ['praeparatio', m('Praeparatio ad Missam', 'Preparation for Mass', 'Vorbereitung auf die Messe', 'Préparation à la Messe', 'Preparación para la Misa', 'Preparação para a Missa')],
+  ['gratiarum-actio', m('Gratiarum actio post Missam', 'Thanksgiving after Mass', 'Danksagung nach der Messe', 'Action de grâces après la Messe', 'Acción de gracias después de la Misa', 'Ação de graças depois da Missa')],
+  ['poenitentiales', m('Septem Psalmi Poenitentiales', 'The Seven Penitential Psalms', 'Die sieben Bußpsalmen', 'Les sept Psaumes de la pénitence', 'Los siete Salmos penitenciales', 'Os sete Salmos penitenciais')],
+  ['graduales', m('Psalmi Graduales', 'The Gradual Psalms', 'Die Stufenpsalmen', 'Les Psaumes graduels', 'Los Salmos graduales', 'Os Salmos graduais')],
+];

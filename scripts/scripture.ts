@@ -27,18 +27,18 @@ export const BIBLES = {
 
 /** The passages: [id, book, chapter, first verse, last verse]. */
 export const PASSAGES = [
-  ['vp1', 'Matthew', 4, 18, 20],
-  ['vp2', 'Matthew', 14, 28, 31],
-  ['vp3', 'Matthew', 16, 15, 19],
-  ['vp4', 'John', 13, 6, 9],
-  ['vp5', 'Matthew', 26, 40, 41],
-  ['vp6', 'Luke', 22, 56, 62],
-  ['vp7', 'John', 20, 3, 8],
-  ['vp8', 'John', 21, 15, 17],
-  ['vp9', 'Acts', 2, 36, 41],
-  ['vp10', 'Acts', 3, 1, 8],
-  ['vp11', 'Acts', 12, 5, 11],
-  ['vp12', 'John', 21, 18, 19],
+  ['vp1', 'Luke', 5, 1, 11],
+  ['vp2', 'Matthew', 14, 23, 33],
+  ['vp3', 'Matthew', 16, 16, 18],
+  ['vp4', 'John', 13, 1, 11],
+  ['vp5', 'Luke', 22, 61, 62],
+  ['vp6', 'John', 20, 1, 9],
+  ['vp7', 'John', 21, 16, 19],
+  ['vp8', 'Acts', 3, 1, 10],
+  ['vp9', 'Acts', 10, 34, 45],
+  ['vp10', 'Acts', 12, 5, 11],
+  ['vp11', 'I Peter', 5, 1, 11],
+  ['vp12', 'John', 12, 23, 26],
 ] as const;
 
 type Bible = { books: { name: string; chapters: { chapter: number; verses: { verse: number; text: string }[] }[] }[] };

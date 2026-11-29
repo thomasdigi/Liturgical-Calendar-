@@ -515,5 +515,12 @@ export default {
  "Code copied.": "Codex exscriptus.",
  "Select the code and copy it.": "Codicem selige et exscribe.",
  "Today's feast": "Festum hodiernum",
- "Done": "Factum"
+ "Done": "Factum",
+ "Stations of the Cross": "Via Crucis",
+ "Breviary appendix": "Appendix Breviarii",
+ "Devotions in my calendar": "Devotiones in calendario meo",
+ "Show novenas and consecrations on their days": "Novenas et consecrationes diebus suis ostendere",
+ "One quiet line under the day's feast: \"Today begins…\" on the first day, then the day of the novena. Off unless chosen.": "Linea modesta sub festo diei: «Hodie incipit…» primo die, deinde dies novenae. Exstinctum nisi eligatur.",
+ "Today begins: {name}": "Hodie incipit: {name}",
+ "{name} · day {n} of {total}": "{name} · dies {n} ex {total}"
 };
