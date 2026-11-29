@@ -8,13 +8,13 @@
 //    start-up (see recordPage), so switching back to English restores it.
 //  - fmtDate() writes dates in the app's language (Latin by hand: browsers don't know it).
 import { store } from './util.js';
-import DE from './ui/de.js';
-import FR from './ui/fr.js';
-import ES from './ui/es.js';
-import LA from './ui/la.js';
-import PT from './ui/pt.js';
-
-const DICTS = { de: DE, fr: FR, es: ES, la: LA, pt: PT };
+// Only the dictionary of the language in use is downloaded (English needs none); another is
+// fetched when the reader switches language.
+const DICTS = {};
+async function loadDict(id) {
+  if (id === 'en' || DICTS[id]) return;
+  try { DICTS[id] = (await import(`./ui/${id}.js`)).default; } catch { /* offline and never fetched: English */ }
+}
 
 /** The flags of the app's languages (web/icons/flags/). */
 const flagImg = (flag) => `<img src="icons/flags/${flag}.png" alt="" width="38" height="22" loading="lazy" decoding="async">`;
@@ -32,6 +32,7 @@ export const flagSvg = (id) => flagImg(UI_LANGS.find((l) => l.id === id)?.flag ?
 let current = store.get('uiLang', 'en');
 if (!UI_LANGS.some((l) => l.id === current)) current = 'en';
 export const uiLang = () => current;
+await loadDict(current); // before anything is drawn
 const info = () => UI_LANGS.find((l) => l.id === current);
 
 /** The app's text in its language. `vars` fill in {name} places. */
@@ -134,9 +135,10 @@ export function initUi(onChange) {
   list.innerHTML = UI_LANGS.map((l) =>
     `<li><button type="button" data-ui="${l.id}" aria-pressed="false" lang="${l.id}">
       <span class="flag" title="${l.flagName}">${flagSvg(l.id)}</span><span>${l.label}</span></button></li>`).join('');
-  list.addEventListener('click', (e) => {
+  list.addEventListener('click', async (e) => {
     const b = e.target.closest('button[data-ui]');
     if (!b) return;
+    await loadDict(b.dataset.ui);
     current = b.dataset.ui;
     store.set('uiLang', current);
     document.getElementById('flagmenu').open = false;

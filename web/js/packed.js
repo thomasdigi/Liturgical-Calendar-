@@ -28,6 +28,12 @@ export function splitPieces(html) {
   return out;
 }
 
+/**
+ * The pack is published in chunks of CHUNK pieces (pack-<hash>/0.json, 1.json…): piece number n is
+ * in chunk n / CHUNK. Each text file lists the chunks it uses, so a page downloads only those.
+ */
+export const CHUNK = 48;
+
 /** A stored text: a plain string (not packed), or a list of pieces and pack numbers. */
 export function unpack(value, pack) {
   if (value == null) return '';

@@ -11,7 +11,7 @@ import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { publicConfig } from '../src/config.ts';
 import { DATA_DIR } from '../src/day.ts';
-import { splitPieces } from '../web/js/packed.js';
+import { CHUNK, splitPieces } from '../web/js/packed.js';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const DIST = resolve(ROOT, 'dist');
@@ -57,11 +57,29 @@ await cp(DATA_DIR, resolve(DIST, 'data'), {
 });
 await writeFile(resolve(DIST, 'data/config.json'), JSON.stringify(publicConfig()));
 
+// Every script the app starts with, listed in the page (<link rel="modulepreload">), so the browser
+// fetches them all at once instead of discovering them one level of imports at a time.
+{
+  const seen = new Set<string>();
+  const walk = async (file: string) => {
+    if (seen.has(file)) return;
+    seen.add(file);
+    const src = await readFile(resolve(DIST, 'js', file), 'utf8');
+    // Static imports and re-exports only: import('…') is loaded later, when needed.
+    for (const m of src.matchAll(/^\s*(?:import|export)\s[^;'"]*?from\s+['"]\.\/([\w/.-]+\.js)['"]/gm)) await walk(m[1]);
+  };
+  await walk('main.js');
+  const links = [...seen].map((f) => `  <link rel="modulepreload" href="js/${f}">`).join('\n');
+  const page = resolve(DIST, 'index.html');
+  await writeFile(page, (await readFile(page, 'utf8')).replace('</head>', `${links}\n</head>`));
+  console.log(`Scripts listed for loading at once: ${seen.size}.`);
+}
+
 // ---------- texts stored once (see web/js/packed.js) ----------
 // In each language folder (and the shared Latin), every piece of text that occurs more than once
 // goes into one pack file; the day files then hold numbers in its place.
 const MIN_PIECE = 24; // shorter pieces cost more as a reference than as text
-type Part = { pack?: string; latin?: { heading: string; latin: unknown }[]; sections: Record<string, unknown>[] };
+type Part = { pack?: string; chunks?: number[]; latin?: { heading: string; latin: unknown }[]; sections: Record<string, unknown>[] };
 /** Every text field of a part file, as [object, key]. */
 function* textFields(part: Part): Generator<[Record<string, unknown>, string]> {
   for (const s of part.sections ?? []) for (const k of ['latin', 'vernacular']) if (typeof s[k] === 'string') yield [s, k];
@@ -77,44 +95,64 @@ async function partFiles(folder: string): Promise<string[]> {
   }
   return out;
 }
-async function packFolder(folder: string): Promise<{ name: string; before: number; after: number } | null> {
-  const files = await partFiles(folder);
+async function packFolder(folder: string): Promise<{ name: string; chunks: number; before: number; after: number } | null> {
+  const files = (await partFiles(folder)).sort();
   if (!files.length) return null;
   const counts = new Map<string, number>();
+  const usedIn = new Map<string, Map<string, number>>(); // piece → Hour or Mass ("matins", "mass") → times
+  const firstUse = new Map<string, string>(); // piece → the first file using it (by date)
   let before = 0;
   for (const f of files) {
     const text = await readFile(f, 'utf8');
     before += text.length;
-    for (const [o, k] of textFields(JSON.parse(text))) for (const p of splitPieces(o[k] as string)) counts.set(p, (counts.get(p) ?? 0) + 1);
+    const part = f.replace(/^.*\/(\d{4})\/(\d\d-\d\d)\/(.+)\.json$/, '$3').replace(/-\d+$/, '');
+    for (const [o, k] of textFields(JSON.parse(text))) for (const p of splitPieces(o[k] as string)) {
+      counts.set(p, (counts.get(p) ?? 0) + 1);
+      const m = usedIn.get(p) ?? new Map<string, number>();
+      m.set(part, (m.get(part) ?? 0) + 1);
+      usedIn.set(p, m);
+      if (!firstUse.has(p)) firstUse.set(p, f);
+    }
   }
-  // The most used pieces first: they get the shortest numbers.
-  const pack = [...counts].filter(([p, n]) => n > 1 && p.length >= MIN_PIECE).sort((a, b) => b[1] - a[1]).map(([p]) => p);
+  // The pack is cut into chunks of CHUNK pieces, and a page downloads only the chunks it uses.
+  // Pieces of the same Hour (or Mass), in the order the year uses them, sit together, so that one
+  // page needs few chunks.
+  const main = (p: string) => [...usedIn.get(p)!].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0][0];
+  const pack = [...counts].filter(([p, n]) => n > 1 && p.length >= MIN_PIECE).map(([p]) => p)
+    .sort((a, b) => main(a).localeCompare(main(b)) || firstUse.get(a)!.localeCompare(firstUse.get(b)!) || a.localeCompare(b));
   const index = new Map(pack.map((p, i) => [p, i]));
-  const packJson = JSON.stringify(pack);
-  const name = `pack-${createHash('sha1').update(packJson).digest('hex').slice(0, 10)}.json`;
-  await writeFile(resolve(folder, name), packJson);
-  let after = packJson.length;
+  const name = `pack-${createHash('sha1').update(JSON.stringify(pack)).digest('hex').slice(0, 10)}`;
+  await mkdir(resolve(folder, name), { recursive: true });
+  let after = 0;
+  const chunks = Math.ceil(pack.length / CHUNK);
+  for (let c = 0; c < chunks; c++) {
+    const json = JSON.stringify(pack.slice(c * CHUNK, (c + 1) * CHUNK));
+    after += json.length;
+    await writeFile(resolve(folder, name, `${c}.json`), json);
+  }
   for (const f of files) {
     const part = JSON.parse(await readFile(f, 'utf8')) as Part;
+    const used = new Set<number>();
     for (const [o, k] of textFields(part)) {
       const items: (string | number)[] = [];
       for (const p of splitPieces(o[k] as string)) {
         const i = index.get(p);
-        if (i !== undefined) items.push(i);
+        if (i !== undefined) { items.push(i); used.add(Math.floor(i / CHUNK)); }
         else if (typeof items.at(-1) === 'string') items[items.length - 1] += p; // join neighbouring own text
         else items.push(p);
       }
       o[k] = items.length === 1 && typeof items[0] === 'string' ? items[0] : items;
     }
     part.pack = name;
+    part.chunks = [...used].sort((a, b) => a - b);
     const out = JSON.stringify(part);
     after += out.length;
     await writeFile(f, out);
   }
-  return { name, before, after };
+  return { name, chunks, before, after };
 }
 
-const packs: Record<string, Record<string, string>> = {};
+const packs: Record<string, Record<string, { name: string; chunks: number }>> = {};
 let packedBefore = 0;
 let packedAfter = 0;
 for (const combo of Object.keys(combos)) {
@@ -124,7 +162,7 @@ for (const combo of Object.keys(combos)) {
     if (folder === 'summary') continue;
     const r = await packFolder(resolve(DIST, 'data', cal, ver, folder));
     if (!r) continue;
-    packs[combo][folder] = r.name;
+    packs[combo][folder] = { name: r.name, chunks: r.chunks };
     packedBefore += r.before;
     packedAfter += r.after;
   }

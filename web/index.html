@@ -8,6 +8,9 @@
   <title>Divine Office and Mass</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="fonts/fonts.css">
+  <!-- The two settings files the app reads first: asked for now, not once the scripts have run -->
+  <link rel="preload" href="data/config.json" as="fetch" crossorigin>
+  <link rel="preload" href="data/available.json" as="fetch" crossorigin>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/favicon-64.png" type="image/png">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -28,6 +31,9 @@
       if (localStorage.getItem('a11yDyslexia') === 'on') document.documentElement.dataset.dyslexia = 'on';
       if (localStorage.getItem('a11yMotion') === 'on') document.documentElement.dataset.motion = 'reduce';
       const i = localStorage.getItem('initials'); if (i === 'off' || i === 'fancy') document.documentElement.dataset.initials = i;
+      // The app's dictionary, if not English: start loading it with the scripts.
+      const u = localStorage.getItem('uiLang');
+      if (['de', 'fr', 'es', 'pt', 'la'].includes(u)) document.head.append(Object.assign(document.createElement('link'), { rel: 'modulepreload', href: `js/ui/${u}.js` }));
     } catch {}
   </script>
 </head>
