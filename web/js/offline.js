@@ -105,9 +105,13 @@ async function saveDays() {
     // The chosen language, and the alternative used where it has gaps.
     const langs = [...new Set([shownLangId(), altLangId()])];
     const files = new Set(['data/config.json', 'data/available.json']);
-    // The shared texts (each psalm and prayer stored once): one pack per language and the Latin.
+    // The shared texts (each psalm and prayer stored once): every chunk of the pack of each
+    // language and of the Latin.
     const packs = avail?.packs?.[`${state.calendar}/${state.version}`] ?? {};
-    for (const l of [...langs, 'latin']) if (packs[l]) files.add(`data/${state.calendar}/${state.version}/${l}/${packs[l]}`);
+    for (const l of [...langs, 'latin']) {
+      const p = packs[l];
+      if (p?.name) for (let c = 0; c < p.chunks; c++) files.add(`data/${state.calendar}/${state.version}/${l}/${p.name}/${c}.json`);
+    }
     const months = new Set(dates.flatMap((d) => [monthOf(shift(d, -6)), monthOf(d), monthOf(shift(d, 6))]));
     for (const m of months) {
       files.add(`data/${state.calendar}/${state.version}/summary/${m}.json`);

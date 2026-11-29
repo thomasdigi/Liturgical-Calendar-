@@ -2,10 +2,10 @@
 import { fastTipHtml, renderMonth, renderWeek } from './calendar.js';
 import { hideTip, initLongPress, initTips, toggleTip } from './tip.js';
 import { defaultComparison, fixComparison, openInfo, syncControls, syncMasses, syncOffice, updateUrl } from './controls.js';
-import { fetchDay, nearestBuiltDay, skeletonAfter } from './data.js';
+import { fetchDay, fetchPart, nearestBuiltDay, skeletonAfter } from './data.js';
 import { clearRecent, renderRecent, runFeastSearch, runSearch, syncSearchOptions } from './search.js';
 import { initA11y, reducedMotion } from './a11y.js';
-import { RANGE, avail, calendarHas, clampDate, comboBuilt, config, day, maxSizeIndex, params, setAvail, setConfig, setDay, setRANGE, shownLangId, sizeIndex, state, versionHasMass } from './state.js';
+import { RANGE, avail, calendarHas, clampDate, comboBuilt, config, currentPartId, day, maxSizeIndex, params, setAvail, setConfig, setDay, setRANGE, shownLangId, sizeIndex, state, versionHasMass } from './state.js';
 import { render, setPendingScroll } from './text.js';
 import { renderSacristan } from './sacristan.js';
 import { renderWheel } from './wheel.js';
@@ -28,20 +28,20 @@ import { initPsalms } from './psalms.js';
 import { $, isoToday, monthOf, shift, store } from './util.js';
 
 export async function init() {
+  // Both settings files at once (index.html already asked for them while the page loaded).
+  const availReq = fetch('data/available.json').then((res) => (res.ok ? res.json() : null)).catch(() => null);
   try {
     setConfig(await (await fetch('data/config.json')).json());
   } catch {
     $('title').textContent = t('Could not load settings');
     return;
   }
-  try {
-    const res = await fetch('data/available.json');
-    if (res.ok) {
-      setAvail(await res.json());
-      setRANGE({ first: avail.first, last: avail.last });
-      state.date = clampDate(state.date);
-    }
-  } catch { /* local server: everything available */ }
+  const available = await availReq; // (none on the local server: everything available)
+  if (available) {
+    setAvail(available);
+    setRANGE({ first: avail.first, last: avail.last });
+    state.date = clampDate(state.date);
+  }
   const has = (list, id) => list.some((x) => x.id === id);
   if (!has(config.calendars, state.calendar)) state.calendar = config.calendars[0].id;
   if (!has(config.versions, state.version)) state.version = config.versions[0].id;
@@ -297,6 +297,8 @@ export async function load() {
   renderWeek();
   const shown = shownLangId();
   const stopSkeleton = skeletonAfter($('text'));
+  // The part about to be shown is almost always in the day: ask for it alongside the day's index.
+  fetchPart(shown, currentPartId()).catch(() => {});
   try {
     const d = await fetchDay(shown);
     stopSkeleton();

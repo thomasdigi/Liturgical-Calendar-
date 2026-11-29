@@ -1,7 +1,7 @@
 // Fetching and caching the JSON files (see scripts/site.ts for their layout).
-import { state } from './state.js';
+import { config, state } from './state.js';
 import { $, monthOf } from './util.js';
-import { unpack } from './packed.js';
+import { CHUNK, unpack } from './packed.js';
 
 export const cache = new Map();
 
@@ -26,17 +26,43 @@ export const fetchDay = (langId, cal, ver) => getJson(`${dayDir(langId, cal, ver
 /** One part (an Hour or a Mass) of the day on screen, with its Latin merged in. */
 export const fetchPart = (langId, id, cal = state.calendar, ver = state.version) => readPart(langId, id, state.date, cal, ver);
 
-/** A folder's pack of shared texts (see packed.js); null for files that aren't packed. */
-const packOf = (folder, file) => (file.pack ? getJson(`${folder}/${file.pack}`) : null);
+/**
+ * The shared texts a file uses (see packed.js): only the chunks it lists, fetched together, as one
+ * list indexed by piece number. null for files that aren't packed (the local server).
+ */
+async function packOf(folder, file) {
+  if (!file.pack) return null;
+  const chunks = file.chunks ?? [];
+  const lists = await Promise.all(chunks.map((c) => getJson(`${folder}/${file.pack}/${c}.json`)));
+  const pack = [];
+  chunks.forEach((c, j) => lists[j].forEach((piece, k) => { pack[c * CHUNK + k] = piece; }));
+  return pack;
+}
 
 /**
  * One part of any day: its own file and the shared Latin, with texts stored once put back
  * together (the published site), or as they are (the local server).
  */
-export async function readPart(langId, id, date, cal = state.calendar, ver = state.version) {
+const parts = new Map(); // finished parts (the same part is asked for by the page and by prefetching)
+export function readPart(langId, id, date, cal = state.calendar, ver = state.version) {
+  const key = `${cal}/${ver}/${langId}/${date}/${id}`;
+  if (!parts.has(key)) {
+    const p = assemblePart(langId, id, date, cal, ver);
+    parts.set(key, p);
+    p.catch(() => parts.delete(key));
+    if (parts.size > 60) parts.delete(parts.keys().next().value); // keep memory small
+  }
+  return parts.get(key);
+}
+
+async function assemblePart(langId, id, date, cal, ver) {
   const dir = (l) => `data/${cal}/${ver}/${l}/${date.slice(0, 4)}/${date.slice(5)}`;
   const folder = (l) => `data/${cal}/${ver}/${l}`;
+  // Ask for the part's own file and the shared Latin at once (getJson keeps the request, used
+  // below), then for the shared texts both need, together.
+  if (langId !== config.chant) getJson(`${dir('latin')}/${id}.json`).catch(() => {});
   const own = await getJson(`${dir(langId)}/${id}.json`);
+  if (!own.latin) getJson(`${dir('latin')}/${id}.json`).then((shared) => packOf(folder('latin'), shared)).catch(() => {});
   const ownPack = await packOf(folder(langId), own);
   let latin;
   let latinPack;

@@ -31,6 +31,8 @@ export function vernacularOf(s, i, altPart) {
 
 /** A part ready to show: its sections in the given language, gaps filled from the alternative. */
 export async function loadPart(langId, id, cal = state.calendar, ver = state.version) {
+  // The part asked for is nearly always in the day: start on it now, alongside the day's index.
+  if (id) fetchPart(langId, id, cal, ver).catch(() => {});
   const index = await fetchDay(langId, cal, ver);
   const meta = index.parts.find((p) => p.id === id) || index.parts.find((p) => p.id === state.hour) || index.parts[0];
   const sections = await fetchPart(langId, meta.id, cal, ver);
