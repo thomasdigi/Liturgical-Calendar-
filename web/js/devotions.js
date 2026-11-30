@@ -271,7 +271,11 @@ async function draw() {
   $('dv-langs').hidden = !built || uiLang() === 'la';
   syncReminder(id);
   const body = $('devotion-body');
-  if (!built) { body.innerHTML = ''; return; }
+  if (!built) {
+    // The rubrics are still being checked before they are added.
+    body.innerHTML = id.startsWith('rubrics') ? `<p class="hint">${esc(t('The rubrics will be added here once they have been checked.'))}</p>` : '';
+    return;
+  }
   const nat = UI_LANGS.find((l) => l.id === uiLang());
   $('dv-native').textContent = nat?.label ?? 'English';
   $('dv-native').lang = nat?.id ?? 'en';

@@ -522,5 +522,11 @@ export default {
  "Show novenas and consecrations on their days": "Novenas et consecrationes diebus suis ostendere",
  "One quiet line under the day's feast: \"Today begins…\" on the first day, then the day of the novena. Off unless chosen.": "Linea modesta sub festo diei: «Hodie incipit…» primo die, deinde dies novenae. Exstinctum nisi eligatur.",
  "Today begins: {name}": "Hodie incipit: {name}",
- "{name} · day {n} of {total}": "{name} · dies {n} ex {total}"
+ "{name} · day {n} of {total}": "{name} · dies {n} ex {total}",
+ "Rubrics": "Rubricae",
+ "Mass rubrics": "Rubricae Missae",
+ "Office rubrics": "Rubricae Officii",
+ "The rubrics will be added here once they have been checked.": "Rubricae hic addentur, postquam recognitae erunt.",
+ "not in the Sacred Triduum": "non in sacro Triduo",
+ "only on a IV class Saturday": "tantum in Sabbato IV classis"
 };

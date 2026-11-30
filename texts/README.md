@@ -36,10 +36,15 @@ can't be traced to its days, so every day in its language is made again.
 
 ## Sources of the translations here
 
-- `missa/English/Tempora/Quad6-4rm1.txt` (Chrism Mass, Holy Thursday): Scripture from the
-  Douay-Rheims; the prayers translated for this app.
-- `horas/Espanol/…`: Scripture from the Straubinger Bible (Biblia Platense); the rest translated
-  for this app.
-- `horas/Deutsch/…`, `missa/Deutsch/…`, `horas/Francais/…`: translated for this app.
+- English (`missa/English/…`, `horas/English/…`): Scripture from the Douay-Rheims; the prayers
+  and the rubrics (Ash Wednesday, Holy Thursday, the Chrism Mass) translated for this app.
+- Spanish (`…/Espanol/…`): Scripture from the Straubinger Bible (Biblia Platense); the
+  Martyrology entries translated from Divinum Officium's English; the rest translated for this app.
+  `missa/Espanol/Tempora/Quad6-6*.txt` only puts the reference of the Easter Vigil Epistle on its
+  own line (Divinum Officium's file showed a stray "!").
+- French (`…/Francais/…`): Gospels and Epistles from the Crampon Bible; the rest translated for
+  this app (Sirach 24 from the Vulgate). In `missa/Francais/Tempora/Quad6-0.txt` the Palm Sunday
+  Passion, which Divinum Officium gave whole in one section, is split where the Latin splits it.
+- German (`…/Deutsch/…`): translated for this app (Job 19 from the Vulgate).
 
 Translations made for this app should be checked by a native speaker.

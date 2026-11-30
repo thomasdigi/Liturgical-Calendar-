@@ -522,5 +522,11 @@ export default {
  "Show novenas and consecrations on their days": "Mostrar novenas y consagraciones en sus días",
  "One quiet line under the day's feast: \"Today begins…\" on the first day, then the day of the novena. Off unless chosen.": "Una línea discreta bajo la fiesta del día: «Hoy comienza…» el primer día, luego el día de la novena. Desactivado salvo que se elija.",
  "Today begins: {name}": "Hoy comienza: {name}",
- "{name} · day {n} of {total}": "{name} · día {n} de {total}"
+ "{name} · day {n} of {total}": "{name} · día {n} de {total}",
+ "Rubrics": "Rúbricas",
+ "Mass rubrics": "Rúbricas de la Misa",
+ "Office rubrics": "Rúbricas del Oficio",
+ "The rubrics will be added here once they have been checked.": "Las rúbricas se añadirán aquí una vez revisadas.",
+ "not in the Sacred Triduum": "no en el Sagrado Triduo",
+ "only on a IV class Saturday": "solo en un sábado de IV clase"
 };
