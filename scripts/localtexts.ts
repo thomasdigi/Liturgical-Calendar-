@@ -55,6 +55,32 @@ function sections(text: string): Map<string, string[]> {
   return out;
 }
 
+/**
+ * The sections of one of Divinum Officium's Latin files, with its references followed, as DO
+ * does: a file that starts with "@Tempora/Quad6-4" takes the sections it lacks from that file,
+ * and a line "@Sancti/10-DU" or "@Sancti/10-DU:Lectio8:…" stands for that file's section.
+ */
+function latinSections(kind: string, rel: string, depth = 0): Map<string, string[]> {
+  const file = resolve(DO_WWW, kind, 'Latin', rel.endsWith('.txt') ? rel : `${rel}.txt`);
+  if (!existsSync(file) || depth > 4) return new Map();
+  const text = readFileSync(file, 'utf8');
+  const secs = sections(text);
+  const ref = /^@([\w/-]+)(?::([^:\n]*))?/;
+  const base = text.split(/\r?\n/).find((l) => l.trim())?.trim();
+  if (base && ref.test(base) && !/^\s*\[/.test(base)) {
+    const from = latinSections(kind, ref.exec(base)![1], depth + 1);
+    for (const [h, lines] of from) if (!secs.has(h)) secs.set(h, lines);
+  }
+  for (const [h, lines] of secs) {
+    secs.set(h, lines.flatMap((l) => {
+      const m = ref.exec(l.trim());
+      if (!m) return [l];
+      return latinSections(kind, m[1], depth + 1).get(m[2] ? `[${m[2]}]` : h) ?? [];
+    }));
+  }
+  return secs;
+}
+
 /** Text compared the same way on both sides: no marks (* † ‡), no tags, single spaces. */
 // (j as i: the 1960 texts print "Allelúia", "Iesus" where Divinum Officium's files have "Allelúja", "Jesus".)
 const norm = (s: string) => s.replace(/[*†‡]/g, ' ').replace(/j/g, 'i').replace(/J/g, 'I').replace(/\s+/g, ' ').trim();
@@ -77,45 +103,66 @@ export function refreshForLocalTexts({ dryRun = false } = {}): { changed: string
   if (!changed.length) return { changed, removed: 0, byLang, done };
 
   // For each changed file: the languages it is for, its Latin lines, and its date if it has one.
-  const wanted: { langs: Set<string>; latin: string[]; date?: string; all: boolean }[] = [];
+  const wanted: { langs: Set<string>; secs: string[][]; latin: string[]; date?: string; all: boolean }[] = [];
   for (const f of changed) {
     const [kind, folder, ...rest] = f.split('/');
     const langs = new Set(folder === 'Latin' ? LANGUAGES.map((l) => l.id) : LANGUAGES.filter((l) => l.do === folder).map((l) => l.id));
     const ours = existsSync(resolve(TEXTS_DIR, f)) ? sections(readFileSync(resolve(TEXTS_DIR, f), 'utf8')) : new Map<string, string[]>();
-    const latinFile = resolve(DO_WWW, kind, 'Latin', ...rest);
-    const latinSecs = existsSync(latinFile) ? sections(readFileSync(latinFile, 'utf8')) : new Map<string, string[]>();
+    const latinSecs = latinSections(kind, rest.join('/'));
     const heads = ours.size ? [...ours.keys()] : [...latinSecs.keys()];
-    const latin = heads.flatMap((h) => latinSecs.get(h) ?? (folder === 'Latin' ? ours.get(h) ?? [] : [])).map(words).filter((l) => l.length >= 20);
+    const secs = heads.map((h) => (latinSecs.get(h) ?? (folder === 'Latin' ? ours.get(h) ?? [] : [])).map(words).filter((l) => l.length >= 20)).filter((x) => x.length);
+    const latin = secs.flat();
     const date = /^Sancti\/(\d\d-\d\d)/.exec(rest.join('/'))?.[1];
     // Neither its Latin nor its date to go by: every day in its languages is made again.
-    wanted.push({ langs, latin, date, all: !latin.length && !date });
+    wanted.push({ langs, secs, latin, date, all: !latin.length && !date });
+  }
+
+  // The built Latin days, and the text of each (read once per pass, not kept: there are many).
+  const dirs = (p: string) => (existsSync(p) ? readdirSync(p).filter((d) => statSync(resolve(p, d)).isDirectory()) : []);
+  const days: { cal: string; ver: string; year: string; md: string; dir: string }[] = [];
+  for (const cal of dirs(DATA_DIR)) for (const ver of dirs(resolve(DATA_DIR, cal))) {
+    const latinDir = resolve(DATA_DIR, cal, ver, 'latin');
+    for (const year of dirs(latinDir).filter((y) => /^\d{4}$/.test(y))) for (const md of dirs(resolve(latinDir, year))) days.push({ cal, ver, year, md, dir: resolve(latinDir, year, md) });
+  }
+  const dayText = (dir: string) => readdirSync(dir).filter((n) => n.endsWith('.json'))
+    .flatMap((n) => (JSON.parse(readFileSync(resolve(dir, n), 'utf8')).sections ?? []).map((x: { latin?: string }) => plain(x.latin ?? '')))
+    .join(' ');
+
+  // A section's Latin can hold lines found on many days (the Canon around a Communicantes, a
+  // psalm antiphon used all year): looking for those would make many days again for nothing.
+  // The days that use a section have all its lines, so each section is looked for by its rarest
+  // line(s) in the built days.
+  const lines = [...new Set(wanted.flatMap((w) => w.latin))];
+  if (lines.length) {
+    const seen = new Map(lines.map((l) => [l, 0]));
+    for (const d of days) { const text = dayText(d.dir); for (const l of lines) if (text.includes(l)) seen.set(l, seen.get(l)! + 1); }
+    for (const w of wanted) {
+      w.latin = w.secs.flatMap((sec) => {
+        const found = sec.filter((l) => seen.get(l)! > 0);
+        const fewest = Math.min(...found.map((l) => seen.get(l)!));
+        return found.filter((l) => seen.get(l) === fewest);
+      });
+    }
   }
 
   let removed = 0;
-  const dirs = (p: string) => (existsSync(p) ? readdirSync(p).filter((d) => statSync(resolve(p, d)).isDirectory()) : []);
-  for (const cal of dirs(DATA_DIR)) for (const ver of dirs(resolve(DATA_DIR, cal))) {
-    const latinDir = resolve(DATA_DIR, cal, ver, 'latin');
-    for (const year of dirs(latinDir).filter((y) => /^\d{4}$/.test(y))) for (const md of dirs(resolve(latinDir, year))) {
-      let text = '';
-      const day = resolve(latinDir, year, md);
-      const hit = new Set<string>();
-      for (const w of wanted) {
-        let match = w.all || w.date === md;
-        if (!match && w.latin.length) {
-          text ||= readdirSync(day).filter((n) => n.endsWith('.json'))
-            .flatMap((n) => (JSON.parse(readFileSync(resolve(day, n), 'utf8')).sections ?? []).map((x: { latin?: string }) => plain(x.latin ?? '')))
-            .join(' ');
-          match = w.latin.some((l) => text.includes(l));
-        }
-        if (match) for (const l of w.langs) hit.add(l);
+  for (const { cal, ver, year, md, dir } of days) {
+    let text = '';
+    const hit = new Set<string>();
+    for (const w of wanted) {
+      let match = w.all || w.date === md;
+      if (!match && w.latin.length) {
+        text ||= dayText(dir);
+        match = w.latin.some((l) => text.includes(l));
       }
-      for (const l of hit) {
-        const p = resolve(DATA_DIR, cal, ver, l, year, md);
-        if (!existsSync(p)) continue;
-        if (!dryRun) rmSync(p, { recursive: true, force: true });
-        removed++;
-        byLang[l] = (byLang[l] ?? 0) + 1;
-      }
+      if (match) for (const l of w.langs) hit.add(l);
+    }
+    for (const l of hit) {
+      const p = resolve(DATA_DIR, cal, ver, l, year, md);
+      if (!existsSync(p)) continue;
+      if (!dryRun) rmSync(p, { recursive: true, force: true });
+      removed++;
+      byLang[l] = (byLang[l] ?? 0) + 1;
     }
   }
   return { changed, removed, byLang, done };

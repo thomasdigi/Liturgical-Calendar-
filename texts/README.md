@@ -31,6 +31,15 @@ merges these files into what DO reads, **section by section**:
    for a saint's day, `Sancti/MM-DD`) and makes only those again. `npx tsx scripts/localtexts.ts`
    lists them without changing anything.
 
+Divinum Officium first checks that a translated file exists before reading it. A file here that
+DO has in Latin but not in that language (for example `horas/Francais/SanctiM/01-06.txt`) is
+therefore never read. Put the text instead in the file that refers to it: there, the section with
+the line `@SanctiM/01-06:AntMatutinumM:2`, with that line replaced by the text.
+
+To find the days to make again, the build looks for the rarest Latin line of each section, so a
+section with text used all year (the Canon in a Communicantes) doesn't make every day again. It
+follows DO's references to other files (`@Tempora/Quad6-4`) to find that Latin.
+
 A new file with neither a Latin counterpart nor a date (say a new Common used by a new feast)
 can't be traced to its days, so every day in its language is made again.
 
