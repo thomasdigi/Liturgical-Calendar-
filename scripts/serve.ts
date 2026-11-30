@@ -12,6 +12,11 @@ import { DATA_DIR, getDay } from '../src/day.ts';
 import { getMonth, getYear } from '../src/summary.ts';
 import { getSearchMonth } from '../src/search.ts';
 import { buildIcs } from '../src/ical.ts';
+import { refreshForLocalTexts, useLocalTexts } from './localtexts.ts';
+
+// Our own texts (texts/) too; days built before a text changed are made again.
+useLocalTexts();
+refreshForLocalTexts().done();
 import { buildVotiveMass, votiveMassPath, VOTIVE_MASSES, type VotiveMassId } from '../src/votivemass.ts';
 
 const WEB = resolve(import.meta.dirname, '../web');

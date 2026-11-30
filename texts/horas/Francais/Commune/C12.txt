@@ -1,0 +1,14 @@
+[Hymnus minor_]
+
+#Hymne
+v. Souvenez-vous, Créateur de toutes choses,
+Qu’autrefois vous avez pris
+La forme de notre corps,
+En naissant du sein sacré de la Vierge.
+_
+r. Marie, Mère de la grâce,
+Douce Mère de la clémence,
+Protégez-nous contre l’ennemi,
+Et recevez-nous à l’heure de la mort.
+_
+@Psalterium/Doxologies:Nat: s/^/r. /

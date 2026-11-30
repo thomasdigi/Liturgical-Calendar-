@@ -102,6 +102,11 @@ scripts/appendix.ts` writes `web/js/devotions/appendix/`). **Devotions in my cal
 (Settings, off by default): a line under the day's feast during the novenas and consecrations
 chosen (`web/js/novenas.js`).
 
+**Our own texts** (`texts/`, see `texts/README.md`): what Divinum Officium lacks (a missing
+translation, a feast, a whole office), in its own file format and layout. `scripts/perl/LocalTexts.pm`
+merges them into what it reads, section by section, without changing it; the build makes again
+only the days a new or changed text affects (`scripts/localtexts.ts`).
+
 **Votive Masses** (menu): Our Lady (its form for the season), St Joseph, the Passion, the
 Propagation of the Faith, the Pope; Masses for the Dead: the daily Requiem and the three Masses of
 All Souls. Built once per version and language (`src/votivemass.ts`, `data/votive/`).
