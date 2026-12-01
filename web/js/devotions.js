@@ -11,7 +11,7 @@ import { trackEvent } from './analytics.js';
 import { state } from './state.js';
 
 /** The devotions that have their page (the others are still to come). */
-export const BUILT = new Set(['via-petri', 'angelus', 'mercy', 'rosary', 'stations', 'appendix']);
+export const BUILT = new Set(['via-petri', 'angelus', 'mercy', 'rosary', 'stations', 'appendix', 'rubrics-mass', 'rubrics-office']);
 
 let mode = store.get('devotionLang', 'both'); // 'la' | 'native' | 'both'
 const native = () => uiLang(); // the app's language (en, de, fr, es, pt, or la)
@@ -98,6 +98,33 @@ async function appendixPage(T) {
   const { default: list } = await import(`./devotions/appendix/${part}.js`);
   return `<p class="feast-back"><button type="button" data-appendix="">‹ ${esc(t('Breviary appendix'))}</button></p>
     ${pair(entry[1], 'h2', 'ap-title')}${await blocks(list, T)}`;
+}
+
+/**
+ * The rubrics (menu → Rubrics): the documents and their chapters, or one chapter (with a button
+ * back to the list). Mass: the General Rubrics and those of the Missal; Office: the General
+ * Rubrics and those of the Breviary. Divinum Officium's English translation (scripts/rubrics.ts).
+ */
+const RUBRIC_DOCS = { 'rubrics-mass': ['general', 'missal'], 'rubrics-office': ['general', 'breviary'] };
+async function rubricsPage(id) {
+  $('dv-langs').hidden = true;
+  const docs = await Promise.all(RUBRIC_DOCS[id].map(async (d) => (await import(`./devotions/rubrics/${d}.js`)).default));
+  const [docId, chId] = (state.appendix || '').split(':');
+  const doc = docs.find((d) => d.id === docId);
+  const ch = doc?.chapters.find((c) => c.id === chId);
+  const englishOnly = uiLang() !== 'en' ? `<p class="hint rb-lang">${esc(t('The rubrics are given in English, the translation in Divinum Officium.'))}</p>` : '';
+  if (!ch) {
+    return `${englishOnly}${docs.map((d) => `<h2 class="rb-doc">${esc(t(d.title))}<i lang="la">${esc(d.latin)} · ${esc(t('nn. {n}', { n: d.numbers }))}</i></h2>
+      <ul class="votive-list appendix-list">${d.chapters.map((c) =>
+        `<li><button type="button" data-rubric="${d.id}:${c.id}"><span class="ap-name" lang="en">${esc(c.title)}</span><span aria-hidden="true">›</span></button></li>`).join('')}</ul>`).join('')}
+      <p class="cnote-foot">${esc(t('The 1960 rubrics (Code of Rubrics), in the English translation of Divinum Officium (from Seasoltz, The New Liturgy, 1966).'))}</p>`;
+  }
+  const i = doc.chapters.indexOf(ch);
+  const nav = (c, label) => (c ? `<button type="button" data-rubric="${doc.id}:${c.id}">${label}</button>` : '<span></span>');
+  return `<p class="feast-back"><button type="button" data-rubric="">‹ ${esc(id === 'rubrics-office' ? t('Office rubrics') : t('Mass rubrics'))}</button></p>
+    ${englishOnly}<p class="rb-from">${esc(t(doc.title))}</p>
+    <article class="rubrics-text" lang="en"><h2>${esc(ch.title)}</h2>${ch.html}</article>
+    <p class="rb-nav">${nav(doc.chapters[i - 1], `‹ ${esc(t('Previous'))}`)}${nav(doc.chapters[i + 1], `${esc(t('Next'))} ›`)}</p>`;
 }
 
 /** Eastertide for the Regina Caeli: Easter Sunday to the Saturday after Pentecost. */
@@ -244,6 +271,8 @@ export function initDevotions() {
     if (toneBtn) { tone = toneBtn.dataset.tone; store.set('chantTone', tone); return draw(); }
     const ap = e.target.closest('[data-appendix]');
     if (ap) { window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: 'appendix', appendix: ap.dataset.appendix } })); return; }
+    const rb = e.target.closest('[data-rubric]');
+    if (rb) { window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: current, appendix: rb.dataset.rubric } })); window.scrollTo(0, 0); return; }
     const set = e.target.closest('[data-set]');
     if (set) { rosarySet = set.dataset.set === todaysSet(T) ? '' : set.dataset.set; store.set('rosarySet', JSON.stringify({ set: rosarySet, day: isoToday() })); draw(); }
   });
@@ -271,11 +300,7 @@ async function draw() {
   $('dv-langs').hidden = !built || uiLang() === 'la';
   syncReminder(id);
   const body = $('devotion-body');
-  if (!built) {
-    // The rubrics are still being checked before they are added.
-    body.innerHTML = id.startsWith('rubrics') ? `<p class="hint">${esc(t('The rubrics will be added here once they have been checked.'))}</p>` : '';
-    return;
-  }
+  if (!built) { body.innerHTML = ''; return; }
   const nat = UI_LANGS.find((l) => l.id === uiLang());
   $('dv-native').textContent = nat?.label ?? 'English';
   $('dv-native').lang = nat?.id ?? 'en';
@@ -283,7 +308,7 @@ async function draw() {
   texts ??= await import('./devotions/texts.js');
   const T = texts;
   const html = id === 'via-petri' ? await blocks(T.VIA_PETRI, T) : id === 'angelus' ? await angelusPage(T)
-    : id === 'stations' ? await blocks(T.STATIONS_OF_THE_CROSS, T) : id === 'appendix' ? await appendixPage(T) : guidePage(id, T);
+    : id === 'stations' ? await blocks(T.STATIONS_OF_THE_CROSS, T) : id === 'appendix' ? await appendixPage(T) : id.startsWith('rubrics') ? await rubricsPage(id) : guidePage(id, T);
   if (seq !== drawSeq) return;
   body.innerHTML = html;
   body.dataset.devotion = id;

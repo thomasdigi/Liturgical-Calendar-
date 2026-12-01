@@ -913,6 +913,8 @@ kbd { display: inline-block; min-width: 1.6em; padding: 1px 5px; border: 1px sol
   #booklet-print .feast { text-align: center; font-weight: 700; font-size: 13pt; margin: 0; }
   #booklet-print .rank, #booklet-print .com { text-align: center; color: #444; margin: 2pt 0; font-size: 10pt; }
   #booklet-print h2 { font-size: 13pt; color: #8b1a14; border-bottom: .6pt solid #999; margin: 14pt 0 4pt; break-after: avoid; }
+  #booklet-print h2 .vnh { font-size: 10pt; font-weight: normal; font-style: italic; color: #555; margin-left: 8pt; }
+  #booklet-print .orn { text-align: center; color: #a31d16; margin: 2pt 0 6pt; }
   #booklet-print h3 { font: 600 8.5pt sans-serif; text-transform: uppercase; letter-spacing: .06em; color: #8b1a14; margin: 9pt 0 3pt; break-after: avoid; }
   #booklet-print h3 .vnh { color: #666; }
   #booklet-print .la { margin: 0 0 3pt; }
@@ -982,3 +984,29 @@ header.top[hidden] { display: none; }
 .novenaline { margin: 6px 0 0; display: flex; flex-direction: column; align-items: center; gap: 2px; color: var(--accent-ink); font: italic 14px var(--sans); }
 .novenaline[hidden], .novena-list[hidden] { display: none; }
 .novena-list { border: 0; padding: 0; margin: 8px 0 0; display: grid; gap: 4px; }
+
+/* Sacristan: Masses of saints (Cum sanctissima) */
+.cs-card h3 { font: 600 13px var(--sans); text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 14px 0 6px; }
+.cs-why { font-family: var(--sans); font-size: 15px; display: grid; grid-template-columns: 22px 1fr; column-gap: 6px; }
+.cs-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.cs-list li { display: grid; gap: 2px; padding-bottom: 8px; border-bottom: 1px solid var(--rule); }
+.cs-list li:last-child { border-bottom: 0; }
+.cs-name { font-size: 16px; }
+.cs-how { font-family: var(--sans); font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.cs-how .swatch { flex: none; }
+.cs-not .cs-how { font-style: italic; }
+.cs-more > summary { cursor: pointer; font: 600 13px var(--sans); text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 14px 0 6px; }
+
+/* Rubrics (menu → Rubrics) */
+.rb-doc { font-size: 19px; margin: 22px 0 8px; }
+.rb-doc i { display: block; font-size: 14px; font-weight: normal; color: var(--muted); margin-top: 2px; }
+.rb-from { font-family: var(--sans); font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 6px 0 0; }
+.rubrics-text h2 { font-size: 21px; margin: 6px 0 14px; }
+.rubrics-text h3 { font-size: 17px; margin: 22px 0 8px; color: var(--rubric); }
+.rubrics-text h4 { font-size: 15px; margin: 18px 0 6px; font-style: italic; }
+.rubrics-text p { margin: 0 0 12px; line-height: 1.6; text-align: justify; hyphens: auto; }
+.rubrics-text .rn { color: var(--rubric); font-weight: 700; }
+.rubrics-text .ri { display: block; padding-left: 1.4em; text-indent: -1em; margin-top: 4px; }
+.rb-nav { display: flex; justify-content: space-between; gap: 12px; margin: 20px 0; }
+.rb-nav button, .rb-nav span { flex: 1; }
+.rb-nav button:last-child { text-align: right; }
