@@ -552,7 +552,6 @@ export default {
  "A feria of the III class (Lent, Passiontide, Advent…): the Masses of saints are not allowed (Rubrics of the Missal 303 b).": "Feria III classis (Quadragesimae, Passionis, Adventus…): Missae de Sanctis non permittuntur (RGMR 303 b).",
  "One of the 70 III class feasts that cannot be impeded (Cum sanctissima n. 8): only its Mass. The Mass of another III class feast commemorated today may still be said (Rubrics of the Missal 303 a).": "Unum ex 70 festis III classis quae impediri non possunt (Cum sanctissima n. 8): tantum eius Missa. Missa tamen alius festi III classis hodie commemorati dici potest (RGMR 303 a).",
  "A III class feast not among the 70 that cannot be impeded: the Mass of a saint of the Martyrology, of a commemoration, or of a saint canonized after 1960 may be said instead (Cum sanctissima nn. 1–2).": "Festum III classis non inter 70 quae impediri non possunt: eius loco dici potest Missa de Sancto Martyrologii, de commemoratione, vel de Sancto post annum 1960 canonizato (Cum sanctissima nn. 1–2).",
- "The Common of each saint of the Martyrology is read from its entry (Martyr, Bishop, Virgin…): check the Martyrology when in doubt. A proper Mass “for certain places” may be used instead of the Common. Not in churches with only one Mass when a conventual or Rogation Mass is due (Rubrics of the Missal 304).": "Commune cuiusque Sancti Martyrologii ex eius elogio sumitur (Martyr, Episcopus, Virgo…): in dubio Martyrologium inspiciatur. Loco Communis sumi potest Missa propria «pro aliquibus locis». Non in ecclesiis unius Missae, cum Missa conventualis vel Rogationum debetur (RGMR 304).",
  "Common of Supreme Pontiffs": "Commune Summorum Pontificum",
  "Common of Supreme Pontiffs (a Martyr)": "Commune Summorum Pontificum (Martyr)",
  "Common of a Martyr Bishop": "Commune unius Martyris Pontificis",
@@ -562,12 +561,13 @@ export default {
  "Common of Doctors": "Commune Doctorum",
  "Common of a Confessor not a Bishop": "Commune Confessoris non Pontificis",
  "Common of Abbots": "Commune Abbatum",
- "Common of Confessors (prayers in the plural)": "Commune Confessorum (orationes in plurali)",
  "Common of a Virgin Martyr": "Commune Virginis et Martyris",
  "Common of a Virgin not a Martyr": "Commune Virginis tantum",
  "Common of a Martyr not a Virgin": "Commune unius Martyris non Virginis",
  "Common of Holy Women, neither Virgin nor Martyr": "Commune nec Virginis nec Martyris",
  "Roman Martyrology (2004): the saints, from the list of GCatholic. Blesseds are left out: their Mass needs a particular grant.": "Martyrologium Romanum (2004): Sancti, ex indice GCatholic. Beati omittuntur: eorum Missa peculiarem concessionem requirit.",
- "Common of a Virgin Martyr, or of a Martyr not a Virgin, as she was": "Commune Virginis et Martyris, vel unius Martyris non Virginis, prout fuit",
- "Common of a Virgin, or of Holy Women, as she was": "Commune Virginis, vel nec Virginis nec Martyris, prout fuit"
+ "Check the Martyrology: the Mass and colour can’t be told for certain from this entry.": "Inspice Martyrologium: Missa et color ex hoc elogio certo non colliguntur.",
+ "The Masses that may be said": "Missae quae dici possunt",
+ "The Common of each saint of the Martyrology is read from its entry (Martyr, Bishop, Virgin…); where it isn’t certain, none is given. A proper Mass “for certain places” may be used instead of the Common. Not in churches with only one Mass when a conventual or Rogation Mass is due (Rubrics of the Missal 304).": "Commune cuiusque Sancti Martyrologii ex eius elogio sumitur (Martyr, Episcopus, Virgo…); ubi certum non est, nullum datur. Loco Communis sumi potest Missa propria «pro aliquibus locis». Non in ecclesiis unius Missae, cum Missa conventualis vel Rogationum debetur (RGMR 304).",
+ "Details": "Singula"
 };

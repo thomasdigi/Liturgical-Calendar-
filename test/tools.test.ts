@@ -73,7 +73,7 @@ describe('the Common of a saint of the Martyrology (2004)', () => {
     expect(classify('Saint Monica, widow')).toBe('w');
     expect(classify('Saint Helena, mother of Emperor Constantine')).toBe('w');
     expect(classify('Saint Josephine Bakhita, Canossian virgin')).toBe('v');
-    expect(classify('Saint Prisca, martyr at Rome')).toBe('fm');
+    expect(classify('Saint Prisca, martyr at Rome')).toBe('?');
     expect(classify('Saint Luca, abbot')).toBe('a');
     expect(classify('Saint Thomas Aquinas, Dominican priest and doctor of the Church')).toBe('d');
     expect(classify('Saints Simon and Jude, apostles')).toBe('apr');

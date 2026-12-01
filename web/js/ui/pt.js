@@ -552,7 +552,6 @@ export default {
  "A feria of the III class (Lent, Passiontide, Advent…): the Masses of saints are not allowed (Rubrics of the Missal 303 b).": "Féria de III classe (Quaresma, Paixão, Advento…): não se permitem missas de santos (Rubricas do Missal 303 b).",
  "One of the 70 III class feasts that cannot be impeded (Cum sanctissima n. 8): only its Mass. The Mass of another III class feast commemorated today may still be said (Rubrics of the Missal 303 a).": "Uma das 70 festas de III classe que não podem ser impedidas (Cum sanctissima n. 8): só a sua missa. A missa de outra festa de III classe comemorada hoje continua permitida (Rubricas do Missal 303 a).",
  "A III class feast not among the 70 that cannot be impeded: the Mass of a saint of the Martyrology, of a commemoration, or of a saint canonized after 1960 may be said instead (Cum sanctissima nn. 1–2).": "Festa de III classe que não está entre as 70 que não podem ser impedidas: em seu lugar pode dizer-se a missa de um santo do Martirológio, de uma comemoração ou de um santo canonizado depois de 1960 (Cum sanctissima nn. 1–2).",
- "The Common of each saint of the Martyrology is read from its entry (Martyr, Bishop, Virgin…): check the Martyrology when in doubt. A proper Mass “for certain places” may be used instead of the Common. Not in churches with only one Mass when a conventual or Rogation Mass is due (Rubrics of the Missal 304).": "O comum de cada santo do Martirológio é deduzido do seu elogio (mártir, bispo, virgem…): em caso de dúvida, consulte o Martirológio. Pode usar-se uma missa própria «para certos lugares» em vez do comum. Não em igrejas com uma só missa quando é devida a missa conventual ou das Rogações (Rubricas do Missal 304).",
  "Common of Supreme Pontiffs": "Comum dos Sumos Pontífices",
  "Common of Supreme Pontiffs (a Martyr)": "Comum dos Sumos Pontífices (mártir)",
  "Common of a Martyr Bishop": "Comum de um mártir bispo",
@@ -562,12 +561,13 @@ export default {
  "Common of Doctors": "Comum dos doutores",
  "Common of a Confessor not a Bishop": "Comum de um confessor não bispo",
  "Common of Abbots": "Comum dos abades",
- "Common of Confessors (prayers in the plural)": "Comum dos confessores (orações no plural)",
  "Common of a Virgin Martyr": "Comum de uma virgem mártir",
  "Common of a Virgin not a Martyr": "Comum de uma virgem não mártir",
  "Common of a Martyr not a Virgin": "Comum de uma mártir não virgem",
  "Common of Holy Women, neither Virgin nor Martyr": "Comum de santas mulheres, nem virgens nem mártires",
  "Roman Martyrology (2004): the saints, from the list of GCatholic. Blesseds are left out: their Mass needs a particular grant.": "Martirológio romano (2004): os santos, segundo a lista de GCatholic. Os beatos são omitidos: a sua missa requer uma concessão particular.",
- "Common of a Virgin Martyr, or of a Martyr not a Virgin, as she was": "Comum de uma virgem mártir, ou de uma mártir não virgem, conforme o caso",
- "Common of a Virgin, or of Holy Women, as she was": "Comum de uma virgem, ou de santas mulheres, conforme o caso"
+ "Check the Martyrology: the Mass and colour can’t be told for certain from this entry.": "Consulte o Martirológio: a missa e a cor não se deduzem com certeza deste elogio.",
+ "The Masses that may be said": "As missas permitidas",
+ "The Common of each saint of the Martyrology is read from its entry (Martyr, Bishop, Virgin…); where it isn’t certain, none is given. A proper Mass “for certain places” may be used instead of the Common. Not in churches with only one Mass when a conventual or Rogation Mass is due (Rubrics of the Missal 304).": "O comum de cada santo do Martirológio é deduzido do seu elogio (mártir, bispo, virgem…); quando não é certo, não se indica. Pode usar-se uma missa própria «para certos lugares» em vez do comum. Não em igrejas com uma só missa quando é devida a missa conventual ou das Rogações (Rubricas do Missal 304).",
+ "Details": "Pormenores"
 };

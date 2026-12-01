@@ -134,6 +134,8 @@ async function saintsCard(m) {
   const swatch = (c) => `<span class="swatch" style="background:${COLORS[c]}" title="${esc(t(COLOR_NAMES[c]))}"></span>`;
   const mass = (code) => {
     const c = COMMONS[code];
+    // Not certain from the entry: no Mass or colour, only a note.
+    if (!c) return `<span class="cs-check">${esc(t('Check the Martyrology: the Mass and colour can’t be told for certain from this entry.'))}</span>`;
     const introit = pasch && c.paschal ? c.paschal : c.introit;
     return `${swatch(c.color)} <span class="cs-mass">${esc(t(c.name))}${introit ? ` · <i lang="la">${esc(introit)}</i>` : ''} · ${esc(t(COLOR_NAMES[c.color]))}</span>`;
   };
@@ -152,7 +154,7 @@ async function saintsCard(m) {
   }
   if (cs.ok) {
     if (fresh.length) lists.push(`<h3>${t('Canonized after 1960')}</h3><ul class="cs-list">${fresh.map((s) => item(`${s.name[lang] ?? s.name.en} (${s.year})`, mass(s.common))).join('')}</ul>`);
-    if (saints.length) lists.push(`<details class="cs-more"${saints.length <= 6 ? ' open' : ''}><summary>${t('In the Roman Martyrology (2004) today ({n})', { n: saints.length })}</summary><ul class="cs-list">${saints.map(([name, code]) => item(name, mass(code))).join('')}</ul><p class="cs-src">${t('Roman Martyrology (2004): the saints, from the list of GCatholic. Blesseds are left out: their Mass needs a particular grant.')}</p></details>`);
+    if (saints.length) lists.push(`<h3>${t('In the Roman Martyrology (2004) today ({n})', { n: saints.length })}</h3><ul class="cs-list">${saints.map(([name, code]) => item(name, mass(code))).join('')}</ul><p class="cs-src">${t('Roman Martyrology (2004): the saints, from the list of GCatholic. Blesseds are left out: their Mass needs a particular grant.')}</p>`);
   } else if (fresh.length) {
     lists.push(`<h3>${t('Canonized after 1960')}</h3><ul class="cs-list cs-not">${fresh.map((s) => item(`${s.name[lang] ?? s.name.en} (${s.year})`, `${t('Not today: the day does not allow it.')}`)).join('')}</ul>`);
   }
@@ -160,7 +162,10 @@ async function saintsCard(m) {
     <section class="ccard cs-card">
       <h2>${t('Masses of saints (Cum sanctissima)')}</h2>
       <p class="cs-why ${cs.ok ? 'ok' : 'no'}">${cs.ok ? '<span class="rule-ok" aria-hidden="true">✓</span>' : '<span class="rule-no" aria-hidden="true">⦸</span>'} ${esc(t(cs.why))}</p>
-      ${lists.join('')}
-      <p class="cnote-foot">${t('The Common of each saint of the Martyrology is read from its entry (Martyr, Bishop, Virgin…): check the Martyrology when in doubt. A proper Mass “for certain places” may be used instead of the Common. Not in churches with only one Mass when a conventual or Rogation Mass is due (Rubrics of the Missal 304).')}</p>
+      <details class="cs-all">
+        <summary>${t(cs.ok ? 'The Masses that may be said' : 'Details')}</summary>
+        ${lists.join('')}
+        <p class="cnote-foot">${t('The Common of each saint of the Martyrology is read from its entry (Martyr, Bishop, Virgin…); where it isn’t certain, none is given. A proper Mass “for certain places” may be used instead of the Common. Not in churches with only one Mass when a conventual or Rogation Mass is due (Rubrics of the Missal 304).')}</p>
+      </details>
     </section>`;
 }

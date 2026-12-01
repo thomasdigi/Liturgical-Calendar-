@@ -996,7 +996,7 @@ header.top[hidden] { display: none; }
 .cs-how .swatch { margin-top: 2px; }
 .cs-how .swatch { flex: none; }
 .cs-not .cs-how { font-style: italic; }
-.cs-more > summary { cursor: pointer; font: 600 13px var(--sans); text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 14px 0 6px; }
+.cs-all > summary { cursor: pointer; font: 600 13px var(--sans); text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 14px 0 6px; }
 
 /* Rubrics (menu → Rubrics) */
 .rb-doc { font-size: 19px; margin: 22px 0 8px; }
@@ -1012,3 +1012,9 @@ header.top[hidden] { display: none; }
 .rb-nav button, .rb-nav span { flex: 1; }
 .rb-nav button:last-child { text-align: right; }
 .cs-src { font-family: var(--sans); font-size: 12px; color: var(--muted); margin: 8px 0 0; }
+
+.cs-all > summary { list-style: none; display: flex; align-items: center; gap: 8px; }
+.cs-all > summary::-webkit-details-marker { display: none; }
+.cs-all > summary::before { content: '›'; font-size: 20px; line-height: 1; transition: transform .15s; }
+.cs-all[open] > summary::before { transform: rotate(90deg); }
+.cs-check { grid-column: 1 / -1; font-style: italic; }

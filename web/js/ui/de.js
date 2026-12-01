@@ -552,7 +552,6 @@ export default {
  "A feria of the III class (Lent, Passiontide, Advent…): the Masses of saints are not allowed (Rubrics of the Missal 303 b).": "Ein Wochentag III. Klasse (Fastenzeit, Passionszeit, Advent…): Messen von Heiligen sind nicht erlaubt (Rubriken des Messbuchs 303 b).",
  "One of the 70 III class feasts that cannot be impeded (Cum sanctissima n. 8): only its Mass. The Mass of another III class feast commemorated today may still be said (Rubrics of the Missal 303 a).": "Eines der 70 Feste III. Klasse, die nicht verdrängt werden können (Cum sanctissima Nr. 8): nur seine Messe. Die Messe eines anderen heute kommemorierten Festes III. Klasse ist dennoch erlaubt (Rubriken des Messbuchs 303 a).",
  "A III class feast not among the 70 that cannot be impeded: the Mass of a saint of the Martyrology, of a commemoration, or of a saint canonized after 1960 may be said instead (Cum sanctissima nn. 1–2).": "Ein Fest III. Klasse, das nicht zu den 70 unverdrängbaren gehört: statt seiner kann die Messe eines Heiligen des Martyrologiums, einer Kommemoration oder eines nach 1960 heiliggesprochenen Heiligen gefeiert werden (Cum sanctissima Nr. 1–2).",
- "The Common of each saint of the Martyrology is read from its entry (Martyr, Bishop, Virgin…): check the Martyrology when in doubt. A proper Mass “for certain places” may be used instead of the Common. Not in churches with only one Mass when a conventual or Rogation Mass is due (Rubrics of the Missal 304).": "Das Commune jedes Heiligen des Martyrologiums wird aus seinem Eintrag gelesen (Märtyrer, Bischof, Jungfrau…): im Zweifel das Martyrologium prüfen. Statt des Commune kann eine Eigenmesse „für bestimmte Orte“ genommen werden. Nicht in Kirchen mit nur einer Messe, wenn eine Konvents- oder Bittmesse fällig ist (Rubriken des Messbuchs 304).",
  "Common of Supreme Pontiffs": "Commune der Päpste",
  "Common of Supreme Pontiffs (a Martyr)": "Commune der Päpste (Märtyrer)",
  "Common of a Martyr Bishop": "Commune eines Märtyrerbischofs",
@@ -562,12 +561,13 @@ export default {
  "Common of Doctors": "Commune der Kirchenlehrer",
  "Common of a Confessor not a Bishop": "Commune eines Bekenners, der nicht Bischof war",
  "Common of Abbots": "Commune der Äbte",
- "Common of Confessors (prayers in the plural)": "Commune der Bekenner (Gebete in der Mehrzahl)",
  "Common of a Virgin Martyr": "Commune einer jungfräulichen Märtyrin",
  "Common of a Virgin not a Martyr": "Commune einer Jungfrau, die nicht Märtyrin war",
  "Common of a Martyr not a Virgin": "Commune einer Märtyrin, die nicht Jungfrau war",
  "Common of Holy Women, neither Virgin nor Martyr": "Commune heiliger Frauen, weder Jungfrau noch Märtyrin",
  "Roman Martyrology (2004): the saints, from the list of GCatholic. Blesseds are left out: their Mass needs a particular grant.": "Römisches Martyrologium (2004): die Heiligen, nach der Liste von GCatholic. Selige sind ausgelassen: ihre Messe bedarf einer besonderen Erlaubnis.",
- "Common of a Virgin Martyr, or of a Martyr not a Virgin, as she was": "Commune einer jungfräulichen Märtyrin oder einer Märtyrin, die nicht Jungfrau war, je nachdem",
- "Common of a Virgin, or of Holy Women, as she was": "Commune einer Jungfrau oder heiliger Frauen, je nachdem"
+ "Check the Martyrology: the Mass and colour can’t be told for certain from this entry.": "Im Martyrologium nachsehen: Messe und Farbe lassen sich aus diesem Eintrag nicht sicher bestimmen.",
+ "The Masses that may be said": "Die erlaubten Messen",
+ "The Common of each saint of the Martyrology is read from its entry (Martyr, Bishop, Virgin…); where it isn’t certain, none is given. A proper Mass “for certain places” may be used instead of the Common. Not in churches with only one Mass when a conventual or Rogation Mass is due (Rubrics of the Missal 304).": "Das Commune jedes Heiligen des Martyrologiums wird aus seinem Eintrag gelesen (Märtyrer, Bischof, Jungfrau…); wo es nicht sicher ist, wird keines angegeben. Statt des Commune kann eine Eigenmesse „für bestimmte Orte“ genommen werden. Nicht in Kirchen mit nur einer Messe, wenn eine Konvents- oder Bittmesse fällig ist (Rubriken des Messbuchs 304).",
+ "Details": "Einzelheiten"
 };

@@ -77,13 +77,10 @@ export const COMMONS = {
   d: { name: 'Common of Doctors', introit: 'In medio Ecclesiae', color: 'white' },
   c: { name: 'Common of a Confessor not a Bishop', introit: 'Os iusti · Iustus ut palma', color: 'white' },
   a: { name: 'Common of Abbots', introit: 'Os iusti', color: 'white' },
-  cc: { name: 'Common of Confessors (prayers in the plural)', introit: 'Os iusti · Statuit', color: 'white' },
   vm: { name: 'Common of a Virgin Martyr', introit: 'Loquebar · Me exspectaverunt', color: 'red' },
   v: { name: 'Common of a Virgin not a Martyr', introit: 'Dilexisti · Vultum tuum', color: 'white' },
   wm: { name: 'Common of a Martyr not a Virgin', introit: 'Me exspectaverunt', color: 'red' },
   w: { name: 'Common of Holy Women, neither Virgin nor Martyr', introit: 'Cognovi', color: 'white' },
-  fm: { name: 'Common of a Virgin Martyr, or of a Martyr not a Virgin, as she was', introit: 'Me exspectaverunt · Loquebar', color: 'red' },
-  f: { name: 'Common of a Virgin, or of Holy Women, as she was', introit: 'Dilexisti · Cognovi', color: 'white' },
   apr: { name: 'Its own Mass in the Missal', introit: '', color: 'red' },
   apw: { name: 'Its own Mass in the Missal', introit: '', color: 'white' },
 };

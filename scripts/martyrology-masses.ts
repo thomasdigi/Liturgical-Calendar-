@@ -30,15 +30,13 @@ export type Common =
   | 'd' // Doctors: In medio
   | 'c' // a Confessor not a Bishop: Os iusti / Iustus ut palma
   | 'a' // Abbots: Os iusti
-  | 'cc' // several Confessors (no Common of its own: a Confessor's, the prayers in the plural)
+  | '?' // not certain from the entry: no Mass or colour is given, the reader is asked to check
   | 'vm' // a Virgin Martyr: Loquebar / Me exspectaverunt
   | 'v' // a Virgin not a Martyr: Dilexisti / Vultum tuum
   | 'wm' // a Martyr not a Virgin: Me exspectaverunt
   | 'w' // neither Virgin nor Martyr: Cognovi
   | 'apr' // an Apostle or Evangelist: the proper Mass in the Missal (red)
-  | 'apw' // St John, Apostle and Evangelist: the proper Mass (white)
-  | 'fm' // a woman Martyr, her state not given: a Virgin Martyr's or a Martyr's not a Virgin, as she was
-  | 'f'; // a woman, her state not given: a Virgin's or a Holy Woman's, as she was
+  | 'apw'; // St John, Apostle and Evangelist: the proper Mass (white)
 
 /** First names ending in -a that are men's ("Saint Luca", "Saint Beda"…), and women's names not ending in -a. */
 const MEN_A = new Set(['Andrea', 'Artema', 'Ascla', 'Attala', 'Barsamya', 'Battista', 'Beda', 'Besa', 'Eata', 'Elia', 'Elisha', 'Enda', 'Fachtna', 'Fandila', 'Gonzaga', 'Hosea', 'Jaoua', 'Josemaría', 'Joshua', 'Leoluca', 'Luca', 'Niceta', 'Nicola', 'Papa', 'Sandila', 'Sola', 'Tôma', 'Trasea', 'Witta', 'Zaccaria', 'Zama']);
@@ -76,14 +74,16 @@ export function classify(title: string): Common | null {
     if (martyr) return 'mm';
     if (virgin) return 'v';
     if (/doctors? of the church/i.test(role)) return 'd';
-    return 'cc';
+    return '?';
   }
   if (woman || virgin) {
     // Married or widowed: neither Virgin nor Martyr's Common; a religious: a Virgin's; else unknown.
     const married = /\b(widow|wife|mother|queen|empress|princess|countess|duchess|matron|married)\b/i.test(role);
     const religious = virgin || /\b(religious|nun|abbess|prioress|founder|foundress|sister|recluse|anchorite|consecrated)\b/i.test(role);
-    if (martyr) return virgin ? 'vm' : married ? 'wm' : 'fm';
-    return married ? 'w' : religious ? 'v' : 'f';
+    // A woman known only by her name, or whose state isn't given: not certain.
+    if (!virgin && !married && !WOMAN.test(role)) return '?';
+    if (martyr) return virgin ? 'vm' : married ? 'wm' : '?';
+    return married ? 'w' : religious ? 'v' : '?';
   }
   if (/\bpope\b/i.test(role)) return martyr ? 'popem' : 'pope';
   if (/\b(bishop|archbishop|patriarch|cardinal and bishop)\b/i.test(role)) {

@@ -31,10 +31,14 @@ merges these files into what DO reads, **section by section**:
    for a saint's day, `Sancti/MM-DD`) and makes only those again. `npx tsx scripts/localtexts.ts`
    lists them without changing anything.
 
-Divinum Officium first checks that a translated file exists before reading it. A file here that
-DO has in Latin but not in that language (for example `horas/Francais/SanctiM/01-06.txt`) is
-therefore never read. Put the text instead in the file that refers to it: there, the section with
-the line `@SanctiM/01-06:AntMatutinumM:2`, with that line replaced by the text.
+Divinum Officium first checks that a translated file exists before reading it, and otherwise
+takes the whole file from English. So for a file here that DO lacks in that language (for example
+`horas/Deutsch/Commune/C12A.txt`, `missa/Deutsch/Ordo/Prefationes.txt`), `LocalTexts.pm` puts an
+empty file of that name in DO's folder (never over one of DO's files). DO then reads it, as ours.
+The sections not given here still come from English, then Latin.
+
+A hymn section must start with an empty line before `#Hymnus`, as in DO's files; without it the
+hymn is left out.
 
 To find the days to make again, the build looks for the rarest Latin line of each section, so a
 section with text used all year (the Canon in a Communicantes) doesn't make every day again. It
@@ -54,6 +58,8 @@ can't be traced to its days, so every day in its language is made again.
 - French (`…/Francais/…`): Gospels and Epistles from the Crampon Bible; the rest translated for
   this app (Sirach 24 from the Vulgate). In `missa/Francais/Tempora/Quad6-0.txt` the Palm Sunday
   Passion, which Divinum Officium gave whole in one section, is split where the Latin splits it.
-- German (`…/Deutsch/…`): translated for this app (Job 19 from the Vulgate).
+- German (`…/Deutsch/…`): translated for this app from the Latin (Job and Proverbs from the
+  Vulgate; Luke from the Vulgate). The Mass prefaces, the Communicantes and the endings of the
+  prayers are new translations, not those of a printed German missal.
 
 Translations made for this app should be checked by a native speaker.
