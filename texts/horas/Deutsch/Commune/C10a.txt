@@ -1,0 +1,27 @@
+[Introitus]
+!Jes 45,8
+v. Tauet, Himmel, von oben, und ihr Wolken, regnet den Gerechten; die Erde tue sich auf und sprosse den Heiland hervor.
+!Ps 84,2
+Gesegnet hast du, o Herr, dein Land; gewendet hast du Jakobs Gefangenschaft.
+&Gloria
+v. Tauet, Himmel, von oben, und ihr Wolken, regnet den Gerechten; die Erde tue sich auf und sprosse den Heiland hervor.
+
+[Graduale]
+!Ps 23,7
+Hebt, ihr Fürsten, eure Tore, erhebt euch, ihr ewigen Pforten, daß einziehe der König der Herrlichkeit.
+!Ps 23,3-4
+Wer darf hinaufsteigen auf den Berg des Herrn? oder wer darf stehen an seiner heiligen Stätte? Wer unschuldige Hände hat und ein reines Herz. Alleluja, alleluja.
+!Lk 1,28
+Gegrüßet seist du, Maria, voll der Gnade, der Herr ist mit dir; du bist gebenedeit unter den Frauen. Alleluja.
+
+[Secreta]
+Befestige, o Herr, so bitten wir, in unseren Herzen die Geheimnisse des wahren Glaubens, damit wir, die wir den von der Jungfrau Empfangenen als wahren Gott und Menschen bekennen, durch die Kraft seiner heilbringenden Auferstehung zur ewigen Freude zu gelangen verdienen.
+$Per eundem
+
+[Communio]
+!Jes 7,14
+Siehe, die Jungfrau wird empfangen und einen Sohn gebären, und sein Name wird Emmanuel genannt werden.
+
+[Postcommunio]
+Deine Gnade, o Herr, gieße, so bitten wir, in unsere Herzen ein, damit wir, die wir durch die Botschaft des Engels die Menschwerdung Christi, deines Sohnes, erkannt haben, durch sein Leiden und Kreuz zur Herrlichkeit der Auferstehung geführt werden.
+$Per eundem

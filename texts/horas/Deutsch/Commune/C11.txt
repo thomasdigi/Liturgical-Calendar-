@@ -1,0 +1,60 @@
+[Introitus]
+!Sedulius
+v. Sei gegrüßt, heilige Mutter, du hast den König geboren, der Himmel und Erde regiert von Ewigkeit zu Ewigkeit.
+!Ps 44,2
+Mein Herz fließt über von froher Botschaft; ich weihe mein Lied dem König.
+&Gloria
+v. Sei gegrüßt, heilige Mutter, du hast den König geboren, der Himmel und Erde regiert von Ewigkeit zu Ewigkeit.
+
+[Lectio]
+Lesung aus dem Buch der Weisheit
+!Sir 24,14-16
+Von Anbeginn und vor den Zeiten bin ich erschaffen, und bis in die künftige Ewigkeit werde ich nicht aufhören, und im heiligen Zelte habe ich vor ihm gedient. So bin ich auf Sion fest gegründet worden, und in der geheiligten Stadt habe ich gleicherweise geruht, und in Jerusalem ist meine Macht. Und ich habe Wurzel geschlagen in dem geehrten Volke, im Anteil meines Gottes, seinem Erbe, und in der Fülle der Heiligen ist mein Aufenthalt.
+
+[Graduale]
+Gesegnet und verehrungswürdig bist du, Jungfrau Maria: ohne Verletzung deiner Reinheit bist du Mutter des Heilandes geworden.
+V. Jungfräuliche Gottesmutter, er, den das ganze Weltall nicht faßt, hat sich, Mensch geworden, in deinem Schoße eingeschlossen. Alleluja, alleluja.
+V. Nach der Geburt bist du, o Jungfrau, unversehrt geblieben: Gottesgebärerin, bitte für uns. Alleluja.
+
+[Graduale] (tempore Adventus)
+Gesegnet und verehrungswürdig bist du, Jungfrau Maria: ohne Verletzung deiner Reinheit bist du Mutter des Heilandes geworden.
+V. Jungfräuliche Gottesmutter, er, den das ganze Weltall nicht faßt, hat sich, Mensch geworden, in deinem Schoße eingeschlossen. Alleluja, alleluja.
+!Lk 1,28
+Gegrüßet seist du, Maria, voll der Gnade, der Herr ist mit dir; du bist gebenedeit unter den Frauen. Alleluja.
+
+[GradualeP]
+Alleluja, alleluja.
+!Num 17,8
+v. Der Stab Jesse hat geblüht: die Jungfrau hat Gott und Mensch geboren: Gott hat den Frieden wiedergegeben, indem er in sich das Niedrigste mit dem Höchsten versöhnte. Alleluja.
+!Lk 1,28
+Gegrüßet seist du, Maria, voll der Gnade, der Herr ist mit dir; du bist gebenedeit unter den Frauen. Alleluja.
+
+[Tractus]
+Gesegnet und verehrungswürdig bist du, Jungfrau Maria: ohne Verletzung deiner Reinheit bist du Mutter des Heilandes geworden.
+V. Jungfräuliche Gottesmutter, er, den das ganze Weltall nicht faßt, hat sich, Mensch geworden, in deinem Schoße eingeschlossen.
+_
+!Tractus
+Freue dich, Jungfrau Maria, alle Irrlehren hast du allein überwunden.
+V. Du hast den Worten des Erzengels Gabriel geglaubt.
+V. Als Jungfrau hast du Gott und Mensch geboren, und nach der Geburt bist du, o Jungfrau, unversehrt geblieben.
+V. Gottesgebärerin, bitte für uns.
+
+[Evangelium]
+Aus dem heiligen Evangelium nach Lukas
+!Lk 11,27-28
+In jener Zeit, als Jesus zum Volke redete, erhob eine Frau aus der Menge ihre Stimme und sprach zu ihm: Selig der Leib, der dich getragen, und die Brust, die du gesogen hast. Er aber sprach: Ja, selig sind vielmehr, die das Wort Gottes hören und es befolgen.
+
+[Offertorium]
+!Lk 1,28; 1,42
+Gegrüßet seist du, Maria, voll der Gnade, der Herr ist mit dir; du bist gebenedeit unter den Frauen, und gebenedeit ist die Frucht deines Leibes. (Alleluja.)
+
+[Secreta]
+Durch deine Huld, o Herr, und auf die Fürsprache der seligen, allzeit reinen Jungfrau Maria gereiche uns diese Opfergabe zu dauerndem und gegenwärtigem Glück und Frieden.
+$Per Dominum
+
+[Communio]
+Selig der Schoß der Jungfrau Maria, der den Sohn des ewigen Vaters getragen hat. (Alleluja.)
+
+[Postcommunio]
+Wir haben, o Herr, die Hilfsmittel unseres Heiles empfangen; gewähre uns, so bitten wir, daß wir überall durch den Schutz der seligen, allzeit reinen Jungfrau Maria behütet werden, zu deren Verehrung wir dieses Opfer deiner Majestät dargebracht haben.
+$Per Dominum

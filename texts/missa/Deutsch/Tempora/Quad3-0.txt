@@ -1,0 +1,47 @@
+[Introitus]
+!Ps 24,15-16
+v. Meine Augen sind allezeit auf den Herrn gerichtet, denn er wird meine Füße aus der Schlinge ziehen; schau auf mich und erbarme dich meiner, denn ich bin einsam und arm.
+!Ps 24,1-2
+Zu dir, o Herr, erhebe ich meine Seele; mein Gott, auf dich vertraue ich; laß mich nicht zuschanden werden.
+&Gloria
+v. Meine Augen sind allezeit auf den Herrn gerichtet, denn er wird meine Füße aus der Schlinge ziehen; schau auf mich und erbarme dich meiner, denn ich bin einsam und arm.
+
+[Oratio]
+Wir bitten dich, allmächtiger Gott, schau auf die Wünsche der Demütigen und strecke zu unserem Schutze die Rechte deiner Majestät aus.
+$Per Dominum
+
+[Lectio]
+Lesung aus dem Brief des heiligen Apostels Paulus an die Epheser
+!Eph 5,1-9
+Brüder! Seid Nachahmer Gottes als geliebte Kinder und wandelt in der Liebe, wie auch Christus uns geliebt und sich selbst für uns hingegeben hat als Opfergabe und Schlachtopfer für Gott zum lieblichen Wohlgeruch. Unzucht aber und jede Art von Unreinigkeit oder Habsucht soll unter euch nicht einmal genannt werden, wie es Heiligen geziemt; auch nicht Schändlichkeit, albernes Geschwätz oder Possenreißerei, was sich nicht geziemt, sondern vielmehr Danksagung. Denn das sollt ihr wissen und verstehen, daß kein Unzüchtiger oder Unreiner oder Habsüchtiger, was ein Götzendienst ist, ein Erbe hat im Reiche Christi und Gottes. Niemand verführe euch mit eitlen Worten; denn um dieser Dinge willen kommt der Zorn Gottes über die Kinder des Unglaubens. Werdet also nicht ihre Mitgenossen. Denn ihr waret einst Finsternis, jetzt aber seid ihr Licht im Herrn. Wandelt als Kinder des Lichtes; denn die Frucht des Lichtes besteht in lauter Güte, Gerechtigkeit und Wahrheit.
+
+[Graduale]
+!Ps 9,20; 9,4
+Erhebe dich, o Herr, nicht soll der Mensch die Oberhand gewinnen; gerichtet sollen die Völker werden vor deinem Angesichte.
+V. Weil meine Feinde zurückweichen, werden sie straucheln und vor deinem Angesichte zugrunde gehen.
+_
+!Tractus
+!Ps 122,1-3
+Zu dir erhebe ich meine Augen, der du im Himmel wohnst.
+V. Siehe, wie die Augen der Knechte auf die Hände ihrer Herren schauen,
+V. und wie die Augen der Magd auf die Hände ihrer Herrin, so schauen unsere Augen auf den Herrn, unsern Gott, bis er sich unser erbarmt.
+V. Erbarme dich unser, o Herr, erbarme dich unser.
+
+[Evangelium]
+Aus dem heiligen Evangelium nach Lukas
+!Lk 11,14-28
+In jener Zeit trieb Jesus einen Teufel aus, und dieser war stumm. Als er den Teufel ausgetrieben hatte, redete der Stumme, und das Volk staunte. Einige aber von ihnen sagten: Durch Beelzebub, den Obersten der Teufel, treibt er die Teufel aus. Andere forderten, um ihn zu versuchen, ein Zeichen vom Himmel von ihm. Da er aber ihre Gedanken kannte, sprach er zu ihnen: Jedes Reich, das in sich selbst uneins ist, wird verwüstet, und ein Haus fällt über das andere. Wenn nun auch der Satan in sich selbst uneins ist, wie soll sein Reich bestehen? Denn ihr sagt, ich treibe durch Beelzebub die Teufel aus. Wenn ich aber durch Beelzebub die Teufel austreibe, durch wen treiben sie eure Söhne aus? Darum werden sie eure Richter sein. Wenn ich aber durch den Finger Gottes die Teufel austreibe, so ist ja das Reich Gottes zu euch gekommen. Wenn ein Starker in Waffen seinen Hof bewacht, so ist sein Besitz in Sicherheit. Wenn aber ein Stärkerer über ihn kommt und ihn besiegt, so nimmt er ihm alle seine Waffen weg, auf die er sich verließ, und verteilt seine Beute. Wer nicht mit mir ist, der ist wider mich, und wer nicht mit mir sammelt, der zerstreut. Wenn der unreine Geist von einem Menschen ausgefahren ist, so durchwandert er wasserlose Orte und sucht Ruhe; und da er sie nicht findet, spricht er: Ich will in mein Haus zurückkehren, aus dem ich ausgefahren bin. Und wenn er kommt, findet er es mit Besen gekehrt und geschmückt. Dann geht er hin und nimmt sieben andere Geister mit sich, die schlimmer sind als er, und sie ziehen ein und wohnen dort; und es wird mit jenem Menschen zuletzt ärger als zuvor. Als er dies sagte, erhob eine Frau aus dem Volke ihre Stimme und sprach zu ihm: Selig der Leib, der dich getragen, und die Brust, die du gesogen hast! Er aber sprach: Ja, selig sind vielmehr, die das Wort Gottes hören und es befolgen.
+
+[Communio]
+!Ps 83,4-5
+Der Sperling findet sich ein Haus und die Turteltaube ein Nest, wohin sie ihre Jungen lege: deine Altäre, o Herr der Heerscharen, mein König und mein Gott; selig, die in deinem Hause wohnen, in alle Ewigkeit werden sie dich loben.
+
+[Postcommunio]
+Sprich uns gnädig los, wir bitten dich, o Herr, von allen Verschuldungen und Gefahren, die du eines so großen Geheimnisses teilhaftig machst.
+$Per Dominum
+
+[Offertorium]
+@Tempora/Pent09-0
+
+[Secreta]
+@Tempora/Epi3-0:Secreta

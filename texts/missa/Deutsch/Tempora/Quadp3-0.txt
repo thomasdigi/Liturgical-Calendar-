@@ -1,0 +1,52 @@
+[Introitus]
+!Ps 30,3-4
+v. Sei mir ein schützender Gott und eine Stätte der Zuflucht, damit du mich rettest; denn meine Feste und meine Zuflucht bist du, und um deines Namens willen wirst du mich führen und mich ernähren.
+!Ps 30,2
+Auf dich, o Herr, hoffe ich; laß mich nicht zuschanden werden in Ewigkeit; in deiner Gerechtigkeit befreie und rette mich.
+&Gloria
+v. Sei mir ein schützender Gott und eine Stätte der Zuflucht, damit du mich rettest; denn meine Feste und meine Zuflucht bist du, und um deines Namens willen wirst du mich führen und mich ernähren.
+
+[Oratio]
+Erhöre gnädig, wir bitten dich, o Herr, unsere Bitten und behüte uns, von den Fesseln der Sünden befreit, vor allem Widrigen.
+$Per Dominum
+
+[Lectio]
+Lesung aus dem ersten Brief des heiligen Apostels Paulus an die Korinther
+!1 Kor 13,1-13
+Brüder! Wenn ich die Sprachen der Menschen und der Engel redete, hätte aber die Liebe nicht, so wäre ich wie tönendes Erz oder eine klingende Schelle. Und wenn ich die Gabe der Weissagung hätte und alle Geheimnisse wüßte und alle Erkenntnis besäße, und wenn ich allen Glauben hätte, so daß ich Berge versetzen könnte, hätte aber die Liebe nicht, so wäre ich nichts. Und wenn ich all meine Habe zur Speisung der Armen austeilte und meinen Leib hingäbe, so daß ich verbrannt würde, hätte aber die Liebe nicht, so nützte es mir nichts. Die Liebe ist langmütig, sie ist gütig; die Liebe eifert nicht, sie handelt nicht unbedacht, sie bläht sich nicht auf, sie ist nicht ehrgeizig, sie sucht nicht das Ihre, sie läßt sich nicht erbittern, sie denkt nichts Arges, sie freut sich nicht über das Unrecht, sie freut sich aber mit der Wahrheit; alles erträgt sie, alles glaubt sie, alles hofft sie, alles duldet sie. Die Liebe hört nimmer auf, ob auch die Weissagungen ein Ende nehmen, die Sprachen aufhören, die Erkenntnis vergehen wird. Denn Stückwerk ist unser Erkennen und Stückwerk unser Weissagen. Wenn aber das Vollkommene kommt, wird das Stückwerk aufhören. Als ich ein Kind war, redete ich wie ein Kind, dachte ich wie ein Kind, urteilte ich wie ein Kind; als ich aber ein Mann geworden war, legte ich ab, was kindlich war. Jetzt sehen wir durch einen Spiegel rätselhaft, dann aber von Angesicht zu Angesicht. Jetzt erkenne ich stückweise, dann aber werde ich erkennen, wie auch ich erkannt bin. Nun aber bleiben Glaube, Hoffnung, Liebe, diese drei; das größte aber unter ihnen ist die Liebe.
+
+[Graduale]
+!Ps 76,15; 76,16
+Du bist der Gott, der allein Wunder tut; du hast unter den Völkern deine Macht kundgetan.
+V. Du hast mit deinem Arme dein Volk erlöst, die Söhne Israels und Josephs.
+_
+!Tractus
+!Ps 99,1-2
+Jubelt Gott, alle Lande; dienet dem Herrn in Freude.
+V. Tretet vor sein Angesicht mit Frohlocken; wisset, daß der Herr selbst Gott ist.
+V. Er hat uns gemacht, und nicht wir selbst; wir aber sind sein Volk und die Schafe seiner Weide.
+
+[Evangelium]
+Aus dem heiligen Evangelium nach Lukas
+!Lk 18,31-43
+In jener Zeit nahm Jesus die Zwölf zu sich und sprach zu ihnen: Siehe, wir ziehen hinauf nach Jerusalem, und es wird alles in Erfüllung gehen, was durch die Propheten über den Menschensohn geschrieben ist. Denn er wird den Heiden überliefert, verspottet, gegeißelt und angespieen werden; und nachdem sie ihn gegeißelt haben, werden sie ihn töten, und am dritten Tage wird er auferstehen. Sie aber verstanden nichts von alledem; dieses Wort war ihnen verborgen, und sie begriffen nicht, was gesagt wurde. Es geschah aber, als er sich Jericho näherte, saß ein Blinder am Wege und bettelte. Als er das Volk vorüberziehen hörte, fragte er, was das sei. Man sagte ihm, Jesus von Nazareth gehe vorüber. Da rief er: Jesus, Sohn Davids, erbarme dich meiner! Die vorausgingen, fuhren ihn an, er solle schweigen. Er aber schrie noch viel mehr: Sohn Davids, erbarme dich meiner! Da blieb Jesus stehen und ließ ihn zu sich führen. Und als er nahe gekommen war, fragte er ihn: Was willst du, daß ich dir tue? Er sprach: Herr, daß ich sehe! Und Jesus sprach zu ihm: Sei sehend, dein Glaube hat dir geholfen. Und sogleich sah er und folgte ihm und pries Gott. Und das ganze Volk, das es sah, gab Gott die Ehre.
+
+[Offertorium]
+!Ps 118,12-13
+Gepriesen bist du, o Herr, lehre mich deine Satzungen; mit meinen Lippen habe ich alle Urteile deines Mundes verkündet.
+
+[Communio]
+!Ps 77,29-30
+Sie aßen und wurden reichlich satt, und was sie begehrten, brachte ihnen der Herr; sie wurden in ihrem Verlangen nicht getäuscht.
+
+[Postcommunio]
+Wir bitten dich, allmächtiger Gott, laß uns, die wir die himmlische Speise empfangen haben, durch sie gegen alles Widrige geschützt sein.
+$Per Dominum
+
+[Secreta]
+@Tempora/Epi3-0:Secreta
+
+[GradualeF]
+!Ps 76,15; 76,16
+Du bist der Gott, der allein Wunder tut; du hast unter den Völkern deine Macht kundgetan.
+V. Du hast mit deinem Arme dein Volk erlöst, die Söhne Israels und Josephs.

@@ -1,0 +1,34 @@
+[Oratio]
+Verleihe, wir bitten dich, allmächtiger Gott, daß wir allezeit auf das Vernünftige bedacht sind und, was dir wohlgefällig ist, in Wort und Tat vollbringen.
+$Per Dominum
+
+[Lectio]
+Lesung aus dem ersten Brief des heiligen Apostels Paulus an die Thessalonicher
+!1 Thess 1,2-10
+Brüder! Wir danken Gott allezeit für euch alle, indem wir in unseren Gebeten unablässig euer gedenken; wir erinnern uns an das Werk eures Glaubens, an die Mühe eurer Liebe und an die Standhaftigkeit eurer Hoffnung auf unsern Herrn Jesus Christus vor Gott, unserm Vater. Wir wissen ja, von Gott geliebte Brüder, um eure Auserwählung; denn unser Evangelium kam zu euch nicht allein im Worte, sondern auch in Kraft und im Heiligen Geiste und in voller Gewißheit; ihr wißt ja, wie wir um euretwillen unter euch gewesen sind. Und ihr seid unsere Nachahmer geworden und die des Herrn, indem ihr das Wort unter großer Trübsal mit der Freude des Heiligen Geistes aufnahmet, so daß ihr ein Vorbild geworden seid für alle Gläubigen in Mazedonien und Achaja. Denn von euch aus ist das Wort des Herrn erschollen, nicht nur in Mazedonien und Achaja, sondern an jedem Orte ist euer Glaube an Gott bekannt geworden, so daß wir nichts darüber zu sagen brauchen. Denn sie selbst erzählen von uns, welchen Eingang wir bei euch gefunden haben und wie ihr euch von den Götzen zu Gott bekehrt habt, um dem lebendigen und wahren Gott zu dienen und seinen Sohn vom Himmel zu erwarten, den er von den Toten auferweckt hat, Jesus, der uns vor dem kommenden Zorne errettet hat.
+
+[Evangelium]
+Aus dem heiligen Evangelium nach Matthäus
+!Mt 13,31-35
+In jener Zeit trug Jesus dem Volke dieses Gleichnis vor: Das Himmelreich ist gleich einem Senfkorn, das ein Mensch nahm und auf seinen Acker säte. Dieses ist zwar das kleinste unter allen Samenkörnern; wenn es aber herangewachsen ist, so ist es größer als alle Gartengewächse und wird zu einem Baume, so daß die Vögel des Himmels kommen und in seinen Zweigen wohnen. Ein anderes Gleichnis sagte er ihnen: Das Himmelreich ist gleich einem Sauerteig, den eine Frau nahm und unter drei Maß Mehl verbarg, bis das Ganze durchsäuert war. Dies alles redete Jesus in Gleichnissen zum Volke, und ohne Gleichnisse redete er nicht zu ihnen, damit erfüllt würde, was durch den Propheten gesagt worden ist, der da spricht: Ich will meinen Mund auftun in Gleichnissen; ich will verkünden, was seit Grundlegung der Welt verborgen war.
+
+[Secreta]
+Diese Opfergabe, o Gott, reinige und erneuere uns, wir bitten dich, sie lenke und beschütze uns.
+$Per Dominum
+
+[Postcommunio]
+Mit himmlischen Wonnen gespeist, bitten wir dich, o Herr, laß uns allezeit nach dem verlangen, wodurch wir wahrhaft leben.
+$Per Dominum
+
+[Introitus]
+@Tempora/Epi3-0:Introitus
+
+[Graduale]
+@Tempora/Epi3-0:Graduale
+
+[Communio]
+@Tempora/Epi3-0:Communio
+
+[Offertorium]
+!Ps 117,16; 117,17
+Die Rechte des Herrn hat Machttaten vollbracht, die Rechte des Herrn hat mich erhöht; ich werde nicht sterben, sondern leben und die Werke des Herrn verkünden.

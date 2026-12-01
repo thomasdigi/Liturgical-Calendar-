@@ -1,0 +1,46 @@
+[Introitus]
+!Jes 66,10-11
+v. Freue dich, Jerusalem! Versammelt euch alle, die ihr sie liebt; frohlocket in Freude, die ihr in Trauer waret, damit ihr jubelt und euch sättigt an der Brust eures Trostes.
+!Ps 121,1
+Ich freute mich, als man mir sagte: Wir ziehen zum Hause des Herrn.
+&Gloria
+v. Freue dich, Jerusalem! Versammelt euch alle, die ihr sie liebt; frohlocket in Freude, die ihr in Trauer waret, damit ihr jubelt und euch sättigt an der Brust eures Trostes.
+
+[Oratio]
+Verleihe, wir bitten dich, allmächtiger Gott, daß wir, die wir nach dem Verdienste unserer Taten gezüchtigt werden, durch den Trost deiner Gnade aufatmen.
+$Per Dominum
+
+[Lectio]
+Lesung aus dem Brief des heiligen Apostels Paulus an die Galater
+!Gal 4,22-31
+Brüder! Es steht geschrieben, daß Abraham zwei Söhne hatte, einen von der Magd und einen von der Freien. Der von der Magd aber ist nach dem Fleische geboren, der von der Freien jedoch kraft der Verheißung. Das ist bildlich gesagt. Denn diese bedeuten zwei Bünde: der eine vom Berge Sinai, der zur Knechtschaft gebiert; das ist Agar. Denn der Sinai ist ein Berg in Arabien, der dem jetzigen Jerusalem entspricht, das mit seinen Kindern in Knechtschaft ist. Das Jerusalem droben aber ist frei, und das ist unsere Mutter. Denn es steht geschrieben: Freue dich, du Unfruchtbare, die du nicht gebierst; brich in Jubel aus und rufe, die du nicht in Wehen liegst; denn die Verlassene hat viel mehr Kinder als die, welche den Mann hat. Wir aber, Brüder, sind gleich Isaak Kinder der Verheißung. Doch wie damals der nach dem Fleische Geborene den nach dem Geiste Geborenen verfolgte, so auch jetzt. Was aber sagt die Schrift? Verstoße die Magd und ihren Sohn; denn der Sohn der Magd soll nicht Erbe sein mit dem Sohne der Freien. Also, Brüder, sind wir nicht Kinder der Magd, sondern der Freien, kraft der Freiheit, mit der Christus uns befreit hat.
+
+[Graduale]
+!Ps 121,1; 121,7
+Ich freute mich, als man mir sagte: Wir ziehen zum Hause des Herrn.
+V. Friede sei in deiner Macht und Überfluß in deinen Türmen.
+_
+!Tractus
+!Ps 124,1-2
+Die auf den Herrn vertrauen, sind wie der Berg Sion; nicht wankt in Ewigkeit, wer in Jerusalem wohnt.
+V. Berge sind rings um sie her, und der Herr ist rings um sein Volk von nun an bis in Ewigkeit.
+
+[Evangelium]
+Aus dem heiligen Evangelium nach Johannes
+!Joh 6,1-15
+In jener Zeit ging Jesus über das Galiläische Meer, das ist das Meer von Tiberias, und es folgte ihm eine große Menge, weil sie die Zeichen sahen, die er an den Kranken wirkte. Da stieg Jesus auf einen Berg und setzte sich dort mit seinen Jüngern nieder. Es war aber nahe das Pascha, das Fest der Juden. Als nun Jesus die Augen erhob und sah, daß eine sehr große Menge zu ihm kam, sprach er zu Philippus: Woher sollen wir Brot kaufen, damit diese zu essen haben? Das sagte er aber, um ihn zu prüfen; denn er selbst wußte, was er tun wollte. Philippus antwortete ihm: Für zweihundert Denare Brot reicht nicht hin, daß jeder auch nur ein wenig bekomme. Da sprach einer von seinen Jüngern, Andreas, der Bruder des Simon Petrus, zu ihm: Es ist ein Knabe hier, der hat fünf Gerstenbrote und zwei Fische; aber was ist das für so viele? Jesus sprach: Lasset die Leute sich lagern. Es war aber viel Gras an dem Orte. Da lagerten sich die Männer, an Zahl etwa fünftausend. Jesus nahm nun die Brote, dankte und teilte sie unter die, welche sich gelagert hatten; desgleichen auch von den Fischen, soviel sie wollten. Als sie aber satt waren, sprach er zu seinen Jüngern: Sammelt die übriggebliebenen Stücke, damit nichts verderbe. Da sammelten sie und füllten zwölf Körbe mit Stücken von den fünf Gerstenbroten, die denen übriggeblieben waren, die gegessen hatten. Als nun die Leute das Zeichen sahen, das Jesus gewirkt hatte, sprachen sie: Dieser ist wahrhaftig der Prophet, der in die Welt kommen soll. Da Jesus aber erkannte, daß sie kommen würden, um ihn mit Gewalt zum König zu machen, entwich er wiederum auf den Berg, er allein.
+
+[Offertorium]
+!Ps 134,3; 134,6
+Lobet den Herrn, denn er ist gütig; lobsinget seinem Namen, denn er ist lieblich; alles, was er wollte, hat er getan im Himmel und auf Erden.
+
+[Communio]
+!Ps 121,3-4
+Jerusalem, das gebaut ist als eine Stadt, die in sich fest geschlossen ist; dorthin zogen ja die Stämme hinauf, die Stämme des Herrn, deinen Namen zu preisen, o Herr.
+
+[Postcommunio]
+Gib uns, wir bitten dich, barmherziger Gott, daß wir deine heiligen Gaben, mit denen wir unablässig gesättigt werden, in aufrichtiger Ehrfurcht behandeln und allezeit gläubigen Herzens empfangen.
+$Per Dominum
+
+[Secreta]
+@Tempora/Quadp3-4:Secreta

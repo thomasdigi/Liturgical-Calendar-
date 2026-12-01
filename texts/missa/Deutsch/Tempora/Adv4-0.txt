@@ -1,0 +1,44 @@
+[Oratio]
+Biete auf, wir bitten dich, o Herr, deine Macht und komm, und hilf uns mit großer Kraft, damit die Huld deiner Versöhnung beschleunige, was unsere Sünden aufhalten, durch den Beistand deiner Gnade:
+$Qui vivis
+
+[Postcommunio]
+Wir haben die Gaben empfangen, o Herr; laß, so bitten wir, mit dem häufigen Empfang des Geheimnisses die Wirkung unseres Heiles wachsen.
+$Per Dominum
+
+[Introitus]
+!Jes 45,8
+v. Tauet, Himmel, von oben, und ihr Wolken, regnet den Gerechten; die Erde tue sich auf und sprosse den Heiland hervor.
+!Ps 18,2
+Die Himmel erzählen die Herrlichkeit Gottes, und das Firmament verkündet das Werk seiner Hände.
+&Gloria
+v. Tauet, Himmel, von oben, und ihr Wolken, regnet den Gerechten; die Erde tue sich auf und sprosse den Heiland hervor.
+
+[Lectio]
+Lesung aus dem ersten Brief des heiligen Apostels Paulus an die Korinther
+!1 Kor 4,1-5
+Brüder! So betrachte man uns als Diener Christi und Verwalter der Geheimnisse Gottes. Hier aber wird an den Verwaltern verlangt, daß einer treu befunden werde. Mir aber ist es das Geringste, von euch oder von einem menschlichen Gerichtstag gerichtet zu werden; ja, ich richte mich auch selbst nicht. Denn ich bin mir zwar nichts bewußt, aber dadurch bin ich nicht gerechtfertigt; der mich richtet, ist der Herr. Darum richtet nicht vor der Zeit, bis der Herr kommt, der auch das im Finstern Verborgene ans Licht bringen und die Ratschläge der Herzen offenbaren wird; und dann wird jedem sein Lob von Gott zuteil werden.
+
+[Graduale]
+!Ps 144,18; 144,21
+Nahe ist der Herr allen, die ihn anrufen, allen, die ihn in Wahrheit anrufen.
+V. Das Lob des Herrn soll mein Mund verkünden, und alles Fleisch preise seinen heiligen Namen. Alleluja, alleluja.
+V. Komm, o Herr, und säume nicht; löse die Missetaten deines Volkes Israel. Alleluja.
+
+[GradualeF]
+!Ps 144,18; 144,21
+Nahe ist der Herr allen, die ihn anrufen, allen, die ihn in Wahrheit anrufen.
+V. Das Lob des Herrn soll mein Mund verkünden, und alles Fleisch preise seinen heiligen Namen.
+
+[Offertorium]
+!Lk 1,28
+Gegrüßet seist du, Maria, voll der Gnade, der Herr ist mit dir; du bist gebenedeit unter den Frauen, und gebenedeit ist die Frucht deines Leibes.
+
+[Evangelium]
+@Tempora/Adv3-6
+
+[Secreta]
+@Tempora/Adv3-6:Secreta
+
+[Communio]
+@Commune/C10a:Communio

@@ -1,0 +1,33 @@
+[Evangelium]
+Aus dem heiligen Evangelium nach Matthäus
+!Mt 8,23-27
+In jener Zeit stieg Jesus in ein Schiff, und seine Jünger folgten ihm. Und siehe, es entstand ein großer Sturm auf dem Meere, so daß das Schiff von den Wellen bedeckt wurde; er aber schlief. Da traten seine Jünger zu ihm, weckten ihn und sprachen: Herr, rette uns, wir gehen zugrunde! Und Jesus sprach zu ihnen: Was seid ihr so furchtsam, ihr Kleingläubigen? Dann stand er auf, gebot den Winden und dem Meere, und es ward eine große Stille. Die Menschen aber verwunderten sich und sprachen: Wer ist dieser, daß ihm selbst die Winde und das Meer gehorchen?
+
+[Introitus]
+@Tempora/Epi3-0:Introitus
+
+[Graduale]
+@Tempora/Epi3-0:Graduale
+
+[Offertorium]
+@Tempora/Epi3-0:Offertorium
+
+[Communio]
+@Tempora/Epi3-0:Communio
+
+[Oratio]
+O Gott, du weißt, daß wir inmitten so großer Gefahren in unserer menschlichen Gebrechlichkeit nicht bestehen können; gib uns Heil an Seele und Leib, damit wir, was wir für unsere Sünden leiden, mit deiner Hilfe überwinden.
+$Per Dominum
+
+[Lectio]
+Lesung aus dem Brief des heiligen Apostels Paulus an die Römer
+!Röm 13,8-10
+Brüder! Bleibet niemand etwas schuldig, außer daß ihr einander liebet; denn wer den Nächsten liebt, hat das Gesetz erfüllt. Denn das Gebot: Du sollst nicht ehebrechen, du sollst nicht töten, du sollst nicht stehlen, du sollst nicht falsches Zeugnis geben, du sollst nicht begehren, und wenn es noch ein anderes Gebot gibt, ist in diesem Worte zusammengefaßt: Du sollst deinen Nächsten lieben wie dich selbst. Die Liebe tut dem Nächsten nichts Böses. Die Liebe ist also die Erfüllung des Gesetzes.
+
+[Secreta]
+Verleihe, wir bitten dich, allmächtiger Gott, daß die dargebrachte Gabe dieses Opfers unsere Gebrechlichkeit von allem Bösen allezeit reinige und schütze.
+$Per Dominum
+
+[Postcommunio]
+Deine Gaben, o Gott, mögen uns von den irdischen Vergnügungen lösen und uns allezeit mit himmlischer Speise erneuern.
+$Per Dominum

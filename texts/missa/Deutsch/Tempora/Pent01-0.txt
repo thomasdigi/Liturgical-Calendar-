@@ -1,0 +1,40 @@
+[Introitus]
+@Tempora/Pent01-0r:Introitus
+
+[Oratio]
+Allmächtiger, ewiger Gott, du hast deinen Dienern verliehen, im Bekenntnis des wahren Glaubens die Herrlichkeit der ewigen Dreifaltigkeit zu erkennen und in der Macht der Majestät die Einheit anzubeten; wir bitten dich, laß uns durch die Festigkeit dieses Glaubens allezeit gegen alles Widrige geschützt sein.
+$Per Dominum
+
+[Lectio]
+Lesung aus dem Brief des heiligen Apostels Paulus an die Römer
+!Röm 11,33-36
+O Tiefe des Reichtums, der Weisheit und der Erkenntnis Gottes! Wie unbegreiflich sind seine Gerichte und wie unerforschlich seine Wege! Denn wer hat den Sinn des Herrn erkannt? Oder wer ist sein Ratgeber gewesen? Oder wer hat ihm zuerst etwas gegeben, daß es ihm vergolten werden müßte? Denn aus ihm und durch ihn und in ihm ist alles; ihm sei Ehre in Ewigkeit. Amen.
+
+[Graduale]
+!Dan 3,55-56
+Gepriesen bist du, o Herr, der du die Tiefen schaust und über den Cherubim thronst.
+V. Gepriesen bist du, o Herr, am Gewölbe des Himmels und lobwürdig in Ewigkeit. Alleluja, alleluja.
+!Dan 3,52
+V. Gepriesen bist du, o Herr, Gott unserer Väter, und lobwürdig in Ewigkeit. Alleluja.
+
+[Evangelium]
+Aus dem heiligen Evangelium nach Matthäus
+!Mt 28,18-20
+In jener Zeit sprach Jesus zu seinen Jüngern: Mir ist alle Gewalt gegeben im Himmel und auf Erden. Gehet also hin und lehret alle Völker und taufet sie im Namen des Vaters und des Sohnes und des Heiligen Geistes, und lehret sie alles halten, was ich euch geboten habe. Und siehe, ich bin bei euch alle Tage bis zum Ende der Welt.
+
+[Offertorium]
+!Tob 12,6
+Gepriesen sei Gott der Vater und der eingeborene Sohn Gottes und auch der Heilige Geist; denn er hat uns seine Barmherzigkeit erwiesen.
+
+[Secreta]
+Heilige, wir bitten dich, o Herr, unser Gott, durch die Anrufung deines heiligen Namens die Opfergabe dieser Darbringung und mache durch sie uns selbst zu einer ewigen Gabe für dich.
+$Per Dominum
+
+[Communio]
+!Tob 12,6
+Wir preisen den Gott des Himmels und wollen ihn loben vor allen Lebenden; denn er hat uns seine Barmherzigkeit erwiesen.
+
+[Postcommunio]
+Der Empfang dieses Sakramentes, o Herr, unser Gott, und das Bekenntnis der ewigen heiligen Dreifaltigkeit und ihrer ungeteilten Einheit gereiche uns zum Heile des Leibes und der Seele.
+$Per Dominum
+

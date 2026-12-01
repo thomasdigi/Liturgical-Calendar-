@@ -60,6 +60,7 @@ can't be traced to its days, so every day in its language is made again.
   Passion, which Divinum Officium gave whole in one section, is split where the Latin splits it.
 - German (`…/Deutsch/…`): translated for this app from the Latin (Job and Proverbs from the
   Vulgate; Luke from the Vulgate). The Mass prefaces, the Communicantes and the endings of the
-  prayers are new translations, not those of a printed German missal.
+  prayers, the Sunday Masses and the Masses of Our Lady on Saturday are new translations from the
+  Latin (Scripture after the Vulgate), not those of a printed German missal.
 
 Translations made for this app should be checked by a native speaker.
