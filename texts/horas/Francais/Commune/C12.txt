@@ -1,0 +1,27 @@
+[Hymnus minor_]
+
+#Hymne
+v. Souvenez-vous, Créateur de toutes choses,
+Qu’autrefois vous avez pris
+La forme de notre corps,
+En naissant du sein sacré de la Vierge.
+_
+r. Marie, Mère de la grâce,
+Douce Mère de la clémence,
+Protégez-nous contre l’ennemi,
+Et recevez-nous à l’heure de la mort.
+_
+@Psalterium/Doxologies:Nat: s/^/r. /
+
+[Lectio1]
+!Eccli 24:11-13
+11 J’ai foulé par ma puissance les cœurs de tous, des grands et des petits ; et parmi eux tous j’ai cherché le repos, et j’habiterai dans l’héritage du Seigneur.
+12 Alors le Créateur de toutes choses m’a donné ses ordres et m’a parlé ; et celui qui m’a créée s’est reposé dans ma tente,
+13 Et il m’a dit : Habite en Jacob, aie ton héritage en Israël, et prends racine parmi mes élus.
+
+[Ant Completorium_]
+Ant. Sous votre protection * nous nous réfugions, sainte Mère de Dieu ; ne méprisez pas nos prières dans nos besoins, mais délivrez-nous toujours de tous les dangers, ô Vierge glorieuse et bénie.
+
+[Oratio Completorium]
+v. Seigneur, nous vous en prions, que la glorieuse intercession de la bienheureuse et glorieuse Marie toujours Vierge nous protège et nous conduise à la vie éternelle.
+$Per Dominum

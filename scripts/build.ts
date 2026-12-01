@@ -38,6 +38,7 @@ import { buildSearchMonth } from '../src/search.ts';
 import { buildIcs } from '../src/ical.ts';
 import { buildVotiveMass, VOTIVE_MASSES } from '../src/votivemass.ts';
 import { languageOffers } from '../src/config.ts';
+import { refreshForLocalTexts, useLocalTexts } from './localtexts.ts';
 
 const args = process.argv.slice(2);
 const FLAGS = ['--calendar', '--version', '--lang', '--votive', '--combos', '--tolerate'];
@@ -81,6 +82,10 @@ if (comboFlag) {
 const langsOf = (v: VersionId): LanguageId[] => langsByVersion.get(v) ?? langs;
 
 await mkdir(DATA_DIR, { recursive: true });
+// Our own texts (texts/): Divinum Officium reads them too; days a new or changed one affects are made again.
+useLocalTexts();
+const localTexts = refreshForLocalTexts();
+if (localTexts.changed.length) console.log(`Own texts changed: ${localTexts.changed.join(', ')}; ${localTexts.removed} built day(s) to make again.`);
 await writeFile(resolve(DATA_DIR, 'config.json'), JSON.stringify(publicConfig()));
 
 type Job = { date: string; calendar: CalendarId; version: VersionId; lang: LanguageId };
@@ -272,6 +277,7 @@ if (prune) {
 
 const secs = Math.round((Date.now() - started) / 1000);
 console.log(`Built ${done}/${total} day files in ${secs}s (${reused} kept from before, ${done - reused} new)${failed ? `, ${failed} failed` : ''}.`);
+if (!failed || failedDays.length === failed) localTexts.done(); // (recorded once the days are made)
 if (failedDays.length) console.log(`Days left out (Divinum Officium failed on them):\n  ${failedDays.join('\n  ')}`);
 // --tolerate N: up to N% of the days may fail (they are left out; the viewer says "not available" for them).
 const tolerated = Number(flag('tolerate') ?? 0) / 100;

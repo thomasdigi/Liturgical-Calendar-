@@ -1,0 +1,42 @@
+[Evangelium]
+Aus dem heiligen Evangelium nach Johannes
+!Joh 16,23-30
+In jener Zeit sprach Jesus zu seinen Jüngern: Wahrlich, wahrlich, ich sage euch: Wenn ihr den Vater um etwas bitten werdet in meinem Namen, so wird er es euch geben. Bisher habt ihr um nichts gebeten in meinem Namen. Bittet, und ihr werdet empfangen, damit eure Freude vollkommen sei. Dies habe ich in Gleichnissen zu euch geredet. Es kommt die Stunde, da ich nicht mehr in Gleichnissen zu euch reden, sondern euch offen vom Vater verkünden werde. An jenem Tage werdet ihr in meinem Namen bitten, und ich sage euch nicht, daß ich den Vater für euch bitten werde; denn der Vater selbst liebt euch, weil ihr mich geliebt und geglaubt habt, daß ich von Gott ausgegangen bin. Ich bin vom Vater ausgegangen und in die Welt gekommen; wiederum verlasse ich die Welt und gehe zum Vater. Da sprachen seine Jünger zu ihm: Siehe, jetzt redest du offen und sagst kein Gleichnis mehr. Nun wissen wir, daß du alles weißt und nicht nötig hast, daß dich jemand frage; darum glauben wir, daß du von Gott ausgegangen bist.
+
+[Secreta]
+@Tempora/Pasc0-2:Secreta
+
+[Introitus]
+!Jes 48,20
+v. Verkündet es mit Jubelschall, daß man es höre, alleluja; verkündet es bis an die Grenzen der Erde: Der Herr hat sein Volk befreit, alleluja, alleluja.
+!Ps 65,1-2
+Jauchzet Gott, alle Lande, singet einen Psalm seinem Namen, gebet Ehre seinem Lobe.
+&Gloria
+v. Verkündet es mit Jubelschall, daß man es höre, alleluja; verkündet es bis an die Grenzen der Erde: Der Herr hat sein Volk befreit, alleluja, alleluja.
+
+[Oratio]
+O Gott, von dem alles Gute ausgeht, verleihe deinen Flehenden, daß wir durch deine Eingebung denken, was recht ist, und es unter deiner Leitung auch vollbringen.
+$Per Dominum
+
+[Lectio]
+Lesung aus dem Brief des heiligen Apostels Jakobus
+!Jak 1,22-27
+Geliebteste! Seid Täter des Wortes und nicht bloß Hörer, wodurch ihr euch selbst betrügen würdet. Denn wenn jemand ein Hörer des Wortes ist und nicht ein Täter, so gleicht er einem Manne, der sein leibliches Angesicht im Spiegel beschaut; er beschaut sich und geht weg und vergißt sogleich, wie er aussah. Wer aber in das vollkommene Gesetz der Freiheit hineinschaut und dabei verharrt, nicht als vergeßlicher Hörer, sondern als Täter des Werkes, der wird selig sein in seinem Tun. Wenn aber jemand sich für fromm hält, seine Zunge aber nicht zügelt, sondern sein Herz betrügt, dessen Frömmigkeit ist eitel. Reine und unbefleckte Frömmigkeit vor Gott und dem Vater ist diese: Waisen und Witwen in ihrer Bedrängnis besuchen und sich unbefleckt bewahren von dieser Welt.
+
+[Graduale]
+Alleluja, alleluja.
+V. Christus ist auferstanden und hat uns erleuchtet, die er erlöst hat mit seinem Blute. Alleluja.
+!Joh 16,28
+Ich bin vom Vater ausgegangen und in die Welt gekommen; wiederum verlasse ich die Welt und gehe zum Vater. Alleluja.
+
+[Offertorium]
+!Ps 65,8-9; 65,20
+Preiset, ihr Völker, den Herrn, unsern Gott, und laßt die Stimme seines Lobes hören; er hat meine Seele zum Leben gebracht und meine Füße nicht wanken lassen; gepriesen sei der Herr, der mein Gebet und seine Barmherzigkeit nicht von mir abgewandt hat, alleluja.
+
+[Communio]
+!Ps 95,2
+Singet dem Herrn, alleluja; singet dem Herrn und preiset seinen Namen; verkündet von Tag zu Tag sein Heil, alleluja, alleluja.
+
+[Postcommunio]
+Verleihe uns, o Herr, die wir durch die Kraft des himmlischen Tisches gesättigt sind, das Rechte zu verlangen und das Verlangte zu erlangen.
+$Per Dominum

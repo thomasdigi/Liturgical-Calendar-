@@ -1,0 +1,69 @@
+[Officium]
+Unbefleckte Empfängnis der seligsten Jungfrau Maria
+
+[Rule]
+ex C11;
+Gloria
+Credo
+Prefatio=Maria=Feste der Unbefleckten Empfängnis;
+
+[Introitus]
+!Jes 61,10
+v. Hoch erfreut bin ich im Herrn, es jubelt meine Seele in meinem Gott; denn Er hat mich bekleidet mit den Gewändern des Heiles und mich umhüllt mit dem Mantel der Gerechtigkeit, wie eine Braut, die mit ihrem Geschmeide geschmückt ist.
+!Ps 29,2
+Ich will dich preisen, o Herr, denn du hast mich aufgenommen und meine Feinde nicht über mich frohlocken lassen.
+&Gloria
+v. Hoch erfreut bin ich im Herrn, es jubelt meine Seele in meinem Gott; denn Er hat mich bekleidet mit den Gewändern des Heiles und mich umhüllt mit dem Mantel der Gerechtigkeit, wie eine Braut, die mit ihrem Geschmeide geschmückt ist.
+
+[Oratio]
+O Gott, du hast durch die Unbefleckte Empfängnis der Jungfrau deinem Sohne eine würdige Wohnstätte bereitet und sie im Hinblick auf den vorausgesehenen Tod ebendieses deines Sohnes vor jeder Makel bewahrt; wir bitten dich: laß auch uns auf ihre Fürsprache rein zu dir gelangen.
+$Per eundem
+
+[Lectio]
+Lesung aus dem Buch der Sprichwörter
+!Spr 8,22-35
+Der Herr besaß mich im Anfang seiner Wege, ehe er etwas schuf, von Anbeginn. Von Ewigkeit her bin ich eingesetzt, von Urbeginn, ehe die Erde ward. Noch waren die Tiefen nicht, und ich war schon empfangen; noch waren die Wasserquellen nicht hervorgebrochen; noch standen die Berge nicht in ihrer gewaltigen Masse, vor den Hügeln ward ich geboren. Noch hatte er die Erde nicht gemacht, noch die Fluren und die Angeln des Erdkreises. Als er die Himmel bereitete, war ich zugegen; als er mit festem Gesetz und Kreis die Tiefen umschloß, als er droben das Gewölbe festigte und die Wasserquellen abwog, als er dem Meere seine Grenze setzte, daß die Wasser seinen Befehl nicht überschritten, als er die Grundfesten der Erde legte: da war ich bei ihm und ordnete alles, und ich ergötzte mich Tag für Tag und spielte vor ihm allezeit, spielte auf dem Erdkreis, und meine Lust ist es, bei den Menschenkindern zu sein. Nun also, ihr Kinder, höret mich: Selig, die meine Wege bewahren. Höret die Lehre und seid weise und verwerfet sie nicht. Selig der Mensch, der mich hört, der an meiner Türe wacht Tag für Tag und an den Pfosten meiner Pforte wartet. Wer mich findet, findet das Leben und schöpft das Heil vom Herrn.
+
+[Graduale]
+!Jdt 13,23
+Gesegnet bist du, Jungfrau Maria, vom Herrn, dem allerhöchsten Gott, vor allen Frauen auf Erden.
+!Jdt 15,10
+V. Du bist der Ruhm Jerusalems, du die Freude Israels, du die Ehre unseres Volkes. Alleluja, alleluja.
+!Hl 4,7
+V. Ganz schön bist du, Maria, und die Makel der Erbsünde ist nicht an dir. Alleluja.
+
+[GradualeP]
+Alleluja, alleluja.
+!Jdt 15,10
+V. Du bist der Ruhm Jerusalems, du die Freude Israels, du die Ehre unseres Volkes.
+!Hl 4,7
+V. Ganz schön bist du, Maria, und die Makel der Erbsünde ist nicht an dir. Alleluja.
+
+[Tractus]
+!Ps 86,1-2
+Ihre Grundfesten ruhen auf heiligen Bergen; der Herr liebt die Tore Sions mehr als alle Zelte Jakobs.
+!Ps 86,3
+V. Herrliches wird von dir gesagt, du Stadt Gottes.
+!Ps 86,5
+V. Ein jeder ist in ihr geboren, und der Allerhöchste selbst hat sie gegründet.
+
+[Evangelium]
+Aus dem heiligen Evangelium nach Lukas
+!Lk 1,26-28
+In jener Zeit wurde der Engel Gabriel von Gott in eine Stadt in Galiläa gesandt, die Nazareth heißt, zu einer Jungfrau, die verlobt war mit einem Manne namens Joseph aus dem Hause David, und der Name der Jungfrau war Maria. Und der Engel trat bei ihr ein und sprach: Gegrüßet seist du, voll der Gnade, der Herr ist mit dir; du bist gebenedeit unter den Frauen.
+
+[Offertorium]
+!Lk 1,28
+Gegrüßet seist du, Maria, voll der Gnade, der Herr ist mit dir; du bist gebenedeit unter den Frauen, alleluja.
+
+[Secreta]
+Nimm an, o Herr, und segne das heilbringende Opfer, das wir dir am Feste der Unbefleckten Empfängnis der seligen Jungfrau Maria darbringen; und wie wir bekennen, daß sie durch deine zuvorkommende Gnade von jeder Makel frei geblieben ist, so laß uns auf ihre Fürsprache von aller Schuld befreit werden.
+$Per Dominum
+
+[Communio]
+!Ps 86,3; Lk 1,49
+Herrliches wird von dir gesagt, Maria; denn Großes hat an dir getan, der da mächtig ist.
+
+[Postcommunio]
+Die Sakramente, die wir empfangen haben, o Herr, unser Gott, mögen in uns die Wunden jener Schuld heilen, vor der du die Empfängnis der seligen Maria in einzigartiger Weise unbefleckt bewahrt hast.
+$Per Dominum

@@ -1,0 +1,51 @@
+[Evangelium]
+Aus dem heiligen Evangelium nach Lukas
+!Lk 2,21
+In jener Zeit, als acht Tage vorüber waren und das Kind beschnitten werden sollte, gab man ihm den Namen Jesus, wie es vom Engel genannt worden war, ehe es im Mutterschoße empfangen wurde.
+
+[Introitus]
+!Phil 2,10-11
+v. Im Namen Jesu beuge sich jedes Knie im Himmel, auf der Erde und unter der Erde, und jede Zunge bekenne, daß der Herr Jesus Christus in der Herrlichkeit Gottes des Vaters ist.
+!Ps 8,2
+Herr, unser Herr, wie wunderbar ist dein Name auf der ganzen Erde!
+&Gloria
+v. Im Namen Jesu beuge sich jedes Knie im Himmel, auf der Erde und unter der Erde, und jede Zunge bekenne, daß der Herr Jesus Christus in der Herrlichkeit Gottes des Vaters ist.
+
+[Oratio]
+O Gott, du hast deinen eingeborenen Sohn zum Heiland des Menschengeschlechtes bestellt und ihn Jesus nennen lassen; verleihe gnädig, daß wir, die wir seinen heiligen Namen auf Erden verehren, uns auch seines Anblicks im Himmel erfreuen.
+$Per eumdem
+
+[Lectio]
+Lesung aus der Apostelgeschichte
+!Apg 4,8-12
+In jenen Tagen sprach Petrus, erfüllt vom Heiligen Geiste: Ihr Vorsteher des Volkes und ihr Ältesten, höret! Wenn wir heute wegen einer Wohltat an einem kranken Menschen verhört werden, wodurch dieser gesund geworden ist, so sei euch allen und dem ganzen Volke Israel kund: Im Namen unseres Herrn Jesus Christus von Nazareth, den ihr gekreuzigt habt, den Gott von den Toten auferweckt hat, durch ihn steht dieser gesund vor euch. Er ist der Stein, der von euch Bauleuten verworfen wurde, der aber zum Eckstein geworden ist. Und in keinem andern ist Heil; denn es ist kein anderer Name unter dem Himmel den Menschen gegeben, durch den wir gerettet werden sollen.
+
+[Graduale]
+!Ps 105,47
+Rette uns, o Herr, unser Gott, und sammle uns aus den Völkern, damit wir deinen heiligen Namen preisen und uns rühmen in deiner Herrlichkeit.
+!Jes 63,16
+Du, o Herr, bist unser Vater und unser Erlöser; von Ewigkeit her ist dein Name. Alleluja, alleluja.
+!Ps 144,21
+Das Lob des Herrn soll mein Mund verkünden, und alles Fleisch preise seinen heiligen Namen. Alleluja.
+
+[Offertorium]
+!Ps 85,12; 85,5
+Ich will dich preisen, o Herr, mein Gott, von ganzem Herzen und deinen Namen verherrlichen in Ewigkeit; denn du, o Herr, bist gütig und milde und reich an Erbarmen gegen alle, die dich anrufen, alleluja.
+
+[Secreta]
+Dein Segen, gütigster Gott, durch den alle Kreatur lebt, heilige, wir bitten dich, dieses unser Opfer, das wir zur Ehre des Namens deines Sohnes, unseres Herrn Jesus Christus, dir darbringen, damit es deiner Majestät zum Lobe gefalle und uns zum Heile gereiche.
+$Per eumdem
+
+[Communio]
+!Ps 85,9-10
+Alle Völker, die du geschaffen hast, werden kommen und vor dir anbeten, o Herr, und deinen Namen verherrlichen; denn du bist groß und tust Wunder; du allein bist Gott, alleluja.
+
+[Postcommunio]
+Allmächtiger, ewiger Gott, du hast uns erschaffen und erlöst; schau gnädig auf unsere Wünsche und nimm das Opfer der heilbringenden Hostie, das wir zur Ehre des Namens deines Sohnes, unseres Herrn Jesus Christus, deiner Majestät dargebracht haben, mit mildem und gütigem Antlitz an, damit wir durch die uns eingegossene Gnade unter dem glorreichen Namen Jesu kraft der ewigen Vorherbestimmung uns freuen, daß unsere Namen im Himmel geschrieben sind.
+$Per eumdem
+
+[Tractus]
+!Ps 79,20; Hl 2,14
+Herr, Gott der Heerscharen, bekehre uns und laß dein Angesicht leuchten, so werden wir gerettet; laß deine Stimme in meinen Ohren erklingen, denn deine Stimme ist süß und dein Antlitz überaus lieblich.
+!Hl 1,2
+V. Ein ausgegossenes Salböl ist dein Name, o Jesus; darum lieben dich die Jungfrauen.

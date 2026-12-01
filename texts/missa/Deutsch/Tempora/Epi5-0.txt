@@ -1,0 +1,36 @@
+[Oratio]
+Behüte, o Herr, wir bitten dich, deine Familie in beständiger Güte, damit sie, die sich allein auf die Hoffnung der himmlischen Gnade stützt, immerdar durch deinen Schutz bewahrt werde.
+$Per Dominum
+
+[Evangelium]
+Aus dem heiligen Evangelium nach Matthäus
+!Mt 13,24-30
+In jener Zeit trug Jesus dem Volke dieses Gleichnis vor: Das Himmelreich ist gleich einem Menschen, der guten Samen auf seinen Acker säte. Während aber die Leute schliefen, kam sein Feind, säte Unkraut mitten unter den Weizen und ging davon. Als nun die Saat wuchs und Frucht ansetzte, da zeigte sich auch das Unkraut. Da traten die Knechte des Hausvaters zu ihm und sprachen: Herr, hast du nicht guten Samen auf deinen Acker gesät? Woher hat er denn das Unkraut? Er sprach zu ihnen: Das hat ein feindseliger Mensch getan. Da sprachen die Knechte zu ihm: Willst du, daß wir hingehen und es sammeln? Er aber sprach: Nein, damit ihr nicht etwa beim Sammeln des Unkrautes zugleich mit ihm auch den Weizen ausreißet. Laßt beides wachsen bis zur Ernte, und zur Zeit der Ernte will ich den Schnittern sagen: Sammelt zuerst das Unkraut und bindet es in Bündel zum Verbrennen, den Weizen aber bringt in meine Scheune.
+
+[Postcommunio]
+Wir bitten dich, allmächtiger Gott, laß uns die Wirkung jenes Heiles erlangen, dessen Unterpfand wir durch diese Geheimnisse empfangen haben.
+$Per Dominum
+
+[Introitus]
+@Tempora/Epi3-0:Introitus
+
+[Lectio]
+@Tempora/Epi1-0
+
+[Communio]
+@Tempora/Epi3-0:Communio
+
+[Graduale]
+!Ps 101,16-17
+Die Völker werden deinen Namen fürchten, o Herr, und alle Könige der Erde deine Herrlichkeit.
+V. Denn der Herr hat Sion erbaut, und er wird in seiner Majestät erscheinen. Alleluja, alleluja.
+!Ps 96,1
+V. Der Herr ist König; es frohlocke die Erde, es mögen sich freuen die vielen Inseln. Alleluja.
+
+[Offertorium]
+!Ps 117,16; 117,17
+Die Rechte des Herrn hat Machttaten vollbracht, die Rechte des Herrn hat mich erhöht; ich werde nicht sterben, sondern leben und die Werke des Herrn verkünden.
+
+[Secreta]
+Wir bringen dir, o Herr, das Opfer der Versöhnung dar, damit du in deinem Erbarmen unsere Vergehen lösest und unsere wankenden Herzen lenkest.
+$Per Dominum

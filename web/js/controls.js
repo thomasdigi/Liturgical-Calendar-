@@ -2,6 +2,7 @@
 import { RANGE, SIZES, altLangId, maxSizeIndex, versionHasMass, built, calendarHas, chantAvailable, chanting, shownDisplay, comboBuilt, config, day, fullAvailable, lang, offers, showFull, shownLangId, sizeIndex, state, viewKey } from './state.js';
 import { $, INFO_ICON, esc } from './util.js';
 import { t } from './ui.js';
+import { easter } from './easter.js';
 
 /** Buttons to choose between a day's Masses (Christmas, All Souls, …). */
 export function syncMasses() {
@@ -135,16 +136,35 @@ export function syncControls() {
   updateUrl();
 }
 
+/**
+ * Why a votive office is not said today, or '' if it may be. The Office of the Dead and the
+ * Little Office are not said in the Sacred Triduum (Holy Thursday to Holy Saturday). In 1962 the
+ * Office of Our Lady on Saturday is said only on a Saturday of the IV class (rubrics of 1960, n. 78).
+ */
+function votiveNotToday(id) {
+  const y = +state.date.slice(0, 4);
+  const e = Date.parse(`${easter(y)}T12:00:00Z`), d = Date.parse(`${state.date}T12:00:00Z`);
+  const fromEaster = Math.round((d - e) / 86_400_000);
+  if (fromEaster >= -3 && fromEaster <= -1) return 'not in the Sacred Triduum';
+  if (id === 'sabbato' && state.version === '1962' && day?.header?.rank && !/^IV\b/.test(day.header.rank)) return 'only on a IV class Saturday';
+  return '';
+}
+
 /** The office selector: the Office of the day, or a votive office built for this day. */
 export function syncOffice() {
-  const built = day?.votives ?? [];
   const sat = new Date(`${state.date}T12:00:00Z`).getUTCDay() === 6;
+  const why = {};
+  const built = (day?.votives ?? []).filter((v) => {
+    const no = votiveNotToday(v.id);
+    if (no) why[v.id] = no;
+    return !no;
+  });
   // Only drop an unavailable choice once the day has loaded (a link may name one).
   if (day && state.office !== 'day' && !built.some((v) => v.id === state.office)) state.office = 'day';
   $('office').innerHTML = `<option value="day">${t('Office of the Day')}</option>` + (config.votives ?? []).map((v) => {
     const ok = built.some((b) => b.id === v.id);
-    const why = ` (${t(v.saturdaysOnly && !sat ? 'Saturdays only' : 'not on this site')})`;
-    return `<option value="${v.id}"${ok ? '' : ' disabled'}>${esc(t(v.label) + (ok ? '' : why))}</option>`;
+    const note = ` (${t(why[v.id] ?? (v.saturdaysOnly && !sat ? 'Saturdays only' : 'not on this site'))})`;
+    return `<option value="${v.id}"${ok ? '' : ' disabled'}>${esc(t(v.label) + (ok ? '' : note))}</option>`;
   }).join('');
   $('office').value = state.office;
 }
@@ -199,7 +219,7 @@ export function updateUrl() {
   const p = new URLSearchParams({ date: state.date, view: state.view, calendar: state.calendar, version: state.version, lang: state.lang });
   if (state.page !== 'day') p.set('page', state.page);
   if (state.page === 'devotion') p.set('d', state.devotion);
-  if (state.page === 'devotion' && state.devotion === 'appendix' && state.appendix) p.set('a', state.appendix);
+  if (state.page === 'devotion' && (state.devotion === 'appendix' || state.devotion.startsWith('rubrics')) && state.appendix) p.set('a', state.appendix);
   if (state.page === 'feast' && state.feastDate) p.set('f', state.feastDate);
   if (state.page === 'votive' && state.votive) p.set('v', state.votive);
   if (state.view === 'office') {

@@ -5,7 +5,7 @@
 //  - Texts (data/…): saved as they're read, and by "Save for offline" (web/js/offline.js),
 //    in the DATA cache. Served from there at once, refreshed in the background when online.
 //  - Site settings (data/config.json, data/available.json): network first.
-const SHELL = 'shell-v21';
+const SHELL = 'shell-v23';
 const DATA = 'data-v1'; // keep in step with web/js/offline.js
 
 const SHELL_FILES = [
@@ -70,6 +70,22 @@ const SHELL_FILES = [
   'js/devotions/appendix/gratiarum-actio.js',
   'js/devotions/appendix/poenitentiales.js',
   'js/devotions/appendix/graduales.js',
+  'js/cumsanctissima.js',
+  'js/devotions/rubrics/general.js',
+  'js/devotions/rubrics/breviary.js',
+  'js/devotions/rubrics/missal.js',
+  'js/saints/01.js',
+  'js/saints/02.js',
+  'js/saints/03.js',
+  'js/saints/04.js',
+  'js/saints/05.js',
+  'js/saints/06.js',
+  'js/saints/07.js',
+  'js/saints/08.js',
+  'js/saints/09.js',
+  'js/saints/10.js',
+  'js/saints/11.js',
+  'js/saints/12.js',
   'js/epub.js',
   'js/ui.js',
   'js/ui/de.js',

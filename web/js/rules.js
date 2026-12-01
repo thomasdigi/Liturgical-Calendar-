@@ -52,15 +52,17 @@ function dayClass(rank) {
  * The rules for `date` (rank: the Mass's rank). Each: { name, ok: true|false|'note', note }.
  * Notices: texts. Returns null outside the 1962 version.
  */
-export function rulesOfDay(date, rank, version) {
+export function rulesOfDay(date, rank, version, title = '') {
   if (version !== '1962') return null;
   const cls = dayClass(rank);
+  // A feria: so named in the rank (older books) or the title ("Feria V infra Hebdomadam…", "Die Duodecima Januarii").
+  const feria = /feria/i.test(rank) || /^\s*(feria|die |sabbato infra|in feria)/i.test(title);
   const sunday = weekday(date) === 0;
   const tomorrow = add(date, 1);
   const masses = [
     { name: 'Funeral Mass', ok: !funeralForbidden(date), note: funeralForbidden(date) ? 'Not on Sundays of the I class, holy days of obligation and the Sacred Triduum.' : '' },
     { name: 'Anniversary Mass for the dead', ok: cls >= 3 && !sunday, note: cls >= 3 && !sunday ? 'III or IV class day.' : 'Only on days of the III or IV class.' },
-    { name: 'Daily Mass for the dead', ok: cls === 4 && /feria/i.test(rank), note: cls === 4 && /feria/i.test(rank) ? 'Feria of the IV class.' : 'Only on ferias of the IV class.' },
+    { name: 'Daily Mass for the dead', ok: cls === 4 && feria, note: cls === 4 && feria ? 'Feria of the IV class.' : 'Only on ferias of the IV class.' },
     {
       name: 'Nuptial Mass',
       ok: !sunday && !holyDay(date) && cls >= 2 && !triduum(date) && !closedTime(date),

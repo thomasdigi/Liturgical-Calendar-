@@ -1,0 +1,43 @@
+[Introitus]
+!Ps 118,137; 118,124
+v. Gerecht bist du, o Herr, und gerecht ist dein Gericht; tu an deinem Knechte nach deiner Barmherzigkeit.
+!Ps 118,1
+Selig, die unbefleckt auf dem Wege sind, die da wandeln im Gesetze des Herrn.
+&Gloria
+v. Gerecht bist du, o Herr, und gerecht ist dein Gericht; tu an deinem Knechte nach deiner Barmherzigkeit.
+
+[Oratio]
+Verleihe, wir bitten dich, o Herr, deinem Volke, die Ansteckung des Teufels zu meiden und dir, dem alleinigen Gott, mit reinem Herzen zu folgen.
+$Per Dominum
+
+[Lectio]
+Lesung aus dem Brief des heiligen Apostels Paulus an die Epheser
+!Eph 4,1-6
+Brüder! Ich, der Gefangene im Herrn, ermahne euch, würdig zu wandeln der Berufung, zu der ihr berufen seid, in aller Demut und Sanftmut, mit Geduld, einander in Liebe ertragend, bestrebt, die Einheit des Geistes zu bewahren durch das Band des Friedens: ein Leib und ein Geist, wie ihr auch berufen seid in einer Hoffnung eurer Berufung; ein Herr, ein Glaube, eine Taufe; ein Gott und Vater aller, der über allen und durch alles und in uns allen ist, der gepriesen sei in alle Ewigkeit. Amen.
+
+[Graduale]
+!Ps 32,12; 32,6
+Selig das Volk, dessen Gott der Herr ist, das Volk, das der Herr sich zum Erbe erwählt hat.
+V. Durch das Wort des Herrn sind die Himmel gefestigt und durch den Hauch seines Mundes all ihr Heer. Alleluja, alleluja.
+!Ps 101,2
+Herr, erhöre mein Gebet, und mein Rufen komme zu dir. Alleluja.
+
+[Evangelium]
+Aus dem heiligen Evangelium nach Matthäus
+!Mt 22,34-46
+In jener Zeit traten die Pharisäer zu Jesus, und einer von ihnen, ein Gesetzeslehrer, fragte ihn, um ihn zu versuchen: Meister, welches ist das größte Gebot im Gesetze? Jesus sprach zu ihm: Du sollst den Herrn, deinen Gott, lieben aus deinem ganzen Herzen, aus deiner ganzen Seele und aus deinem ganzen Gemüte. Das ist das größte und erste Gebot. Das zweite aber ist ihm gleich: Du sollst deinen Nächsten lieben wie dich selbst. An diesen zwei Geboten hängt das ganze Gesetz und die Propheten. Als nun die Pharisäer versammelt waren, fragte sie Jesus: Was dünkt euch von Christus? Wessen Sohn ist er? Sie sprachen zu ihm: Davids. Er sprach zu ihnen: Wie nennt ihn dann David im Geiste seinen Herrn, da er sagt: Es sprach der Herr zu meinem Herrn: Setze dich zu meiner Rechten, bis ich deine Feinde zum Schemel deiner Füße mache? Wenn nun David ihn Herr nennt, wie ist er dann sein Sohn? Und niemand konnte ihm ein Wort erwidern, und keiner wagte es von jenem Tage an, ihn noch etwas zu fragen.
+
+[Offertorium]
+!Dan 9,17; 9,18; 9,19
+Ich, Daniel, betete zu meinem Gott und sprach: Erhöre, o Herr, die Bitten deines Knechtes; laß dein Angesicht leuchten über dein Heiligtum und schau gnädig auf dieses Volk, über das dein Name angerufen ist, o Gott.
+
+[Secreta]
+Wir flehen deine Majestät, o Herr, demütig an, daß dieses Heilige, das wir vollziehen, uns von den vergangenen und zukünftigen Vergehen befreie.
+$Per Dominum
+
+[Communio]
+!Ps 75,12-13
+Gelobet und erfüllet dem Herrn, eurem Gott, eure Gelübde, ihr alle, die ihr ringsum Gaben bringt dem Furchtbaren, der den Geist der Fürsten hinwegnimmt, dem Furchtbaren bei allen Königen der Erde.
+
+[Postcommunio]
+@Tempora/Quad1-6:Postcommunio

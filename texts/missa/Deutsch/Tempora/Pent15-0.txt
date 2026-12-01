@@ -1,0 +1,41 @@
+[Introitus]
+!Ps 85,1; 85,2-3
+v. Neige, o Herr, dein Ohr zu mir und erhöre mich; rette deinen Knecht, mein Gott, der auf dich hofft; erbarme dich meiner, o Herr, denn den ganzen Tag rufe ich zu dir.
+!Ps 85,4
+Erfreue die Seele deines Knechtes; denn zu dir, o Herr, erhebe ich meine Seele.
+&Gloria
+v. Neige, o Herr, dein Ohr zu mir und erhöre mich; rette deinen Knecht, mein Gott, der auf dich hofft; erbarme dich meiner, o Herr, denn den ganzen Tag rufe ich zu dir.
+
+[Oratio]
+Deine fortwährende Erbarmung, o Herr, reinige und schütze deine Kirche; und da sie ohne dich nicht heil bestehen kann, so werde sie allezeit durch deine Gnade geleitet.
+$Per Dominum
+
+[Lectio]
+Lesung aus dem Brief des heiligen Apostels Paulus an die Galater
+!Gal 5,25-26; 6,1-10
+Brüder! Wenn wir im Geiste leben, so lasset uns auch im Geiste wandeln. Lasset uns nicht nach eitler Ehre trachten, einander herausfordern, einander beneiden. Brüder, wenn auch ein Mensch bei einem Fehltritt ertappt wird, so weiset ihr, die ihr geistlich seid, ihn im Geiste der Sanftmut zurecht; und du sieh auf dich selbst, damit nicht auch du versucht werdest. Einer trage des andern Last, so werdet ihr das Gesetz Christi erfüllen. Denn wenn jemand meint, etwas zu sein, da er doch nichts ist, so betrügt er sich selbst. Ein jeder aber prüfe sein eigenes Werk, und dann wird er nur an sich selbst Ruhm haben und nicht im Vergleich mit dem andern. Denn jeder wird seine eigene Bürde tragen. Wer im Worte unterrichtet wird, der lasse den, der ihn unterrichtet, an allen Gütern teilnehmen. Irret euch nicht, Gott läßt sich nicht spotten. Denn was der Mensch sät, das wird er auch ernten. Wer auf sein Fleisch sät, wird vom Fleische Verderben ernten; wer aber auf den Geist sät, wird vom Geiste ewiges Leben ernten. Lasset uns also im Gutestun nicht müde werden; denn zu seiner Zeit werden wir ernten, wenn wir nicht ermatten. Darum lasset uns, solange wir Zeit haben, allen Gutes tun, besonders aber den Glaubensgenossen.
+
+[Graduale]
+!Ps 91,2-3
+Gut ist es, den Herrn zu preisen und deinem Namen zu lobsingen, o Allerhöchster.
+V. Am Morgen deine Barmherzigkeit zu verkünden und deine Treue bei Nacht. Alleluja, alleluja.
+!Ps 94,3
+Denn ein großer Gott ist der Herr und ein großer König über die ganze Erde. Alleluja.
+
+[Offertorium]
+!Ps 39,2; 39,3; 39,4
+Sehnlich harrte ich auf den Herrn, und er blickte auf mich und erhörte mein Flehen; und er legte mir in den Mund ein neues Lied, einen Lobgesang auf unsern Gott.
+
+[Secreta]
+Deine Sakramente, o Herr, mögen uns behüten und allezeit gegen die Anfälle des Teufels schützen.
+$Per Dominum
+
+[Postcommunio]
+Die Wirkung der himmlischen Gabe, o Herr, ergreife, wir bitten dich, unsere Seelen und Leiber, damit nicht unser eigener Sinn, sondern allezeit ihre Wirkung in uns zuvorkomme.
+$Per Dominum
+
+[Evangelium]
+@Tempora/Quad4-4
+
+[Communio]
+@Tempora/Quad1-4:Communio

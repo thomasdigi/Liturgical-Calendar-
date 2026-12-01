@@ -1,0 +1,49 @@
+[Oratio]
+Rüttle auf, o Herr, unsere Herzen, die Wege deines Eingeborenen zu bereiten, damit wir durch seine Ankunft würdig werden, dir mit geläuterten Herzen zu dienen:
+$Qui tecum
+
+[Secreta]
+Laß dich, wir bitten dich, o Herr, durch die Gebete und Opfergaben unserer Niedrigkeit versöhnen; und wo uns kein Verdienst zur Seite steht, da komm uns mit deinem Schutze zu Hilfe.
+$Per Dominum
+
+[Postcommunio]
+Gesättigt mit der Speise der geistlichen Nahrung, bitten wir dich flehentlich, o Herr: lehre uns durch die Teilnahme an diesem Geheimnis das Irdische geringachten und das Himmlische lieben.
+$Per Dominum
+
+[Introitus]
+!Jes 30,30
+v. Volk Sions, siehe, der Herr wird kommen, die Völker zu retten, und der Herr wird die Herrlichkeit seiner Stimme hören lassen zur Freude eures Herzens.
+!Ps 79,2
+Du Hirte Israels, merke auf, der du Joseph leitest wie eine Herde.
+&Gloria
+v. Volk Sions, siehe, der Herr wird kommen, die Völker zu retten, und der Herr wird die Herrlichkeit seiner Stimme hören lassen zur Freude eures Herzens.
+
+[Lectio]
+Lesung aus dem Brief des heiligen Apostels Paulus an die Römer
+!Röm 15,4-13
+Brüder! Alles, was geschrieben ist, ist zu unserer Belehrung geschrieben, damit wir durch die Geduld und den Trost der Schriften Hoffnung haben. Der Gott der Geduld und des Trostes aber verleihe euch, untereinander eines Sinnes zu sein nach Jesus Christus, damit ihr einmütig mit einem Munde Gott, den Vater unseres Herrn Jesus Christus, preiset. Darum nehmet einander an, wie auch Christus euch angenommen hat zur Ehre Gottes. Denn ich sage, Christus Jesus ist ein Diener der Beschneidung geworden um der Wahrhaftigkeit Gottes willen, um die Verheißungen an die Väter zu bestätigen; die Heiden aber sollen Gott preisen um seiner Barmherzigkeit willen, wie geschrieben steht: Darum will ich dich preisen unter den Heiden, o Herr, und deinem Namen lobsingen. Und wiederum heißt es: Freuet euch, ihr Heiden, mit seinem Volke. Und abermals: Lobet den Herrn, alle Heiden, und preiset ihn, alle Völker. Und wiederum sagt Isaias: Es wird kommen die Wurzel Jesse und der, welcher aufsteht, die Heiden zu beherrschen; auf ihn werden die Heiden hoffen. Der Gott der Hoffnung aber erfülle euch mit aller Freude und mit Frieden im Glauben, damit ihr überströmt an Hoffnung und an Kraft des Heiligen Geistes.
+
+[Graduale]
+!Ps 49,2-3; 49,5
+Aus Sion erstrahlt seine herrliche Schönheit; Gott wird sichtbar kommen.
+V. Versammelt ihm seine Heiligen, die seinen Bund geschlossen haben über den Opfern. Alleluja, alleluja.
+!Ps 121,1
+V. Ich freute mich, als man mir sagte: Wir ziehen zum Hause des Herrn. Alleluja.
+
+[GradualeF]
+!Ps 49,2-3; 49,5
+Aus Sion erstrahlt seine herrliche Schönheit; Gott wird sichtbar kommen.
+V. Versammelt ihm seine Heiligen, die seinen Bund geschlossen haben über den Opfern.
+
+[Evangelium]
+Aus dem heiligen Evangelium nach Matthäus
+!Mt 11,2-10
+In jener Zeit, als Johannes im Gefängnis von den Werken Christi hörte, sandte er zwei seiner Jünger und ließ ihn fragen: Bist du es, der da kommen soll, oder sollen wir auf einen andern warten? Und Jesus antwortete und sprach zu ihnen: Gehet hin und berichtet dem Johannes, was ihr gehört und gesehen habt: Blinde sehen, Lahme gehen, Aussätzige werden rein, Taube hören, Tote stehen auf, Armen wird die frohe Botschaft verkündet; und selig ist, wer an mir keinen Anstoß nimmt. Als diese weggingen, fing Jesus an, zu dem Volke von Johannes zu reden: Was seid ihr in die Wüste hinausgegangen zu sehen? Ein Rohr, das vom Winde hin und her bewegt wird? Oder was seid ihr hinausgegangen zu sehen? Einen Menschen in weichlichen Kleidern? Siehe, die weichliche Kleider tragen, sind in den Häusern der Könige. Oder was seid ihr hinausgegangen zu sehen? Einen Propheten? Ja, ich sage euch, sogar mehr als einen Propheten. Denn dieser ist es, von dem geschrieben steht: Siehe, ich sende meinen Engel vor deinem Angesichte her, der deinen Weg vor dir bereiten wird.
+
+[Communio]
+!Bar 5,5; 4,36
+Jerusalem, steh auf und stelle dich auf die Höhe und schaue die Wonne, die dir von deinem Gott kommt.
+
+[Offertorium]
+!Ps 84,7-8
+O Gott, du wirst dich wenden und uns beleben, und dein Volk wird sich in dir freuen; zeige uns, o Herr, deine Barmherzigkeit und schenke uns dein Heil.

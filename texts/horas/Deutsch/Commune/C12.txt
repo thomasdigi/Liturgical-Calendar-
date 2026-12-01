@@ -1,0 +1,25 @@
+[Hymnus minor_]
+
+#Hymnus
+v. Gedenke, Schöpfer aller Welt,
+Dass du einst unsres Leibes Form,
+Aus einer Jungfrau heil’gem Schoß
+Geboren, angenommen hast.
+_
+r. Maria, Mutter aller Gnad,
+Du süße Mutter mild und gut,
+Beschütze uns vor unsrem Feind,
+Nimm uns in Todesstunde auf.
+_
+@Psalterium/Doxologies:Nat: s/^/r. /
+
+[Ant Laudes]
+Aufgenommen ist Maria in den Himmel: * es freuen sich die Engel, lobend preisen sie den Herrn.
+Die Jungfrau Maria ist aufgenommen * in das himmlische Brautgemach, wo der König der Könige auf sternenbesätem Throne sitzt.
+Dem Duft * deiner Salben eilen wir nach: die Jungfrauen haben dich innig geliebt.
+Gesegnet bist du, * Tochter, vom Herrn: denn durch dich sind wir der Frucht des Lebens teilhaftig geworden.
+Schön bist du * und lieblich, Tochter Jerusalems, furchtbar wie ein geordnetes Heerlager.
+
+[Oratio 2]
+O Gott, du hast gewollt, daß dein Wort auf die Botschaft des Engels hin im Schoße der seligen Jungfrau Maria Fleisch annehme; gewähre uns, die wir zu dir flehen, daß wir, die wir sie wahrhaft als Gottesgebärerin glauben, durch ihre Fürsprache bei dir Hilfe finden.
+$Per eumdem

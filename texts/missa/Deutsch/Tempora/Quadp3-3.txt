@@ -1,0 +1,11 @@
+[Oratio]
+Verleihe, o Herr, deinen Gläubigen, dass sie die ehrwürdige Feier des Fastens mit geziemender Frömmigkeit beginnen und mit sicherer Hingabe vollenden.
+$Per Dominum
+
+[Secreta]
+Lass uns, o Herr, wir bitten dich, durch die Darbringung dieser Gaben recht bereitet werden; denn mit ihnen feiern wir den Beginn dieser ehrwürdigen heiligen Zeit.
+$Per Dominum
+
+[Postcommunio]
+Die empfangenen Sakramente, o Herr, mögen uns Hilfe gewähren, damit unser Fasten dir wohlgefällig sei und uns zur Heilung gereiche.
+$Per Dominum

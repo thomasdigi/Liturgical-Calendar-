@@ -1,0 +1,47 @@
+[Lectio]
+Lesung aus dem ersten Brief des heiligen Apostels Paulus an die Thessalonicher
+!1 Thess 4,1-7
+Brüder! Wir bitten und ermahnen euch im Herrn Jesus: Wie ihr von uns gelernt habt, wie ihr wandeln und Gott gefallen sollt, so wandelt auch, damit ihr noch mehr zunehmet. Ihr wißt ja, welche Gebote ich euch gegeben habe durch den Herrn Jesus. Denn das ist der Wille Gottes: eure Heiligung, daß ihr euch der Unzucht enthaltet, daß ein jeder von euch sein Gefäß in Heiligkeit und Ehrbarkeit zu besitzen wisse, nicht in leidenschaftlicher Begierde wie die Heiden, die Gott nicht kennen, und daß niemand im Geschäfte seinen Bruder übervorteile und betrüge; denn der Herr ist ein Rächer für dies alles, wie wir euch schon vorher gesagt und bezeugt haben. Denn Gott hat uns nicht zur Unreinigkeit berufen, sondern zur Heiligung, in Christus Jesus, unserm Herrn.
+
+[Secreta]
+@Tempora/Quadp3-4:Secreta
+
+[Communio]
+@Tempora/Quad1-3:Communio
+
+[Introitus]
+!Ps 24,6; 24,3; 24,22
+v. Gedenke, o Herr, deiner Erbarmungen und deiner Barmherzigkeit, die von Ewigkeit sind; nie mögen unsere Feinde über uns herrschen; befreie uns, Gott Israels, aus allen unseren Nöten.
+!Ps 24,1-2
+Zu dir, o Herr, erhebe ich meine Seele; mein Gott, auf dich vertraue ich; laß mich nicht zuschanden werden.
+&Gloria
+v. Gedenke, o Herr, deiner Erbarmungen und deiner Barmherzigkeit, die von Ewigkeit sind; nie mögen unsere Feinde über uns herrschen; befreie uns, Gott Israels, aus allen unseren Nöten.
+
+[Oratio]
+O Gott, du siehst, daß wir aller Kraft entbehren; behüte uns innerlich und äußerlich, damit wir am Leibe vor allen Widerwärtigkeiten geschützt und an der Seele von bösen Gedanken gereinigt werden.
+$Per Dominum
+
+[Graduale]
+!Ps 24,17-18
+Die Bedrängnisse meines Herzens haben sich gemehrt; aus meinen Nöten errette mich, o Herr.
+V. Sieh meine Niedrigkeit und meine Mühsal an und vergib mir alle meine Sünden.
+_
+!Tractus
+!Ps 105,1-4
+Preiset den Herrn, denn er ist gut, denn ewig währt sein Erbarmen.
+V. Wer wird die Machttaten des Herrn aussprechen, all sein Lob verkünden?
+V. Selig, die das Recht bewahren und Gerechtigkeit üben zu aller Zeit.
+V. Gedenke unser, o Herr, nach deinem Wohlgefallen an deinem Volke; suche uns heim mit deinem Heile.
+
+[Evangelium]
+Aus dem heiligen Evangelium nach Matthäus
+!Mt 17,1-9
+In jener Zeit nahm Jesus Petrus, Jakobus und dessen Bruder Johannes mit sich und führte sie abseits auf einen hohen Berg. Und er wurde vor ihnen verklärt; sein Angesicht leuchtete wie die Sonne, seine Kleider aber wurden weiß wie der Schnee. Und siehe, es erschienen ihnen Moses und Elias und redeten mit ihm. Da nahm Petrus das Wort und sprach zu Jesus: Herr, hier ist gut sein für uns; wenn du willst, so laß uns hier drei Hütten machen, dir eine, dem Moses eine und dem Elias eine. Während er noch redete, siehe, da überschattete sie eine lichte Wolke, und siehe, eine Stimme aus der Wolke sprach: Dies ist mein geliebter Sohn, an dem ich mein Wohlgefallen habe; ihn sollt ihr hören. Als die Jünger das hörten, fielen sie auf ihr Angesicht und fürchteten sich sehr. Da trat Jesus hinzu, rührte sie an und sprach zu ihnen: Stehet auf und fürchtet euch nicht. Als sie aber ihre Augen erhoben, sahen sie niemand als Jesus allein. Und als sie vom Berge herabstiegen, gebot ihnen Jesus und sprach: Saget niemand von dem Gesichte, bis der Menschensohn von den Toten auferstanden ist.
+
+[Offertorium]
+!Ps 118,47; 118,48
+Ich will sinnen über deine Gebote, die ich so sehr liebe, und meine Hände erheben zu deinen Geboten, die ich liebe.
+
+[Postcommunio]
+Wir bitten dich flehentlich, allmächtiger Gott, verleihe gnädig, daß die, welche du mit deinen Sakramenten erquickst, dir auch durch wohlgefälligen Wandel würdig dienen.
+$Per Dominum

@@ -1,0 +1,53 @@
+[Introitus]
+!Ps 17,5; 17,6; 17,7
+v. Es umfingen mich die Seufzer des Todes, die Schmerzen der Unterwelt umfingen mich; und in meiner Bedrängnis rief ich zum Herrn, und er erhörte von seinem heiligen Tempel aus meine Stimme.
+!Ps 17,2-3
+Ich liebe dich, o Herr, meine Stärke; der Herr ist meine Feste, meine Zuflucht und mein Befreier.
+&Gloria
+v. Es umfingen mich die Seufzer des Todes, die Schmerzen der Unterwelt umfingen mich; und in meiner Bedrängnis rief ich zum Herrn, und er erhörte von seinem heiligen Tempel aus meine Stimme.
+
+[Oratio]
+Erhöre gnädig, wir bitten dich, o Herr, die Bitten deines Volkes, damit wir, die wir für unsere Sünden gerecht gezüchtigt werden, zur Ehre deines Namens barmherzig befreit werden.
+$Per Dominum
+
+[Lectio]
+Lesung aus dem ersten Brief des heiligen Apostels Paulus an die Korinther
+!1 Kor 9,24-27; 10,1-5
+Brüder! Wißt ihr nicht, daß die, welche in der Rennbahn laufen, zwar alle laufen, aber nur einer den Preis erhält? Laufet so, daß ihr ihn erlanget. Jeder aber, der sich am Wettkampf beteiligt, enthält sich von allem; und jene zwar, um einen vergänglichen Kranz zu empfangen, wir aber einen unvergänglichen. Ich laufe darum nicht ins Ungewisse; ich kämpfe nicht so, als schlüge ich in die Luft; sondern ich züchtige meinen Leib und bringe ihn in Botmäßigkeit, damit ich nicht etwa, nachdem ich andern gepredigt habe, selbst verworfen werde. Ich will euch nämlich nicht in Unkenntnis lassen, Brüder, daß unsere Väter alle unter der Wolke waren und alle durch das Meer gingen und alle in der Wolke und im Meere auf Moses getauft wurden, und alle dieselbe geistige Speise aßen und alle denselben geistigen Trank tranken; sie tranken nämlich aus dem geistigen Felsen, der ihnen folgte; der Fels aber war Christus. Aber an den meisten von ihnen hatte Gott kein Wohlgefallen.
+
+[Graduale]
+!Ps 9,10-11; 9,19-20
+Ein Helfer zur rechten Zeit, in der Trübsal: auf dich sollen hoffen, die dich kennen; denn du verlässest nicht, die dich suchen, o Herr.
+V. Denn nicht für immer wird der Arme vergessen sein; die Geduld der Armen wird nicht auf ewig vergehen; steh auf, o Herr, nicht soll der Mensch die Oberhand gewinnen.
+_
+!Tractus
+!Ps 129,1-4
+Aus der Tiefe rufe ich zu dir, o Herr; Herr, erhöre meine Stimme.
+V. Laß deine Ohren merken auf das Gebet deines Knechtes.
+V. Wenn du, o Herr, der Missetaten gedenkst, o Herr, wer wird bestehen?
+V. Doch bei dir ist Versöhnung, und um deines Gesetzes willen harre ich auf dich, o Herr.
+
+[Evangelium]
+Aus dem heiligen Evangelium nach Matthäus
+!Mt 20,1-16
+In jener Zeit trug Jesus seinen Jüngern dieses Gleichnis vor: Das Himmelreich ist gleich einem Hausvater, der am frühen Morgen ausging, um Arbeiter für seinen Weinberg zu dingen. Nachdem er mit den Arbeitern um einen Denar für den Tag übereingekommen war, sandte er sie in seinen Weinberg. Und als er um die dritte Stunde ausging, sah er andere müßig auf dem Markte stehen und sprach zu ihnen: Gehet auch ihr in meinen Weinberg, und was recht ist, will ich euch geben. Und sie gingen hin. Wiederum ging er um die sechste und um die neunte Stunde aus und tat ebenso. Als er aber um die elfte Stunde ausging, fand er andere dastehen und sprach zu ihnen: Was stehet ihr hier den ganzen Tag müßig? Sie sagten zu ihm: Weil uns niemand gedungen hat. Er sprach zu ihnen: Gehet auch ihr in meinen Weinberg. Als es nun Abend geworden war, sprach der Herr des Weinberges zu seinem Verwalter: Rufe die Arbeiter und gib ihnen den Lohn, angefangen von den letzten bis zu den ersten. Da kamen die, welche um die elfte Stunde gekommen waren, und empfingen jeder einen Denar. Als nun auch die ersten kamen, meinten sie, sie würden mehr empfangen; aber auch sie erhielten jeder einen Denar. Und da sie ihn empfingen, murrten sie gegen den Hausvater und sprachen: Diese letzten haben nur eine Stunde gearbeitet, und du hast sie uns gleichgestellt, die wir die Last des Tages und die Hitze getragen haben. Er aber antwortete einem von ihnen und sprach: Freund, ich tue dir nicht Unrecht; bist du nicht um einen Denar mit mir übereingekommen? Nimm, was dein ist, und geh; ich will aber diesem letzten ebensoviel geben wie dir. Oder ist es mir nicht erlaubt, mit dem Meinigen zu tun, was ich will? Oder ist dein Auge böse, weil ich gut bin? So werden die Letzten die Ersten und die Ersten die Letzten sein. Denn viele sind berufen, wenige aber auserwählt.
+
+[Offertorium]
+!Ps 91,2
+Gut ist es, den Herrn zu preisen und deinem Namen zu lobsingen, o Allerhöchster.
+
+[Communio]
+!Ps 30,17-18
+Laß dein Angesicht leuchten über deinen Knecht und rette mich in deiner Barmherzigkeit; Herr, laß mich nicht zuschanden werden, denn ich habe dich angerufen.
+
+[Postcommunio]
+Deine Gläubigen, o Gott, mögen durch deine Gaben gestärkt werden, damit sie diese durch den Empfang immer mehr suchen und durch das Suchen ohne Ende empfangen.
+$Per Dominum
+
+[Secreta]
+@Commune/C2a
+
+[GradualeF]
+!Ps 9,10-11; 9,19-20
+Ein Helfer zur rechten Zeit, in der Trübsal: auf dich sollen hoffen, die dich kennen; denn du verlässest nicht, die dich suchen, o Herr.
+V. Denn nicht für immer wird der Arme vergessen sein; die Geduld der Armen wird nicht auf ewig vergehen; steh auf, o Herr, nicht soll der Mensch die Oberhand gewinnen.
