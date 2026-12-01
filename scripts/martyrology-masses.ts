@@ -7,7 +7,7 @@
  * Source: the title lines of the Martyrology's entries (name and state of life: "Saint Hugh,
  * bishop of Grenoble", "Saints Agape and Chionia, virgins and martyrs") as listed in English by
  * GCatholic (https://gcatholic.org/saints/data/martyrology2004-1a.htm …), kept in
- * scripts/data/martyrology2004.json. Saints only: a Blessed's Mass needs a particular grant.
+ * scripts/sources/martyrology2004.json. Saints only: a Blessed's Mass needs a particular grant.
  * The Common is read from the title.
  *
  *   npx tsx scripts/martyrology-masses.ts   writes web/js/saints/<MM>.js (committed)
@@ -16,7 +16,7 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const ROOT = resolve(import.meta.dirname, '..');
-const SRC = resolve(ROOT, 'scripts/data/martyrology2004.json');
+const SRC = resolve(ROOT, 'scripts/sources/martyrology2004.json');
 const OUT = resolve(ROOT, 'web/js/saints');
 
 /** The Commons of the 1962 Missal (codes used by web/js/cumsanctissima.js). */
