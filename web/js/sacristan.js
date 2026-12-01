@@ -145,7 +145,11 @@ async function saintsCard(m) {
   const listed = new Set(fresh.map((s) => base(s.name.en)));
   saints = saints.filter(([name]) => !listed.has(base(name)));
   const item = (name, how, latin = false) => `<li><span class="cs-name"${latin ? ' lang="la"' : ''}>${esc(name)}</span><span class="cs-how">${how}</span></li>`;
-  const ownMass = (title) => { const red = /mart/i.test(title); return `${swatch(red ? 'red' : 'white')} <span class="cs-mass">${esc(t('Its own Mass in the Missal'))} · ${esc(t(red ? 'Red' : 'White'))}</span>`; };
+  // A commemorated feria of Advent, Lent or Passiontide, or an Ember day: violet; a martyr: red.
+  const ownMass = (title) => {
+    const c = /feria|hebdomad|advent|quadrages|passion|quattuor|vigil/i.test(title) && !/^\s*(s\.|ss\.|sanct)/i.test(title) ? 'violet' : /mart/i.test(title) ? 'red' : 'white';
+    return `${swatch(c)} <span class="cs-mass">${esc(t('Its own Mass in the Missal'))} · ${esc(t(COLOR_NAMES[c]))}</span>`;
+  };
   const coms = m.commemorations ?? [];
   const lists = [];
   if (cs.lentFeast) lists.push(`<h3>${t('The feast of the day')}</h3><ul class="cs-list">${item(cs.lentFeast, ownMass(cs.lentFeast), true)}</ul>`);
