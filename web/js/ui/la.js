@@ -541,7 +541,7 @@ export default {
  "Commemorated today": "Hodie commemorati",
  "Commemorated today (only if it is a III class feast)": "Hodie commemorati (tantum si festum III classis est)",
  "Canonized after 1960": "Post annum 1960 canonizati",
- "In the Roman Martyrology today ({n})": "Hodie in Martyrologio Romano ({n})",
+ "In the Roman Martyrology (2004) today ({n})": "Hodie in Martyrologio Romano (2004) ({n})",
  "Not today: the day does not allow it.": "Non hodie: dies non admittit.",
  "Its own Mass in the Missal": "Missa propria in Missali",
  "A day of the I class: only the Mass of the day.": "Dies I classis: tantum Missa diei.",
@@ -566,5 +566,8 @@ export default {
  "Common of a Virgin Martyr": "Commune Virginis et Martyris",
  "Common of a Virgin not a Martyr": "Commune Virginis tantum",
  "Common of a Martyr not a Virgin": "Commune unius Martyris non Virginis",
- "Common of Holy Women, neither Virgin nor Martyr": "Commune nec Virginis nec Martyris"
+ "Common of Holy Women, neither Virgin nor Martyr": "Commune nec Virginis nec Martyris",
+ "Roman Martyrology (2004): the saints, from the list of GCatholic. Blesseds are left out: their Mass needs a particular grant.": "Martyrologium Romanum (2004): Sancti, ex indice GCatholic. Beati omittuntur: eorum Missa peculiarem concessionem requirit.",
+ "Common of a Virgin Martyr, or of a Martyr not a Virgin, as she was": "Commune Virginis et Martyris, vel unius Martyris non Virginis, prout fuit",
+ "Common of a Virgin, or of Holy Women, as she was": "Commune Virginis, vel nec Virginis nec Martyris, prout fuit"
 };

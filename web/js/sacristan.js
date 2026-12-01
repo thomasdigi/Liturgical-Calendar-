@@ -135,9 +135,13 @@ async function saintsCard(m) {
   const mass = (code) => {
     const c = COMMONS[code];
     const introit = pasch && c.paschal ? c.paschal : c.introit;
-    return `${swatch(c.color)} <span class="cs-mass">${esc(t(c.name))} · <i lang="la">${esc(introit)}</i> · ${esc(t(COLOR_NAMES[c.color]))}</span>`;
+    return `${swatch(c.color)} <span class="cs-mass">${esc(t(c.name))}${introit ? ` · <i lang="la">${esc(introit)}</i>` : ''} · ${esc(t(COLOR_NAMES[c.color]))}</span>`;
   };
   const fresh = newSaints(state.date);
+  // A saint already listed as canonized after 1960 isn't repeated from the Martyrology.
+  const base = (n) => n.replace(/^(St|Sts|Saint|Saints)\s+/i, '').split(',')[0].trim().toLowerCase();
+  const listed = new Set(fresh.map((s) => base(s.name.en)));
+  saints = saints.filter(([name]) => !listed.has(base(name)));
   const item = (name, how, latin = false) => `<li><span class="cs-name"${latin ? ' lang="la"' : ''}>${esc(name)}</span><span class="cs-how">${how}</span></li>`;
   const ownMass = (title) => { const red = /mart/i.test(title); return `${swatch(red ? 'red' : 'white')} <span class="cs-mass">${esc(t('Its own Mass in the Missal'))} · ${esc(t(red ? 'Red' : 'White'))}</span>`; };
   const coms = m.commemorations ?? [];
@@ -148,7 +152,7 @@ async function saintsCard(m) {
   }
   if (cs.ok) {
     if (fresh.length) lists.push(`<h3>${t('Canonized after 1960')}</h3><ul class="cs-list">${fresh.map((s) => item(`${s.name[lang] ?? s.name.en} (${s.year})`, mass(s.common))).join('')}</ul>`);
-    if (saints.length) lists.push(`<details class="cs-more"${saints.length <= 6 ? ' open' : ''}><summary>${t('In the Roman Martyrology today ({n})', { n: saints.length })}</summary><ul class="cs-list">${saints.map(([name, code]) => item(name, mass(code), true)).join('')}</ul></details>`);
+    if (saints.length) lists.push(`<details class="cs-more"${saints.length <= 6 ? ' open' : ''}><summary>${t('In the Roman Martyrology (2004) today ({n})', { n: saints.length })}</summary><ul class="cs-list">${saints.map(([name, code]) => item(name, mass(code))).join('')}</ul><p class="cs-src">${t('Roman Martyrology (2004): the saints, from the list of GCatholic. Blesseds are left out: their Mass needs a particular grant.')}</p></details>`);
   } else if (fresh.length) {
     lists.push(`<h3>${t('Canonized after 1960')}</h3><ul class="cs-list cs-not">${fresh.map((s) => item(`${s.name[lang] ?? s.name.en} (${s.year})`, `${t('Not today: the day does not allow it.')}`)).join('')}</ul>`);
   }

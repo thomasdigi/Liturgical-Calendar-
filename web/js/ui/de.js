@@ -541,7 +541,7 @@ export default {
  "Commemorated today": "Heute kommemoriert",
  "Commemorated today (only if it is a III class feast)": "Heute kommemoriert (nur wenn es ein Fest III. Klasse ist)",
  "Canonized after 1960": "Nach 1960 heiliggesprochen",
- "In the Roman Martyrology today ({n})": "Heute im Römischen Martyrologium ({n})",
+ "In the Roman Martyrology (2004) today ({n})": "Heute im Römischen Martyrologium (2004) ({n})",
  "Not today: the day does not allow it.": "Heute nicht: der Tag lässt es nicht zu.",
  "Its own Mass in the Missal": "Eigene Messe im Messbuch",
  "A day of the I class: only the Mass of the day.": "Ein Tag I. Klasse: nur die Messe vom Tag.",
@@ -566,5 +566,8 @@ export default {
  "Common of a Virgin Martyr": "Commune einer jungfräulichen Märtyrin",
  "Common of a Virgin not a Martyr": "Commune einer Jungfrau, die nicht Märtyrin war",
  "Common of a Martyr not a Virgin": "Commune einer Märtyrin, die nicht Jungfrau war",
- "Common of Holy Women, neither Virgin nor Martyr": "Commune heiliger Frauen, weder Jungfrau noch Märtyrin"
+ "Common of Holy Women, neither Virgin nor Martyr": "Commune heiliger Frauen, weder Jungfrau noch Märtyrin",
+ "Roman Martyrology (2004): the saints, from the list of GCatholic. Blesseds are left out: their Mass needs a particular grant.": "Römisches Martyrologium (2004): die Heiligen, nach der Liste von GCatholic. Selige sind ausgelassen: ihre Messe bedarf einer besonderen Erlaubnis.",
+ "Common of a Virgin Martyr, or of a Martyr not a Virgin, as she was": "Commune einer jungfräulichen Märtyrin oder einer Märtyrin, die nicht Jungfrau war, je nachdem",
+ "Common of a Virgin, or of Holy Women, as she was": "Commune einer Jungfrau oder heiliger Frauen, je nachdem"
 };

@@ -541,7 +541,7 @@ export default {
  "Commemorated today": "Comemorados hoje",
  "Commemorated today (only if it is a III class feast)": "Comemorados hoje (só se for uma festa de III classe)",
  "Canonized after 1960": "Canonizados depois de 1960",
- "In the Roman Martyrology today ({n})": "Hoje no Martirológio romano ({n})",
+ "In the Roman Martyrology (2004) today ({n})": "Hoje no Martirológio romano (2004) ({n})",
  "Not today: the day does not allow it.": "Hoje não: o dia não o permite.",
  "Its own Mass in the Missal": "A sua missa própria no Missal",
  "A day of the I class: only the Mass of the day.": "Dia de I classe: só a missa do dia.",
@@ -566,5 +566,8 @@ export default {
  "Common of a Virgin Martyr": "Comum de uma virgem mártir",
  "Common of a Virgin not a Martyr": "Comum de uma virgem não mártir",
  "Common of a Martyr not a Virgin": "Comum de uma mártir não virgem",
- "Common of Holy Women, neither Virgin nor Martyr": "Comum de santas mulheres, nem virgens nem mártires"
+ "Common of Holy Women, neither Virgin nor Martyr": "Comum de santas mulheres, nem virgens nem mártires",
+ "Roman Martyrology (2004): the saints, from the list of GCatholic. Blesseds are left out: their Mass needs a particular grant.": "Martirológio romano (2004): os santos, segundo a lista de GCatholic. Os beatos são omitidos: a sua missa requer uma concessão particular.",
+ "Common of a Virgin Martyr, or of a Martyr not a Virgin, as she was": "Comum de uma virgem mártir, ou de uma mártir não virgem, conforme o caso",
+ "Common of a Virgin, or of Holy Women, as she was": "Comum de uma virgem, ou de santas mulheres, conforme o caso"
 };

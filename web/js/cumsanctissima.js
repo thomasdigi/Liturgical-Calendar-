@@ -8,8 +8,8 @@
 //   on the day of their memorial in the universal Church; (n. 5) the Mass from the Common when
 //   there is no proper one; (n. 8) the 70 feasts may be kept even on III class ferias of Lent and
 //   Passiontide, with a commemoration of the feria.
-// The Martyrology's saints and the Common of each are in web/js/saints/<MM>.js (made by
-// scripts/martyrology-masses.ts from Divinum Officium's Latin Martyrology).
+// The Martyrology's saints (Roman Martyrology, 2004) and the Common of each are in
+// web/js/saints/<MM>.js (made by scripts/martyrology-masses.ts from GCatholic's list).
 import { easter } from './easter.js';
 
 /** The 70 III class feasts that cannot be impeded or omitted (Cum sanctissima, n. 8 and annex). */
@@ -82,6 +82,10 @@ export const COMMONS = {
   v: { name: 'Common of a Virgin not a Martyr', introit: 'Dilexisti · Vultum tuum', color: 'white' },
   wm: { name: 'Common of a Martyr not a Virgin', introit: 'Me exspectaverunt', color: 'red' },
   w: { name: 'Common of Holy Women, neither Virgin nor Martyr', introit: 'Cognovi', color: 'white' },
+  fm: { name: 'Common of a Virgin Martyr, or of a Martyr not a Virgin, as she was', introit: 'Me exspectaverunt · Loquebar', color: 'red' },
+  f: { name: 'Common of a Virgin, or of Holy Women, as she was', introit: 'Dilexisti · Cognovi', color: 'white' },
+  apr: { name: 'Its own Mass in the Missal', introit: '', color: 'red' },
+  apw: { name: 'Its own Mass in the Missal', introit: '', color: 'white' },
 };
 
 const add = (iso, n) => new Date(Date.parse(`${iso}T00:00:00Z`) + n * 864e5).toISOString().slice(0, 10);
@@ -135,7 +139,7 @@ export function cumSanctissima(date, mass, version) {
   return { ok: true, why: 'A III class feast not among the 70 that cannot be impeded: the Mass of a saint of the Martyrology, of a commemoration, or of a saint canonized after 1960 may be said instead (Cum sanctissima nn. 1–2).' };
 }
 
-/** The saints of the Martyrology for a day: [[Latin name, common], …]. */
+/** The saints of the Martyrology (2004) for a day: [[title, common], …]. */
 export async function martyrologySaints(date) {
   const { default: month } = await import(`./saints/${date.slice(5, 7)}.js`);
   return month[date.slice(5)] ?? [];

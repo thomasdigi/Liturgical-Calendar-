@@ -62,15 +62,21 @@ describe('Masses of saints (Cum sanctissima)', () => {
   it('is only for the 1962 version', () => expect(cumSanctissima('2026-10-22', { title: 'x', rank: 'Simplex' }, '1954')).toBeNull());
 });
 
-describe('the Common of a saint of the Martyrology', () => {
-  it('reads it from the entry', () => {
-    expect(classify('Anágniæ sanctæ Secundínæ, Vírginis et Mártyris; quæ sub Décio Imperatóre passa est.')).toBe('vm');
-    expect(classify('Arvérnis, in Gállia, sancti Boníti, Epíscopi et Confessóris.')).toBe('cb');
-    expect(classify('Arétii, in Túscia, sanctórum Mártyrum Pergentíni et Laurentíni fratrum, qui gládio cæsi sunt.')).toBe('mm');
-    expect(classify('Romæ sancti Telésphori, Papæ et Mártyris; qui illústre martýrium duxit.')).toBe('popem');
-    expect(classify('Apud civitátem Aulánam, in Palæstína, pássio sancti Petri, qui crucis supplício interémptus est.')).toBe('m');
-    expect(classify('Anániæ sanctæ Olívæ Vírginis.')).toBe('v');
-    expect(classify('Romæ sanctæ Sílviæ, matris sancti Gregórii Papæ.')).toBe('w');
-    expect(classify('In Judǽa sanctórum Hábacuc et Michǽæ Prophetárum.')).toBeNull();
+describe('the Common of a saint of the Martyrology (2004)', () => {
+  it('reads it from the title of the entry', () => {
+    expect(classify('Saints Agape and Chionia, virgins and martyrs')).toBe('mm');
+    expect(classify('Saint Agnes, virgin and martyr at Rome')).toBe('vm');
+    expect(classify('Saint Celsus, bishop of Armagh')).toBe('cb');
+    expect(classify('Saint Maximilian Kolbe, Conventual Franciscan priest, martyr at Auschwitz')).toBe('m');
+    expect(classify('Saint John Paul II, pope')).toBe('pope');
+    expect(classify('Saint Stephen, protomartyr')).toBe('m');
+    expect(classify('Saint Monica, widow')).toBe('w');
+    expect(classify('Saint Helena, mother of Emperor Constantine')).toBe('w');
+    expect(classify('Saint Josephine Bakhita, Canossian virgin')).toBe('v');
+    expect(classify('Saint Prisca, martyr at Rome')).toBe('fm');
+    expect(classify('Saint Luca, abbot')).toBe('a');
+    expect(classify('Saint Thomas Aquinas, Dominican priest and doctor of the Church')).toBe('d');
+    expect(classify('Saints Simon and Jude, apostles')).toBe('apr');
+    expect(classify('Saint Isaiah, prophet')).toBeNull();
   });
 });
