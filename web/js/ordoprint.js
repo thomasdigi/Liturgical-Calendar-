@@ -1,5 +1,5 @@
-// The month's Ordo, printed (Settings → Print, on the month page): a compact table, one row a
-// day, like a printed Ordo. The feast, its rank, colour and commemorations; for the Mass:
+// The month's or the year's Ordo, printed (Settings → Print, on the month page): a compact table,
+// one row a day, like a printed Ordo; a year prints one month to a page ("Save as PDF" keeps it). The feast, its rank, colour and commemorations; for the Mass:
 // Gloria, Credo, Preface; for the Office: Matins, Te Deum, First or Second Vespers; fasting.
 // Uses the customary Latin abbreviations (Gl., Cr., Praef.), with a key in the app's language.
 import { fetchMonth, getJson } from './data.js';
@@ -25,12 +25,10 @@ function fastMarks(f) {
   return [f.fast ? 'F' : '', f.abstinence ? 'A' : '', partial ? 'P' : ''].filter(Boolean).map((l) => `<span class="op-fast">${l}</span>`).join('');
 }
 
-/** Build the month's Ordo into the page (hidden on screen) and open the print dialog. */
-export async function printOrdo() {
-  const month = monthOf(state.date);
+/** One month's table: the rows of its days. */
+async function monthTable(month, mass) {
   const data = await fetchMonth(month);
   const ordos = await Promise.all(data.days.map((d) => dayOrdo(d.date)));
-  const mass = versionHasMass();
   const rows = data.days.map((d, i) => {
     const o = ordos[i];
     const sunday = new Date(`${d.date}T12:00:00Z`).getUTCDay() === 0;
@@ -55,6 +53,28 @@ export async function printOrdo() {
       <td class="op-fasting">${fastMarks(d.fasting)}</td>
     </tr>`;
   }).join('');
+  return `<section class="op-month"><header><h1>${t('Ordo')} · ${esc(fmtDate(month, 'monthYear'))}</h1><p>${esc(comboLabel(state.calendar, state.version))}</p></header>
+    <table>
+      <thead><tr><th>${t('Day')}</th><th></th><th>${t('Feast')}</th>${mass ? `<th>${t('Mass')}</th>` : ''}<th>${t('Divine Office')}</th><th></th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table></section>`;
+}
+
+/**
+ * Build the Ordo into the page (hidden on screen) and open the print dialog: the month of the
+ * date shown, or (`range` 'year') the whole year, a month to a page. Months not on the site
+ * (or not saved, offline) are left out. `onProgress(done, total)` reports each month.
+ */
+export async function printOrdo(range = 'month', onProgress = () => {}) {
+  const mass = versionHasMass();
+  const year = state.date.slice(0, 4);
+  const months = range === 'year' ? Array.from({ length: 12 }, (_, i) => `${year}-${String(i + 1).padStart(2, '0')}`) : [monthOf(state.date)];
+  const tables = [];
+  for (const [i, m] of months.entries()) {
+    try { tables.push(await monthTable(m, mass)); } catch { /* a month not on the site */ }
+    onProgress(i + 1, months.length);
+  }
+  if (!tables.length) throw new Error(t('None of these days could be loaded (are you offline?).'));
   const colours = Object.entries(LETTER).map(([c, l]) => `${l} ${t(COLOR_NAMES[c])}`).join(' · ');
   const key = [
     mass ? `Gl. ${t('Gloria')} · Cr. ${t('Credo')} · Praef. ${t('Preface')}` : '',
@@ -69,11 +89,7 @@ export async function printOrdo() {
     el.id = 'ordo-print';
     document.body.append(el);
   }
-  el.innerHTML = `<header><h1>${t('Ordo')} · ${esc(fmtDate(month, 'monthYear'))}</h1><p>${esc(comboLabel(state.calendar, state.version))}</p></header>
-    <table>
-      <thead><tr><th>${t('Day')}</th><th></th><th>${t('Feast')}</th>${mass ? `<th>${t('Mass')}</th>` : ''}<th>${t('Divine Office')}</th><th></th></tr></thead>
-      <tbody>${rows}</tbody>
-    </table>
+  el.innerHTML = `${tables.join('')}
     <footer>${key}<br>${t('Drawn from Divinum Officium’s texts. Fasting: the traditional discipline (1917 Code).')}</footer>`;
   document.body.classList.add('printing-ordo');
   const done = () => { document.body.classList.remove('printing-ordo'); window.removeEventListener('afterprint', done); };

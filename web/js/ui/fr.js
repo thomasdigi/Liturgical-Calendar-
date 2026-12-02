@@ -387,8 +387,6 @@ export default {
  "Add to my calendar": "Ajouter à mon calendrier",
  "Your phone opens the reminders in its calendar app: confirm there to add them. In Eastertide, the Regina Caeli is said instead.": "Votre téléphone ouvre les rappels dans son application de calendrier : confirmez-y pour les ajouter. Au temps pascal, on dit le Regina Caeli à la place.",
  "The Angelus. In Eastertide, the Regina Caeli.": "L’Angelus. Au temps pascal, le Regina Caeli.",
- "Print this month's Ordo": "Imprimer l’ordo du mois",
- "Prints the whole month as an Ordo: for each day the feast, rank and colour, the Mass (Gloria, Credo, Preface), the Office (Matins, Vespers) and fasting.": "Imprime tout le mois comme un ordo : pour chaque jour la fête, le rang et la couleur, la messe (Gloria, Credo, préface), l’office (Matines, Vêpres) et le jeûne.",
  "Ordo": "Ordo",
  "Feast": "Fête",
  "First and Second Vespers": "Premières et secondes vêpres",
@@ -569,5 +567,7 @@ export default {
  "Check the Martyrology: the Mass and colour can’t be told for certain from this entry.": "Voir le Martyrologe : la messe et la couleur ne se déduisent pas avec certitude de cette notice.",
  "The Masses that may be said": "Les messes permises",
  "The Common of each saint of the Martyrology is read from its entry (Martyr, Bishop, Virgin…); where it isn’t certain, none is given. A proper Mass “for certain places” may be used instead of the Common. Not in churches with only one Mass when a conventual or Rogation Mass is due (Rubrics of the Missal 304).": "Le commun de chaque saint du Martyrologe est déduit de sa notice (martyr, évêque, vierge…) ; quand il n’est pas certain, aucun n’est donné. Une messe propre « pour certains lieux » peut remplacer le commun. Pas dans les églises n’ayant qu’une messe quand la messe conventuelle ou des Rogations est due (Rubriques du Missel 304).",
- "Details": "Détails"
+ "Details": "Détails",
+ "Print the Ordo": "Imprimer l’ordo",
+ "Prints the month, or the whole year, as an Ordo: for each day the feast, rank and colour, the Mass (Gloria, Credo, Preface), the Office (Matins, Vespers) and fasting. A year prints one month to a page. To keep it as a PDF, choose “Save as PDF” in the print window.": "Imprime le mois, ou toute l’année, sous forme d’ordo : pour chaque jour la fête, le rang et la couleur, la messe (Gloria, Credo, préface), l’office (matines, vêpres) et le jeûne. Une année s’imprime un mois par page. Pour la garder en PDF, choisissez « Enregistrer au format PDF » dans la fenêtre d’impression."
 };

@@ -131,10 +131,15 @@ export function initSettings() {
   document.querySelectorAll('.print-go').forEach((b) => (b.onclick = async () => {
     close();
     // The month page prints the month's Ordo; the day page, what's on screen.
-    trackEvent(state.page === 'month' ? 'print/ordo' : $('print-what').value === 'page' ? 'print/page' : `print/booklet-${$('print-what').value}`);
+    trackEvent(state.page === 'month' ? `print/ordo-${$('print-range').value}` : $('print-what').value === 'page' ? 'print/page' : `print/booklet-${$('print-what').value}`);
     if (state.page === 'month') {
       const { printOrdo } = await import('./ordoprint.js');
-      printOrdo();
+      try {
+        await printOrdo($('print-range').value);
+      } catch (e) {
+        if (panel.showModal) panel.showModal();
+        $('print-ordo-status').textContent = e.message;
+      }
     } else if ($('print-what').value !== 'page') {
       // A booklet: the coming Sunday, or a week.
       const { printBooklet } = await import('./booklet.js');

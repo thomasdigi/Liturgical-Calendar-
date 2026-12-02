@@ -387,8 +387,6 @@ export default {
  "Add to my calendar": "Añadir a mi calendario",
  "Your phone opens the reminders in its calendar app: confirm there to add them. In Eastertide, the Regina Caeli is said instead.": "Su teléfono abre los recordatorios en su aplicación de calendario: confirme allí para añadirlos. En el tiempo pascual se reza en su lugar el Regina Caeli.",
  "The Angelus. In Eastertide, the Regina Caeli.": "El Angelus. En el tiempo pascual, el Regina Caeli.",
- "Print this month's Ordo": "Imprimir el ordo del mes",
- "Prints the whole month as an Ordo: for each day the feast, rank and colour, the Mass (Gloria, Credo, Preface), the Office (Matins, Vespers) and fasting.": "Imprime todo el mes como un ordo: para cada día la fiesta, el rango y el color, la Misa (Gloria, Credo, prefacio), el Oficio (maitines, vísperas) y el ayuno.",
  "Ordo": "Ordo",
  "Feast": "Fiesta",
  "First and Second Vespers": "Primeras y segundas vísperas",
@@ -569,5 +567,7 @@ export default {
  "Check the Martyrology: the Mass and colour can’t be told for certain from this entry.": "Consulte el Martirologio: la misa y el color no se deducen con certeza de este elogio.",
  "The Masses that may be said": "Las misas permitidas",
  "The Common of each saint of the Martyrology is read from its entry (Martyr, Bishop, Virgin…); where it isn’t certain, none is given. A proper Mass “for certain places” may be used instead of the Common. Not in churches with only one Mass when a conventual or Rogation Mass is due (Rubrics of the Missal 304).": "El común de cada santo del Martirologio se deduce de su elogio (mártir, obispo, virgen…); cuando no es seguro, no se indica. Puede usarse una misa propia «para ciertos lugares» en lugar del común. No en iglesias con una sola misa cuando se debe la misa conventual o de Rogativas (Rúbricas del Misal 304).",
- "Details": "Detalles"
+ "Details": "Detalles",
+ "Print the Ordo": "Imprimir el ordo",
+ "Prints the month, or the whole year, as an Ordo: for each day the feast, rank and colour, the Mass (Gloria, Credo, Preface), the Office (Matins, Vespers) and fasting. A year prints one month to a page. To keep it as a PDF, choose “Save as PDF” in the print window.": "Imprime el mes, o todo el año, como ordo: para cada día la fiesta, el rango y el color, la misa (Gloria, Credo, prefacio), el oficio (maitines, vísperas) y el ayuno. Un año se imprime un mes por página. Para guardarlo como PDF, elija «Guardar como PDF» en la ventana de impresión."
 };

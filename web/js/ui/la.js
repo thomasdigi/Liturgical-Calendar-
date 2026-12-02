@@ -387,8 +387,6 @@ export default {
  "Add to my calendar": "Calendario meo addere",
  "Your phone opens the reminders in its calendar app: confirm there to add them. In Eastertide, the Regina Caeli is said instead.": "Telephonum monita in applicatione calendarii aperit: ibi confirma ut addantur. Tempore paschali eius loco dicitur Regina Caeli.",
  "The Angelus. In Eastertide, the Regina Caeli.": "Angelus. Tempore paschali, Regina Caeli.",
- "Print this month's Ordo": "Ordinem huius mensis imprimere",
- "Prints the whole month as an Ordo: for each day the feast, rank and colour, the Mass (Gloria, Credo, Preface), the Office (Matins, Vespers) and fasting.": "Totum mensem ut Ordinem imprimit: pro quoque die festum, gradum et colorem, Missam (Gloria, Credo, Praefationem), Officium (Matutinum, Vesperas) et ieiunium.",
  "Ordo": "Ordo",
  "Feast": "Festum",
  "First and Second Vespers": "I et II Vesperae",
@@ -569,5 +567,7 @@ export default {
  "Check the Martyrology: the Mass and colour can’t be told for certain from this entry.": "Inspice Martyrologium: Missa et color ex hoc elogio certo non colliguntur.",
  "The Masses that may be said": "Missae quae dici possunt",
  "The Common of each saint of the Martyrology is read from its entry (Martyr, Bishop, Virgin…); where it isn’t certain, none is given. A proper Mass “for certain places” may be used instead of the Common. Not in churches with only one Mass when a conventual or Rogation Mass is due (Rubrics of the Missal 304).": "Commune cuiusque Sancti Martyrologii ex eius elogio sumitur (Martyr, Episcopus, Virgo…); ubi certum non est, nullum datur. Loco Communis sumi potest Missa propria «pro aliquibus locis». Non in ecclesiis unius Missae, cum Missa conventualis vel Rogationum debetur (RGMR 304).",
- "Details": "Singula"
+ "Details": "Singula",
+ "Print the Ordo": "Ordinem imprimere",
+ "Prints the month, or the whole year, as an Ordo: for each day the feast, rank and colour, the Mass (Gloria, Credo, Preface), the Office (Matins, Vespers) and fasting. A year prints one month to a page. To keep it as a PDF, choose “Save as PDF” in the print window.": "Mensem, vel totum annum, ut Ordinem imprimit: pro singulis diebus festum, gradum et colorem, Missam (Gloria, Credo, Præfatio), Officium (Matutinum, Vesperæ) et ieiunium. Annus mense in singulis paginis imprimitur. Ut PDF serves, in fenestra imprimendi «Save as PDF» elige."
 };
