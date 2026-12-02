@@ -387,8 +387,6 @@ export default {
  "Add to my calendar": "Zu meinem Kalender hinzufügen",
  "Your phone opens the reminders in its calendar app: confirm there to add them. In Eastertide, the Regina Caeli is said instead.": "Das Telefon öffnet die Erinnerungen in seiner Kalender-App: dort bestätigen, um sie hinzuzufügen. In der Osterzeit betet man stattdessen das Regina Caeli.",
  "The Angelus. In Eastertide, the Regina Caeli.": "Der Angelus. In der Osterzeit das Regina Caeli.",
- "Print this month's Ordo": "Das Direktorium dieses Monats drucken",
- "Prints the whole month as an Ordo: for each day the feast, rank and colour, the Mass (Gloria, Credo, Preface), the Office (Matins, Vespers) and fasting.": "Druckt den ganzen Monat als Direktorium: für jeden Tag Fest, Rang und Farbe, die Messe (Gloria, Credo, Präfation), das Offizium (Matutin, Vesper) und das Fasten.",
  "Ordo": "Direktorium",
  "Feast": "Fest",
  "First and Second Vespers": "Erste und Zweite Vesper",
@@ -569,5 +567,7 @@ export default {
  "Check the Martyrology: the Mass and colour can’t be told for certain from this entry.": "Im Martyrologium nachsehen: Messe und Farbe lassen sich aus diesem Eintrag nicht sicher bestimmen.",
  "The Masses that may be said": "Die erlaubten Messen",
  "The Common of each saint of the Martyrology is read from its entry (Martyr, Bishop, Virgin…); where it isn’t certain, none is given. A proper Mass “for certain places” may be used instead of the Common. Not in churches with only one Mass when a conventual or Rogation Mass is due (Rubrics of the Missal 304).": "Das Commune jedes Heiligen des Martyrologiums wird aus seinem Eintrag gelesen (Märtyrer, Bischof, Jungfrau…); wo es nicht sicher ist, wird keines angegeben. Statt des Commune kann eine Eigenmesse „für bestimmte Orte“ genommen werden. Nicht in Kirchen mit nur einer Messe, wenn eine Konvents- oder Bittmesse fällig ist (Rubriken des Messbuchs 304).",
- "Details": "Einzelheiten"
+ "Details": "Einzelheiten",
+ "Print the Ordo": "Das Direktorium drucken",
+ "Prints the month, or the whole year, as an Ordo: for each day the feast, rank and colour, the Mass (Gloria, Credo, Preface), the Office (Matins, Vespers) and fasting. A year prints one month to a page. To keep it as a PDF, choose “Save as PDF” in the print window.": "Druckt den Monat oder das ganze Jahr als Direktorium: für jeden Tag Fest, Rang und Farbe, die Messe (Gloria, Credo, Präfation), das Offizium (Matutin, Vesper) und das Fasten. Ein Jahr wird mit einem Monat pro Seite gedruckt. Um es als PDF zu behalten, im Druckfenster „Als PDF speichern“ wählen."
 };

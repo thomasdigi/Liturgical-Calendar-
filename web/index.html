@@ -519,8 +519,14 @@
           <p class="hint" id="print-status" aria-live="polite"></p>
         </div>
         <div id="print-month" hidden>
-          <p class="hint">Prints the whole month as an Ordo: for each day the feast, rank and colour, the Mass (Gloria, Credo, Preface), the Office (Matins, Vespers) and fasting.</p>
-          <p><button type="button" class="primary print-go">Print this month's Ordo</button></p>
+          <p class="hint">Prints the month, or the whole year, as an Ordo: for each day the feast, rank and colour, the Mass (Gloria, Credo, Preface), the Office (Matins, Vespers) and fasting. A year prints one month to a page. To keep it as a PDF, choose “Save as PDF” in the print window.</p>
+          <div class="epub-opts">
+            <label class="select"><span>What</span><select id="print-range" data-t>
+              <option value="month">This month</option><option value="year">This year</option>
+            </select></label>
+          </div>
+          <p><button type="button" class="primary print-go">Print the Ordo</button></p>
+          <p class="hint" id="print-ordo-status" aria-live="polite"></p>
         </div>
       </section>
 

@@ -387,8 +387,6 @@ export default {
  "Add to my calendar": "Adicionar à minha agenda",
  "Your phone opens the reminders in its calendar app: confirm there to add them. In Eastertide, the Regina Caeli is said instead.": "O celular abre os lembretes no app de agenda: confirme ali para adicioná-los. No tempo pascal, reza-se em seu lugar o Regina Caeli.",
  "The Angelus. In Eastertide, the Regina Caeli.": "O Angelus. No tempo pascal, o Regina Caeli.",
- "Print this month's Ordo": "Imprimir o ordo do mês",
- "Prints the whole month as an Ordo: for each day the feast, rank and colour, the Mass (Gloria, Credo, Preface), the Office (Matins, Vespers) and fasting.": "Imprime o mês inteiro como um ordo: para cada dia a festa, o grau e a cor, a Missa (Glória, Credo, Prefácio), o Ofício (Matinas, Vésperas) e o jejum.",
  "Ordo": "Ordo",
  "Feast": "Festa",
  "First and Second Vespers": "Primeiras e segundas Vésperas",
@@ -569,5 +567,7 @@ export default {
  "Check the Martyrology: the Mass and colour can’t be told for certain from this entry.": "Consulte o Martirológio: a missa e a cor não se deduzem com certeza deste elogio.",
  "The Masses that may be said": "As missas permitidas",
  "The Common of each saint of the Martyrology is read from its entry (Martyr, Bishop, Virgin…); where it isn’t certain, none is given. A proper Mass “for certain places” may be used instead of the Common. Not in churches with only one Mass when a conventual or Rogation Mass is due (Rubrics of the Missal 304).": "O comum de cada santo do Martirológio é deduzido do seu elogio (mártir, bispo, virgem…); quando não é certo, não se indica. Pode usar-se uma missa própria «para certos lugares» em vez do comum. Não em igrejas com uma só missa quando é devida a missa conventual ou das Rogações (Rubricas do Missal 304).",
- "Details": "Pormenores"
+ "Details": "Pormenores",
+ "Print the Ordo": "Imprimir o ordo",
+ "Prints the month, or the whole year, as an Ordo: for each day the feast, rank and colour, the Mass (Gloria, Credo, Preface), the Office (Matins, Vespers) and fasting. A year prints one month to a page. To keep it as a PDF, choose “Save as PDF” in the print window.": "Imprime o mês, ou o ano inteiro, como ordo: para cada dia a festa, o grau e a cor, a missa (Glória, Credo, prefácio), o ofício (matinas, vésperas) e o jejum. Um ano imprime-se um mês por página. Para o guardar em PDF, escolha «Guardar como PDF» na janela de impressão."
 };
