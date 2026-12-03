@@ -1,0 +1,4 @@
+[Rule]
+Antiphonas horas
+Credo
+Prefatio=Quad

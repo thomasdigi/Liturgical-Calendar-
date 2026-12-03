@@ -1,0 +1,6 @@
+[Rule]
+Psalmi Dominica
+Antiphonas horas
+3 lectiones
+Credo
+Prefatio=Asc

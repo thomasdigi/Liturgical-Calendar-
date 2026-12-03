@@ -1,0 +1,4 @@
+[Rule]
+Antiphonas minores ex Psalterio
+Credo
+Prefatio=Nat

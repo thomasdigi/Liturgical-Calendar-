@@ -1,0 +1,68 @@
+// The Dominican version (op1962): the Office and, with our texts (scripts/dominican.ts), the Mass,
+// both by the Dominican calendar of Divinum Officium (Tabulae/Kalendaria/OP1962.txt).
+// Runs DO's real Perl engine.
+import { afterAll, beforeAll, describe, expect, it } from 'vitest';
+import { parsePage } from '../src/parse.ts';
+import { renderPart } from '../src/render.ts';
+import { useLocalTexts } from '../scripts/localtexts.ts';
+
+const page = async (date: string, part: Parameters<typeof renderPart>[1], missa = 1) =>
+  parsePage(await renderPart(date, part, 'op1962', 'en', 'general', missa));
+const text = (p: Awaited<ReturnType<typeof page>>) => p.sections.map((s) => `${s.latin} ${s.vernacular}`.replace(/<[^>]+>/g, '')).join(' ');
+
+describe('the Dominican Mass and Office', () => {
+  const saved = { ...process.env };
+  beforeAll(() => useLocalTexts());
+  afterAll(() => { for (const k of ['PERL5OPT', 'LOCAL_TEXTS', 'DO_CGI']) { if (saved[k] === undefined) delete process.env[k]; else process.env[k] = saved[k]; } });
+
+  it('the Mass is the Dominican version, not the Roman one', async () => {
+    expect((await page('2026-12-08', 'mass')).versionShown).toBe('Ordo Praedicatorum Dominican 1962');
+  });
+
+  it('the Mass keeps the feast of the Dominican calendar, as the Office does', async () => {
+    for (const date of ['2026-02-13', '2026-09-18', '2026-08-04', '2026-11-12']) {
+      expect((await page(date, 'mass')).header.title).toBe((await page(date, 'lauds')).header.title);
+    }
+  });
+
+  it('a Dominican saint has the right Common and his name, never "N."', async () => {
+    // St Catherine de Ricci, a virgin (DO's Dominican Common gave a martyr's Mass and collect).
+    const catherine = text(await page('2026-02-13', 'mass'));
+    expect(catherine).toContain('Dilexísti');
+    expect(catherine).toContain('Catharínæ');
+    expect(catherine).toContain('blessed Catherine');
+    // Bl. Jordan of Saxony, a confessor (not a bishop's Mass "Statuit").
+    const jordan = text(await page('2026-02-14', 'mass'));
+    expect(jordan).toMatch(/Os iusti|Os justi/);
+    expect(jordan).not.toMatch(/beát[iæ] N\.|blessed N\./);
+  });
+
+  it('a feast the Dominican Breviary has in a file of its own keeps the Missal\'s proper Mass', async () => {
+    // St Dominic: the Secret of his own Mass, not the Common's.
+    expect(text(await page('2026-08-04', 'mass'))).toContain('Múnera tibi, Dómine, dicáta sanctífica');
+  });
+
+  it('Eastertide has its Mass texts', async () => {
+    expect(text(await page('2026-04-19', 'mass'))).not.toContain('missing');
+  });
+
+  it('Christmas has its three Masses', async () => {
+    const intro = async (n: number) => text(await page('2026-12-25', 'mass', n)).slice(0, 600);
+    expect(await intro(1)).toContain('Dóminus dixit ad me');
+    expect(await intro(2)).toContain('Lux fulgébit');
+    expect(await intro(3)).toContain('Puer natus est');
+  });
+
+  it('the Office prays for St Thomas Aquinas by name', async () => {
+    const lauds = text(await page('2026-03-07', 'lauds'));
+    expect(lauds).toContain('mira eruditióne');
+    expect(lauds).not.toMatch(/beát[iæ] N\./);
+  });
+
+  it('the day has the proper texts of the Mass, but no full Mass (DO has no Dominican Order of Mass)', async () => {
+    const { buildDay } = await import('../src/day.ts');
+    const day = await buildDay('2026-11-14', 'general', 'op1962', 'en');
+    expect(day.parts.some((p) => p.id === 'mass')).toBe(true);
+    expect(day.parts.some((p) => p.id.startsWith('massFull'))).toBe(false);
+  });
+});

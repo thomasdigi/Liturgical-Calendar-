@@ -1,0 +1,5 @@
+[Oratio]
+Hear, we beseech thee, O Lord, the prayers which we offer on the feast of blessed Medard, thy Confessor and Bishop: that, by the merits and intercession of him who was found worthy to serve thee, thou mayest absolve us from all our sins.
+$Per Dominum
+[Name]
+Medard

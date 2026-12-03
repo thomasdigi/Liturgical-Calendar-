@@ -1,0 +1,4 @@
+[Rule]
+vide Sancti/01-01
+no Te Deum
+Prefatio=Nat

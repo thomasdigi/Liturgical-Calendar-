@@ -1,0 +1,11 @@
+[Oratio]
+@Sancti/04-29:Oratio
+
+[Lectio]
+@Sancti/04-29:Lectio
+
+[Secreta]
+@Sancti/04-29:Secreta
+
+[Postcommunio]
+@Sancti/04-29:Postcommunio

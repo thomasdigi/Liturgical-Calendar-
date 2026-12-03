@@ -1,0 +1,4 @@
+[Rule]
+No prima vespera
+CredoDA
+Prefatio=Apostolis

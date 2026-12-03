@@ -1,0 +1,6 @@
+[Oratio]
+Intercéssio nos, quǽsumus, Dómine, beáti Domínici Abbátis comméndet: ut, quod nostris méritis non valémus, ejus patrocínio assequámur.
+$Per Dominum
+
+[Name]
+Domínici

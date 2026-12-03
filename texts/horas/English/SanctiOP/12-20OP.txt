@@ -1,0 +1,6 @@
+[Oratio]
+May the pleading of blessed Dominic, the Abbot, make us acceptable unto thee, O Lord, we pray; that what we may not have through any merits of ours, we may gain by means of his patronage.
+$Per Dominum
+
+[Name]
+Dominic

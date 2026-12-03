@@ -1,0 +1,10 @@
+[Rule]
+vide C3;
+9 lectiones
+Psalmi Dominica
+Antiphonas horas
+Responsory Breve cum Alleluja
+(deinde dicitur)
+Vesperæ Defunctorum
+(sed feria 7 aut rubrica 196 omittitur)
+Credo

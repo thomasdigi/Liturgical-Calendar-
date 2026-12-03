@@ -1,0 +1,5 @@
+[Oratio]
+O God, the giver of charity, who didst strengthen blessed John, thy Confessor and Bishop, with virtue to keep the unity of the Church and to restore regular discipline: grant us, through his intercession, to be of one mind and to act as one in Christ Jesus our Lord.
+$Qui tecum
+[Name]
+John

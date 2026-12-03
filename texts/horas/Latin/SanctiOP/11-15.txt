@@ -1,0 +1,9 @@
+[Rule]
+9 lectiones
+CredoDA
+
+[Secreta]
+@Sancti/11-15:Secreta
+
+[Postcommunio]
+@Sancti/11-15:Postcommunio

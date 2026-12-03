@@ -1,0 +1,4 @@
+[Rule]
+Psalmi minores ex Psalterio
+Credo
+Prefatio=Quad5

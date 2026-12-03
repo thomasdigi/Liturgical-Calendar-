@@ -47,6 +47,27 @@ follows DO's references to other files (`@Tempora/Quad6-4`) to find that Latin.
 A new file with neither a Latin counterpart nor a date (say a new Common used by a new feast)
 can't be traced to its days, so every day in its language is made again.
 
+## The Dominican Mass and Office (version op1962)
+
+Divinum Officium has the Dominican calendar (`Tabulae/Kalendaria/OP1962.txt`) and Breviary, but no
+Dominican Missal. Its Mass named "Ordo Praedicatorum Dominican 1962" follows that same calendar,
+reading each feast from the Breviary's files; it is offered only with the files here:
+
+- `missa/missa.dialog` adds that Mass to the versions Divinum Officium accepts (without it, Divinum
+  Officium shows the Roman Mass instead; `src/render.ts` then stops with an error);
+- the rest is written by `npx tsx scripts/dominican.ts` (run it again after updating Divinum
+  Officium): the Mass texts of the Roman Missal where the Breviary's file has none (a Dominican
+  Common, Eastertide, St Dominic, St Thomas, Christmas's three Masses…); the Roman Common of the
+  same kind where Divinum Officium's Dominican Common took a confessor's texts from a bishop's, or a
+  virgin's from a martyr's; the saints' names where the prayers printed "N."; the collects of the
+  Crown of Thorns and of Sts Vedast and Amand. The Office changes only where it printed "N.", a
+  wrong Common's collect, or "Oratio missing".
+- `horas/English/SanctiOP/` has the Dominican collects in English, translated for this app.
+
+So the Mass is that of the Dominican calendar, with the proper texts of the Roman Missal and the
+collects of the Dominican Breviary; the Dominican Order of Mass and chants are not in Divinum
+Officium (its `OrdoOP.txt` is an unfinished draft it doesn't use), so the full Mass isn't offered.
+
 ## Sources of the translations here
 
 - English (`missa/English/…`, `horas/English/…`): Scripture from the Douay-Rheims; the prayers

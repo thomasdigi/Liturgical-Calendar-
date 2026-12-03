@@ -1,0 +1,11 @@
+[Oratio]
+@Sancti/03-07:Oratio
+
+[Rule]
+CredoDa
+
+[Lectio]
+@Sancti/03-07:Lectio
+
+[Name]
+@Sancti/03-07:Name

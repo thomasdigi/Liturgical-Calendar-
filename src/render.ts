@@ -58,5 +58,11 @@ export async function renderPart(
   });
   // CGI output starts with HTTP headers; drop everything before the HTML.
   const start = stdout.search(/<!DOCTYPE|<HTML/i);
-  return start >= 0 ? stdout.slice(start) : stdout;
+  const html = start >= 0 ? stdout.slice(start) : stdout;
+  // DO shows another version's Mass when it doesn't know the one asked for (the Dominican Mass is
+  // offered only with our texts/ loaded, see scripts/localtexts.ts): never pass that off as it.
+  if (dir === 'missa' && v.mass && !html.includes(v.mass)) {
+    throw new Error(`Divinum Officium did not render the Mass of "${v.mass}" (are our texts loaded? see scripts/localtexts.ts)`);
+  }
+  return html;
 }

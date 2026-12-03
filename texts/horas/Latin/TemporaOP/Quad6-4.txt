@@ -1,0 +1,9 @@
+[Rule]
+Psalmi minores Dominica
+Antiphonas horas
+Omit Incipit Invitatorium Hymnus Capitulum Lectio Commemoratio Preces Suffragium Conclusion
+Limit Benedictiones Oratio
+9 lectiones 1960
+Feria
+Credo
+Prefatio=Quad5

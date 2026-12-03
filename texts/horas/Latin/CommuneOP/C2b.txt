@@ -1,0 +1,33 @@
+[Oratio] (communi Summorum Pontificum)
+Gregem tuum, Pastor ætérne, placátus inténde: et, per beátum N. Mártyrem tuum atque Summum Pontíficem, perpétua protectióne custódi; quem totíus Ecclésiæ præstitísti esse pastórem.
+$Per Dominum
+
+[Introitus] (communi Summorum Pontificum)
+@Commune/C4b
+
+[Lectio] (communi Summorum Pontificum)
+@Commune/C4b
+
+[Graduale] (communi Summorum Pontificum)
+@Commune/C4b
+
+[GradualeP] (communi Summorum Pontificum)
+@Commune/C4b
+
+[Tractus] (communi Summorum Pontificum)
+@Commune/C4b
+
+[Evangelium] (communi Summorum Pontificum)
+@Commune/C4b
+
+[Offertorium] (communi Summorum Pontificum)
+@Commune/C4b
+
+[Secreta] (communi Summorum Pontificum)
+@Commune/C4b
+
+[Communio] (communi Summorum Pontificum)
+@Commune/C4b
+
+[Postcommunio] (communi Summorum Pontificum)
+@Commune/C4b

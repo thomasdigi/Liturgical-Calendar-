@@ -1,0 +1,8 @@
+[Lectio]
+@Sancti/08-11:Lectio
+
+[Secreta]
+@Sancti/08-11:Secreta
+
+[Postcommunio]
+@Sancti/08-11:Postcommunio

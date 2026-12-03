@@ -1,5 +1,5 @@
 // Keeping the controls in step with the state; the translation pop-up; the page address.
-import { RANGE, SIZES, altLangId, maxSizeIndex, versionHasMass, built, calendarHas, chantAvailable, chanting, shownDisplay, comboBuilt, config, day, fullAvailable, lang, offers, showFull, shownLangId, sizeIndex, state, viewKey } from './state.js';
+import { RANGE, SIZES, altLangId, maxSizeIndex, versionHasMass, versionHasOrdinary, built, calendarHas, chantAvailable, chanting, shownDisplay, comboBuilt, config, day, fullAvailable, lang, offers, showFull, shownLangId, sizeIndex, state, viewKey } from './state.js';
 import { $, INFO_ICON, esc } from './util.js';
 import { t } from './ui.js';
 import { easter } from './easter.js';
@@ -115,9 +115,13 @@ export function syncControls() {
 
   const full = fullAvailable();
   $('full-btn').disabled = !full;
-  $('full-btn').title = full ? t('Show the Ordinary of the Mass as well') : t('The Ordinary of the Mass is not translated into {lang} in Divinum Officium', { lang: shownLabel });
+  const noOrdinary = !versionHasOrdinary();
+  $('full-btn').title = full ? t('Show the Ordinary of the Mass as well') : noOrdinary ? t('Divinum Officium has no Dominican Order of Mass')
+    : t('The Ordinary of the Mass is not translated into {lang} in Divinum Officium', { lang: shownLabel });
   $('full-hint').hidden = full;
-  $('full-hint').textContent = full ? '' : t('Full Mass is not available in {lang}.', { lang: shownLabel });
+  $('full-hint').textContent = full ? '' : noOrdinary
+    ? t('Divinum Officium has no Dominican Missal: this is the Mass of the Dominican calendar, with the proper texts of the Roman Missal and the collects of the Dominican Breviary.')
+    : t('Full Mass is not available in {lang}.', { lang: shownLabel });
   document.querySelectorAll('#massmode button[data-mass]').forEach((b) =>
     b.setAttribute('aria-pressed', String(b.dataset.mass === (showFull() ? 'full' : 'propers'))));
 

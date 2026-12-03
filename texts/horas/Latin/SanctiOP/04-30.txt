@@ -1,0 +1,8 @@
+[Oratio]
+@Sancti/04-30:Oratio
+
+[Secreta]
+@Sancti/04-30:Secreta
+
+[Postcommunio]
+@Sancti/04-30:Postcommunio

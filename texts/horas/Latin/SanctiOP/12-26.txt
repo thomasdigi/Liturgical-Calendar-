@@ -1,0 +1,8 @@
+[Rule]
+ex C2a;
+Psalmi Dominica
+Psalmi minores ex Psalterio
+9 lectiones
+no Psalm5
+Credo
+Prefatio=Nat

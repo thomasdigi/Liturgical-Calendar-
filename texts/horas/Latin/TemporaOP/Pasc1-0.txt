@@ -1,0 +1,25 @@
+[Rule]
+1 nocturn
+Antiphonas horas
+Credo
+
+[Introitus]
+@Tempora/Pasc1-0:Introitus
+
+[Lectio]
+@Tempora/Pasc1-0:Lectio
+
+[Graduale]
+@Tempora/Pasc1-0:Graduale
+
+[Offertorium]
+@Tempora/Pasc1-0:Offertorium
+
+[Secreta]
+@Tempora/Pasc1-0:Secreta
+
+[Communio]
+@Tempora/Pasc1-0:Communio
+
+[Postcommunio]
+@Tempora/Pasc1-0:Postcommunio

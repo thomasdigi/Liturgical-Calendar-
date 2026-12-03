@@ -1,0 +1,34 @@
+[Rule]
+1 nocturn;
+Omit Hymnus Capitulum Preces Suffragium Commemoratio;
+Capitulum Versum 2 nisi ad Laudes;
+Psalmi Dominica;
+no prima vespera
+Credo
+
+[Introitus]
+@Tempora/Pasc0-3:Introitus
+
+[Lectio]
+@Tempora/Pasc0-3:Lectio
+
+[Graduale]
+@Tempora/Pasc0-3:Graduale
+
+[Sequentia]
+@Tempora/Pasc0-3:Sequentia
+
+[Evangelium]
+@Tempora/Pasc0-3:Evangelium
+
+[Offertorium]
+@Tempora/Pasc0-3:Offertorium
+
+[Secreta]
+@Tempora/Pasc0-3:Secreta
+
+[Communio]
+@Tempora/Pasc0-3:Communio
+
+[Postcommunio]
+@Tempora/Pasc0-3:Postcommunio

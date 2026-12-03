@@ -1,0 +1,8 @@
+[Rule]
+ex SanctiOP/12-25;
+Psalmi Dominica
+Antiphonas Horas
+9 lectiones 1960
+no commemoratio
+Credo
+Prefatio=Nat

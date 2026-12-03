@@ -1,0 +1,4 @@
+[Rule]
+no Te Deum
+CredoDA
+Prefatio=Epi

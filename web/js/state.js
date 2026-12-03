@@ -99,7 +99,9 @@ export const chantAvailable = () => state.view === 'office' && state.office === 
 export const chanting = () => state.chant && chantAvailable() && !state.compare;
 export const shownDisplay = () => (chanting() ? 'latin' : state.display);
 
-export const fullAvailable = () => lang(shownLangId()).fullMass;
+/** The version offers the Order of Mass (the Dominican version has the proper texts only). */
+export const versionHasOrdinary = (ver = state.version) => config.versions.find((v) => v.id === ver)?.ordinary !== false;
+export const fullAvailable = () => lang(shownLangId()).fullMass && versionHasOrdinary();
 
 export const showFull = () => state.massMode === 'full' && fullAvailable();
 

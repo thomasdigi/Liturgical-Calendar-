@@ -37,8 +37,12 @@ export const VERSIONS = [
     id: 'op1962',
     label: 'Dominican 1962',
     office: 'Ordo Praedicatorum - 1962',
-    // Office only: DO has the Dominican Breviary but not the Dominican Missal.
-    mass: null,
+    // DO has the Dominican Breviary but not the Dominican Missal. Its Mass of this name follows the
+    // Dominican calendar (OP1962, as the Office), with the proper texts of the Roman Missal and the
+    // collects of the Dominican Breviary (texts/, scripts/dominican.ts). Its Dominican Order of
+    // Mass is an unfinished draft that DO does not use, so only the proper texts are offered.
+    mass: 'Ordo Praedicatorum Dominican 1962',
+    ordinary: false,
   },
   {
     id: 'm1963',
@@ -194,6 +198,12 @@ export const getCalendar = (id: string) => find(CALENDARS, id, 'calendar');
 export const getLanguage = (id: string) => find(LANGUAGES, id, 'language');
 export const getHour = (id: string) => find(HOURS, id, 'hour');
 
+/** Does this version offer the full Mass (with the Order of Mass), not only the proper texts? */
+export function hasOrdinaryOfMass(version: string): boolean {
+  const v = getVersion(version);
+  return !('ordinary' in v && v.ordinary === false);
+}
+
 /** DO's settings for a calendar + version, or null if that calendar has no such version. */
 export function doSettings(calendar: string, version: string): { office: string; mass: string | null; dioecesis: string } | null {
   const c = getCalendar(calendar);
@@ -215,7 +225,8 @@ export function languageOffers(id: string) {
 export function publicConfig() {
   return {
     // mass: false for versions DO has only as an Office (the Mass is greyed out there).
-    versions: VERSIONS.map((v) => ({ id: v.id, label: v.label, mass: !!v.mass })),
+    // ordinary: false where only the proper texts of the Mass are offered (no full Mass).
+    versions: VERSIONS.map((v) => ({ id: v.id, label: v.label, mass: !!v.mass, ordinary: hasOrdinaryOfMass(v.id) })),
     calendars: CALENDARS.map((c) => ({
       id: c.id,
       label: c.label,

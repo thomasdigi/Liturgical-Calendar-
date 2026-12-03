@@ -1,0 +1,11 @@
+[Rule]
+Psalmi Dominica
+Antiphonas horas
+Omit ad Matutinum Invitatorium Hymnus
+Doxology=Epi
+9 lectiones
+Psalm5 Vespera=116
+Psalm5 Vespera3=113
+Festum Domini
+Credo
+Prefatio=Epi

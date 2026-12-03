@@ -1,0 +1,6 @@
+[Rule]
+Omit Incipit Hymnus Capitulum Lectio Preces Commemoratio Suffragium
+9 lectiones
+Psalmi minores ex  Psalterio
+No gloria
+multiple3

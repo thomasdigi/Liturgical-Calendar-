@@ -1,0 +1,6 @@
+[Oratio]
+Exáudi nos, Deus, salutáris noster: ut sicut de beátæ Margarítæ Vírginis tuæ festivitáte gaudémus; ita piæ devotiónis erudiámur afféctu.
+$Per Dominum
+
+[Name]
+Margarítæ

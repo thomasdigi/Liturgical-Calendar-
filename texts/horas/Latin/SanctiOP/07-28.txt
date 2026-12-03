@@ -1,0 +1,17 @@
+[Lectio]
+@Sancti/07-28:Lectio
+
+[Graduale]
+@Sancti/07-28:Graduale
+
+[Offertorium]
+@Sancti/07-28:Offertorium
+
+[Secreta]
+@Sancti/07-28:Secreta
+
+[Communio]
+@Sancti/07-28:Communio
+
+[Postcommunio]
+@Sancti/07-28:Postcommunio

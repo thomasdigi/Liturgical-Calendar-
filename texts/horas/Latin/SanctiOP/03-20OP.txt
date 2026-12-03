@@ -1,0 +1,6 @@
+[Oratio]
+Deus, qui nos beáti Ambrósii Confessóris tui ánnua solemnitáte lætíficas: concéde propítius; ut cujus natalítia cólimus, étiam actiónes imitémur.
+$Per Dominum.
+
+[Name]
+Ambrósii

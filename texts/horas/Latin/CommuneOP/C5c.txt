@@ -1,0 +1,33 @@
+[Oratio]
+Deus, qui nos beatórum N. et N. Confessórum tuórum ánnua solemnitáte lætíficas: concéde propítius; ut quórum natalítiæ cólimus, étiam actiónes imitémur.
+$Per Dominum.
+
+[Introitus]
+@Commune/C5:Introitus
+
+[Lectio]
+@Commune/C5:Lectio
+
+[Graduale]
+@Commune/C5:Graduale
+
+[GradualeP]
+@Commune/C5:GradualeP
+
+[Tractus]
+@Commune/C5:Tractus
+
+[Evangelium]
+@Commune/C5:Evangelium
+
+[Offertorium]
+@Commune/C5:Offertorium
+
+[Secreta]
+@Commune/C5:Secreta
+
+[Communio]
+@Commune/C5:Communio
+
+[Postcommunio]
+@Commune/C5:Postcommunio

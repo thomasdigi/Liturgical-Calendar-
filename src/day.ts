@@ -18,6 +18,7 @@ import {
   getLanguage,
   HOURS,
   PARTS,
+  hasOrdinaryOfMass,
   VOTIVES,
   getVotive,
   votiveHours,
@@ -169,15 +170,16 @@ export async function buildDay(date: string, calendar: CalendarId, version: Vers
 
   // The chant edition has the Hours of the day only (no Mass, no votive offices).
   const chant = isChant(lang);
-  // Versions DO has only as an Office (Dominican, Monastic) have no Mass either.
+  // Versions DO has only as an Office (Monastic) have no Mass either; some (Dominican) only its proper texts.
   const noMass = chant || !v.mass;
-  const partIds = noMass ? PARTS.filter((p) => p !== 'mass' && p !== 'massFull') : PARTS;
+  const full = hasOrdinaryOfMass(version);
+  const partIds = PARTS.filter((p) => !(noMass && p === 'mass') && !((noMass || !full) && p === 'massFull'));
   const first = await Promise.all(partIds.map((p) => buildPart(date, p, version, lang, calendar)));
   // Several Masses today? DO lists them on the Mass page; build the 2nd, 3rd, … too.
   const names = first.find((p) => p.id === 'mass')?.masses ?? [];
   const more = await Promise.all(
     names.slice(1).flatMap((_, i) =>
-      (['mass', 'massFull'] as const).map((p) => buildPart(date, p, version, lang, calendar, i + 2)),
+      (full ? (['mass', 'massFull'] as const) : (['mass'] as const)).map((p) => buildPart(date, p, version, lang, calendar, i + 2)),
     ),
   );
   const votives = (chant ? [] : votivesToBuild())
