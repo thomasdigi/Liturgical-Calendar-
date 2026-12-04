@@ -54,14 +54,16 @@ export const VERSIONS = [
     id: 'c1951',
     label: 'Cistercian 1951',
     office: 'Ordo Cisterciensis - 1951',
-    // Office only, as the Monastic.
-    mass: null,
+    // DO has no Cistercian Missal, but its Mass can follow the Cistercian calendar and Breviary
+    // (see LocalTexts.pm), with the texts of the Mariawald Missal (Missale Cisterciense, 1951) where
+    // they have been entered (scripts/cistercian.ts).
+    mass: 'Monastic Tridentinum Cisterciensis 1951',
   },
   {
     id: 'cav',
     label: 'Cistercian (Mariawald)',
     office: 'Ordo Cisterciensis - Abbatia B.M.V. de Altovado',
-    mass: null,
+    mass: 'Monastic Tridentinum Cisterciensis Altovadensis',
   },
 ] as const;
 

@@ -100,7 +100,7 @@ export function parsePage(html: string): ParsedPage {
   // DO prints the version it actually used next to its own title (it silently falls
   // back to its default for an unknown version name, so callers can check this).
   const versionShown = $('font[color="RED"][size="+1"], font[color="red"][size="+1"]')
-    .filter((_, el) => /\d{4}/.test($(el).text()) || $(el).parent().is('h1')) // (the Mariawald Office's name has no year)
+    .filter((_, el) => /\d{4}/.test($(el).text()) || /Sancta Missa|Divinum Officium/.test($(el).parent().text())) // (the Mariawald version's name has no year)
     .first()
     .text()
     .trim();

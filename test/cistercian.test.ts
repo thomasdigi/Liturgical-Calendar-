@@ -1,0 +1,28 @@
+// The Cistercian versions (c1951, cav): the Office of Divinum Officium and, with LocalTexts.pm, its
+// Mass by the Cistercian calendar. Runs DO's real Perl engine.
+import { afterAll, beforeAll, describe, expect, it } from 'vitest';
+import { parsePage } from '../src/parse.ts';
+import { renderPart } from '../src/render.ts';
+import { useLocalTexts } from '../scripts/localtexts.ts';
+
+const page = async (date: string, part: Parameters<typeof renderPart>[1], version: 'c1951' | 'cav') =>
+  parsePage(await renderPart(date, part, version, 'en'));
+const text = (p: Awaited<ReturnType<typeof page>>) => p.sections.map((s) => `${s.latin} ${s.vernacular}`.replace(/<[^>]+>/g, '')).join(' ');
+
+describe('the Cistercian Mass and Office', () => {
+  const saved = { ...process.env };
+  beforeAll(() => useLocalTexts());
+  afterAll(() => { for (const k of ['PERL5OPT', 'LOCAL_TEXTS', 'DO_CGI']) { if (saved[k] === undefined) delete process.env[k]; else process.env[k] = saved[k]; } });
+
+  it.each([['c1951', 'Ordo Cisterciensis - 1951', 'Monastic Tridentinum Cisterciensis 1951'],
+    ['cav', 'Ordo Cisterciensis - Abbatia B.M.V. de Altovado', 'Monastic Tridentinum Cisterciensis Altovadensis']] as const)(
+    '%s: the Office and the Mass render as themselves', async (id, office, mass) => {
+      expect((await page('2026-12-08', 'lauds', id)).versionShown).toBe(office);
+      expect((await page('2026-12-08', 'mass', id)).versionShown).toBe(mass);
+    });
+
+  it('the Mass keeps the Cistercian feast, as the Office does (St Bernard)', async () => {
+    const t = text(await page('2027-08-20', 'mass', 'cav'));
+    expect(t).toContain('Bernárdus');
+  });
+});

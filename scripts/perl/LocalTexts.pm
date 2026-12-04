@@ -91,6 +91,20 @@ sub main::AgnusOP { ($main::votive // '') =~ /Defunct|C9/i || ($main::rule // ''
 sub main::IteMissaOP { ($main::rule // '') =~ /Ite missa est alleluia/i }
 sub main::IteAlleluiaOP { ($main::rule // '') !~ /Ite missa est alleluia/i }
 
+# The Cistercian Mass: Divinum Officium's Mass page turns the Cistercian versions into Roman ones
+# (RunTimeOptions.pm), though its Mass can follow their calendar and Breviary (Tabulae/data.txt).
+# For the Mass, these names are kept.
+require DivinumOfficium::RunTimeOptions;
+{
+  no warnings 'redefine';
+  my $check = \&DivinumOfficium::RunTimeOptions::check_version;
+  *DivinumOfficium::RunTimeOptions::check_version = sub {
+    my ($v, $missa) = @_;
+    return $v if $missa && $v && $v =~ /^Monastic Tridentinum Cisterciensis (1951|Altovadensis)$/;
+    return $check->(@_);
+  };
+}
+
 {
   no warnings 'redefine';
   *DivinumOfficium::FileIO::do_read = sub ($) {
