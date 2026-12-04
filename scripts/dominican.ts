@@ -282,8 +282,14 @@ const dmSection = (lang: string, path: string, name: string): string[] => {
   return resolveSection(path, name, resolve(WWW, 'missa', lang)) ?? (lang === 'Latin' ? [] : dmSection('Latin', path, name));
 };
 const expand = (lang: string, lines: string[]): string[] => lines.flatMap((l) => {
-  const m = /^@@([^:]+):(.+)$/.exec(l.trim());
-  return m ? dmSection(lang, m[1], m[2]) : [l];
+  // "@@<path>:<section>:head": only what comes before its Alleluia (a Gradual without its verse).
+  const m = /^@@([^:]+):([^:]+)(:head)?$/.exec(l.trim());
+  if (!m) return [l];
+  const text = dmSection(lang, m[1], m[2]);
+  if (!m[3]) return text;
+  const joined = text.join('\n');
+  const at = joined.search(/Allel[uú][ij]a/i);
+  return (at < 0 ? joined : joined.slice(0, at)).trimEnd().split('\n');
 });
 /** A file's text with these sections in place of its own of the same name (the others kept). */
 function merge(text: string, add: [string, string[]][]): string {

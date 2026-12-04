@@ -66,6 +66,10 @@ describe('the Dominican Mass and Office', () => {
     expect(text(await page('2026-04-06', 'mass'))).toContain('Nonne cor nostrum');
     // The 4th Sunday of Advent: the Dominican Introit.
     expect(text(await page('2026-12-20', 'mass'))).toContain('Meménto nostri');
+    // The 9th Sunday after Pentecost: the Dominican Alleluia verse and Communion.
+    const ninth = text(await page('2026-07-26', 'mass'));
+    expect(ninth).toContain('Propítius esto');
+    expect(ninth).toContain('Primum quǽrite');
   });
 
   it('the Office prays for St Thomas Aquinas by name', async () => {

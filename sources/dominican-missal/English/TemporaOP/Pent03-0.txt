@@ -1,0 +1,8 @@
+[Graduale]
+@@Tempora/Pent03-0:Graduale:head
+Alleluia, alleluia.
+!Ps 17:2-3
+V. I will love You, O Lord, my strength: the Lord is my firmament, and my refuge, and my deliverer. Alleluia.
+
+[Communio]
+@@Tempora/Pent22-0:Communio

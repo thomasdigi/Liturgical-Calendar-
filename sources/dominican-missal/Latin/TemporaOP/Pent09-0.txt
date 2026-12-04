@@ -1,0 +1,8 @@
+[Graduale]
+@@Tempora/Pent09-0:Graduale:head
+Allelúja, allelúja.
+!Ps 78:9-10
+V. Propítius esto, Dómine, peccátis nostris: ne quando dicant gentes: Ubi est Deus eórum? Allelúja.
+
+[Communio]
+@@Tempora/Pent14-0:Communio

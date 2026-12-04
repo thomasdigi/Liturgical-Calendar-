@@ -1,0 +1,8 @@
+[Graduale]
+@@Tempora/Pent14-0:Graduale:head
+Alleluia, alleluia.
+!Ps 94:3
+V. For the Lord is a great God, and a great King over all the earth. Alleluia.
+
+[Communio]
+@@Tempora/Pent15-0:Communio
