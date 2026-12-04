@@ -50,6 +50,19 @@ export const VERSIONS = [
     // Office only: DO has no monastic Missal (its Mass page would follow the Roman calendar).
     mass: null,
   },
+  {
+    id: 'c1951',
+    label: 'Cistercian 1951',
+    office: 'Ordo Cisterciensis - 1951',
+    // Office only, as the Monastic.
+    mass: null,
+  },
+  {
+    id: 'cav',
+    label: 'Cistercian (Mariawald)',
+    office: 'Ordo Cisterciensis - Abbatia B.M.V. de Altovado',
+    mass: null,
+  },
 ] as const;
 
 /**

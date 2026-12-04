@@ -377,6 +377,8 @@ export default {
  "Tridentine 1570": "Tridentinum 1570",
  "Dominican 1962": "Ordo Praedicatorum 1962",
  "Monastic 1963": "Monasticum 1963",
+ "Cistercian 1951": "Cisterciense 1951",
+ "Cistercian (Mariawald)": "Cisterciense (Altovadense)",
  "Canticles": "Cantica",
  "Divinum Officium has the Office only for this version, not the Mass": "Divinum Officium huius editionis Officium tantum habet, non Missam",
  "Angelus reminder": "Monitum Angelus",
