@@ -1,11 +1,49 @@
 [Oratio]
-@Sancti/04-29:Oratio
+Præsta, quǽsumus, omnípotens Deus: ut beáti Petri Mártyris tui fidem cóngrua devotióne sectémur; qui pro ejúsdem fídei dilatatióne martýrii palmam méruit obtinére.
+$Per Dominum
 
 [Lectio]
-@Sancti/04-29:Lectio
+Léctio Epístolæ beáti Pauli Apóstoli ad Timótheum
+!2 Tim 2:4-10
+Caríssime: Nemo mílitans Deo ímplicat se negótiis sæculáribus: ut ei pláceat, cui se probávit. Nam et qui certat in agóne, non coronátur nisi legítime certáverit. Laborántem agrícolam opórtet primum de frúctibus percípere. Intéllige quæ dico: dabit enim tibi Dóminus in ómnibus intelléctum. Memor esto Dominum Jesum Christum resurrexísse a mórtuis ex sémine David, secúndum Evangelium meum, in quo labóro usque ad víncula, quasi male óperans: sed verbum Dei non est alligátum. Ídeo ómnia sustíneo propter eléctos, ut et ipsi salútem consequántur, quæ est in Christo Jesu, cum gloria cælésti.
 
 [Secreta]
-@Sancti/04-29:Secreta
+Preces, quas tibi, Dómine, offérimus, intercedénte beáto Petro Mártyre tuo, cleménter inténde: et pugiles fídei sub tua protectióne custódi.
+$Per Dominum
 
 [Postcommunio]
-@Sancti/04-29:Postcommunio
+Fidéles tuos, Dómine, custódiant sacraménta, quæ súmpsimus: et, intercedénte beáto Petro Mártyre tuo, contra omnes advérsos tueántur incúrsus.
+$Per Dominum
+
+[Introitus]
+!Ps 63:3
+v. Protexísti me, Deus, a convéntu malignántium, allelúja: a multitúdine operántium iniquitátem, allelúja, allelúja.
+!Ps 63:2
+Exáudi, Deus, oratiónem meam, cum déprecor: a timóre inimíci éripe ánimam meam.
+&Gloria
+v. Protexísti me, Deus, a convéntu malignántium, allelúja: a multitúdine operántium iniquitátem, allelúja, allelúja.
+
+[Graduale]
+!Ps 20:4; 20:3
+Posuísti, Dómine, super caput ejus corónam de lápide pretióso.
+V. Desidérium ánimæ ejus tribuísti ei: et voluntáte labiórum ejus non fraudásti eum.
+Allelúja, allelúja.
+V. Felix ex fructu triplici, quem sub patre mirifico ex virtúte multíplici legit sancto Domínico. Allelúja.
+
+[GradualeP]
+Allelúja, allelúja.
+V. Felix ex fructu triplici, quem sub patre mirifico ex virtúte multíplici legit sancto Domínico. Allelúja.
+V. Surréxit pastor bonus, qui pósuit ánimam suam pro óvibus suis, et pro suo grege mori dignátus est. Allelúja.
+
+[Evangelium]
+Sequéntia ++ sancti Evangélii secúndum Lucam
+!Luc 9:23-26
+In illo témpore: Dicébat Jesus ad omnes: Si quis vult post me veníre, ábneget semetípsum, et tollat crucem suam quotídie, et sequátur me. Qui enim volúerit ánimam suam salvam fácere, perdet illam: nam qui perdíderit ánimam suam propter me, salvam fáciet illam. Quid enim próficit homo, si lucrétur univérsum mundum, se autem ipsum perdat, et detriméntum sui fáciat? Nam qui me erubuerit et meos sermónes, hunc Fílius hóminis erubéscet, cum vénerit in majestáte sua, et Patris, et sanctórum Angelórum.
+
+[Offertorium]
+!Ps 20:4-5
+Posuísti, Dómine, in cápite ejus corónam de lápide pretióso: vitam pétiit a te, et tribuísti ei, allelúja.
+
+[Communio]
+!Joann 15:5
+Ego sum vitis vera, et vos pálmites: qui manet in me, et ego in eo, hic fert fructum multum, allelúja.

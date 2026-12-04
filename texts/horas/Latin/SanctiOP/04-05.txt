@@ -1,2 +1,30 @@
 [Oratio]
-@Sancti/04-05:Oratio
+Deus, qui géntium multitúdinem mira beáti Vincentii Confessóris tui prædicatióne ad agnitiónem tui nóminis veníre tribuísti: præsta, quǽsumus; ut, quem ventúrum júdicem nuntiávit in terris, præmiatorem habére mereámur in cælis, Dominum nostrum Jesum Christum, Fílium tuum:
+$Qui tecum
+
+[Lectio]
+Lectio libri Apocalýpsis beáti Joánnis Apóstoli
+!Apoc 14:6-7
+In diébus illis: Vidi álterum Angelum volántem per medium cæli, habéntem Evangelium ætérnum, ut evangelizáret sedéntibus super terram, et super omnem gentem, et tribum, et linguam, et pópulum: dicens magna voce: Timéte Dominum, et date illi honórem, quia venit hora judícii ejus: et adoráte eum, qui fecit cælum et terram, mare et fontes aquárum.
+
+[GradualeP]
+Allelúja, allelúja.
+V. Glorióse pater Vincénti, clara proles Domínici Ordinis, preces funde summo júdici pro cunctis tibi devótis pópulis. Allelúja.
+!Luc 24:46
+V. Oportébat pati Christum, et resúrgere a mórtuis, et ita intráre in glóriam suam. Allelúja.
+
+[Offertorium]
+!Ps 20:3-4
+Desidérium ánimæ ejus tribuísti ei, Dómine, et voluntáte labiórum ejus non fraudásti eum: posuísti in cápite ejus corónam de lápide pretióso.
+
+[Secreta]
+Múnera, Dómine, nostræ devotiónis offérimus: quæ ut tibi grata sint, et nobis salutária reddántur, beátus Vincentius Conféssor tuus, qui donis tuis hic éxstitit gloriósus, apud cleméntiam tuam pius pro nobis intercéssor exsístat.
+$Per Dominum
+
+[Communio]
+!Apoc 2:7
+Vincénti dabo édere de ligno vitæ, quod est in paradíso Dei mei.
+
+[Postcommunio]
+Divínis, Dómine, munéribus satiáti, quǽsumus: ut, beáti Vincentii Confessóris tui méritis gloriósis, salutáris víctimæ desideratum sentiámus efféctum.
+$Per Dominum

@@ -1,0 +1,18 @@
+[Introitus]
+v. Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre sanctárum Vírginum: de quarum sollemnitáte gaudent Angeli, et colláudant Fílium Dei.
+!Ps 44:2
+Eructávit cor meum verbum bonum: dico ego ópera mea Regi.
+&Gloria
+v. Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre sanctárum Vírginum: de quarum sollemnitáte gaudent Angeli, et colláudant Fílium Dei.
+
+[Oratio]
+Deus, qui beátam Diánam Vírginem tuam admirábili spíritus fortitúdine donásti, eíque in terénda evangélicæ perfectiónis via beátas Cæcíliam et Amátam cómites dedísti: concéde propítius; ut eárum exémplo roboremur in árduis, et in advérsis protegámur auxílio.
+$Per Dominum
+
+[Secreta]
+Quǽsumus, omnípotens Deus: ut, quod tibi in honórem beátæ Vírginis Diánæ ac Sociarum ejus Cæcíliæ et Amatæ offérimus sacrifícium, ipsis intercedéntibus, ad salútem nobis proveníre concédas.
+$Per Dominum
+
+[Postcommunio]
+Percépta sacraménta, clementíssime Jesu, augeant in nobis tuæ dilectiónis afféctum: ut, cum beátis Virgínibus Diana, Cæcília et Amáta despiciéntes terréna, ad tuum cæléste consórtium júgiter aspiremus.
+$Qui vivis

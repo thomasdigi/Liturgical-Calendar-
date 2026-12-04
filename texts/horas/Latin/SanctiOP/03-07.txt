@@ -9,3 +9,11 @@ CredoDa
 
 [Name]
 @Sancti/03-07:Name
+
+[Secreta]
+Passiónis Fílii tui, Dómine, memóriam recenséntes, depóscimus: ut, quod tibi in beáti Thomæ Confessóris tui atque Doctoris sollemnitáte deférimus, sacrifícium sit accéptum.
+$Per eumdem
+
+[Postcommunio]
+Hæc nos, quǽsumus, Dómine, communio sancta lætíficet: qua beáti Thomæ Confessóris tui atque Doctoris suffrágiis, virtútes roborentur intérius, et actus extérius piæ operatiónis excrescant.
+$Per Dominum

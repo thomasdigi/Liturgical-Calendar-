@@ -1,3 +1,11 @@
 [Oratio]
-O God, the exaltation of the humble, who didst cause blessed Martin, thy Confessor, to pass into the heavenly kingdom: grant by his merits and intercession that we may so imitate his humility on earth, that we may be found worthy to be exalted with him in heaven.
+O God, the exaltation of the humble, who caused blessed Martin, Your Confessor, to pass to the heavenly kingdom: grant by his merits and intercession that we may so imitate his humility on earth, as to be worthy to be exalted with him in heaven.
+$Per Dominum
+
+[Secreta]
+Graciously receive, O Lord, this victim which we offer You to be consecrated in honour of blessed Martin, Confessor: and grant that by his loving intercession it may bring us the effect of Your salvation.
+$Per Dominum
+
+[Postcommunio]
+Nourished with heavenly food, we humbly pray You, O Lord our God: that, at the intercession of blessed Martin, Confessor, on our behalf, we may ever be able to obey Your commandments.
 $Per Dominum

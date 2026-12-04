@@ -1,6 +1,14 @@
 [Oratio]
-O God, Who, year by year, dost gladden us by the solemn feast-day of thy blessed confessor Ambrose, mercifully grant unto all who keep his birthday, grace to follow after the pattern of his godly conversation.
-$Per Dominum.
+May the votive festival of blessed Ambrose, Your Confessor, O God, gladden Your Church: that she may ever be defended by spiritual help, and be worthy to enjoy everlasting joys.
+$Per Dominum
 
 [Name]
 Ambrose
+
+[Secreta]
+May this present offering, O Lord, bring salvation to Your people: for whom You vouchsafed to immolate Yourself to Your Father as a living Victim.
+$Qui vivis
+
+[Postcommunio]
+Filled with divine gifts, O Lord, we beseech You: that, by the glorious merits of blessed Ambrose, Your Confessor, we may feel the longed-for effect of the saving Victim.
+$Per Dominum

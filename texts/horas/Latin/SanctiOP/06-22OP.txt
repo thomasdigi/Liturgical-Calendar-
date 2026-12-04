@@ -1,2 +1,14 @@
 [Name]
 Innocéntii
+
+[Oratio]
+Deus, qui beátum Innocéntium Confessórem atque Pontíficem, sciéntiæ ac prudéntiæ donis decorátum, pacis et unitátis conciliatórem effecísti: ejus intercessióne nobis concéde cæléstia sápere, et ómnia bona concórdi stúdio sectári.
+$Per Dominum
+
+[Secreta]
+Præsénti oblatióne, Dómine, atque beáti Innocéntii Pontíficis et Confessóris intercessióne propitiátus, fidélibus tuis pacis et unitátis dona largíre.
+$Per Dominum
+
+[Postcommunio]
+Hujus, Dómine, sacraménti percéptio, beáto Innocéntio Pontífice et Confessóre intercedénte, quǽsumus: ut salútem et pacem in nobis operétur ætérnam.
+$Per Dominum

@@ -1,3 +1,11 @@
 [Oratio]
-O God, who didst make blessed Louis Mary, thy Confessor, an outstanding herald of the mystery of the Cross and of the most holy Rosary, and through him didst enrich thy Church with a new family: grant by his merits and intercession that, through the life, death and resurrection of thine only-begotten Son, we may obtain the rewards of eternal salvation.
-$Per eundem
+O God, who made blessed Louis Mary, Your Confessor, an outstanding herald of the mystery of the Cross and of the most holy Rosary, and through him enriched the Church with a new family: grant, by his merits and intercession, that through the life, death and resurrection of Your only-begotten Son we may obtain the rewards of eternal salvation.
+$Per eumdem
+
+[Secreta]
+May blessed Louis Mary, we beseech You, O Lord, make our offering acceptable to You: he who ever offered himself to You as a living and pleasing victim.
+$Per Dominum
+
+[Postcommunio]
+We have received, O Lord, the divine sacrament, the everlasting memorial of Your Passion: grant, we beseech You, at the intercession of blessed Louis Mary, Your Confessor, that this gift, which You have given us with unspeakable love, may profit us unto salvation.
+$Qui vivis

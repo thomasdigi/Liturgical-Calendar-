@@ -1,3 +1,48 @@
 [Oratio]
-Grant, we beseech thee, almighty God, that we who on earth venerate the crown of thorns of our Lord Jesus Christ in memory of his Passion, may deserve to be crowned by him with glory and honour in heaven.
+Grant, we beseech You, almighty God, that we who, in memory of the Passion of our Lord Jesus Christ, venerate His crown of thorns on earth, may be worthy to be crowned by Him with glory and honour in heaven.
 $Qui tecum
+
+[Introitus]
+v. Let us all rejoice in the Lord, keeping a festival day in honour of the Crown of the Lord: at whose solemnity the Angels rejoice, and give praise to the Son of God, alleluia, alleluia, alleluia.
+!Ps 46:2
+O clap your hands, all ye nations: shout unto God with the voice of joy.
+&Gloria
+v. Let us all rejoice in the Lord, keeping a festival day in honour of the Crown of the Lord: at whose solemnity the Angels rejoice, and give praise to the Son of God, alleluia, alleluia, alleluia.
+
+[Lectio]
+Lesson from the Canticle of Canticles
+!Cant 3:7-11; 4:1; 4:8
+Behold threescore valiant ones of the most valiant of Israel, surrounded the bed of Solomon: all holding swords, and most expert in war: every man's sword upon his thigh, because of fears in the night. King Solomon hath made him a litter of the wood of Libanus: the pillars thereof he made of silver, the seat of gold, the going up of purple: the midst he covered with charity for the daughters of Jerusalem. Go forth, ye daughters of Sion, and see king Solomon in the diadem, wherewith his mother crowned him in the day of his espousals, and in the day of the joy of his heart. How beautiful art thou, my love, how beautiful art thou! thy eyes are doves' eyes, besides that which lieth hid within. Come from Libanus, my spouse, come from Libanus, come: thou shalt be crowned.
+
+[Graduale]
+!Ps 20:4; 20:3
+Thou hast set on his head, O Lord, a crown of precious stones.
+V. Thou hast given him his heart's desire: and hast not withholden from him the will of his lips.
+Alleluia, alleluia.
+V. Let us venerate today the crown of thorns, by whose sharp points the garland of glory is given. Alleluia.
+
+[GradualeP]
+Alleluia, alleluia.
+V. Let us venerate today the crown of thorns, by whose sharp points the garland of glory is given. Alleluia.
+V. Christ is risen, and has shone upon His people, whom He redeemed with His own blood. Alleluia.
+
+[Evangelium]
+Continuation ++ of the Holy Gospel according to John
+!John 19:1-5
+At that time: Pilate took Jesus, and scourged him. And the soldiers platting a crown of thorns, put it upon his head; and they put on him a purple garment. And they came to him, and said: Hail, king of the Jews; and they gave him blows. Pilate therefore went forth again, and saith to them: Behold, I bring him forth unto you, that you may know that I find no cause in him. (Jesus therefore came forth, bearing the crown of thorns and the purple garment.)
+
+[Offertorium]
+!Ps 8:6-7
+Thou hast crowned him with glory and honour: and hast set him over the works of thy hands, O Lord, alleluia.
+
+[Secreta]
+Strengthen the might of Your soldiers, almighty King: that they whom the crown of Your only-begotten Son gladdens in the race of this mortal life, may, when the course of the contest is run, lay hold of the prize of immortality.
+$Per eumdem
+
+[Communio]
+!Ps 20:4
+Thou hast set on his head, O Lord, a crown of precious stones, alleluia.
+
+[Postcommunio]
+We humbly entreat You, almighty God: that these sacraments which we have received may avail for our healing, through the power of the most holy crown of Your Son, whose solemnity we keep.
+$Per eumdem

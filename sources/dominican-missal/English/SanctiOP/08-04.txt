@@ -1,0 +1,57 @@
+[Introitus]
+@Commune/C4a:Introitus
+
+[Lectio]
+@Commune/C4a:Lectio
+
+[Oratio]
+O God, who deigned to enlighten Your Church by the merits and teaching of blessed Dominic, Your Confessor and our Father: grant that by his intercession she may not be left without temporal help, and may ever advance in spiritual growth.
+$Per Dominum
+
+[Graduale]
+!Ps 36:30-31
+The mouth of the just shall meditate wisdom: and his tongue shall speak judgment.
+V. The law of his God is in his heart: and his steps shall not be supplanted.
+Alleluia, alleluia.
+V. O loving father Dominic, mindful of your works, stand before the supreme Judge for your company of the poor. Alleluia.
+
+[Sequentia]
+In the heavenly hierarchy let a new harmony sound, led by a new song:
+And with it let our choir's melody on this way agree, rejoicing with Dominic.
+From the wasteland of Egypt the Author of the ages calls the man of His will;
+In the basket of poverty he crosses the river of vanity, for the salvation of the people.
+In the figure of a little hound the preacher of the world is shown beforehand to his mother;
+Bearing a torch in its mouth, he urges the peoples to the rule of love.
+He is a new lawgiver, he a zealot like Elias, and a hater of crimes;
+He scatters the foxes of Samson, and with the trumpet of Gedeon puts the enemy's ranks to flight.
+While yet alive in the body, he gives back to a mother her son, called back from the dead;
+At the sign of the cross the rainstorm gives way; the band of brethren eats bread sent as a gift of God.
+Happy is he through whom the whole Church, receiving joy, is exalted;
+He fills the world with his seed, and is placed at last among the ranks of heaven.
+The grain lies hidden, the star lies veiled in shadow: but the Maker of all things
+Bids the bones of Joseph spring forth and the star shine out, for the salvation of the nations.
+O how the fragrance of his tomb, surpassing every perfume, proves the flower of his flesh!
+The sick run and are cured, the blind and lame are restored by the number of his wonders.
+Therefore let us sound forth with full voice our praises to the wonderful Dominic:
+Cry out for his prayers, O needy people, following in his footsteps.
+But you, loving and good father, shepherd and patron of the flock, with ever earnest prayer,
+At the court of the supreme King commend the cause of your forsaken flock for ever. Amen. Alleluia.
+
+[Evangelium]
+@Commune/C4a:Evangelium
+
+[Offertorium]
+!Ps 20:3-4
+Thou hast given him his heart's desire, O Lord, and hast not withholden from him the will of his lips: thou hast set on his head a crown of precious stones.
+
+[Secreta]
+Sanctify, O Lord, the gifts dedicated to You: that by the merits of blessed Dominic, Your Confessor and our Father, they may avail for our healing.
+$Per Dominum
+
+[Communio]
+!Luke 12:42
+A faithful and wise steward, whom his lord setteth over his family, to give them their measure of wheat in due season.
+
+[Postcommunio]
+Grant, we beseech You, almighty God, that we who are weighed down by the burden of our sins may be raised up by the patronage of blessed Dominic, Your Confessor and our Father.
+$Per Dominum

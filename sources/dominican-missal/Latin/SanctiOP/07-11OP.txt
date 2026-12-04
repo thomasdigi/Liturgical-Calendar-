@@ -1,0 +1,11 @@
+[Oratio]
+Deus, qui beatórum Pontificum Ignatii et Domínici ac Sociórum sánguine Annamitarum terras rigári voluísti: intercedéntibus tantis Martýribus, fac eas christiána religióne florére.
+$Per Dominum
+
+[Secreta]
+Fortitúdinis auctor ac largítor, omnípotens Deus, múnera tuæ majestáti oblata sanctífica: et, intercedéntibus beátis Martýribus, quorum hódie sollémnia celebrámus, córdium nostrórum medére languóribus.
+$Per Dominum
+
+[Postcommunio]
+Tríbuant nobis, quǽsumus, Dómine, tua sacraménta constántiam, quæ beátos Mártyres aluerunt ad victóriam.
+$Qui vivis

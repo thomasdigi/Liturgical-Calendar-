@@ -1,0 +1,38 @@
+[Introitus]
+@Commune/C4a:Introitus
+
+[Oratio]
+@@SanctiOP/08-04:Oratio
+
+[Lectio]
+@Commune/C4a:Lectio
+
+[Graduale]
+@@SanctiOP/08-04:Graduale
+
+[GradualeP]
+Alleluia, alleluia.
+V. O loving father Dominic, mindful of your works, stand before the supreme Judge for your company of the poor. Alleluia.
+!Rom 6:9
+V. Christ rising again from the dead, dieth now no more: death shall no more have dominion over him. Alleluia.
+
+[Sequentia]
+Therefore let us sound forth with full voice our praises to the wonderful Dominic:
+Cry out for his prayers, O needy people, following in his footsteps.
+But you, loving and good father, shepherd and patron of the flock, with ever earnest prayer,
+At the court of the supreme King commend the cause of your forsaken flock for ever. Amen. Alleluia.
+
+[Evangelium]
+@Commune/C4a:Evangelium
+
+[Offertorium]
+@@SanctiOP/08-04:Offertorium
+
+[Secreta]
+@@SanctiOP/08-04:Secreta
+
+[Communio]
+@@SanctiOP/08-04:Communio
+
+[Postcommunio]
+@@SanctiOP/08-04:Postcommunio

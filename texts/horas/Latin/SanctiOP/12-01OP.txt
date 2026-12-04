@@ -1,6 +1,14 @@
 [Oratio]
-Deus, qui nos beáti Joánnis Confessóris tui ánnua solemnitáte lætíficas: concéde propítius; ut cujus natalítia cólimus, étiam actiónes imitémur.
-$Per Dominum.
+Deus, qui beátum Joánnem mirábili prudéntia et fortitúdine claréscere voluísti: ipso interveniénte, concéde; ut família tua semper et ubíque salúbri regímine gubernétur.
+$Per Dominum
 
 [Name]
 Joánnis
+
+[Secreta]
+Oblátis, Dómine, placáre munéribus: et, intercedénte beáto Joánne, déxteram tuam in Ecclesiæ subsídium cleménter exténde; ut, destrúctis adversitátibus et erróribus univérsis, fídei unitáte et pacis abundántia lætétur.
+$Per Dominum
+
+[Postcommunio]
+Sacris dápibus refécti, tibi, Dómine, gratias persólvimus, tuam misericórdiam deprecántes: ut, méritis et intercessióne beáti Joánnis a peccatórum néxibus absolúti, ad cæléstem pátriam per sémitas perfectiónis contendámus.
+$Per Dominum

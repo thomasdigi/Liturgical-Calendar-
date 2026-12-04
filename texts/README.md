@@ -66,15 +66,24 @@ reading each feast from the Breviary's files; it is offered only with the files 
 - `sources/dominican-missal/<Latin|English>/<SanctiOP|TemporaOP>/<day>.txt` (written by hand; the
   script puts its sections in place of the others): the texts of the Dominican Missal where they
   differ from the Roman, compared day by day with the *Saint Dominic Missal* (New York, 1959).
-  So far the Proper of the Season from Advent to Pentecost: the 4th Sunday and Ember Wednesday of
-  Advent, Christmas (the prophecy read before the Epistle, the sequence *Lætabundus*, also at the
-  Epiphany), the Circumcision, the Holy Name, some days of Lent (its Ember Saturday's collects in the
-  Dominican order), the Alleluias of Eastertide, the Vigil of the Ascension, the Ascension and its
-  Sunday. The Latin is that of the Missal; the English is translated for this app (Scripture from
-  the Douay-Rheims), not the Missal's own. A line `@@<path>:<section>` takes that section of
-  Divinum Officium's Missal (`missa/<language>/<path>.txt`), or of these files for `SanctiOP/…`.
-  Where the Mass's collect differs (Thursday of the 3rd week of Lent, the Vigil of the Ascension),
-  the Office's changes too, as the Dominican Breviary has the Mass's collect.
+  The Proper of the Season: the 4th Sunday and Ember Wednesday of Advent, Christmas (the prophecy
+  read before the Epistle, the sequence *Lætabundus*, also at the Epiphany), the Circumcision, the
+  Holy Name, some days of Lent (its Ember Saturday's collects in the Dominican order), the Alleluias
+  of Eastertide, the Vigil of the Ascension, the Ascension and its Sunday, the Sundays after
+  Pentecost. The Proper of the Saints, for the feasts of the Dominican calendar that Divinum
+  Officium keeps: the whole Mass where the Missal has one of its own (St Catherine de Ricci, St
+  Agnes of Montepulciano, the Crown of Thorns, St Peter Martyr, St Catherine of Siena, St Pius V, Bl.
+  Imelda, Our Lady Mediatrix, Sts John of Cologne and companions, St Mary Magdalen, St Dominic with
+  the sequence *In cælesti hierarchia* and its Translation, St Hyacinth, Bb. Alphonsus Navarrete and
+  companions, St Louis Bertrand…), otherwise the prayers and chants that differ from the Common.
+  Where a Latin prayer was cut off in the copy used, it is left to Divinum Officium. The Votive
+  Masses, the Nuptial Mass and the Masses for the Dead are not entered. The Latin is that of the
+  Missal; the English is translated for this app (Scripture from the Douay-Rheims), not the
+  Missal's own. A line `@@<path>:<section>` takes that section of Divinum Officium's Missal
+  (`missa/<language>/<path>.txt`), or of these files for `SanctiOP/…`; a line `@Commune/…` is left
+  for Divinum Officium to read. Where the Mass's collect differs (Thursday of the 3rd week of Lent,
+  the Vigil of the Ascension, the saints' days), the Office's changes too, as the Dominican Breviary
+  has the Mass's collect.
 
 So the Mass is that of the Dominican calendar, with the proper texts of the Dominican Missal
 where they have been entered, otherwise of the Roman Missal, and the collects of the Dominican

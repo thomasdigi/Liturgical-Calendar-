@@ -26,9 +26,10 @@ describe('the Dominican Mass and Office', () => {
   });
 
   it('a Dominican saint has the right Common and his name, never "N."', async () => {
-    // St Catherine de Ricci, a virgin (DO's Dominican Common gave a martyr's Mass and collect).
+    // St Catherine de Ricci: her own Mass in the Dominican Missal (DO's Dominican Common gave a
+    // martyr's Mass and collect).
     const catherine = text(await page('2026-02-13', 'mass'));
-    expect(catherine).toContain('Dilexísti');
+    expect(catherine).toContain('Mihi autem absit');
     expect(catherine).toContain('Catharínæ');
     expect(catherine).toContain('blessed Catherine');
     // Bl. Jordan of Saxony, a confessor (not a bishop's Mass "Statuit").
@@ -70,6 +71,22 @@ describe('the Dominican Mass and Office', () => {
     const ninth = text(await page('2026-07-26', 'mass'));
     expect(ninth).toContain('Propítius esto');
     expect(ninth).toContain('Primum quǽrite');
+  });
+
+  it('the saints of the Order have the Masses of the Dominican Missal', async () => {
+    // St Dominic: In medio (the Common of Doctors), the Alleluia "Pie pater" and the sequence.
+    const dominic = text(await page('2026-08-04', 'mass'));
+    expect(dominic).toContain('Pie pater');
+    expect(dominic).toContain('In cælésti');
+    expect(dominic).toContain('heavenly hierarchy');
+    // St Hyacinth, St Peter Martyr, St Louis Bertrand: their own Masses.
+    expect(text(await page('2026-08-17', 'mass'))).toContain('Gaude, fili Hyacínthe');
+    expect(text(await page('2026-04-29', 'mass'))).toContain('Felix ex fructu');
+    expect(text(await page('2026-10-09', 'mass'))).toContain('Convertísti planctum');
+    // All Saints of the Order: its collect and Epistle.
+    const all = text(await page('2026-11-12', 'mass'));
+    expect(all).toContain('Prædicatórum Órdinem');
+    expect(all).toContain('Exhibeámus nosmetípsos');
   });
 
   it('the Office prays for St Thomas Aquinas by name', async () => {

@@ -1,0 +1,11 @@
+[Oratio]
+Deus, qui beátos Mártyres tuos Petrum Pontíficem ejúsque Sócios ad fidem géntibus prædicándam pari firmitáte et caritáte donásti: præsta, quǽsumus; eórum exémplo et intercessióne nos in tua fide permanére constántes.
+$Per Dominum
+
+[Secreta]
+Súscipe, Dómine, propítius preces nostras cum oblatiónibus hostiárum: et, tuórum deprecatióne Mártyrum Petri Pontíficis ac Sociórum ejus, pietáti tuæ pérfice benígnus accéptas.
+$Per Dominum
+
+[Postcommunio]
+Omnípotens et miséricors Deus, qui in Sanctórum córdibus flammam tuæ dilectiónis accéndis: da nobis, per sacraménta, quæ súmpsimus, eámdem fidem caritatísque virtútem; et, quorum gaudémus triúmphis, proficiámus exémplis.
+$Per Dominum

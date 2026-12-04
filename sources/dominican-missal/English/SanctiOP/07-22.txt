@@ -1,0 +1,40 @@
+[Introitus]
+v. Let us all rejoice in the Lord, keeping a festival day in honour of blessed Mary Magdalen: at whose solemnity the Angels rejoice, and give praise to the Son of God.
+!Ps 44:2
+My heart hath uttered a good word: I speak my works to the King.
+&Gloria
+v. Let us all rejoice in the Lord, keeping a festival day in honour of blessed Mary Magdalen: at whose solemnity the Angels rejoice, and give praise to the Son of God.
+
+[Oratio]
+Grant us, most merciful Father: that, as blessed Mary Magdalen, by loving our Lord Jesus Christ above all things, obtained the pardon of her sins, so she may obtain for us everlasting blessedness from Your mercy.
+$Per eumdem
+
+[Lectio]
+@@SanctiOP/05-13OP:Lectio
+
+[Graduale]
+!Ps 44:5; 44:11-12
+Because of truth and meekness and justice: and thy right hand shall conduct thee wonderfully.
+V. Hearken, O daughter, and see, and incline thy ear: for the king hath greatly desired thy beauty.
+Alleluia, alleluia.
+!Matt 28:9
+V. The Lord arose, and meeting the women, said: All hail. But they came up and took hold of his feet. Alleluia.
+
+[Evangelium]
+@@Sancti/07-22:Evangelium
+
+[Offertorium]
+!Matt 28:2; 28:5-6
+An angel of the Lord came down from heaven, and said to the women: He whom you seek is risen, as he said, alleluia.
+
+[Secreta]
+O God, most awesome and most loving, may blessed Mary Magdalen enrich this victim of our offering with the increase of her prayers: and ask that it may bring us healing.
+$Per Dominum
+
+[Communio]
+!Ps 44:3
+Grace is poured abroad in thy lips; therefore hath God blessed thee for ever.
+
+[Postcommunio]
+May the sacred partaking of this divine gift sanctify and defend us, we beseech You, O Lord, at the intercession of blessed Mary Magdalen: and make us co-heirs with the heavenly powers.
+$Per Dominum

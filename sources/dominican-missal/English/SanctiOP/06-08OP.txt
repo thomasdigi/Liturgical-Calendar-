@@ -1,0 +1,11 @@
+[Oratio]
+Graciously hear, we beseech You, O Lord, the prayers which we offer on the feast of blessed Medard, Your Confessor and Bishop: that by the interceding merits of him who was found worthy to serve You, You may absolve us from all our sins.
+$Per Dominum
+
+[Secreta]
+May our devotion be acceptable in Your sight, O Lord: and may it bring us salvation through the prayers of him on whose feast it is offered.
+$Per Dominum
+
+[Postcommunio]
+Grant to Your faithful, we beseech You, O Lord, ever to rejoice in honouring all Your Saints: and to be defended by their unceasing prayer.
+$Per Dominum

@@ -1,0 +1,11 @@
+[Oratio]
+Deus, qui Ecclésiam tuam beatórum Mártyrum Hierónymi, Valentini, Francisci, Hyacinthi et Sociórum sánguine fecundáre dignátus es: concéde propítius; ut, quorum læti recólimus triúmphos, eórum précibus ac méritis adjuvémur.
+$Per Dominum
+
+[Secreta]
+Sacrifíciis præséntibus, Dómine, quǽsumus, inténde placátus: ut, intercedéntibus beátis Martýribus tuis, devotióni nostræ profíciant et salúti.
+$Per Dominum
+
+[Postcommunio]
+Quǽsumus, omnípotens Deus: ut beatórum Mártyrum tuórum Hierónymi, Valentini, Francisci, Hyacinthi atque Sociórum cæléstibus mystériis celebráta sollémnitas indulgéntiam nobis tuæ propitiatiónis acquírat.
+$Per Dominum

@@ -1,6 +1,38 @@
 [Oratio]
-Graciously hear us, O God of our salvation; that as we rejoice in the festivity of blessed Margaret thy Virgin, we may be instructed in the affections of a loving devotion.
+O God, lover and guardian of virginity, by whose gift Your handmaid Margaret joined to the beauty of virginity the merit of good works: grant, we beseech You, that we may restore the integrity of our souls by the spirit of saving penance.
 $Per Dominum
 
 [Name]
 Margaret
+
+[Introitus]
+!Ps 44:13; 44:15-16
+v. All the rich among the people shall entreat thy countenance: after her shall virgins be brought to the King: her neighbours shall be brought to thee with gladness and rejoicing.
+!Ps 44:2
+My heart hath uttered a good word: I speak my works to the King.
+&Gloria
+v. All the rich among the people shall entreat thy countenance: after her shall virgins be brought to the King: her neighbours shall be brought to thee with gladness and rejoicing.
+
+[Graduale]
+!Ps 26:4
+One thing I have asked of the Lord, this will I seek after: that I may dwell in the house of the Lord all the days of my life.
+V. That I may see the delight of the Lord, and may visit his temple.
+Alleluia, alleluia.
+!Phil 3:8
+V. I have suffered the loss of all things, that I may gain Christ. Alleluia.
+
+[Offertorium]
+!Ps 18:9; 18:11
+The commandments of the Lord are more to be desired than gold and many precious stones, and sweeter than honey and the honeycomb.
+
+[Secreta]
+Look mercifully, we beseech You, O Lord, upon these offerings: and, at the intercession of blessed Margaret, whom You willed to become a victim of penance for the salvation of her people, be appeased and grant to mankind peace in the charity of Christ.
+$Per eumdem
+
+[Communio]
+!Matt 13:45-46
+The kingdom of heaven is like to a merchant seeking good pearls: who when he had found one pearl of great price, gave all that he had, and bought it.
+
+[Postcommunio]
+Refreshed, O Lord, at the heavenly table, we humbly entreat You: that, after the example of blessed Margaret, despising the passing fashion of this world, we may be worthy to come to everlasting joys.
+$Per Dominum

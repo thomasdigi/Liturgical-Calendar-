@@ -1,6 +1,14 @@
 [Oratio]
-Adésto, Dómine, supplicatiónibus nostris: ut, qui ex iniquitáte nostra reos nos esse cognóscimus, beáti Francísci Mártyris tui intercessióne liberémur.
+Deus, qui beáti Mártyris tui Francisci fidem mirábili constántia roborásti: concéde propítius Ecclesiæ tuæ; ut, ejus précibus adjúta, novos ubíque fídei triúmphos celebráre mereátur.
 $Per Dominum
 
 [Name]
 Francísci
+
+[Secreta]
+Deus, qui veræ caritátis offíciis beátum Francíscum ad hanc salutárem hóstiam offeréndam se dispónere docuísti: præsta, quǽsumus; ut, pari caritátis ardóre ad sacra mystéria accedéntes, eórum fructum copiósius percipiámus.
+$Per Dominum
+
+[Postcommunio]
+Deus, qui beátum Francíscum, sacra mystéria celebrantem, supérnis delíciis affluere voluísti: ipsíus nobis intervéntu concéde; ut, Angelórum pane refécti, terréna despícere, et advérsa ómnia fórtiter superáre discámus.
+$Per Dominum

@@ -1,5 +1,14 @@
 [Oratio]
-O God, the giver of charity, who didst strengthen blessed John, thy Confessor and Bishop, with virtue to keep the unity of the Church and to restore regular discipline: grant us, through his intercession, to be of one mind and to act as one in Christ Jesus our Lord.
+O God, giver of charity, who strengthened blessed John, Confessor and Bishop, with virtue to preserve the unity of the Church and to restore regular discipline: grant us through his intercession to be of one mind and to act as one in Christ Jesus our Lord:
 $Qui tecum
+
+[Secreta]
+Through this spotless victim which we offer You, O Lord, grant that, at the intercession of blessed John, Your Confessor and Bishop, we may ever keep faith and peace in Christ Jesus our Lord:
+$Qui tecum
+
+[Postcommunio]
+Graciously grant to us, O Lord, who have been made partakers of this sacrifice, that through the merits of blessed John, Confessor and Bishop, You may give us the grace of every good thing in this life, and the reward of eternal recompense in the life to come.
+$Per Dominum
+
 [Name]
 John

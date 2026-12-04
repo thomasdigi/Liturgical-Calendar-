@@ -4,3 +4,11 @@ $Per Dominum
 
 [Name]
 Vedásti et Amándi
+
+[Secreta]
+Sancti tui, quǽsumus, Dómine, nos ubíque lætificent: ut, dum eórum mérita recólimus, patrocínia sentiámus.
+$Per Dominum
+
+[Postcommunio]
+Quǽsumus, Dómine, salutáribus repléti mystériis: ut, quorum sollémnia celebrámus, eórum oratiónibus adjuvémur.
+$Per Dominum

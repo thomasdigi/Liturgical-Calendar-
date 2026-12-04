@@ -1,6 +1,14 @@
 [Oratio]
-Be attentive, O Lord, to our supplications: that we, who know ourselves guilty by our iniquity, may be delivered by the intercession of blessed Francis, thy Martyr.
+O God, who strengthened the faith of blessed Francis Your Martyr with wonderful constancy: mercifully grant to Your Church that, aided by his prayers, she may be worthy to celebrate new triumphs of the faith everywhere.
 $Per Dominum
 
 [Name]
 Francis
+
+[Secreta]
+O God, who by the works of true charity taught blessed Francis to dispose himself for the offering of this saving Victim: grant, we beseech You, that, approaching the sacred mysteries with like ardour of charity, we may receive their fruit more abundantly.
+$Per Dominum
+
+[Postcommunio]
+O God, who willed that blessed Francis, while celebrating the sacred mysteries, should overflow with heavenly delights: grant us by his intercession that, refreshed with the Bread of Angels, we may learn to despise earthly things, and bravely to overcome all adversity.
+$Per Dominum

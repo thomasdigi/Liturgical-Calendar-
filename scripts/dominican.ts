@@ -226,6 +226,8 @@ for (const day of [...new Set([...Object.keys(NAMES), ...Object.keys(COLLECTS), 
 for (const [dir, roman] of [['SanctiOP', 'Sancti'], ['TemporaOP', 'Tempora']]) for (const f of readdirSync(resolve(HORAS, dir)).filter((x) => x.endsWith('.txt'))) {
   const day = f.slice(0, -4);
   const missa = resolve(MISSA, roman, f);
+  // (An empty file is one LocalTexts.pm put there for a file of ours: not Divinum Officium's.)
+  if (!readFileSync(resolve(HORAS, dir, f), 'utf8').trim()) continue;
   if (!existsSync(missa) || !readFileSync(missa, 'utf8').trim()) continue;
   const op = sections(resolve(HORAS, dir, f));
   // A Breviary file that starts with the Roman one ("@Sancti/12-25") has its Mass texts from it,

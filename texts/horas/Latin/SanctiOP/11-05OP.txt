@@ -1,0 +1,11 @@
+[Oratio]
+Deus, humílium celsitúdo, qui beátum Martínum Confessórem tuum ad cæléstia regna transíre fecísti: ejus méritis et intercessióne concéde; nos ejus humilitátem ita imitári in terris, ut cum ipso exaltári mereámur in cælis.
+$Per Dominum
+
+[Secreta]
+Hanc hóstiam, Dómine, quam tibi in honórem beáti Martini Confessóris sacrándam offérimus, benígnus súscipe: et præsta; ut, ejus pia intercessióne, nobis efféctum tuæ salvatiónis impéndat.
+$Per Dominum
+
+[Postcommunio]
+Cæléstibus aliméntis enutríti, súpplices te rogámus, Dómine Deus noster: ut, beáto Martíno Confessóre pro nobis intercedénte, tuis semper valeámus obedíre mandátis.
+$Per Dominum

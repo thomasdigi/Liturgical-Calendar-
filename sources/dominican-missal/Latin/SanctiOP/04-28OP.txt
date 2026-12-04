@@ -1,0 +1,11 @@
+[Oratio]
+Deus, qui beátum Ludovícum Maríam Confessórem tuum, crucis mystérii et sanctíssimi Rosárii præcónem exímium effecísti, ac nova per eum família Ecclésiam fecundásti: ejus méritis et intercessióne concéde; ut, per unigéniti Fílii tui vitam, mortem ac resurrectiónem, salútis ætérnæ prǽmia consequámur.
+$Per eumdem
+
+[Secreta]
+Oblatiónem nostram, quǽsumus, Dómine, beátus Ludovicus María tibi reddat accéptam: qui se tibi hóstiam vivéntem ac placéntem júgiter immolávit.
+$Per Dominum
+
+[Postcommunio]
+Súmpsimus, Dómine, divínum sacraméntum, passiónis tuæ memoriále perpétuum: tríbue, quǽsumus, beáto Ludovíco María Confessóre tuo interveniénte; ut ad nostram salútem hoc munus profíciat, quod ineffábili nobis caritáte donásti.
+$Qui vivis

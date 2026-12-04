@@ -4,3 +4,11 @@ $Per Dominum
 
 [Name]
 Vedast and Amand
+
+[Secreta]
+May Your Saints, we beseech You, O Lord, gladden us everywhere: that, while we recall their merits, we may feel their patronage.
+$Per Dominum
+
+[Postcommunio]
+Filled with the saving mysteries, we beseech You, O Lord: that we may be helped by the prayers of those whose festival we keep.
+$Per Dominum

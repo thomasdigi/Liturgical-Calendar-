@@ -1,6 +1,14 @@
 [Oratio]
-O God, Who, year by year, dost gladden us by the solemn feast-day of thy blessed confessor Henry, mercifully grant unto all who keep his birthday, grace to follow after the pattern of his godly conversation.
-$Per Dominum.
+O God, who made blessed Henry Your Confessor wonderful in mortification of the body and in charity: grant that we may show forth Christ crucified in our deeds, and love Him with our hearts.
+$Per eumdem
 
 [Name]
 Henry
+
+[Secreta]
+O Lord Jesus Christ, who commanded that these sacred rites be done in remembrance of You: grant that, in imitation of blessed Henry, we may ever think of You and savour You.
+$Qui vivis
+
+[Postcommunio]
+Refreshed at the table of divine wisdom, we beseech You, almighty God: that by the sacraments we have received, at the intercession of blessed Henry, we may be nourished unto life everlasting.
+$Per Dominum

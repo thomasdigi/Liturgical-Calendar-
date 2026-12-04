@@ -1,6 +1,14 @@
 [Oratio]
-O God, Who, year by year, dost gladden us by the solemn feast-day of thy blessed confessor John, mercifully grant unto all who keep his birthday, grace to follow after the pattern of his godly conversation.
-$Per Dominum.
+O God, who willed that blessed John should shine with wonderful prudence and fortitude: grant, by his intercession, that Your family may always and everywhere be governed by wholesome rule.
+$Per Dominum
 
 [Name]
 John
+
+[Secreta]
+Be appeased, O Lord, by the gifts we offer: and, at the intercession of blessed John, mercifully stretch forth Your right hand to the help of the Church; that, all adversities and errors being destroyed, she may rejoice in the unity of faith and in abundance of peace.
+$Per Dominum
+
+[Postcommunio]
+Refreshed by the sacred banquet, we give You thanks, O Lord, imploring Your mercy: that, loosed from the bonds of our sins by the merits and intercession of blessed John, we may press on to our heavenly fatherland by the paths of perfection.
+$Per Dominum

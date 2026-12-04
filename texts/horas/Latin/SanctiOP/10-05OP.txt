@@ -1,0 +1,11 @@
+[Oratio]
+Deus, qui beátum Raymúndum Confessórem tuum insígnem perfectiónis evangélicæ magístrum, et apostólicæ auctoritátis fidélem assertórem esse voluísti: concéde propítius; ut, ejus exémplo vivéntes in terris, cum ipso coronári mereámur in cælis.
+$Per Dominum
+
+[Secreta]
+Per istam oblatiónem, et beáti Raymundi Confessóris tui intercessiónem, da, quǽsumus, omnípotens Deus: ut, terréna despiciéntes, cæléstia semper cogitémus.
+$Per Dominum
+
+[Postcommunio]
+Sumptis, Dómine, córporis et sánguinis tui mystériis, humíliter deprecámur: ut, intercedénte fámulo tuo Raymundo, post hujus vitæ perícula ætérna in cælis gáudia consequámur.
+$Qui vivis

@@ -1,2 +1,14 @@
 [Name]
 Joánnis
+
+[Oratio]
+Deus, largítor caritátis, qui beátum Joánnem Confessórem atque Pontíficem in conservánda Ecclesiæ unitáte instaurandáque regulári disciplína virtúte roborásti: per ipsíus intercessiónem tríbue nobis idípsum sentíre et fácere in Christo Jesu Dómino nostro:
+$Qui tecum
+
+[Secreta]
+Per ipsam immaculátam hóstiam, quam tibi, Dómine, offérimus, concéde: ut, intercedénte beáto Joánne Confessóre tuo atque Pontífice, fidem et pacem servémus júgiter in Christo Jesu Dómino nostro:
+$Qui tecum
+
+[Postcommunio]
+Largíre benígnus in nobis, Dómine: ut, hujus sacrifícii partícipes effécti, per mérita beáti Joánnis Confessóris atque Pontíficis, omnis boni grátiam in præsénti, et ætérnæ retributiónis prǽmium tríbuas in futúro.
+$Per Dominum

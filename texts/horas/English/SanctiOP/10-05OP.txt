@@ -1,3 +1,11 @@
 [Oratio]
-O God, who didst will blessed Raymond, thy Confessor, to be a distinguished master of evangelical perfection and a faithful defender of apostolic authority: mercifully grant that, living after his example on earth, we may be found worthy to be crowned with him in heaven.
+O God, who willed blessed Raymond, Your Confessor, to be an eminent master of evangelical perfection and a faithful defender of apostolic authority: mercifully grant that, living by his example on earth, we may be worthy to be crowned with him in heaven.
 $Per Dominum
+
+[Secreta]
+By this offering and the intercession of blessed Raymond, Your Confessor, grant, we beseech You, almighty God, that despising earthly things we may ever think on the things of heaven.
+$Per Dominum
+
+[Postcommunio]
+Having received the mysteries of Your Body and Blood, O Lord, we humbly pray that, at the intercession of Your servant Raymond, we may, after the dangers of this life, obtain eternal joys in heaven.
+$Qui vivis

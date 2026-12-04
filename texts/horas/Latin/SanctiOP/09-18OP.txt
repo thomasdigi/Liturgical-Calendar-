@@ -1,0 +1,11 @@
+[Oratio]
+Deus, qui beátum Joánnem Confessórem, grátiæ tuæ ubertáte prævéntum, in húmili vitæ génere morum candóre floréscere voluísti: da nobis, quǽsumus; ita ejus vestígia pérsequi, ut ad te puris méntibus perveníre mereámur.
+$Per Dominum
+
+[Secreta]
+Laudis tibi, Dómine, hóstias offérimus in honórem beáti Joánnis Confessóris: qui pro salúte fidélium majestáti tuæ pœniténtiæ víctimam seípsum júgiter immolávit.
+$Per Dominum
+
+[Postcommunio]
+Concéde nos, omnípotens Deus, cælésti pane refectos, beáto Joánne Confessóre intercedénte, júgiter in tuo amóre profícere: cui tribuísti morum candórem et perféctam caritátem.
+$Per Dominum

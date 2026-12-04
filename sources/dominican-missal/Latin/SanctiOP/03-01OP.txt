@@ -1,0 +1,11 @@
+[Oratio]
+Da, quǽsumus, omnípotens Deus: ut beáti Albini Confessóris tui atque Pontíficis veneránda sollémnitas, et devotiónem nobis áugeat et salútem.
+$Per Dominum
+
+[Secreta]
+Sancti tui, quǽsumus, Dómine, nos ubíque lætificent: ut, dum eórum mérita recólimus, patrocínia sentiámus.
+$Per Dominum
+
+[Postcommunio]
+Præsta, quǽsumus, omnípotens Deus: ut, de percéptis munéribus gratias exhibéntes, intercedénte beáto Albino Confessóre tuo atque Pontífice, benefícia potióra sumámus.
+$Per Dominum

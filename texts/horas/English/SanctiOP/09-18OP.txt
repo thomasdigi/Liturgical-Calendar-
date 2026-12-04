@@ -1,3 +1,11 @@
 [Oratio]
-O God, who didst will that blessed John, thy Confessor, prevented by the abundance of thy grace, should flourish in a lowly state of life with purity of conduct: grant us, we beseech thee, so to follow his footsteps, that we may come to thee with pure minds.
+O God, who willed that blessed John, Confessor, forestalled by the abundance of Your grace, should flourish in purity of life in a lowly state: grant us, we beseech You, so to follow his footsteps that we may be worthy to come to You with pure minds.
+$Per Dominum
+
+[Secreta]
+We offer You, O Lord, victims of praise in honour of blessed John, Confessor: who for the salvation of the faithful ever offered himself to Your majesty as a victim of penance.
+$Per Dominum
+
+[Postcommunio]
+Grant, almighty God, that we who are refreshed with the bread of heaven may, at the intercession of blessed John, Confessor, ever advance in Your love: You who gave him purity of life and perfect charity.
 $Per Dominum

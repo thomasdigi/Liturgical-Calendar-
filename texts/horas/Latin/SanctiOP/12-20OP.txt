@@ -1,5 +1,5 @@
 [Oratio]
-Intercéssio nos, quǽsumus, Dómine, beáti Domínici Abbátis comméndet: ut, quod nostris méritis non valémus, ejus patrocínio assequámur.
+Deus, qui Ecclésiam tuam beáti Domínici Confessóris tui præcláris vitæ méritis decorásti, et in liberándis captívis gloriósis lætificásti miráculis: concéde nobis fámulis tuis; ut et ipsíus instruámur exémplis, et ab omni vitiórum servitúte ejus patrocínio liberémur.
 $Per Dominum
 
 [Name]

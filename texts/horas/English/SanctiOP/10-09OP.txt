@@ -1,3 +1,45 @@
 [Oratio]
-O God, who by mortification of the body and the preaching of the faith didst make blessed Louis, thy Confessor, equal to the glory of the Saints: grant that what we profess by faith we may ever fulfil by works of devotion.
+O God, who by mortification of the body and the preaching of the faith made blessed Louis, Your Confessor, equal to the glory of the Saints: grant that what we profess by faith we may ever fulfil by works of piety.
+$Per Dominum
+
+[Introitus]
+!Ps 29:12-13
+v. Thou hast turned for me my mourning into joy: thou hast cut my sackcloth, and hast compassed me with gladness: O Lord my God, I will give praise to thee for ever.
+!Ps 29:2
+I will extol thee, O Lord, for thou hast upheld me: and hast not made my enemies to rejoice over me.
+&Gloria
+v. Thou hast turned for me my mourning into joy: thou hast cut my sackcloth, and hast compassed me with gladness: O Lord my God, I will give praise to thee for ever.
+
+[Lectio]
+Lesson from the Epistle of blessed Paul the Apostle to the Romans
+!Rom 10:10-18
+Brethren: With the heart, we believe unto justice; but, with the mouth, confession is made unto salvation. For the scripture saith: Whosoever believeth in him, shall not be confounded. For there is no distinction of the Jew and the Greek: for the same is Lord over all, rich unto all that call upon him. For whosoever shall call upon the name of the Lord, shall be saved. How then shall they call on him, in whom they have not believed? Or how shall they believe him, of whom they have not heard? And how shall they hear, without a preacher? And how shall they preach unless they be sent, as it is written: How beautiful are the feet of them that preach the gospel of peace, of them that bring glad tidings of good things! But all do not obey the gospel. For Isaias saith: Lord, who hath believed our report? Faith then cometh by hearing; and hearing by the word of Christ. But I say: Have they not heard? Yes, verily, their sound hath gone forth into all the earth, and their words unto the ends of the whole world.
+
+[Graduale]
+!Ps 17:45; 17:50
+A people, which I knew not, hath served me: at the hearing of the ear they have obeyed me.
+V. Therefore will I give glory to thee, O Lord, among the nations: and I will sing a psalm to thy name.
+Alleluia, alleluia.
+!Ps 17:2-3
+V. I will love thee, O Lord, my strength: the Lord is my firmament, my refuge, and my deliverer: my God is my helper, and in him will I put my trust. Alleluia.
+
+[Evangelium]
+Continuation ++ of the Holy Gospel according to Mark
+!Mark 16:15-18
+At that time: Jesus said to his disciples: Go ye into the whole world, and preach the gospel to every creature. He that believeth and is baptized, shall be saved: but he that believeth not shall be condemned. And these signs shall follow them that believe: In my name they shall cast out devils: they shall speak with new tongues. They shall take up serpents; and if they shall drink any deadly thing, it shall not hurt them: they shall lay their hands upon the sick, and they shall recover.
+
+[Offertorium]
+!Ps 22:4-5
+Thy rod and thy staff, they have comforted me: thou hast prepared a table before me against them that afflict me: thou hast anointed my head with oil.
+
+[Secreta]
+We offer You, O God, the sacrifice of this sacred table, prepared for us by the King of kings, Jesus Christ: and by the interceding merits of blessed Louis grant us to draw from it our help and comfort.
+$Per eumdem
+
+[Communio]
+!Isa 49:6
+Behold, I have given thee to be the light of the Gentiles, that thou mayst be my salvation even to the farthest part of the earth.
+
+[Postcommunio]
+Grant, we beseech You, almighty and merciful God, that we who celebrate the merits of blessed Louis may also imitate his virtues; that by imitating we may advance, and by advancing may come with him to the kingdom of heaven.
 $Per Dominum

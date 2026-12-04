@@ -1,3 +1,13 @@
 [Oratio]
-O God, who didst deign to make the Order of Preachers fruitful with an abundant offspring of Saints, and in them didst crown sublimely the heroic merits of all the virtues: grant us to follow in their footsteps, that we may at last be joined in an everlasting feast to those whom today we venerate on earth in one celebration.
+O God, who deigned to make the Order of Preachers fruitful with a numerous offspring of Saints, and in them gloriously crowned the heroic merits of every virtue: grant us to follow in their footsteps; that we who honour them today in one festival on earth may at last be joined to them in an everlasting festival in heaven.
 $Per Dominum
+
+[Lectio]
+Lesson from the Epistle of blessed Paul the Apostle to the Corinthians
+!2 Cor 6:4-10
+Brethren: In all things let us exhibit ourselves as the ministers of God, in much patience, in tribulation, in necessities, in distresses, in stripes, in prisons, in seditions, in labours, in watchings, in fastings, in chastity, in knowledge, in longsuffering, in sweetness, in the Holy Ghost, in charity unfeigned, in the word of truth, in the power of God; by the armour of justice on the right hand and on the left; by honour and dishonour; by evil report and good report; as deceivers, and yet true; as unknown, and yet known; as dying, and behold we live; as chastised, and not killed; as sorrowful, yet always rejoicing; as needy, yet enriching many; as having nothing, and possessing all things.
+
+[Evangelium]
+Continuation ++ of the Holy Gospel according to Matthew
+!Matt 19:27-29
+At that time: Peter said to Jesus: Behold we have left all things, and have followed thee: what therefore shall we have? And Jesus said to them: Amen, I say to you, that you, who have followed me, in the regeneration, when the Son of man shall sit on the seat of his majesty, you also shall sit on twelve seats judging the twelve tribes of Israel. And every one that hath left house, or brethren, or sisters, or father, or mother, or wife, or children, or lands for my name's sake, shall receive an hundredfold, and shall possess life everlasting.

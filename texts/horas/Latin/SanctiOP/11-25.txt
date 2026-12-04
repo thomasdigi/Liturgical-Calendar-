@@ -1,0 +1,26 @@
+[Oratio]
+Deus, qui dedísti legem Móysi in summitate montis Sínai, et in eódem loco per sanctos Angelos tuos corpus beátæ Catharínæ Vírginis et Mártyris tuæ mirabíliter collocásti: præsta, quǽsumus; ut, ejus méritis et intercessióne, ad montem, qui Christus est, perveníre valeámus:
+$Qui tecum
+
+[Graduale]
+!Ps 44:5
+Spécie tua et pulchritúdine tua inténde, próspere procéde, et regna.
+V. Propter veritátem, et mansuetúdinem, et justítiam: et dedúcet te mirabíliter déxtera tua.
+Allelúja, allelúja.
+V. Veni, elécta mea, et ponam in te thronum meum: quia concupívit Rex spéciem tuam. Allelúja.
+
+[Offertorium]
+!Ps 44:10
+Fíliæ regum in honóre tuo, ástitit regína a dextris tuis in vestítu deauráto, circúmdata varietáte.
+
+[Secreta]
+Hóstia, quǽsumus, Dómine, quam tibi sanctæ Catharínæ Vírginis et Mártyris tuæ natalítia recenséntes offérimus, et víncula nostræ pravitátis absólvat, et tuæ nobis misericórdiæ dona concíliet.
+$Per Dominum
+
+[Communio]
+!Ps 118:121; 118:122; 118:128
+Feci judícium et justítiam, Dómine, non calumniéntur me supérbi: ad ómnia mandáta tua dirigébar, omnem viam iniquitátis ódio hábui.
+
+[Postcommunio]
+Quǽsumus, Dómine, salutáribus repléti mystériis: ut, cujus sollémnia celebrámus, ejus oratiónibus adjuvémur.
+$Per Dominum

@@ -1,6 +1,14 @@
 [Oratio]
-O God, Who, year by year, dost gladden us by the solemn feast-day of thy blessed confessor Jordan, mercifully grant unto all who keep his birthday, grace to follow after the pattern of his godly conversation.
-$Per Dominum.
+O God, who made blessed Jordan wonderful by zeal for the salvation of souls and by the grace of spreading religious life: by his interceding merits, make us ever to live in the same spirit, and to find the glory laid up for us in heaven.
+$Per Dominum
 
 [Name]
 Jordan
+
+[Secreta]
+May blessed Jordan, O Lord, present in the sight of Your majesty the gift of the heavenly banquet which we offer: and vouchsafe that, as it brings him to glory, so through his prayers it may become for us the pledge of the true way and of life everlasting.
+$Per Dominum
+
+[Postcommunio]
+May the hope of eternal salvation, which You willed that we should have by receiving Your Body and Blood, O Lord, abide secure: and may the prayer of blessed Jordan ever be a saving intercession for us to win glory.
+$Qui vivis
