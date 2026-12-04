@@ -52,6 +52,16 @@ sub merge {
   no warnings 'redefine';
   *DivinumOfficium::FileIO::do_read = sub ($) {
     my $file = shift;
+    # The Dominican Mass: Divinum Officium reads every Order of Mass from Ordo/Ordo.txt (its draft
+    # Ordo/OrdoOP.txt is not used, see getordinarium in missa/ordo.pl). For that Mass, read ours
+    # (texts/missa/<language>/Ordo/OrdoOP.txt, else the English one, as Divinum Officium falls back).
+    if ($root && ($main::version // '') =~ /Praedicatorum/ && $file =~ m{/www/missa/([^/]+)/Ordo/Ordo\.txt$}) {
+      my ($ours) = grep { -s } ("$root/missa/$1/Ordo/OrdoOP.txt", "$root/missa/English/Ordo/OrdoOP.txt");
+      if ($ours) {
+        if ($trace && open(my $fh, '>>', $trace)) { print $fh "missa/$1/Ordo/OrdoOP.txt\n"; close $fh; }
+        return $original->($ours);
+      }
+    }
     my @lines = $original->($file);
     my ($rel) = $file =~ m{/www/((?:horas|missa|Tabulae)/.+)$};
     if ($trace && $rel && open(my $fh, '>>', $trace)) { print $fh "$rel\n"; close $fh; }

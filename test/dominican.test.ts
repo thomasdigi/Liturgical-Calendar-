@@ -95,10 +95,23 @@ describe('the Dominican Mass and Office', () => {
     expect(lauds).not.toMatch(/beát[iæ] N\./);
   });
 
-  it('the day has the proper texts of the Mass, but no full Mass (DO has no Dominican Order of Mass)', async () => {
+  it('the full Mass has the Dominican Order of Mass', async () => {
     const { buildDay } = await import('../src/day.ts');
     const day = await buildDay('2026-11-14', 'general', 'op1962', 'en');
     expect(day.parts.some((p) => p.id === 'mass')).toBe(true);
-    expect(day.parts.some((p) => p.id.startsWith('massFull'))).toBe(false);
+    expect(day.parts.some((p) => p.id === 'massFull')).toBe(true);
+    const full = text(await page('2026-12-06', 'massFull'));
+    for (const s of ['Actiónes nostras', 'Confitémini Dómino', 'beáto Domínico Patri nostro', 'blessed Dominic our Father',
+      'Súscipe, sancta Trínitas, hanc oblatiónem, quam tibi óffero', 'Hæc sacrosáncta commíxtio', 'Benedíctio Dei omnipoténtis', 'Excita, Dómine, corda nostra'])
+      expect(full).toContain(s);
+    // Not the Roman Order of Mass
+    for (const s of ['Introíbo ad altáre Dei', 'Munda cor meum', 'Súscipe, sancte Pater', 'Panem cæléstem accípiam']) expect(full).not.toContain(s);
+  });
+
+  it('the Roman Mass keeps the Roman Order of Mass', async () => {
+    const roman = parsePage(await renderPart('2026-12-06', 'massFull', '1962', 'en'));
+    const t = text(roman);
+    expect(t).toContain('Súscipe, sancte Pater');
+    expect(t).not.toContain('beáto Domínico');
   });
 });

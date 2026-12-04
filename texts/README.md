@@ -85,10 +85,19 @@ reading each feast from the Breviary's files; it is offered only with the files 
   the Vigil of the Ascension, the saints' days), the Office's changes too, as the Dominican Breviary
   has the Mass's collect.
 
-So the Mass is that of the Dominican calendar, with the proper texts of the Dominican Missal
-where they have been entered, otherwise of the Roman Missal, and the collects of the Dominican
-Breviary; the Dominican Order of Mass is not in Divinum Officium (its `OrdoOP.txt` is an unfinished
-draft it doesn't use), so the full Mass isn't offered.
+- `missa/<Latin|English>/Ordo/OrdoOP.txt`: the Dominican Order of Mass (Divinum Officium's own
+  `OrdoOP.txt` is an unfinished draft it doesn't use). For the Dominican Mass, `LocalTexts.pm` has
+  Divinum Officium read it in place of its Roman `Ordo/Ordo.txt` (in a language without one, the
+  English). The Latin is that of the *Saint Dominic Missal* and of the *Training Guide for the
+  Priest's Rubrics for the Low Mass and the Missa Cantata of the Dominican Rite* (Province of St.
+  Joseph, 2010); the rubrics are shortened from the Guide's (Low Mass, with the Missa Cantata's
+  differences: the chalice prepared after the Gradual, incense at the Gospel and the Offertory). The
+  English, the rubrics in Latin, and the English of the shared texts (Gloria, Creed, Canon) are
+  translated for this app. As in Divinum Officium's 1962 Mass, the Communicantes names St Joseph.
+
+So the Mass is that of the Dominican calendar, with the Dominican Order of Mass, the proper texts of
+the Dominican Missal where they have been entered, otherwise of the Roman Missal, and the collects of
+the Dominican Breviary.
 
 ## Sources of the translations here
 

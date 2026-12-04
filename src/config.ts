@@ -39,10 +39,9 @@ export const VERSIONS = [
     office: 'Ordo Praedicatorum - 1962',
     // DO has the Dominican Breviary but not the Dominican Missal. Its Mass of this name follows the
     // Dominican calendar (OP1962, as the Office), with the proper texts of the Roman Missal and the
-    // collects of the Dominican Breviary (texts/, scripts/dominican.ts). Its Dominican Order of
-    // Mass is an unfinished draft that DO does not use, so only the proper texts are offered.
+    // collects of the Dominican Breviary (texts/, scripts/dominican.ts), and the Dominican Order of
+    // Mass of texts/missa/*/Ordo/OrdoOP.txt (DO's own is an unfinished draft it doesn't use).
     mass: 'Ordo Praedicatorum Dominican 1962',
-    ordinary: false,
   },
   {
     id: 'm1963',

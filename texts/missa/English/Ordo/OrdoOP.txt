@@ -1,0 +1,318 @@
+&Vidiaquam
+
+# Incipit
+!*R
+!At a Low Mass the priest, having spread the corporal and set the paten with the host on it, takes the chalice and pours the wine into it at the Epistle side. The server says:
+M. Bless.
+!The priest blesses the water, saying:
+S. In the name of the Father, + and of the Son, and of the Holy Ghost.
+M. Amen.
+!He pours a few drops of water into the chalice, covers it and sets it on the corporal in the middle of the altar. At a sung Mass the chalice is prepared after the Gradual.
+
+!Having opened the missal, the priest uncovers his head at the middle of the altar and says in a low voice:
+v. Go before our actions, we beseech You, O Lord, by Your inspiration, and further them by Your help: that every work of ours may always begin from You, and through You be brought to its end. Through Christ our Lord. Amen.
+
+!He goes down to the step, bows profoundly and signs himself, saying in a clear voice:
+S. In the name of the Father, + and of the Son, and of the Holy Ghost. Amen.
+!With his hands joined he continues:
+S. Give praise to the Lord, for He is good.
+M. For His mercy endures for ever.
+
+!Bowing profoundly, in a moderate voice, without striking his breast, he makes the confession:
+S. I confess to almighty God, and to blessed Mary ever Virgin, and to blessed Dominic our Father, and to all the Saints, and to you, brethren, that I have sinned exceedingly in thought, word, deed and omission, through my fault: I pray you, pray for me.
+M. May almighty God have mercy on you, and forgive you all your sins: may He deliver you from all evil, save and strengthen you in every good work, and bring you to life everlasting.
+S. Amen.
+M. I confess to almighty God, and to blessed Mary ever Virgin, and to blessed Dominic our Father, and to all the Saints, and to you, Father, that I have sinned exceedingly in thought, word, deed and omission, through my fault: I pray you, pray for me.
+S. May almighty God have mercy on you, and forgive you all your sins: may He deliver you from all evil, save and strengthen you in every good work, and bring you to life everlasting.
+M. Amen.
+!Standing upright, without signing himself, he says:
+S. May the almighty and merciful Lord grant you absolution and remission of all your sins.
+M. Amen.
+V. Our help is in the name of the Lord.
+R. Who made heaven and earth.
+
+!He goes up to the altar and, bowing profoundly, says in a low voice:
+v. Take away from us, O Lord, all our iniquities: that we may be worthy to enter with pure minds into the Holy of Holies. Through Christ our Lord. Amen.
+!At Through Christ he traces a cross with his thumb in the middle of the altar and kisses it; then, standing upright, he signs himself, saying:
+v. In the name of the Father, + and of the Son, and of the Holy Ghost. Amen.
+
+#Introit
+!He goes to the missal and reads the Office, that is, the Introit.
+&introitus
+
+# Kyrie
+!At the Epistle side, alternately with the server, he says:
+S. Lord, have mercy.
+M. Lord, have mercy.
+S. Lord, have mercy.
+M. Christ, have mercy.
+S. Christ, have mercy.
+M. Christ, have mercy.
+S. Lord, have mercy.
+M. Lord, have mercy.
+S. Lord, have mercy.
+
+!! Gloria
+!*&GloriaM
+!At the middle of the altar, his hands resting on it, he raises them at Glory be to God on high and joins them at God, bowing his head to the cross; then he goes on at the missal, and bows his head at the words marked in it.
+v. Glory to God in the highest. And on earth peace to men of good will. We praise You. We bless You. We adore You. We glorify You. We give You thanks for Your great glory. Lord God, heavenly King, God the Father almighty. Lord Jesus Christ, the only-begotten Son. Lord God, Lamb of God, Son of the Father. You who take away the sins of the world, have mercy on us. You who take away the sins of the world, receive our prayer. You who sit at the right hand of the Father, have mercy on us. For You alone are holy. You alone are Lord. You alone are most high, Jesus Christ. With the Holy Ghost in the glory of God the Father. Amen.
+
+# Collect
+!At the missal he turns to the people and, raising and extending his hands, says:
+&DominusVobiscum
+!Then, bowing slightly to the cross, he says Let us pray, and the Collects, with his hands extended.
+&collect
+
+# Lesson
+!With his hands on the book he reads the Epistle; then the Responsory, the Alleluia or the Tract, and the Sequence, if there is one.
+&lectio
+
+# Gradual
+&graduale
+
+!*S
+!At a sung Mass, after the Gradual or the Tract, the priest pours the wine and water into the chalice, as above. When the thurifer says Bless, he blesses the incense, saying: In the name of the Father, and of the Son, and of the Holy Ghost.
+
+# Evangelium
+!At the middle of the altar, bowing moderately, he says in a low voice:
+v. May the Lord be in my heart and on my lips, that I may proclaim the holy Gospel of peace.
+!Then at the Gospel side, his hands on the book, he says:
+V. The Lord be with you.
+R. And with thy spirit.
+!At The continuation of the holy Gospel he signs the book, and himself on the forehead, lips and breast. At a sung Mass he incenses the book three times. At the end of the Gospel he signs himself and kisses the book, saying: By the words of the Gospel may our sins be blotted out.
+&evangelium
+
+# Creed
+!*&Credo
+!He begins the Creed at the middle of the altar and goes on at the missal, bowing his head at the words marked in it. At And was made flesh he kneels at the middle until And was made man; at And the life of the world to come he signs himself.
+v. I believe in one God, the Father almighty, maker of heaven and earth, and of all things visible and invisible. And in one Lord Jesus Christ, the only-begotten Son of God. Born of the Father before all ages. God of God, Light of Light, true God of true God. Begotten, not made, of one substance with the Father: by whom all things were made. Who for us men and for our salvation came down from heaven. (Here all kneel) And was made flesh by the Holy Ghost of the Virgin Mary: And was made man. He was crucified also for us, suffered under Pontius Pilate, and was buried. And on the third day He rose again according to the Scriptures. And He ascended into heaven, and sits at the right hand of the Father. And He shall come again with glory to judge the living and the dead: and of His kingdom there shall be no end. And in the Holy Ghost, the Lord and giver of life, who proceeds from the Father and the Son. Who together with the Father and the Son is adored and glorified: who spoke by the Prophets. And one, holy, catholic and apostolic Church. I confess one baptism for the remission of sins. And I look for the resurrection of the dead. And the life of the world to come. Amen.
+
+# Offertory
+!At the middle of the altar he turns to the people and says:
+V. The Lord be with you.
+R. And with thy spirit.
+!Turning back to the altar he says Let us pray, and reads the Offertory.
+v. Let us pray.
+&offertorium
+
+!Then, having uncovered the chalice, with his hands on the altar and raised, he says in a low voice:
+v. What shall I render to the Lord for all the things that He has rendered to me?
+!He takes the chalice with the paten and the host, saying:
+v. I will take the chalice of salvation, and I will call upon the name of the Lord.
+!Raising the chalice, with his eyes lifted to heaven, he says:
+v. Receive, O holy Trinity, this offering, which I offer to You in memory of the passion of our Lord Jesus Christ: and grant that it may rise up in Your sight and be pleasing to You, (He sets down the chalice, lays the host on the corporal in front of it, and covers the chalice with the pall.) and may work the eternal salvation of myself and of all the faithful.
+
+!*S
+!At a sung Mass the priest blesses the incense and incenses the offerings and the altar, as at a Solemn Mass; then he himself is incensed.
+
+!At the Epistle side he washes his fingers, saying:
+v. I will wash my hands among the innocent: and will compass Your altar, O Lord: that I may hear the voice of Your praise, and tell of all Your wondrous works. I have loved, O Lord, the beauty of Your house, and the place where Your glory dwells.
+
+!At the middle of the altar, bowing profoundly, he says:
+v. In a humble spirit and with a contrite heart may we be received by You, O Lord: and may our sacrifice be so offered that it be received by You this day, (He stands upright) and be pleasing to You, O Lord God.
+
+!Turning to the people, raising and extending his hands, he says in a moderate voice:
+S. Pray, brethren: (He joins his hands and goes on in a low voice, turning back to the altar:) that my sacrifice and yours together may be acceptable in the sight of the Lord.
+!With his hands joined he says:
+v. O Lord, hear my prayer: and let my cry come to You. Let us pray.
+!Then, with his hands extended, he says the Secret prayers.
+_
+!!Secret
+&secreta
+
+# Preface
+!With his hands on the altar, he says the Preface in a clear voice. At Lift up your hearts he raises his hands; at Let us give thanks he joins them and bows his head.
+V. The Lord be with you.
+R. And with thy spirit.
+V. Lift up your hearts.
+R. We have lifted them up to the Lord.
+V. Let us give thanks to the Lord our God.
+R. It is meet and just.
+_
+&prefatio
+_
+!With his hands joined, without bowing, he says, signing himself at Blessed:
+v. Holy, Holy, Holy, Lord God of Sabaoth. Heaven and earth are full of Your glory. Hosanna in the highest. Blessed is He who comes in the name of the Lord. Hosanna in the highest.
+
+# Canon
+!With his hands joined, bowing profoundly, he begins the Canon in a low voice:
+v. To You, therefore, most merciful Father, through Jesus Christ Your Son our Lord, we humbly pray and make our petition, (He stands upright) that You would accept and bless (With his left hand on the altar, he makes three crosses over the host and the chalice together:) these + gifts, these + offerings, these + holy and unblemished sacrifices, (With his hands joined he continues:) which we offer to You in the first place for Your holy catholic Church: that You would be pleased to give her peace, to guard, unite and govern her throughout the whole world: together with Your servant N.p  our Pope, and N.b  our Bishop, and all who hold the true faith and profess the catholic and apostolic faith.
+
+!Commemoration of the Living
+v. Remember, O Lord, Your servants and handmaids N. and N. wait10 (Lowering his eyes, he pauses briefly to recall those for whom he means to pray; then he continues:) and all here present, whose faith and devotion are known and manifest to You, for whom we offer to You, or who offer to You, this sacrifice of praise for themselves and all who are theirs: for the redemption of their souls, for the hope of their salvation and safety: and who pay their vows to You, the eternal God, living and true.
+
+&communicantes
+and of Your blessed Apostles and Martyrs, Peter and Paul, Andrew, James, John, Thomas, James, Philip, Bartholomew, Matthew, Simon and Thaddeus: Linus, Cletus, Clement, Xystus, Cornelius, Cyprian, Lawrence, Chrysogonus, John and Paul, Cosmas and Damian, and of all Your Saints; by whose merits and prayers grant that in all things we may be defended by the help of Your protection. (He joins his hands and bows moderately) Through the same Christ our Lord. Amen.
+
+(With his hands extended again he continues:)
+v. This offering, then, of our service, and of all Your household,
+&hancigitur
+we beseech You, O Lord, graciously to accept: and to order our days in Your peace, and to bid us be delivered from eternal damnation and numbered in the flock of Your chosen. (He neither joins his hands nor bows) Through Christ our Lord. Amen.
+
+v. Which offering do You, O God, we beseech You, be pleased to make in all things (He makes three crosses over the offerings:) blessed, + approved, + ratified, + reasonable and acceptable: that it may become for us (He makes one cross over the host,) the Body + (and one over the chalice,) and Blood + of Your most beloved Son our Lord (He bows moderately) Jesus Christ.
+
+v. Who, the day before He suffered, (He takes the host) took bread into His holy and venerable hands, (He raises his eyes to heaven and at once lowers them) and with His eyes lifted up to heaven, to You, God, His almighty Father, giving thanks to You, (He makes a cross over the host) He blessed + it, broke it and gave it to His disciples, saying: Take and eat of this, all of you.
+
+!Not leaning on the altar but standing almost upright, he says the words of consecration in a low voice, attentively, without pause and with reverence:
+_
+!!!FOR THIS IS MY BODY.
+_
+!Having said them, he genuflects, rises, and raises the Host above his head for the people to adore; he lays It on the corporal and genuflects. He keeps his thumbs and forefingers joined until the washing of his fingers, except when he has to handle the Host.
+wait5
+
+(He uncovers the chalice and says:)
+v. In like manner, after He had supped, taking also this precious chalice (He takes the chalice by the node with his right hand and by the foot with his left) into His holy and venerable hands, (He raises the chalice a little and at once sets it down) and again giving thanks to You, (He makes a cross over the chalice) He blessed + it and gave it to His disciples, saying: Take and drink of this, all of you.
+
+!Standing upright with his head bowed, holding the chalice slightly tilted, he says the words of consecration in a low voice, without pause and with reverence:
+_
+!!!FOR THIS IS THE CHALICE OF MY BLOOD, OF THE NEW AND ETERNAL TESTAMENT: THE MYSTERY OF FAITH: WHICH SHALL BE SHED FOR YOU AND FOR MANY UNTO THE REMISSION OF SINS.
+wait5
+_
+!He sets down the chalice, genuflects, rises and raises the chalice for the people to adore; and setting it down he says:
+v. As often as you do these things, you shall do them in memory of Me.
+!He covers the chalice and genuflects.
+
+(He extends his arms moderately and says:)
+v. Wherefore, O Lord, we Your servants, and with us Your holy people, calling to mind the blessed passion of the same Christ, Your Son, our Lord, and also His resurrection from the dead, and His glorious ascension into heaven, offer to Your excellent majesty, from Your own gifts and bounty, (He makes three crosses over the host and the chalice together:) a pure + Victim, a holy + Victim, a spotless + Victim, (He makes one cross over the host:) the holy Bread + of eternal life, (and one over the chalice:) and the Chalice + of everlasting salvation.
+
+(With his hands raised and extended he continues:)
+v. Upon which be pleased to look with a favourable and kindly countenance, and to accept them, as You were pleased to accept the gifts of Your just servant Abel, and the sacrifice of our patriarch Abraham, and that which Your high priest Melchisedech offered to You, a holy sacrifice, a spotless victim.
+
+!With his arms crossed on his breast, bowing profoundly, he says:
+v. We humbly beseech You, almighty God, bid these things be carried by the hands of Your holy Angel to Your altar on high, in the sight of Your divine majesty: that as many of us as, by sharing in this altar, (He kisses the corporal) shall receive the most holy (Standing upright, he makes one cross over the host and one over the chalice) Body + and Blood + of Your Son, (He signs himself) may be filled with every heavenly blessing + and grace. (He joins his hands) Through the same Christ our Lord. Amen.
+
+!Commemoration of the Dead
+v. Remember also, O Lord, Your servants and handmaids, who have gone before us with the sign of faith, and sleep the sleep of peace, N. and N. wait10 (With his eyes fixed on the Sacrifice, he pauses briefly to recall the dead; then, with his hands extended, he continues:) To these, O Lord, and to all who rest in Christ, grant, we beseech You, a place of refreshment, light and peace. (He joins his hands) Through the same Christ our Lord. Amen.
+
+!In a clear voice, striking his breast, he says:
+v. To us sinners also, (With his hands extended he goes on in a low voice:) Your servants, who hope in the multitude of Your mercies, be pleased to grant some part and fellowship with Your holy Apostles and Martyrs: with John, Stephen, Matthias, Barnabas, Ignatius, Alexander, Marcellinus, Peter, Felicitas, Perpetua, Agatha, Lucy, Agnes, Cecilia, Anastasia, and all Your Saints: into whose company we beseech You to admit us, not weighing our merit, but granting us pardon. Through Christ our Lord.
+
+v. Through whom, O Lord, You ever create all these good things, (He makes three crosses over the host and the chalice together:) sanctify + them, quicken + them, bless + them, and give them to us.
+!He genuflects, rises, takes the Host, and with It makes three crosses within the chalice and two in front of it over the corporal, saying:
+v. Through + Him, and with + Him, and in + Him, is to You, God the Father + almighty, in the unity of the Holy + Ghost, all honour and glory.
+!He lays down the Host without raising It, covers the chalice, genuflects, and with his hands on the altar says in a clear voice:
+V. World without end.
+R. Amen.
+
+# Preparation for Communion
+v. Let us pray. Taught by saving precepts, and formed by divine instruction, we make bold to say: (He raises his hands)
+v. Our Father, who art in heaven, hallowed be Thy name: Thy kingdom come: Thy will be done on earth as it is in heaven. Give us this day our daily bread: and forgive us our trespasses, as we forgive those who trespass against us. And lead us not into temptation.
+R. But deliver us from evil.
+S. (In a low voice) Amen.
+
+!With his hands extended he says in a low voice:
+v. Deliver us, we beseech You, O Lord, from all evils, past, present and to come: and by the intercession of the blessed and glorious Mary, ever Virgin, Mother of God, with Your blessed Apostles Peter and Paul, and Andrew, and all the Saints, (He signs himself with the paten and kisses it) graciously grant peace in our days: that, helped by Your mercy, we may be ever free from sin, (He uncovers the chalice and genuflects) and safe from all disturbance.
+!He takes the Host and breaks It in half over the chalice, saying:
+v. Through the same Jesus Christ, Your Son, our Lord,
+!From the half in his right hand he breaks off a particle, saying:
+v. Who lives and reigns with You in the unity of the Holy Ghost, God.
+!Holding the parts as if joined over the chalice, he says in a clear voice:
+V. World without end.
+R. Amen.
+!With the particle he makes three crosses within the chalice, saying:
+V. The peace + of the Lord be + always with + you.
+R. And with thy spirit.
+
+!*nD
+!Holding the parts of the Host over the chalice, he says in a clear voice:
+v. Lamb of God, who take away the sins of the world: have mercy on us.
+v. Lamb of God, who take away the sins of the world: have mercy on us.
+v. Lamb of God, who take away the sins of the world: grant us peace.
+!&AgnusHook
+
+!*D
+!In Masses for the Dead, instead of have mercy on us he says grant them rest, and the third time adds eternal.
+v. Lamb of God, who take away the sins of the world: grant them rest.
+v. Lamb of God, who take away the sins of the world: grant them rest.
+v. Lamb of God, who take away the sins of the world: grant them eternal rest.
+
+!He lets the particle fall into the chalice, saying:
+v. May this most holy mingling of the Body and Blood of our Lord Jesus Christ be to me and to all who receive it health of mind and body, and a saving preparation for earning and laying hold of eternal life. Through the same Christ our Lord. Amen.
+!He kisses the chalice; then, holding it with his right hand, he says:
+v. Lord Jesus Christ, Son of the living God, who by the will of the Father, with the cooperation of the Holy Ghost, have by Your death given life to the world: deliver me by this Your most holy Body and Blood from all my iniquities and from every evil: and make me always cling to Your commandments, and never allow me to be parted from You: who with the same God the Father and the Holy Ghost live and reign, God, for ever and ever. Amen.
+
+!Bowing moderately, he says:
+v. May the Body and Blood of our Lord Jesus Christ keep me unto life everlasting. Amen.
+!He receives the Host, and rests a little while in meditation on the Most Holy Sacrament. Then he genuflects and, saying nothing, receives the Blood with the particle.
+
+!If there are any to receive Communion, the server says the confession:
+M. I confess to almighty God, and to blessed Mary ever Virgin, and to blessed Dominic our Father, and to all the Saints, and to you, Father, that I have sinned exceedingly in thought, word, deed and omission, through my fault: I pray you, pray for me.
+S. May almighty God have mercy on you, and forgive you all your sins: may He deliver you from all evil, save and strengthen you in every good work, and bring you to life everlasting.
+M. Amen.
+!Making the sign of the cross over the communicants, he says:
+S. May the almighty and merciful Lord grant you absolution and remission of all your sins.
+M. Amen.
+!Turning to the people and showing them the Sacrament, he says:
+v. Behold the Lamb of God, behold Him who takes away the sins of the world.
+!And three times:
+v. Lord, I am not worthy that You should enter under my roof: but only say the word, and my soul shall be healed.
+!And to each, making a cross with the Host, he says:
+v. May the Body of our Lord Jesus Christ keep you unto life everlasting. Amen.
+wait16
+
+!Having taken the ablution of wine, at the Epistle side, while wine and water are poured over his fingers, he says:
+v. What we have taken with our mouth, O Lord, may we receive with a pure mind: that from the Body and Blood of our Lord Jesus Christ there may be made for us an everlasting remedy. Amen.
+!He dries his fingers, takes the ablution, wipes the chalice and covers it.
+
+# Communion
+!At the Epistle side he reads the Communion antiphon.
+&communio
+
+# Post Communion
+!Turning to the people, as before the Collect, he says:
+S. The Lord be with you.
+R. And with thy spirit.
+!Then he says Let us pray, and the Postcommunion.
+&postcommunio
+
+# Conclusion
+!At the middle of the altar, turning to the people with his hands extended, he says:
+S. The Lord be with you.
+M. And with thy spirit.
+!And with his hands joined he says Go, the Mass is ended; or, if the Gloria was not said, turning back to the altar, Let us bless the Lord.
+!*D In Masses for the Dead he says: May they rest in peace. Amen.
+
+&itemissaest
+
+!Bowing profoundly, with his hands joined, he says in a low voice:
+v. May the homage of my service be pleasing to You, O holy Trinity: and grant that the sacrifice which I, unworthy, have offered in the sight of Your majesty may be acceptable to You, and through Your mercy win forgiveness for me and for all for whom I have offered it. (He kisses the altar and stands upright) Through Christ our Lord. Amen.
+
+!*&CheckBlessing
+!Turning to the people with his eyes lowered and his left hand on his breast, he blesses them once, saying in a moderate voice:
+v. May the blessing of almighty God, the Father, + and the Son, and the Holy Ghost, come down upon you and remain for ever.
+R. Amen.
+
+!*D
+!In Masses for the Dead the blessing is not given.
+
+!*&CheckUltimaEv
+!At the Gospel side, signing the altar or the book, he says in a moderate voice:
+V. The Lord be with you.
+R. And with thy spirit.
+!At The beginning he signs himself, as at the first Gospel, and reads with his hands joined:
+&Ultimaev
+
+!*R
+# Leonine Prayers
+!To be said kneeling after the celebration of Low Mass.
+P. Hail Mary, full of grace; The Lord is with thee; Blessed art thou amongst women, And blessed is the fruit of thy womb, Jesus.
+A. Holy Mary, Mother of God, Pray for us sinners, now and at the hour of our death. Amen.
+P. Hail Mary, full of grace; The Lord is with thee; Blessed art thou amongst women, And blessed is the fruit of thy womb, Jesus.
+A. Holy Mary, Mother of God, Pray for us sinners, now and at the hour of our death. Amen.
+P. Hail Mary, full of grace; The Lord is with thee; Blessed art thou amongst women, And blessed is the fruit of thy womb, Jesus.
+A. Holy Mary, Mother of God, Pray for us sinners, now and at the hour of our death. Amen.
+_
+A. Hail, holy Queen, Mother of Mercy, our life, our sweetness, and our hope. To thee do we cry, poor banished children of Eve. To thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, most gracious Advocate, thine eyes of mercy towards us. And after this our exile, show unto us the blessed Fruit of thy womb, Jesus. O clement, O loving, O sweet Virgin Mary.
+P. Pray for us, O Holy Mother of God.
+O. That we may be made worthy of the promises of Christ.
+_
+P. Let us pray. O God, our refuge and our strength, look down in mercy on Thy people who cry to Thee; and by the intercession of the glorious and Immaculate Virgin Mary, Mother of God, of St. Joseph her Spouse, of Thy blessed Apostles Peter and Paul, and of all the Saints, in mercy and goodness hear our prayers for the conversion of sinners, and for the liberty and exaltation of our holy Mother the Church. Through the same Christ our Lord. Amen.
+_
+A. Holy Michael Archangel, defend us in the day of battle; be our safeguard against the wickedness and snares of the devil. -- May God rebuke him, we humbly pray: and do thou, Prince of the heavenly host, by the power of God thrust down to hell Satan and all wicked spirits, who wander through the world for the ruin of souls. Amen.
+_
+P. Most Sacred Heart of Jesus,
+A. Have mercy upon us.
+P. Most Sacred Heart of Jesus,
+A. Have mercy upon us.
+P. Most Sacred Heart of Jesus,
+A. Have mercy upon us.
