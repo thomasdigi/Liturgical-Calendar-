@@ -10,7 +10,10 @@ Credo
 @Tempora/Pasc2-0:Lectio
 
 [Graduale]
-@Tempora/Pasc2-0:Graduale
+Allelúja, allelúja.
+!Joannes 10:14
+V. Ego sum pastor bonus: et cognósco oves meas, et cognóscunt me meæ. Allelúja.
+V. Surréxit Christus, et illúxit pópulo suo, quem redémit ipse sánguine suo. Allelúja.
 
 [Offertorium]
 @Tempora/Pasc2-0:Offertorium

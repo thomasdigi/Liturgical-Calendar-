@@ -63,10 +63,23 @@ reading each feast from the Breviary's files; it is offered only with the files 
   Crown of Thorns and of Sts Vedast and Amand. The Office changes only where it printed "N.", a
   wrong Common's collect, or "Oratio missing".
 - `horas/English/SanctiOP/` has the Dominican collects in English, translated for this app.
+- `sources/dominican-missal/<Latin|English>/<SanctiOP|TemporaOP>/<day>.txt` (written by hand; the
+  script puts its sections in place of the others): the texts of the Dominican Missal where they
+  differ from the Roman, compared day by day with the *Saint Dominic Missal* (New York, 1959).
+  So far the Proper of the Season from Advent to Pentecost: the 4th Sunday and Ember Wednesday of
+  Advent, Christmas (the prophecy read before the Epistle, the sequence *Lætabundus*, also at the
+  Epiphany), the Circumcision, the Holy Name, some days of Lent (its Ember Saturday's collects in the
+  Dominican order), the Alleluias of Eastertide, the Vigil of the Ascension, the Ascension and its
+  Sunday. The Latin is that of the Missal; the English is translated for this app (Scripture from
+  the Douay-Rheims), not the Missal's own. A line `@@<path>:<section>` takes that section of
+  Divinum Officium's Missal (`missa/<language>/<path>.txt`), or of these files for `SanctiOP/…`.
+  Where the Mass's collect differs (Thursday of the 3rd week of Lent, the Vigil of the Ascension),
+  the Office's changes too, as the Dominican Breviary has the Mass's collect.
 
-So the Mass is that of the Dominican calendar, with the proper texts of the Roman Missal and the
-collects of the Dominican Breviary; the Dominican Order of Mass and chants are not in Divinum
-Officium (its `OrdoOP.txt` is an unfinished draft it doesn't use), so the full Mass isn't offered.
+So the Mass is that of the Dominican calendar, with the proper texts of the Dominican Missal
+where they have been entered, otherwise of the Roman Missal, and the collects of the Dominican
+Breviary; the Dominican Order of Mass is not in Divinum Officium (its `OrdoOP.txt` is an unfinished
+draft it doesn't use), so the full Mass isn't offered.
 
 ## Sources of the translations here
 

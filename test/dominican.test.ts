@@ -53,6 +53,21 @@ describe('the Dominican Mass and Office', () => {
     expect(await intro(3)).toContain('Puer natus est');
   });
 
+  it('the Mass has the texts of the Dominican Missal where they differ from the Roman', async () => {
+    // The Holy Name: the Dominican Gradual and Communion, in Latin and English.
+    const name = text(await page('2027-01-03', 'mass'));
+    expect(name).toContain('Turris fortíssima');
+    expect(name).toContain('Bless the Lord, O my soul');
+    // Christmas: the prophecy before the Epistle, and the sequence Lætabundus at the third Mass.
+    const day = text(await page('2026-12-25', 'mass', 3));
+    expect(day).toContain('Quam pulchri super montes');
+    expect(day).toContain('Lætabúndus');
+    // Easter Monday: the Dominican Alleluia verse.
+    expect(text(await page('2026-04-06', 'mass'))).toContain('Nonne cor nostrum');
+    // The 4th Sunday of Advent: the Dominican Introit.
+    expect(text(await page('2026-12-20', 'mass'))).toContain('Meménto nostri');
+  });
+
   it('the Office prays for St Thomas Aquinas by name', async () => {
     const lauds = text(await page('2026-03-07', 'lauds'));
     expect(lauds).toContain('mira eruditióne');

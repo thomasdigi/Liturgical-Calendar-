@@ -10,7 +10,11 @@ Credo
 @Tempora/Pasc5-0:Lectio
 
 [Graduale]
-@Tempora/Pasc5-0:Graduale
+Allelúja, allelúja.
+!Joannes 16:24
+V. Usque modo non petístis quidquam in nómine meo: pétite, et accipiétis. Allelúja.
+!Matt 28:9
+V. Surréxit Dóminus, et occúrrens muliéribus ait: Avéte. Tunc accessérunt, et tenuérunt pedes ejus. Allelúja.
 
 [Offertorium]
 @Tempora/Pasc5-0:Offertorium

@@ -1,0 +1,30 @@
+[Introitus]
+!Ps 46:2
+v. O clap your hands, all you nations: shout to God with the voice of joy, alleluia, alleluia, alleluia.
+!Ps 46:4
+He has subdued the peoples under us, and the nations under our feet.
+&Gloria
+v. O clap your hands, all you nations: shout to God with the voice of joy, alleluia, alleluia, alleluia.
+
+[Oratio]
+Grant, we beseech You, almighty God, that the aim of our minds may ever tend thither where the glorious Author of the coming feast has entered; and that, whither it goes by faith, it may come by holiness of life.
+$Per eumdem
+
+[Graduale]
+Alleluia.
+!John 16:28
+V. I came forth from the Father, and have come into the world: again I leave the world, and I go to the Father. Alleluia.
+
+[Offertorium]
+@@Tempora/Pasc5-4:Offertorium
+
+[Secreta]
+We Your suppliants, O Lord, offer You this sacrifice for the venerable Ascension of Your Son, which we now anticipate: grant, we beseech You, that through Him we too may rise by these most holy exchanges to the things of heaven.
+$Qui tecum
+
+[Communio]
+@@Tempora/Pasc6-0:Communio
+
+[Postcommunio]
+Grant, we beseech You, O Lord, that through these sacraments which we have received, the love of our devotion may tend thither where our nature is with You, in Jesus Christ our Lord:
+$Qui tecum

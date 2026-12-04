@@ -1,0 +1,11 @@
+[OratioL1]
+@@Tempora/Epi4-0:Oratio
+
+[OratioL2]
+@@Tempora/Quad1-6:OratioL1
+
+[OratioL3]
+@@Tempora/Quad1-6:OratioL2
+
+[OratioL4]
+@@Tempora/Quad1-6:OratioL3

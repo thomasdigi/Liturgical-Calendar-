@@ -10,7 +10,10 @@ Credo
 @Tempora/Pasc3-0:Lectio
 
 [Graduale]
-@Tempora/Pasc3-0:Graduale
+Allelúja, allelúja.
+!Joannes 16:16
+V. Módicum, et non vidébitis me, dicit Dóminus: íterum módicum, et vidébitis me: quia vado ad Patrem. Allelúja.
+V. Surréxit pastor bonus, qui pósuit ánimam suam pro óvibus suis, et pro suo grege mori dignátus est. Allelúja.
 
 [Offertorium]
 @Tempora/Pasc3-0:Offertorium

@@ -11,6 +11,9 @@
  *    the Common's (which prints "N."), and for two feasts the Mass of another feast (MASS_OF).
  *    For this version Divinum Officium's Mass reads the saint's day from these Breviary files.
  *
+ *  - and, from sources/dominican-missal/ (written by hand from the Saint Dominic Missal, 1959), the
+ *    Dominican Missal's texts where they differ from the Roman (see texts/README.md).
+ *
  * Run: npx tsx scripts/dominican.ts   (it only writes the files listed above; run it again after
  * updating Divinum Officium, and check the result with `git diff texts/`).
  */
@@ -236,7 +239,7 @@ for (const [dir, roman] of [['SanctiOP', 'Sancti'], ['TemporaOP', 'Tempora']]) f
   const rules = (m.get('Rule') ?? []).filter((l) => /^(multiple\d|celebranda.*|Credo\w*|Prefatio=.*)$/.test(l.trim()) && !own.includes(l));
   if (rules.length) add.unshift(block('Rule', [...own, ...rules]));
   // No collect at all (the Common's prints "N."): the Roman one of the day, the same in this Breviary.
-  if (dir === 'SanctiOP' && !same && !op.s.has('Oratio') && !op.head && sections(resolve(HORAS, 'Sancti', f)).s.has('Oratio')) add.unshift(block('Oratio', `@Sancti/${day}:Oratio`));
+  if (dir === 'SanctiOP' && !same && !op.s.has('Oratio') && !op.head && existsSync(resolve(HORAS, 'Sancti', f)) && sections(resolve(HORAS, 'Sancti', f)).s.has('Oratio')) add.unshift(block('Oratio', `@Sancti/${day}:Oratio`));
   if (!add.length) continue;
   const rel = `horas/Latin/${dir}/${f}`;
   write(rel, [out.get(rel) ?? '', ...add].filter(Boolean).join('\n'));
@@ -267,6 +270,48 @@ write('missa/Latin/Tempora/Quad6-4.txt', block('Oratio Matutinum', '@Tempora/Qua
 for (const f of readdirSync(resolve(MISSA, 'Sancti')).filter((x) => /^\d\d-\d\dm\d\.txt$/.test(x))) {
   if (!existsSync(resolve(HORAS, 'SanctiOP', f.replace(/m\d\.txt$/, '.txt')))) continue;
   for (const kind of ['horas', 'missa']) write(`${kind}/Latin/SanctiOP/${f}`, `@Sancti/${f.slice(0, -4)}`);
+}
+
+// 7. The Dominican Missal's own texts, where they differ from the Roman Missal's (from the Saint
+// Dominic Missal, 1959): sources/dominican-missal/<language>/<SanctiOP|TemporaOP>/<day>.txt, their
+// sections put in place of the ones above. A line "@@<path>:<section>" stands for that section of
+// Divinum Officium's Missal (missa/<language>/<path>.txt), or of these files for "SanctiOP/…".
+const DM = resolve(ROOT, 'sources/dominican-missal');
+const dmSection = (lang: string, path: string, name: string): string[] => {
+  if (/^(Sancti|Tempora)OP\//.test(path)) return expand(lang, sections(resolve(DM, lang, `${path}.txt`)).s.get(name) ?? []);
+  return resolveSection(path, name, resolve(WWW, 'missa', lang)) ?? (lang === 'Latin' ? [] : dmSection('Latin', path, name));
+};
+const expand = (lang: string, lines: string[]): string[] => lines.flatMap((l) => {
+  const m = /^@@([^:]+):(.+)$/.exec(l.trim());
+  return m ? dmSection(lang, m[1], m[2]) : [l];
+});
+/** A file's text with these sections in place of its own of the same name (the others kept). */
+function merge(text: string, add: [string, string[]][]): string {
+  const blocks: [string, string[]][] = [['', []]];
+  for (const line of text.split('\n')) {
+    if (/^\[[^\]]+\]/.test(line)) blocks.push([line, []]);
+    else blocks.at(-1)![1].push(line);
+  }
+  for (const [name, lines] of add) {
+    const at = blocks.find(([h]) => h === `[${name}]`);
+    if (at) at[1] = [...lines, ''];
+    else blocks.push([`[${name}]`, [...lines, '']]);
+  }
+  return blocks.map(([h, lines]) => [h, ...lines].filter((l, i) => i || h).join('\n').trimEnd()).filter(Boolean).join('\n\n');
+}
+for (const lang of readdirSync(DM)) for (const dir of ['SanctiOP', 'TemporaOP']) {
+  if (!existsSync(resolve(DM, lang, dir))) continue;
+  for (const f of readdirSync(resolve(DM, lang, dir)).filter((x) => x.endsWith('.txt'))) {
+    const add = [...sections(resolve(DM, lang, dir, f)).s].map(([name, lines]): [string, string[]] => [name, expand(lang, lines)]);
+    // (The days of several Masses are read from the Missal's folder too: see 6.)
+    for (const kind of /m\d\.txt$/.test(f) ? ['horas', 'missa'] : ['horas']) {
+      const rel = `${kind}/${lang}/${dir}/${f}`;
+      const disk = resolve(TEXTS, rel);
+      const prev = out.get(rel) ?? (lang !== 'Latin' && existsSync(disk) ? readFileSync(disk, 'utf8') : '')
+        ?? '';
+      write(rel, merge(prev || (/m\d\.txt$/.test(f) ? `@Sancti/${f.slice(0, -4)}` : ''), add));
+    }
+  }
 }
 
 for (const [rel, text] of out) {

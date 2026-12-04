@@ -1,0 +1,11 @@
+[Oratio]
+Grant, we beseech You, almighty God, that the holy devotion of our fasts may both purify us and make us acceptable to Your majesty.
+$Per Dominum
+
+[Secreta]
+May this victim, we beseech You, O Lord, be made pleasing to You by these solemn fasts; and, that it may be the more acceptable to You, may it be offered by cleansed hearts.
+$Per Dominum
+
+[Postcommunio]
+May the reverent receiving of Your sacrament, O Lord, cleanse us by its hidden working and defend us by its unfailing power.
+$Per Dominum

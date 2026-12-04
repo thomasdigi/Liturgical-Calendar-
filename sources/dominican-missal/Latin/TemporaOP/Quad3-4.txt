@@ -1,0 +1,11 @@
+[Oratio]
+Concéde, quǽsumus, omnípotens Deus: ut jejuniórum nobis sancta devótio et purificatiónem tríbuat, et majestáti tuæ nos reddat accéptos.
+$Per Dominum
+
+[Secreta]
+Efficiátur hæc hóstia, quǽsumus, Dómine, sollémnibus gráta jejúniis: et, ut tibi fiat accéptior, purificátis méntibus immolétur.
+$Per Dominum
+
+[Postcommunio]
+Sacraménti tui, Dómine, veneránda percéptio, et mýstico nos mundet efféctu, et perpétua virtúte deféndat.
+$Per Dominum
