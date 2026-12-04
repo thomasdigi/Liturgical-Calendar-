@@ -48,6 +48,49 @@ sub merge {
   return map { ($_->[0] eq '' ? () : $_->[0]), @{ $_->[1] } } @t;
 }
 
+# The Dominican Mass, as in the Saint Dominic Missal (1959), in every language:
+# - its Communicantes doesn't name St Joseph: Divinum Officium's 1962 Mass reads [C-…1962], which
+#   does, so those are given the text of [C-…] (Ordo/Prefationes.txt);
+# - after the Gospel there is no "Laus tibi, Christe": only the priest's "Per evangelica dicta"
+#   ([Laus tibi] of Ordo/Prayers.txt, which Divinum Officium adds at the end of the Gospel).
+sub dominican {
+  my ($rel, @lines) = @_;
+  if ($rel =~ m{^missa/[^/]+/Ordo/Prefationes\.txt$}) {
+    my @s = sections(@lines);
+    my %body = map { ($_->[0] =~ /^\s*\[([^\]]+)\]/ ? $1 : '') => $_->[1] } @s;
+    for (@s) { $_->[1] = $body{"C-$1"} if $_->[0] =~ /^\s*\[C-(\w+)1962\]/ && $body{"C-$1"}; }
+    return map { ($_->[0] eq '' ? () : $_->[0]), @{ $_->[1] } } @s;
+  }
+  if ($rel =~ m{^missa/[^/]+/Ordo/Prayers\.txt$}) {
+    my $in = 0;
+    return grep {
+      $in = /^\s*\[Laus tibi\]/ if /^\s*\[/;
+      !($in && /^\s*R\./);
+    } @lines;
+  }
+  # The Mass of a day of the Dominican Office (horas/…/TemporaOP) reads the same [Rule] as the
+  # Office: its "Omit …" line names parts of the Office (Incipit, Lectio, Conclusion…), which the
+  # Mass would take for its own sections of the same names. The Mass doesn't use it.
+  if ($rel =~ m{^horas/[^/]+/TemporaOP/} && $0 =~ /missa\.pl$/) {
+    my $in = 0;
+    return grep {
+      $in = /^\s*\[Rule\]/ if /^\s*\[/;
+      !($in && /^\s*Omit\b/i);
+    } @lines;
+  }
+  return @lines;
+}
+
+# Switches of the Dominican Order of Mass (texts/missa/<language>/Ordo/OrdoOP.txt), read by
+# Divinum Officium as "!*&Name": the block that follows is left out when it answers true.
+# - AgnusOP: no Agnus Dei in Masses for the Dead (they have their own) nor where the day's rules say
+#   "no Agnus" (Holy Saturday);
+# - IteMissaOP, IteAlleluiaOP: "Ite, missa est" with a double Alleluia where the rules say
+#   "Ite missa est alleluia" (Holy Saturday; Divinum Officium adds it only in Easter week).
+sub main::AgnusOP { ($main::votive // '') =~ /Defunct|C9/i || ($main::rule // '') =~ /no Agnus/i }
+sub main::IteMissaOP { ($main::rule // '') =~ /Ite missa est alleluia/i }
+sub main::IteAlleluiaOP { ($main::rule // '') !~ /Ite missa est alleluia/i }
+
 {
   no warnings 'redefine';
   *DivinumOfficium::FileIO::do_read = sub ($) {
@@ -69,6 +112,7 @@ sub merge {
       my @ours = $original->("$root/$rel");
       @lines = @lines ? merge(\@lines, \@ours) : @ours;
     }
+    @lines = dominican($rel, @lines) if $rel && ($main::version // '') =~ /Praedicatorum/;
     return @lines;
   };
 }

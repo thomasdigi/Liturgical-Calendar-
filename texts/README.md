@@ -93,7 +93,22 @@ reading each feast from the Breviary's files; it is offered only with the files 
   Joseph, 2010); the rubrics are shortened from the Guide's (Low Mass, with the Missa Cantata's
   differences: the chalice prepared after the Gradual, incense at the Gospel and the Offertory). The
   English, the rubrics in Latin, and the English of the shared texts (Gloria, Creed, Canon) are
-  translated for this app. As in Divinum Officium's 1962 Mass, the Communicantes names St Joseph.
+  translated for this app. As in the *Saint Dominic Missal*, the Communicantes doesn't name
+  St Joseph and nothing is answered after the Gospel (no "Laus tibi, Christe"): `LocalTexts.pm`
+  takes these out of Divinum Officium's texts for the Dominican Mass. Switches in this Order of Mass
+  (`!*&AgnusOP`, `!*&IteMissaOP`, `!*&IteAlleluiaOP`, also in `LocalTexts.pm`) leave out the Agnus Dei
+  and give the double Alleluia to the Ite, missa est where a day's [Rule] says "no Agnus" and
+  "Ite missa est alleluia" (Holy Saturday).
+
+- `sources/dominican-missal/<Latin|English>/TemporaOP/Quad6-0..6.txt`: Holy Week of the *Saint
+  Dominic Missal*. Palm Sunday (the blessing of palms and the procession), Maundy Thursday (the
+  Penitential Psalms before Mass, the procession to the repository after it), Good Friday (the whole
+  service) and the Easter Vigil (the fire, the Exsultet, four lessons, the font, the Dominican
+  litany) are given in the [Prelude], [Post Missam] or, for Good Friday, as the full text. Texts the
+  Dominican Missal shares with the Roman of 1955 are Divinum Officium's; the English of the
+  Dominican ones is translated for this app (Scripture from the Douay-Rheims). The solemn prayer for
+  the Jews on Good Friday is in the form of Divinum Officium's 1962 text. There is no washing of feet
+  (Mandatum) on Maundy Thursday: the missal doesn't give it.
 
 So the Mass is that of the Dominican calendar, with the Dominican Order of Mass, the proper texts of
 the Dominican Missal where they have been entered, otherwise of the Roman Missal, and the collects of

@@ -213,7 +213,7 @@ R. Amen.
 V. Pax + Dómini sit + semper vobís + cum.
 R. Et cum spíritu tuo.
 
-!*nD
+!*&AgnusOP
 !Tenens partes Hostiæ super Calicem, clara voce dicit:
 v. Agnus Dei, qui tollis peccáta mundi: miserére nobis.
 v. Agnus Dei, qui tollis peccáta mundi: miserére nobis.
@@ -272,7 +272,12 @@ M. Et cum spíritu tuo.
 !Et junctis manibus dicit Ite, missa est; vel, si dictum non est Glória in excélsis, versus ad Altare, Benedicámus Dómino.
 !*D In Missis Defunctorum dicit: Requiéscant in pace. Amen.
 
+!*&IteMissaOP
 &itemissaest
+
+!*&IteAlleluiaOP
+V. Ite, missa est, allelúja, allelúja.
+R. Deo grátias, allelúja, allelúja.
 
 !Profunde inclinatus, junctis manibus, dicit secrete:
 v. Pláceat tibi, sancta Trínitas, obséquium servitútis meæ: et præsta; ut sacrifícium, quod óculis tuæ majestátis indígnus óbtuli, tibi sit acceptábile, mihíque et ómnibus, pro quibus illud óbtuli, sit, te miseránte, propitiábile. (Osculatur Altare, et erigit se) Per Christum Dóminum nostrum. Amen.

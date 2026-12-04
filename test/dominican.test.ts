@@ -108,6 +108,27 @@ describe('the Dominican Mass and Office', () => {
     for (const s of ['Introíbo ad altáre Dei', 'Munda cor meum', 'Súscipe, sancte Pater', 'Panem cæléstem accípiam']) expect(full).not.toContain(s);
   });
 
+  it('as in the Saint Dominic Missal: no St Joseph in the Communicantes, nothing answered after the Gospel', async () => {
+    const full = text(await page('2026-12-06', 'massFull'));
+    expect(full).toContain('Communicántes');
+    expect(full).not.toContain('Ioseph, eiúsdem');
+    expect(full).not.toContain('Laus tibi');
+    expect(full).not.toContain('Praise be to');
+  });
+
+  it('Holy Week has the Dominican rites', async () => {
+    const palm = text(await page('2027-03-21', 'massFull'));
+    expect(palm).toContain('Glória, laus');
+    expect(palm).not.toContain('Munda cor meum');
+    const thursday = text(await page('2027-03-25', 'massFull'));
+    expect(thursday).toContain('Pange língua');
+    const friday = text(await page('2027-03-26', 'massFull'));
+    for (const s of ['Ecce lignum Crucis', 'Pópule meus', 'Crux fidélis']) expect(friday).toContain(s);
+    const saturday = text(await page('2027-03-27', 'massFull'));
+    for (const s of ['Exsúltet', 'Ite, missa est, allelúia, allelúia']) expect(saturday).toContain(s);
+    expect(saturday).toContain('Sancte Pater Domínice');
+  });
+
   it('the Roman Mass keeps the Roman Order of Mass', async () => {
     const roman = parsePage(await renderPart('2026-12-06', 'massFull', '1962', 'en'));
     const t = text(roman);

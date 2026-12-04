@@ -213,7 +213,7 @@ R. Amen.
 V. The peace + of the Lord be + always with + you.
 R. And with thy spirit.
 
-!*nD
+!*&AgnusOP
 !Holding the parts of the Host over the chalice, he says in a clear voice:
 v. Lamb of God, who take away the sins of the world: have mercy on us.
 v. Lamb of God, who take away the sins of the world: have mercy on us.
@@ -272,7 +272,12 @@ M. And with thy spirit.
 !And with his hands joined he says Go, the Mass is ended; or, if the Gloria was not said, turning back to the altar, Let us bless the Lord.
 !*D In Masses for the Dead he says: May they rest in peace. Amen.
 
+!*&IteMissaOP
 &itemissaest
+
+!*&IteAlleluiaOP
+V. Go, the Mass is ended, alleluia, alleluia.
+R. Thanks be to God, alleluia, alleluia.
 
 !Bowing profoundly, with his hands joined, he says in a low voice:
 v. May the homage of my service be pleasing to You, O holy Trinity: and grant that the sacrifice which I, unworthy, have offered in the sight of Your majesty may be acceptable to You, and through Your mercy win forgiveness for me and for all for whom I have offered it. (He kisses the altar and stands upright) Through Christ our Lord. Amen.

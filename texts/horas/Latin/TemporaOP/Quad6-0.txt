@@ -1,0 +1,119 @@
+[Rule]
+9 lectiones
+Symbolum Athanasium(rubrica tridentina)
+no Gloria
+Credo
+Prefatio=Quad5
+Prelude
+Passio
+no Ultima Evangelium
+
+[Prelude]
+#Benedictio Palmorum
+! Post Tertiam, sacerdos ad altare accedit; rami palmarum, vel olivarum, aut aliarum arborum, ante altare parati sunt. Sacerdos dicit:
+V. Dóminus vobíscum.
+R. Et cum spíritu tuo.
+v. Orémus.
+Omnípotens sempitérne Redémptor, qui de cælis ad terram descéndere, et ad passiónem voluntátis tuæ veníre dignátus es, ut humánum genus tuo pretióso sánguine liberáres: adésto piis Ecclésiæ tuæ votis, et supplicatiónibus nostris. Tu enim, Dómine, mansuétus, mansuéti animális asélli tergo insídens, ad passiónem redemptiónis nostræ spontáneus advenísti. Cum tibi occurréntibus discipulórum turbis, certátim sternerétur via; et triumphatrícibus palmis cum voce laudis occúrrerent plúrimæ populórum catérvæ exsultántes páriter, et dicéntes: Hosánna fílio David: Benedíctus qui venit in nómine Dómini. Tibi in monte Olivéti, olivárum ramis via constráta est. Tu quondam Noë in arca super undas dilúvii gubernásti, et colúmbæ ministério per olívæ ramum, pacem terris rédditam nuntiári voluísti. Sed et Jacob patriárcha in mystérium glóriæ tuæ érigens lápidem, ex hujus árboris ramis óleum benedictiónis in cacúmine títuli infúdit: unde unxísti reges et prophétas tuos. Tu enim es Christus Dei; tibi cómpetit fructus unctiónis et pacis, in cujus ineffábilem laudem Psalmísta cécinit, dicens: Unxit te Deus, Deus tuus, óleo lætítiæ et exsultatiónis præ particípibus tuis. Quaprópter te, Dómine, súpplices deprecámur, ut bene + dícas hos arbórum ramos, quos tui fámuli suis suscipiéntes mánibus, in occúrsum tui properáre, teque benedícere et glorificáre desíderant. Ecce Jerúsalem sedens super ásinum Rex mansuétus advenísti. Advéni ergo, rogámus, et nobis; et in médio nostri consíste, ut te adveníre in nostris córdibus sentiámus. Et qui nos tunc reparásti per crucem, íterum lapsos repára per eándem beatíssimam passiónem. Oris nostri confessiónem, ac jejúnii humiliatiónem libens súscipe, et fructum nos viriditátis habére concéde, quátenus tuis ímbribus irrigáti, mereámur tibi suávium frúctuum ubertáte placére. Et sicut illi processérunt óbviam tibi cum arbóreis fróndibus egréssi, ita nos, te rediénte in secúndo advéntu, cum palmis victóriæ læti mereámur occúrrere, Salvátor mundi: Qui cum Patre, in unitáte Spíritus Sancti, vivis et regnas Deus, per ómnia sǽcula sæculórum.
+R. Amen.
+! Rami aqua benedicta aspergúntur, et a sacerdote distribuúntur, primum clero, deinde pópulo. Interim cantantur antiphonæ:
+Ant. Púeri Hebræórum, tolléntes ramos olivárum, obviavérunt Dómino, clamántes et dicéntes: Hosánna in excélsis.
+Ant. Púeri Hebræórum vestiménta prosternébant in via, et clamábant dicéntes: Hosánna fílio David: Benedíctus qui venit in nómine Dómini.
+_
+!!Evangelium
+! Distributis ramis, diaconus cantat Evangelium:
+V. Dóminus vobíscum.
+R. Et cum spíritu tuo.
+Sequéntia ++ sancti Evangélii secúndum Matthǽum.
+R. Glória tibi, Dómine.
+!Matt 21:1-9
+In illo témpore: Cum appropinquásset Jesus Jerosólymis, et venísset Béthphage ad montem Olivéti: tunc misit duos discípulos suos, dicens eis: Ite in castéllum, quod contra vos est, et statim inveniétis ásinam alligátam et pullum cum ea: sólvite et addúcite mihi: et si quis vobis áliquid díxerit, dícite, quia Dóminus his opus habet, et conféstim dimíttet eos. Hoc autem totum factum est, ut adimplerétur, quod dictum est per Prophétam, dicéntem: Dícite fíliæ Sion: Ecce, Rex tuus venit tibi mansuétus, sedens super ásinam et pullum, fílium subjugális. Eúntes autem discípuli, fecérunt, sicut præcépit illis Jesus. Et adduxérunt ásinam et pullum: et imposuérunt super eos vestiménta sua, et eum désuper sedére tecérunt. Plúrima autem turba stravérunt vestiménta sua in via: álii autem cædébant ramos de arbóribus, et sternébant in via: turbæ autem, quæ præcedébant et quæ sequebántur, clamábant, dicéntes: Hosánna fílio David: benedíctus, qui venit in nómine Dómini.
+_
+!!Processio
+! Deinde fit processio, in qua cantantur:
+Ant. Cum appropinquáret Dóminus Jerosólymam, misit duos ex discípulis suis, dicens: Ite in castéllum, quod contra vos est: et inveniétis pullum ásinæ alligátum, super quem nullus hóminum sedit: sólvite, et addúcite mihi. Si quis vos interrogáverit, dícite: Opus Dómino est. Solvéntes adduxérunt ad Jesum: et imposuérunt illi vestiménta sua, et sedit super eum. Alii expandébant vestiménta sua in via: álii ramos de arbóribus sternébant: et qui sequebántur, clamábant: Hosánna, benedíctus qui venit in nómine Dómini: benedíctum regnum patris nostri David: Hosánna in excélsis: miserére nobis, fili David.
+R. Collegérunt pontífices et pharisǽi concílium, et dicébant: * Quid fácimus, quia hic homo multa signa facit? Si dimíttimus eum sic, omnes credent in eum: et forte vénient Románi, et tollent nostrum locum et gentem.
+V. Unus autem ex ipsis, Cáiphas nómine, cum esset póntifex anni illíus, prophetávit, dicens: Expédit vobis, ut unus moriátur homo pro pópulo, et non tota gens péreat. Ab illo ergo die cogitavérunt interfícere eum, dicéntes:
+R. Quid fácimus, quia hic homo multa signa facit? Si dimíttimus eum sic, omnes credent in eum: et forte vénient Románi, et tollent nostrum locum et gentem.
+_
+! Cum processio ad ostium ecclesiæ redierit, omnes ad crucem genuflectunt, dum cantatur:
+Ave, Rex noster, Fili David, Redémptor mundi, (omnes surgunt) quem prophétæ prædixérunt Salvatórem dómui Israël esse ventúrum. Te enim ad salutárem víctimam Pater misit in mundum, quem exspectábant omnes sancti ab orígine mundi. Et nunc Hosánna fílio David: Benedíctus qui venit in nómine Dómini: Hosánna in excélsis.
+! Duo cantores ecclesiam ingrediuntur, et clauso ostio, versi ad processionem, cantant duos primos versus Gloria, laus, quos sacerdos et alii foris repetunt. Deinde qui intus sunt versus sequentes cantant, et qui foris sunt post singulos respondent: Gloria, laus.
+V. Glória, laus, et honor tibi sit, Rex Christe, Redémptor: Cui pueríle decus prompsit Hosánna pium.
+R. Glória, laus, et honor tibi sit, Rex Christe, Redémptor: Cui pueríle decus prompsit Hosánna pium.
+V. Israël es tu Rex, Davídis et ínclita proles: Nómine qui in Dómini, Rex benedícte, venis.
+R. Glória, laus, et honor tibi sit, Rex Christe, Redémptor: Cui pueríle decus prompsit Hosánna pium.
+V. Cœtus in excélsis te laudat cǽlicus omnis, Et mortális homo, et cuncta creáta simul.
+R. Glória, laus, et honor tibi sit, Rex Christe, Redémptor: Cui pueríle decus prompsit Hosánna pium.
+V. Plebs Hebrǽa tibi cum palmis óbvia venit: Cum prece, voto, hymnis, ádsumus ecce tibi.
+R. Glória, laus, et honor tibi sit, Rex Christe, Redémptor: Cui pueríle decus prompsit Hosánna pium.
+_
+! Deinde processio ecclesiam ingreditur, cantando:
+R. Ingrediénte Dómino in sanctam civitátem, Hebræórum púeri resurrectiónem vitæ pronuntiántes, * Cum ramis palmárum: Hosánna, clamábant, in excélsis.
+V. Cumque audíssent, quia venit Jesus Jerosólymam, exiérunt óbviam ei.
+R. Cum ramis palmárum: Hosánna, clamábant, in excélsis.
+V. De ore leónis líbera me, Dómine.
+R. Et a córnibus unicórnium humilitátem meam.
+v. Orémus.
+Omnípotens sempitérne Deus, qui humáno géneri, ad imitándum humilitátis exémplum, Salvatórem nostrum carnem súmere et crucem subíre fecísti: concéde propítius; ut et patiéntiæ ipsíus habére documénta et resurrectiónis consórtia mereámur.
+$Per eumdem
+
+[Introitus]
+!Ps 21:20 et 22.
+v. Dómine, ne longe fácias auxílium tuum a me, ad defensiónem meam áspice: líbera me de ore leónis, et a córnibus unicórnium humilitátem meam.
+!Ps 21:2
+Deus, Deus meus, réspice in me: quare me dereliquísti? longe a salúte mea verba delictórum meórum.
+v. Dómine, ne longe fácias auxílium tuum a me, ad defensiónem meam áspice: líbera me de ore leónis, et a córnibus unicórnium humilitátem meam.
+
+[Oratio]
+Omnípotens sempitérne Deus, qui humáno géneri, ad imitándum humilitátis exémplum, Salvatórem nostrum carnem súmere et crucem subíre fecísti: concéde propítius; ut et patiéntiæ ipsíus habére documénta et resurrectiónis consórtia mereámur.
+$Per eumdem
+
+[Lectio]
+Léctio Epístolæ beáti Pauli Apóstoli ad Philippénses
+!Phil 2:5-11
+Fratres: Hoc enim sentíte in vobis, quod et in Christo Jesu: qui, cum in forma Dei esset, non rapínam arbitrátus est esse se æquálem Deo: sed semetípsum exinanívit, formam servi accípiens, in similitúdinem hóminum factus, et hábitu invéntus ut homo. Humiliávit semetípsum, factus obédiens usque ad mortem, mortem autem crucis. Propter quod et Deus exaltávit illum: et donávit illi nomen, quod est super omne nomen: (hic genuflectitur) ut in nómine Jesu omne genu flectátur cœléstium, terréstrium et infernórum: et omnis lingua confiteátur, quia Dóminus Jesus Christus in glória est Dei Patris.
+
+[Graduale]
+!Ps 72:24 et 1-3
+Tenuísti manum déxteram meam: et in voluntáte tua deduxísti me: et cum glória assumpsísti me.
+V. Quam bonus Israël Deus rectis corde! mei autem pæne moti sunt pedes: pæne effúsi sunt gressus mei: quia zelávi in peccatóribus, pacem peccatórum videns.
+_
+!Tractus 21:2-9, 18, 19, 22, 24, 32
+Deus, Deus meus, réspice in me: quare me dereliquísti?
+V. Longe a salúte mea verba delictórum meórum.
+V. Deus meus, clamábo per diem, nec exáudies: in nocte, et non ad insipiéntiam mihi.
+V. Tu autem in sancto hábitas, laus Israël.
+V. In te speravérunt patres nostri: speravérunt, et liberásti eos.
+V. Ad te clamavérunt, et salvi facti sunt: in te speravérunt, et non sunt confúsi.
+V. Ego autem sum vermis, et non homo: oppróbrium hóminum et abjéctio plebis.
+V. Omnes, qui vidébant me, aspernabántur me: locúti sunt lábiis et movérunt caput.
+V. Sperávit in Dómino, erípiat eum: salvum fáciat eum, quóniam vult eum.
+V. Ipsi vero consideravérunt et conspexérunt me: divisérunt sibi vestiménta mea, et super vestem meam misérunt sortem.
+V. Líbera me de ore leónis: et a córnibus unicórnium humilitátem meam.
+V. Qui timétis Dóminum, laudáte eum: univérsum semen Jacob, magnificáte eum.
+V. Annuntiábitur Dómino generátio ventúra: et annuntiábunt cœli justítiam ejus.
+V. Pópulo, qui nascétur, quem fecit Dóminus.
+
+[Evangelium]
+Pássio Dómini nostri Jesu Christi secúndum Matthǽum
+!Matt 26:36-75; 27:1-60
+Tunc venit Jesus cum illis in villam, quæ dícitur Gethsémani, et dixit discípulis suis: J. Sedéte hic, donec vadam illuc et orem. C. Et assúmpto Petro et duóbus fíliis Zebedæi, cœpit contristári et mæstus esse. Tunc ait illis: J. Tristis est ánima mea usque ad mortem: sustinéte hic, et vigilate mecum. C. Et progréssus pusíllum, prócidit in fáciem suam, orans et dicens: J. Pater mi, si possíbile est, tránseat a me calix iste: Verúmtamen non sicut ego volo, sed sicut tu. C. Et venit ad discípulos suos, et invénit eos dormiéntes: et dicit Petro: J. Sic non potuístis una hora vigiláre mecum? Vigiláte et oráte, ut non intrétis in tentatiónem. Spíritus quidem promptus est, caro autem infírma. C. Iterum secúndo ábiit et orávit, dicens: J. Pater mi, si non potest hic calix transíre, nisi bibam illum, fiat volúntas tua. C. Et venit íterum, et invenit eos dormiéntes: erant enim óculi eórum graváti. Et relíctis illis, íterum ábiit et orávit tértio, eúndem sermónem dicens. Tunc venit ad discípulos suos, et dicit illis: J. Dormíte jam et requiéscite: ecce, appropinquávit hora, et Fílius hóminis tradétur in manus peccatórum. Súrgite, eámus: ecce, appropinquávit, qui me tradet. C. Adhuc eo loquénte, ecce, Judas, unus de duódecim, venit, et cum eo turba multa cum gládiis et fústibus, missi a princípibus sacerdótum et senióribus pópuli. Qui autem trádidit eum, dedit illis signum, dicens: S. Quemcúmque osculátus fúero, ipse est, tenéte eum. C. Et conféstim accédens ad Jesum, dixit: S. Ave, Rabbi. C. Et osculátus est eum. Dixítque illi Jesus: J. Amíce, ad quid venísti? C. Tunc accessérunt, et manus injecérunt in Jesum et tenuérunt eum. Et ecce, unus ex his, qui erant cum Jesu, exténdens manum, exémit gládium suum, et percútiens servum príncipis sacerdótum, amputávit aurículam ejus. Tunc ait illi Jesus: J. Convérte gládium tuum in locum suum. Omnes enim, qui accéperint gládium, gládio períbunt. An putas, quia non possum rogáre Patrem meum, et exhibébit mihi modo plus quam duódecim legiónes Angelórum? Quómodo ergo implebúntur Scripturæ, quia sic oportet fíeri? C. In illa hora dixit Jesus turbis: J. Tamquam ad latrónem exístis cum gládiis et fústibus comprehéndere me: cotídie apud vos sedébam docens in templo, et non me tenuístis. C. Hoc autem totum factum est, ut adimpleréntur Scripturæ Prophetárum. Tunc discípuli omnes, relícto eo, fugérunt. At illi tenéntes Jesum, duxérunt ad Cáipham, príncipem sacerdótum, ubi scribæ et senióres convénerant. Petrus autem sequebátur eum a longe, usque in átrium príncipis sacerdótum. Et ingréssus intro, sedébat cum minístris, ut vidéret finem. Príncipes autem sacerdótum et omne concílium quærébant falsum testimónium contra Jesum, ut eum morti tráderent: et non invenérunt, cum multi falsi testes accessíssent. Novíssime autem venérunt duo falsi testes et dixérunt: S. Hic dixit: Possum destrúere templum Dei, et post tríduum reædificáre illud. C. Et surgens princeps sacerdótum, ait illi: S. Nihil respóndes ad ea, quæ isti advérsum te testificántur? C. Jesus autem tacébat. Et princeps sacerdótum ait illi: S. Adjúro te per Deum vivum, ut dicas nobis, si tu es Christus, Fílius Dei. C. Dicit illi Jesus: J. Tu dixísti. Verúmtamen dico vobis, ámodo vidébitis Fílium hóminis sedéntem a dextris virtútis Dei, et veniéntem in núbibus cœli. C. Tunc princeps sacerdótum scidit vestiménta sua, dicens: S. Blasphemávit: quid adhuc egémus téstibus? Ecce, nunc audístis blasphémiam: quid vobis vidétur? C. At illi respondéntes dixérunt: S. Reus est mortis. C. Tunc exspuérunt in fáciem ejus, et cólaphis eum cecidérunt, álii autem palmas in fáciem ejus dedérunt, dicéntes: S. Prophetíza nobis, Christe, quis est, qui te percússit? C. Petrus vero sedébat foris in átrio: et accéssit ad eum una ancílla, dicens: S. Et tu cum Jesu Galilæo eras. C. At ille negávit coram ómnibus, dicens: S. Néscio, quid dicis. C. Exeúnte autem illo jánuam, vidit eum ália ancílla, et ait his, qui erant ibi: S. Et hic erat cum Jesu Nazaréno. C. Et íterum negávit cum juraménto: Quia non novi hóminem. Et post pusíllum accessérunt, qui stabant, et dixérunt Petro: S. Vere et tu ex illis es: nam et loquéla tua maniféstum te facit. C. Tunc cœpit detestári et juráre, quia non novísset hóminem. Et contínuo gallus cantávit. Et recordátus est Petrus verbi Jesu, quod díxerat: Priúsquam gallus cantet, ter me negábis. Et egréssus foras, flevit amáre. Mane autem facto, consílium iniérunt omnes príncipes sacerdótum et senióres pópuli advérsus Jesum, ut eum morti tráderent. Et vinctum adduxérunt eum, et tradidérunt Póntio Piláto præsidi. Tunc videns Judas, qui eum trádidit, quod damnátus esset, pæniténtia ductus, réttulit trigínta argénteos princípibus sacerdótum et senióribus, dicens: S. Peccávi, tradens sánguinem justum. C. At illi dixérunt: S. Quid ad nos? Tu vidéris. C. Et projéctis argénteis in templo, recéssit: et ábiens, láqueo se suspéndit. Príncipes autem sacerdótum, accéptis argénteis, dixérunt: S. Non licet eos míttere in córbonam: quia prétium sánguinis est. C. Consílio autem ínito, emérunt ex illis agrum fíguli, in sepultúram peregrinórum. Propter hoc vocátus est ager ille, Hacéldama, hoc est, ager sánguinis, usque in hodiérnum diem. Tunc implétum est, quod dictum est per Jeremíam Prophétam, dicéntem: Et accepérunt trigínta argénteos prétium appretiáti, quem appretiavérunt a fíliis Israël: et dedérunt eos in agrum fíguli, sicut constítuit mihi Dóminus. Jesus autem stetit ante præsidem, et interrogávit eum præses, dicens: S. Tu es Rex Judæórum? C. Dicit illi Jesus: J. Tu dicis. C. Et cum accusarétur a princípibus sacerdótum et senióribus, nihil respóndit. Tunc dicit illi Pilátus: S. Non audis, quanta advérsum te dicunt testimónia? C. Et non respóndit ei ad ullum verbum, ita ut mirarétur præses veheménter. Per diem autem sollémnem consuéverat præses pópulo dimíttere unum vinctum, quem voluíssent. Habébat autem tunc vinctum insígnem, qui dicebátur Barábbas. Congregátis ergo illis, dixit Pilátus: S. Quem vultis dimíttam vobis: Barábbam, an Jesum, qui dícitur Christus? C. Sciébat enim, quod per invídiam tradidíssent eum. Sedénte autem illo pro tribunáli, misit ad eum uxor ejus, dicens: S. Nihil tibi et justo illi: multa enim passa sum hódie per visum propter eum. C. Príncipes autem sacerdótum et senióres persuasérunt populis, ut péterent Barábbam, Jesum vero pérderent. Respóndens autem præses, ait illis: S. Quem vultis vobis de duóbus dimítti? C. At illi dixérunt: S. Barábbam. C. Dicit illis Pilátus: S. Quid ígitur fáciam de Jesu, qui dícitur Christus? C. Dicunt omnes: S. Crucifigátur. C. Ait illis præses: S. Quid enim mali fecit? C. At illi magis clamábant, dicéntes: S. Crucifigátur. C. Videns autem Pilátus, quia nihil profíceret, sed magis tumúltus fíeret: accépta aqua, lavit manus coram pópulo, dicens: S. Innocens ego sum a sánguine justi hujus: vos vidéritis. C. Et respóndens univérsus pópulus, dixit: S. Sanguis ejus super nos et super fílios nostros. C. Tunc dimísit illis Barábbam: Jesum autem flagellátum trádidit eis, ut crucifigerétur. Tunc mílites præsidis suscipiéntes Jesum in prætórium, congregavérunt ad eum univérsam cohórtem: et exuéntes eum, chlámydem coccíneam circumdedérunt ei: et plecténtes corónam de spinis, posuérunt super caput ejus, et arúndinem in déxtera ejus. Et genu flexo ante eum, illudébant ei, dicéntes: S. Ave, Rex Judæórum. C. Et exspuéntes in eum, accepérunt arúndinem, et percutiébant caput ejus. Et postquam illusérunt ei, exuérunt eum chlámyde et induérunt eum vestiméntis ejus, et duxérunt eum, ut crucifígerent. Exeúntes autem, invenérunt hóminem Cyrenæum, nómine Simónem: hunc angariavérunt, ut tólleret crucem ejus. Et venérunt in locum, qui dícitur Gólgotha, quod est Calváriæ locus. Et dedérunt ei vinum bíbere cum felle mixtum. Et cum gustásset, nóluit bibere. Postquam autem crucifixérunt eum, divisérunt vestiménta ejus, sortem mitténtes: ut implerétur, quod dictum est per Prophétam dicentem: Divisérunt sibi vestiménta mea, et super vestem meam misérunt sortem. Et sedéntes, servábant eum. Et imposuérunt super caput ejus causam ipsíus scriptam: Hic est Jesus, Rex Judæórum. Tunc crucifíxi sunt cum eo duo latrónes: unus a dextris et unus a sinístris. Prætereúntes autem blasphemábant eum, movéntes cápita sua et dicéntes: S. Vah, qui déstruis templum Dei et in tríduo illud reædíficas: salva temetípsum. Si Fílius Dei es, descénde de cruce. C. Simíliter et príncipes sacerdótum illudéntes cum scribis et senióribus, dicébant: S. Alios salvos fecit, seípsum non potest salvum fácere: si Rex Israël est, descéndat nunc de cruce, et crédimus ei: confídit in Deo: líberet nunc, si vult eum: dixit enim: Quia Fílius Dei sum. C. Idípsum autem et latrónes, qui crucifíxi erant cum eo, improperábant ei. A sexta autem hora ténebræ factæ sunt super univérsam terram usque ad horam nonam. Et circa horam nonam clamávit Jesus voce magna, dicens: J. Eli, Eli, lamma sabactháni? C. Hoc est: J. Deus meus, Deus meus, ut quid dereliquísti me? C. Quidam autem illic stantes et audiéntes dicébant: S. Elíam vocat iste. C. Et contínuo currens unus ex eis, accéptam spóngiam implévit acéto et impósuit arúndini, et dabat ei bíbere. Céteri vero dicébant: S. Sine, videámus, an véniat Elías líberans eum. C. Jesus autem íterum clamans voce magna, emísit spíritum.
+!Hic genuflectitur, et pausatur aliquantulum.
+Et ecce, velum templi scissum est in duas partes a summo usque deórsum: et terra mota est, et petræ scissæ sunt, et monuménta apérta sunt: et multa córpora sanctórum, qui dormíerant, surrexérunt. Et exeúntes de monuméntis post resurrectiónem ejus, venérunt in sanctam civitátem, et apparuérunt multis. Centúrio autem et qui cum eo erant, custodiéntes Jesum, viso terræmótu et his, quæ fiébant, timuérunt valde, dicéntes: S. Vere Fílius Dei erat iste. C. Erant autem ibi mulíeres multæ a longe, quæ secútæ erant Jesum a Galilæa, ministrántes ei: inter quas erat María Magdaléne, et María Jacóbi, et Joseph mater, et mater filiórum Zebedæi. Cum autem sero factum esset, venit quidam homo dives ab Arimathæa, nómine Joseph, qui et ipse discípulus erat Jesu. Hic accéssit ad Pilátum, et pétiit corpus Jesu. Tunc Pilátus jussit reddi corpus. Et accépto córpore, Joseph invólvit illud in síndone munda. Et pósuit illud in monuménto suo novo, quod excíderat in petra. Et advólvit saxum magnum ad óstium monuménti, et ábiit.
+
+[Offertorium]
+!Ps 68:21-22
+Impropérium exspectávit cor meum et misériam: et sustínui, qui simul mecum contristarétur, et non fuit: consolántem me quæsívi, et non invéni: et dedérunt in escam meam fel, et in siti mea potavérunt me acéto.
+
+[Secreta]
+Concéde, quǽsumus, Dómine: ut óculis tuæ majestátis munus oblátum, et grátiam nobis devotiónis obtíneat, et efféctum beátæ perennitátis acquírat.
+$Per Dominum
+
+[Communio]
+!Matt 26:42
+Pater, si non potest hic calix transíre, nisi bibam illum: fiat volúntas tua.
+
+[Postcommunio]
+Per hujus, Dómine, operatiónem mystérii: et vitia nostra purgéntur, et justa desidéria compleántur.
+$Per Dominum

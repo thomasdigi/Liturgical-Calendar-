@@ -5,5 +5,264 @@ Omit Incipit Invitatorium Hymnus Capitulum Lectio Commemoratio Preces Suffragium
 Limit Benedictiones Oratio
 9 lectiones 1960
 Feria
-Credo
+Gloria
 Prefatio=Quad5
+Communicantes
+Prelude
+Post Missam
+no Pax
+no Benedictio
+no Ultima Evangelium
+
+[Prelude]
+!!Psalmi pœnitentiales
+! Sacerdos et ministri ad altare accedunt, et statim ante gradus altaris prostrati jacent, dum dicuntur sequentes psalmi, sine Glória Patri in fine cujusque psalmi.
+!Psalmus 6
+(6:2) Dómine, ne in furóre tuo árguas me, * neque in ira tua corrípias me.
+(6:3) Miserére mei, Dómine, quóniam infírmus sum: * sana me, Dómine, quóniam conturbáta sunt ossa mea.
+(6:4) Et ánima mea turbáta est valde: * sed tu, Dómine, úsquequo?
+(6:5) Convértere, Dómine, et éripe ánimam meam: * salvum me fac propter misericórdiam tuam.
+(6:6) Quóniam non est in morte qui memor sit tui: * in inférno autem quis confitébitur tibi?
+(6:7) Laborávi in gémitu meo, † lavábo per síngulas noctes lectum meum: * lácrimis meis stratum meum rigábo.
+(6:8) Turbátus est a furóre óculus meus: * inveterávi inter omnes inimícos meos.
+(6:9) Discédite a me, omnes, qui operámini iniquitátem: * quóniam exaudívit Dóminus vocem fletus mei.
+(6:10) Exaudívit Dóminus deprecatiónem meam, * Dóminus oratiónem meam suscépit.
+(6:11) Erubéscant, et conturbéntur veheménter omnes inimíci mei: * convertántur et erubéscant valde velóciter.
+_
+!Psalmus 31
+(31:1) Beáti quorum remíssæ sunt iniquitátes: * et quorum tecta sunt peccáta.
+(31:2) Beátus vir, cui non imputávit Dóminus peccátum, * nec est in spíritu ejus dolus.
+(31:3) Quóniam tácui, inveteravérunt ossa mea, * dum clamárem tota die.
+(31:4) Quóniam die ac nocte graváta est super me manus tua: * convérsus sum in ærúmna mea, dum confígitur spina.
+(31:5) Delíctum meum cógnitum tibi feci: * et injustítiam meam non abscóndi.
+(31:5) Dixi: Confitébor advérsum me injustítiam meam Dómino: * et tu remisísti impietátem peccáti mei.
+(31:6) Pro hac orábit ad te omnis sanctus, * in témpore opportúno.
+(31:6) Verúmtamen in dilúvio aquárum multárum, * ad eum non approximábunt.
+(31:7) Tu es refúgium meum a tribulatióne, quæ circúmdedit me: * exsultátio mea, érue me a circumdántibus me.
+(31:8) Intelléctum tibi dabo, et ínstruam te in via hac, qua gradiéris: * firmábo super te óculos meos.
+(31:9) Nolíte fíeri sicut equus et mulus, * quibus non est intelléctus.
+(31:9) In camo et freno maxíllas eórum constrínge, * qui non appróximant ad te.
+(31:10) Multa flagélla peccatóris, * sperántem autem in Dómino misericórdia circúmdabit.
+(31:11) Lætámini in Dómino et exsultáte, justi, * et gloriámini, omnes recti corde.
+_
+!Psalmus 37
+(37:2) Dómine, ne in furóre tuo árguas me, * neque in ira tua corrípias me.
+(37:3) Quóniam sagíttæ tuæ infíxæ sunt mihi: * et confirmásti super me manum tuam.
+(37:4) Non est sánitas in carne mea a fácie iræ tuæ: * non est pax óssibus meis a fácie peccatórum meórum.
+(37:5) Quóniam iniquitátes meæ supergréssæ sunt caput meum: * et sicut onus grave gravátæ sunt super me.
+(37:6) Putruérunt et corrúptæ sunt cicatríces meæ, * a fácie insipiéntiæ meæ.
+(37:7) Miser factus sum, et curvátus sum usque in finem: * tota die contristátus ingrediébar.
+(37:8) Quóniam lumbi mei impléti sunt illusiónibus: * et non est sánitas in carne mea.
+(37:9) Afflíctus sum, et humiliátus sum nimis: * rugiébam a gémitu cordis mei.
+(37:10) Dómine, ante te omne desidérium meum: * et gémitus meus a te non est abscónditus.
+(37:11) Cor meum conturbátum est, derelíquit me virtus mea: * et lumen oculórum meórum, et ipsum non est mecum.
+(37:12) Amíci mei, et próximi mei * advérsum me appropinquavérunt, et stetérunt.
+(37:12) Et qui juxta me erant, de longe stetérunt: * et vim faciébant qui quærébant ánimam meam.
+(37:13) Et qui inquirébant mala mihi, locúti sunt vanitátes: * et dolos tota die meditabántur.
+(37:14) Ego autem tamquam surdus non audiébam: * et sicut mutus non apériens os suum.
+(37:15) Et factus sum sicut homo non áudiens: * et non habens in ore suo redargutiónes.
+(37:16) Quóniam in te, Dómine, sperávi: * tu exáudies me, Dómine, Deus meus.
+(37:17) Quia dixi: Nequándo supergáudeant mihi inimíci mei: * et dum commovéntur pedes mei, super me magna locúti sunt.
+(37:18) Quóniam ego in flagélla parátus sum: * et dolor meus in conspéctu meo semper.
+(37:19) Quóniam iniquitátem meam annuntiábo: * et cogitábo pro peccáto meo.
+(37:20) Inimíci autem mei vivunt, et confirmáti sunt super me: * et multiplicáti sunt qui odérunt me iníque.
+(37:21) Qui retríbuunt mala pro bonis, detrahébant mihi: * quóniam sequébar bonitátem.
+(37:22) Ne derelínquas me, Dómine, Deus meus: * ne discésseris a me.
+(37:23) Inténde in adjutórium meum, * Dómine, Deus, salútis meæ.
+_
+!Psalmus 50
+(50:4) Ámplius lava me ab iniquitáte mea: * et a peccáto meo munda me.
+(50:5) Quóniam iniquitátem meam ego cognósco: * et peccátum meum contra me est semper.
+(50:6) Tibi soli peccávi, et malum coram te feci: * ut justificéris in sermónibus tuis, et vincas cum judicáris.
+(50:7) Ecce enim, in iniquitátibus concéptus sum: * et in peccátis concépit me mater mea.
+(50:8) Ecce enim, veritátem dilexísti: * incérta et occúlta sapiéntiæ tuæ manifestásti mihi.
+(50:9) Aspérges me hyssópo, et mundábor: * lavábis me, et super nivem dealbábor.
+(50:10) Audítui meo dabis gáudium et lætítiam: * et exsultábunt ossa humiliáta.
+(50:11) Avérte fáciem tuam a peccátis meis: * et omnes iniquitátes meas dele.
+(50:12) Cor mundum crea in me, Deus: * et spíritum rectum ínnova in viscéribus meis.
+(50:13) Ne proícias me a fácie tua: * et spíritum sanctum tuum ne áuferas a me.
+(50:14) Redde mihi lætítiam salutáris tui: * et spíritu principáli confírma me.
+(50:15) Docébo iníquos vias tuas: * et ímpii ad te converténtur.
+(50:16) Líbera me de sanguínibus, Deus, Deus salútis meæ: * et exsultábit lingua mea justítiam tuam.
+(50:17) Dómine, lábia mea apéries: * et os meum annuntiábit laudem tuam.
+(50:18) Quóniam si voluísses sacrifícium, dedíssem útique: * holocáustis non delectáberis.
+(50:19) Sacrifícium Deo spíritus contribulátus: * cor contrítum, et humiliátum, Deus, non despícies.
+(50:20) Benígne fac, Dómine, in bona voluntáte tua Sion: * ut ædificéntur muri Jerúsalem.
+(50:21) Tunc acceptábis sacrifícium justítiæ, oblatiónes, et holocáusta: * tunc impónent super altáre tuum vítulos.
+_
+!Psalmus 101
+(101:2) Dómine, exáudi oratiónem meam: * et clamor meus ad te véniat.
+(101:3) Non avértas fáciem tuam a me: * in quacúmque die tríbulor, inclína ad me aurem tuam.
+(101:3) In quacúmque die invocávero te, * velóciter exáudi me.
+(101:4) Quia defecérunt sicut fumus dies mei: * et ossa mea sicut crémium aruérunt.
+(101:5) Percússus sum ut fænum, et áruit cor meum: * quia oblítus sum comédere panem meum.
+(101:6) A voce gémitus mei * adhǽsit os meum carni meæ.
+(101:7) Símilis factus sum pellicáno solitúdinis: * factus sum sicut nyctícorax in domicílio.
+(101:8) Vigilávi, * et factus sum sicut passer solitárius in tecto.
+(101:9) Tota die exprobrábant mihi inimíci mei: * et qui laudábant me, advérsum me jurábant.
+(101:10) Quia cínerem tamquam panem manducábam, * et potum meum cum fletu miscébam.
+(101:11) A fácie iræ et indignatiónis tuæ: * quia élevans allisísti me.
+(101:12) Dies mei sicut umbra declinavérunt: * et ego sicut fænum árui.
+(101:13) Tu autem, Dómine, in ætérnum pérmanes: * et memoriále tuum in generatiónem et generatiónem.
+(101:14) Tu exsúrgens miseréberis Sion: * quia tempus miseréndi ejus, quia venit tempus.
+(101:15) Quóniam placuérunt servis tuis lápides ejus: * et terræ ejus miserebúntur.
+(101:16) Et timébunt gentes nomen tuum, Dómine, * et omnes reges terræ glóriam tuam.
+(101:17) Quia ædificávit Dóminus Sion: * et vidébitur in glória sua.
+(101:18) Respéxit in oratiónem humílium: * et non sprevit precem eórum.
+(101:19) Scribántur hæc in generatióne áltera: * et pópulus, qui creábitur, laudábit Dóminum:
+(101:20) Quia prospéxit de excélso sancto suo: * Dóminus de cælo in terram aspéxit:
+(101:21) Ut audíret gémitus compeditórum: * ut sólveret fílios interemptórum:
+(101:22) Ut annúntient in Sion nomen Dómini: * et laudem ejus in Jerúsalem.
+(101:23) In conveniéndo pópulos in unum, * et reges ut sérviant Dómino.
+(101:24) Respóndit ei in via virtútis suæ: * Paucitátem diérum meórum núntia mihi.
+(101:25) Ne révoces me in dimídio diérum meórum: * in generatiónem et generatiónem anni tui.
+(101:26) Inítio tu, Dómine, terram fundásti: * et ópera mánuum tuárum sunt cæli.
+(101:27) Ipsi períbunt, tu autem pérmanes: * et omnes sicut vestiméntum veteráscent.
+(101:28) Et sicut opertórium mutábis eos, et mutabúntur: * tu autem idem ipse es, et anni tui non defícient.
+(101:29) Fílii servórum tuórum habitábunt: * et semen eórum in sǽculum dirigétur.
+_
+!Psalmus 129
+(129:1) De profúndis clamávi ad te, Dómine: * (2a) Dómine, exáudi vocem meam:
+(129:3) Si iniquitátes observáveris, Dómine: * Dómine, quis sustinébit?
+(129:6) A custódia matutína usque ad noctem: * speret Israël in Dómino.
+(129:7) Quia apud Dóminum misericórdia: * et copiósa apud eum redémptio.
+(129:8) Et ipse rédimet Israël, * ex ómnibus iniquitátibus ejus.
+_
+!Psalmus 142
+(142:1) Dómine, exáudi oratiónem meam: áuribus pércipe obsecratiónem meam in veritáte tua: * exáudi me in tua justítia.
+(142:2) Et non intres in judícium cum servo tuo: * quia non justificábitur in conspéctu tuo omnis vivens.
+(142:5) Memor fui diérum antiquórum, meditátus sum in ómnibus opéribus tuis: * in factis mánuum tuárum meditábar.
+(142:6) Expándi manus meas ad te: * ánima mea sicut terra sine aqua tibi.
+(142:9) Éripe me de inimícis meis, Dómine, ad te confúgi: * (10a) doce me fácere voluntátem tuam, quia Deus meus es tu.
+_
+Ant. Ne reminiscáris, Dómine, delícta nostra, vel paréntum nostrórum: neque vindíctam sumas de peccátis nostris.
+V. Kýrie, eléison.
+R. Christe, eléison.
+V. Kýrie, eléison.
+! Pater noster, secreto.
+! Deinde sacerdos cum diacono surgit, et stans in gradu altaris dicit:
+V. Et ne nos indúcas in tentatiónem.
+R. Sed líbera nos a malo.
+V. Salvos fac servos tuos.
+R. Deus meus, sperántes in te.
+V. Mitte eis, Dómine, auxílium de sancto.
+R. Et de Sion tuére eos.
+V. Esto eis, Dómine, turris fortitúdinis.
+R. A fácie inimíci.
+V. Dómine, exáudi oratiónem meam.
+R. Et clamor meus ad te véniat.
+V. Dóminus vobíscum.
+R. Et cum spíritu tuo.
+v. Orémus.
+Exáudi, Dómine, preces nostras, et confiténtium tibi parce peccátis: ut, quos consciéntiæ reátus accúsat, indulgéntia tuæ pietátis absólvat.
+$Per Dominum
+!Absolutio
+v. Dóminus Jesus Christus, qui beáto Petro Apóstolo suo potestátem dedit ligándi atque solvéndi, ipse vos absólvat ab omni vínculo delictórum: et quantum meæ fragilitáti permíttitur, sitis absolúti ante tribúnal ejúsdem Dómini nostri Jesu Christi ab ómnibus peccátis et neglegéntiis vestris, habeatísque vitam ætérnam, et vivátis in sǽcula sæculórum.
+R. Amen.
+
+[Post Missam]
+!!Processio ad locum repositionis
+! Finita Missa, sacerdos pyxidem ad altare ad eam recipiendam paratum defert, cum luminibus et incenso. Interim cantatur hymnus:
+v. Pange língua, gloriósi
+Córporis mystérium,
+Sanguinísque pretiósi,
+Quem in mundi prétium
+Fructus ventris generósi
+Rex effúdit géntium.
+_
+v. Nobis datus, nobis natus
+Ex intácta Vírgine,
+Et in mundo conversátus,
+Sparso verbi sémine.
+Sui moras incolátus.
+Miro clausit órdine.
+_
+v. In suprémæ nocte cœnæ
+Recúmbens cum frátribus,
+Observáta lege plene
+Cibis in legálibus,
+Cibum turbæ duodénæ
+Se dat suis mánibus.
+_
+v. Verbum caro, panem verum
+Verbo carnem éfficit;
+Fitque sanguis Christi merum:
+Et si sensus déficit,
+Ad firmándum cor sincérum
+Sola fides súfficit.
+_
+v. Tantum ergo Sacraméntum
+Venerémur cérnui:
+Et antíquum documéntum
+Novo cedat rítui:
+Præstet fides supplémentum
+Sénsuum deféctui.
+_
+v. Genitóri, Genitóque
+Laus et iubilátio:
+Salus, honor, virtus quoque
+Sit et benedíctio
+Procedénti ab utróque
+Compar sit laudátio.
+Amen.
+_
+V. Panem de cælo præstitísti eis.
+R. Omne delectaméntum in se habéntem.
+v. Orémus.
+Deus, qui nobis sub Sacraménto mirábili passiónis tuæ memóriam reliquísti: tríbue, quǽsumus, ita nos Córporis et Sánguinis tui sacra mystéria venerári; ut redemptiónis tuæ fructum in nobis júgiter sentiámus: Qui vivis et regnas in sǽcula sæculórum.
+R. Amen.
+
+[Introitus]
+!Gal 6:14.
+v. Nos autem gloriári opórtet in Cruce Dómini nostri Jesu Christi: in quo est salus, vita et resurréctio nostra: per quem salváti et liberáti sumus.
+!Ps 66:2
+Deus misereátur nostri, et benedícat nobis: illúminet vultum suum super nos, et misereátur nostri.
+v. Nos autem gloriári opórtet in Cruce Dómini nostri Jesu Christi: in quo est salus, vita et resurréctio nostra: per quem salváti et liberáti sumus.
+
+[Oratio]
+Deus, a quo et Judas reátus sui pœnam, et confessiónis suæ latro prǽmium sumpsit, concéde nobis tuæ propitiatiónis efféctum: ut, sicut in passióne sua Jesus Christus, Dóminus noster, divérsa utrísque íntulit stipéndia meritórum; ita nobis, abláto vetustátis erróre, resurrectiónis suæ grátiam largiátur:
+$Qui tecum
+
+[Lectio]
+Léctio Epístolæ beáti Pauli Apóstoli ad Corínthios.
+!1 Cor 11:20-32.
+Fratres: Conveniéntibus vobis in unum, jam non est Domínicam cœnam manducáre. Unusquísque enim suam cœnam præsúmit ad manducándum. Et alius quidem ésurit: álius autem ébrius est. Numquid domos non habétis ad manducándum et bibéndum? aut ecclésiam Dei contémnitis, et confúnditis eos, qui non habent? Quid dicam vobis? Laudo vos? In hoc non laudo. Ego enim accépi a Dómino quod et trádidi vobis, quóniam Dóminus Jesus, in qua nocte tradebátur, accépit panem, et grátias agens fregit, et dixit: Accípite, et manducáte: hoc est corpus meum, quod pro vobis tradétur: hoc fácite in meam commemoratiónem. Simíliter et cálicem, postquam cœnávit, dicens: Hic calix novum Testaméntum est in meo sánguine: hoc fácite, quotiescúmque bibétis, in meam commemoratiónem. Quotiescúmque enim manducábitis panem hunc et cálicem bibétis: mortem Dómini annuntiábitis, donec véniat. Itaque quicúmque manducáverit panem hunc vel bíberit cálicem Dómini indígne, reus erit córporis et sánguinis Dómini. Probet autem seípsum homo: et sic de pane illo edat et de cálice bibat. Qui enim mandúcat et bibit indígne, judícium sibi mandúcat et bibit: non dijúdicans corpus Dómini. Ideo inter vos multi infírmi et imbecílles, et dórmiunt multi. Quod si nosmetípsos dijudicarémus, non útique judicarémur. Dum judicámur autem, a Dómino corrípimur, ut non cum hoc mundo damnémur.
+
+[Graduale]
+!Phil 2:8-9
+Christus factus est pro nobis obédiens usque ad mortem, mortem autem crucis.
+V. Propter quod et Deus exaltávit illum: et dedit illi nomen, quod est super omne nomen.
+
+[Evangelium]
+Sequéntia ++ sancti Evangélii secúndum Joánnem.
+!Joann 13:1-15
+Ante diem festum Paschæ, sciens Jesus, quia venit hora ejus, ut tránseat ex hoc mundo ad Patrem: cum dilexísset suos, qui erant in mundo, in finem diléxit eos. Et cœna facta, cum diábolus jam misísset in cor, ut tráderet eum Judas Simónis Iscariótæ: sciens, quia ómnia dedit ei Pater in manus, et quia a Deo exívit, et ad Deum vadit: surgit a cœna et ponit vestiménta sua: et cum accepísset línteum, præcínxit se. Deínde mittit aquam in pelvim, et cœpit laváre pedes discipulórum, et extérgere línteo, quo erat præcínctus. Venit ergo ad Simónem Petrum. Et dicit ei Petrus: Dómine, tu mihi lavas pedes? Respóndit Jesus et dixit ei: Quod ego fácio, tu nescis modo, scies autem póstea. Dicit ei Petrus: Non lavábis mihi pedes in ætérnum. Respóndit ei Jesus: Si non lávero te, non habébis partem mecum. Dicit ei Simon Petrus: Dómine, non tantum pedes meos, sed et manus et caput. Dicit ei Jesus: Qui lotus est, non índiget nisi ut pedes lavet, sed est mundus totus. Et vos mundi estis, sed non omnes. Sciébat enim, quisnam esset, qui tráderet eum: proptérea dixit: Non estis mundi omnes. Postquam ergo lavit pedes eórum et accépit vestiménta sua: cum recubuísset íterum, dixit eis: Scitis, quid fécerim vobis? Vos vocátis me Magíster et Dómine: et bene dícitis: sum étenim. Si ergo ego lavi pedes vestros, Dóminus et Magíster: et vos debétis alter altérius laváre pedes. Exémplum enim dedi vobis, ut, quemádmodum ego feci vobis, ita et vos faciátis.
+
+[Offertorium]
+!Ps 117:16 et 17.
+Déxtera Dómini fecit virtútem, déxtera Dómini exaltávit me: non móriar, sed vivam, et narrábo ópera Dómini.
+
+[Secreta]
+Ipse tibi, quǽsumus, Dómine sancte, Pater omnípotens, ætérne Deus, sacrifícium nostrum reddat accéptum, qui discípulis suis in sui commemoratiónem hoc fíeri hodiérna traditióne monstrávit, Jesus Christus, Fílius tuus, Dóminus noster:
+$Qui tecum
+
+[Communicantes]
+Communicántes et diem sacratíssimum celebrántes, quo Dóminus noster Jesus Christus pro nobis est tráditus: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis ejúsdem Dei et Dómini nostri Jesu Christi: sed et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, Jacóbi, Joánnis, Thomæ, Jacóbi, Philíppi, Bartholomǽi, Matthǽi, Simónis et Tháddæi: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Joánnis et Pauli, Cosmæ et Damiáni: et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio. (Jungit manus.) Per eúndem Christum, Dóminum nostrum. Amen.
+_
+_
+! Tenens manus expansas super Oblata, dicit:
+Hanc ígitur oblatiónem servitútis nostræ, sed et cunctæ famíliæ tuæ, quam tibi offérimus ob diem, in qua Dóminus noster Jesus Christus trádidit discípulis suis Córporis et Sánguinis sui mystéria celebránda: quǽsumus, Dómine, ut placátus accípias: diésque nostros in tua pace dispónas, atque ab ætérna damnatióne nos éripi et in electórum tuórum júbeas grege numerári. (Jungit manus.) Per eúndem Christum, Dóminum nostrum. Amen.
+_
+_
+Quam oblatiónem tu, Deus, in ómnibus, quǽsumus, (Signat ter super Oblata,) bene + díctam, adscríp + tam, ra + tam, rationábilem acceptabilémque fácere dignéris: (Signat semel super Hóstiam,) ut nobis Cor + pus, (et semel super Cálicem,) et San + guis fiat dilectíssimi Fílii tui, (Jungit manus,) Dómini nostri Jesu Christi.
+_
+_
+Qui prídie, quam pro nostra omniúmque salúte paterétur, hoc est hódie, (Accipit Hostiam,) accépit panem in sanctas ac venerábiles manus suas, (Elevat oculos ad cœlum,) et elevátis óculis in cœlum ad te Deum, Patrem suum omnipoténtem, (Caput inclinat,) tibi grátias agens, (Signat super Hostiam,) bene + dixit, fregit, dedítque discípulis suis, dicens: Accípite, et manducáte ex hoc omnes.
+
+[Communio]
+!Joann 13:12, 13 et 15.
+Dóminus Jesus, postquam cœnávit cum discípulis suis, lavit pedes eórum, et ait illis: Scitis, quid fécerim vobis ego, Dóminus et Magíster? Exemplum dedi vobis, ut et vos ita faciátis.
+
+[Postcommunio]
+Refécti vitálibus aliméntis, quǽsumus, Dómine, Deus noster: ut, quod témpore nostræ mortalitátis exséquimur, immortalitátis tuæ múnere consequámur.
+$Per Dominum

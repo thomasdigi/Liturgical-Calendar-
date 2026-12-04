@@ -1,0 +1,401 @@
+[Rule]
+Psalmi minores Dominica
+Antiphonas horas
+Omit Incipit Invitatorium Hymnus Capitulum Lectio Commemoratio Preces Suffragium Conclusion Martyrologium De Officium Capituli
+Limit Benedictiones Oratio
+9 lectiones 1960
+Feria
+Gloria
+Prefatio=Pasch;
+Prelude
+no Agnus
+Ite missa est alleluia
+no Ultima Evangelium
+
+[Prelude]
+!!Benedictio ignis
+! Sacerdos et ministri ingrediuntur, et ad gradus altaris accedunt. Deinde sacerdos, versus ad altare, benedicit carbones ignitos, in vase a dextris ejus positos, dicens:
+v. Dómine sancte, Pater omnípotens, ætérne Deus: bene + dícere et sanctificáre dignéris ignem istum, quem nos indígni, per invocatiónem unigéniti Fílii tui, Dómini nostri Jesu Christi, benedícere præsúmimus: tu, clementíssime, eum tua benedictióne sanctífica, et ad proféctum humáni géneris proveníre concéde. Per eúndem Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.
+R. Amen.
+! Deinde ignem aqua benedicta aspergit, et ex eo candela accenditur. Postea diaconus, accepta a sacerdote benedictione, ad cornu Evangelii vadit, ubi cereum paschalem benedicit, ut sequitur:
+_
+!!Benedictio cerei paschalis
+v. Exsúltet jam angélica turba cælórum: exsúltent divína mystéria: et pro tanti Regis victória tuba ínsonet salutáris. Gáudeat et tellus tantis irradiáta fulgóribus: et ætérni Regis splendóre illustráta, totíus orbis se séntiat amisísse calíginem. Lætétur et mater Ecclésia, tanti lúminis adornáta fulgóribus: et magnis populórum vócibus hæc aula resúltet. Quaprópter astántes vos, fratres caríssimi, ad tam miram hujus sancti lúminis claritátem, una mecum, quæso, Dei omnipoténtis misericórdiam invocáte. Ut, qui me non meis méritis intra Levitárum númerum dignátus est aggregáre, lúminis sui claritátem infúndens, cérei hujus laudem implére perfíciat. Per Dóminum nostrum Jesum Christum, Fílium suum: qui cum eo vivit et regnat in unitáte Spíritus Sancti Deus,
+V. Per ómnia sǽcula sæculórum.
+R. Amen.
+V. Dóminus vobíscum.
+R. Et cum spíritu tuo.
+V. Sursum corda.
+R. Habémus ad Dóminum.
+V. Grátias agámus Dómino Deo nostro.
+R. Dignum et justum est.
+v. Vere quia dignum et justum est invisibilem Deum Patrem omnipoténtem Filiúmque ejus unigénitum, Dóminum nostrum Jesum Christum, cum Sancto Spíritu, toto cordis ac mentis afféctu et vocis ministério personáre. Qui pro nobis ætérno Patri Adæ débitum solvit: et véteris piáculi cautiónem pio cruóre detérsit. Hæc sunt enim festa paschália, in quibus verus ille Agnus occíditur, cujus sánguine postes fidelium consecrántur. Hæc nox est, in qua primum patres nostros, fílios Israël edúctos de Ægýpto, Mare Rubrum sicco vestígio transire fecísti. Hæc ígitur nox est, quæ peccatórum ténebras colúmnæ illuminatióne purgávit. Hæc nox est, quæ hódie per univérsum mundum in Christo credéntes, a vítiis sǽculi et calígine peccatórum segregátos, reddit grátiæ, sóciat sanctitáti. Hæc nox est, in qua, destrúctis vínculis mortis, Christus ab ínferis victor ascéndit. Nihil enim nobis nasci prófuit, nisi rédimi profuísset. O mira circa nos tuæ pietátis dignátio! O inæstimábilis diléctio caritátis: ut servum redimeres, Fílium tradidísti! O certe necessárium Adæ peccátum, quod Christi morte delétum est! O felix culpa, quæ talem ac tantum méruit habére Redemptórem! O vere beáta nox, quæ sola méruit scire tempus et horam, in qua Christus ab ínferis resurréxit! Hæc nox est, de qua scriptum est: Et nox sicut dies illuminábitur: Et nox illuminátio mea in delíciis meis. Hujus ígitur sanctificátio noctis fugat scélera, culpas lavat: et reddit innocéntiam lapsis et mæstis lætítiam. Fugat ódia, concórdiam parat et curvat impéria.
+! Hic grana incensi in cereo in modum crucis infiguntur.
+v. In hujus ígitur noctis grátia, súscipe, sancte Pater, incénsi hujus sacrifícium vespertínum, quod tibi in hac cérei oblatióne sollémni, per ministrórum manus, de opéribus apum, sacrosáncta reddit Ecclésia. Sed jam colúmnæ hujus præcónia nóvimus, quam in honórem Dei rútilans ignis accéndit.
+! Hic accenditur cereus.
+v. Qui licet sit divísus in partes, mutuáti tamen lúminis detriménta non novit.
+! Hic accenduntur candelæ acolythorum.
+v. Alitur enim liquántibus ceris, quas in substántiam pretiósæ hujus lámpadis apis mater edúxit.
+! Hic accenduntur lampades.
+v. O vere beáta nox, quæ exspoliávit Ægýptios, ditávit Hebrǽos! Nox, in qua terrénis cæléstia, humánis divína jungúntur. Orámus ergo te, Dómine: ut céreus iste in honórem nóminis tui consecrátus, ad noctis hujus calíginem destruéndam, indefíciens persevéret. Et in odórem suavitátis accéptus, supérnis lumináribus misceátur. Flammas ejus lúcifer matutínus invéniat. Ille, inquam, lúcifer, qui nescit occásum. Ille, qui regréssus ab ínferis, humáno géneri serénus illúxit. Precámur ergo te, Dómine: ut nos fámulos tuos, omnémque clerum, et devotíssimum pópulum, una cum beatíssimo Papa nostro N. et Antístite nostro N., atque iis qui in potestáte regunt, quiéte témporum concéssa, in his paschálibus gáudiis conserváre dignéris. Per eúndem Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum.
+R. Amen.
+_
+!!Prophetiæ
+! Post benedictionem cerei paschalis leguntur prophetiæ, sine titulo.
+!Lectio prima
+!Gen 1:1-31; 2:1-2
+In princípio creávit Deus cælum et terram. Terra áutem erat inánis et vácua, et ténebræ erant super fáciem abýssi: et Spíritus Dei ferebátur super aquas. Dixítque Deus: Fiat lux. Et facta est lux. Et vidit Deus lucem quod esset bona: et divísit lucem a ténebris. Appellavítque lucem Diem, et ténebras Noctem: factúmque est véspere et mane, dies unus. Dixit quoque Deus: Fiat firmaméntum in médio aquárum: et dívidat aquas ab aquis. Et fecit Deus firmaméntum, divisítque aquas quæ erant sub firmaménto, ab his quæ erant super firmaméntum. Et factum est ita. Vocávit Deus firmaméntum Cælum: et factum est véspere et mane, dies secúndus. Dixit vero Deus: Congregéntur aquæ, quæ sub cælo sunt, in locum unum: et appáreat árida. Et factum est ita. Et vocávit Deus aridam, Terram, congregationísque aquárum appellávit Mária. Et vidit Deus quod esset bonum. Et ait: Gérminet terra herbam viréntem, et faciéntem semen, et lignum pomíferum fáciens fructum iuxta genus suum, cuius semen in semetípso sit super terram. Et factum est ita. Et prótulit terra herbam viréntem, et faciéntem semen iuxta genus suum, lignúmque fáciens fructum, et habens unumquódque seméntem secúndum spéciem suam. Et vidit Deus quod esset bonum. Et factum est véspere et mane, dies tértius. Dixit áutem Deus: Fiant luminária in firmaménto cæli, et dívidant diem ac noctem, et sint in signa et témpora, et dies et annos: ut lúminent terram. Et factum est ita. Fecítque Deus duo luminária magna: luminária maius, ut præésset diéi, et lumináre minus, ut præésset nocti: et stellas. Et pósuit eas in firmaménto cæli, ut lucérent super terram, et præéssent diéi ac nocti, et divíderent lucem ac ténebras. Et vidit Deus quod esset bonum. Et factum est véspere et mane, dies quartus. Dixit étiam Deus: Prodúcant aquæ réptile ánimæ vivéntis, et volátile super terram sub firmaménto cæli. Creavítque Deus cete grándia, et omnem ánimam vivéntem atque motábilem, quam prodúxerant aquæ in spécies suas, et omne volátile secúndum genus suum. Et vidit Deus quod esset bonum. Benedixítque eis, dicens: Créscite, et multiplicámini, et repléte aquas maris: avésque multiplicéntur super terram. Et factum est véspere et mane, dies quintus. Dixit quoque Deus: Prodúcat terra ánimam vivéntem in génere suo: iuménta, et reptília, et béstias terræ secúndum spécies suas. Factúmque est ita. Et fecit Deus quod esset bonum, et ait: Faciámus hóminem ad imáginem et similitúdinem nostram: et præsit píscibus maris, et volatílibus cæli, et béstiis, universáeque terræ, omníque réptili quod movétur in terra. Et creávit Deus hóminem ad imáginem suam: ad imáginem Dei creávit illum, másculum et féminam creávit eos. Benedixítque illis Deus, et ait: Créscite et multiplicámini, et repléte terram, et subjícite eam, et dominámini píscibus maris, et volatílibus cæli, et univérsis animántibus, quæ movéntur super terram. Dixítque Deus: Ecce dedi vobis omnem herbam afferéntem semen super terram, et univérsa ligna quæ habent in semetípsis seméntum géneris sui, ut sint vobis in escam: et cunctis animántibus terræ, omníque vólucri cæli, et univérsis, quæ movéntur in terra, et in quibus est ánima vivens, ut hábeant ad vescéndum. Et factum est ita. Vidítque Deus cuncta quæ fécerat: et erant valde bona. Et factum est véspere et mane, dies sextus. Igitur perfécti sunt cæli et terra, et omnis ornátus eórum. Complevítque Deus die séptimo opus suum quod fécerat: et requiévit die séptimo ab univérso ópere quod patrárat.
+v. Orémus.
+Deus, qui mirabíliter creásti hóminem, et mirabílius redemísti: da nobis, quǽsumus, contra oblectaménta peccáti mentis ratióne persístere; ut mereámur ad ætérna gáudia perveníre.
+$Per Dominum
+_
+!Lectio secunda
+!Exod 14:24-31; 15:1
+In diébus illis: Factum est in vigília matutína, et ecce respíciens Dóminus super castra Ægyptiórum per colúmnam ignis et nubis, interfécit exércitum eórum: et subvértit rotas cúrruum, ferebantúrque in profúndum. Dixérunt ergo Ægýptii: Fugiámus Israëlem: Dóminus enim pugnat pro eis contra nos. Et ait Dóminus ad Móysen: Exténde manum tuam super mare, ut revertántur aquæ ad Ægýptios super currus et équites eórum. Cumque extendísset Móyses manum contra mare, revérsum est primo dilúculo ad priórem locum: fugientibúsque Ægýptiis occurrérunt aquæ, et invólvit eos Dóminus in médiis flúctibus. Reversáeque sunt aquæ, et operuérunt currus et équites cuncti exércitus Pharaónis, qui sequéntes ingréssi fúerant mare: nec unus quidem supérfuit ex eis. Fílii áutem Israël perrexérunt per médium sicci maris, et aquæ eis erant quasi pro muro a dextris et a sinístris: liberavítque Dóminus in die illa Israël de manu Ægyptiórum. Et vidérunt Ægýptios mórtuos super littus maris, et manum magnam. quam exercúerat Dóminus contra eos: timuítque pópulus Dóminum, et credidérunt Dómino, et Móysi servo eius. Tunc cécinit Móyses, et fílii Israël carmen hoc Dómino, et dixérunt:
+!Tractus
+!Exod 15:1-2
+Cantémus Dómino: glorióse enim honorificátus est: equum et ascensórum proiécit in mare: adiútor, et protéctor factus est mihi in salútem.
+V. Hic Deus meus, et honorificábo eum: Deus patris mei, et exaltábo eum.
+V. Dóminus cónterens bella: Dóminus nomen est illi.
+v. Orémus.
+Deus, cujus antíqua mirácula étiam nostris sǽculis coruscáre sentímus: præsta, quǽsumus; ut, sicut priórem pópulum ab Ægýptiis liberásti, hoc ad salútem géntium per aquas baptísmatis operéris.
+$Per Dominum
+_
+!Lectio tertia
+!Isa 4:2-6
+In die illa erit germen Dómini in magnificéntia, et glória, et fructus terræ sublímis, et exultátio his, qui salváti fúerint de Israël. Et erit: Omnis qui relíctus fúerit in Sion, et resíduus in Ierúsalem, sanctus vocábitur, omnis qui scriptus est in vita in Ierúsalem. Si ablúerit Dóminus sordes filiárum Sion, et sánguinem Ierúsalem láverit de médio eius, in spíritu iudícii, et spíritu ardóris. Et creábit Dóminus super omnem locum montis Sion, et ubi invocátus est, nubem per diem, et fumum, et splendórem ignis flammántis in nocte: super omnem enim glóriam protéctio. Et tabernáculum erit in umbráculum diéi ab æstu, et in securitátem, et absconsiónem a túrbine, et a plúvia.
+!Tractus
+!Isa 5:1-2, 7
+Vínea facta est dilécto in cornu, in loco úberi.
+V. Et macériam circúmdedit, et circumfodit: et plantávit víneam Sorec: et ædificávit turrim in médio eius.
+V. Et tórcular fodit in ea: vínea enim Dómini Sábaoth, domus Israël est.
+v. Orémus.
+Deus, qui nos ad celebrándum paschále sacraméntum utriúsque Testaménti páginis instruis: da nobis intellígere misericórdiam tuam; ut ex perceptióne præséntium múnerum, firma sit exspectátio futurórum.
+$Per Dominum
+_
+!Lectio quarta
+!Isa 54:17; 55:1-11
+Hæc est heréditas servórum Dómini: et justítia eórum apud me, dicit Dóminus. Omnes sitiéntes, veníte ad aquas: et qui non habétis argéntum, properáte, émite et comédite: veníte, émite absque argénto et absque ulla commutatióne vinum et lac. Quare appénditis argéntum non in pánibus, et labórem vestrum non in saturitáte? Audíte audiéntes me, et comédite bonum, et delectábitur in crassitúdine ánima vestra. Inclináte aurem vestram, et veníte ad me: audíte, et vivet ánima vestra, et fériam vobíscum pactum sempitérnum, misericórdias David fidéles. Ecce, testem pópulis dedi eum, ducem ac præceptórem géntibus. Ecce, gentem, quam nesciébas, vocábis: et gentes, quæ te non cognovérunt, ad te current propter Dóminum, Deum tuum, et sanctum Israël, quia glorificávit te. Quærite Dóminum, dum inveníri potest: invocáte eum, dum prope est. Derelínquat ímpius viam suam et vir iníquus cogitatiónes suas, et revertátur ad Dóminum, et miserébitur ejus, et ad Deum nostrum: quóniam multus est ad ignoscéndum. Non enim cogitatiónes meæ cogitatiónes vestræ: neque viæ vestræ viæ meæ, dicit Dóminus. Quia sicut exaltántur cœli a terra, sic exaltátæ sunt viæ meæ a viis vestris, et cogitatiónes meæ a cogitatiónibus vestris. Et quómodo descéndit imber et nix de cœlo, et illuc ultra non revértitur, sed inébriat terram, et infúndit eam, et germináre eam facit, et dat semen serénti et panem comedénti: sic erit verbum meum, quod egrediátur de ore meo: non revertátur ad me vácuum, sed fáciet, quæcúmque volui, et prosperábitur in his, ad quæ misi illud: dicit Dóminus omnípotens.
+v. Orémus.
+Deus, qui Ecclésiam tuam semper géntium vocatióne multíplicas: concéde propítius; ut, quos aqua baptísmatis ábluis, contínua protectióne tueáris.
+$Per Dominum
+_
+!!Benedictio fontis
+! Si fons benedicendus est, dum ad eum itur, dicitur sequens tractus:
+!Tractus
+!Ps 41:2-4
+v. Sicut cervus desíderat ad fontes aquárum: ita desíderat ánima mea ad te, Deus.
+V. Sitívit ánima mea ad Deum vivum: quando véniam, et apparébo ante fáciem Dei mei?
+V. Fuérunt mihi lácrimæ meæ panes die ac nocte, dum dícitur mihi per síngulos dies: Ubi est Deus tuus?
+! Sacerdos benedictionem fontis incipit:
+&DominusVobiscum
+v. Orémus.
+Omnípotens sempitérne Deus, adésto magnæ pietátis tuæ mystériis, adésto sacraméntis: et ad recreándos novos pópulos, quos tibi fons baptismátis párturit, spíritum adoptiónis emítte ; ut, quod nostræ humilitátis geréndum est ministério, virtútis tuæ impleátur efféctu. Per Dóminum nostrum Iesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus:
+! Elevans vocem in modum præfationis, prosequitur iunctis manibus:
+v. Per ómnia sǽcula sæculórum.
+R. Amen.
+V. Dóminus vobíscum.
+R. Et cum spíritu tuo.
+V. Sursum corda.
+R. Habémus ad Dóminum.
+V. Grátias agámus Dómino Deo nostro.
+R. Dignum et iustum est.
+v. Vere dignum et iustum est, æquum et salutare, nos tibi semper et ubique gratias agere, Domine, sancte Pater, omnipotens æterne Deus: qui invisibili potentia, sacramentorum tuorum mirabiliter operaris effectum: et licet nos tantis mysteriis exsequendis simus indigni: tu tamen gratiæ tuæ dona non deserens, etiam ad nostras preces aures tuæ pietatis inclinas. Deus, cuius Spiritus super aquas inter ipsa munda primordia ferebatur: ut iam tunc virtutem sanctificationis, aquarum natura conciperet. Deus, qui nocentis mundi crimina per aquas abluens, regenerationis speciem in ipsa diluvii effusione signasti: ut, unius eiusdemque elementi mysterio, et finis esset vitiis, et origo virtutibus. Respice, Domine, in faciem Ecclesiæ tuæ, et multiplica in ea regenerationes tuas, qui gratiæ tuæ affluentis impetu lætificas civitatem tuam: fontemque baptismatis aperis toto orbe terrarum gentibus innovandis: ut, tuæ maiestatis imperio, sumat Unigeniti tui gratiam de Spiritu Sancto.
+! Hic celebrans in modum crucis aquam dividit manu extensa, quam statim linteo extergit, dicens:
+v. Qui hanc aquam, regenerándis homínibus præparátam, arcána sui núminis admixtióne fecúndet: ut, sanctificatióne concépta, ab immaculáto divíni fontis útero, in novam renáta creatúram, progénies cæléstis emérgat: et quos aut sexus in córpore, aut ætas discérnit in témpore, omnes in unam páriat grátia mater infántiam. Procul ergo hinc, iubénte te, Dómine, omnis spíritus immúndus abscédat: procul tota nequítia diabólicæ fráudis absístat. Nihil hoc loci hábeat contráriæ virtútis admíxtio: non insidiándo circúmvolet: non laténdo subrépat: non inficiéndo corrúmpat.
+! Aquam manu tangit.
+v. Sit hæc sancta et ínnocens creatúra, líbera ab omni impugnatóris incúrsu, et totíus nequítiæ purgáta discéssu. Sit fons vivus, aqua regénerans, unda puríficans: ut omnes hoc lavácro salutífero diluéndi, operánte in eis Spíritu Sancto, perféctæ purgatiónis indulgéntiam consequántur.
+! Facit crucem super aquam, dicens:
+v. Unde benedíco te, creatúra aquæ, per Deum + vivum, per Deum + verum, per Deum + sanctum: per Deum, qui te, in princípio, verbo separávit ab árida: cuius Spíritus super te ferebátur.
+! Hic manu aquam dividit, et effundit eam versus quatuor mundi partes, dicens:
+v. Qui te paradísi fonte manáre fecit, et in quátuor flumínibus totam terram rigáre præcépit. Qui te in desérto amáram, suavitáte índita, fecit esse potábilem, et sitiénti pópulo de petra prodúxit. Bene + dico te et per Iesum Christum Fílium eius únicum, Dóminum nostrum: qui te in Cana Galilææ signo admirábili, sua poténtia convértit in vinum. Qui pédibus super te ambulávit: et a Ioánne in Iordáne in te baptizátus est. Qui te una cum sánguine de látere suo prodúxit: et discípulis suis iussit, ut credéntes baptizaréntur in te, dicens: Ite, docéte omnes gentes, baptizántes eos in nómine Patris, et Fílii, et Spíritus Sancti.
+! Mutat vocem, et prosequitur recto tono:
+Hæc nobis præcépta servántibus tu, Deus omnípotens, clemens adésto: tu benígnus aspíra.
+! Halat ter in aquam in modum crucis, dicens:
+v. Tu has símplices aquas tuo ore benedícito: ut præter naturálem emundatiónem, quam lavándis possunt adhibére corpóribus, sint étiam purificándis méntibus efficáces.
+! Hic celebrans paululum demittit cereum in aquam: et resumens tonum præfationis, dicit:
+v. Descéndat in hanc plenitúdinem fontis virtus Spíritus Sancti.
+! Deinde extractum cereum de aqua, iterum profundius mergit, aliquanto altius repetens:
+v. Descéndat in hanc plenitúdinem fontis virtus Spíritus Sancti.
+! Postea cereum rursus de aqua extractum, tertio immergens usque ad fundum, altiori adhuc voce repetit:
+v. Descéndat in hanc plenitúdinem fontis virtus Spíritus Sancti.
+! Descendat, ut supra. Et deinde sufflans ter in aquam, secundum hanc figuram &Psi;, prosequitur:
+v. Totámque huius aquæ substántiam, regenerándi fecúndet efféctu.
+v. Totámque huius aquæ substántiam, regenerándi fecúndet efféctu.
+v. Totámque huius aquæ substántiam, regenerándi fecúndet efféctu.
+! Hic tollitur cereus de aqua, et prosequitur:
+v. Hic ómnium peccatórum máculæ deleántur: hic natúra ad imáginem tuam cóndita, et ad honórem sui reformáta princípii, conctis vetustátis squalóribus emundétur: ut omnis homo, sacraméntum hoc regeneratiónis ingréssus, in veræ innocéntiæ novam infántium renascátur.
+! Sequentia dicit legendo:
+Per Dóminum nostrum Iesum Christum Fílium tuum: qui ventúrus est iudicáre vivos et mórtuos, et sǽculum per ignem. R. Amen.
+! Deinde aliquis clericus, vel ministrans, accipit in vase aliquo de eadem aqua, ad aspergendum populum post renovationem promissionum Baptismatis, ut infra, dicetur, et ad aspergendum in domibus et aliis locis.
+! His peractis, celebrans, qui benedicit aquam, infundit de oleo catechumenorum in eam in modum crucis, intellegibili voce dicens:
+v. Sanctificétur + et fecundétur fons iste Oleo salútis renascéntibus ex eo, in vitam ætérnam.
+R. Amen.
+! Deinde infundit de chrismate, modo quo supra, dicens:
+v. Infúsio Chrísmatis Dómini nostri Iesu Christi, et Spíritus Sancti Parácliti, fiat in nómine santæ Trinitátis.
+R. Amen.
+! Postea accipit ambas ampullas dicti olei sancti, et chrismatis, et de utroque simul in modum crucis infundendo, dicit:
+v. Commíxtio Chrísmatis sanctificatiónis, et Olei unctiónis, et aquæ baptísmatis, páriter fiat in nómine Pa + tris, et Fí + lii, et Spíritus + Sancti.
+R. Amen.
+! Tunc miscet ipsum oleum cum aqua. Si aderunt baptizandi, eos baptizet more consueto. Sed, præsertim si plures sint, permittitur cæremonias Ritualis romani, quæ ipsam Baptismi collationem præcedunt, id est, in Baptismate infantium usque ad verba Credis in Deum (Rituale romanum, tit. II, cap. II, n. 17), et in Baptismate adultorum usque ad verba Quis vocaris? (Rituale romanum, tit. II, cap. IV, n. 37), eodem mane, tempore opportuno, præmittere.
+! Benedictione peracta, aqua baptismalis defertur processionaliter ad fontem, hoc modo: præcedit thuriferarius, sequitur alius subdiaconus, vel clericus, cum cruce, et clerus; deinde diaconus cum vase aquæ baptismalis, nisi conveniat ipsum ab acolythis portari, et celebrans; cereus vero paschalis remanet in suo loco; et interim cantatur sequens
+! Canticum
+!Ps 41:2-4
+v. Sicut cervus desíderat ad fontes aquárum: ita desíderat ánima mea ad te, Deus.
+V. Sitívit ánima mea ad Deum vivum, quando véniam, et apparébo ante fáciem Dei?
+V. Fuérunt mihi lácrymæ meæ panes die ac nocte, dum dícitur mihi per síngulos dies: Ubi est Deus tuus?
+! Aqua baptismali in fontem immissa, celebrans, manibus iunctis et in tono feriali, dicit:
+&DominusVobiscum
+v. Orémus.
+Omnípotens sempitérne Deus, réspice propítius ad devotiónem pópuli renascéntis, qui sicut cervus, aquárum tuárum éxpetit fontem: et concéde propítius; ut fídei ipsíus sitis, baptísmatis mystério, ánimam corpúsque sanctíficet. Per Dóminum nostrum Iesum Christum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum.
+R. Amen.
+! Et incensat fontem.
+_
+!!Renovatio promissionum baptismatis
+! Celebrans, versus ad populum candelas accensas tenentem, incipit:
+v. Hac sacratíssima nocte, fratres caríssimi, sancta Mater Ecclésia, recólens Dómini nostri Iesu Christi mortem ei sepultúram, eum redamándo vígilat; et, célebrans eiúsdem gloriósam resurrectiónem, lætabúnda gáudet.
+v. Quóniam vero, ut docet Apóstolus, consepúlti sumus cum Christo per baptísmum in mortem, quómodo Christus resurréxit a mórtuis, ita et nos in novitáte vitæ opórtet ambuláre; sciéntes, véterem hóminem nostrum simul cum Christo crucifíxum esse, ut ultra non serviámus peccáto. Existimémus ergo nos mórtuos quidem esse peccáto, vivéntis áutem Deo in Christo Iesu Dómino nostro.
+v. Quaprópter, fratres caríssimi, quadragesimáli exercitatióne absolúta, sancti baptísmatis promissiónis renovémus, quibus olim sátanæ et opéribus eius, sicut et mundo, qui inimícus est Dei, abrenuntiávimus, et Deo in sancta Ecclésia cathólica fidéliter servíre promísimus.
+Itaque:
+S. Abrenuntiátis Sátanæ?
+O. Abrenuntiámus.
+S. Et ómnibus opéribus eius?
+O. Abrenuntiámus.
+S. Et ómnibus pompis eius?
+O. Abrenuntiámus.
+S. Créditis in Deum, Patrem omnipoténtem, Creatórem cœli et terræ?
+O. Crédimus.
+S. Créditis in Iesum Christum, Fílium eius únicum, Dóminum nostrum, natum et passum?
+O. Crédimus.
+S. Créditis et in Spíritum Sanctum, sanctam Ecclésiam cathólicam, Sanctórum communiónem, remissiónem peccatórem, carnis resurrectiónem, et vitam ætérnam?
+O. Crédimus.
+S. Nunc áutem una simul Deum precémur, sicut Dóminus noster Iesus Christus oráre nos dócuit:
+O. Pater noster, qui es in cœlis, sanctificétur nomen tuum. Advéniat regnum tuum. Fiat volúntas tua, sicut in cœlo et in terra. Panem nostrum quotidiánum da nobis hódie, et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris. Et ne nos indúcas in tentatiónem, sed líbera nos a malo.
+S. Et Deus omnípotens, Pater Dómini nostri Iesu Christi, qui nos regenerávit ex aqua et Spíritu Sancto, quique nobis dedit remissiónem peccatórum, ipse nos custódiat grátia sua in eódem Christo Iesu Dómino nostro in vitam ætérnam.
+O. Amen.
+! Omnes aqua nuper benedicta asperguntur; deinde Missa a Litaniis incipitur.
+_
+!!Litaniæ
+V. Kýrie, eléison.
+R. Kýrie, eléison.
+V. Christe, eléison.
+R. Christe, eléison.
+V. Kýrie, eléison.
+R. Kýrie, eléison.
+V. Christe, audi nos.
+R. Christe, exáudi nos.
+V. Pater de cælis, Deus, miserére nobis.
+V. Fili, Redémptor mundi, Deus, miserére nobis.
+V. Spíritus Sancte, Deus, miserére nobis.
+V. Sancta Trínitas, unus Deus, miserére nobis.
+V. Sancta María, ora pro nobis.
+V. Sancta Dei Génetrix, ora pro nobis.
+V. Sancta Virgo vírginum, ora pro nobis.
+V. Sancte Míchaël, ora pro nobis.
+V. Sancte Gábriel, ora pro nobis.
+V. Sancte Ráphaël, ora pro nobis.
+V. Omnes sancti Angeli et Archángeli, oráte pro nobis.
+V. Omnes sancti beatórum Spirítuum órdines, oráte pro nobis.
+V. Sancte Joánnes Baptísta, ora pro nobis.
+V. Sancte Joseph, ora pro nobis.
+V. Omnes sancti Patriárchæ et Prophétæ, oráte pro nobis.
+V. Sancte Petre, ora pro nobis.
+V. Sancte Paule, ora pro nobis.
+V. Sancte Andréa, ora pro nobis.
+V. Sancte Jacóbe, ora pro nobis.
+V. Sancte Joánnes, ora pro nobis.
+V. Sancte Thoma, ora pro nobis.
+V. Sancte Jacóbe, ora pro nobis.
+V. Sancte Philíppe, ora pro nobis.
+V. Sancte Bartholomǽe, ora pro nobis.
+V. Sancte Matthǽe, ora pro nobis.
+V. Sancte Simon, ora pro nobis.
+V. Sancte Thaddǽe, ora pro nobis.
+V. Sancte Matthía, ora pro nobis.
+V. Sancte Bárnaba, ora pro nobis.
+V. Sancte Marce, ora pro nobis.
+V. Sancte Luca, ora pro nobis.
+V. Omnes sancti Discípuli Dómini, oráte pro nobis.
+V. Omnes sancti Innocéntes, oráte pro nobis.
+V. Sancte Stéphane, ora pro nobis.
+V. Sancte Clemens, ora pro nobis.
+V. Sancte Cornéli, ora pro nobis.
+V. Sancte Cypriáne, ora pro nobis.
+V. Sancte Lauréntii, ora pro nobis.
+V. Sancte Vincénti, ora pro nobis.
+V. Sancte Dionýsi, cum sóciis tuis, oráte pro nobis.
+V. Sancte Maurítii, cum sóciis tuis, oráte pro nobis.
+V. Sancte Januári, cum sóciis tuis, oráte pro nobis.
+V. Sancti Fabiáne et Sebastiáne, oráte pro nobis.
+V. Sancti Cosma et Damiáne, oráte pro nobis.
+V. Sancte Thoma, ora pro nobis.
+V. Sancte Petre, ora pro nobis.
+V. Sancte Joánnes, cum sóciis tuis, oráte pro nobis.
+V. Omnes sancti Mártyres, oráte pro nobis.
+V. Sancte Silvéster, ora pro nobis.
+V. Sancte Gregóri, ora pro nobis.
+V. Sancte Pie, ora pro nobis.
+V. Sancte Ambrósi, ora pro nobis.
+V. Sancte Augustíne, ora pro nobis.
+V. Sancte Hierónyme, ora pro nobis.
+V. Sancte Hilári, ora pro nobis.
+V. Sancte Martíne, ora pro nobis.
+V. Sancte Nicoláe, ora pro nobis.
+V. Sancte Antoníne, ora pro nobis.
+V. Sancte Pater Domínice, ora pro nobis.
+V. Sancte Pater Domínice, ora pro nobis.
+V. Sancte Albérte, ora pro nobis.
+V. Sancte Thoma, ora pro nobis.
+V. Sancte Vincénti, ora pro nobis.
+V. Sancte Hyacínthe, ora pro nobis.
+V. Sancte Raymúnde, ora pro nobis.
+V. Sancte Ludovíce, ora pro nobis.
+V. Sancte Antóni, ora pro nobis.
+V. Sancte Benedícte, ora pro nobis.
+V. Sancte Bernárde, ora pro nobis.
+V. Sancte Francísce, ora pro nobis.
+V. Omnes sancti Confessóres, oráte pro nobis.
+V. Sancta Anna, ora pro nobis.
+V. Sancta María Magdaléna, ora pro nobis.
+V. Sancta Martha, ora pro nobis.
+V. Sancta Felícitas, ora pro nobis.
+V. Sancta Perpétua, ora pro nobis.
+V. Sancta Agatha, ora pro nobis.
+V. Sancta Lúcia, ora pro nobis.
+V. Sancta Agnes, ora pro nobis.
+V. Sancta Cæcília, ora pro nobis.
+V. Sancta Catharína, ora pro nobis.
+V. Sancta Margaríta, ora pro nobis.
+V. Sancta Ursula, cum sodálibus tuis, oráte pro nobis.
+V. Sancta Catharína, ora pro nobis.
+V. Sancta Rosa, ora pro nobis.
+V. Sancta Agnes, ora pro nobis.
+V. Sancta Catharína, ora pro nobis.
+V. Sancta Margaríta, ora pro nobis.
+V. Omnes sanctæ Vírgines et Víduæ, oráte pro nobis.
+V. Omnes Sancti, oráte pro nobis.
+V. Propítius esto, parce nobis, Dómine.
+V. Propítius esto, exáudi nos, Dómine.
+V. A damnatióne perpétua, líbera nos, Dómine.
+V. A subitánea et improvísa morte, líbera nos, Dómine.
+V. Ab imminéntibus peccatórum nostrórum perículis, líbera nos, Dómine.
+V. Ab infestatiónibus dæmonum, líbera nos, Dómine.
+V. Ab omni immundítia mentis et córporis, líbera nos, Dómine.
+V. Ab ira, et ódio, et omni mala voluntáte, líbera nos, Dómine.
+V. Ab immúndis cogitatiónibus, líbera nos, Dómine.
+V. A cæcitáte cordis, líbera nos, Dómine.
+V. A fúlgure et tempestáte, líbera nos, Dómine.
+V. A peste, fame et bello, líbera nos, Dómine.
+V. A flagéllo terræmótus, líbera nos, Dómine.
+V. Ab omni malo, líbera nos, Dómine.
+V. Per mystérium sanctæ incarnatiónis tuæ, líbera nos, Dómine.
+V. Per passiónem et crucem tuam, líbera nos, Dómine.
+V. Per gloriósam resurrectiónem tuam, líbera nos, Dómine.
+V. Per admirábilem ascensiónem tuam, líbera nos, Dómine.
+V. Per grátiam Sancti Spíritus Parácliti, líbera nos, Dómine.
+V. In die judícii, líbera nos, Dómine.
+V. Peccatóres, te rogámus, audi nos.
+V. Ut pacem nobis dones, te rogámus, audi nos.
+V. Ut misericórdia et píetas tua nos custódiat, te rogámus, audi nos.
+V. Ut Ecclésiam tuam sanctam régere et conserváre dignéris, te rogámus, audi nos.
+V. Ut Domnum apostólicum, et omnes gradus Ecclésiæ, in sancta religióne conserváre dignéris, te rogámus, audi nos.
+V. Ut epíscopos et prælátos nostros, et cunctas congregatiónes illis commíssas, in tuo sancto servítio conserváre dignéris, te rogámus, audi nos.
+V. Ut inimícos sanctæ Ecclésiæ humiliáre dignéris, te rogámus, audi nos.
+V. Ut régibus et princípibus nostris pacem et veram concórdiam atque victóriam donáre dignéris, te rogámus, audi nos.
+V. Ut cunctum pópulum christiánum pretióso sánguine tuo redémptum conserváre dignéris, te rogámus, audi nos.
+V. Ut omnes errántes ad unitátem Ecclésiæ revocáre, et infidéles univérsos ad Evangélii lumen perdúcere dignéris, te rogámus, audi nos.
+V. Ut ómnibus benefactóribus nostris sempitérna bona retríbuas, te rogámus, audi nos.
+V. Ut ánimas nostras, et paréntum nostrórum, ab ætérna damnatióne erípias, te rogámus, audi nos.
+V. Ut fructus terræ dare et conserváre dignéris, te rogámus, audi nos.
+V. Ut óculos misericórdiæ tuæ super nos redúcere dignéris, te rogámus, audi nos.
+V. Ut obséquium servitútis nostræ rationábile fácias, te rogámus, audi nos.
+V. Ut mentes nostras ad cæléstia desidéria érigas, te rogámus, audi nos.
+V. Ut misérias páuperum et captivórum intuéri et releváre dignéris, te rogámus, audi nos.
+V. Ut loca nostra et omnes habitántes in eis visitáre et consolári dignéris, te rogámus, audi nos.
+V. Ut civitátem istam et omnem pópulum ejus protégere et conserváre dignéris, te rogámus, audi nos.
+V. Ut omnes fidéles navigántes et itinerántes ad portum salútis perdúcere dignéris, te rogámus, audi nos.
+V. Ut reguláribus disciplínis nos instrúere dignéris, te rogámus, audi nos.
+V. Ut ómnibus fidélibus defúnctis réquiem ætérnam dones, te rogámus, audi nos.
+V. Ut nos exaudíre dignéris, te rogámus, audi nos.
+V. Fili Dei, te rogámus, audi nos.
+V. Agnus Dei, qui tollis peccáta mundi,
+R. Parce nobis, Dómine.
+V. Agnus Dei, qui tollis peccáta mundi,
+R. Exáudi nos, Dómine.
+V. Agnus Dei, qui tollis peccáta mundi,
+R. Miserére nobis.
+
+[Introitus]
+!Introitus non dicitur: finitis Litaniis, chorus cantat Kýrie, eléison, et sacerdos Missam more solito incipit. Cum incipitur Glória in excélsis, campanæ pulsantur.
+
+[Oratio]
+Deus, qui hanc sacratíssimam noctem glória domínicæ Resurrectiónis illústras: consérva in nova famíliæ tuæ progénie adoptiónis spíritum, quem dedísti; ut, córpore et mente renováti, puram tibi exhíbeant servitútem.
+$Per eumdem
+
+[Lectio]
+Léctio Epístolæ beáti Pauli Apóstoli ad Colossénses.
+!Col 3:1-4
+Fratres: si consurrexístis cum Christo, quæ sursum sunt quǽrite, ubi Christus est in déxtera Dei sedens: quæ sursum sunt sápite, non quæ super terram. Mórtui enim estis, et vita vestra est abscóndita cum Christo in Deo. Cum Christus apparúerit, vita vestra: tunc et vos apparébitis cum ipso in glória.
+
+[Graduale]
+Allelúja.
+V. Confitémini Dómino, quóniam bonus: quóniam in sǽculum misericórdia eius.
+!Tractus
+V. Laudáte Dominum omnes gentes: et collaudáte eum, omnes pópuli.
+V. Quóniam confirmáta est super nos misericórdia eius: et véritas Dómini manet in ætérnum.
+
+[Evangelium]
+!Ad Evangelium non portantur luminaria, sed tantum incensum.
+Sequéntia ++ sancti Evangélii secúndum Matthǽum.
+!Matt 28:1-7
+Véspere autem sábbati, quæ lucéscit in prima sábbati, venit María Magdaléne, et áltera María vidére sepúlcrum. Et ecce terræmótus factus est magnus. Angelus enim Dómini descéndit de cælo: et accédens revólvit lápidem, et sedébat super eum: erat autem aspéctus eius sicut fulgur: et vestiméntum eius sicut nix. Præ timóre autem eius extérriti sunt custódes, et factu sunt velut mórtui. Respóndens autem Angelus, dixit muliéribus: «Nolíte timére vos: scio enim, quod Iesum, qui crucifíxus est, quǽritis: non est hic: surréxit enim, sicut dixit. Veníte, et vidéte locum, ubi pósitus erat Dóminus. Et cito eúntes dícite discípulis eius, quia surréxit et ecce præcédit vos in Galilǽam: ibi eum vidébitis. Ecce prædíxi vobis».
+
+[Offertorium]
+!Non dicitur antiphona ad Offertorium, sed Súscipe, et cetera.
+
+[Secreta]
+Súscipe, quǽsumus, Dómine, preces pópuli tui cum oblatiónibus hostiárum: ut paschálibus initiáta mystériis, ad æternitátis nobis medélam, te operánte, profíciant.
+$Per Dominum
+
+[Communicantes]
+Communicántes, et noctem sacratíssimam celebrántes Resurrectiónis Dómini nostri Iesu Christi secúndum carnem: sed et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genitrícis eiúsdem Dei et Dómini nostri Iesu Christi: sed et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, Jacóbi, Joánnis, Thomæ, Jacóbi, Philíppi, Bartholomǽi, Matthǽi, Simónis et Tháddæi: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Joánnis et Pauli, Cosmæ et Damiáni: et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio. (Jungit manus) Per eúndem Christum, Dóminum nostrum. Amen.
+v. Hanc ígitur oblatiónem servitútis nostræ, sed et cunctæ famíliæ tuæ, quam tibi offérimus pro his quoque, quos regeneráre dignátus es ex aqua, et Spíritu Sancto, tríbuens eis remissiónem ómnium peccatórum, quǽsumus Dómine, ut placátus accípias: diésque nostros in tua pace dispónas, atque ab ætérna damnatióne nos éripi, et in electórum tuórum iúbeas grege numerári. Per Christum Dóminum nostrum. Amen.
+v.Quam oblatiónem tu, Deus, in ómnibus, quǽsumus, (Signat ter super Oblata,) bene + díctam, adscríp + tam, ra + tam, rationábilem, acceptabilémque fácere dignéris: (Signat semel super Hostiam,) ut nobis Cor + pus, (et semel super Calicem,) et San + guis fiat dilectíssimi Fílii tui, (Jungit manus,) Dómini nostri Jesu Christi.
+v. Qui prídie quam paterétur, (Accipit Hostiam,) accépit panem in sanctas ac venerábiles manus suas, (Elevat oculos ad cælum,) elevátis óculis in cælum ad te Deum, Patrem suum omnipoténtem, (Caput inclinat,) tibi grátias agens, (Signat super Hostiam,) bene + díxit, fregit, dedítque discípulis suis, dicens: Accípite, et manducáte ex hoc omnes.
+
+[Communio]
+!Agnus Dei non dicitur. Statim post Communionem dicuntur Laudes:
+! Post sumptionem Sacramenti, distributio Communionis, purificatio et ablutio fiunt more solito; deinde pro LAUDIBUS dominicæ Resurrectionis in choro cantatur antiphona:
+Ant. Allelúia, allelúia, allelúia.
+!Psalmus 150.
+(150:1) Laudáte Dóminum in sanctis eius * laudáte eum in firmaménto virtútis eius.
+(150:2) Laudáte eum in virtútibus eius, * laudáte eum secúndum multitúdinem magnitúdinis eius.
+(150:3) Laudáte eum in sono tubæ, * laudáte eum in psaltério, et cíthara.
+(150:4) Laudáte eum in týmpano, et choro: * laudáte eum in chordis et órgano.
+(150:5) Laudáte eum in cýmbalis benesonántibus: laudáte eum in cýmbalis iubilatiónis: * omnes spíritus laudet Dóminum.
+V. Glória Patri, et Fílio, * et Spirítui Sancto.
+R. Sicut erat in princípio, et nunc, et semper, * et in sǽcula sæculórum. Amen.
+Ant. Allelúia, allelúia, allelúia.
+! Capitulum, hymnus et versus non dicuntur, sed statim celebrans in cantu incipit antiphonam ad Benedíctus.
+Ant. Et valde mane una sabbatórum, véniunt ad monuméntum, orto iam sole, allelúia.
+! Deinde cantatur Benedíctus, cum Glória Patri in fine, et fit incensatio, ut alias in Laudibus.
+! Benedictus
+r. Benedíctus + Dóminus, Deus Israël: * quia visitávit, et fecit redemptiónem plebis suæ:
+r. Et eréxit cornu salútis nobis: * in domo David, púeri sui.
+r. Sicut locútus est per os sanctórum, * qui a sǽculo sunt, prophetárum ejus:
+r. Salútem ex inimícis nostris, * et de manu ómnium, qui odérunt nos.
+r. Ad faciéndam misericórdiam cum pátribus nostris: * et memorári testaménti sui sancti.
+r. Jusjurándum, quod jurávit ad Ábraham patrem nostrum, * datúrum se nobis:
+r. Ut sine timóre, de manu inimicórum nostrórum liberáti, * serviámus illi.
+r. In sanctitáte, et justítia coram ipso, * ómnibus diébus nostris.
+r. Et tu, puer, Prophéta Altíssimi vocáberis: * præíbis enim ante fáciem Dómini, paráre vias ejus:
+r. Ad dandam sciéntiam salútis plebi ejus: * in remissiónem peccatórum eórum:
+r. Per víscera misericórdiæ Dei nostri: * in quibus visitávit nos, óriens ex alto:
+r. Illumináre his, qui in ténebris, et in umbra mortis sedent: * ad dirigéndos pedes nostros in viam pacis.
+r. Glória Patri, et Fílio, * et Spirítui Sancto.
+r. Sicut erat in princípio, et nunc, et semper, * et in sǽcula sæculórum. Amen.
+Ant. Et valde mane una sabbatórum, véniunt ad monuméntum, orto iam sole, allelúia.
+
+[Postcommunio]
+Spíritum nobis, Dómine, tuæ caritátis infúnde: ut, quos sacraméntis Paschálibus satiásti tua fácias pietáte concórdes.
+$Per Dominum eiusdem
