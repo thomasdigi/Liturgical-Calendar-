@@ -34,3 +34,8 @@ Lætáre, mater nostra: quia dabit Dóminus cápiti tuo augménta gratiárum, et
 Súpplices te rogámus, omnípotens Deus: ut hæc sacraménta, quæ súmpsimus, per sacrosánctæ Fílii tui corónæ, cujus solémnia recensémus, virtútem, nobis profíciant ad salútem.
 $Per eumdem
 
+[Evangelium]
+Sequéntia ++ sancti Evangélii secúndum Joánnem
+!Joann 19:1-5
+In illo témpore: Apprehéndit Pilátus Jesum, et flagellávit. Et mílites plecténtes corónam de spinis, imposuérunt cápiti ejus: et veste purpúrea circumdedérunt eum. Et veniébant ad eum, et dicébant: Ave, rex Judæórum: et dabant ei álapas. Exívit ergo íterum Pilátus foras, et dicit eis: Ecce addúco vobis eum foras, ut cognoscátis quia nullam invénio in eo causam. (Exívit ergo Jesus portans corónam spíneam, et purpúreum vestiméntum.) Et dicit eis: Ecce homo.
+

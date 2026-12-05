@@ -125,9 +125,12 @@ Cistercian Mass only, never for the Office (see `scripts/perl/LocalTexts.pm`). O
 that site is used; the English is the Douay-Rheims for Scripture and translated for this app for the
 rest (its German is under copyright and isn't used).
 
-- Holy Week keeps Divinum Officium's Roman texts (before 1955). `missa/<language>/TemporaCist/
-  Quad6-4…6.txt` makes the Mass read them on Holy Thursday, Good Friday and Holy Saturday (it read
-  the Breviary's file for those days and showed Palm Sunday's Mass).
+- Holy Week keeps Divinum Officium's Roman texts (before 1955), with the Missal's collects on Monday
+  and Tuesday. `missa/<language>/TemporaCist/Quad6-0…6.txt` makes the Mass read them (it read the
+  Breviary's files for those days: Palm Sunday showed the Gospel of the blessing of palms, Holy
+  Thursday to Saturday Palm Sunday's Mass).
+- Where Divinum Officium gives a Mass part in Latin only, or takes an Office lesson for the Gospel
+  (the Crown of Thorns, 11 August; 7 October), the English (Douay-Rheims) or the Gospel is added.
 - Not entered: the dedication of Mariawald's own church, and the anniversary Masses for the dead.
 - The vigil of the Immaculate Conception (7 December) takes the Mass of the Sunday before
   (`{Dominica}` in its file); the three Masses of Christmas are those of Divinum Officium.
