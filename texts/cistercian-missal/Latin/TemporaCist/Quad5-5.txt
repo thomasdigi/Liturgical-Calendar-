@@ -1,0 +1,24 @@
+[Graduale]
+!Ps 44:5
+Dolorósa et lacrimábilis es, Virgo María, stans juxta Crucem Dómini Jesu, Fílii tui, Redemptóris.
+V. Virgo, Dei Génitrix, quem totus non capit orbis, hoc crucis fert supplícium, auctor vitæ factus homo.
+Stabat sancta María, cæli Regína et mundi Dómina, juxta Crucem Dómini nostri Jesu Christi dolorósa.
+!Lam 1:12
+V. O vos omnes, qui transítis per viam, atténdite et vidéte, si est dolor sicut dolor meus.
+Dolorósa et lacrimábilis es, Virgo María, stans juxta Crucem Dómini Jesu, Fílii tui, Redemptóris.
+V. Virgo, Dei Génitrix, quem totus non capit orbis, hoc crucis fert supplícium, auctor vitæ factus homo.
+Allelúja, allelúja.
+!Joann 19
+V. Stabat sancta María, cæli Regína, et mundi Dómina, juxta Crucem Dómini nostri Jesu Christi dolorósa. Allelúja.
+
+[GradualeP]
+Allelúja, allelúja.
+!Joann 19
+V. Stabat sancta María, cæli Regína, et mundi Dómina, juxta Crucem Dómini nostri Jesu Christi dolorósa.
+!Lam 1:12
+V. O vos omnes, qui transítis per viam, atténdite, et vidéte, si est dolor sicut dolor meus. Allelúja.
+
+[Offertorium]
+!Jer 18:20
+Recordáre, Virgo Mater Dei, dum stéteris in conspéctu Dómini, ut loquáris pro nobis bona, et ut avértat indignatiónem suam a nobis.
+

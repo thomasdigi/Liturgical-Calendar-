@@ -1,0 +1,8 @@
+[Oratio]
+Adésto, Dómine, supplicatiónibus nostris, quas in beáti Galgani Confessóris tui solemnitáte deférimus: ut, qui nostræ justítiæ fidúciam non habémus, ejus, qui tibi plácuit, précibus adjuvémur.
+$Per Dominum
+
+[Postcommunio]
+Quǽsumus, omnípotens Deus: ut, qui cæléstia aliménta percépimus, intercedénte beáto Galgano Confessóre tuo, per hæc contra ómnia advérsa muniámur.
+$Per Dominum
+

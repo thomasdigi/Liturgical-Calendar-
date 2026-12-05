@@ -1,0 +1,12 @@
+[Oratio]
+D Exáudi, Dómine, pópulum tuum tota tibi mente súbditum: et beáti Martini, Abbátis, supplicatióne custódi; ut córpore et corde protéctus, quod pie credit, áppetat, et quod juste sperat, obtíneat.
+$Per Dominum
+
+[Secreta]
+Sacris Altáribus, Dómine, hóstias superpósitas sanctus Martinus, Abbas, quǽsumus, in salúte nobis proveníre depóscat.
+$Per Dominum
+
+[Postcommunio]
+Prótegat nos, Dómine, cum tui perceptióne Sacraménti beátus Martinus, Abbas, pro nobis intercedéndo: ut et conversatiónis ejus experiámur insígnia, et intercessiónis percipiámus suffrágia.
+$Per Dominum
+

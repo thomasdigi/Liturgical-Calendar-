@@ -25,4 +25,19 @@ describe('the Cistercian Mass and Office', () => {
     const t = text(await page('2027-08-20', 'mass', 'cav'));
     expect(t).toContain('Bernárdus');
   });
+
+  it('the Mass has the texts of the Cistercian Missal (St Bernard, Christmas, 7 December)', async () => {
+    const bernard = text(await page('2027-08-20', 'mass', 'cav'));
+    expect(bernard).toContain('In médio Ecclesiæ');
+    for (const date of ['2026-12-07', '2026-12-25', '2027-08-26', '2027-03-26']) {
+      const t = text(await page(date, 'mass', 'cav'));
+      expect(t).not.toMatch(/missing/);
+    }
+  });
+
+  it('Good Friday is the Mass of the Presanctified, not Palm Sunday', async () => {
+    const t = text(await page('2027-03-26', 'mass', 'cav'));
+    expect(t).toContain('Exodi 12');
+    expect(t).not.toContain('Dómine, ne longe');
+  });
 });

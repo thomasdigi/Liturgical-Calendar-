@@ -127,6 +127,17 @@ require DivinumOfficium::RunTimeOptions;
       @lines = @lines ? merge(\@lines, \@ours) : @ours;
     }
     @lines = dominican($rel, @lines) if $rel && ($main::version // '') =~ /Praedicatorum/;
+    # The Cistercian Mass: the texts of the Cistercian Missal where they differ from what Divinum
+    # Officium gives (texts/cistercian-missal/<language>/<file>, by the file the Mass reads for
+    # the day, whether in missa/ or in horas/), for the Mass only.
+    if ($root && $rel && ($main::version // '') =~ /Cisterciensis/ && $0 =~ /missa\.pl$/
+      && $rel =~ m{^(?:horas|missa)/([^/]+)/(.+)$} && -e "$root/cistercian-missal/$1/$2") {
+      my @ours = $original->("$root/cistercian-missal/$1/$2");
+      # "{Dominica}": the Sunday of the week (e.g. "Adv2-0"), for a day whose Mass is the Sunday's.
+      my $sunday = ($main::dayname[0] // '') . '-0';
+      s/\{Dominica\}/$sunday/g for @ours;
+      @lines = @lines ? merge(\@lines, \@ours) : @ours;
+    }
     return @lines;
   };
 }
@@ -146,6 +157,14 @@ if ($root && $ENV{DO_CGI}) {
       if (-d $path) { push @todo, $path; next; }
       next unless $name =~ /\.txt$/;
       my $rel = substr($path, length($root) + 1);
+      # The Cistercian Missal's texts (see do_read): a file Divinum Officium lacks (a translation, or
+      # one of the three Masses of Christmas) gets an empty file in missa/ (read by the Mass only),
+      # unless it has one in missa/ or horas/.
+      if ($rel =~ m{^cistercian-missal/([^/]+)/(.+)$}) {
+        my ($lang, $path) = ($1, $2);
+        next if -e "$www/missa/$lang/$path" || -e "$www/horas/$lang/$path" || !-d "$www/missa/$lang";
+        $rel = "missa/$lang/$path";
+      }
       next unless $rel =~ m{^(?:horas|missa|Tabulae)/};
       my $target = "$www/$rel";
       next if -e $target;

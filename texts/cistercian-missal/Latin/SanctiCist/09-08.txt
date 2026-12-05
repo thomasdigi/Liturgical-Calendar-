@@ -1,0 +1,21 @@
+[Introitus]
+v. Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Maríæ Vírginis: de cujus Nativitáte gaudent Angeli, et colláudant Fílium Dei.
+!Ps 44:2
+Eructávit cor meum verbum bonum: dico ego ópera mea Regi.
+&Gloria
+v. Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Maríæ Vírginis: de cujus Nativitáte gaudent Angeli, et colláudant Fílium Dei.
+
+[Lectio]
+Lectio libri Sapiéntiæ
+!Eccli 24
+Ego quasi vitis fructificávi suavitátem odóris: et flores mei fructus honóris et honestátis. Ego mater pulchræ dilectiónis, et timóris, et agnitiónis, et sanctæ spei. In me grátia omnis viæ et veritátis, in me omnis spes vitæ et virtútis. Transíte ad me omnes qui concupíscitis me, et a generatiónibus meis implémini: Spíritus enim meus super mel dulcis, et hæréditas mea super mel et favum. Memória mea in generatiónes sæculórum. Qui edunt me, adhuc esúrient: et qui bibunt me, adhuc sítient. Qui audit me, non confundétur: et qui operántur in me, non peccábunt: Qui elúcidant me, vitam ætérnam habébunt.
+
+[Graduale]
+!Ps 44
+Propter veritátem et mansuetúdinem, et justítiam: et dedúcet te mirabíliter déxtera tua. Audi fília, et vide, et inclína aurem tuam: quia concupívit Rex spéciem tuam.
+Allelúja, allelúja.
+V. Natívitas gloriósæ Vírginis Maríæ, ex sémine Abrahæ, ortæ de tribu Juda, clara ex stirpe David. Allelúja.
+
+[Communio]
+@Commune/C11
+

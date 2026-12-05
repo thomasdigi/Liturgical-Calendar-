@@ -1,0 +1,28 @@
+[Introitus]
+v. Gaudeámus omnes in Dómino diem festum celebrántes sub honóre beátæ Maríæ Vírginis: de cujus Visitatióne gaudent Angeli et colláudant Fílium Dei.
+!Ps 44:2
+Eructávit cor meum verbum bonum: dico ego ópera mea Regi.
+&Gloria
+v. Gaudeámus omnes in Dómino diem festum celebrántes sub honóre beátæ Maríæ Vírginis: de cujus Visitatióne gaudent Angeli et colláudant Fílium Dei.
+
+[Graduale]
+!Ps 44
+Propter veritátem, et mansuetúdinem, et justítiam: et dedúcet te mirabíliter déxtera tua.
+V. Audi, fília, et vide, et inclína aurem tuam: quia concupívit Rex spéciem tuam.
+Allelúja, allelúja.
+V. Ave stillans melle alvearium; ave veri Salomónis férculum; ave Verbi Dei tu sacrárium; ave Deitátis receptaculum, María. Alllelluja.
+
+[Offertorium]
+Felix namque es, sacra Virgo María, et omni laude digníssima: quia ex et ortus est sol justítæ, Christus Deus noster, allelúja.
+
+[Secreta]
+Omnípotens sempitérne Deus, qui curam de ómnibus in te confidéntibus semper habes: præsta, quǽsumus; ut, per oblatiónem, quam tibi offérimus, visitatiónem spirituálem beátæ Maríæ Vírginis in nostris necessitátibus sentiámus.
+$Per Dominum
+
+[Postcommunio]
+Omnípotens sempitérne Deus, qui commemoratiónem beátæ Maríæ Vírginis Matris Fílii tui Dómini nostri Jesu Christi fíeri voluísti, præsta, quǽsumus; ut per mérita Visitatiónis ipsíus, ætérni convívii partícipes efficiámur.
+$Per eumdem
+
+[Communio]
+@Commune/C11
+

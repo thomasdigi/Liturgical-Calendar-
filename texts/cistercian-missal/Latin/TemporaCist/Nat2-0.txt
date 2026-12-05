@@ -1,0 +1,44 @@
+[Introitus]
+!Phil 2:10-11
+v. In Nómine Jesu omne genu flectátur, cæléstium, terréstrium et infernórum: et omnis lingua confiteátur, quia Dóminus Jesus Christus in gloria est Dei Patris.
+!Ps 134:3
+Laudáte Dominum, quia bonus Dóminus: psállite Nómini ejus, quóniam suáve.
+&Gloria
+v. In Nómine Jesu omne genu flectátur, cæléstium, terréstrium et infernórum: et omnis lingua confiteátur, quia Dóminus Jesus Christus in gloria est Dei Patris.
+
+[Graduale]
+!Ps 144:18
+Prope est Dóminus ómnibus invocántibus Jesum: ómnibus qui ínvocant eum in veritáte.
+V. Laudem Dómini loquétur os meum: et benedícat omnis caro Nomen sanctum ejus.
+Allelúja, allelúja.
+!Ps 112:1
+V. Laudáte púeri Dominum: laudáte Nomen Dómini benedíctum, ex hoc nunc, et usque in sǽculum. Allelúja.
+
+[Tractus]
+!Ps 144:18
+Dómine, Deus virtútum, convérte nos: et osténde fáciem tuam, et salvi érimus: sonet vox tua in áuribus meis. Vox enim tua dulcis, et fácies tua decóra nimis.
+!Cant 1:2
+V. Óleum effúsum nomen tuum, Jesu: ídeo adolescéntulæ dilexérunt te.
+
+[GradualeP]
+Allelúja, allelúja.
+!Ps 144:21
+V. Laudem Dómini loquétur os meum, et benedícat omnis caro Nomen sanctum ejus. Allelúja.
+V. Laudáte púeri Dominum: laudáte Nomen Dómini. Sit Nomen Dómini benedíctum, ex hoc nunc, et usque in sǽculum. Allelúja.
+
+[Offertorium]
+!Ps 134:3, 6
+Laudáte Dominum, quia benígnus est, psállite Nómini ejus, quóniam suáve est: ómnia quæcúmque vóluit, fecit in cælo et in terra.
+
+[Secreta]
+In veneratióne Nóminis dilectíssimi Fílii tui Dómini nostri Jesu Christi, tibi, Deus Pater misericordiárum, devótis méntibus hóstias immolámus, supplíciter deprecántes, ut eárum virtúte cunctis egéntibus præstétur auxílium, et in eódem Nómine delectantes, salutárem sui propósiti consequántur efféctum.
+$Per eumdem
+
+[Communio]
+!Ps 9:2-3
+Narrábo ómnia mirabília tua: lætábor, et exsultábo in te: psallam nómini tuo, Altíssime.
+
+[Postcommunio]
+Sacrosáncta mystéria, quæ súmpsimus, Dómine, in honórem suavissimi Nóminis Jesu Christi Fílii tui, increménta spirituális exultatiónis nobis accumulent, et afféctum nostrum ad hoc salutíferum Nomen accéndant, et ad jubilandum in Jesu Salvatóre nostro tota mentis intentióne promoveant.
+$Per eumdem
+

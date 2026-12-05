@@ -114,6 +114,28 @@ So the Mass is that of the Dominican calendar, with the Dominican Order of Mass,
 the Dominican Missal where they have been entered, otherwise of the Roman Missal, and the collects of
 the Dominican Breviary.
 
+## The Cistercian Missal (`cistercian-missal/`)
+
+The Mass of the two Cistercian versions (the 1951 calendar and Mariawald's) follows the Cistercian
+calendar and Breviary of Divinum Officium. Where the *Cistercian Missal* (as kept at Mariawald
+Abbey, mariawalder-messbuch.de) has other texts than the Roman Missal, they are in
+`cistercian-missal/<language>/<file>`, under the name of the file the Mass reads for that day
+(`SanctiCist/…`, `TemporaCist/…`, `Sancti/…`, `Tempora/…`, `CommuneCist/…`). They are read for the
+Cistercian Mass only, never for the Office (see `scripts/perl/LocalTexts.pm`). Only the Latin of
+that site is used; the English is the Douay-Rheims for Scripture and translated for this app for the
+rest (its German is under copyright and isn't used).
+
+- Holy Week keeps Divinum Officium's Roman texts (before 1955). `missa/<language>/TemporaCist/
+  Quad6-4…6.txt` makes the Mass read them on Holy Thursday, Good Friday and Holy Saturday (it read
+  the Breviary's file for those days and showed Palm Sunday's Mass).
+- Not entered: the dedication of Mariawald's own church, and the anniversary Masses for the dead.
+- The vigil of the Immaculate Conception (7 December) takes the Mass of the Sunday before
+  (`{Dominica}` in its file); the three Masses of Christmas are those of Divinum Officium.
+- Octave days (1951) take the feast's Mass; parts the feast takes from a common are named in its
+  file (`@Commune/…`). The commons of martyrs in Eastertide take the Roman ones (Protexisti;
+  Sancti tui).
+- Languages other than Latin and English show Divinum Officium's texts beside them.
+
 ## Sources of the translations here
 
 - English (`missa/English/…`, `horas/English/…`): Scripture from the Douay-Rheims; the prayers

@@ -1,0 +1,6 @@
+[Rule]
+Gloria
+Credo
+Prefatio=Nat
+celebranda aut missa prima aut missa secunda aut missa tertia
+

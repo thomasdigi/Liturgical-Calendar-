@@ -1,0 +1,12 @@
+[Oratio]
+Infirmitátem nostram réspice, omnípotens Deus: et, quia pondus propriæ actiónis gravat, beáti Hygini, Mártyris tui atque Pontíficis, intercéssio gloriósa nos prótegat.
+$Per Dominum
+
+[Secreta]
+Hóstias tibi, Dómine, beáti Hygini, Mártyris tui atque Pontíficis dicátas méritis, benígnus assúme: et ad perpétuum nobis tríbue proveníre subsídium.
+$Per Dominum
+
+[Postcommunio]
+Refécti participatióne múneris sacri, quǽsumus, Dómine, Deus noster: ut, cujus exséquimur cultum, intercedénte beáto Hygíno, Mártyre tuo atque Pontífice, sentiámus efféctum.
+$Per Dominum
+

@@ -103,13 +103,19 @@ export function refreshForLocalTexts({ dryRun = false } = {}): { changed: string
   if (!changed.length) return { changed, removed: 0, byLang, done };
 
   // For each changed file: the languages it is for, its Latin lines, and its date if it has one.
-  const wanted: { langs: Set<string>; secs: string[][]; latin: string[]; date?: string; all: boolean; version?: string }[] = [];
+  const wanted: { langs: Set<string>; secs: string[][]; latin: string[]; date?: string; all: boolean; versions?: string[] }[] = [];
   for (const f of changed) {
     const [kind, folder, ...rest] = f.split('/');
     // The Dominican Order of Mass (see LocalTexts.pm) is read for that Mass only, in every language
     // (the English one where there is none in the language): all its days are made again, no others.
     if (kind === 'missa' && rest.join('/') === 'Ordo/OrdoOP.txt') {
-      wanted.push({ langs: new Set(LANGUAGES.map((l) => l.id)), secs: [], latin: [], all: true, version: 'op1962' });
+      wanted.push({ langs: new Set(LANGUAGES.map((l) => l.id)), secs: [], latin: [], all: true, versions: ['op1962'] });
+      continue;
+    }
+    // The Cistercian Missal's texts (see LocalTexts.pm) are read for the Cistercian Mass only:
+    // all its days are made again, in every language, no others.
+    if (kind === 'cistercian-missal') {
+      wanted.push({ langs: new Set(LANGUAGES.map((l) => l.id)), secs: [], latin: [], all: true, versions: ['c1951', 'cav'] });
       continue;
     }
     const langs = new Set(folder === 'Latin' ? LANGUAGES.map((l) => l.id) : LANGUAGES.filter((l) => l.do === folder).map((l) => l.id));
@@ -120,7 +126,9 @@ export function refreshForLocalTexts({ dryRun = false } = {}): { changed: string
     const latin = secs.flat();
     const date = /^Sancti\/(\d\d-\d\d)/.exec(rest.join('/'))?.[1];
     // Neither its Latin nor its date to go by: every day in its languages is made again.
-    wanted.push({ langs, secs, latin, date, all: !latin.length && !date });
+    // A Cistercian file (…Cist/) is read by the Cistercian versions only.
+    const versions = /Cist$/.test(rest[0] ?? '') ? ['c1951', 'cav'] : undefined;
+    wanted.push({ langs, secs, latin, date, all: !latin.length && !date, versions });
   }
 
   // The built Latin days, and the text of each (read once per pass, not kept: there are many).
@@ -156,7 +164,7 @@ export function refreshForLocalTexts({ dryRun = false } = {}): { changed: string
     let text = '';
     const hit = new Set<string>();
     for (const w of wanted) {
-      if (w.version && w.version !== ver) continue;
+      if (w.versions && !w.versions.includes(ver)) continue;
       let match = w.all || w.date === md;
       if (!match && w.latin.length) {
         text ||= dayText(dir);
