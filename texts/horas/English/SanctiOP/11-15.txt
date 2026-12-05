@@ -21,3 +21,11 @@ $Per eumdem
 [Postcommunio]
 By these holy things which we have received, O Lord, defend us from the assaults of the enemy: and, at the intercession of blessed Albert, Your Confessor and Bishop, grant us to breathe in everlasting peace.
 $Per Dominum
+
+[Offertorium]
+!Ps 88:25
+My faithfulness and My kindness shall be with him, and through My name shall his horn be exalted. (Alleluia.)
+
+[Communio]
+!Matt 25:20-23
+Master, you handed over to me five talents; behold, I have gained five others in addition. Well done, good and faithful servant; because you have been faithful over a few things, I will set you over many, enter into the joy of your master. (Alleluia.)

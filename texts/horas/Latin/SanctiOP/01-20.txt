@@ -1,0 +1,13 @@
+@Sancti/01-20
+
+[Oratio]
+Deus, qui beátos Mártyres tuos Fabiánum atque Sebastiánum virtúte constántiæ in passióne roborásti: ex eórum nobis imitatióne tríbue, pro amóre tuo próspera mundi despícere; et nulla eius advérsa formidáre.
+$Per Dominum
+
+[Secreta]
+Accépta sit in conspéctu tuo, Dómine, nostræ devotiónis oblátio, et eórum nobis fiat supplicatióne salutáris, pro quorum solemnitáte defértur.
+$Per Dominum
+
+[Postcommunio]
+Sacro múnere satiáti, súpplices te Dómine deprecámur: ut quod débitæ servitútis celebrámus offício; intercedéntibus beátis Martýribus tuis Fabiáno atque Sebastiáno, salvatiónis tuæ sentiámus augméntum.
+$Per Dominum

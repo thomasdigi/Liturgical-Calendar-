@@ -9,3 +9,25 @@ $Per Dominum
 [Postcommunio]
 Nourished with heavenly food, we humbly pray You, O Lord our God: that, at the intercession of blessed Martin, Confessor, on our behalf, we may ever be able to obey Your commandments.
 $Per Dominum
+
+[Introitus]
+!Ps 91:13-14
+v. The just man shall flourish like the palm tree, like a cedar of Lebanon shall he grow: planted in the house of the Lord, in the courts of the house of our God. (Alleluia, alleluia.) (Alleluia, alleluia.)
+It is good to give thanks to the Lord, to sing praise to Your name, Most High.
+&Gloria
+v. The just man shall flourish like the palm tree, like a cedar of Lebanon shall he grow: planted in the house of the Lord, in the courts of the house of our God. (Alleluia, alleluia.) (Alleluia, alleluia.)
+
+[Offertorium]
+!Ps 91:13
+The just shall flourish like the palm tree: he shall grow up like the cedar of Libanus. (Alleluia.)
+
+[Communio]
+!Matt 19:28, 29
+Amen I say to you that you, who have left all things and followed Me, shall receive a hundredfold, and shall possess life everlasting. (Alleluia.)
+
+[Graduale]
+!Ps 20:4, 3, 5
+O Lord, You welcomed him with goodly blessings, You placed on his head a crown of pure gold.
+V. He asked life of You: You gave him length of days forever and ever.
+Alleluia, alleluia.
+V. The just shall rejoice in the Lord, and shall hope in Him, and all the upright in heart shall be praised. Alleluia.

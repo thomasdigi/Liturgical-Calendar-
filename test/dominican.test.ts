@@ -129,6 +129,16 @@ describe('the Dominican Mass and Office', () => {
     expect(saturday).toContain('Sancte Pater Domínice');
   });
 
+  it('a saint "of the Common" has the Dominican Common of the Saint Dominic Missal, not the Roman one', async () => {
+    // St Vincent: No. 4 (Lætábitur), not the Roman Common of many martyrs (Intret).
+    const vincent = text(await page('2027-01-22', 'mass'));
+    expect(vincent).toMatch(/Lætábitur [ij]ustus in Dómino/);
+    expect(vincent).not.toContain('Intret in conspéctu');
+    expect(vincent).toContain('blessed Vincent');
+    // Bl. Martin de Porres: No. 13 (Justus ut palma).
+    expect(text(await page('2027-11-05', 'mass'))).toMatch(/[IJ]ustus ut palma florébit/);
+  });
+
   it('a Sunday with Dominican texts keeps the rest of its Mass (and its weekdays too)', async () => {
     // The 22nd and 13th Sundays after Pentecost: the Breviary has no file of them, so ours must
     // start from the Roman day's ("missing" was shown for the whole Mass).

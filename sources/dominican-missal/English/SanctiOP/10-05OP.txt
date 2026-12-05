@@ -9,3 +9,18 @@ $Per Dominum
 [Postcommunio]
 Having received the mysteries of Your Body and Blood, O Lord, we humbly pray that, at the intercession of Your servant Raymond, we may, after the dangers of this life, obtain eternal joys in heaven.
 $Qui vivis
+
+[Offertorium]
+!Ps 20:3-4
+You have granted him his heart’s desire, O Lord; You refused not the wish of his lips. You placed on his head a crown of pure gold. (Alleluia.)
+
+[Communio]
+!Matt 19:28, 29
+Amen I say to you that you, who have left all things and followed Me, shall receive a hundredfold, and shall possess life everlasting. (Alleluia.)
+
+[Graduale]
+!Ps 20:4, 3, 5
+O Lord, You welcomed him with goodly blessings, You placed on his head a crown of pure gold.
+V. He asked life of You: You gave him length of days forever and ever.
+Alleluia, alleluia.
+V. The just man shall blossom as the lily; and shall flourish forever before the Lord. Alleluia.

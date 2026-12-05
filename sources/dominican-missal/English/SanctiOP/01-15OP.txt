@@ -9,3 +9,17 @@ $Per Dominum
 [Postcommunio]
 O God, who willed that blessed Francis, while celebrating the sacred mysteries, should overflow with heavenly delights: grant us by his intercession that, refreshed with the Bread of Angels, we may learn to despise earthly things, and bravely to overcome all adversity.
 $Per Dominum
+
+[Introitus]
+!Ps 63:11
+v. The just shall rejoice in the Lord, and shall hope in Him, and all the upright in heart shall be praised. (Alleluia, alleluia.)
+Hear, O God, my prayer, when I make supplication to Thee: deliver my soul from the fear of the enemy.
+&Gloria
+v. The just shall rejoice in the Lord, and shall hope in Him, and all the upright in heart shall be praised. (Alleluia, alleluia.)
+
+[Graduale]
+!Ps 20:4, 3
+Thou hast set on his head a crown of precious stones.
+V. You have granted him his heart’s desire: You refused not the wish of his lips.
+Alleluia, alleluia.
+V. The just shall rejoice in the Lord, and shall hope in Him, and all the upright in heart shall be praised. Alleluia.

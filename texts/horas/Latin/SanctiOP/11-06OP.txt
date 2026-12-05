@@ -9,3 +9,25 @@ $Per Dominum
 [Postcommunio]
 Quǽsumus, omnípotens Deus: ut beatórum Mártyrum tuórum Hierónymi, Valentini, Francisci, Hyacinthi atque Sociórum cæléstibus mystériis celebráta sollémnitas indulgéntiam nobis tuæ propitiatiónis acquírat.
 $Per Dominum
+
+[Introitus]
+!Ps 78:11, 12, 10
+v. Intret in conspéctu tuo, Dómine, gémitus compeditórum: redde vicínis nostris séptuplum in sinu eórum: víndica sánguinem sanctórum tuórum, qui effúsus est.
+Deus venérunt Gentes in hæreditátem tuam, polluérunt templum sanctum tuum: posuérunt Jerúsalem in pomórum custódiam.
+&Gloria
+v. Intret in conspéctu tuo, Dómine, gémitus compeditórum: redde vicínis nostris séptuplum in sinu eórum: víndica sánguinem sanctórum tuórum, qui effúsus est.
+
+[Offertorium]
+!Ps 67:36
+Mirábilis Deus in sanctis suis, Deus Israël ipse dabit virtútem, et fortitúdinem plebi suæ, benedíctus Deus, allelúja.
+
+[Communio]
+!Ps 78:2
+Posuérunt mortália servórum tuórum, Dómine, escas volatílibus cæli: carnes sanctórum tuórum béstiis terræ: secúndum magnitúdinem bráchii tui, pósside fílios morte punitórum.
+
+[Graduale]
+!Ps 149:5
+Exsultábunt sancti in glória: lætabúntur in cubílibus suis.
+V. Cantáte Dómino cánticum novum: laus ejus in ecclésia sanctórum.
+Allelúja, allelúja.
+V. Te Mártyrum candidátus láudat exércitus, Dómine. Allelúja.

@@ -9,3 +9,17 @@ $Per Dominum
 [Postcommunio]
 Deus, qui beátum Francíscum, sacra mystéria celebrantem, supérnis delíciis affluere voluísti: ipsíus nobis intervéntu concéde; ut, Angelórum pane refécti, terréna despícere, et advérsa ómnia fórtiter superáre discámus.
 $Per Dominum
+
+[Introitus]
+!Ps 63:11
+v. Lætábitur justus in Dómino, et sperábit in eo, et laudabúntur omnes recti corde. (Allelúja, allelúja.)
+Exáudi Deus oratiónem meam cum déprecor: a timóre inimíci éripe ánimam meam.
+&Gloria
+v. Lætábitur justus in Dómino, et sperábit in eo, et laudabúntur omnes recti corde. (Allelúja, allelúja.)
+
+[Graduale]
+!Ps 20:4, 3
+Posuísti Dómine super caput ejus corónam de lápide pretióso.
+V. Desidérium ánimæ ejus tribuísti ei: et voluntáte labiórum ejus non fraudásti eum.
+Allelúja, allelúja.
+V. Lætábitur justus in Dómino, et sperábit in eo, et laudabúntur omnes recti corde. Allelúja.

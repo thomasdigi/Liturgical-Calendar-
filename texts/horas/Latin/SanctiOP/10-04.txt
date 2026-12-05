@@ -1,8 +1,16 @@
 [Introitus]
-@Sancti/10-04:Introitus
+!Ps 32:1
+v. Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beáti Francísci: de cujus solemnitáte gaudent Angeli, et colláudant Fílium Dei.
+Exsultáte justi in Dómino: rectos decet collaudátio.
+&Gloria
+v. Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beáti Francísci: de cujus solemnitáte gaudent Angeli, et colláudant Fílium Dei.
 
 [Graduale]
-@Sancti/10-04:Graduale
+!Eccli 50:6-7
+Quasi stella matutína in médio nébulæ; et quasi luna plena in diébus suis lucet.
+V. Et quasi sol refúlgens, sic ille effúlsit in templo Dei.
+Allelúja, allelúja.
+V. O Patriárcha páuperum, Francísce, tuis précibus, auge tuórum númerum, in caritáte Christi: quos cancellátis mánibus, cæcútiens, ut móriens Jacob, benedixísti. Allelúja.
 
 [GradualeP]
 @Sancti/10-04:GradualeP
@@ -14,13 +22,20 @@
 @Sancti/10-04:Evangelium
 
 [Offertorium]
-@Sancti/10-04:Offertorium
+!Phil 1:20-21
+MAGNIficábitur Christus in córpore meo, sive per vitam, sive per mortem: mihi enim vívere Christus est, et mori lucrum.
 
 [Secreta]
 @Sancti/10-04:Secreta
 
 [Communio]
-@Sancti/10-04:Communio
+!Rom 8:18
+Non sunt condígnæ passiónes hujus témporis ad futúram glóriam, quæ revelábitur in nobis.
 
 [Postcommunio]
 @Sancti/10-04:Postcommunio
+
+[Lectio]
+Léctio Epístolæ beáti Pauli Apóstoli ad Gálatas
+!Gal 6:14-18
+Fratres: Mihi autem absit gloriári, nisi in Cruce Dómini nostri Jesu Christi: per quem mihi mundus crucifíxus est, et ego mundo. In Christo enim Jesu neque circumcísio áliquid valet neque præpútium, sed nova creatúra. Et quicúmque hanc régulam secúti fúerint, pax sin per illos et misericórdia, et super Israël Dei. De cetero nemo mihi moléstus sit: ego enim stígmata Dómini Jesu in córpore meo porto. Grátia Dómini nostri Jesu Christi cum spíritu vestro, fratres. Amen.

@@ -19,3 +19,11 @@ $Per eumdem
 [Postcommunio]
 Per hæc sancta, quæ súmpsimus, ab hóstium nos, Dómine, impugnatióne defénde: et, intercedénte beáto Alberto Confessóre tuo atque Pontífice, perpétua pace respiráre concéde.
 $Per Dominum
+
+[Offertorium]
+!Ps 88:25
+Veritas mea, et misericórdia mea cum ipso: et in nómine meo exaltábitur cornu ejus. (Allelúja.)
+
+[Communio]
+!Matt 25:20-23
+Domine, quinque talénta tradidísti mihi, ecce ália quinque superlucrátus sum. Euge serve bone, et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui. (Allelúja.)

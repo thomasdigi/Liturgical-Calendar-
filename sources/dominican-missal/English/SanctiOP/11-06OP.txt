@@ -9,3 +9,25 @@ $Per Dominum
 [Postcommunio]
 We beseech You, almighty God, that the solemnity of Your blessed Martyrs Jerome, Valentine, Francis, Hyacinth and their companions, celebrated with heavenly mysteries, may obtain for us the pardon of Your mercy.
 $Per Dominum
+
+[Introitus]
+!Ps 78:11, 12, 10
+v. Let the prisoners’ sighing come before You, O Lord; repay our neighbors sevenfold into their bosoms; avenge the shedding of Your servants’ blood.
+O God, the heathens are come into Your inheritance, they have defiled Your holy temple: they have made Jerusalem as a place to keep fruit.
+&Gloria
+v. Let the prisoners’ sighing come before You, O Lord; repay our neighbors sevenfold into their bosoms; avenge the shedding of Your servants’ blood.
+
+[Offertorium]
+!Ps 67:36
+God is wonderful in His Saints; the God of Israel is He Who gives power and strength to His people. Blessed be God!
+
+[Communio]
+!Ps 78:2
+They have given the dead bodies of Your servants, O Lord, to be meat for the fowls of the air: the flesh of Your saints for the beasts of the earth: according to the greatness of Your arm, take possession of the children of them that have been put to death.
+
+[Graduale]
+!Ps 149:5
+The saints shall rejoice in glory: they shall be joyful in their beds.
+V. Sing ye to the Lord a new canticle: let his praise be in the church of the saints.
+Alleluia, alleluia.
+V. The white-robed army of Martyrs praises You, O Lord. Alleluia.

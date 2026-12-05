@@ -76,7 +76,12 @@ reading each feast from the Breviary's files; it is offered only with the files 
   Imelda, Our Lady Mediatrix, Sts John of Cologne and companions, St Mary Magdalen, St Dominic with
   the sequence *In cælesti hierarchia* and its Translation, St Hyacinth, Bb. Alphonsus Navarrete and
   companions, St Louis Bertrand…), otherwise the prayers and chants that differ from the Common.
-  Where a Latin prayer was cut off in the copy used, it is left to Divinum Officium. The Votive
+  The saints' days whose Mass is "of the Common" have the Common of the *Saint Dominic Missal*
+  (its own numbering: No. 4 *Lætábitur*, No. 13 *Justus ut palma*…), not Divinum Officium's Roman one; their
+  chants, prayers and readings were taken from the data of dominicanrite.com (the *Graduale O.P.*, 1950, and
+  the *Missale O.P.*, 1939) and checked against the *Saint Dominic Missal* (where the two differ, the
+  Missal is followed). A day the Breviary has no file for starts from the Roman day's file
+  (`@Sancti/…`, `@Tempora/…`). Where a Latin prayer was cut off in the copy used, it is left to Divinum Officium. The Votive
   Masses, the Nuptial Mass and the Masses for the Dead are not entered. The Latin is that of the
   Missal; the English is translated for this app (Scripture from the Douay-Rheims), not the
   Missal's own. A line `@@<path>:<section>` takes that section of Divinum Officium's Missal

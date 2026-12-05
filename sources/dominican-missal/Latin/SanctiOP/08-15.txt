@@ -1,0 +1,31 @@
+[Introitus]
+!Ps 44:2
+v. Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Maríæ Vírginis, de cujus Nativitáte gaudent Angeli, et colláudant Fílium Dei.
+Eructávit cor meum verbum bonum: dico ego ópera mea regi.
+&Gloria
+v. Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Maríæ Vírginis, de cujus Nativitáte gaudent Angeli, et colláudant Fílium Dei.
+
+[Graduale]
+Propter veritátem, et mansuetúdinem, et justítiam: et dedúcet te mirabíliter déxtera tua.
+V. Audi, fília, et vide, et inclína aurem tuam: quia concupívit rex spéciem tuam.
+Allelúja, allelúja.
+V. Hódie María virgo cælos ascéndit: gaudéte, quia cum Christo regnat in ætérnum. Allelúja.
+
+[Evangelium]
+Sequéntia ++ sancti Evangélii secúndum Lucam
+!Luc 10:38-42
+In illo témpore: Intravit Jesus in quoddam castellum: et mulier quaedam, Martha nomine, excepit illum in domum suam et huic erat soror nomine Maria quae etiam sedens secus pedes Domini audiebat verbum illius. ¶ Martha autem satagebat circa frequens ministerium quae stetit, et ait: Domine non est tibi curae quod soror mea reliquit me solam ministrare dic ergo illi ut me adiuvet et respondens dixit illi Dominus: “Martha, Martha, sollicita es, et turbaris erga plurima: porro unum est necessarium. Maria optimam partem elegit, quae non auferetur ab ea.”
+
+[Offertorium]
+Felix namque es sacra Virgo María, et omni laude digníssima: quia ex te ortus est Sol justítiæ, Christus Deus noster.
+
+[Secreta]
+Subvéniat, Dómine, plebi tuæ Dei Genitrícis orátio: quam etsi pro conditióne carnis migrásse cognóscimus, in cælésti glória apud te pro nobis intercédere sentiámus.
+$Per eumdem
+
+[Communio]
+Beáta víscera Maríae Vírginis, quae portavérunt aetérni Patris Fílium. (Allelúja.)
+
+[Postcommunio]
+Mensæ cæléstis partícipes effécti, implorámus cleméntiam tuam Dómine Deus noster: ut qui Assumptiónem Dei Genitrícis cólimus; a cunctis malis imminéntibus, eius intercessióne liberémur.
+$Per eumdem
