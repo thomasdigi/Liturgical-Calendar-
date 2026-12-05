@@ -86,6 +86,9 @@ sub dominican {
 # The rest of its Order of Mass is the Roman one.
 sub cistercian {
   my ($rel, @lines) = @_;
+  # The Roman rubrics differ from the Cistercian ones, so none are shown: a line "!text" of several
+  # words and no verse number (scripture references such as "!Ps 88:36" stay).
+  @lines = grep { !(/^\s*!(?!!)\s*\S+\s+\S+\s+\S+/ && !/\d+[:,.]\s*\d/) } @lines;
   return @lines unless $rel =~ m{^missa/(Latin|English)/Ordo/(?:Ordo|Prayers)\.txt$};
   for (@lines) {
     next unless /Conf\S{1,2}teor Deo|I confess to/;
