@@ -37,6 +37,14 @@ describe('lives of the saints', () => {
     expect(saint('S. Titi Episcopi et Confessoris').butler.title).toMatch(/^St\. Titus/);
   });
 
+  it('marks the same reading in two Breviaries, not different ones', () => {
+    expect(saint('S. Antonii Abbatis').same).toEqual([['roman', 'cist']]);
+    expect(saint('S. Francisci Xaverii Confessoris').same).toEqual([['roman', 'op']]);
+    // St Bernard: the Cistercian life is its own; the Dominican is the Roman one.
+    expect(saint('S. Bernardi Abbatis et Ecclesiæ Doctoris').same).toEqual([['roman', 'op']]);
+    expect(saint('S. Dominici Confessoris Patris Nostri').same).toBeUndefined();
+  });
+
   it('takes the Martyrology entry from the day of death when the feast day only announces it', () => {
     expect(saint('S. Hilarii Episcopi Confessoris Ecclesiæ Doctoris').martyrology.en).toMatch(/^At Poitiers/);
   });

@@ -36,7 +36,7 @@ const loadDay = (md) => {
 const has = (o) => !!o && Object.keys(o).length > 0;
 /** Whether the saint has a life in this source. */
 const available = (saint, id) =>
-  !!saint && (id === 'butler' ? !!saint.butler : id === 'martyrology' ? has(saint.martyrology) : !!saint[id] && (has(saint[id].lessons) || has(saint[id].short)));
+  !!saint && !saint[id]?.hidden && (id === 'butler' ? !!saint.butler : id === 'martyrology' ? has(saint.martyrology) : !!saint[id] && (has(saint[id].lessons) || has(saint[id].short)));
 const hasLife = (saint) => SOURCES.some((s) => available(saint, s.id));
 /** The languages a source has the life in. */
 const langsOf = (saint, id) =>
@@ -144,15 +144,36 @@ function openLives(list, i) {
   if (dlg.showModal) { if (!dlg.open) dlg.showModal(); } else dlg.setAttribute('open', '');
 }
 
+/**
+ * The Breviaries whose reading is the same as another's are shown once: as the calendar chosen
+ * has it (its own Breviary, else the Roman), with the others' translations added.
+ */
+function merged(saint) {
+  if (!saint?.same) return saint;
+  const own = OWN[state.version] ?? 'roman';
+  const out = { ...saint };
+  for (const group of saint.same) {
+    const keep = group.includes(own) ? own : group.includes('roman') ? 'roman' : group[0];
+    const others = group.filter((id) => id !== keep);
+    out[keep] = {
+      title: Object.assign({}, ...others.map((id) => saint[id].title), saint[keep].title),
+      lessons: Object.assign({}, ...others.map((id) => saint[id].lessons), saint[keep].lessons),
+      short: Object.assign({}, ...others.map((id) => saint[id].short), saint[keep].short),
+    };
+    for (const id of others) out[id] = { hidden: true };
+  }
+  return out;
+}
+
 function show(item) {
-  const saint = item.saint;
+  const saint = merged(item.saint);
   if (!available(saint, source)) {
     const own = OWN[state.version] ?? 'roman';
     source = [own, ...SOURCES.map((s) => s.id)].find((id) => available(saint, id));
   }
   // The sources: a button each, grey when the saint has no life there; "only in Latin" under it.
   const L = shownLangId();
-  $('life-sources').innerHTML = SOURCES.map((s) => {
+  $('life-sources').innerHTML = SOURCES.filter((s) => !saint[s.id]?.hidden).map((s) => {
     const ok = available(saint, s.id);
     const langs = ok ? langsOf(saint, s.id) : [];
     const only = !ok || isLatin() ? '' : langs.every((l) => l === 'la') ? t('only in Latin')

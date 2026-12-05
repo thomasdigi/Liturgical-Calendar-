@@ -15,6 +15,7 @@
  * web/lives/MM-DD.json: the saints of that day: [{ la, en, roman?, op?, cist?, martyrology?, butler? }]
  *   roman/op/cist: { title: {lang}, lessons: {lang: [paragraphs]}, short: {lang} }
  *   martyrology: {lang: text}; butler: { title, paras: [paragraphs] } (English)
+ *   same: Breviaries with the same reading ([["roman", "cist"]]): the app shows only one
  * web/lives/index.json: a feast's Latin title (simplified by web/js/lifekey.js) → "MM-DD#n".
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -223,6 +224,7 @@ interface Saint {
   cist?: Source;
   martyrology?: Record<string, string>;
   butler?: { title: string; paras: string[] };
+  same?: ('roman' | 'op' | 'cist')[][]; // Breviaries whose reading is the same (the app shows one of them)
 }
 const SOURCE: Record<string, 'roman' | 'op' | 'cist' | null> = { Sancti: 'roman', SanctiOP: 'op', SanctiCist: 'cist', SanctiM: null };
 const hasText = (x?: Source) => !!x && (Object.keys(x.lessons).length > 0 || Object.keys(x.short).length > 0);
@@ -313,6 +315,33 @@ for (const [date, xs] of byDate)
     butlerMatched++;
   }
 
+// The same reading in two Breviaries (the Cistercian often takes the Roman lessons): compared in
+// Latin, ignoring accents, spelling (j/i, v/u, æ/ae) and punctuation; nine words in ten alike is the same.
+const words = (x?: Source) => {
+  const t = x ? (x.lessons.la?.join(' ') || x.short.la || '') : '';
+  return t.replace(/<[^>]+>/g, ' ').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+    .replace(/æ/g, 'ae').replace(/œ/g, 'oe').replace(/j/g, 'i').replace(/v/g, 'u').replace(/[^a-z ]+/g, ' ').split(/\s+/).filter(Boolean);
+};
+export function alike(a: string[], b: string[]): boolean {
+  if (!a.length || !b.length) return false;
+  const count = new Map<string, number>();
+  for (const w of a) count.set(w, (count.get(w) ?? 0) + 1);
+  let common = 0;
+  for (const w of b) if ((count.get(w) ?? 0) > 0) { common++; count.set(w, count.get(w)! - 1); }
+  return common / Math.max(a.length, b.length) >= 0.9;
+}
+let sameCount = 0;
+for (const x of all) {
+  const ids = (['roman', 'op', 'cist'] as const).filter((id) => hasText(x[id]));
+  const groups: ('roman' | 'op' | 'cist')[][] = [];
+  for (const id of ids) {
+    const g = groups.find((g) => alike(words(x[g[0]]), words(x[id])));
+    if (g) g.push(id); else groups.push([id]);
+  }
+  const same = groups.filter((g) => g.length > 1);
+  if (same.length) { x.same = same; sameCount++; }
+}
+
 // web/lives/MM-DD.json: the day's saints; index.json: title → "MM-DD#n".
 const index: Record<string, string> = {};
 let files = 0;
@@ -335,4 +364,4 @@ for (const [date, saints] of [...byDate].sort())
     }
   });
 writeFileSync(resolve(OUT, 'names.json'), JSON.stringify(names));
-console.log(`${all.length} saints in ${files} days; ${Object.keys(index).length} titles; Butler: ${butlerMatched} matched to a feast`);
+console.log(`${all.length} saints in ${files} days; ${Object.keys(index).length} titles; Butler: ${butlerMatched} matched to a feast; the same reading in two Breviaries: ${sameCount}`);
