@@ -17,7 +17,7 @@
  * Run: npx tsx scripts/dominican.ts   (it only writes the files listed above; run it again after
  * updating Divinum Officium, and check the result with `git diff texts/`).
  */
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 
 const ROOT = resolve(import.meta.dirname, '..');
@@ -317,7 +317,12 @@ for (const lang of readdirSync(DM)) for (const dir of ['SanctiOP', 'TemporaOP'])
       const disk = resolve(TEXTS, rel);
       const prev = out.get(rel) ?? (lang !== 'Latin' && existsSync(disk) ? readFileSync(disk, 'utf8') : '')
         ?? '';
-      write(rel, merge(prev || (/m\d\.txt$/.test(f) ? `@Sancti/${f.slice(0, -4)}` : ''), add));
+      // A day the Dominican Breviary has no file for (Divinum Officium's is missing, or the empty
+      // one LocalTexts.pm puts there for ours): ours would be the whole day, so it starts from the
+      // Roman day's file ("@Tempora/Pent22-0"), as Divinum Officium reads it without ours.
+      const own = resolve(WWW, 'horas/Latin', dir, f);
+      const base = /m\d\.txt$/.test(f) || !existsSync(own) || !statSync(own).size ? `@${dir.replace(/OP$/, '')}/${f.slice(0, -4)}` : '';
+      write(rel, merge(base && !prev.startsWith('@') ? `${base}\n\n${prev}`.trimEnd() : prev, add));
     }
   }
 }

@@ -129,6 +129,16 @@ describe('the Dominican Mass and Office', () => {
     expect(saturday).toContain('Sancte Pater Domínice');
   });
 
+  it('a Sunday with Dominican texts keeps the rest of its Mass (and its weekdays too)', async () => {
+    // The 22nd and 13th Sundays after Pentecost: the Breviary has no file of them, so ours must
+    // start from the Roman day's ("missing" was shown for the whole Mass).
+    for (const date of ['2027-10-17', '2027-10-20', '2027-08-18']) {
+      const t = text(await page(date, 'mass'));
+      expect(t, date).not.toMatch(/missing/i);
+    }
+    expect(text(await page('2027-10-17', 'mass'))).toContain('Ecce, quam bonum');
+  });
+
   it('the Roman Mass keeps the Roman Order of Mass', async () => {
     const roman = parsePage(await renderPart('2026-12-06', 'massFull', '1962', 'en'));
     const t = text(roman);

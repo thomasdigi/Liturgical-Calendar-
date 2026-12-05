@@ -1,3 +1,5 @@
+@Tempora/Pent22-0
+
 [Graduale]
 !Ps 132:1-2
 Behold how good it is, and how pleasant where brethren dwell as one!
