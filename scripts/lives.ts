@@ -1,23 +1,27 @@
 /**
  * The lives of the saints, for the "Life of the saint" button on the day page.
  *
- * For every feast of a saint in the Proper of the Saints (Roman, Monastic, Dominican and
- * Cistercian), from Divinum Officium's files (and our own in texts/):
- *   - the historical lessons of the Breviary (Matins, lessons 4–6, and the shorter one the 1960
- *     rubrics use, "Lectio94", or a simple feast's, "Lectio93"), in Latin and in every language Divinum Officium has them;
- *   - the saint's entry in the Roman Martyrology, in Latin and in the languages it has.
- * Lessons that are a sermon or a homily (not a life) are left out.
+ * For every saint, from the sources we have:
+ *   - the historical lessons of Matins (lessons 4–6, and the shorter one the 1960 rubrics use,
+ *     "Lectio94", or a simple feast's, "Lectio93") in the Roman, Dominican and Cistercian
+ *     Breviaries, from Divinum Officium's files (and our own in texts/), in Latin and every
+ *     language Divinum Officium has them (lessons that are a sermon, a homily or Scripture are left out);
+ *   - the saint's entry in the Roman Martyrology, in the same way;
+ *   - Alban Butler's life (January–March and July only: scripts/butler.ts).
+ * The Monastic Breviary's feasts are listed so that its days find their saint.
  *
- *   npx tsx scripts/lives.ts   writes web/lives/index.json and web/lives/<id>.json (committed)
+ *   npx tsx scripts/lives.ts   writes web/lives/ (committed)
  *
- * index.json: for each folder, the feast's Latin title (simplified by web/js/lifekey.js) → its file id.
- * <id>.json: { title: {lang: text}, lessons: {lang: [paragraphs]}, short: {lang: text},
- *              martyrology: {lang: text}, date: "MM-DD" }
+ * web/lives/MM-DD.json: the saints of that day: [{ la, en, roman?, op?, cist?, martyrology?, butler? }]
+ *   roman/op/cist: { title: {lang}, lessons: {lang: [paragraphs]}, short: {lang} }
+ *   martyrology: {lang: text}; butler: { title, paras: [paragraphs] } (English)
+ * web/lives/index.json: a feast's Latin title (simplified by web/js/lifekey.js) → "MM-DD#n".
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { LANGUAGES } from '../src/config.ts';
-import { lifeKey } from '../web/js/lifekey.js';
+import { enWords, lifeKey, sameWord } from '../web/js/lifekey.js';
+import { butlerLives } from './butler.ts';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const DO = resolve(ROOT, 'vendor/divinum-officium/web/www/horas');
@@ -203,34 +207,132 @@ function life(folder: string, name: string): Life | null {
     }
   }
   out.martyrology = martyrology(date, titleLa);
-  if (!out.lessons.la && !out.short.la && !out.martyrology.la) return null;
   return out;
 }
 
+// ---------- One record per saint, with every source ----------
+
+/** A Breviary's life of the saint: its title, lessons 4–6 and the short lesson, by language. */
+type Source = Pick<Life, 'title' | 'lessons' | 'short'>;
+interface Saint {
+  la: string; // the Latin title of the feast (or Butler's heading)
+  en: string; // the English name
+  keys: string[]; // every title it goes by (simplified): for finding it from the day's feast
+  roman?: Source;
+  op?: Source;
+  cist?: Source;
+  martyrology?: Record<string, string>;
+  butler?: { title: string; paras: string[] };
+}
+const SOURCE: Record<string, 'roman' | 'op' | 'cist' | null> = { Sancti: 'roman', SanctiOP: 'op', SanctiCist: 'cist', SanctiM: null };
+const hasText = (x?: Source) => !!x && (Object.keys(x.lessons).length > 0 || Object.keys(x.short).length > 0);
+const firstWord = (k: string) => k.split(' ').find((w) => w.length > 2 && !/^(in|de|et|die|octava|vigilia|festum|commemoratione)$/.test(w)) ?? '';
+const stem = (w: string) => w.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().slice(0, 5);
+
+/** "ST. GENEVIEVE, OR GENOVEFA, V." → "St. Genevieve, or Genovefa, V." */
+const titleCase = (h: string) =>
+  h.replace(/^THE LIFE OF /, '').replace(/\.$/, '').split(' ').map((w, i) =>
+    w === "ST." ? "St." : /^[A-Z]{1,2}\.$|^MM\.$|^[IVX]+\.?$/.test(w) ? w
+      : i > 0 && /^(OF|AND|THE|IN|OR|AT|ON|TO|A|AN|BY|CALLED|SURNAMED|NEAR|WITH)$/.test(w) ? w.toLowerCase()
+        : w.charAt(0) + w.slice(1).toLowerCase(),
+  ).join(' ');
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
-const index: Record<string, Record<string, string>> = {};
-const seen = new Map<string, string>(); // content → id (a Monastic file that only points to the Roman one shares its life)
-let count = 0;
+const byDate = new Map<string, Saint[]>();
+const all: Saint[] = [];
+const keyOwner = new Map<string, Saint>();
 for (const folder of FOLDERS) {
-  index[folder] = {};
   const names = new Set<string>();
   for (const dir of [resolve(DO, 'Latin', folder), resolve(LOCAL, 'Latin', folder)])
     if (existsSync(dir)) for (const f of readdirSync(dir)) if (/^\d\d-\d\d.*\.txt$/.test(f)) names.add(f.slice(0, -4));
   for (const name of [...names].sort()) {
     const l = life(folder, name);
     if (!l) continue;
-    const json = JSON.stringify(l);
-    let id = seen.get(json);
-    if (!id) {
-      id = `${folder}-${name}`;
-      seen.set(json, id);
-      writeFileSync(resolve(OUT, `${id}.json`), json);
-      count++;
-    }
     const k = key(l.title.la);
-    if (!index[folder][k]) index[folder][k] = id;
+    const day = byDate.get(l.date) ?? [];
+    byDate.set(l.date, day);
+    // The same saint: the same title, or on the same day the same first name; else (another
+    // Proper keeping the feast on another day) the same title on any day.
+    let saint = day.find((x) => x.keys.includes(k)) ??
+      day.find((x) => firstWord(k).length > 3 && x.keys.some((y) => stem(firstWord(y)) === stem(firstWord(k)))) ??
+      (folder !== 'Sancti' ? keyOwner.get(k) : undefined);
+    if (!saint) {
+      saint = { la: l.title.la.replace(/&amp;/g, '&'), en: '', keys: [] };
+      day.push(saint);
+      all.push(saint);
+    }
+    if (!saint.keys.includes(k)) saint.keys.push(k);
+    if (!keyOwner.has(k)) keyOwner.set(k, saint);
+    if (!saint.en && l.title.en) saint.en = l.title.en.replace(/&amp;/g, '&');
+    const src = SOURCE[folder];
+    const mine: Source = { title: l.title, lessons: l.lessons, short: l.short };
+    if (src && (!saint[src] || (!hasText(saint[src]) && hasText(mine)))) saint[src] = mine;
+    if (!saint.martyrology?.la && l.martyrology.la) saint.martyrology = l.martyrology;
   }
 }
+
+// Butler's lives, matched to the saints of the same day by the name.
+let butlerMatched = 0;
+for (const b of butlerLives()) {
+  const day = byDate.get(b.date) ?? [];
+  byDate.set(b.date, day);
+  const title = titleCase(b.heading);
+  const words = enWords(title);
+  if (!words.length) continue;
+  const score = (x: Saint) => {
+    const theirs = [x.en, ...[x.roman, x.op, x.cist].map((s) => s?.title.en ?? '')].filter(Boolean).flatMap(enWords);
+    const has = (w: string) => theirs.some((y) => sameWord(w, y));
+    return has(words[0]) ? words.filter(has).length : 0;
+  };
+  const best = day.filter((x) => !x.butler).map((x) => [x, score(x)] as const).filter(([, n]) => n > 0).sort((a, b) => b[1] - a[1])[0]?.[0];
+  if (best) {
+    best.butler = { title, paras: b.paras };
+    butlerMatched++;
+  } else {
+    const saint: Saint = { la: '', en: title, keys: [], butler: { title, paras: b.paras } };
+    day.push(saint);
+    all.push(saint);
+  }
+}
+
+// A feast Butler gives on another day (Titus: 4 January, not 6 February): his life with the same
+// name, within two months, when there is only one such.
+const near = (a: string, b: string) => Math.abs((Date.UTC(2024, +a.slice(0, 2) - 1, +a.slice(3)) - Date.UTC(2024, +b.slice(0, 2) - 1, +b.slice(3))) / 864e5) <= 62;
+const butlerOnly = [...byDate].flatMap(([date, xs]) => xs.filter((x) => x.butler && !x.la).map((x) => ({ date, x })));
+for (const [date, xs] of byDate)
+  for (const saint of xs) {
+    if (saint.butler || !saint.en || !/^(St|Sts|Ss|SS|S)\.? /.test(saint.en)) continue;
+    const words = enWords(saint.en);
+    if (!words.length) continue;
+    const found = butlerOnly.filter(({ date: d, x }) => near(d, date) && words.every((w) => enWords(x.en).some((y) => sameWord(w, y))));
+    if (found.length !== 1) continue;
+    saint.butler = found[0].x.butler;
+    const from = byDate.get(found[0].date)!;
+    from.splice(from.indexOf(found[0].x), 1);
+    butlerOnly.splice(butlerOnly.indexOf(found[0]), 1);
+    butlerMatched++;
+  }
+
+// web/lives/MM-DD.json: the day's saints; index.json: title → "MM-DD#n".
+const index: Record<string, string> = {};
+let files = 0;
+for (const [date, saints] of [...byDate].sort()) {
+  const keep = saints.filter((x) => hasText(x.roman) || hasText(x.op) || hasText(x.cist) || x.martyrology?.la || x.butler || x.keys.length);
+  if (!keep.length) continue;
+  keep.forEach((x, i) => { for (const k of x.keys) index[k] ??= `${date}#${i}`; });
+  writeFileSync(resolve(OUT, `${date}.json`), JSON.stringify(keep.map(({ keys, ...x }) => x)));
+  files++;
+}
 writeFileSync(resolve(OUT, 'index.json'), JSON.stringify(index));
-console.log(`${count} lives; index: ${FOLDERS.map((f) => `${f} ${Object.keys(index[f]).length}`).join(', ')}`);
+// names.json: each saint's English names (as web/js/lifekey.js's enWords) → "MM-DD#n", for a saint
+// the Sacristan page lists on another day than the one with the life (Pius X: died 20 August, feast 3 September).
+const names: [string, string][] = [];
+for (const [date, saints] of [...byDate].sort())
+  saints.forEach((x, i) => {
+    for (const n of new Set([x.en, x.butler?.title, x.roman?.title.en, x.op?.title.en, x.cist?.title.en].filter(Boolean) as string[])) {
+      const w = enWords(n.replace(/&amp;/g, '&')).join(' ');
+      if (w && !names.some(([a, r]) => a === w && r === `${date}#${i}`)) names.push([w, `${date}#${i}`]);
+    }
+  });
+writeFileSync(resolve(OUT, 'names.json'), JSON.stringify(names));
+console.log(`${all.length} saints in ${files} days; ${Object.keys(index).length} titles; Butler: ${butlerMatched} matched to a feast`);

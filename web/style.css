@@ -137,9 +137,21 @@ main { max-width: 1080px; margin: 0 auto; padding: 24px 16px 48px; }
 .lifeline { margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
 .lifeline[hidden] { display: none; }
 .lifebtn { font: 14px var(--sans); color: var(--accent-ink); background: none; border: 1px solid var(--rule); border-radius: 999px; padding: 5px 14px; cursor: pointer; }
-.lifebtn:hover, .lifebtn:focus-visible { background: var(--tab-bg, var(--rule)); }
+.lifebtn:hover:not(:disabled), .lifebtn:focus-visible { background: var(--tab-bg, var(--rule)); }
+.lifebtn:disabled { color: var(--muted); opacity: .55; cursor: default; }
+.life-sources { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
+.life-src { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.life-src button { font: 13px var(--sans); color: var(--ink); background: var(--bg); border: 1px solid var(--rule); border-radius: 8px; padding: 6px 10px; cursor: pointer; }
+.life-src button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.life-src button:disabled { color: var(--muted); opacity: .5; cursor: default; }
+.life-src small { font: 11px var(--sans); color: var(--muted); }
+.life-other { display: flex; flex-direction: column; gap: 4px; margin: 0 0 12px; }
+.life-other span { color: var(--muted); font-size: 13px; }
+.life-other select { font: inherit; color: inherit; border: 1px solid var(--rule); background: var(--bg); border-radius: 8px; padding: 7px 10px; min-height: 38px; max-width: 100%; }
+.life-other option:disabled { color: var(--muted); }
 .life-dialog { max-width: min(640px, calc(100vw - 32px)); }
-.life-body { max-height: min(60vh, 600px); overflow-y: auto; font: 17px/1.55 var(--serif, serif); margin-bottom: 12px; }
+.life-dialog form { display: flex; flex-direction: column; max-height: calc(100dvh - 80px); }
+.life-body { flex: 1 1 auto; min-height: 120px; max-height: 600px; overflow-y: auto; font: 17px/1.55 var(--serif, serif); margin-bottom: 12px; }
 .life-body h3 { font: 600 13px var(--sans); text-transform: uppercase; letter-spacing: .05em; color: var(--rubric); margin: 14px 0 6px; }
 .life-body h3:first-child { margin-top: 0; }
 .life-body .hint { font-family: var(--sans); margin-top: 14px; }
