@@ -7,7 +7,7 @@
 #
 # Size: each psalm and prayer is stored once (scripts/site.ts). Roughly, a month of one version
 # costs 3 MB (its Latin) plus 3 MB for each language, with the search index. GitHub Pages sites
-# must stay under 1 GB, so the defaults below (the whole of the current year; 1962, 1906 and 1570
+# must stay under 1 GB, so the defaults below (twelve months from the current one; 1962, 1906 and 1570
 # in English, Spanish and French; 1954, Dominican and Monastic in English; German, Italian,
 # Portuguese, Polish, Hebrew and the chant
 # for 1962; every votive Mass and office) come to about 600 MB. The build stops with a message
@@ -18,7 +18,7 @@ on:
   workflow_dispatch:
     inputs:
       start:
-        description: First month to build (YYYY-MM); leave empty for January of the current year
+        description: First month to build (YYYY-MM); leave empty for the current month
         default: ''
       months:
         description: Number of months to build
@@ -82,10 +82,11 @@ jobs:
 
       # Days built by earlier runs are kept (GitHub's cache), so only new days are built: a few
       # minutes instead of 40. The key changes whenever anything that shapes the texts changes
-      # (our code, Divinum Officium's version, the votive offices), and then everything is rebuilt.
+      # (our code and scripts, our own texts, Divinum Officium's version, the votive offices), and then
+      # everything is rebuilt.
       - name: Fingerprint of what shapes the texts
         id: fingerprint
-        run: echo "key=days-${{ hashFiles('src/**', 'package-lock.json') }}-$(git rev-parse HEAD:vendor/divinum-officium)-${VOTIVE_OFFICES//,/_}" >> "$GITHUB_OUTPUT"
+        run: echo "key=days-${{ hashFiles('src/**', 'scripts/**', 'texts/**', 'sources/**', 'package-lock.json') }}-$(git rev-parse HEAD:vendor/divinum-officium)-${VOTIVE_OFFICES//,/_}" >> "$GITHUB_OUTPUT"
 
       - name: Restore the days built before
         uses: actions/cache/restore@v4
@@ -99,7 +100,8 @@ jobs:
 
       - name: Build texts
         run: |
-          if [ -n "$START" ]; then FROM="$START-01"; else FROM=$(date -u +%Y-01-01); fi
+          # By default the twelve months from this one, so the coming months are always there.
+          if [ -n "$START" ]; then FROM="$START-01"; else FROM=$(date -u +%Y-%m-01); fi
           TO=$(date -u -d "$FROM +${MONTHS} month -1 day" +%Y-%m-%d)
           echo "Building $FROM to $TO: calendars=$CALENDARS combos=$COMBOS"
           # --prune: drop days and languages this build didn't ask for (keeps the kept copy small).

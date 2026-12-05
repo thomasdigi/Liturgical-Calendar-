@@ -9,6 +9,7 @@ import { offlineHint } from './offline.js';
 import { markStructure, renderOutline } from './outline.js';
 import { $, COLORS, COLOR_NAMES, INFO_ICON, esc } from './util.js';
 import { fmtDate, t } from './ui.js';
+import { holyWeekChoiceHtml, holyWeekForm, holyWeekKey, loadOldHolyWeek, setHolyWeekForm } from './holyweek.js';
 
 /**
  * The second-language text of a section, with lines DO left in English replaced
@@ -87,9 +88,12 @@ export async function render() {
   const id = currentPartId();
   const shown = shownLangId();
   let main;
+  // Holy Week in the Dominican version: each day asks which Holy Week to show (web/js/holyweek.js).
+  const hwKey = state.view === 'mass' && !state.compare ? holyWeekKey(day.date) : null;
+  const oldHw = !!hwKey && holyWeekForm() === 'old';
   const stopSkeleton = skeletonAfter($('text'));
   try {
-    main = await loadPart(shown, id);
+    main = oldHw ? await oldHolyWeekPart(hwKey) : await loadPart(shown, id);
     stopSkeleton();
   } catch {
     stopSkeleton();
@@ -134,7 +138,8 @@ export async function render() {
   $('rank').textContent = [h.rank, COLOR_NAMES[h.color] && t(COLOR_NAMES[h.color])].filter(Boolean).join(' · ');
   $('swatch').style.background = COLORS[h.color] || 'transparent';
   $('comm').textContent = h.commemorations.length ? `${t('Commemoration:')} ${h.commemorations.join('; ')}` : '';
-  $('source-version').textContent = state.view === 'mass' ? `${t('Missal:')} ${day.versionName.mass}.` : `${t('Breviary:')} ${day.versionName.office}.`;
+  $('source-version').textContent = oldHw ? `${t('Missal:')} Missale O.P. (1939).`
+    : state.view === 'mass' ? `${t('Missal:')} ${day.versionName.mass}.` : `${t('Breviary:')} ${day.versionName.office}.`;
 
   // Hour tabs (a votive office may have only some Hours)
   const hours = officeHours();
@@ -167,7 +172,9 @@ export async function render() {
   } else {
     // The prayer before the Office, when chosen (Settings → Divine Office); not in chant.
     const before = state.view !== 'mass' && !chanted && prayerBeforeOn() ? beforeOfficeHtml(L) : '';
-    $('text').innerHTML = title + before + sectionsHtml(part, altPart, L, notes, 's');
+    $('text').innerHTML = (hwKey ? holyWeekChoiceHtml() : '') + title + before + sectionsHtml(part, altPart, L, notes, 's') +
+      (oldHw ? `<p class="hint hw-source">${esc(t('The rite before 1955, as printed in the Dominican Missal of 1939 (Latin transcribed by dominicanrite.com). English: Divinum Officium, the Douay-Rheims Bible and this site.'))}</p>` : '');
+    $('text').querySelectorAll('[data-hw-form]').forEach((b) => (b.onclick = () => { setHolyWeekForm(b.dataset.hwForm); render(); }));
   }
   document.body.classList.toggle('comparing', state.compare);
   document.body.classList.toggle('chanting', chanted);
@@ -225,4 +232,10 @@ export async function render() {
   rememberPlace(); // this day's Mass or Hour, for next time
   prefetchNeighbours(shown, id); // the day before and after, so moving to them is instant
 }
+/** The Dominican rite of this day of Holy Week before 1955, shaped like a built part. */
+async function oldHolyWeekPart(key) {
+  const data = await loadOldHolyWeek(key);
+  return { part: { id: 'mass', title: { latin: 'Ritus ante annum MCMLV', label: 'Holy Week before 1955' }, header: day.header, sections: data.sections }, altPart: null };
+}
+
 export function setPendingScroll(value) { pendingScroll = value; }

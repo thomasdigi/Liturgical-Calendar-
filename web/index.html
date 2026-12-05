@@ -328,6 +328,51 @@
     </form>
   </dialog>
 
+  <!-- The booklet builder (web/js/booklet.js): options, a live preview, the paper size. -->
+  <dialog id="booklet-dialog" class="booklet-dialog" aria-labelledby="bkb-title">
+    <div class="bkb">
+      <div class="bkb-head">
+        <h2 id="bkb-title">Booklet builder</h2>
+        <button type="button" class="drawer-close" id="bkb-close" aria-label="Close the booklet builder">×</button>
+      </div>
+      <div class="bkb-body">
+        <form class="bkb-opts" id="bkb-form">
+          <label class="bkb-field"><span>Days</span><select id="bkb-days" data-t>
+            <option value="day">This day</option><option value="sunday">The coming Sunday</option><option value="week">7 days from this day</option><option value="custom">Choose the dates</option>
+          </select></label>
+          <div class="bkb-dates" id="bkb-range" hidden>
+            <label class="bkb-field"><span>From</span><input type="date" id="bkb-from"></label>
+            <label class="bkb-field"><span>To</span><input type="date" id="bkb-to"></label>
+          </div>
+          <label class="bkb-field"><span>Texts</span><select id="bkb-contents" data-t>
+            <option value="mass">Mass only</option><option value="office">Office only</option><option value="both">Mass and Office</option>
+          </select></label>
+          <label class="bkb-field"><span>Languages</span><select id="bkb-display" data-t>
+            <option value="both">Latin and English</option><option value="latin">Latin</option><option value="vernacular">English</option>
+          </select></label>
+          <label class="bkb-field" id="bkb-layout-field"><span>Layout</span><select id="bkb-layout" data-t>
+            <option value="side">Side by side</option><option value="below">Translation below the Latin</option>
+          </select></label>
+          <label class="bkb-field"><span>Paper</span><select id="bkb-paper" data-t>
+            <option value="A4">A4</option><option value="letter">US Letter</option><option value="legal">US Legal</option><option value="A5">A5 (half of A4)</option><option value="half-letter">Half letter</option>
+          </select></label>
+          <label class="bkb-field"><span>Text size</span><select id="bkb-size" data-t>
+            <option value="small">Small</option><option value="normal">Normal</option><option value="large">Large</option>
+          </select></label>
+          <label class="bkb-check"><input type="checkbox" id="bkb-cover"> <span>Cover page</span></label>
+          <label class="bkb-check"><input type="checkbox" id="bkb-rubrics"> <span>Rubrics (the red instructions)</span></label>
+          <button type="button" class="primary" id="bkb-print">Print or save as PDF</button>
+          <p class="hint" id="bkb-status" aria-live="polite"></p>
+          <p class="hint">In the print window, choose “Save as PDF” to keep it, and the same paper size as here.</p>
+        </form>
+        <div class="bkb-preview">
+          <p class="bkb-pinfo" id="bkb-pinfo" aria-live="polite"></p>
+          <div class="bkb-pscroll"><div class="bkb-pwrap" id="bkb-pwrap"><iframe id="bkb-frame" title="Preview of the booklet"></iframe></div></div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
   <!-- The menu (left panel): empty for now; more to come. -->
   <dialog id="menu-panel" class="drawer drawer-left" aria-labelledby="menu-title">
     <div class="drawer-head">
@@ -347,6 +392,7 @@
           <button type="button" class="menu-item" data-devotion="angelus" lang="la">Angelus</button>
         </details>
         <button type="button" class="menu-item" data-votive="">Votive Masses</button>
+        <button type="button" class="menu-item bkb-open">Booklet builder</button>
         <details class="menu-group" id="rubrics">
           <summary>Rubrics</summary>
           <button type="button" class="menu-item" data-devotion="rubrics-mass">Mass rubrics</button>
@@ -517,6 +563,7 @@
           </div>
           <p><button type="button" class="primary print-go">Print this page</button></p>
           <p class="hint" id="print-status" aria-live="polite"></p>
+          <p class="hint">For more choices (the dates, the paper size, the layout) with a preview: <button type="button" class="linklike bkb-open">Booklet builder</button></p>
         </div>
         <div id="print-month" hidden>
           <p class="hint">Prints the month, or the whole year, as an Ordo: for each day the feast, rank and colour, the Mass (Gloria, Credo, Preface), the Office (Matins, Vespers) and fasting. A year prints one month to a page. To keep it as a PDF, choose “Save as PDF” in the print window.</p>
