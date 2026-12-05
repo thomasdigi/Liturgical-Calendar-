@@ -5,7 +5,7 @@
 //  - Texts (data/…): saved as they're read, and by "Save for offline" (web/js/offline.js),
 //    in the DATA cache. Served from there at once, refreshed in the background when online.
 //  - Site settings (data/config.json, data/available.json): network first.
-const SHELL = 'shell-v28';
+const SHELL = 'shell-v29';
 const DATA = 'data-v1'; // keep in step with web/js/offline.js
 
 const SHELL_FILES = [
@@ -50,6 +50,8 @@ const SHELL_FILES = [
   'js/a11y.js',
   'js/booklet.js',
   'js/holyweek.js',
+  'js/lives.js',
+  'js/lifekey.js',
   'js/yearpage.js',
   'js/feastpage.js',
   'js/analytics.js',

@@ -625,5 +625,12 @@ export default {
  "Choose at least one Hour.": "Escolha pelo menos uma hora.",
  "{part}: proper of the day": "{part}: próprio do dia",
  "The Ordinary: the parts of the Mass that are the same every day, without the day’s own texts.": "O ordinário: as partes da Missa que são iguais todos os dias, sem os textos próprios do dia.",
- "This part is missing in the source.": "Esta parte falta na fonte."
+ "This part is missing in the source.": "Esta parte falta na fonte.",
+ "Life of the saint": "Vida do santo",
+ "History of the feast": "História da festa",
+ "From the Breviary": "Do Breviário",
+ "Translation": "Tradução",
+ "Close": "Fechar",
+ "Could not load this life. Check your connection and try again.": "Não foi possível carregar esta vida. Verifique a sua ligação e tente de novo.",
+ "From the historical lessons of the Roman Breviary (Matins) and the Roman Martyrology, as given by Divinum Officium.": "Das lições históricas do Breviário Romano (Matinas) e do Martirológio Romano, segundo o Divinum Officium."
 };

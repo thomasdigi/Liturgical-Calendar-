@@ -232,6 +232,7 @@
       <h1 id="title" tabindex="0" role="link" title="About this feast" data-tip="About this feast: its dates and its rank in each version">Loading…</h1>
       <p class="meta"><span class="swatch" id="swatch"></span><span id="rank"></span></p>
       <p class="comm" id="comm"></p>
+      <p class="lifeline" id="lifeline" hidden></p>
       <p class="fastline" id="fastline" hidden></p>
       <p class="novenaline" id="novenaline" hidden></p>
     </section>
@@ -310,6 +311,15 @@
       </label>
       <p class="info-note">Your choice is remembered for every page.</p>
       <div class="info-actions"><button type="submit" id="info-close">Done</button></div>
+    </form>
+  </dialog>
+
+  <!-- The life of the day's saint (web/js/lives.js) -->
+  <dialog id="life-dialog" class="info-dialog life-dialog" aria-labelledby="life-title">
+    <form method="dialog">
+      <h2 id="life-title"></h2>
+      <div id="life-body" class="life-body"></div>
+      <div class="info-actions"><button type="button" id="life-lang" class="secondary" hidden>Latin</button> <button type="submit">Close</button></div>
     </form>
   </dialog>
 

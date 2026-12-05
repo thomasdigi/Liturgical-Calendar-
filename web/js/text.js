@@ -9,6 +9,7 @@ import { offlineHint } from './offline.js';
 import { markStructure, renderOutline } from './outline.js';
 import { $, COLORS, COLOR_NAMES, INFO_ICON, esc } from './util.js';
 import { fmtDate, t } from './ui.js';
+import { showLives } from './lives.js';
 import { holyWeekChoiceHtml, holyWeekForm, holyWeekKey, loadOldHolyWeek, setHolyWeekForm } from './holyweek.js';
 
 /**
@@ -138,6 +139,7 @@ export async function render() {
   $('rank').textContent = [h.rank, COLOR_NAMES[h.color] && t(COLOR_NAMES[h.color])].filter(Boolean).join(' · ');
   $('swatch').style.background = COLORS[h.color] || 'transparent';
   $('comm').textContent = h.commemorations.length ? `${t('Commemoration:')} ${h.commemorations.join('; ')}` : '';
+  showLives(day, h);
   $('source-version').textContent = oldHw && state.version === 'op1962' ? `${t('Missal:')} Missale O.P. (1939).`
     : oldHw ? `${t('Missal:')} ${t('Divino Afflatu 1954')} (${t('Holy Week before 1955')}).`
     : state.view === 'mass' ? `${t('Missal:')} ${day.versionName.mass}.` : `${t('Breviary:')} ${day.versionName.office}.`;

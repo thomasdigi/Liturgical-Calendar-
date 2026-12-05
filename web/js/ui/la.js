@@ -625,5 +625,12 @@ export default {
  "Choose at least one Hour.": "Elige saltem unam Horam.",
  "{part}: proper of the day": "{part}: proprium diei",
  "The Ordinary: the parts of the Mass that are the same every day, without the day’s own texts.": "Ordinarium: partes Missae quae cotidie eaedem sunt, sine textibus diei propriis.",
- "This part is missing in the source.": "Haec pars in fonte deest."
+ "This part is missing in the source.": "Haec pars in fonte deest.",
+ "Life of the saint": "Vita sancti",
+ "History of the feast": "Historia festi",
+ "From the Breviary": "Ex Breviario",
+ "Translation": "Versio",
+ "Close": "Claude",
+ "Could not load this life. Check your connection and try again.": "Haec vita onerari non potuit. Conexionem inspice et iterum conare.",
+ "From the historical lessons of the Roman Breviary (Matins) and the Roman Martyrology, as given by Divinum Officium.": "Ex lectionibus historicis Breviarii Romani (ad Matutinum) et ex Martyrologio Romano, prout Divinum Officium praebet."
 };
