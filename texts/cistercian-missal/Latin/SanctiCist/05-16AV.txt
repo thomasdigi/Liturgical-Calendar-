@@ -1,0 +1,10 @@
+[Rank]
+;;Serm. maj.;;6;;ex C2a
+
+[Secreta]
+Hæc tua, Dómine, sacra mystéria illum in nobis, quǽsumus, ignem accéndant: quo ínclitus Martyr et Sacérdos tuus Joánnes, ea peragéndo, flagrábat.
+$Per Dominum
+
+[Postcommunio]
+Fragilitátem nostram, Dómine, cœléstis hæc mensa fórtium pane confírmet: qui beáti Mártyris et Sacerdótis tui Joánnis tentátam contra honórem sacraménti constántiam, júgiter áluit ad victóriam.
+$Per Dominum

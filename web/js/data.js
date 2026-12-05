@@ -1,6 +1,7 @@
 // Fetching and caching the JSON files (see scripts/site.ts for their layout).
 import { config, state } from './state.js';
-import { $, monthOf } from './util.js';
+import { $, esc, monthOf } from './util.js';
+import { t } from './ui.js';
 import { CHUNK, unpack } from './packed.js';
 
 export const cache = new Map();
@@ -55,6 +56,10 @@ export function readPart(langId, id, date, cal = state.calendar, ver = state.ver
   return parts.get(key);
 }
 
+/** Where Divinum Officium lacks a text (marked when the site was built, src/parse.ts), a note. */
+const noteMissing = (html) => (html && html.includes('src-missing')
+  ? html.replace(/<span class="src-missing"><\/span>/g, `<span class="src-missing">[${esc(t('This part is missing in the source.'))}]</span>`) : html);
+
 async function assemblePart(langId, id, date, cal, ver) {
   const dir = (l) => `data/${cal}/${ver}/${l}/${date.slice(0, 4)}/${date.slice(5)}`;
   const folder = (l) => `data/${cal}/${ver}/${l}`;
@@ -76,8 +81,8 @@ async function assemblePart(langId, id, date, cal, ver) {
   }
   return own.sections.map((s, i) => ({
     heading: { latin: latin[i]?.heading ?? '', vernacular: s.heading },
-    latin: unpack(latin[i]?.latin, latinPack),
-    vernacular: unpack(s.vernacular, ownPack),
+    latin: noteMissing(unpack(latin[i]?.latin, latinPack)),
+    vernacular: noteMissing(unpack(s.vernacular, ownPack)),
     fallback: s.fallback,
   }));
 }

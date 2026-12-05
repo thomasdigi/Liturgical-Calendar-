@@ -45,6 +45,7 @@
     </button>
     <span class="appbar-title">Office &amp; Mass</span>
     <span id="offline-badge" class="offline-badge" hidden>Offline</span>
+    <button type="button" id="appbar-today" class="appbar-today" data-tip="Go to today">Today</button>
     <button type="button" id="search-btn" class="icon-btn" aria-label="Search texts, feasts and saints" aria-pressed="false">
       <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
     </button>
@@ -337,11 +338,12 @@
       </div>
       <div class="bkb-ask" id="bkb-ask">
         <p>What would you like in the booklet?</p>
-        <div class="bkb-ask-btns"><button type="button" data-contents="mass">The Mass</button><button type="button" data-contents="office">The Divine Office</button></div>
+        <div class="bkb-ask-btns" id="bkb-ask-btns"><button type="button" data-contents="mass">The Mass</button><button type="button" data-contents="office">The Divine Office</button><button type="button" data-contents="ordinary">The Ordinary of the Mass</button></div>
+        <p class="hint">The Ordinary: the parts of the Mass that are the same every day, without the day’s own texts.</p>
       </div>
       <div class="bkb-body" id="bkb-body" hidden>
         <form class="bkb-opts" id="bkb-form">
-          <label class="bkb-field"><span>Days</span><select id="bkb-days" data-t>
+          <label class="bkb-field" id="bkb-days-field"><span>Days</span><select id="bkb-days" data-t>
             <option value="day">This day</option><option value="sunday">The coming Sunday</option><option value="week">7 days from this day</option><option value="custom">Choose the dates</option>
           </select></label>
           <div class="bkb-dates" id="bkb-range" hidden>
@@ -349,8 +351,9 @@
             <label class="bkb-field"><span>To</span><input type="date" id="bkb-to"></label>
           </div>
           <label class="bkb-field"><span>Texts</span><select id="bkb-contents" data-t>
-            <option value="mass">Mass only</option><option value="office">Office only</option><option value="both">Mass and Office</option>
+            <option value="mass">Mass only</option><option value="office">Office only</option><option value="both">Mass and Office</option><option value="ordinary">The Ordinary of the Mass</option>
           </select></label>
+          <fieldset class="bkb-hours" id="bkb-hours" hidden><legend>Hours</legend><div id="bkb-hours-list"></div></fieldset>
           <label class="bkb-field"><span>Languages</span><select id="bkb-display" data-t>
             <option value="both">Latin and English</option><option value="latin">Latin</option><option value="vernacular">English</option>
           </select></label>

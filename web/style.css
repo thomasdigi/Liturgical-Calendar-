@@ -50,6 +50,8 @@ button, input, select { font: inherit; color: inherit; }
 .appbar-title { flex: 1; font: 600 18px var(--serif); letter-spacing: .02em; padding-left: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .icon-btn { display: inline-grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: none; color: inherit; cursor: pointer; }
 .icon-btn:hover, .icon-btn[aria-pressed="true"] { background: rgb(255 255 255 / .16); }
+.appbar-today { border: 1px solid rgb(255 255 255 / .55); background: none; color: inherit; border-radius: 999px; padding: 0 12px; min-height: 32px; font: 600 14px var(--sans); cursor: pointer; margin-right: 2px; }
+.appbar-today:hover { background: rgb(255 255 255 / .16); }
 .appbar .offline-badge { background: var(--on-accent); color: var(--accent); }
 
 /* ---------- control bar ---------- */
@@ -316,6 +318,7 @@ body[data-display="vernacular"] .text .col.la { display: none; }
 
 .rubric { color: var(--rubric); font-style: italic; }
 .rubric.cross { font-style: normal; }
+.src-missing { color: var(--muted); font-style: italic; font-size: .9em; }
 .verse { color: var(--rubric); font-size: .7em; vertical-align: .15em; margin-right: 2px; font-family: var(--sans); }
 .initial { color: var(--rubric); font-size: 1.6em; line-height: 1; font-weight: 600; }
 .small { color: var(--muted); font-size: .8em; }
@@ -1027,7 +1030,11 @@ header.top[hidden] { display: none; }
 .bkb-field select, .bkb-field input { font: inherit; padding: 6px 8px; border: 1px solid var(--rule); border-radius: 8px; background: var(--bg); color: var(--ink); min-height: 36px; }
 .bkb-dates { display: flex; gap: 8px; }
 .bkb-dates[hidden], .bkb-field[hidden] { display: none; }
-.bkb-body[hidden], .bkb-ask[hidden] { display: none; }
+.bkb-body[hidden], .bkb-ask[hidden], .bkb-hours[hidden] { display: none; }
+.bkb-hours { border: 1px solid var(--rule); border-radius: 8px; margin: 0; padding: 6px 10px 8px; }
+.bkb-hours legend { color: var(--muted); font-size: 13px; padding: 0 4px; }
+#bkb-hours-list { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 10px; }
+.bkb-ask .hint { max-width: 420px; color: var(--muted); font-size: 14px; }
 .bkb-ask { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 24px 16px; text-align: center; }
 .bkb-ask p { margin: 0; font-size: 18px; }
 .bkb-ask-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }

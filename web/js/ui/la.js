@@ -619,5 +619,11 @@ export default {
  "Laying out the pages…": "Paginae componuntur…",
  "{paper} · 1 page · 1 day": "{paper} · 1 pagina · 1 dies",
  "{paper} · {n} pages · 1 day": "{paper} · {n} paginae · 1 dies",
- "{paper} · {n} pages · {days} days": "{paper} · {n} paginae · {days} dies"
+ "{paper} · {n} pages · {days} days": "{paper} · {n} paginae · {days} dies",
+ "Hours": "Horae",
+ "The Ordinary of the Mass": "Ordinarium Missae",
+ "Choose at least one Hour.": "Elige saltem unam Horam.",
+ "{part}: proper of the day": "{part}: proprium diei",
+ "The Ordinary: the parts of the Mass that are the same every day, without the day’s own texts.": "Ordinarium: partes Missae quae cotidie eaedem sunt, sine textibus diei propriis.",
+ "This part is missing in the source.": "Haec pars in fonte deest."
 };

@@ -619,5 +619,11 @@ export default {
  "Laying out the pages…": "A paginar…",
  "{paper} · 1 page · 1 day": "{paper} · 1 página · 1 dia",
  "{paper} · {n} pages · 1 day": "{paper} · {n} páginas · 1 dia",
- "{paper} · {n} pages · {days} days": "{paper} · {n} páginas · {days} dias"
+ "{paper} · {n} pages · {days} days": "{paper} · {n} páginas · {days} dias",
+ "Hours": "Horas",
+ "The Ordinary of the Mass": "O ordinário da Missa",
+ "Choose at least one Hour.": "Escolha pelo menos uma hora.",
+ "{part}: proper of the day": "{part}: próprio do dia",
+ "The Ordinary: the parts of the Mass that are the same every day, without the day’s own texts.": "O ordinário: as partes da Missa que são iguais todos os dias, sem os textos próprios do dia.",
+ "This part is missing in the source.": "Esta parte falta na fonte."
 };

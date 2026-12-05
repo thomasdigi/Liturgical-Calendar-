@@ -5,8 +5,8 @@
 // The pages are made here, not by the browser (paginate): each day starts a page, a heading stays
 // with what follows it, and a long text breaks between its lines, so the preview shows exactly the
 // pages that are printed.
-import { dayChapter, rangeDates } from './epub.js';
-import { comboLabel, inRange, lang, shownLangId, state, versionHasMass } from './state.js';
+import { dayChapter, ordinaryChapter, rangeDates } from './epub.js';
+import { comboLabel, config, fullAvailable, inRange, lang, shownLangId, state, versionHasMass } from './state.js';
 import { $, esc, shift, store } from './util.js';
 import { fmtDate, t } from './ui.js';
 import { trackEvent } from './analytics.js';
@@ -211,8 +211,20 @@ function frameDoc(o, extra = '') {
 }
 const loadFrame = (frame, html) => new Promise((res) => { frame.onload = () => res(frame.contentDocument); frame.srcdoc = html; });
 
+/** The Sunday whose full Mass gives the Ordinary: one after Pentecost (with the Gloria, the Creed
+ * and the Preface of the Trinity), the first in September, in a year the site has; else the coming Sunday. */
+function ordinaryDate() {
+  const y = +state.date.slice(0, 4);
+  for (const year of [y, y + 1, y - 1]) {
+    const d = comingSunday(`${year}-09-01`);
+    if (inRange(d)) return d;
+  }
+  return comingSunday(state.date);
+}
+
 /** The days a choice covers. */
 function datesFor(o) {
+  if (o.contents === 'ordinary') return [ordinaryDate()];
   if (o.days === 'sunday') return [comingSunday(state.date)].filter((d) => inRange(d));
   if (o.days === 'day') return [state.date].filter((d) => inRange(d));
   if (o.days === 'custom' && o.from && o.to && o.from <= o.to) {
@@ -236,15 +248,21 @@ export async function bookletHtml(o, onProgress = () => {}) {
   if (!dates.length) throw new Error(t('No dates on this site for that range.'));
   const langId = shownLangId();
   const days = [];
+  const ordinary = o.contents === 'ordinary';
+  const hours = o.contents !== 'mass' && Array.isArray(o.hours) ? o.hours : undefined;
+  if (hours && !hours.length) throw new Error(t('Choose at least one Hour.'));
   for (const [i, date] of dates.entries()) {
-    try { days.push({ date, ...(await chapter(date, i + 1, { langId, contents: o.contents, display: o.display })) }); } catch { /* not on the site */ }
+    try {
+      days.push({ date, ...(ordinary ? await ordinaryChapter(date, { langId, display: o.display })
+        : await chapter(date, i + 1, { langId, contents: o.contents, display: o.display, hours })) });
+    } catch { /* not on the site */ }
     onProgress(i + 1, dates.length);
   }
   if (!days.length) throw new Error(t('None of these days could be loaded (are you offline?).'));
   const span = dates.length === 1 ? fmtDate(dates[0], 'long') : t('{from} to {to}', { from: fmtDate(dates[0], 'medium'), to: fmtDate(dates.at(-1), 'medium') });
-  const whatTitle = t(o.contents === 'mass' ? 'The Mass' : o.contents === 'office' ? 'The Divine Office' : 'The Mass and Divine Office');
+  const whatTitle = t(ordinary ? 'The Ordinary of the Mass' : o.contents === 'mass' ? 'The Mass' : o.contents === 'office' ? 'The Divine Office' : 'The Mass and Divine Office');
   const langs = o.display === 'latin' ? t('Latin') : o.display === 'vernacular' ? lang(langId).label : t('Latin and {lang}', { lang: lang(langId).label });
-  const cover = o.cover ? `<div class="bk-cover"><p class="cross">✠</p><h1>${esc(whatTitle)}</h1><p>${esc(span)}</p>
+  const cover = o.cover ? `<div class="bk-cover"><p class="cross">✠</p><h1>${esc(whatTitle)}</h1>${ordinary ? '' : `<p>${esc(span)}</p>`}
       <p>${esc(comboLabel(state.calendar, state.version))} · ${esc(langs)}</p>
       <p class="bk-small">${t('Texts from Divinum Officium (MIT License).')}</p></div>` : '';
   const doc = new DOMParser().parseFromString(`<div>${cover}${days.map((d) => `<article class="bk-day">${d.html}</article>`).join('')}</div>`, 'text/html');
@@ -319,7 +337,7 @@ export function printBooklet({ what, contents }, onProgress = () => {}) {
 }
 
 // ---------- the builder ----------
-const DEFAULTS = { days: 'sunday', from: '', to: '', contents: 'mass', display: 'both', layout: 'side', paper: 'A4', size: 'normal', cover: true, rubrics: true };
+const DEFAULTS = { days: 'sunday', from: '', to: '', contents: 'mass', display: 'both', layout: 'side', paper: 'A4', size: 'normal', cover: true, rubrics: true, hours: null };
 function readOptions() {
   let saved = {};
   try { saved = JSON.parse(store.get('bookletOptions', '{}')) || {}; } catch { saved = {}; }
@@ -330,10 +348,16 @@ function formOptions() {
     days: $('bkb-days').value, from: $('bkb-from').value, to: $('bkb-to').value,
     contents: $('bkb-contents').value, display: $('bkb-display').value, layout: $('bkb-layout').value,
     paper: $('bkb-paper').value, size: $('bkb-size').value, cover: $('bkb-cover').checked, rubrics: $('bkb-rubrics').checked,
+    hours: [...$('bkb-hours').querySelectorAll('input:checked')].map((i) => i.value),
   };
+}
+/** The Hours to choose from: a box for each, all ticked unless the reader chose fewer before. */
+function fillHours(chosen) {
+  $('bkb-hours-list').innerHTML = config.hours.map((h) => `<label class="bkb-check"><input type="checkbox" value="${h.id}"${!chosen || chosen.includes(h.id) ? ' checked' : ''}> <span>${esc(t(h.label))}</span></label>`).join('');
 }
 function fillForm(o) {
   for (const k of ['days', 'contents', 'display', 'layout', 'paper', 'size']) $(`bkb-${k}`).value = o[k];
+  fillHours(o.hours);
   $('bkb-cover').checked = o.cover;
   $('bkb-rubrics').checked = o.rubrics;
   $('bkb-from').value = o.from || state.date;
@@ -347,7 +371,9 @@ let timer = 0;
 async function preview() {
   const mine = ++previewSeq;
   const o = formOptions();
-  $('bkb-range').hidden = o.days !== 'custom';
+  $('bkb-range').hidden = o.days !== 'custom' || o.contents === 'ordinary';
+  $('bkb-days-field').hidden = o.contents === 'ordinary';
+  $('bkb-hours').hidden = o.contents !== 'office' && o.contents !== 'both';
   $('bkb-layout-field').hidden = o.display !== 'both';
   const { days, from, to, ...keep } = o;
   store.set('bookletOptions', JSON.stringify({ ...keep, days: days === 'custom' ? 'week' : days }));
@@ -397,10 +423,16 @@ export function openBookletBuilder() {
   fillForm(readOptions());
   $('bkb-display').querySelector('[value="vernacular"]').textContent = lang(shownLangId()).label;
   $('bkb-display').querySelector('[value="both"]').textContent = t('Latin and {lang}', { lang: lang(shownLangId()).label });
-  // First the question: the Mass or the Office? (The Texts choice can change it afterwards.)
+  // First the question: the Mass, the Office or the Ordinary? (The Texts choice can change it afterwards.)
+  // The reader's last answer comes first.
   $('bkb-ask').hidden = false;
   $('bkb-body').hidden = true;
-  $('bkb-ask').querySelector('[data-contents="mass"]').disabled = !versionHasMass();
+  const ask = $('bkb-ask-btns');
+  const last = ask.querySelector(`[data-contents="${store.get('bookletFirst', 'mass')}"]`);
+  if (last) ask.prepend(last);
+  ask.querySelector('[data-contents="mass"]').disabled = !versionHasMass();
+  ask.querySelector('[data-contents="ordinary"]').disabled = !versionHasMass() || !fullAvailable();
+  $('bkb-contents').querySelector('[value="ordinary"]').disabled = !versionHasMass() || !fullAvailable();
   if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
   trackEvent('feature/booklet-builder');
 }
@@ -415,6 +447,7 @@ export function initBookletBuilder() {
     const btn = e.target.closest('[data-contents]');
     if (!btn) return;
     $('bkb-contents').value = btn.dataset.contents;
+    store.set('bookletFirst', btn.dataset.contents);
     $('bkb-ask').hidden = true;
     $('bkb-body').hidden = false;
     preview();

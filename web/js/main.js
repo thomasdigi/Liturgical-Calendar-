@@ -143,6 +143,12 @@ export async function init() {
     if (e.detail.votive !== undefined) state.votive = e.detail.votive;
     syncControls(); load(); window.scrollTo(0, 0);
   });
+  // Top bar: Today goes back to today's texts from any page.
+  $('appbar-today').onclick = () => {
+    const was = state.page;
+    state.page = 'day';
+    if (was !== 'day') { state.date = clampDate(isoToday()); syncControls(); load(); window.scrollTo(0, 0); } else go(isoToday());
+  };
   // Top bar: search opens (or closes) the search page; the menu opens the left panel.
   $('search-btn').onclick = () => {
     state.page = state.page === 'search' ? 'day' : 'search';
