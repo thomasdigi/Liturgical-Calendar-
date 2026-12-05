@@ -40,4 +40,15 @@ describe('the Cistercian Mass and Office', () => {
     expect(t).toContain('Exodi 12');
     expect(t).not.toContain('Dómine, ne longe');
   });
+
+  it('the Confiteor of the Cistercian Mass names St Bernard (Latin and English), not the Roman one', async () => {
+    const full = async (v: 'cav' | '1962') => {
+      const p = parsePage(await renderPart('2027-08-20', 'massFull', v, 'en'));
+      return p.sections.map((s) => `${s.latin} ${s.vernacular}`.replace(/<[^>]+>/g, '')).join(' ');
+    };
+    const cist = await full('cav');
+    expect(cist).toContain('Petro et Paulo, beáto Bernárdo, ómnibus Sanctis');
+    expect(cist).toContain('Peter and Paul, blessed Bernard, to all the Saints');
+    expect(await full('1962')).not.toContain('beáto Bernárdo, ómnibus');
+  });
 });

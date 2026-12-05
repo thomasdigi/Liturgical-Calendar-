@@ -81,6 +81,21 @@ sub dominican {
   return @lines;
 }
 
+# The Cistercian Mass: its Confiteor names St Bernard after the Apostles Peter and Paul, in the
+# priest's and in the ministers' (the Cistercian Missal, as kept at Mariawald), in Latin and English.
+# The rest of its Order of Mass is the Roman one.
+sub cistercian {
+  my ($rel, @lines) = @_;
+  return @lines unless $rel =~ m{^missa/(Latin|English)/Ordo/(?:Ordo|Prayers)\.txt$};
+  for (@lines) {
+    next unless /Conf\S{1,2}teor Deo|I confess to/;
+    s/(Petro et Paulo, )(?=(?:et )?\S+ Sanctis)/$1be\x{e1}to Bern\x{e1}rdo, /g;
+    s/(Petrum et Paulum, )(?=(?:et )?omnes Sanctos)/$1be\x{e1}tum Bern\x{e1}rdum, /g;
+    s/(Peter and Paul, )(?=(?:and )?(?:to )?all the Saints)/$1blessed Bernard, /g;
+  }
+  return @lines;
+}
+
 # Switches of the Dominican Order of Mass (texts/missa/<language>/Ordo/OrdoOP.txt), read by
 # Divinum Officium as "!*&Name": the block that follows is left out when it answers true.
 # - AgnusOP: no Agnus Dei in Masses for the Dead (they have their own) nor where the day's rules say
@@ -127,6 +142,7 @@ require DivinumOfficium::RunTimeOptions;
       @lines = @lines ? merge(\@lines, \@ours) : @ours;
     }
     @lines = dominican($rel, @lines) if $rel && ($main::version // '') =~ /Praedicatorum/;
+    @lines = cistercian($rel, @lines) if $rel && ($main::version // '') =~ /Cisterciensis/ && $0 =~ /missa\.pl$/;
     # The Cistercian Mass: the texts of the Cistercian Missal where they differ from what Divinum
     # Officium gives (texts/cistercian-missal/<language>/<file>, by the file the Mass reads for
     # the day, whether in missa/ or in horas/), for the Mass only.

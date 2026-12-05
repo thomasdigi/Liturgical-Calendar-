@@ -137,7 +137,11 @@ rest (its German is under copyright and isn't used).
 - Octave days (1951) take the feast's Mass; parts the feast takes from a common are named in its
   file (`@Commune/…`). The commons of martyrs in Eastertide take the Roman ones (Protexisti;
   Sancti tui).
-- Languages other than Latin and English show Divinum Officium's texts beside them.
+- The Order of Mass of that Missal is the Roman one of 1962, but for the Confiteor (priest's and
+  ministers'), which names St Bernard after Sts Peter and Paul, and there is no Confiteor before the
+  Communion of the people. `scripts/perl/LocalTexts.pm` adds St Bernard (Latin and English) for the
+  Cistercian Mass only; the rest is Divinum Officium's Order of Mass, with its (Roman) rubrics.
+- The app shows the Cistercian Mass in Latin and English only (other languages: Latin alone).
 
 ## Sources of the translations here
 
