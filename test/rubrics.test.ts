@@ -12,11 +12,11 @@ describe('the rubrics of each version', () => {
     expect(rubricsFor('c1951')).toEqual([]);
     expect(rubricsFor('cav')).toEqual([]);
     expect(rubricsFor('m1963')).toEqual(['rubrics-mass', 'rubrics-monastic']);
-    for (const v of ['1962', '1954', '1906', '1570', 'some-future-version']) expect(rubricsFor(v)).toEqual(['rubrics-mass', 'rubrics-office']);
+    for (const v of ['1954', '1906', '1570']) expect(rubricsFor(v)).toEqual(['rubrics-mass', 'rubrics-office-old']);
+    for (const v of ['1962', 'some-future-version']) expect(rubricsFor(v)).toEqual(['rubrics-mass', 'rubrics-office']);
   });
 
-  it.each(['op-missal', 'monastic'])('%s: Latin, with English headings', async (id) => {
-    // @ts-expect-error -- the app's own scripts are plain JavaScript
+  it.each(['op-missal', 'monastic', 'breviary-additiones', 'breviary-rubricae'])('%s: Latin, with English headings', async (id) => {
     const { default: doc } = await import(`../web/js/devotions/rubrics/${id}.js`);
     expect(doc.lang).toBe('la');
     expect(doc.chapters.length).toBeGreaterThan(5);

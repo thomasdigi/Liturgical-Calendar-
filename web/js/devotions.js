@@ -11,7 +11,7 @@ import { trackEvent } from './analytics.js';
 import { state } from './state.js';
 
 /** The devotions that have their page (the others are still to come). */
-export const BUILT = new Set(['via-petri', 'angelus', 'mercy', 'rosary', 'stations', 'appendix', 'rubrics-mass', 'rubrics-office', 'rubrics-op-mass', 'rubrics-monastic']);
+export const BUILT = new Set(['via-petri', 'angelus', 'mercy', 'rosary', 'stations', 'appendix', 'rubrics-mass', 'rubrics-office', 'rubrics-op-mass', 'rubrics-monastic', 'rubrics-office-old']);
 
 let mode = store.get('devotionLang', 'both'); // 'la' | 'native' | 'both'
 const native = () => uiLang(); // the app's language (en, de, fr, es, pt, or la)
@@ -110,8 +110,10 @@ async function appendixPage(T) {
 const RUBRIC_DOCS = {
   'rubrics-mass': ['general', 'missal'], 'rubrics-office': ['general', 'breviary'],
   'rubrics-op-mass': ['op-missal'], 'rubrics-monastic': ['monastic'],
+  // Before 1955: in 1954, the changes of 1911 with the General Rubrics they change; in 1906 and 1570, those alone.
+  get 'rubrics-office-old'() { return state.version === '1954' ? ['breviary-additiones', 'breviary-rubricae'] : ['breviary-rubricae']; },
 };
-const RUBRIC_NAMES = { 'rubrics-mass': 'Mass rubrics', 'rubrics-office': 'Office rubrics', 'rubrics-op-mass': 'Dominican Mass rubrics', 'rubrics-monastic': 'Monastic Office rubrics' };
+const RUBRIC_NAMES = { 'rubrics-mass': 'Mass rubrics', 'rubrics-office': 'Office rubrics', 'rubrics-op-mass': 'Dominican Mass rubrics', 'rubrics-monastic': 'Monastic Office rubrics', 'rubrics-office-old': 'Office rubrics (before 1955)' };
 async function rubricsPage(id) {
   $('dv-langs').hidden = true;
   const docs = await Promise.all(RUBRIC_DOCS[id].map(async (d) => (await import(`./devotions/rubrics/${d}.js`)).default));

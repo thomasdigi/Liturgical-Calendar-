@@ -1,4 +1,4 @@
-// Light and dark: Light, Dark, or Automatic (follow the device). Saved per browser.
+// Light and dark: Light, Dark (the default), or Automatic (follow the device). Saved per browser.
 import { store } from './util.js';
 
 const choice = () => {

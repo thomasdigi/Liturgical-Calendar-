@@ -568,7 +568,7 @@ body.comparing #layout { display: none; }
 
 /* Report a mistake */
 .report-btns { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
-.report-btns .btn { display: inline-block; padding: 8px 14px; border-radius: 9px; font: 15px var(--sans); text-decoration: none; background: var(--accent); color: var(--on-accent); border: 1px solid var(--accent); }
+.report-btns .btn { display: inline-flex; align-items: center; justify-content: center; line-height: 1.2; text-align: center; padding: 8px 14px; border-radius: 9px; font: 15px var(--sans); text-decoration: none; background: var(--accent); color: var(--on-accent); border: 1px solid var(--accent); }
 .report-btns .btn-quiet { background: var(--paper); color: var(--accent-ink); border-color: var(--rule); }
 .report-line { display: block; margin-top: 6px; }
 @media print { .report-line { display: none; } }
@@ -1027,6 +1027,12 @@ header.top[hidden] { display: none; }
 .bkb-field select, .bkb-field input { font: inherit; padding: 6px 8px; border: 1px solid var(--rule); border-radius: 8px; background: var(--bg); color: var(--ink); min-height: 36px; }
 .bkb-dates { display: flex; gap: 8px; }
 .bkb-dates[hidden], .bkb-field[hidden] { display: none; }
+.bkb-body[hidden], .bkb-ask[hidden] { display: none; }
+.bkb-ask { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 24px 16px; text-align: center; }
+.bkb-ask p { margin: 0; font-size: 18px; }
+.bkb-ask-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.bkb-ask-btns button { min-width: 180px; min-height: 52px; padding: 10px 20px; border-radius: 10px; border: 1px solid var(--accent); background: var(--accent); color: var(--on-accent); font: inherit; font-size: 17px; cursor: pointer; }
+.bkb-ask-btns button:disabled { opacity: .45; cursor: not-allowed; }
 .bkb-dates .bkb-field { flex: 1; min-width: 0; }
 .bkb-check { display: flex; align-items: center; gap: 8px; }
 .bkb-opts .primary { margin-top: 4px; min-height: 42px; border-radius: 9px; border: 1px solid var(--accent); background: var(--accent); color: var(--on-accent); font: inherit; cursor: pointer; }

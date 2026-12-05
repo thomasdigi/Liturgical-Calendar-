@@ -105,12 +105,14 @@ export const shownDisplay = () => (chanting() || cistercianLatinOnly() ? 'latin'
 /**
  * The rubrics in the menu, for the version chosen: the Dominican version, the Dominican Missal's only;
  * the Cistercian versions, none (there are no Cistercian rubrics on the site); the Monastic version, the
- * Roman Mass's and the Monastic Breviary's; every other version, the Roman Mass's and Office's (1960).
+ * Roman Mass's and the Monastic Breviary's; 1954, 1906 and 1570, the Roman Mass's and the Breviary's before
+ * 1955; every other version, the Roman Mass's and Office's (1960).
  */
 export function rubricsFor(ver = state.version) {
   if (ver === 'op1962') return ['rubrics-op-mass'];
   if (ver === 'c1951' || ver === 'cav') return [];
   if (ver === 'm1963') return ['rubrics-mass', 'rubrics-monastic'];
+  if (['1954', '1906', '1570'].includes(ver)) return ['rubrics-mass', 'rubrics-office-old'];
   return ['rubrics-mass', 'rubrics-office'];
 }
 

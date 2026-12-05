@@ -2,8 +2,11 @@
 // Choose the days, the texts, the languages and their layout, the paper size and the text size;
 // a live preview shows the booklet on pages of that paper; "Print" opens the print dialog
 // ("Save as PDF" there makes a PDF). The days are laid out like the e-book's chapters (web/js/epub.js).
+// The pages are made here, not by the browser (paginate): each day starts a page, a heading stays
+// with what follows it, and a long text breaks between its lines, so the preview shows exactly the
+// pages that are printed.
 import { dayChapter, rangeDates } from './epub.js';
-import { comboLabel, inRange, lang, shownLangId, state } from './state.js';
+import { comboLabel, inRange, lang, shownLangId, state, versionHasMass } from './state.js';
 import { $, esc, shift, store } from './util.js';
 import { fmtDate, t } from './ui.js';
 import { trackEvent } from './analytics.js';
@@ -24,14 +27,13 @@ const SIZES = { small: 9.5, normal: 11, large: 13 }; // pt
 /** The booklet's look, the same on paper and in the preview (everything inside .bk). */
 const BOOK_CSS = `
 .bk { color: #000; font: var(--bk-size, 11pt)/1.45 "Alegreya", "EB Garamond", Georgia, serif; }
-.bk .bk-cover { text-align: center; padding-top: 30%; break-after: page; }
+.bk .bk-cover { text-align: center; padding-top: 30%; }
 .bk .bk-cover .cross { color: #a31d16; font-size: 20pt; margin: 0 0 8pt; }
 .bk .bk-cover h1 { font-size: 2em; margin: 0 0 10pt; }
 .bk .bk-cover p { margin: 4pt 0; }
 .bk .bk-small { font-size: .8em; color: #555; margin-top: 30pt !important; }
-.bk .bk-day { break-before: page; }
-.bk .bk-day:first-child, .bk .bk-cover + .bk-day { break-before: auto; }
-.bk .bk-cover + .bk-day { break-before: page; }
+.bk .bk-flow { display: flow-root; }
+.bk .bk-flow > :first-child { margin-top: 0; }
 .bk h1 { font-size: 1.35em; text-align: center; margin: 0 0 2pt; }
 .bk .feast { text-align: center; font-weight: 700; font-size: 1.15em; margin: 0; }
 .bk .rank, .bk .com { text-align: center; color: #444; margin: 2pt 0; font-size: .9em; }
@@ -42,17 +44,172 @@ const BOOK_CSS = `
 .bk h3 .vnh { color: #666; }
 .bk .la { margin: 0 0 3pt; }
 .bk .vn { margin: 0 0 7pt; padding-left: 7pt; border-left: 1.5pt solid #ccc; color: #222; }
-.bk.side .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12pt; margin: 0 0 6pt; break-inside: auto; }
+.bk.side .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12pt; margin: 0 0 6pt; align-items: start; }
 .bk.side .pair .la, .bk.side .pair .vn { margin: 0; padding: 0; border: 0; }
 .bk .rubric { color: #a31d16; font-style: italic; }
 .bk .rubric.cross { font-style: normal; }
 .bk.no-rubrics .rubric.instr { display: none; }
 .bk .initial { color: #a31d16; font-size: 1.35em; font-weight: 700; }
 .bk .verse, .bk .small { color: #a31d16; font-size: .75em; }
-.bk .note { color: #555; font-size: .85em; font-style: italic; }
+.bk .verse { vertical-align: .15em; margin-right: 2px; font-family: inherit; }
+.bk .note { color: #555; font-size: .85em; font-style: italic; margin: 0 0 4pt; }
 .bk .marker { font-weight: 700; color: #8b1a14; }
 .bk .GABC, .bk .GCHANT, .bk button { display: none; }
 `;
+
+/** A sheet of paper: the margins inside it, the page number at its foot. Exactly the paper's height
+ * less a hair, so that the printer never spills a sheet onto a second page. */
+const sheetCss = (p) => `
+.bk-sheet { box-sizing: border-box; position: relative; width: ${p.w}mm; height: ${p.h - 0.5}mm; padding: ${p.m}mm; overflow: hidden; background: #fff; }
+.bk-sheet > .bk { height: 100%; }
+.bk-num { position: absolute; left: 0; right: 0; bottom: ${p.m / 2.4}mm; text-align: center; font: 9pt "Alegreya", Georgia, serif; color: #555; }
+`;
+
+/** The elements that belong with what follows them: they are never left at the foot of a page. */
+const KEEP = 'h1, h2, h3, .feast, .rank, .com, .orn, .marker';
+
+/**
+ * The pieces of a text (.la or .vn) a page may end after: each line (up to its line break), and in
+ * a long paragraph each sentence (its text is split there, which changes nothing on the page).
+ */
+function lines(el) {
+  const ends = new WeakSet();
+  for (const n of [...el.childNodes]) {
+    if (n.nodeType !== 3) continue;
+    let cur = n;
+    for (;;) {
+      const m = /[.;:?!][»”’)]?\s+(?=\S)/g;
+      m.lastIndex = 60;
+      const hit = cur.length > 120 && m.exec(cur.data);
+      if (!hit || cur.length - m.lastIndex < 40) break;
+      const next = cur.splitText(m.lastIndex);
+      ends.add(cur);
+      cur = next;
+    }
+  }
+  const out = [[]];
+  for (const n of [...el.childNodes]) {
+    out.at(-1).push(n);
+    if (/^(BR|P|DIV)$/.test(n.nodeName) || (ends.has(n) && n.nextSibling?.nodeName !== 'BR')) out.push([]);
+  }
+  return out.filter((l) => l.some((n) => n.nodeName !== 'BR' && (n.nodeType !== 3 || n.textContent.trim())));
+}
+
+/**
+ * Cut a text that runs off the page between two of its lines: what fits stays, the rest is
+ * returned (a copy of the element holding the lines that didn't fit), or null if it can't be cut
+ * with at least two lines on each side. Side by side, the Latin and the translation are cut
+ * separately, so each column fills the page.
+ */
+function cut(el, fits) {
+  const cols = el.classList.contains('pair') ? [...el.children] : [el];
+  if (!cols.length || !cols.every((c) => c.matches('.la, .vn'))) return null;
+  const all = cols.map(lines);
+  const keep = all.map((l) => l.length);
+  const rests = cols.map((c) => c.cloneNode(false));
+  const move = (i) => { keep[i]--; rests[i].prepend(...all[i][keep[i]]); };
+  const undo = () => { cols.forEach((c, i) => c.append(...rests[i].childNodes)); };
+  while (!fits()) {
+    // From the taller column (it decides the height); no column is left with fewer than two lines.
+    const order = cols.length > 1 && cols[1].offsetHeight > cols[0].offsetHeight ? [1, 0] : [...cols.keys()];
+    const i = order.find((j) => keep[j] > 2);
+    if (i === undefined) { undo(); return null; }
+    move(i);
+  }
+  // No line left alone at the top of the next page.
+  for (const i of cols.keys()) {
+    if (keep[i] < all[i].length && all[i].length - keep[i] < 2) {
+      if (keep[i] <= 2) { undo(); return null; }
+      move(i);
+    }
+  }
+  if (rests.every((r) => !r.childNodes.length)) return null;
+  if (cols.length === 1) return rests[0];
+  const rest = el.cloneNode(false);
+  rest.append(...rests);
+  return rest;
+}
+
+/**
+ * Lay the booklet out on pages of the paper (in the document D, as children of `into`):
+ * the cover on a page of its own, each day starting a new page.
+ */
+export function paginate(D, into, html, o) {
+  const src = D.createElement('div');
+  src.innerHTML = html;
+  const blocks = [];
+  for (const el of [...src.children]) {
+    if (el.classList.contains('bk-cover')) { blocks.push({ el, newPage: true, cover: true }); continue; }
+    let first = true;
+    const walk = (parent) => {
+      for (const c of [...parent.children]) {
+        if (c.tagName === 'SECTION') walk(c);
+        else { blocks.push({ el: c, newPage: first }); first = false; }
+      }
+    };
+    walk(el);
+  }
+  const sheets = [];
+  let flow;
+  const newSheet = (cover) => {
+    const sheet = D.createElement('div');
+    sheet.className = 'bk-sheet';
+    sheet.innerHTML = `<div class="${classes(o)}" style="--bk-size:${SIZES[o.size] ?? 11}pt"><div class="bk-flow"></div></div>`;
+    into.append(sheet);
+    sheets.push({ sheet, cover });
+    flow = sheet.querySelector('.bk-flow');
+  };
+  let room = 0;
+  const fits = () => flow.offsetHeight <= room + 0.5;
+  for (const b of blocks) {
+    if (!flow || (b.newPage && flow.childElementCount)) newSheet(b.cover);
+    if (!room) room = flow.parentElement.clientHeight;
+    let el = b.el;
+    let moved = false;
+    for (;;) {
+      flow.append(el);
+      if (fits()) break;
+      const rest = cut(el, fits);
+      if (rest) { newSheet(); el = rest; continue; }
+      // It can't be cut here. At the top of a page already: it stays (clipped, if taller than a page).
+      if (moved || flow.childElementCount === 1) break;
+      el.remove();
+      // To the next page, with the headings above it (unless they are all this page has).
+      const carry = [];
+      for (let last = flow.lastElementChild; last?.matches(KEEP) && carry.length + 1 < flow.childElementCount; last = last.previousElementSibling) carry.unshift(last);
+      newSheet();
+      flow.append(...carry);
+      moved = true;
+    }
+  }
+  // Page numbers (not on the cover).
+  let n = 0;
+  for (const { sheet, cover } of sheets) {
+    if (cover) continue;
+    const num = D.createElement('div');
+    num.className = 'bk-num';
+    num.textContent = String(++n);
+    sheet.append(num);
+  }
+  return sheets.length;
+}
+
+/** The fonts of the booklet, loaded before the pages are measured. */
+async function fontsReady(D) {
+  try {
+    await Promise.all(['400', '700', 'italic 400', 'italic 700'].map((w) => D.fonts.load(`${w} 11pt Alegreya`, 'Dóminus')));
+    await D.fonts.ready;
+  } catch { /* measured with the fallback font */ }
+}
+
+/** A document for laying out the pages (the preview's, or a hidden one for printing). */
+function frameDoc(o, extra = '') {
+  const p = PAPERS[o.paper] ?? PAPERS.A4;
+  return `<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="${new URL('fonts/fonts.css', document.baseURI).href}"><style>
+    ${BOOK_CSS} ${sheetCss(p)} ${extra}
+  </style></head><body></body></html>`;
+}
+const loadFrame = (frame, html) => new Promise((res) => { frame.onload = () => res(frame.contentDocument); frame.srcdoc = html; });
 
 /** The days a choice covers. */
 function datesFor(o) {
@@ -113,28 +270,41 @@ export async function bookletHtml(o, onProgress = () => {}) {
 const classes = (o) => ['bk', o.display === 'both' && o.layout === 'side' ? 'side' : '', o.rubrics ? '' : 'no-rubrics'].filter(Boolean).join(' ');
 const pageCss = (o) => {
   const p = PAPERS[o.paper] ?? PAPERS.A4;
-  return `@page { size: ${p.w}mm ${p.h}mm; margin: ${p.m}mm; }`;
+  return `@page { size: ${p.w}mm ${p.h}mm; margin: 0; }`;
 };
 
-/** Print: the booklet goes into the page (hidden on screen), then the print dialog opens. */
+/** Print: the pages are laid out (in a hidden frame), go into the page (hidden on screen), then the print dialog opens. */
 export async function printBookletWith(o, onProgress) {
   const { html, days } = await bookletHtml(o, onProgress);
+  const p = PAPERS[o.paper] ?? PAPERS.A4;
+  const frame = document.createElement('iframe');
+  frame.setAttribute('aria-hidden', 'true');
+  frame.tabIndex = -1;
+  frame.style.cssText = `position: fixed; left: -20000px; top: 0; width: ${p.w * MM + 40}px; height: 400px; border: 0;`;
+  document.body.append(frame);
+  let pages;
+  try {
+    const D = await loadFrame(frame, frameDoc(o));
+    await fontsReady(D);
+    paginate(D, D.body, html, o);
+    pages = D.body.innerHTML;
+  } finally {
+    frame.remove();
+  }
   let el = $('booklet-print');
   if (!el) {
     el = document.createElement('div');
     el.id = 'booklet-print';
     document.body.append(el);
   }
-  el.className = classes(o);
-  el.style.setProperty('--bk-size', `${SIZES[o.size] ?? 11}pt`);
-  el.innerHTML = html;
+  el.innerHTML = pages;
   let style = $('booklet-style');
   if (!style) {
     style = document.createElement('style');
     style.id = 'booklet-style';
     document.head.append(style);
   }
-  style.textContent = `@media print { ${BOOK_CSS} ${pageCss(o)} }`;
+  style.textContent = `@media print { ${BOOK_CSS} ${sheetCss(p)} ${pageCss(o)} .bk-sheet { break-after: page; } .bk-sheet:last-child { break-after: auto; } }`;
   document.body.classList.add('printing-booklet');
   const done = () => { document.body.classList.remove('printing-booklet'); window.removeEventListener('afterprint', done); };
   window.addEventListener('afterprint', done);
@@ -193,29 +363,22 @@ async function preview() {
   }
   if (mine !== previewSeq) return;
   const p = PAPERS[o.paper] ?? PAPERS.A4;
-  const W = p.w * MM, H = p.h * MM, M = p.m * MM;
-  const doc = `<!doctype html><html><head><meta charset="utf-8"><style>
-    html { background: #e9e6e0; } body { margin: 0; padding: 16px 0; }
-    .sheet { box-sizing: border-box; width: ${W}px; min-height: ${H}px; margin: 0 auto; padding: ${M}px; background: #fff;
-      box-shadow: 0 1px 6px rgb(0 0 0 / .25);
-      background-image: repeating-linear-gradient(to bottom, transparent 0, transparent ${H - 2}px, #c9c3b8 ${H - 2}px, #c9c3b8 ${H}px); }
-    ${BOOK_CSS}
-  </style></head><body><div class="sheet"><div class="${classes(o)}" style="--bk-size:${SIZES[o.size] ?? 11}pt">${built.html}</div></div></body></html>`;
+  const W = p.w * MM;
+  $('bkb-status').textContent = t('Laying out the pages…');
   const frame = $('bkb-frame');
-  frame.style.width = `${W}px`;
-  frame.onload = () => {
-    if (mine !== previewSeq) return;
-    const h = frame.contentDocument?.documentElement.scrollHeight || H;
-    frame.style.height = `${h}px`;
-    fit();
-    const pages = Math.max(1, Math.round((h - 32) / H));
-    $('bkb-status').textContent = '';
-    const vars = { paper: t(p.label), n: pages, days: built.days };
-    $('bkb-pinfo').textContent = built.days === 1
-      ? t('{paper} · about {n} pages · 1 day (page breaks in the preview are approximate)', vars)
-      : t('{paper} · about {n} pages · {days} days (page breaks in the preview are approximate)', vars);
-  };
-  frame.srcdoc = doc;
+  frame.style.width = `${W + 32}px`;
+  const D = await loadFrame(frame, frameDoc(o, `html { background: #e9e6e0; } body { margin: 0; padding: 16px; }
+    .bk-sheet { margin: 0 auto 16px; box-shadow: 0 1px 6px rgb(0 0 0 / .25); }`));
+  if (mine !== previewSeq) return;
+  await fontsReady(D);
+  if (mine !== previewSeq) return;
+  const pages = paginate(D, D.body, built.html, o);
+  frame.style.height = `${D.documentElement.scrollHeight}px`;
+  fit();
+  $('bkb-status').textContent = '';
+  const vars = { paper: t(p.label), n: pages, days: built.days };
+  $('bkb-pinfo').textContent = pages === 1 ? t('{paper} · 1 page · 1 day', vars)
+    : built.days === 1 ? t('{paper} · {n} pages · 1 day', vars) : t('{paper} · {n} pages · {days} days', vars);
 }
 /** Scale the preview to the width of its pane. */
 function fit() {
@@ -234,9 +397,12 @@ export function openBookletBuilder() {
   fillForm(readOptions());
   $('bkb-display').querySelector('[value="vernacular"]').textContent = lang(shownLangId()).label;
   $('bkb-display').querySelector('[value="both"]').textContent = t('Latin and {lang}', { lang: lang(shownLangId()).label });
+  // First the question: the Mass or the Office? (The Texts choice can change it afterwards.)
+  $('bkb-ask').hidden = false;
+  $('bkb-body').hidden = true;
+  $('bkb-ask').querySelector('[data-contents="mass"]').disabled = !versionHasMass();
   if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
   trackEvent('feature/booklet-builder');
-  preview();
 }
 
 export function initBookletBuilder() {
@@ -245,6 +411,14 @@ export function initBookletBuilder() {
   const close = () => (dlg.close ? dlg.close() : dlg.removeAttribute('open'));
   $('bkb-close').onclick = close;
   dlg.addEventListener('click', (e) => { if (e.target === dlg) close(); });
+  $('bkb-ask').addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-contents]');
+    if (!btn) return;
+    $('bkb-contents').value = btn.dataset.contents;
+    $('bkb-ask').hidden = true;
+    $('bkb-body').hidden = false;
+    preview();
+  });
   $('bkb-form').addEventListener('input', schedule);
   $('bkb-form').addEventListener('change', schedule);
   $('bkb-form').addEventListener('submit', (e) => e.preventDefault());

@@ -5,6 +5,11 @@
  *               the Latin as transcribed by dominicanrite.com)
  *   monastic    the General Rubrics of the Monastic Breviary, 1963 (Divinum Officium,
  *               web/www/horas/Help/Rubrics/Monastic rubrics.html)
+ *   breviary-rubricae, breviary-additiones   the Roman Breviary before 1955: its General Rubrics, and
+ *               the Additions and Changes of 1911 (Divino Afflatu), from sources/roman-rubrics/breviary-pre1955.json:
+ *               Divinum Officium's text (web/www/horas/Help/Rubrics/R01–R37, N1–N9), which was scanned from
+ *               a printed Breviary; its scanning errors were corrected once (a check of every word against the
+ *               Latin of Divinum Officium's texts, then by hand), and the result kept there.
  *
  *   npx tsx scripts/rubrics-latin.ts     writes web/js/devotions/rubrics/<doc>.js (committed)
  */
@@ -135,5 +140,39 @@ function monastic() {
   }, 'Latin from Divinum Officium (web/www/horas/Help/Rubrics/Monastic rubrics.html), English headings our own.');
 }
 
+/* ---------- the Roman Breviary before 1955 ---------- */
+
+const RUBRICAE = ['The Double Office', 'The Semidouble Office', 'The Simple Office', 'Sundays', 'Ferias', 'Vigils', 'Octaves',
+  'The Office of St Mary on Saturday', 'Commemorations', 'The transfer of feasts', 'The concurrence of Offices',
+  'Arranging the Office according to these rubrics', 'Matins', 'Lauds', 'Prime', 'Terce, Sext and None', 'Vespers', 'Compline',
+  'The invitatory', 'Hymns', 'Antiphons', 'Psalms', 'Canticles', 'Versicles', 'The absolutions and blessings before the lessons',
+  'The lessons', 'The responsories after the lessons', 'The short responsories of the Hours', 'Chapters', 'The collect', 'The Te Deum',
+  'The Lord’s Prayer and the Hail Mary', 'The Apostles’ Creed and the Creed of St Athanasius', 'The preces',
+  'The common commemorations, or suffrages, of the saints', 'The antiphons of Our Lady at the end of the Office',
+  'The Little Office of Our Lady, and others'];
+const ADDITIONES = ['How the Divine Office is to be said', 'The precedence of feasts', 'Octaves',
+  'The accidental occurrence of feasts, and their transfer', 'The perpetual occurrence of feasts, and their reassignment',
+  'The concurrence of feasts', 'Commemorations',
+  'The proper ending of hymns and the proper versicle at Prime; the suffrage of the saints; the preces; the Athanasian Creed',
+  'Feasts of the dedication, and others proper to particular churches'];
+
+function romanBefore1955() {
+  const src = JSON.parse(readFileSync(resolve(ROOT, 'sources/roman-rubrics/breviary-pre1955.json'), 'utf8')) as
+    Record<'rubricae' | 'additiones', { n: string; latin: string; paragraphs: string[] }[]>;
+  const chapters = (list: typeof src.rubricae, english: string[], word: string) => {
+    if (list.length !== english.length) throw new Error(`${list.length} chapters, ${english.length} English headings`);
+    return list.map((c, i): Chapter => ({ id: String(i + 1), title: `${word} ${c.n}: ${english[i]}`, latin: c.latin,
+      html: c.paragraphs.map((p) => `<p>${esc(p)}</p>`).join('') }));
+  };
+  const scanned = 'Divinum Officium’s text, scanned from a printed Breviary: its scanning errors have been corrected as far as they could be found, but some may remain. The English headings are this site’s.';
+  write({ id: 'breviary-additiones', title: 'Additions and Changes in the Rubrics of the Breviary (1911)', latin: 'Additiones et variationes in Rubricis Breviarii', lang: 'la',
+    note: `The changes of St Pius X (Divino Afflatu, 1911), in force until 1955. ${scanned}`, chapters: chapters(src.additiones, ADDITIONES, 'Title') },
+  'Latin from sources/roman-rubrics/breviary-pre1955.json, English headings our own.');
+  write({ id: 'breviary-rubricae', title: 'General Rubrics of the Roman Breviary (before 1911)', latin: 'Rubricae generales Breviarii', lang: 'la',
+    note: `The General Rubrics of the Roman Breviary of St Pius V, as they stood before 1911. ${scanned}`, chapters: chapters(src.rubricae, RUBRICAE, 'Chapter') },
+  'Latin from sources/roman-rubrics/breviary-pre1955.json, English headings our own.');
+}
+
 dominican();
 monastic();
+romanBefore1955();

@@ -21,7 +21,7 @@
   <meta name="apple-mobile-web-app-title" content="Office & Mass">
   <script>
     // Apply a saved light/dark choice before first paint (no saved choice = follow the system).
-    try { const t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t; } catch {}
+    /* Dark unless the reader chose Light or Automatic. */ try { const t = localStorage.getItem('theme') || 'dark'; if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t; } catch { document.documentElement.dataset.theme = 'dark'; }
     // …and the chosen typeface (Settings → Typography).
     try {
       let f = localStorage.getItem('font'); if (f === 'garamond') f = 'alegreya'; // Garamond was replaced by Alegreya
@@ -335,7 +335,11 @@
         <h2 id="bkb-title">Booklet builder</h2>
         <button type="button" class="drawer-close" id="bkb-close" aria-label="Close the booklet builder">×</button>
       </div>
-      <div class="bkb-body">
+      <div class="bkb-ask" id="bkb-ask">
+        <p>What would you like in the booklet?</p>
+        <div class="bkb-ask-btns"><button type="button" data-contents="mass">The Mass</button><button type="button" data-contents="office">The Divine Office</button></div>
+      </div>
+      <div class="bkb-body" id="bkb-body" hidden>
         <form class="bkb-opts" id="bkb-form">
           <label class="bkb-field"><span>Days</span><select id="bkb-days" data-t>
             <option value="day">This day</option><option value="sunday">The coming Sunday</option><option value="week">7 days from this day</option><option value="custom">Choose the dates</option>
@@ -399,6 +403,7 @@
           <button type="button" class="menu-item" data-devotion="rubrics-op-mass" hidden>Dominican Mass rubrics</button>
           <button type="button" class="menu-item" data-devotion="rubrics-office">Office rubrics</button>
           <button type="button" class="menu-item" data-devotion="rubrics-monastic" hidden>Monastic Office rubrics</button>
+          <button type="button" class="menu-item" data-devotion="rubrics-office-old" hidden>Office rubrics (before 1955)</button>
         </details>
         <button type="button" class="menu-item" data-devotion="appendix">Breviary appendix</button>
       </nav>
@@ -424,8 +429,8 @@
         <h3 id="set-appearance">Appearance</h3>
         <div class="seg theme-seg" id="theme" role="group" aria-label="Light or dark">
           <button type="button" data-theme="light" aria-pressed="false">Light</button>
-          <button type="button" data-theme="dark" aria-pressed="false">Dark</button>
-          <button type="button" data-theme="auto" aria-pressed="true">Automatic</button>
+          <button type="button" data-theme="dark" aria-pressed="true">Dark</button>
+          <button type="button" data-theme="auto" aria-pressed="false">Automatic</button>
         </div>
         <p class="hint">Automatic follows your phone or computer.</p>
       </section>
