@@ -363,6 +363,7 @@ export default {
  "Write u as v (Dominus → Dominvs)": "U ut V scribere (Dominus → Dominvs)",
  "Write j as i (Jesus → Iesus)": "J ut I scribere (Jesus → Iesus)",
  "Chant is shown with the Latin only": "Cantus cum textu Latino tantum ostenditur",
+ "The Dominican and Cistercian texts are in Latin and English only: choose English to read them with a translation": "Textus Praedicatorum et Cisterciensium Latine et Anglice tantum exstant: Anglicam elige ut cum versione legantur",
  "Go to today": "Ad hodiernum diem ire",
  "The texts of the day": "Textus diei",
  "The month and the liturgical year": "Mensis et annus liturgicus",

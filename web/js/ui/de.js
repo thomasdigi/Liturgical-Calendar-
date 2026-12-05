@@ -363,6 +363,7 @@ export default {
  "Write u as v (Dominus → Dominvs)": "u als v schreiben (Dominus → Dominvs)",
  "Write j as i (Jesus → Iesus)": "j als i schreiben (Jesus → Iesus)",
  "Chant is shown with the Latin only": "Der Choral wird nur mit dem Latein gezeigt",
+ "The Dominican and Cistercian texts are in Latin and English only: choose English to read them with a translation": "Die dominikanischen und zisterziensischen Texte gibt es nur auf Latein und Englisch: Wähle Englisch, um sie mit Übersetzung zu lesen",
  "Go to today": "Zu heute gehen",
  "The texts of the day": "Die Texte des Tages",
  "The month and the liturgical year": "Der Monat und das Kirchenjahr",
