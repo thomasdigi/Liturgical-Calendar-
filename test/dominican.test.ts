@@ -149,6 +149,21 @@ describe('the Dominican Mass and Office', () => {
     expect(text(await page('2027-10-17', 'mass'))).toContain('Ecce, quam bonum');
   });
 
+  it('found in the full check of the year', async () => {
+    // The Annunciation on Holy Thursday is transferred, not commemorated.
+    expect((await page('2027-03-25', 'lauds')).header.commemorations).toEqual([]);
+    // The Purification: the English has no blessing of candles that the Latin lacks (the sections stay paired).
+    const purif = await page('2027-02-02', 'mass');
+    expect(purif.sections[0].vernacular).not.toMatch(/blessing of candles/i);
+    // St Agapitus: the Secret of a martyr, not of a virgin martyr.
+    expect(text(await page('2027-08-18', 'mass'))).toContain('quæ in eius tibi sollemnitáte');
+    // The Mementos of the Canon keep "N. et N." without a saint's name after them.
+    const { buildDay } = await import('../src/day.ts');
+    const day = await buildDay('2026-12-28', 'general', 'op1962', 'en');
+    const full = day.parts.find((p) => p.id === 'massFull')!.sections.map((s) => s.latin + s.vernacular).join(' ');
+    expect(full).not.toContain('[Innocentium]');
+  });
+
   it('the Roman Mass keeps the Roman Order of Mass', async () => {
     const roman = parsePage(await renderPart('2026-12-06', 'massFull', '1962', 'en'));
     const t = text(roman);

@@ -51,4 +51,10 @@ describe('the Cistercian Mass and Office', () => {
     expect(cist).toContain('Peter and Paul, blessed Bernard, to all the Saints');
     expect(await full('1962')).not.toContain('beáto Bernárdo, ómnibus');
   });
+
+  it('the Little Hours of Lent have their antiphon in English too (not "missing")', async () => {
+    const sext = await page('2027-02-16', 'sext', 'c1951');
+    expect(text(sext)).not.toMatch(/\bmissing\b/);
+    expect(text(sext)).toContain('Let us prove ourselves');
+  });
 });

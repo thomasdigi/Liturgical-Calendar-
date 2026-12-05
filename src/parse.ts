@@ -63,6 +63,8 @@ export function parsePage(html: string): ParsedPage {
   const rank = headP.find('span[style*="maroon"]').first().text().trim();
   const commemorations: string[] = [];
   headP.find('i font[color]').each((_, el) => {
+    // "Transfer: In Annuntiatione…" (a feast impeded today and kept on another day) is not a commemoration.
+    if (/^\s*Transfer/i.test($(el).prev('span').text())) return;
     const t = $(el).text().trim();
     if (t) commemorations.push(t);
   });
