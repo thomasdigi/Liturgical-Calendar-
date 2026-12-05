@@ -1,0 +1,7 @@
+[Rule]
+9 lectiones
+Psalmi Dominica
+Antiphonas Horas
+Doxology=Nat
+No commemoratio
+celebranda aut missa prima aut missa secunda aut missa tertia

@@ -1,0 +1,28 @@
+[Introitus]
+v. Let us all rejoice in the Lord, keeping a feastday in honor of the Blessed Virgin Mary, for whose celebration the angels rejoice and unite in praising the Son of God.
+!Ps 44:2
+My heart overflows with a goodly theme; as I sing my ode to the King.
+&Gloria
+v. Let us all rejoice in the Lord, keeping a feastday in honor of the Blessed Virgin Mary, for whose celebration the angels rejoice and unite in praising the Son of God.
+
+[Graduale]
+!Ps 44
+Because of truth, and meekness, and justice, and thy right hand shall conduct thee wonderfully.
+V. Hearken, O daughter, and see and incline thy ear: for the King hath greatly desired thy beauty.
+Alleluia, alleluia.
+V. Hail, hive dripping with honey; hail, litter of the true Solomon; hail, sanctuary of the Word of God; hail, dwelling of the Godhead, Mary. Alleluia.
+
+[Offertorium]
+For you are happy, holy Virgin Mary, and most worthy of all praise: for out of you arose the sun of justice, Christ our God. Alleluia.
+
+[Secreta]
+Almighty, everlasting God, who ever have care for all who trust in You: grant, we beseech You, that through the offering we make to You we may feel in our needs the spiritual visitation of the blessed Virgin Mary.
+$Per Dominum
+
+[Postcommunio]
+Almighty, everlasting God, who willed that the memory be kept of the blessed Virgin Mary, Mother of Your Son our Lord Jesus Christ: grant, we beseech You, that by the merits of her Visitation we may be made partakers of the eternal banquet.
+$Per eumdem
+
+[Communio]
+@Commune/C11
+

@@ -1,0 +1,16 @@
+[Rule]
+ex SanctiOP/12-25;
+Psalmi Dominica
+Antiphonas Horas
+9 lectiones 1960
+no commemoratio
+Credo
+Prefatio=Nat
+
+[Secreta]
+Præsta, quǽsumus, Dómine: ut per hæc múnera, quæ Dómini nostri Jesu Christi arcánæ nativitátis mystério gérimus, purificátæ mentis intellegéntiam consequámur.
+$Per eumdem
+
+[Postcommunio]
+Præsta, quǽsumus, Dómine: ut, quod Salvatóris nostri iteráta festivitáte percépimus, perpétuæ nobis redemptiónis cónferat medicínam.
+$Per eumdem

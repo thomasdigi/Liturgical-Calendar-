@@ -903,29 +903,8 @@ kbd { display: inline-block; min-width: 1.6em; padding: 1px 5px; border: 1px sol
 #booklet-print { display: none; }
 @media print {
   body.printing-booklet > *:not(#booklet-print) { display: none !important; }
-  body.printing-booklet #booklet-print { display: block; color: #000; font: 11pt/1.45 var(--serif); }
-  @page { margin: 16mm 15mm 18mm; @bottom-center { content: counter(page); font: 9pt sans-serif; color: #555; } }
-  #booklet-print .bk-cover { text-align: center; padding-top: 35%; break-after: page; }
-  #booklet-print .bk-cover h1 { font-size: 22pt; margin: 0 0 10pt; }
-  #booklet-print .bk-small { font-size: 9pt; color: #555; margin-top: 30pt; }
-  #booklet-print .bk-day { break-before: page; }
-  #booklet-print .bk-day:first-of-type { break-before: auto; }
-  #booklet-print h1 { font-size: 15pt; text-align: center; margin: 0 0 2pt; }
-  #booklet-print .feast { text-align: center; font-weight: 700; font-size: 13pt; margin: 0; }
-  #booklet-print .rank, #booklet-print .com { text-align: center; color: #444; margin: 2pt 0; font-size: 10pt; }
-  #booklet-print h2 { font-size: 13pt; color: #8b1a14; border-bottom: .6pt solid #999; margin: 14pt 0 4pt; break-after: avoid; }
-  #booklet-print h2 .vnh { font-size: 10pt; font-weight: normal; font-style: italic; color: #555; margin-left: 8pt; }
-  #booklet-print .orn { text-align: center; color: #a31d16; margin: 2pt 0 6pt; }
-  #booklet-print h3 { font: 600 8.5pt sans-serif; text-transform: uppercase; letter-spacing: .06em; color: #8b1a14; margin: 9pt 0 3pt; break-after: avoid; }
-  #booklet-print h3 .vnh { color: #666; }
-  #booklet-print .la { margin: 0 0 3pt; }
-  #booklet-print .vn { margin: 0 0 7pt; padding-left: 7pt; border-left: 1.5pt solid #ccc; color: #222; }
-  #booklet-print .rubric { color: #a31d16; font-style: italic; }
-  #booklet-print .rubric.cross { font-style: normal; }
-  #booklet-print .initial { color: #a31d16; font-size: 1.35em; font-weight: 700; }
-  #booklet-print .verse, #booklet-print .small { color: #a31d16; font-size: .75em; }
-  #booklet-print .note { color: #555; font-size: .85em; font-style: italic; }
-  #booklet-print .marker { font-weight: 700; color: #8b1a14; }
+  body.printing-booklet #booklet-print { display: block; }
+  /* The booklet's look and its paper size: web/js/booklet.js (BOOK_CSS, the same in the preview). */
 }
 
 /* Menus never wider than their space (wide typefaces such as OpenDyslexic) */
@@ -1019,3 +998,40 @@ header.top[hidden] { display: none; }
 .cs-all > summary::before { content: '›'; font-size: 20px; line-height: 1; transition: transform .15s; }
 .cs-all[open] > summary::before { transform: rotate(90deg); }
 .cs-check { grid-column: 1 / -1; font-style: italic; }
+
+/* ---------- Dominican Holy Week: which Holy Week (web/js/holyweek.js) ---------- */
+.hw-choice { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 4px 0 14px; padding: 10px 12px;
+  border: 1px solid var(--rule); border-radius: 10px; background: var(--paper); font: 15px/1.4 var(--sans); }
+.hw-choice .hw-q { font-weight: 600; }
+.hw-choice .seg button { min-height: 36px; border: 0; border-radius: 0; padding: 6px 12px; font: inherit; cursor: pointer; color: var(--ink); background: none; }
+.hw-choice .seg button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+.hw-source { margin-top: 18px; }
+@media print { .hw-choice { display: none; } }
+
+/* ---------- the booklet builder (web/js/booklet.js) ---------- */
+.booklet-dialog { width: min(1100px, calc(100vw - 24px)); max-width: none; height: min(860px, calc(100dvh - 24px)); padding: 0; border: 1px solid var(--rule);
+  border-radius: 12px; background: var(--paper); color: var(--ink); font: 15px/1.45 var(--sans); box-shadow: 0 10px 40px rgb(0 0 0 / .25); }
+.booklet-dialog::backdrop { background: rgb(0 0 0 / .35); }
+.bkb { display: flex; flex-direction: column; height: 100%; }
+.bkb-head { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; border-bottom: 1px solid var(--rule); }
+.bkb-head h2 { margin: 0; font-size: 17px; }
+.bkb-body { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(220px, 290px) 1fr; }
+.bkb-opts { overflow: auto; padding: 14px 16px; border-right: 1px solid var(--rule); display: flex; flex-direction: column; gap: 10px; margin: 0; }
+.bkb-field { display: flex; flex-direction: column; gap: 3px; }
+.bkb-field > span { color: var(--muted); font-size: 13px; }
+.bkb-field select, .bkb-field input { font: inherit; padding: 6px 8px; border: 1px solid var(--rule); border-radius: 8px; background: var(--bg); color: var(--ink); min-height: 36px; }
+.bkb-dates { display: flex; gap: 8px; }
+.bkb-dates[hidden], .bkb-field[hidden] { display: none; }
+.bkb-dates .bkb-field { flex: 1; min-width: 0; }
+.bkb-check { display: flex; align-items: center; gap: 8px; }
+.bkb-opts .primary { margin-top: 4px; min-height: 42px; border-radius: 9px; border: 1px solid var(--accent); background: var(--accent); color: var(--on-accent); font: inherit; cursor: pointer; }
+.bkb-preview { min-width: 0; display: flex; flex-direction: column; background: #e9e6e0; }
+.bkb-pinfo { margin: 0; padding: 8px 12px; font-size: 13px; color: #4a453c; background: #f3f1ec; border-bottom: 1px solid #d8d3c9; min-height: 1.45em; }
+.bkb-pscroll { flex: 1; overflow: auto; padding: 4px; }
+.bkb-pwrap { position: relative; overflow: hidden; }
+.bkb-pwrap iframe { border: 0; display: block; background: #e9e6e0; }
+@media (max-width: 720px) {
+  .bkb-body { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+  .bkb-opts { border-right: 0; border-bottom: 1px solid var(--rule); max-height: 45dvh; }
+}
+.linklike { border: 0; background: none; padding: 0; font: inherit; color: var(--accent-ink, var(--accent)); text-decoration: underline; cursor: pointer; }

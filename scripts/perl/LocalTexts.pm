@@ -48,15 +48,113 @@ sub merge {
   return map { ($_->[0] eq '' ? () : $_->[0]), @{ $_->[1] } } @t;
 }
 
+# The Dominican Mass, as in the Saint Dominic Missal (1959), in every language:
+# - its Communicantes doesn't name St Joseph: Divinum Officium's 1962 Mass reads [C-…1962], which
+#   does, so those are given the text of [C-…] (Ordo/Prefationes.txt);
+# - after the Gospel there is no "Laus tibi, Christe": only the priest's "Per evangelica dicta"
+#   ([Laus tibi] of Ordo/Prayers.txt, which Divinum Officium adds at the end of the Gospel).
+sub dominican {
+  my ($rel, @lines) = @_;
+  if ($rel =~ m{^missa/[^/]+/Ordo/Prefationes\.txt$}) {
+    my @s = sections(@lines);
+    my %body = map { ($_->[0] =~ /^\s*\[([^\]]+)\]/ ? $1 : '') => $_->[1] } @s;
+    for (@s) { $_->[1] = $body{"C-$1"} if $_->[0] =~ /^\s*\[C-(\w+)1962\]/ && $body{"C-$1"}; }
+    return map { ($_->[0] eq '' ? () : $_->[0]), @{ $_->[1] } } @s;
+  }
+  if ($rel =~ m{^missa/[^/]+/Ordo/Prayers\.txt$}) {
+    my $in = 0;
+    return grep {
+      $in = /^\s*\[Laus tibi\]/ if /^\s*\[/;
+      !($in && /^\s*R\./);
+    } @lines;
+  }
+  # The Mass of a day of the Dominican Office (horas/…/TemporaOP) reads the same [Rule] as the
+  # Office: its "Omit …" line names parts of the Office (Incipit, Lectio, Conclusion…), which the
+  # Mass would take for its own sections of the same names. The Mass doesn't use it.
+  if ($rel =~ m{^horas/[^/]+/TemporaOP/} && $0 =~ /missa\.pl$/) {
+    my $in = 0;
+    return grep {
+      $in = /^\s*\[Rule\]/ if /^\s*\[/;
+      !($in && /^\s*Omit\b/i);
+    } @lines;
+  }
+  return @lines;
+}
+
+# The Cistercian Mass: its Confiteor names St Bernard after the Apostles Peter and Paul, in the
+# priest's and in the ministers' (the Cistercian Missal, as kept at Mariawald), in Latin and English.
+# The rest of its Order of Mass is the Roman one.
+sub cistercian {
+  my ($rel, @lines) = @_;
+  # The Roman rubrics differ from the Cistercian ones, so none are shown: a line "!text" of several
+  # words and no verse number (scripture references such as "!Ps 88:36" stay).
+  @lines = grep { !(/^\s*!(?!!)\s*\S+\s+\S+\s+\S+/ && !/\d+[:,.]\s*\d/) } @lines;
+  return @lines unless $rel =~ m{^missa/(Latin|English)/Ordo/(?:Ordo|Prayers)\.txt$};
+  for (@lines) {
+    next unless /Conf\S{1,2}teor Deo|I confess to/;
+    s/(Petro et Paulo, )(?=(?:et )?\S+ Sanctis)/$1be\x{e1}to Bern\x{e1}rdo, /g;
+    s/(Petrum et Paulum, )(?=(?:et )?omnes Sanctos)/$1be\x{e1}tum Bern\x{e1}rdum, /g;
+    s/(Peter and Paul, )(?=(?:and )?(?:to )?all the Saints)/$1blessed Bernard, /g;
+  }
+  return @lines;
+}
+
+# Switches of the Dominican Order of Mass (texts/missa/<language>/Ordo/OrdoOP.txt), read by
+# Divinum Officium as "!*&Name": the block that follows is left out when it answers true.
+# - AgnusOP: no Agnus Dei in Masses for the Dead (they have their own) nor where the day's rules say
+#   "no Agnus" (Holy Saturday);
+# - IteMissaOP, IteAlleluiaOP: "Ite, missa est" with a double Alleluia where the rules say
+#   "Ite missa est alleluia" (Holy Saturday; Divinum Officium adds it only in Easter week).
+sub main::AgnusOP { ($main::votive // '') =~ /Defunct|C9/i || ($main::rule // '') =~ /no Agnus/i }
+sub main::IteMissaOP { ($main::rule // '') =~ /Ite missa est alleluia/i }
+sub main::IteAlleluiaOP { ($main::rule // '') !~ /Ite missa est alleluia/i }
+
+# The Cistercian Mass: Divinum Officium's Mass page turns the Cistercian versions into Roman ones
+# (RunTimeOptions.pm), though its Mass can follow their calendar and Breviary (Tabulae/data.txt).
+# For the Mass, these names are kept.
+require DivinumOfficium::RunTimeOptions;
+{
+  no warnings 'redefine';
+  my $check = \&DivinumOfficium::RunTimeOptions::check_version;
+  *DivinumOfficium::RunTimeOptions::check_version = sub {
+    my ($v, $missa) = @_;
+    return $v if $missa && $v && $v =~ /^Monastic Tridentinum Cisterciensis (1951|Altovadensis)$/;
+    return $check->(@_);
+  };
+}
+
 {
   no warnings 'redefine';
   *DivinumOfficium::FileIO::do_read = sub ($) {
     my $file = shift;
+    # The Dominican Mass: Divinum Officium reads every Order of Mass from Ordo/Ordo.txt (its draft
+    # Ordo/OrdoOP.txt is not used, see getordinarium in missa/ordo.pl). For that Mass, read ours
+    # (texts/missa/<language>/Ordo/OrdoOP.txt, else the English one, as Divinum Officium falls back).
+    if ($root && ($main::version // '') =~ /Praedicatorum/ && $file =~ m{/www/missa/([^/]+)/Ordo/Ordo\.txt$}) {
+      my ($ours) = grep { -s } ("$root/missa/$1/Ordo/OrdoOP.txt", "$root/missa/English/Ordo/OrdoOP.txt");
+      if ($ours) {
+        if ($trace && open(my $fh, '>>', $trace)) { print $fh "missa/$1/Ordo/OrdoOP.txt\n"; close $fh; }
+        return $original->($ours);
+      }
+    }
     my @lines = $original->($file);
     my ($rel) = $file =~ m{/www/((?:horas|missa|Tabulae)/.+)$};
     if ($trace && $rel && open(my $fh, '>>', $trace)) { print $fh "$rel\n"; close $fh; }
     if ($root && $rel && -e "$root/$rel") {
       my @ours = $original->("$root/$rel");
+      @lines = @lines ? merge(\@lines, \@ours) : @ours;
+    }
+    @lines = dominican($rel, @lines) if $rel && ($main::version // '') =~ /Praedicatorum/;
+    @lines = cistercian($rel, @lines) if $rel && ($main::version // '') =~ /Cisterciensis/ && $0 =~ /missa\.pl$/;
+    # The Cistercian Mass: the texts of the Cistercian Missal where they differ from what Divinum
+    # Officium gives (texts/cistercian-missal/<language>/<file>, by the file the Mass reads for
+    # the day, whether in missa/ or in horas/), for the Mass only.
+    if ($root && $rel && ($main::version // '') =~ /Cisterciensis/ && $0 =~ /missa\.pl$/
+      && $rel =~ m{^(?:horas|missa)/([^/]+)/(.+)$} && -e "$root/cistercian-missal/$1/$2") {
+      my @ours = $original->("$root/cistercian-missal/$1/$2");
+      # "{Dominica}": the Sunday of the week (e.g. "Adv2-0"), for a day whose Mass is the Sunday's.
+      my $sunday = ($main::dayname[0] // '') . '-0';
+      s/\{Dominica\}/$sunday/g for @ours;
       @lines = @lines ? merge(\@lines, \@ours) : @ours;
     }
     return @lines;
@@ -78,6 +176,14 @@ if ($root && $ENV{DO_CGI}) {
       if (-d $path) { push @todo, $path; next; }
       next unless $name =~ /\.txt$/;
       my $rel = substr($path, length($root) + 1);
+      # The Cistercian Missal's texts (see do_read): a file Divinum Officium lacks (a translation, or
+      # one of the three Masses of Christmas) gets an empty file in missa/ (read by the Mass only),
+      # unless it has one in missa/ or horas/.
+      if ($rel =~ m{^cistercian-missal/([^/]+)/(.+)$}) {
+        my ($lang, $path) = ($1, $2);
+        next if -e "$www/missa/$lang/$path" || -e "$www/horas/$lang/$path" || !-d "$www/missa/$lang";
+        $rel = "missa/$lang/$path";
+      }
       next unless $rel =~ m{^(?:horas|missa|Tabulae)/};
       my $target = "$www/$rel";
       next if -e $target;

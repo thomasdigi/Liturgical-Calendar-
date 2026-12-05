@@ -1,0 +1,39 @@
+[Rule]
+1 nocturn;
+Omit Hymnus Capitulum Preces Suffragium Commemoratio;
+Capitulum Versum 2 nisi ad Laudes;
+Psalmi Dominica;
+no prima vespera
+Credo
+
+[Introitus]
+@Tempora/Pasc0-4:Introitus
+
+[Lectio]
+@Tempora/Pasc0-4:Lectio
+
+[Graduale]
+!Ps 117:24
+Hæc dies, quam fecit Dóminus: exsultémus et lætémur in ea.
+V. Lápidem, quem reprobavérunt ædificántes, hic factus est in caput ánguli: a Dómino factum est istud, et est mirábile in óculis nostris.
+Allelúja, allelúja.
+!Matt 28:7
+V. In die resurrectiónis meæ, dicit Dóminus, præcédam vos in Galilǽam.
+
+[Sequentia]
+@Tempora/Pasc0-4:Sequentia
+
+[Evangelium]
+@Tempora/Pasc0-4:Evangelium
+
+[Offertorium]
+@Tempora/Pasc0-4:Offertorium
+
+[Secreta]
+@Tempora/Pasc0-4:Secreta
+
+[Communio]
+@Tempora/Pasc0-4:Communio
+
+[Postcommunio]
+@Tempora/Pasc0-4:Postcommunio

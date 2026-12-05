@@ -1,0 +1,8 @@
+[Graduale]
+@@Tempora/Pent14-0:Graduale:head
+Allelúja, allelúja.
+!Ps 94:3
+V. Quóniam Deus magnus Dóminus, et Rex magnus super omnem terram. Allelúja.
+
+[Communio]
+@@Tempora/Pent15-0:Communio

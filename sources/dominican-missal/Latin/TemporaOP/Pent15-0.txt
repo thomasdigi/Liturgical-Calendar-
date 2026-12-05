@@ -1,0 +1,8 @@
+[Graduale]
+@@Tempora/Pent15-0:Graduale:head
+Allelúja, allelúja.
+!Ps 101:16
+V. Timébunt gentes nomen tuum, Dómine, et omnes reges terræ glóriam tuam. Allelúja.
+
+[Communio]
+@@Tempora/Pent09-0:Communio

@@ -1,0 +1,52 @@
+[Oratio]
+Dómine Jesu Christe, qui beátam Catharinam Vírginem, tui amóre succénsam, passiónis contemplatióne claréscere voluísti: ejus intercessióne concéde; ut, passiónis mystéria devóte recoléntes, ejus fructum percípere mereámur.
+$Qui vivis
+
+[Name]
+Catharínæ
+
+[Introitus]
+!Gal 6:14
+v. Mihi autem absit gloriári, nisi in cruce Dómini nostri Jesu Christi: per quem mihi mundus crucifíxus est, et ego mundo.
+!Gal 2:20
+Vivo autem, jam non ego: vivit vero in me Christus.
+&Gloria
+v. Mihi autem absit gloriári, nisi in cruce Dómini nostri Jesu Christi: per quem mihi mundus crucifíxus est, et ego mundo.
+
+[Lectio]
+Lectio libri Sapiéntiæ
+!Cant 8:1-4
+Quis mihi det te fratrem meum sugentem úbera matris meæ, ut invéniam te foris, et deósculer te, et jam me nemo despíciat? Apprehéndam te, et ducam in domum matris meæ: ibi me docébis, et dabo tibi póculum ex vino condíto, et mustum malórum granatórum meórum. Læva ejus sub cápite meo, et déxtera illíus amplexábitur me. Adjúro vos, fíliæ Jerúsalem, ne suscitétis, neque evigiláre faciátis diléctam, donec ipsa velit.
+
+[Graduale]
+!Ps 72:21; 72:23-24
+Inflammátum est cor meum, et renes mei commutáti sunt.
+V. Tenuísti manum déxteram meam: et in voluntáte tua deduxísti me, et cum gloria suscepísti me.
+Allelúja, allelúja.
+!Cant 4:16
+V. Surge, aquilo, et veni, auster: perfla hortum meum, et fluant arómata illíus. Allelúja.
+
+[Tractus]
+!Ps 72:21; 72:23-24
+Inflammátum est cor meum, et renes mei commutáti sunt.
+V. Tenuísti manum déxteram meam: et in voluntáte tua deduxísti me, et cum gloria suscepísti me.
+!Ps 72:25-26; 72:28
+Quid mihi est in cælo? et a te quid vólui super terram?
+V. Defécit caro mea, et cor meum: Deus cordis mei, et pars mea Deus in ætérnum.
+V. Mihi autem adhærére Deo bonum est: pónere in Dómino Deo spem meam.
+
+[Offertorium]
+!Isa 26:9
+Ánima mea desiderávit te in nocte: sed et spíritu meo in præcórdiis meis de mane vigilábo ad te.
+
+[Secreta]
+Fac nos, quǽsumus, Dómine, holocáusti tui in ara crucis obláti esse partícipes: in cujus sacrosancti mystérii contemplatióne beátam Catharinam Vírginem tuam mirábilem effecísti.
+$Qui vivis
+
+[Communio]
+!Ps 118:103
+Quam dúlcia fáucibus meis elóquia tua, super mel ori meo!
+
+[Postcommunio]
+Præsta, quǽsumus, omnípotens et miséricors Deus: ut nos hæc, quæ súmpsimus, ineffábilis amóris pígnora ad te redamándum inflamment; atque, beátæ Catharínæ Vírginis intercessióne et exémplo, in tua semper dilectióne vivámus.
+$Per Dominum

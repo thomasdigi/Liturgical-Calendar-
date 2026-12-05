@@ -97,9 +97,14 @@ export const chantAvailable = () => state.view === 'office' && state.office === 
 
 /** Chant shown now: chosen, available, and not comparing. Chanting shows the Latin only. */
 export const chanting = () => state.chant && chantAvailable() && !state.compare;
-export const shownDisplay = () => (chanting() ? 'latin' : state.display);
+/** The Dominican and Cistercian texts of this app are in Latin and English only: in another language, the Latin alone. */
+export const cistercianLatinOnly = () =>
+  shownLangId() !== 'en' && (state.version === 'op1962' || (state.view === 'mass' && ['c1951', 'cav'].includes(state.version)));
+export const shownDisplay = () => (chanting() || cistercianLatinOnly() ? 'latin' : state.display);
 
-export const fullAvailable = () => lang(shownLangId()).fullMass;
+/** The version offers the Order of Mass (the Dominican version has the proper texts only). */
+export const versionHasOrdinary = (ver = state.version) => config.versions.find((v) => v.id === ver)?.ordinary !== false;
+export const fullAvailable = () => lang(shownLangId()).fullMass && versionHasOrdinary();
 
 export const showFull = () => state.massMode === 'full' && fullAvailable();
 

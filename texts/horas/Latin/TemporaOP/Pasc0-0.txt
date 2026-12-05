@@ -1,0 +1,9 @@
+[Rule]
+1 nocturn;
+Omit Hymnus Capitulum Preces Suffragium Commemoratio;
+Antiphonas horas
+Capitulum Versum 2 nisi ad Laudes;
+Psalmi Dominica
+Prima=53
+Credo
+Prefatio=Pasch

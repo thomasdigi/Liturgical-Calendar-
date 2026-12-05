@@ -1,0 +1,8 @@
+[Graduale]
+@@Tempora/Pent22-0:Graduale:head
+Allelúja, allelúja.
+!Ps 146:3
+V. Qui sanat contrítos corde: et álligat contritiónes eórum. Allelúja.
+
+[Communio]
+@@Tempora/Pent03-0:Communio

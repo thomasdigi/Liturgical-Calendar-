@@ -1,0 +1,22 @@
+[Graduale]
+In omnem terram exívit sonus eórum: et in fines orbis terræ verba eórum.
+V. Cæli enárrant glóriam Dei, et ópera mánuum ejus annuntiat firmaméntum.
+Allelúja, allelúja.
+V. Nimis honoráti sunt amíci tui, Deus: nimis confortátus est principátus eórum. Allelúja.
+
+[GradualeP]
+Allelúja, allelúja.
+V. Nimis honoráti sunt amíci tui, Deus: nimis confortátus est principátus eórum. Allelúja.
+!Ps 46:6
+V. Ascéndit Deus in jubilatióne, et Dóminus in voce tubæ. Allelúja.
+
+[Offertorium]
+In omnem terram exívit sonus eórum: et in fines orbis terræ verba eórum. (Allelúja.)
+
+[Secreta]
+Sacrándum tibi, Dómine, munus offérimus: quo beáti Bárnabæ Apóstoli tui solémnia recoléntes, purificatiónem quoque nostris méntibus implorámus.
+$Per Dominum
+
+[Postcommunio]
+Percéptis Dómine sacraméntis, supplíciter exorámus: ut intercedénte beáto Bárnaba Apóstolo tuo, quæ pro illíus veneránda gérimus passióne; nobis profíciant ad medélam.
+$Per Dominum

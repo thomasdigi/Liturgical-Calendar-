@@ -1,0 +1,27 @@
+@Sancti/05-04
+
+[Introitus]
+!Ps 44:2
+v. Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Mónicæ, de cujus solemnitáte gaudent Angeli, et colláudant Fílium Dei.
+Eructávit cor meum verbum bonum: dico ego ópera mea regi.
+&Gloria
+v. Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Mónicæ, de cujus solemnitáte gaudent Angeli, et colláudant Fílium Dei.
+
+[Graduale]
+Propter veritátem, et mansuetúdinem, et justítiam: et dedúcet te mirabíliter déxtera tua.
+V. Audi, fília, et vide, et inclína aurem tuam: quia concupívit rex spéciem tuam.
+Allelúja, allelúja.
+V. Veni elécta mea, et ponam in te thronum meum: quia concupívit rex spéciem tuam. Allelúja.
+
+[GradualeP]
+Allelúja, allelúja.
+V. Veni elécta mea, et ponam in te thronum meum: quia concupívit rex spéciem tuam. Allelúja.
+V. Surréxit Dóminus, et occúrrens muliéribus, ait: Avéte. Tunc accessérunt, et tenuérunt pedes ejus. Allelúja.
+
+[Offertorium]
+!Ps 44:10
+Fíliæ regum in honóre tuo: ástitit regína a dextris tuis in vestítu deauráto, circúmdata varietáte. (Allelúja.)
+
+[Communio]
+!Ps 44:3
+Diffúsa est grátia in lábiis tuis: proptérea benedíxit te Deus in ætérnum. (Allelúja.)

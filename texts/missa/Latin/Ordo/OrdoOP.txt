@@ -1,0 +1,322 @@
+&Vidiaquam
+
+# Incipit
+!*R
+!In Missa privata Sacerdos, explicato Corporali et posita super illud Patena cum Hostia, accipit Calicem, et in cornu Epistolæ infundit vinum. Minister dicit:
+M. Benedícite.
+!Sacerdos signat aquam, dicens:
+S. In nómine Patris, + et Fílii, et Spíritus Sancti.
+M. Amen.
+!Et paucas guttas aquæ infundit in Calicem; deinde Calicem cooperit, et in medio Altaris super Corporale collocat. In Missa cantata Calix paratur post Graduale.
+
+!Aperto Missali, in medio Altaris, detegens caput, dicit secrete:
+v. Actiónes nostras, quǽsumus, Dómine, aspirándo prǽveni, et adjuvándo proséquere: ut cuncta nostra operátio a te semper incípiat, et per te cœpta finiátur. Per Christum Dóminum nostrum. Amen.
+
+!Descendit ad gradum, et facta profunda inclinatione, signat se, dicens clara voce:
+S. In nómine Patris, + et Fílii, et Spíritus Sancti. Amen.
+!Junctis manibus prosequitur:
+S. Confitémini Dómino, quóniam bonus.
+M. Quóniam in sǽculum misericórdia ejus.
+
+!Profunde inclinatus, voce mediocri, facit confessionem, non percutiens pectus:
+S. Confíteor Deo omnipoténti, et beátæ Maríæ semper Vírgini, et beáto Domínico Patri nostro, et ómnibus Sanctis, et vobis, Fratres, quia peccávi nimis, cogitatióne, locutióne, ópere et omissióne, mea culpa: precor vos oráre pro me.
+M. Misereátur tui omnípotens Deus, et dimíttat tibi ómnia peccáta tua: líberet te ab omni malo, salvet et confírmet in omni ópere bono, et perdúcat te ad vitam ætérnam.
+S. Amen.
+M. Confíteor Deo omnipoténti, et beátæ Maríæ semper Vírgini, et beáto Domínico Patri nostro, et ómnibus Sanctis, et tibi, Pater, quia peccávi nimis, cogitatióne, locutióne, ópere et omissióne, mea culpa: precor te oráre pro me.
+S. Misereátur vestri omnípotens Deus, et dimíttat vobis ómnia peccáta vestra: líberet vos ab omni malo, salvet et confírmet in omni ópere bono, et perdúcat vos ad vitam ætérnam.
+M. Amen.
+!Erectus dicit, non signans se:
+S. Absolutiónem et remissiónem ómnium peccatórum vestrórum tríbuat vobis omnípotens et miséricors Dóminus.
+M. Amen.
+V. Adjutórium nostrum in nómine Dómini.
+R. Qui fecit cælum et terram.
+
+!Ascendit ad Altare, et profunde inclinatus dicit secrete:
+v. Aufer a nobis, Dómine, cunctas iniquitátes nostras: ut ad Sancta sanctórum puris mereámur méntibus introíre. Per Christum Dóminum nostrum. Amen.
+!Ad Per Christum signat pollice crucem in medio Altaris, et illud osculatur; deinde erectus signat se, dicens:
+v. In nómine Patris, + et Fílii, et Spíritus Sancti. Amen.
+
+# Introitus
+!Accedit ad Missale, et legit Officium, seu Introitum.
+&introitus
+
+# Kyrie
+!In cornu Epistolæ, alternatim cum Ministro, dicit:
+S. Kýrie, eléison.
+M. Kýrie, eléison.
+S. Kýrie, eléison.
+M. Christe, eléison.
+S. Christe, eléison.
+M. Christe, eléison.
+S. Kýrie, eléison.
+M. Kýrie, eléison.
+S. Kýrie, eléison.
+
+!! Gloria
+!*&GloriaM
+!In medio Altaris, manibus super Altare positis, elevat eas dicens Glória in excélsis, et jungit ad Deo, caput Cruci inclinans; deinde ad Missale prosequitur, et caput inclinat ad verba in eo notata.
+v. Glória in excélsis Deo. Et in terra pax homínibus bonæ voluntátis. Laudámus te. Benedícimus te. Adorámus te. Glorificámus te. Grátias ágimus tibi propter magnam glóriam tuam. Dómine Deus, Rex cæléstis, Deus Pater omnípotens. Dómine Fili unigénite, Jesu Christe. Dómine Deus, Agnus Dei, Fílius Patris. Qui tollis peccáta mundi, miserére nobis. Qui tollis peccáta mundi, súscipe deprecatiónem nostram. Qui sedes ad déxteram Patris, miserére nobis. Quóniam tu solus Sanctus. Tu solus Dóminus. Tu solus Altíssimus, Jesu Christe. Cum Sancto Spíritu in glória Dei Patris. Amen.
+
+#Oratio
+!Ad Missale versus ad populum, elevatis et extensis manibus, dicit:
+&DominusVobiscum
+!Postea, parum inclinatus ad Crucem, dicit Orémus, et Orationes, manibus extensis.
+&collect
+
+# Lectio
+!Manibus super librum positis legit Epistolam; deinde Responsorium, Allelúja vel Tractum, et Sequentiam, si dicenda est.
+&lectio
+
+# Graduale
+&graduale
+
+!*S
+!In Missa cantata, post Graduale vel Tractum, Sacerdos infundit vinum et aquam in Calicem, ut supra. Thuriferario dicente Benedícite, benedicit incensum, dicens: In nómine Patris, et Fílii, et Spíritus Sancti.
+
+# Evangelium
+!In medio Altaris, moderate inclinatus, dicit secrete:
+v. Dóminus sit in corde meo et in lábiis meis, ad pronuntiándum sanctum Evangélium pacis.
+!Deinde in cornu Evangelii, manibus super librum positis, dicit:
+V. Dóminus vobíscum.
+R. Et cum spíritu tuo.
+!Ad Sequéntia sancti Evangélii signat librum, et se in fronte, ore et pectore. In Missa cantata ter incensat librum. Finito Evangelio, signat se, et osculatur librum, dicens: Per Evangélica dicta deleántur nostra delícta.
+&evangelium
+
+# Credo
+!*&Credo
+!In medio Altaris incipit Credo; ad Missale prosequitur, et caput inclinat ad verba in eo notata. Ad Et incarnátus est genuflectit in medio usque ad Et homo factus est; ad Et vitam ventúri sǽculi signat se.
+v. Credo in unum Deum, Patrem omnipoténtem, factórem cæli et terræ, visibílium ómnium et invisibílium. Et in unum Dóminum Jesum Christum, Fílium Dei unigénitum. Et ex Patre natum ante ómnia sǽcula. Deum de Deo, Lumen de Lúmine, Deum verum de Deo vero. Génitum, non factum, consubstantiálem Patri: per quem ómnia facta sunt. Qui propter nos hómines et propter nostram salútem descéndit de cælis. (Hic genuflectitur) Et incarnátus est de Spíritu Sancto ex María Vírgine: Et homo factus est. Crucifíxus étiam pro nobis: sub Póntio Piláto passus, et sepúltus est. Et resurréxit tértia die, secúndum Scriptúras. Et ascéndit in cælum: sedet ad déxteram Patris. Et íterum ventúrus est cum glória judicáre vivos et mórtuos: cujus regni non erit finis. Et in Spíritum Sanctum, Dóminum et vivificántem: qui ex Patre Filióque procédit. Qui cum Patre et Fílio simul adorátur et conglorificátur: qui locútus est per Prophétas. Et unam sanctam cathólicam et apostólicam Ecclésiam. Confíteor unum baptísma in remissiónem peccatórum. Et exspécto resurrectiónem mortuórum. Et vitam ventúri sǽculi. Amen.
+
+# Offertorium
+!In medio Altaris versus ad populum dicit:
+V. Dóminus vobíscum.
+R. Et cum spíritu tuo.
+!Reversus ad Altare dicit: Orémus, et legit Offertorium.
+v. Orémus.
+&offertorium
+
+!Deinde, detecto Calice, manibus super Altare positis et elevatis, dicit secrete:
+v. Quid retríbuam Dómino pro ómnibus quæ retríbuit mihi?
+!Accipit Calicem cum Patena et Hostia, dicens:
+v. Cálicem salutáris accípiam, et nomen Dómini invocábo.
+!Elevans Calicem, et oculis ad cælum elevatis, dicit:
+v. Súscipe, sancta Trínitas, hanc oblatiónem, quam tibi óffero in memóriam passiónis Dómini nostri Jesu Christi: et præsta, ut in conspéctu tuo tibi placens ascéndat, (Deponit Calicem, et Hostiam super Corporale ante Calicem, quem Palla cooperit.) et meam et ómnium fidélium salútem operétur ætérnam.
+
+!*S
+!In Missa cantata Sacerdos benedicit incensum, et incensat Oblata et Altare, ut in Missa sollemni; deinde ipse incensatur.
+
+!In cornu Epistolæ lavat digitos, dicens:
+v. Lavábo inter innocéntes manus meas: et circúmdabo altáre tuum, Dómine: ut áudiam vocem laudis, et enárrem univérsa mirabília tua. Dómine, diléxi decórem domus tuæ, et locum habitatiónis glóriæ tuæ.
+
+!In medio Altaris profunde inclinatus dicit:
+v. In spíritu humilitátis, et in ánimo contríto suscipiámur, Dómine, a te: et sic fiat sacrifícium nostrum, ut a te suscipiátur hódie, (Erigit se) et pláceat tibi, Dómine Deus.
+
+!Versus ad populum, elevatis et extensis manibus, voce mediocri dicit:
+S. Oráte, fratres: (Jungit manus, et secrete prosequitur, se vertens ad Altare:) ut meum ac vestrum páriter in conspéctu Dómini sit accéptum sacrifícium.
+!Junctis manibus dicit:
+v. Dómine, exáudi oratiónem meam: et clamor meus ad te véniat. Orémus.
+!Deinde, manibus extensis, dicit Orationes secretas.
+_
+!!Secreta
+&secreta
+
+# Præfatio
+!Manibus super Altare positis, clara voce dicit Præfationem. Ad Sursum corda elevat manus; ad Grátias agámus jungit eas, et caput inclinat.
+V. Dóminus vobíscum.
+R. Et cum spíritu tuo.
+V. Sursum corda.
+R. Habémus ad Dóminum.
+V. Grátias agámus Dómino Deo nostro.
+R. Dignum et justum est.
+_
+&prefatio
+_
+!Junctis manibus, non inclinatus, dicit; et ad Benedíctus signat se:
+v. Sanctus, Sanctus, Sanctus Dóminus, Deus Sábaoth. Pleni sunt cæli et terra glória tua. Hosánna in excélsis. Benedíctus, qui venit in nómine Dómini. Hosánna in excélsis.
+
+# Canon
+!Junctis manibus, profunde inclinatus, secrete incipit Canonem:
+v. Te ígitur, clementíssime Pater, per Jesum Christum, Fílium tuum, Dóminum nostrum, súpplices rogámus, ac pétimus, (Erigit se) uti accépta hábeas et benedícas, (Sinistra super Altare posita, signat ter super Hostiam et Calicem simul:) hæc + dona, hæc + múnera, hæc + sancta sacrifícia illibáta, (Junctis manibus prosequitur:) in primis, quæ tibi offérimus pro Ecclésia tua sancta cathólica: quam pacificáre, custodíre, adunáre et régere dignéris toto orbe terrárum: una cum fámulo tuo Papa nostro N.p  et Antístite nostro N.b  et ómnibus orthodóxis, atque cathólicæ et apostólicæ fídei cultóribus.
+
+!Commemoratio pro vivis
+v. Meménto, Dómine, famulórum famularúmque tuárum N. et N. wait10 (Demissis oculis, brevi mora eorum recordatur, pro quibus orare intendit; deinde prosequitur:) et ómnium circumstántium, quorum tibi fides cógnita est et nota devótio, pro quibus tibi offérimus: vel qui tibi ófferunt hoc sacrifícium laudis, pro se suísque ómnibus: pro redemptióne animárum suárum, pro spe salútis et incolumitátis suæ: tibíque reddunt vota sua ætérno Deo, vivo et vero.
+
+&communicantes
+et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, Jacóbi, Joánnis, Thomæ, Jacóbi, Philíppi, Bartholomǽi, Matthǽi, Simónis et Thaddǽi: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Joánnis et Pauli, Cosmæ et Damiáni: et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio. (Jungit manus, et moderate inclinatur) Per eúndem Christum, Dóminum nostrum. Amen.
+
+(Manibus iterum extensis prosequitur:)
+v. Hanc ígitur oblatiónem servitútis nostræ, sed et cunctæ famíliæ tuæ,
+&hancigitur
+quǽsumus, Dómine, ut placátus accípias: diésque nostros in tua pace dispónas, atque ab ætérna damnatióne nos éripi, et in electórum tuórum júbeas grege numerári. (Non jungit manus, neque inclinatur) Per Christum, Dóminum nostrum. Amen.
+
+v. Quam oblatiónem tu, Deus, in ómnibus, quǽsumus, (Signat ter super Oblata,) bene + díctam, adscríp + tam, ra + tam, rationábilem, acceptabilémque fácere dignéris: ut nobis (Signat semel super Hostiam,) Cor + pus, (et semel super Calicem,) et San + guis fiat dilectíssimi Fílii tui Dómini nostri (Moderate inclinatur) Jesu Christi.
+
+v. Qui prídie quam paterétur, (Accipit Hostiam,) accépit panem in sanctas ac venerábiles manus suas, (Elevat oculos ad cælum, et statim demittit,) et elevátis óculis in cælum ad te Deum, Patrem suum omnipoténtem, tibi grátias agens, (Signat super Hostiam,) bene + díxit, fregit, dedítque discípulis suis, dicens: Accípite, et manducáte ex hoc omnes.
+
+!Non incumbens super Altare, sed fere erectus, profert verba consecrationis secrete, attente, continuate et reverenter:
+_
+!!!HOC EST ENIM CORPUS MEUM.
+_
+!Quibus prolatis, genuflectit, surgit, et Hostiam elevat super caput, ut a populo adoretur; et reponit super Corporale, et genuflectit. Pollices et indices jungit usque ad ablutionem digitorum, nisi quando Hostia tractanda est.
+wait5
+
+(Detegit Calicem, et dicit:)
+v. Símili modo postquam cenátum est, accípiens et hunc præclárum Cálicem (Accipit Calicem dextera per nodum, et sinistra per pedem,) in sanctas ac venerábiles manus suas: (Parum elevat Calicem, et statim deponit,) item tibi grátias agens, (Signat super Calicem,) bene + díxit, dedítque discípulis suis, dicens: Accípite, et bíbite ex eo omnes.
+
+!Stans erectus, capite inclinato, tenens Calicem parum inclinatum, profert verba consecrationis secrete, continuate et reverenter:
+_
+!!!HIC EST ENIM CALIX SANGUINIS MEI, NOVI ET ÆTERNI TESTAMENTI: MYSTERIUM FIDEI: QUI PRO VOBIS ET PRO MULTIS EFFUNDETUR IN REMISSIONEM PECCATORUM.
+wait5
+_
+!Deponit Calicem, genuflectit, surgit, et Calicem elevat, ut a populo adoretur; et deponens dicit:
+v. Hæc quotiescúmque fecéritis, in mei memóriam faciétis.
+!Calicem cooperit, et genuflectit.
+
+(Extendit brachia moderate, et dicit:)
+v. Unde et mémores, Dómine, nos servi tui, sed et plebs tua sancta, ejúsdem Christi Fílii tui, Dómini nostri, tam beátæ passiónis, nec non et ab ínferis resurrectiónis, sed et in cælos gloriósæ ascensiónis: offérimus præcláræ majestáti tuæ de tuis donis ac datis, (Signat ter super Hostiam, et Calicem simul:) Hóstiam + puram, Hóstiam + sanctam, Hóstiam + immaculátam, (Signat semel super Hostiam:) Panem + sanctum vitæ ætérnæ, (et semel super Calicem:) et Cálicem + salútis perpétuæ.
+
+(Elevatis et extensis manibus prosequitur:)
+v. Supra quæ propítio ac seréno vultu respícere dignéris: et accépta habére, sicúti accépta habére dignátus es múnera púeri tui justi Abel, et sacrifícium Patriárchæ nostri Abrahæ: et quod tibi óbtulit summus sacérdos tuus Melchísedech, sanctum sacrifícium, immaculátam hóstiam.
+
+!Brachiis super pectus cancellatis, profunde inclinatus dicit:
+v. Súpplices te rogámus, omnípotens Deus: jube hæc perférri per manus sancti Angeli tui in sublíme altáre tuum, in conspéctu divínæ majestátis tuæ: ut, quotquot ex hac altáris (Osculatur Corporale,) participatióne sacrosánctum Fílii tui (Erectus signat semel super Hostiam, et semel super Calicem,) Cor + pus, et Sán + guinem sumpsérimus, (Seipsum signat:) omni bene + dictióne cælésti et grátia repleámur. (Jungit manus) Per eúndem Christum, Dóminum nostrum. Amen.
+
+!Commemoratio pro defunctis
+v. Meménto étiam, Dómine, famulórum famularúmque tuárum, qui nos præcessérunt cum signo fídei, et dórmiunt in somno pacis, N. et N. wait10 (Oculis in Sacrificium defixis, brevi mora defunctorum recordatur; deinde manibus extensis prosequitur:) Ipsis, Dómine, et ómnibus in Christo quiescéntibus, locum refrigérii, lucis et pacis, ut indúlgeas, deprecámur. (Jungit manus) Per eúndem Christum, Dóminum nostrum. Amen.
+
+!Clara voce, percutiens pectus, dicit:
+v. Nobis quoque peccatóribus (Manibus extensis secrete prosequitur:) fámulis tuis, de multitúdine miseratiónum tuárum sperántibus, partem áliquam et societátem donáre dignéris, cum tuis sanctis Apóstolis et Martýribus: cum Joánne, Stéphano, Matthía, Bárnaba, Ignátio, Alexándro, Marcellíno, Petro, Felicitáte, Perpétua, Agatha, Lúcia, Agnéte, Cæcília, Anastásia, et ómnibus Sanctis tuis: intra quorum nos consórtium, non æstimátor mériti, sed véniæ, quǽsumus, largítor admítte. Per Christum, Dóminum nostrum.
+
+v. Per quem hæc ómnia, Dómine, semper bona creas, (Signat ter super Hostiam, et Calicem simul:) sanctí + ficas, viví + ficas, bene + dícis et præstas nobis.
+!Genuflectit, surgit, accipit Hostiam, et cum ea signat ter intra Calicem, et bis ante Calicem super Corporale, dicens:
+v. Per ip + sum, et cum ip + so, et in ip + so, est tibi Deo Patri + omnipoténti, in unitáte Spíritus + Sancti, omnis honor et glória.
+!Hostiam reponit, non elevans eam; Calicem cooperit, genuflectit, et, manibus super Altare positis, clara voce dicit:
+V. Per ómnia sǽcula sæculórum.
+R. Amen.
+
+# Preparatio Communionis
+v. Orémus. Præcéptis salutáribus móniti, et divína institutióne formáti, audémus dícere: (Elevat manus)
+v. Pater noster, qui es in cælis, sanctificétur nomen tuum: advéniat regnum tuum: fiat volúntas tua, sicut in cælo et in terra. Panem nostrum quotidiánum da nobis hódie: et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris. Et ne nos indúcas in tentatiónem.
+R. Sed líbera nos a malo.
+S. (Secrete) Amen.
+
+!Manibus extensis dicit secrete:
+v. Líbera nos, quǽsumus, Dómine, ab ómnibus malis, prætéritis, præséntibus et futúris: et intercedénte beáta et gloriósa semper Vírgine Dei Genitríce María, cum beátis Apóstolis tuis Petro et Paulo, atque Andréa, et ómnibus Sanctis, (Signat se cum Patena, et eam osculatur,) da propítius pacem in diébus nostris: ut, ope misericórdiæ tuæ adjúti, et a peccáto simus semper líberi, (Detegit Calicem, et genuflectit,) et ab omni perturbatióne secúri.
+!Accipit Hostiam, et super Calicem frangit per medium, dicens:
+v. Per eúndem Dóminum nostrum Jesum Christum, Fílium tuum,
+!Ex parte, quæ in dextera est, frangit particulam, dicens:
+v. Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus.
+!Tenens partes quasi conjunctas super Calicem, clara voce dicit:
+V. Per ómnia sǽcula sæculórum.
+R. Amen.
+!Cum particula signat ter intra Calicem, dicens:
+V. Pax + Dómini sit + semper vobís + cum.
+R. Et cum spíritu tuo.
+
+!*&AgnusOP
+!Tenens partes Hostiæ super Calicem, clara voce dicit:
+v. Agnus Dei, qui tollis peccáta mundi: miserére nobis.
+v. Agnus Dei, qui tollis peccáta mundi: miserére nobis.
+v. Agnus Dei, qui tollis peccáta mundi: dona nobis pacem.
+!&AgnusHook
+
+!*D
+!In Missis Defunctorum non dicitur miserére nobis, sed ejus loco dona eis réquiem, et in tertio additur sempitérnam.
+v. Agnus Dei, qui tollis peccáta mundi: dona eis réquiem.
+v. Agnus Dei, qui tollis peccáta mundi: dona eis réquiem.
+v. Agnus Dei, qui tollis peccáta mundi: dona eis réquiem sempitérnam.
+
+!Particulam immittit in Calicem, dicens:
+v. Hæc sacrosáncta commíxtio Córporis et Sánguinis Dómini nostri Jesu Christi fiat mihi et ómnibus suméntibus salus mentis et córporis, et ad vitam ætérnam promeréndam atque capesséndam præparátio salutáris. Per eúndem Christum Dóminum nostrum. Amen.
+!Osculatur Calicem; deinde, tenens eum dextera, dicit:
+v. Dómine Jesu Christe, Fili Dei vivi, qui ex voluntáte Patris, cooperánte Spíritu Sancto, per mortem tuam mundum vivificásti: líbera me per hoc sacrosánctum Corpus et Sánguinem tuum ab ómnibus iniquitátibus meis, et univérsis malis: et fac me tuis semper inhærére mandátis, et a te numquam separári permíttas: Qui cum eódem Deo Patre et Spíritu Sancto vivis et regnas Deus in sǽcula sæculórum. Amen.
+
+!Moderate inclinatus, dicit:
+v. Corpus et Sanguis Dómini nostri Jesu Christi custódiant me in vitam ætérnam. Amen.
+!Et sumit Hostiam; et quiescit aliquantulum in meditatione Sanctissimi Sacramenti. Deinde genuflectit, et nihil dicens sumit Sanguinem cum particula.
+
+!Si qui sunt communicandi, Minister dicit Confessionem:
+M. Confíteor Deo omnipoténti, et beátæ Maríæ semper Vírgini, et beáto Domínico Patri nostro, et ómnibus Sanctis, et tibi, Pater, quia peccávi nimis, cogitatióne, locutióne, ópere et omissióne, mea culpa: precor te oráre pro me.
+S. Misereátur vestri omnípotens Deus, et dimíttat vobis ómnia peccáta vestra: líberet vos ab omni malo, salvet et confírmet in omni ópere bono, et perdúcat vos ad vitam ætérnam.
+M. Amen.
+!Signans communicandos dicit:
+S. Absolutiónem et remissiónem ómnium peccatórum vestrórum tríbuat vobis omnípotens et miséricors Dóminus.
+M. Amen.
+!Versus ad populum, ostendens Sacramentum, dicit:
+v. Ecce Agnus Dei, ecce qui tollit peccáta mundi.
+!Et ter dicit:
+v. Dómine, non sum dignus, ut intres sub tectum meum: sed tantum dic verbo, et sanábitur ánima mea.
+!Et unicuique, faciens crucem cum Hostia, dicit:
+v. Corpus Dómini nostri Jesu Christi custódiat te in vitam ætérnam. Amen.
+wait16
+
+!Sumpta ablutione vini, in cornu Epistolæ, vino et aqua super digitos infusis, dicit:
+v. Quod ore súmpsimus, Dómine, pura mente capiámus: ut de Córpore et Sánguine Dómini nostri Jesu Christi fiat nobis remédium sempitérnum. Amen.
+!Abstergit digitos, sumit ablutionem, Calicem extergit et cooperit.
+
+# Communio
+!In cornu Epistolæ legit antiphonam ad Communionem.
+&communio
+
+# Postcommunio
+!Versus ad populum, ut ad Orationem, dicit:
+S. Dóminus vobíscum.
+R. Et cum spíritu tuo.
+!Deinde dicit Orémus, et Postcommunionem.
+&postcommunio
+
+# Conclusio
+!In medio Altaris versus ad populum, manibus extensis, dicit:
+S. Dóminus vobíscum.
+M. Et cum spíritu tuo.
+!Et junctis manibus dicit Ite, missa est; vel, si dictum non est Glória in excélsis, versus ad Altare, Benedicámus Dómino.
+!*D In Missis Defunctorum dicit: Requiéscant in pace. Amen.
+
+!*&IteMissaOP
+&itemissaest
+
+!*&IteAlleluiaOP
+V. Ite, missa est, allelúja, allelúja.
+R. Deo grátias, allelúja, allelúja.
+
+!Profunde inclinatus, junctis manibus, dicit secrete:
+v. Pláceat tibi, sancta Trínitas, obséquium servitútis meæ: et præsta; ut sacrifícium, quod óculis tuæ majestátis indígnus óbtuli, tibi sit acceptábile, mihíque et ómnibus, pro quibus illud óbtuli, sit, te miseránte, propitiábile. (Osculatur Altare, et erigit se) Per Christum Dóminum nostrum. Amen.
+
+!*&CheckBlessing
+!Versus ad populum, oculis demissis, sinistra super pectus, semel benedicens, voce mediocri dicit:
+v. Benedíctio Dei omnipoténtis, Patris, + et Fílii, et Spíritus Sancti, descéndat super vos et máneat semper.
+R. Amen.
+
+!*D
+!In Missis Defunctorum non datur benedictio.
+
+!*&CheckUltimaEv
+!In cornu Evangelii, signans Altare vel librum, voce mediocri dicit:
+V. Dóminus vobíscum.
+R. Et cum spíritu tuo.
+!Ad Inítium signat se, ut ad primum Evangelium, et legit junctis manibus:
+&Ultimaev
+
+!*R
+# Orationes Leonis XIII
+S. Ave María, grátia plena, Dóminus tecum, benedícta tu in muliéribus et benedíctus fructus ventris tui, Jesus.
+O. Sancta María, Mater Dei, ora pro nobis peccatóribus, nunc et in hora mortis nostræ. Amen.
+S. Ave María, grátia plena, Dóminus tecum, benedícta tu in muliéribus et benedíctus fructus ventris tui, Jesus.
+O. Sancta María, Mater Dei, ora pro nobis peccatóribus, nunc et in hora mortis nostræ. Amen.
+S. Ave María, grátia plena, Dóminus tecum, benedícta tu in muliéribus et benedíctus fructus ventris tui, Jesus.
+O. Sancta María, Mater Dei, ora pro nobis peccatóribus, nunc et in hora mortis nostræ. Amen.
+_
+O. Salve Regína, Mater misericórdiæ, vita, dulcédo, et spes nostra, salve. Ad te clamámus, éxsules fílii Evæ. Ad te suspirámus geméntes et flentes in hac lacrymárum valle. Eia ergo, Advocáta nostra, illos tuos misericórdes óculos ad nos convérte. Et Jesum, benedíctum fructum ventris tui, nobis, post hoc exílium, osténde. O clemens, o pia, o dulcis Virgo Mária.
+S. Ora pro nobis, sancta Dei Génitrix.
+O. Ut digni efficiámur promissiónibus Christi.
+_
+S. Orémus. Deus, refúgium nostrum et virtus, pópulum ad te clamántem propítius réspice; et intercedénte gloriósa, et immaculáta Vírgine Dei Genitríce María, cum beáto Joseph, ejus Sponso, ac beatis Apóstolis tuis Petro et Paulo, et ómnibus Sanctis, quas pro conversióne peccatórum, pro libertáte et exaltatióne sanctæ Matris Ecclésiæ, preces effúndimus, miséricors et benígnus exáudi. Per eúndem Christum Dóminum nostrum. Amen.
+_
+O. Sancte Míchaël Archángele, defénde nos in prǽlio; contra nequítiam et insídias diáboli esto præsídium. Imperet illi Deus, súpplices deprecámur: tuque, Princeps milítiæ Cæléstis, sátanam aliósque spíritus malígnos, qui ad perditiónem animárum pervagántur in mundo, divína virtúte in inférnum detrúde. Amen.
+_
+S. Cor Jesu sacratíssimum.
+O. Miserére nobis.
+S. Cor Jesu sacratíssimum.
+O. Miserére nobis.
+S. Cor Jesu sacratíssimum.
+O. Miserére nobis.

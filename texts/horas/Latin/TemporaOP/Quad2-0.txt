@@ -1,0 +1,4 @@
+[Rule]
+Invit5
+Credo
+Prefatio=Quad

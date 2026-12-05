@@ -1,0 +1,38 @@
+[Introitus]
+@Commune/C4a:Introitus
+
+[Oratio]
+@@SanctiOP/08-04:Oratio
+
+[Lectio]
+@Commune/C4a:Lectio
+
+[Graduale]
+@@SanctiOP/08-04:Graduale
+
+[GradualeP]
+Allelúja, allelúja.
+V. Pie pater Domínice, tuórum memor óperum, sta coram summo Júdice pro tuo cœtu páuperum. Allelúja.
+!Rom 6:9
+V. Christus resúrgens ex mórtuis jam non móritur: mors illi ultra non dominábitur. Allelúja.
+
+[Sequentia]
+Laudes ergo Domínico personémus mirifico voce plena:
+Clama petens suffrágia, ejus sequens vestígia, plebs egéna.
+Sed tu, pater pie, bone, pastor gregis et patróne, prece semper sédula,
+Apud cúriam summi Regis derelicti vices gregis comménda per sǽcula. Amen. Allelúja.
+
+[Evangelium]
+@Commune/C4a:Evangelium
+
+[Offertorium]
+@@SanctiOP/08-04:Offertorium
+
+[Secreta]
+@@SanctiOP/08-04:Secreta
+
+[Communio]
+@@SanctiOP/08-04:Communio
+
+[Postcommunio]
+@@SanctiOP/08-04:Postcommunio

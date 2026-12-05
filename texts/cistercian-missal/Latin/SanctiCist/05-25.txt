@@ -1,0 +1,25 @@
+[Oratio]
+Deus, in te sperántium fortitude, qui beátum Gregórium, Confessórem tuum atque Pontíficem, pro tuénda Ecclesiæ libertáte, virtúte constántiæ roborásti: da nobis, ejus exémplo et intercessióne, ómnia adversántia fórtiter superáre.
+$Per Dominum
+
+[Graduale]
+!Eccli 44:16
+Ecce Sacerdos magnus, qui in diébus suis plácuit Deo.
+!Eccli 44:20
+V. Non est invéntus símilis illi, qui conserváret legem Excélsi.
+Allelúja, allelúja.
+!Ps 88:20
+V. Pósui adjutórium super poténtem, et exaltávi eléctum de plebe mea. Allelúja.
+
+[GradualeP]
+Allelúja, allelúja.
+!Ps 88:20
+V. Pósui adjutórium super poténtem, et exaltávi eléctum de plebe mea. Allelúja.
+!Ps 88:21-22
+V. Invéni David servum meum, óleo sancto meo unxi eum. Allelúja.
+
+[Evangelium]
+Sequéntia ++ sancti Evangélii secúndum Matthǽum
+!Matt 24:42-47
+In illo témpore: Dixit Jesus discípulis suis: Vigiláte, quia nescítis, qua hora Dóminus vester ventúrus sit. Illud autem scitóte, quóniam si sciret paterfamílias qua hora fur ventúrus esset, vigiláret útique, et non síneret pérfodi domum suam. Ídeo et vos estóte paráti: quia qua nescítis hora Fílius hóminis ventúrus est. Quis, putas, est fidélis servus, et prudens, quem constítuit dóminus suus super famíliam suam, ut det illis cibum in témpore? Beátus ille servus, quem, cum vénerit dóminus ejus, invénerit sic faciéntem. Amen, dico vobis, quóniam super ómnia bona sua constítuet eum.
+

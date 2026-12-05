@@ -1,0 +1,11 @@
+[Oratio]
+Deus, qui beátum Mannem Confessórem tuum dispositióne mirábili in viam perfectiónis traduxísti: eádem misericórdiæ grátia dírige actus nostros; ut possímus quǽrere quod jubes, et ássequi quod promíttis.
+$Per Dominum
+
+[Secreta]
+Deus, qui per beátum Mannem immaculátam hóstiam benígne suscípere dignátus es: per mérita ejúsdem hæc, quam tibi hódie offérimus, sit nobis propitiatoria ad salútem.
+$Per Dominum
+
+[Postcommunio]
+Deus, qui beátum Mannem cumuláta gloria coronásti: per hujus suscépti sacrifícii virtútem tríbue nobis; ita pie vívere in terris, ut cum eo coronári mereámur in cælis.
+$Per Dominum

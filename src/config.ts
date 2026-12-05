@@ -37,8 +37,11 @@ export const VERSIONS = [
     id: 'op1962',
     label: 'Dominican 1962',
     office: 'Ordo Praedicatorum - 1962',
-    // Office only: DO has the Dominican Breviary but not the Dominican Missal.
-    mass: null,
+    // DO has the Dominican Breviary but not the Dominican Missal. Its Mass of this name follows the
+    // Dominican calendar (OP1962, as the Office), with the proper texts of the Roman Missal and the
+    // collects of the Dominican Breviary (texts/, scripts/dominican.ts), and the Dominican Order of
+    // Mass of texts/missa/*/Ordo/OrdoOP.txt (DO's own is an unfinished draft it doesn't use).
+    mass: 'Ordo Praedicatorum Dominican 1962',
   },
   {
     id: 'm1963',
@@ -46,6 +49,21 @@ export const VERSIONS = [
     office: 'Monastic - 1963',
     // Office only: DO has no monastic Missal (its Mass page would follow the Roman calendar).
     mass: null,
+  },
+  {
+    id: 'c1951',
+    label: 'Cistercian 1951',
+    office: 'Ordo Cisterciensis - 1951',
+    // DO has no Cistercian Missal, but its Mass can follow the Cistercian calendar and Breviary
+    // (see LocalTexts.pm), with the texts of the Mariawald Missal (Missale Cisterciense, 1951) where
+    // they have been entered (scripts/cistercian.ts).
+    mass: 'Monastic Tridentinum Cisterciensis 1951',
+  },
+  {
+    id: 'cav',
+    label: 'Cistercian (Mariawald)',
+    office: 'Ordo Cisterciensis - Abbatia B.M.V. de Altovado',
+    mass: 'Monastic Tridentinum Cisterciensis Altovadensis',
   },
 ] as const;
 
@@ -194,6 +212,12 @@ export const getCalendar = (id: string) => find(CALENDARS, id, 'calendar');
 export const getLanguage = (id: string) => find(LANGUAGES, id, 'language');
 export const getHour = (id: string) => find(HOURS, id, 'hour');
 
+/** Does this version offer the full Mass (with the Order of Mass), not only the proper texts? */
+export function hasOrdinaryOfMass(version: string): boolean {
+  const v = getVersion(version);
+  return !('ordinary' in v && v.ordinary === false);
+}
+
 /** DO's settings for a calendar + version, or null if that calendar has no such version. */
 export function doSettings(calendar: string, version: string): { office: string; mass: string | null; dioecesis: string } | null {
   const c = getCalendar(calendar);
@@ -215,7 +239,8 @@ export function languageOffers(id: string) {
 export function publicConfig() {
   return {
     // mass: false for versions DO has only as an Office (the Mass is greyed out there).
-    versions: VERSIONS.map((v) => ({ id: v.id, label: v.label, mass: !!v.mass })),
+    // ordinary: false where only the proper texts of the Mass are offered (no full Mass).
+    versions: VERSIONS.map((v) => ({ id: v.id, label: v.label, mass: !!v.mass, ordinary: hasOrdinaryOfMass(v.id) })),
     calendars: CALENDARS.map((c) => ({
       id: c.id,
       label: c.label,

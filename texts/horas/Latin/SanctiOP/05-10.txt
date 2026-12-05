@@ -1,0 +1,35 @@
+[Oratio]
+Sancti Antoníni, Dómine, Confessóris tui atque Pontíficis méritis adjuvémur: ut, sicut te in illo mirábilem prædicámus, ita in nos misericórdem fuísse gloriémur.
+$Per Dominum
+
+[Name]
+@Sancti/05-10:Name
+
+[Graduale]
+!Ps 88:21-23
+Invéni David servum meum, óleo sancto meo unxi eum: manus enim mea auxiliábitur ei, et bráchium meum confortábit eum.
+V. Nihil profíciet inimícus in eo, et fílius iniquitátis non nocébit ei.
+Allelúja, allelúja.
+V. Antonínus, eléctus Dei Póntifex, virgo et doctor, est glorificándus. Allelúja.
+
+[GradualeP]
+Allelúja, allelúja.
+V. Antonínus, eléctus Dei Póntifex, virgo et doctor, est glorificándus. Allelúja.
+!Matt 28:2
+V. Angelus Dómini descéndit de cælo: et accédens revólvit lápidem, et sedébat super eum. Allelúja.
+
+[Offertorium]
+!Ps 118:47-48
+Meditábar in mandátis tuis, quæ diléxi valde: et levábo manus meas ad mandáta tua, quæ diléxi, allelúja.
+
+[Secreta]
+Sacrifícium nostrum, Dómine, beátus Antonínus sacerdos majestátis tuæ óculis reddat accéptum: qui se tibi, dum vixit, sanctam et placéntem hóstiam immolávit.
+$Per Dominum
+
+[Communio]
+!Luc 12:42
+Fidélis servus et prudens, quem constítuit dóminus super famíliam suam: ut det illis in témpore trítici mensúram, allelúja.
+
+[Postcommunio]
+Vitáli cibo recreáti, gratias tibi, Dómine, ágimus, et rogámus: ut, quod ad glóriam súmpsimus sancti tui Præsulis Antoníni, ejus précibus sit nobis contra hostiles ímpetus auxílium.
+$Per Dominum

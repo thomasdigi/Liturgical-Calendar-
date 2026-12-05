@@ -1,0 +1,39 @@
+[Rule]
+1 nocturn;
+Omit Hymnus Capitulum Preces Suffragium Commemoratio;
+Capitulum Versum 2 nisi ad Laudes;
+Psalmi Dominica;
+no prima vespera
+Credo
+
+[Introitus]
+@Tempora/Pasc0-5:Introitus
+
+[Lectio]
+@Tempora/Pasc0-5:Lectio
+
+[Graduale]
+!Ps 117:24
+Hæc dies, quam fecit Dóminus: exsultémus et lætémur in ea.
+V. Benedíctus, qui venit in nómine Dómini: Deus Dóminus, et illúxit nobis.
+Allelúja, allelúja.
+!Matt 28:2
+V. Angelus Dómini descéndit de cœlo: et accédens revólvit lápidem, et sedébat super eum.
+
+[Sequentia]
+@Tempora/Pasc0-5:Sequentia
+
+[Evangelium]
+@Tempora/Pasc0-5:Evangelium
+
+[Offertorium]
+@Tempora/Pasc0-5:Offertorium
+
+[Secreta]
+@Tempora/Pasc0-5:Secreta
+
+[Communio]
+@Tempora/Pasc0-5:Communio
+
+[Postcommunio]
+@Tempora/Pasc0-5:Postcommunio

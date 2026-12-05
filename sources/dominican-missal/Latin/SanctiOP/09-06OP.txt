@@ -1,0 +1,11 @@
+[Oratio]
+Deus, qui sancto patriárchæ Domínico beátum Bertrándum Confessórem tuum sócium et imitatórem exímium adjunxísti: ejus nobis pio intervéntu concéde; ita ejúsdem sequi vestígia, ut assequámur et prǽmia.
+$Per Dominum
+
+[Secreta]
+Sacrifícium nostrum, quǽsumus, Dómine, beáti Bertrandi Confessóris tui intercéssio sancta comméndet: ut, quam ipse in eo offeréndo noxárum véniam pro peccatóribus júgiter implorábat, facílius nos ejus méritis a tua misericórdia impetrémus.
+$Per Dominum
+
+[Postcommunio]
+Quos cælésti récreas alimónia, clementíssime Deus, beáti Bertrandi Confessóris tui extólle præsídio: ut inter ómnia adversántis mundi perícula et devóti tibi permáneant, et secúri consístant.
+$Per Dominum

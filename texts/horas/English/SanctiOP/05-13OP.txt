@@ -1,0 +1,54 @@
+[Oratio]
+O Lord Jesus Christ, who took up into heaven blessed Imelda, a virgin wounded with the burning love of charity and wonderfully refreshed by the spotless Host: grant that by her intercession we may draw near to the holy Table with the same fervour of charity; that we may long to be dissolved, and be worthy to be with You.
+$Qui vivis
+
+[Name]
+Imelda
+
+[Introitus]
+!Ps 41:3-4
+v. My soul hath thirsted after the strong living God: when shall I come and appear before the face of God? My tears have been my bread day and night, whilst it is said to me daily: Where is thy God? alleluia, alleluia.
+!Ps 41:2
+As the hart panteth after the fountains of water: so my soul panteth after thee, O God.
+&Gloria
+v. My soul hath thirsted after the strong living God: when shall I come and appear before the face of God? My tears have been my bread day and night, whilst it is said to me daily: Where is thy God? alleluia, alleluia.
+
+[Lectio]
+Lesson from the Canticle of Canticles
+!Cant 3:2-5; 8:6-7
+I will rise, and will go about the city: in the streets and the broad ways I will seek him whom my soul loveth: I sought him, and I found him not. The watchmen who keep the city, found me: Have you seen him, whom my soul loveth? When I had a little passed by them, I found him whom my soul loveth: I held him: and I will not let him go, till I bring him into my mother's house, and into the chamber of her that bore me. I adjure you, O daughters of Jerusalem, by the roes, and the harts of the fields, that you stir not up, nor awake my beloved till she please. Put me as a seal upon thy heart, as a seal upon thy arm, for love is strong as death, jealousy as hard as hell, the lamps thereof are fire and flames. Many waters cannot quench charity, neither can the floods drown it: if a man should give all the substance of his house for love, he shall despise it as nothing.
+
+[Graduale]
+!Ps 83:2-3
+How lovely are thy tabernacles, O Lord of hosts! my soul longeth and fainteth for the courts of the Lord. My heart and my flesh have rejoiced in the living God.
+!Cant 5:6
+V. My soul melted when he spoke.
+Alleluia, alleluia.
+V. Hail, Imelda, jewel of virgins; hail, glorious bride of the King of kings; hail, living victim of Christ. Alleluia.
+
+[GradualeP]
+Alleluia, alleluia.
+V. Hail, Imelda, jewel of virgins; hail, glorious bride of the King of kings; hail, living victim of Christ. Alleluia.
+!Luke 24:32
+V. Was not our heart burning within us for Jesus, whilst he spoke to us in the way? Alleluia.
+
+[Evangelium]
+Continuation ++ of the Holy Gospel according to John
+!John 6:32-37
+At that time: Jesus said to the multitudes of the Jews: Amen, amen I say to you; Moses gave you not bread from heaven, but my Father giveth you the true bread from heaven. For the bread of God is that which cometh down from heaven, and giveth life to the world. They said therefore unto him: Lord, give us always this bread. And Jesus said to them: I am the bread of life: he that cometh to me shall not hunger: and he that believeth in me shall never thirst. But I said unto you, that you also have seen me, and you believe not. All that the Father giveth to me shall come to me; and him that cometh to me, I will not cast out.
+
+[Offertorium]
+!Ps 42:4
+I will go in to the altar of God: to God who giveth joy to my youth, alleluia.
+
+[Secreta]
+Receive, O Lord, the gifts which we offer You: and by the interceding merits of blessed Imelda, Virgin, pour into us the spirit of Your love; that, despising earthly affections, our hearts may be fixed on You, where true joys are found.
+$Per Dominum
+
+[Communio]
+!Cant 6:2
+I to my beloved, and my beloved to me, who feedeth among the lilies, alleluia.
+
+[Postcommunio]
+May blessed Imelda, Virgin, O Lord, be our unfailing advocate before the throne of Your mercy: that, as she, having received the saving Host, flew away to eternal glory, so the partaking of so great a mystery may be for us the washing away of sins in life, and in death the way by which we may come to life everlasting.
+$Per Dominum

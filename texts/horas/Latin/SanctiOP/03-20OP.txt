@@ -1,0 +1,14 @@
+[Oratio]
+Ecclésiam tuam, Deus, beáti Ambrósii Confessóris tui sollémnitas votiva lætíficet: ut spirituálibus semper muniátur auxíliis, et gáudiis pérfrui mereátur ætérnis.
+$Per Dominum
+
+[Name]
+Ambrósii
+
+[Secreta]
+Præsens oblátio fiat, Dómine, pópulo tuo salutáris: pro quo dignátus es Patri tuo te vivéntem hóstiam immoláre.
+$Qui vivis
+
+[Postcommunio]
+Divínis, Dómine, munéribus satiáti, quǽsumus: ut, beáti Ambrósii Confessóris tui méritis gloriósis, salutáris víctimæ desideratum sentiámus efféctum.
+$Per Dominum

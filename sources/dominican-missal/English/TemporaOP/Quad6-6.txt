@@ -1,0 +1,393 @@
+[Rule]
+Psalmi minores Dominica
+Antiphonas horas
+Omit Incipit Invitatorium Hymnus Capitulum Lectio Commemoratio Preces Suffragium Conclusion Martyrologium De Officium Capituli
+Limit Benedictiones Oratio
+9 lectiones 1960
+Feria
+Gloria
+Prefatio=Pasch;
+Prelude
+no Agnus
+Ite missa est alleluia
+no Ultima Evangelium
+
+[Prelude]
+!!The Blessing of the Fire
+! The priest and the ministers come in and go up to the altar steps. Then the priest, facing the altar, blesses the live coals held in a vessel at his right hand, saying:
+v. O holy Lord, almighty Father, eternal God: be pleased to bless + and to sanctify this fire, which we, though unworthy, presume to bless by calling upon Your only-begotten Son, our Lord Jesus Christ: most merciful God, sanctify it with Your blessing, and grant that it may be for the good of mankind. Through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, for ever and ever.
+R. Amen.
+! Then he sprinkles the fire with holy water, and a candle is lit from it. After this the deacon, having received the priest's blessing, goes to the Gospel side, where he blesses the paschal candle, as follows:
+_
+!!The Blessing of the Paschal Candle
+v. Now let the angelic host of heaven rejoice: let the divine mysteries rejoice: and let the trumpet of salvation sound for the victory of so great a King. Let the earth too be glad, shining with such great splendour; and, made bright by the glory of the eternal King, let it know that the darkness of the whole world has gone. Let Mother Church also rejoice, adorned with the brightness of so great a light; and let this temple ring with the loud voices of the people. Therefore, dearest brethren, you who stand here in the wondrous brightness of this holy light, call upon the mercy of almighty God together with me, I pray you. That He who has been pleased, through no merits of mine, to number me among His Levites, may pour out the brightness of His light upon me, and make me able to sing the praise of this candle. Through our Lord Jesus Christ, His Son, who lives and reigns with Him in the unity of the Holy Spirit, God,
+V. For ever and ever.
+R. Amen.
+V. The Lord be with you.
+R. And with your spirit.
+V. Lift up your hearts.
+R. We have lifted them up to the Lord.
+V. Let us give thanks to the Lord our God.
+R. It is fitting and just.
+v. It is truly fitting and just to proclaim, with all the love of heart and mind and with the service of our voice, the invisible God, the almighty Father, and His only-begotten Son, our Lord Jesus Christ, with the Holy Spirit. For He paid to the eternal Father the debt of Adam for us, and with His loving Blood wiped out the bond of the ancient sin. For this is the Paschal feast, in which that true Lamb is slain, whose Blood consecrates the doorposts of the faithful. This is the night in which You first led our fathers, the children of Israel, out of Egypt, and made them cross the Red Sea with dry feet. This, then, is the night which drove away the darkness of sins by the light of the pillar. This is the night which today, throughout the world, separates those who believe in Christ from the vices of the world and the darkness of sin, gives them back to grace, and joins them to holiness. This is the night in which Christ broke the chains of death and rose victorious from the dead. For it would have profited us nothing to be born, had it not profited us to be redeemed. O wonderful condescension of Your goodness towards us! O love beyond all price: to redeem a slave, You gave up Your Son! O truly necessary sin of Adam, which was blotted out by the death of Christ! O happy fault, which deserved to have such and so great a Redeemer! O truly blessed night, which alone deserved to know the time and the hour in which Christ rose again from the dead! This is the night of which it is written: And the night shall be as light as the day; and the night is my light in my delights. Therefore the holiness of this night puts crimes to flight, washes away sins, and gives back innocence to the fallen and joy to the sorrowful. It drives out hatred, brings about concord, and bends the might of rulers.
+! Here the grains of incense are fixed in the candle in the form of a cross.
+v. On this night of grace, therefore, receive, O holy Father, the evening sacrifice of this incense, which holy Church gives back to You in the solemn offering of this candle, by the hands of her ministers, from the work of bees. And now we know the praises of this pillar, which the glowing fire kindles for the honour of God.
+! Here the candle is lit.
+v. And though its flame is divided, it suffers no loss from the light it gives.
+! Here the acolytes' candles are lit.
+v. For it is fed by the melting wax, which the mother bee brought forth to make this precious lamp.
+! Here the lamps are lit.
+v. O truly blessed night, which plundered the Egyptians and enriched the Hebrews! A night in which heavenly things are joined to those of earth, and divine things to human. We pray You therefore, O Lord, that this candle, hallowed in honour of Your name, may burn on without fail to overcome the darkness of this night; and, accepted as a sweet fragrance, may be mingled with the lights of heaven. May the morning star find its flame alight: that Morning Star, I mean, which knows no setting; He who, coming back from the dead, shone serenely on mankind. We beseech You therefore, O Lord, to grant us peaceful times, and to keep in these Paschal joys us Your servants, all the clergy and the most devout people, together with our most blessed Pope N., our Bishop N., and those who rule over us. Through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, for ever and ever.
+R. Amen.
+_
+!!The Prophecies
+! After the blessing of the paschal candle the prophecies are read, without titles.
+!First Lesson
+!Gen 1:1-31; 2:1-2
+In the beginning, God created heaven and earth. And the earth was void and empty, and darkness was upon the face of the deep: and the Spirit of God moved over the water. And God said: Be light made. And light was made. And God saw the light that it was good: and He divided the light from the darkness. And He called the light Day, and the darkness Night: and there was evening and morning, one day. And God said: Let there be a firmament made amidst the waters: and let it divide the waters from the waters. And God made a firmament, and divided the waters that were under the firmament from those that were above the firmament. And it was so. And God called the firmament Heaven: and the evening and morning were the second day. God also said: Let the waters that are under the heaven be gathered together into one place; and let the dry land appear. And it was so done. And God called the dry land Earth: and the gathering together of the waters He called Seas. And God saw that it was good. And He said: Let the earth bring forth his green herb, after its kind, which may have seed in itself upon the earth. And it was so done. And the earth brought forth the green herb, and such as yieldeth seed according to its kind. And God saw that it was good. And the evening and morning were the third day. And God said: Let there be lights made in the firmament of heaven to divide the day and the night, and let them be for signs, and for seasons, and for days and years: to shine in the firmament of heaven. and to give light to the earth. And it was so done. And God made two great lights: a greater light to rule the day; and a lesser light to rule the night: and the stars. And He set them in the firmament of heaven, to shine upon the earth, and to rule the day and the night, and to divide the earth, and to rule the day and the night, and to divide the light and the darkness. And God saw that it was good. And the evening and morning were the fourth day. God also said: Let the waters bring forth the creeping creature having life, and the fowl that may fly over the earth under the firmament of heaven. And God created the great whales, and every living thing and moving creature which the waters brought forth, according to their kinds, and every winged fowl according to its kind. And God saw that it was good. And He blessed them, saying: Increase and multiply, and fill the waters of the sea: and let the birds be multiplied upon the earth. And the evening and the morning were the fifth day. And God said: Let the earth bring forth the living creature in its kind, cattle, and creeping things, and beasts of the earth according to their kinds. And it was so done. And God made the beasts of the earth according to their kinds, and cattle, and every thing that creepeth on the earth after its kind. And God saw that it was good. And He said: Let us make man to Our image and likeness: and let him have dominion over the fishes of the sea, and the fowls of the air, and the beasts, and the whole earth, and every creeping creature that moveth upon the earth. And God created man to His own image: to the image of God He created him, male and female He created them. And God blessed them, saying: Increase and multiply, and fill the earth, and subdue it, and rule over the fishes of the sea, and the fowls of the air, and all living creatures that move upon the earth. And God said: Behold, I have given you every herb-bearing seed upon the earth, and all trees that have in themselves seed of their own kind to be your meat: and to all the beasts of the earth, and to every fowl of the air, and to all that move upon the earth, and wherein there is life, that they may have to feed upon. And it was so done. And God saw all the things that He had made, and they were very good. And the evening and morning were the sixth day. So the heavens and the earth were finished, and all the furniture of them. And on the seventh day God ended His work which He had made: and He rested on the seventh day from all His work which He had done.
+v. Let us pray.
+O God, who wonderfully created man, and more wonderfully redeemed him: grant us, we beseech You, to stand firm by the strength of our mind against the allurements of sin, that we may deserve to come to everlasting joys.
+$Per Dominum
+_
+!Second Lesson
+!Exod 14:24-31; 15:1
+In those days, it came to pass in the morning watch, and behold the Lord looking upon the Egyptian army through the pillar of fire, and of the cloud, slew their host: and overthrew the wheels of the chariots, and they were carried into the deep. And the Egyptians said: Let us flee from Israel: for the Lord fighteth for them against us. And the Lord said to Moses: Stretch forth thy hand over the sea, that the waters may come again upon the Egyptians, upon their chariots and horsemen. And when Moses had stretched forth his hand towards the sea, it returned at the first break of day to the former place: and as the Egyptians were fleeing away the waters came upon them, and the Lord shut them up in the middle of the waves. And the waters returned, and covered the chariots and the horsemen of all the army of Pharao, who had come into the sea after them: neither did there so much as one of them remain. But the children of Israel marched through the midst of the sea upon dry land, and the waters were to them as a wall on the right hand and the left: and the Lord delivered Israel on that day out of the hand of the Egyptians. And they saw the Egyptians dead upon the sea shore, and the mighty hand of the Lord had used against them: and the people feared the Lord, and they believed the Lord, and Moses His servant. Then Moses and the children of Israel sung this canticle to the Lord, and said:
+!Tract
+!Exod 15:1-2
+Let us sing to the Lord, for He is gloriously honored: the horse and the rider He hath thrown into the sea: He has become my Helper and Protector unto salvation.
+V. He is my God, and I will honor Him: the God of my father, and I will extol Him.
+V. He is the Lord that destroys wars: the Lord is His Name.
+v. Let us pray.
+O God, whose wonders of old we feel shining even in our own days: grant, we beseech You, that as You set free the people of old from the Egyptians, so You may work the same for the salvation of the nations through the waters of Baptism.
+$Per Dominum
+_
+!Third Lesson
+!Isa 4:2-6
+In that day the bud of the Lord shall be in magnificence and glory, and the fruit of the earth shall be high, and a great joy to them that shall have escaped of Israel. And it shall come to pass, that every one that shall be left in Sion, and that shall remain in Jerusalem, shall be called holy, every one that is written in life in Jerusalem. If the Lord shall wash away the filth of the daughters of Sion, and shall wash away the blood of Jerusalem out of the midst thereof, by the spirit of judgment, and by the spirit of burning. And the Lord will create upon every place of mount Sion, and where he is called upon, a cloud by day, and a smoke and the brightness of a flaming fire in the night: for over all the glory shall be a protection. And there shall be a tabernacle for a shade in the daytime from the heat, and for a security and covert from the whirlwind, and from rain.
+!Tract
+!Isa 5:1-2, 7
+A vineyard was made on a hill in a fruitful place. 
+V. And he fenced it in, and picked the stones out of it, and planted it with the choicest vines, and built a tower in the midst thereof. 
+V. And set up a winepress therein: for the vineyard of the Lord of hosts is the house of Israel.
+v. Let us pray.
+O God, who teach us by the pages of both Testaments to celebrate the Paschal sacrament: grant us to understand Your mercy, that from the gifts we now receive, our hope of those to come may be made firm.
+$Per Dominum
+_
+!Fourth Lesson
+!Isa 54:17; 55:1-11
+This is the inheritance of the servants of the Lord, and their justice with me, saith the Lord. All you that thirst, come to the waters: and you that have no money make haste, buy, and eat: come ye, buy wine and milk without money, and without any price. Why do you spend money for that which is not bread, and your labour for that which doth not satisfy you? Hearken diligently to me, and eat that which is good, and your soul shall be delighted in fatness. Incline your ear and come to me: hear and your soul shall live, and I will make an everlasting covenant with you, the faithful mercies of David. Behold I have given him for a witness to the people, for a leader and a master to the Gentiles. Behold thou shalt call a nation, which thou knewest not: and the nations that knew not thee shall run to thee, because of the Lord thy God, and for the Holy One of Israel, for he hath glorified thee. Seek ye the Lord, while he may be found: call upon him, while he is near. Let the wicked forsake his way, and the unjust man his thoughts, and let him return to the Lord, and he will have mercy on him, and to our God: for he is bountiful to forgive. For my thoughts are not your thoughts: nor your ways my ways, saith the Lord. For as the heavens are exalted above the earth, so are my ways exalted above your ways, and my thoughts above your thoughts. And as the rain and the snow come down from heaven, and return no more thither, but soak the earth, and water it, and make it to spring, and give seed to the sower, and bread to the eater: So shall my word be, which shall go forth from my mouth: it shall not return to me void, but it shall do whatsoever I please, and shall prosper in the things for which I sent it.
+v. Let us pray.
+O God, who ever enlarge Your Church by calling the nations: graciously grant that those whom You wash in the water of Baptism, You may guard with Your unfailing protection.
+$Per Dominum
+_
+!!The Blessing of the Font
+! If there is a font to be blessed, the following Tract is said on the way to it:
+!Tract
+!Ps 41:2-4
+v. As the hart panteth after the fountains of water; so my soul panteth after Thee, O God.
+V. My soul hath thirsted after the strong living God; when shall I come and appear before the face of God?
+V. My tears have been my bread day and night, whilst it is said to me daily: Where is thy God?
+! The priest begins the blessing of the font:
+V. The Lord be with you.
+R. And with thy spirit.
+v. Let us pray 
+Almighty and everlasting God, be present at these Mysteries of Thy great kindness, be present at these Sacraments: and send forth Thy Spirit of adoption to regenerate the new people, whom the font of baptism brings forth; that what is to be done by our humble ministry may be accomplished by the effect of Thy power. Through our Lord Jesus Christ, Thy Son, Who liveth and reigneth in the unity of the Holy Ghost, God:
+! Raising his voice to the tone of the preface, and joining his hands, he continues:
+v. World without end.
+R. Amen.
+V. The Lord be with you.
+R. And with thy spirit.
+V. Lift up thy hearts.
+R. We have them lifted up to the Lord.
+V. Let us give thanks to the Lord our God..
+R. It is meet and just.
+v. It is meet and just, right and availing unto salvation, to give Thee thanks always and in all places, O holy Lord, almighty Father, everlasting God, Who, by Thine ineffable power dost wonderfully produce the effect of Thy Sacraments: and though we are unworthy to perform such great mysteries: yet, as Thou dost not abandon the gifts of Thy grace, so Thou inclinest the ears of Thy goodness, even to our prayers. O God, Whose Spirit in the very beginning of the world moved over the waters, that even then the nature of water might receive the virtue of sanctification. O God, Who by water didst wash away the crimes of the guilty world, and by the pouring out of the deluge didst give a figure of regeneration, that one and the same element might in a mystery be the end of vice and the beginning of virtue. Look, O Lord, on the face of Thy Church, and multiply in her Thy regenerations, who by the streams of Thine abundant grace fillest Thy city with joy, and openest the font of Baptism all over the world for the renewal of the Gentiles: that by the command of Thy Majesty she may receive the grace of Thine only Son from the Holy Ghost.
+! Here the celebrant, with outstretched hand, divides the water in the form of a cross, and wiping his hand with a towel, says:
+v. May He by a secret mixture of His divine virtue render this water fruitful for the regeneration of men, to the end that a heavenly offspring, conceived by sanctification, may emerge from the immaculate womb of this divine font, reborn a new creature: and may all, however distinguished either by sex in body, or by age in time, be brought forth to the same infancy by grace, their mother. Therefore may all unclean spirits, by Thy command, O Lord, depart far from hence: may the whole malice of diabolical deceit be entirely banished: may no power of the enemy prevail here: let him not fly about to lay his snares; may he not creep in by stealth: may he not corrupt with his poison.
+v. May this holy and innocent creature be free from all the assaults of the enemy, and purified by the destruction of all his wickedness. May it be a living fountain, a regenerating water, a purifying stream: that all those that are to be washed in this saving bath may obtain, by the operation of the Holy Ghost, the grace of a perfect cleansing.
+! He makes the Sign of the Cross over the water three times, and continues:
+v. Therefore, I bless thee, O creature of water, by the living + God, by the true + God, by the holy + God: by that God Who, in the beginning, separated thee by His Word from the dry land, Whose Spirit moved over thee.
+! Here he divides the water and casts some toward the four corners of the earth, saying:
+v. Who made thee flow from the fountain of paradise and commanded thee to water the whole earth with thy four rivers. Who, changing thy bitterness in the desert into sweetness made thee fit to drink, and produced thee out of a rock to quench the thirsty people. I bless + thee also by our Lord Jesus Christ, His only Son: Who in Cana of Galilee changed thee into wine by a wonderful miracle of His power. Who walked upon thee with dry foot, and was baptized in thee by John in the Jordan. Who made thee flow out of His side together with His Blood, and commanded His disciples that such as believed should be baptised in thee, saying: Go, teach all nations, baptizing them in the Name of the Father, and of the Son, and of the Holy Ghost.
+! He changes his voice and proceeds in the tone of the Lesson.
+v.Do thou, almighty God, mercifully assist us who observe this commandment: do Thou graciously inspire us.
+! He breathes on the water three times in the shape of the Cross.
+v. Do Thou with Thy mouth bless these clear waters: that besides their natural virtue of cleansing the body, they may also prove efficacious for the purifying of the soul.
+! He lowers the Paschal candle into the water, and sings in the tone of the Preface:
+v. May the virtue of the Holy Ghost descend into all the water of this font.
+! Withdrawing the candle from the water, he lowers it again to a greater depth and repeats in a higher tone 
+v. May the virtue of the Holy Ghost descend into all the water of this font.
+ Withdrawing it yet again, he again lowers it to the bottom of the vessel, repeating in yet a higher tone 
+v. May the virtue of the Holy Ghost descend into all the water of this font.
+! Then breathing upon the water three times in the form of the Greek letter &Psi;, he repeats the following verse three times:
+v. And make the whole substance of this water fruitful for regeneration.
+v. And make the whole substance of this water fruitful for regeneration.
+v. And make the whole substance of this water fruitful for regeneration.
+! Here the Paschal candle is taken out of the water, and he continues:
+v. Here may the stains of all sins be washed out; here may human nature, created in Thine image, and reformed to the honour of its Author, be cleansed from all the filth of the old man: that all who receive the Sacrament of regeneration, may be born again new children of true innocence. Through our Lord Jesus Christ, Thy Son: Who shall come to judge the living and the dead, and the world by fire. R. Amen.
+! Then one of the clerics or a server withdraws some of the blessed water into a vessel, which will be used for the sprinkling of the faithful after the renewal of baptismal vows, and for the sprinkling of homes and other places. This done, the celebrant who blessed the water pours the Oil of Catechumens into the water in the shape of the Cross, saying in an audible voice:
+v. May this font be sanctified and made fruitful by the Oil of salvation, for those who are born anew therein unto life everlasting. 
+R. Amen.
+! Then he pours Holy Chrism into the water in the shape of the Cross, saying:
+v. May the infusion of the Chrism of our Lord Jesus Christ, and of the Holy Ghost the Comforter, be made in the Name of the Holy Trinity. R. Amen.
+! Then he takes both the vials of the Oil of Catechumens and the Holy Chrism, and pours them both into the water three times in the shape of the Cross, saying:
+v. May this mixture of the Chrism of sanctification, and of the Oil of unction, and of the water of Baptism, be made to the Name of the + Father, + and of the Son, and of the Holy + Ghost. 
+R. Amen.
+! He then mixes the Oil and Chrism with the water. If there are any to be baptized, the Sacrament of Baptism here follows in the usual manner, according to Title II of the Rituale Romanum. If there are many to be baptized, certain alterations may be made so that the Baptismal rite is performed collectively rather than individually. If a bishop with jurisdiction is present, the neophytes may then receive the Sacrament of Confirmation. The blessing having been given, and the neophytes (if any) having been baptized, the baptismal water is now carried in solemn procession to the baptistry. The celebrant puts incense into the thurible, and the procession is formed in the following order:  a.) the thurifer precedes with the thurible  b.) the subdeacon of the Cross or crucifer with processional cross  c.) the clergy or servers  d.) the subdeacon and deacon or servers carrying the baptismal water  e.) finally, the celebrant, with covered head The Paschal candle remains in its place. During the procession, the following hymn is sung:
+!Ps 41:2-4
+v. As the hart panteth after the fountains of water, so my soul panteth after Thee, O God. 
+V. My soul hath thirsted for the living God: when shall I come and appear before the face of God? 
+V. My tears have become my bread day and night, while they say to me daily: Where is thy God?
+! The baptismal water is poured into the font, and the celebrant with hands joined sings in ferial tone A (or the ancient simple tone):
+V. The Lord be with you.
+R. And with thy spirit.
+v. Let us pray.
+O Almighty and everlasting God, look mercifully on the devotion of Thy people about to be reborn, who like the hart pant after the fountain of Thy waters: and mercifully grant that the thirst of their faith may, by the Sacrament of Baptism, hallow their souls and bodies. Through our Lord Jesus Christ, Thy Son, who with Thee liveth and reigneth in the unity of the Holy Ghost, God, world without end. 
+R. Amen.
+_
+!!The Renewal of the Promises of Baptism
+! The priest, facing the people, who hold lighted candles, begins:
+v. On this most sacred night, dearly beloved brethren, Holy Mother Church, recalling the death and burial of Our Lord Jesus Christ, returneth His love by keeping vigil; and aboundeth with joy at celebrating His glorious Resurrection.
+v. But because, as the Apostle teaches, we are baptised into His death and buried together with Christ: and as Christ rose again from the dead, so we too must walk in newness of life; knowing that our old man hath been crucified together with Christ so that we shall no longer be in servitude to sin. Let us therefore look upon ourselves as dead indeed to sin but living to God in Christ Jesus our Lord.
+v. Therefore, dearly beloved brethren, the Lenten observance now completed, let us renew the promises of baptism by which formerly we renounced Satan and his works, and the world likewise, the enemy of God; and by which we promised to serve God faithfully in the Holy Catholic Church. Therefore:
+S. Do you renounce Satan?
+A. We do renounce him.
+S. And all his works?
+A. We do renounce them.
+S. And all his pomps?
+A. We do renounce them.
+S. Do you believe in God the Father Almighty, Creator of heaven and earth?
+A. We do believe.
+S. Do you believe in Jesus Christ, His only Son, our Lord, who was born into this world and who suffered for us?
+A. We do believe.
+S. Do you also believe in the Holy Ghost, the holy Catholic Church, the Communion of Saints, the forgiveness of sins, the resurrection of the body, and life everlasting?
+A. We do believe.
+S. And now let us pray together as one, just as our Lord Jesus Christ taught us to pray:
+A. Our Father, who art in heaven, hallowed be Thy name. Thy kingdom come. Thy will be done on earth as it is in heaven. Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us. And lead us not into temptation, but deliver us from evil.
+S. And may God almighty, the Father of our Lord Jesus Christ, who hath regenerated us by water and the Holy Ghost, and who hath given us remission of sins, may He by His grace keep us in the same Christ Jesus our Lord to life everlasting.
+A. Amen.
+! All are sprinkled with the newly blessed water; then the Mass begins with the Litanies.
+_
+!!The Litanies
+V. Lord, have mercy.
+R. Lord, have mercy.
+V. Christ, have mercy.
+R. Christ, have mercy.
+V. Lord, have mercy.
+R. Lord, have mercy.
+V. Christ, hear us.
+R. Christ, graciously hear us.
+V. God the Father of heaven, have mercy on us.
+V. God the Son, Redeemer of the world, have mercy on us.
+V. God the Holy Spirit, have mercy on us.
+V. Holy Trinity, one God, have mercy on us.
+V. Holy Mary, pray for us.
+V. Holy Mother of God, pray for us.
+V. Holy Virgin of virgins, pray for us.
+V. Saint Michael, pray for us.
+V. Saint Gabriel, pray for us.
+V. Saint Raphael, pray for us.
+V. All you holy Angels and Archangels, pray for us.
+V. All you holy orders of blessed Spirits, pray for us.
+V. Saint John the Baptist, pray for us.
+V. Saint Joseph, pray for us.
+V. All you holy Patriarchs and Prophets, pray for us.
+V. Saint Peter, pray for us.
+V. Saint Paul, pray for us.
+V. Saint Andrew, pray for us.
+V. Saint James, pray for us.
+V. Saint John, pray for us.
+V. Saint Thomas, pray for us.
+V. Saint James, pray for us.
+V. Saint Philip, pray for us.
+V. Saint Bartholomew, pray for us.
+V. Saint Matthew, pray for us.
+V. Saint Simon, pray for us.
+V. Saint Thaddeus, pray for us.
+V. Saint Matthias, pray for us.
+V. Saint Barnabas, pray for us.
+V. Saint Mark, pray for us.
+V. Saint Luke, pray for us.
+V. All you holy Disciples of the Lord, pray for us.
+V. All you holy Innocents, pray for us.
+V. Saint Stephen, pray for us.
+V. Saint Clement, pray for us.
+V. Saint Cornelius, pray for us.
+V. Saint Cyprian, pray for us.
+V. Saint Lawrence, pray for us.
+V. Saint Vincent, pray for us.
+V. Saint Denis, with your companions, pray for us.
+V. Saint Maurice, with your companions, pray for us.
+V. Saint Januarius, with your companions, pray for us.
+V. Saints Fabian and Sebastian, pray for us.
+V. Saints Cosmas and Damian, pray for us.
+V. Saint Thomas, pray for us.
+V. Saint Peter, pray for us.
+V. Saint John, with your companions, pray for us.
+V. All you holy Martyrs, pray for us.
+V. Saint Silvester, pray for us.
+V. Saint Gregory, pray for us.
+V. Saint Pius, pray for us.
+V. Saint Ambrose, pray for us.
+V. Saint Augustine, pray for us.
+V. Saint Jerome, pray for us.
+V. Saint Hilary, pray for us.
+V. Saint Martin, pray for us.
+V. Saint Nicholas, pray for us.
+V. Saint Antoninus, pray for us.
+V. Holy Father Saint Dominic, pray for us.
+V. Holy Father Saint Dominic, pray for us.
+V. Saint Albert, pray for us.
+V. Saint Thomas, pray for us.
+V. Saint Vincent, pray for us.
+V. Saint Hyacinth, pray for us.
+V. Saint Raymund, pray for us.
+V. Saint Louis, pray for us.
+V. Saint Anthony, pray for us.
+V. Saint Benedict, pray for us.
+V. Saint Bernard, pray for us.
+V. Saint Francis, pray for us.
+V. All you holy Confessors, pray for us.
+V. Saint Anne, pray for us.
+V. Saint Mary Magdalen, pray for us.
+V. Saint Martha, pray for us.
+V. Saint Felicity, pray for us.
+V. Saint Perpetua, pray for us.
+V. Saint Agatha, pray for us.
+V. Saint Lucy, pray for us.
+V. Saint Agnes, pray for us.
+V. Saint Cecilia, pray for us.
+V. Saint Catherine, pray for us.
+V. Saint Margaret, pray for us.
+V. Saint Ursula, with your companions, pray for us.
+V. Saint Catherine, pray for us.
+V. Saint Rose, pray for us.
+V. Saint Agnes, pray for us.
+V. Saint Catherine, pray for us.
+V. Saint Margaret, pray for us.
+V. All you holy Virgins and Widows, pray for us.
+V. All you Saints, pray for us.
+V. Be merciful, spare us, O Lord.
+V. Be merciful, graciously hear us, O Lord.
+V. From everlasting damnation, O Lord, deliver us.
+V. From sudden and unprovided death, O Lord, deliver us.
+V. From the dangers that threaten us for our sins, O Lord, deliver us.
+V. From the attacks of the devils, O Lord, deliver us.
+V. From all uncleanness of mind and body, O Lord, deliver us.
+V. From anger, and hatred, and all ill will, O Lord, deliver us.
+V. From unclean thoughts, O Lord, deliver us.
+V. From blindness of heart, O Lord, deliver us.
+V. From lightning and tempest, O Lord, deliver us.
+V. From plague, famine and war, O Lord, deliver us.
+V. From the scourge of earthquake, O Lord, deliver us.
+V. From all evil, O Lord, deliver us.
+V. Through the mystery of Your holy Incarnation, O Lord, deliver us.
+V. Through Your Passion and Cross, O Lord, deliver us.
+V. Through Your glorious Resurrection, O Lord, deliver us.
+V. Through Your wonderful Ascension, O Lord, deliver us.
+V. Through the grace of the Holy Spirit, the Paraclete, O Lord, deliver us.
+V. In the day of judgment, O Lord, deliver us.
+V. We sinners, we beseech You, hear us.
+V. That You would give us peace, we beseech You, hear us.
+V. That Your mercy and love may keep us, we beseech You, hear us.
+V. That You would rule and keep Your holy Church, we beseech You, hear us.
+V. That You would keep our Apostolic Lord and all the orders of the Church in holy religion, we beseech You, hear us.
+V. That You would keep our bishops and prelates, and all the communities entrusted to them, in Your holy service, we beseech You, hear us.
+V. That You would humble the enemies of holy Church, we beseech You, hear us.
+V. That You would give peace, true concord and victory to our kings and rulers, we beseech You, hear us.
+V. That You would keep all Christian people, redeemed by Your precious Blood, we beseech You, hear us.
+V. That You would call back to the unity of the Church all who have strayed, and lead all unbelievers to the light of the Gospel, we beseech You, hear us.
+V. That You would repay all our benefactors with everlasting good things, we beseech You, hear us.
+V. That You would deliver our souls, and those of our parents, from everlasting damnation, we beseech You, hear us.
+V. That You would give and keep the fruits of the earth, we beseech You, hear us.
+V. That You would turn the eyes of Your mercy upon us, we beseech You, hear us.
+V. That You would make the homage of our service reasonable, we beseech You, hear us.
+V. That You would raise our minds to heavenly desires, we beseech You, hear us.
+V. That You would look upon and relieve the misery of the poor and of captives, we beseech You, hear us.
+V. That You would visit and comfort our dwellings and all who live in them, we beseech You, hear us.
+V. That You would protect and keep this city and all its people, we beseech You, hear us.
+V. That You would bring all the faithful who travel by sea or by land to the harbour of salvation, we beseech You, hear us.
+V. That You would teach us the discipline of our Rule, we beseech You, hear us.
+V. That You would give eternal rest to all the faithful departed, we beseech You, hear us.
+V. That You would graciously hear us, we beseech You, hear us.
+V. Son of God, we beseech You, hear us.
+V. Lamb of God, who take away the sins of the world,
+R. Spare us, O Lord.
+V. Lamb of God, who take away the sins of the world,
+R. Graciously hear us, O Lord.
+V. Lamb of God, who take away the sins of the world,
+R. Have mercy on us.
+
+[Introitus]
+!There is no Introit: when the Litanies are ended, the choir sings the Kyrie, and the priest begins Mass in the usual way. When the Gloria in excelsis is begun, the bells are rung.
+
+[Oratio]
+O God, who make this most holy night bright with the glory of the Lord's Resurrection: keep in the new children of Your family the spirit of adoption that You have given; that, renewed in body and mind, they may offer You a pure service.
+$Per eumdem
+
+[Lectio]
+Lesson from the Epistle of blessed Paul the Apostle to the Colossians.
+!Col 3:1-4
+Brethren, if you be risen with Christ, seek the things that are above, where Christ is sitting at the right hand of God: mind the things that are above, not the things that are upon the earth. For you are dead, and your life is hid with Christ in God. When Christ should appear, who is your life, then you also shall appear with Him in glory.
+
+[Graduale]
+Alleluia.
+V. Give praise to the Lord for He is good: for His mercy endureth forever.
+!Tract
+V. O praise the Lord, all ye nations, and praise Him all ye people.
+V. For His mercy is confirmed upon us: and the truth of the Lord remaineth forever.
+
+[Evangelium]
+!At the Gospel, lights are not carried, but only incense.
+Continuation ++ of the holy Gospel according to Matthew.
+!Matt 28:1-7
+And in the end of the Sabbath, when it began to dawn toward the first day of the week, came Mary Magdalen and the other Mary to see the sepulchre. And behold there was a great earthquake. For an Angel of the Lord descended from heaven, and coming, rolled back the stone and sat upon it: and his countenance was as lightning and his raiment as snow. And for fear of him the guards were struck with terror and became as dead men. And the Angel answering, said to the women: Fear not you: for I know that you seek Jesus who was crucified: He is not here: for He is risen, as He said. Come and see the place where the Lord was laid. And going quickly, tell ye His disciples that He is risen: and behold He will go before you into Galilee: there you shall see Him. Lo, I have foretold it to you.
+
+[Offertorium]
+!There is no Offertory antiphon, but the "Receive, O holy Trinity" and the rest are said.
+
+[Secreta]
+Receive, we beseech You, O Lord, the prayers of Your people together with the offerings of these sacrifices: that, begun in the Paschal mysteries, they may, by Your working, profit us as a remedy for eternity.
+$Per Dominum
+
+[Communicantes]
+Communicating, and keeping this most holy night of the Resurrection of our Lord Jesus Christ according to the flesh; and also reverencing the memory, first, of the glorious Mary, ever Virgin, Mother of the same our God and Lord Jesus Christ: as also of the blessed Apostles and Martyrs Peter and Paul, Andrew, James, John, Thomas, James, Philip, Bartholomew, Matthew, Simon, and Thaddeus; Linus, Cletus, Clement, Xystus, Cornelius, Cyprian, Lawrence, Chrysogonus, John and Paul, Cosmas and Damian, and of all Thy Saints, through whose merits and prayers, grant that we may in all things be defended by the help of Thy protection. (He joins his hands.) Through the same Christ our Lord. Amen. 
+We therefore beseech Thee, O Lord, graciously to accept this oblation of our service, as also of Thy whole family, which we make unto Thee on behalf of these whom Thou hast vouchsafed to bring to a new birth by water and the Holy Ghost, granting them remission of all their sins: and to dispose our days in Thy peace, preserve us from final damnation and rank us in the number of Thine Elect. Through Christ our Lord. Amen.
+v. Which oblation do Thou, O God, vouchsafe in all respects, (He signs thrice the oblation with the Sign of the Cross.) to bless, + approve, + ratify, + make worthy and acceptable; (He signs again the Host and chalice with the Sign of the Cross.) that it may be made for us the Body + and Blood + of Thy most beloved Son Jesus Christ our Lord.
+v. Who, the day before He suffered, (He takes the host.) took bread into His holy and venerable hands, (He raises his eyes to heaven.) and with His eyes lifted up towards heaven unto Thee, God, His almighty Father, giving thanks to Thee, (He signs the host with the Sign of the Cross) He blessed + it, broke it and gave it to His disciples saying: Take and eat ye all of this,
+
+[Communio]
+!The Agnus Dei is not said. At once after Communion, Lauds is said:
+! The choir begins singing the office of Lauds upon completion of the ablutions.
+!PSALM 150
+Ant. Alleluia, alleluia, alleluia.
+(150:1) Praise ye the Lord in His holy places: * praise ye Him in the firmament of His power.
+(150:2) Praise ye Him for His mighty acts: * praise ye Him according to the multitude of His greatness. 	 
+(150:3) Praise Him with sound of trumpets: * praise Him with psaltery and harp.
+(150:4) Praise Him with timbrel and choir: * praise Him with strings and organs.
+(150:5) Praise Him on high sounding cymbals: praise Him on cymbals of joy. * Let every spirit praise the Lord. 	 
+V. Glory be to the Father, and to the Son, * and to the Holy Ghost. 	 
+R. As it was in the beginning, is now, and ever shall be, * world without end. Amen.
+Ant. Alleluia, alleluia, alleluia.
+! The Little Chapter, Hymn, and Verse are omitted. Instead, the celebrant immediately intones the Antiphon for the Benedictus. He incenses the altar as usual during Solemn Lauds.
+!BENEDICTUS
+Ant. And very early in the morning, the first day of the week, they came to the sepulchre, the sun being now risen, alleluia.
+r. Blessed + be the Lord God of Israel: * because He hath visited and wrought the redemption of His people.
+r. And hath raised up a horn of salvation to us, * in the house of David His servant.
+r. As He spoke by the mouth of His holy prophets, * who are from the beginning.
+r. Salvation from our enemies * and from the hand of all that hate us.
+r. To perform mercy to our fathers * and to remember His holy testament.
+r. The oath, which He swore to Abraham our father, * that He would grant to us,
+r. That, being delivered from the hand of our enemies, * we may serve Him without fear,
+r. In holiness and justice before Him * all our days.
+r. And thou, child, shalt be called the prophet of the Highest: * for thou shalt go before the face of the Lord to prepare His ways,
+r. To give knowledge of salvation to His people * unto the remission of their sins.
+r. Through the bowels of the mercy of our God, * in which the Orient from on high hath visited us,
+r. To enlighten them that sit in darkness and in the shadow of death, * to direct our feet into the way of peace.
+r. Glory be to the Father, and to the Son, * and to the Holy Ghost.
+r. As it was in the beginning, is now, and ever shall be, * world without end. Amen.
+Ant. And very early in the morning, the first day of the week, they came to the sepulchre, the sun being now risen, alleluia.
+
+[Postcommunio]
+Pour out upon us, O Lord, the Spirit of Your love: that those whom You have filled with the Paschal sacraments, You may by Your goodness make one in heart.
+$Per Dominum eiusdem

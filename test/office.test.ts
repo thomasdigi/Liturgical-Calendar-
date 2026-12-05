@@ -79,17 +79,16 @@ describe('versions', () => {
   // DO silently uses its default version for a name it doesn't know, so check each one took.
   it.each(VERSIONS.map((v) => [v.id, v.office, v.mass] as const))('%s renders as itself', async (id, office, mass) => {
     expect((await page('2026-12-08', 'lauds', id)).versionShown).toBe(office);
-    if (!mass) return; // the Office only (Dominican, Monastic)
+    // The Office only (Monastic); Dominican: test/dominican.test.ts; Cistercian: test/cistercian.test.ts
+    if (!mass || id === 'op1962' || id === 'c1951' || id === 'cav') return;
     expect((await page('2026-12-08', 'mass', id)).versionShown).toBe(mass);
     expect((await page('2026-12-08', 'massFull', id)).versionShown).toBe(mass);
   });
-  it('the Dominican and Monastic versions have the Office only (DO has no Missal for them)', async () => {
+  it('the Monastic version has the Office only (DO has no Missal for it)', async () => {
     const { buildDay } = await import('../src/day.ts');
-    for (const v of ['op1962', 'm1963'] as const) {
-      const day = await buildDay('2026-11-14', 'general', v, 'en');
-      expect(day.parts.some((p) => p.id.startsWith('mass'))).toBe(false);
-      expect(day.parts.some((p) => p.id === 'lauds')).toBe(true);
-    }
+    const day = await buildDay('2026-11-14', 'general', 'm1963', 'en');
+    expect(day.parts.some((p) => p.id.startsWith('mass'))).toBe(false);
+    expect(day.parts.some((p) => p.id === 'lauds')).toBe(true);
   });
   it('Monastic Matins on a Sunday: three Nocturns, twelve lessons, canticles in the third', async () => {
     const o = await page('2026-11-15', 'matins', 'm1963');

@@ -1,0 +1,268 @@
+[Rule]
+Psalmi minores Dominica
+Antiphonas horas
+Omit Incipit Invitatorium Hymnus Capitulum Lectio Commemoratio Preces Suffragium Conclusion
+Limit Benedictiones Oratio
+9 lectiones 1960
+Feria
+Gloria
+Prefatio=Quad5
+Communicantes
+Prelude
+Post Missam
+no Pax
+no Benedictio
+no Ultima Evangelium
+
+[Prelude]
+!!The Penitential Psalms
+! The priest and the ministers come to the altar and at once lie prostrate before the altar steps, while the following psalms are said, without "Glory be" at the end of each psalm.
+!Psalm 6
+(6:2) Lord, rebuke me not in thy indignation, * nor chastise me in thy wrath.
+(6:3) Have mercy on me, O Lord, for I am weak: * heal me, O Lord, for my bones are troubled.
+(6:4) And my soul is troubled exceedingly: * but thou, O Lord, how long?
+(6:5) Turn to me, O Lord, and deliver my soul: * O save me for thy mercy’s sake.
+(6:6) For there is no one in death, that is mindful of thee: * and who shall confess to thee in hell?
+(6:7) I have laboured in my groanings, † every night I will wash my bed: * I will water my couch with my tears.
+(6:8) My eye is troubled through indignation: * I have grown old amongst all my enemies.
+(6:9) Depart from me, all ye workers of iniquity: * for the Lord hath heard the voice of my weeping.
+(6:10) The Lord hath heard my supplication: * the Lord hath received my prayer.
+(6:11) Let all my enemies be ashamed, and be very much troubled: * let them be turned back, and be ashamed very speedily.
+_
+!Psalm 31
+(31:1) Blessed are those whose iniquities are forgiven * and whose sins are covered.
+(31:2) Blessed is the man to whom the Lord hath not imputed sin, * and in whose spirit there is no guile.
+(31:3) Because I was silent my bones grew old; * whilst I cried out all the day long.
+(31:4) For day and night thy hand was heavy upon me: * I am turned in my anguish, whilst the thorn is fastened.
+(31:5) I have acknowledged my sin to thee, * and my injustice I have not concealed.
+(31:5) I said I will confess against myself my injustice to the Lord: * and thou hast forgiven the wickedness of my sin.
+(31:6) For this shall every one that is holy pray to thee * in a seasonable time.
+(31:6) And yet in a flood of many waters, * they shall not come nigh unto him.
+(31:7) Thou art my refuge from the trouble which hath encompassed me: * my joy, deliver me from them that surround me.
+(31:8) I will give thee understanding, and I will instruct thee in this way, in which thou shalt go: * I will fix my eyes upon thee.
+(31:9) Do not become like the horse and the mule, * who have no understanding.
+(31:9) With bit and bridle bind fast their jaws, * who come not near unto thee.
+(31:10) Many are the scourges of the sinner, * but mercy shall encompass him that hopeth in the Lord.
+(31:11) Be glad in the Lord, and rejoice, ye just, * and glory, all ye right of heart.
+_
+!Psalm 37
+(37:2) Rebuke me not, O Lord, in thy indignation; * nor chastise me in thy wrath.
+(37:3) For thy arrows are fastened in me: * and thy hand hath been strong upon me.
+(37:4) There is no health in my flesh, because of thy wrath: * there is no peace for my bones, because of my sins.
+(37:5) For my iniquities are gone over my head: * and as a heavy burden are become heavy upon me.
+(37:6) My sores are putrified and corrupted, * because of my foolishness.
+(37:7) I am become miserable, and am bowed down even to the end: * I walked sorrowful all the day long.
+(37:8) For my loins are filled with illusions; * and there is no health in my flesh.
+(37:9) I am afflicted and humbled exceedingly: * I roared with the groaning of my heart.
+(37:10) Lord, all my desire is before thee, * and my groaning is not hidden from thee.
+(37:11) My heart is troubled, my strength hath left me, * and the light of my eyes itself is not with me.
+(37:12) My friends and my neighbours * have drawn near, and stood against me.
+(37:12) And they that were near me stood afar off: * and they that sought my soul used violence.
+(37:13) And they that sought evils to me spoke vain things, * and studied deceits all the day long.
+(37:14) But I, as a deaf man, heard not: * and as a dumb man not opening his mouth.
+(37:15) And I became as a man that heareth not: * and that hath no reproofs in his mouth.
+(37:16) For in thee, O Lord, have I hoped: * thou wilt hear me, O Lord my God.
+(37:17) For I said: Lest at any time my enemies rejoice over me: * and whilst my feet are moved, they speak great things against me.
+(37:18) For I am ready for scourges: * and my sorrow is continually before me.
+(37:19) For I will declare my iniquity: * and I will think for my sin.
+(37:20) But my enemies live, and are stronger than I: * and they that hate me wrongfully are multiplied.
+(37:21) They that render evil for good, have detracted me, * because I followed goodness.
+(37:22) Forsake me not, O Lord my God: * do not thou depart from me.
+(37:23) Attend unto my help, * O Lord, the God of my salvation.
+_
+!Psalm 50
+(50:4) Wash me yet more from my iniquity, * and cleanse me from my sin.
+(50:5) For I know my iniquity, * and my sin is always before me.
+(50:6) To thee only have I sinned, and have done evil before thee: * that thou mayst be justified in thy words, and mayst overcome when thou art judged.
+(50:7) For behold I was conceived in iniquities; * and in sins did my mother conceive me.
+(50:8) For behold thou hast loved truth: * the uncertain and hidden things of thy wisdom thou hast made manifest to me.
+(50:9) Thou shalt sprinkle me with hyssop, and I shall be cleansed: * thou shalt wash me, and I shall be made whiter than snow.
+(50:10) To my hearing thou shalt give joy and gladness: * and the bones that have been humbled shall rejoice.
+(50:11) Turn away thy face from my sins, * and blot out all my iniquities.
+(50:12) Create a clean heart in me, O God: * and renew a right spirit within my bowels.
+(50:13) Cast me not away from thy face; * and take not thy holy spirit from me.
+(50:14) Restore unto me the joy of thy salvation, * and strengthen me with a perfect spirit.
+(50:15) I will teach the unjust thy ways: * and the wicked shall be converted to thee.
+(50:16) Deliver me from blood, O God, thou God of my salvation: * and my tongue shall extol thy justice.
+(50:17) O Lord, thou wilt open my lips: * and my mouth shall declare thy praise.
+(50:18) For if thou hadst desired sacrifice, I would indeed have given it: * with burnt offerings thou wilt not be delighted.
+(50:19) A sacrifice to God is an afflicted spirit: * a contrite and humbled heart, O God, thou wilt not despise.
+(50:20) Deal favourably, O Lord, in thy good will with Sion; * that the walls of Jerusalem may be built up.
+(50:21) Then shalt thou accept the sacrifice of justice, oblations and whole burnt offerings: * then shall they lay calves upon thy altar.
+_
+!Psalm 101
+(101:2) Hear, O Lord, my prayer: * and let my cry come to thee.
+(101:3) Turn not away thy face from me: * in the day when I am in trouble, incline thy ear to me.
+(101:3) In what day soever I shall call upon thee, * hear me speedily.
+(101:4) For my days are vanished like smoke: * and my bones are grown dry like fuel for the fire.
+(101:5) I am smitten as grass, and my heart is withered: * because I forgot to eat my bread.
+(101:6) Through the voice of my groaning, * my bone hath cleaved to my flesh.
+(101:7) I am become like to a pelican of the wilderness: * I am like a night raven in the house.
+(101:8) I have watched, * and am become as a sparrow all alone on the housetop.
+(101:9) All the day long my enemies reproached me: * and they that praised me did swear against me.
+(101:10) For I did eat ashes like bread, * and mingled my drink with weeping.
+(101:11) Because of thy anger and indignation: * for having lifted me up thou hast thrown me down.
+(101:12) My days have declined like a shadow, * and I am withered like grass.
+(101:13) But thou, O Lord, endurest for ever: * and thy memorial to all generations.
+(101:14) Thou shalt arise and have mercy on Sion: * for it is time to have mercy on it, for the time is come.
+(101:15) For the stones thereof have pleased thy servants: * and they shall have pity on the earth thereof.
+(101:16) And the Gentiles shall fear thy name, O Lord, * and all the kings of the earth thy glory.
+(101:17) For the Lord hath built up Sion: * and he shall be seen in his glory.
+(101:18) He hath had regard to the prayer of the humble: * and he hath not despised their petition.
+(101:19) Let these things be written unto another generation: * and the people that shall be created shall praise the Lord:
+(101:20) Because he hath looked forth from his high sanctuary: * from heaven the Lord hath looked upon the earth.
+(101:21) That he might hear the groans of them that are in fetters: * that he might release the children of the slain:
+(101:22) That they may declare the name of the Lord in Sion: * and his praise in Jerusalem;
+(101:23) When the people assemble together, * and kings, to serve the Lord.
+(101:24) He answered him in the way of his strength: * Declare unto me the fewness of my days.
+(101:25) Call me not away in the midst of my days: * thy years are unto generation and generation.
+(101:26) In the beginning, O Lord, thou foundedst the earth: * and the heavens are the works of thy hands.
+(101:27) They shall perish but thou remainest: * and all of them shall grow old like a garment:
+(101:28) And as a vesture thou shalt change them, and they shall be changed. * But thou art always the selfsame, and thy years shall not fail.
+(101:29) The children of thy servants shall continue: * and their seed shall be directed for ever.
+_
+!Psalm 129
+(129:1) Out of the depths I have cried to thee, O Lord: * (2a) Lord, hear my voice.
+(129:3) If thou, O Lord, wilt mark iniquities: * Lord, who shall stand it.
+(129:6) From the morning watch even until night, * let Israel hope in the Lord.
+(129:7) Because with the Lord there is mercy: * and with him plentiful redemption.
+(129:8) And he shall redeem Israel * from all his iniquities.
+_
+!Psalm 142
+(142:1) Hear, O Lord, my prayer: give ear to my supplication in thy truth: * hear me in thy justice.
+(142:2) And enter not into judgment with thy servant: * for in thy sight no man living shall be justified.
+(142:5) I remembered the days of old, I meditated on all thy works: * I meditated upon the works of thy hands.
+(142:6) I stretched forth my hands to thee: * my soul is as earth without water unto thee.
+(142:9) Deliver me from my enemies, O Lord, to thee have I fled: * (10a) teach me to do thy will, for thou art my God.
+_
+Ant. Remember not, O Lord, our offences, nor those of our parents; and take not vengeance on our sins.
+V. Lord, have mercy.
+R. Christ, have mercy.
+V. Lord, have mercy.
+! The Our Father, in silence.
+! Then the priest rises with the deacon and, standing on the altar step, says:
+V. And lead us not into temptation.
+R. But deliver us from evil.
+V. Save Your servants.
+R. Who hope in You, O my God.
+V. Send them help, O Lord, from Your holy place.
+R. And defend them out of Sion.
+V. Be to them, O Lord, a tower of strength.
+R. Against the face of the enemy.
+V. O Lord, hear my prayer.
+R. And let my cry come to You.
+V. The Lord be with you.
+R. And with your spirit.
+v. Let us pray.
+Hear our prayers, O Lord, and spare the sins of those who confess to You: that those whom the guilt of their conscience accuses, the pardon of Your mercy may set free.
+$Per Dominum
+!Absolution
+v. May the Lord Jesus Christ, who gave to His blessed Apostle Peter the power of binding and loosing, Himself absolve you from every bond of sin; and as far as is granted to my weakness, may you be absolved before the judgment seat of the same Lord Jesus Christ from all your sins and negligences, and may you have eternal life and live for ever and ever.
+R. Amen.
+
+[Post Missam]
+!!The Procession to the Altar of Repose
+! After Mass the priest carries the pyx to the altar made ready to receive it, with lights and incense. Meanwhile the hymn is sung:
+v. Sing, my tongue, the Saviour's glory:
+Of His Flesh the mystery sing;
+Of His Blood all price exceeding.
+Shed by our immortal King.
+Destined for the world's redemption
+From a noble womb to spring. 
+_  
+v. Of a pure and spotless Virgin,
+Born for us on earth below,
+He, as Man with man conversing,
+Stayed the seeds of truth to sow,
+Then He closed in solemn order
+Wondrously His life of woe. 	
+_
+On the night of His last supper,
+Seated with His chosen band,
+He, the paschal victim eating,
+First fulfills the Law's command;
+Then as food to all His brethren
+Gives himself with His own hand. 	
+_
+v. Word made Flesh, the bread of nature,
+By His words to Flesh He turns;
+Wine into His Blood He changes:
+What though sense no change discerns,
+Only be the heart in earnest,
+Faith her lesson quickly learns. 	
+_
+v. Down in adoration falling,
+Lo, the Sacred Host we hail,
+Lo, o'er ancient forms departing
+Newer rites of grace prevail;
+Faith for all defects supplying,
+Where the feeble senses fail. 
+_
+v. To the everlasting Father
+And the Son who reigns on high
+With the Holy Ghost proceeding
+Forth from each eternally,
+Be salvation, honor, blessing,
+Might and endless majesty.
+Amen.
+_
+V. You gave them bread from heaven.
+R. Having in it all sweetness.
+v. Let us pray.
+O God, who under a wonderful Sacrament have left us a memorial of Your Passion: grant us, we beseech You, so to venerate the sacred mysteries of Your Body and Blood, that we may always feel within us the fruit of Your redemption: who live and reign for ever and ever.
+R. Amen.
+
+[Introitus]
+!Gal 6:14
+v. But it behooves us to glory in the cross of Our Lord Jesus Christ: in Whom is our salvation, life, and resurrection; by whom we are saved and delivered.
+!Ps. 66:2
+May God have mercy on us, and bless us: may He cause the light of His countenance to shine upon us; and may He have mercy on us.
+v. But it behooves us to glory in the cross of Our Lord Jesus Christ: in Whom is our salvation, life, and resurrection; by whom we are saved and delivered.
+
+[Oratio]
+ O God, from whom Judas received the punishment of his guilt, and the thief the reward of his confession: grant unto us the full fruit of Thy clemency; that even as in His Passion, our Lord Jesus Christ gave to each a retribution according to his merits, so having taken away our old sins, He may bestow upon us the grace of His Resurrection. Who with Thee liveth and reigneth in the unity of the Holy Ghost, God, world without end.
+$Qui tecum
+
+[Lectio]
+Lesson from the first letter of blessed Paul the Apostle to the Corinthians
+!1 Cor 11: 20-32.
+Brethren, When you come therefore into one place, it is not now to eat the Lord's supper. For every one taketh before his own supper to eat. And one indeed is hungry and another is drunk. What, have you not houses to eat and to drink in? Or despise ye the church of God and put them to shame that have not? What shall I say to you? Do I praise you? In this I praise you not. For I have received of the Lord that which I also delivered unto you, that the Lord Jesus, the same night in which He was betrayed, took bread, and giving thanks, broke and said: Take ye and eat: This is My Body, which shall be delivered for you. This do for the commemoration of Me. In like manner also the chalice, after He had supped, saying: This chalice is the new testament in My Blood. This do ye, as often as you shall drink, for the commemoration of Me. For as often as you shall eat this bread and drink the chalice, you shall show the death of the Lord, until He come. Therefore, whosoever shall eat this bread, or drink the chalice of the Lord unworthily, shall be guilty of the Body and the Blood of the Lord. But let a man prove himself; and so let him eat of that bread and drink of the chalice. For he that eateth and drinketh unworthily eateth and drinketh judgment to himself, not discerning the Body of the Lord. Therefore are there many infirm and weak among you: and many sleep. But if we would judge ourselves, we should not be judged. But whilst we are judged, we are chastised by the Lord, that we be not condemned with this world.
+
+[Graduale]
+!Phil 2: 8-9
+Christ became obedient for us unto death, even to the death of the cross. 
+V. For which cause God also exalted Him and hath given Him a Name which is above all names.
+
+[Evangelium]
+Continuation ++ of the holy Gospel according to John
+!Joann 13:1-15
+ Before the festival-day of the Pasch, Jesus knowing that His hour was come, that He should pass out of this world to the Father, having loved His own who were in the world. He loved them unto the end. And when supper was done the devil having now put into the heart of Judas, the son of Simon the Iscariot, to betray Him, knowing that the Father had given Him all things into His hands and that He came from God and goeth to God: He riseth from supper and layeth aside His garments and, having taken a towel, girded Himself. After that, He putteth water into a basin and began to wash the feet of the disciples and to wipe them with the towel wherewith He was girded. He cometh therefore to Simon Peter. And Peter saith to Him: Lord, dost Thou wash my feet? Jesus answered and said to him: What I do, thou knowest not now: but thou shalt know hereafter. Peter saith to Him: Thou shalt never wash my feet. Jesus answered him: If I wash thee not, thou shalt have no part with Me. Simon Peter saith to Him: Lord, not only my feet, but also my hands and my head. Jesus saith to him: He that is washed needeth not but to wash his feet, but is clean wholly. And you are clean, but not all. For He knew who he was that would betray Him; therefore He said: You are not all clean. Then after He had washed their feet and taken His garments, being set down again, He said to them: Know you what I have done to you? You call Me Master and Lord. And you say well; for so I am. If then I being your Lord and Master, have washed your feet, you also ought to wash one another's feet. For I have given you an example, that as I have done to you, so you do also.
+
+[Offertorium]
+!Ps 117: 16, 17
+The right hand of the Lord hath wrought strength: the right hand of the Lord hath exalted me. I shall not die, but live, and shall declare the works of the Lord.
+
+[Secreta]
+We beseech Thee, O holy Lord, Father almighty, everlasting God, that He Himself may render our Sacrifice acceptable to Thee, Who, by the tradition of today, taught His disciples to do this in remembrance of Him, Jesus Christ, Thy Son, our Lord,
+$Qui tecum
+
+[Communicantes]
+Communicating and celebrating the most sacred day in which our Lord Jesus Christ was betrayed for us: and also honoring in the first place the memory of the glorious and ever Virgin Mary Genetrícis ejúsdem Dei et Dómini nostri Jesu Christi: sed and of the blessed Apostles and Martyrs Peter and Paul, Andrew, James, John, Thomas, James, Philip, Bartholomew, Matthew, Simon, and Thaddeus; Linus, Cletus, Clement, Xystus, Cornelius, Cyprian, Lawrence, Chrysogonus, John and Paul, Cosmas and Damian, and of all Thy Saints, through whose merits and prayers, grant that we may in all things be defended by the help of Thy protection. (He joins his hands.) Through the same Christ our Lord. Amen. 	
+_
+_
+! Tenens manus expansas super Oblata, dicit: 
+ We therefore beseech Thee, O Lord, graciously to accept this offering of our service, and that of Thy whole family, which we make to Thee in memory of the day on which our Lord Jesus Christ gave to His disciples the Mysteries of His Body and Blood to be celebrated; and to dispose our day in Thy peace preserve us from eternal damnation, and rank us in the number of Thine Elect. (He joins his hands.) Through the same Christ our Lord. Amen. 
+_
+_
+v. Which oblation do Thou, O God, vouchsafe in all respects, (He signs thrice the oblation with the Sign of the Cross.) to bless, + approve, + ratify, + make worthy and acceptable; (He signs again the Host and chalice with the Sign of the Cross.) that it may be made for us the Body + and Blood + of Thy most beloved Son Jesus Christ our Lord. 
+_
+_
+Who, the day before He suffered for our salvation and that of all men, that is, on this day, took bread into His most sacred and venerable hands (He raises his eyes to heaven.) and with His eyes lifted up towards heaven unto Thee, God, His almighty Father, giving thanks to Thee, (He signs the host with the Sign of the Cross) He blessed + it, broke it and gave it to His disciples saying: Take and eat ye all of this, 
+
+[Communio]
+!Joann 13: 12, 13
+ The Lord Jesus, after He had supped with His disciples, washed their feet, and said to them: Know you what I, your Lord and Master, have done to you? I gave you an example, that you also may do likewise.
+
+[Postcommunio]
+ Strengthened with life-giving Food, we beseech Thee, O Lord, our God, that what we do in our mortal life may bring us to the reward of life immortal with Thee. 
+$Per Dominum

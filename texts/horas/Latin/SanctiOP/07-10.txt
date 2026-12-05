@@ -1,0 +1,33 @@
+[Oratio]
+@Sancti/07-10:Oratio
+
+[Introitus]
+@Sancti/07-10:Introitus
+
+[Lectio]
+@Sancti/07-10:Lectio
+
+[Graduale]
+!Ps 132:1
+Ecce quam bonum, et quam jucúndum habitáre fratres in unum.
+V. Sicut unguéntum in cápite, quod descéndit in barbam, barbam Aaron.
+Allelúja, allelúja.
+V. Laudáte púeri Dóminum: laudáte nomen Dómini. Allelúja.
+
+[GradualeP]
+@Sancti/07-10:GradualeP
+
+[Evangelium]
+@Sancti/07-10:Evangelium
+
+[Offertorium]
+@Sancti/07-10:Offertorium
+
+[Secreta]
+@Sancti/07-10:Secreta
+
+[Communio]
+@Sancti/07-10:Communio
+
+[Postcommunio]
+@Sancti/07-10:Postcommunio

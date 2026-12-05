@@ -18,6 +18,7 @@ import {
   getLanguage,
   HOURS,
   PARTS,
+  hasOrdinaryOfMass,
   VOTIVES,
   getVotive,
   votiveHours,
@@ -110,8 +111,9 @@ export async function buildPart(
  * the commemorated saint's when the prayer follows a commemoration label, else the day's.
  * "N." for the Pope, the bishop and the like, and the rubrics about the letter N, are left.
  */
-// "Papa nostro N.", "our Pope N.", "fámulo tuo N.", "ad litteram N.", "D.N." … (the last two words before it)
-const NOT_A_SAINT = /\b(nostr\w*|our|famul\w*|servant|Pope|Bishop|Ordinary|King|Rege|litteram|letter)\b|(^|\s)D\.\s*$/i;
+// "Papa nostro N.", "our Pope N.", "fámulo tuo N.", "ad litteram N.", "D.N." … (the last two words before it);
+// and the Mementos of the Canon ("famularúmque tuárum N. et N.", "in somno pacis, N. et N.").
+const NOT_A_SAINT = /\b(nostr\w*|our|famul\w*|servants?|handmaids?|tu[aá]rum|pacis|peace|Pope|Bishop|Ordinary|King|Rege|litteram|letter)\b|(^|\s)D\.\s*$/i;
 const saintName = (title: string) => {
   // Labels read "Commemoratio S. …", "Commemoration St. …", "Kommemoration Hl. …" and so on.
   const m = /^(?:S\.|Ss\.|SS\.|St\.|Sts\.|Hl\.|Sancti|Sanctæ|Sanctorum)\s+(.+?)(?:,|$)/.exec(title.replace(/^\S*mm?emora\w*\s+/i, '').trim());
@@ -169,15 +171,16 @@ export async function buildDay(date: string, calendar: CalendarId, version: Vers
 
   // The chant edition has the Hours of the day only (no Mass, no votive offices).
   const chant = isChant(lang);
-  // Versions DO has only as an Office (Dominican, Monastic) have no Mass either.
+  // Versions DO has only as an Office (Monastic) have no Mass either; some (Dominican) only its proper texts.
   const noMass = chant || !v.mass;
-  const partIds = noMass ? PARTS.filter((p) => p !== 'mass' && p !== 'massFull') : PARTS;
+  const full = hasOrdinaryOfMass(version);
+  const partIds = PARTS.filter((p) => !(noMass && p === 'mass') && !((noMass || !full) && p === 'massFull'));
   const first = await Promise.all(partIds.map((p) => buildPart(date, p, version, lang, calendar)));
   // Several Masses today? DO lists them on the Mass page; build the 2nd, 3rd, … too.
   const names = first.find((p) => p.id === 'mass')?.masses ?? [];
   const more = await Promise.all(
     names.slice(1).flatMap((_, i) =>
-      (['mass', 'massFull'] as const).map((p) => buildPart(date, p, version, lang, calendar, i + 2)),
+      (full ? (['mass', 'massFull'] as const) : (['mass'] as const)).map((p) => buildPart(date, p, version, lang, calendar, i + 2)),
     ),
   );
   const votives = (chant ? [] : votivesToBuild())

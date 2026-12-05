@@ -16,7 +16,7 @@ export const DYNAMIC = [
   // colours, Hours, parts, calendars, versions, votive offices (data/config.json)
   'White', 'Red', 'Green', 'Violet', 'Rose', 'Black',
   'Matins', 'Lauds', 'Prime', 'Terce', 'Sext', 'None', 'Vespers', 'Compline', 'Mass', 'Mass · Propers',
-  'General Roman', 'USA', 'Brazil', '1962 (Rubrics 1960)', 'Divino Afflatu 1954', 'Tridentine 1906', 'Tridentine 1570', 'Dominican 1962', 'Monastic 1963',
+  'General Roman', 'USA', 'Brazil', '1962 (Rubrics 1960)', 'Divino Afflatu 1954', 'Tridentine 1906', 'Tridentine 1570', 'Dominican 1962', 'Monastic 1963', 'Cistercian 1951', 'Cistercian (Mariawald)',
   'Office of the Dead', 'Little Office of Our Lady', 'Our Lady on Saturday',
   // fasting (src/fasting.ts)
   'Friday', 'Lent', 'Ash Wednesday', 'Ember day', 'Vigil of Christmas', 'Vigil of the Assumption', 'Vigil of All Saints',
@@ -37,6 +37,8 @@ export const DYNAMIC = [
   'No nocturns, {lessons} lessons', 'One nocturn, {lessons} lessons', 'Two nocturns, {lessons} lessons', 'Three nocturns, {lessons} lessons',
   'Rank', 'Liturgical colour', 'Gloria', 'Credo', 'Preface', 'After the Epistle', 'Sequence', 'Commemorations', 'Votive Masses',
   'Masses today', 'Mass of', 'Psalms', 'Te Deum', 'Commemorations at Lauds', 'Preces', 'Suffrage',
+  // Holy Week: the old or the new rite (web/js/holyweek.js, web/js/text.js)
+  'New (1955 reform)', 'Old (before 1955)', 'Holy Week before 1955',
   // outline and messages built from parts
   'Lessons', 'Martyrology', 'Fast', 'Abstinence', 'mandatory', 'suggested',
   'Divine Office and Mass',

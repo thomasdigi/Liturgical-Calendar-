@@ -1,0 +1,11 @@
+[Oratio]
+O God, who willed that the lands of Annam should be watered with the blood of the blessed Bishops Ignatius and Dominic and their companions: by the intercession of such great Martyrs, make them flourish with the Christian religion.
+$Per Dominum
+
+[Secreta]
+Almighty God, author and giver of strength, sanctify the gifts offered to Your majesty: and, at the intercession of the blessed Martyrs whose feast we keep today, heal the weakness of our hearts.
+$Per Dominum
+
+[Postcommunio]
+May Your sacraments, we beseech You, O Lord, give us constancy: they which nourished the blessed Martyrs unto victory.
+$Qui vivis

@@ -1,0 +1,8 @@
+[Graduale]
+@@Tempora/Pent09-0:Graduale:head
+Alleluia, alleluia.
+!Ps 78:9-10
+V. Forgive us our sins, O Lord: lest the Gentiles should say at any time: Where is their God? Alleluia.
+
+[Communio]
+@@Tempora/Pent14-0:Communio

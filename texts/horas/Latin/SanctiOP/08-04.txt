@@ -1,0 +1,57 @@
+[Introitus]
+@Commune/C4a:Introitus
+
+[Lectio]
+@Commune/C4a:Lectio
+
+[Graduale]
+!Ps 36:30-31
+Os justi meditábitur sapiéntiam, et lingua ejus loquétur judícium.
+V. Lex Dei ejus in corde ipsíus: et non supplantabúntur gressus ejus.
+Allelúja, allelúja.
+V. Pie pater Domínice, tuórum memor óperum, sta coram summo Júdice pro tuo cœtu páuperum. Allelúja.
+
+[Offertorium]
+!Ps 20:3-4
+Desidérium ánimæ ejus tribuísti ei, Dómine, et voluntáte labiórum ejus non fraudásti eum: posuísti in cápite ejus corónam de lápide pretióso.
+
+[Secreta]
+Múnera tibi, Dómine, dicáta sanctífica: ut, méritis beáti Domínici Confessóris tui, Patris nostri, nobis profíciant ad medélam.
+$Per Dominum
+
+[Communio]
+!Luc 12:42
+Fidélis servus et prudens, quem constítuit dóminus super famíliam suam: ut det illis in témpore trítici mensúram.
+
+[Postcommunio]
+Concéde, quǽsumus, omnípotens Deus: ut, qui peccatórum nostrórum póndere prémimur, beáti Domínici Confessóris tui, Patris nostri, patrocínio sublevémur.
+$Per Dominum
+
+[Oratio]
+Deus, qui Ecclésiam tuam beáti Domínici Confessóris tui, Patris nostri, illumináre dignátus es méritis et doctrínis: concéde; ut ejus intercessióne temporálibus non destituátur auxíliis, et spirituálibus semper profíciat increméntis.
+$Per Dominum
+
+[Sequentia]
+In cælésti hierarchia nova sonet harmonia, novo ducta cántico:
+Cui concórdet in hac via nostri chori melodia, congáudens Domínico.
+Ex Ægýpto vastitátis virum suæ voluntátis vocat Auctor sǽculi,
+In fiscella paupertátis flumen transit vanitátis pro salúte pópuli.
+In figúra cátuli prædicátor sǽculi matri præmonstratur;
+Portans ore faculam, ad amóris régulam pópulos hortátur.
+Hic est novus legislátor, hic Elías æmulátor, et detéstans crímina,
+Vulpes díssipat Samsonis, et in tuba Gedeónis hostis fugat ágmina.
+A defunctis revocatum matri vivum reddit natum, vivens adhuc córpore:
+Signo crucis imber cedit; turba fratrum panem edit, missum Dei múnere.
+Felix, per quem gáudia tota jam Ecclésia sumens exaltátur;
+Orbem replet sémine, in cælórum ágmine tandem collocátur.
+Jacet granum occultátum, sidus latet obumbrátum: sed Plasmátor ómnium
+Ossa Joseph pulluláre, sidus jubet radiáre, in salútem géntium.
+O quam probat carnis florem, omnem súperans odórem, tumuli fragrántia!
+Ægri currunt et curántur, cæci, claudi reparántur virtútum frequéntia.
+Laudes ergo Domínico personémus mirifico voce plena:
+Clama petens suffrágia, ejus sequens vestígia, plebs egéna.
+Sed tu, pater pie, bone, pastor gregis et patróne, prece semper sédula,
+Apud cúriam summi Regis derelicti vices gregis comménda per sǽcula. Amen. Allelúja.
+
+[Evangelium]
+@Commune/C4a:Evangelium

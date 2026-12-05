@@ -1,0 +1,11 @@
+[Oratio]
+Osténdat te nobis, Dómine Jesu, post hoc exsílium, clemens et pia Virgo María Mater tua: quam beáti Sadócus et Sócii, inter hostiles infidélium ímpetus incessánti voce salutántes, præoptátam martýrii palmam a te recípere meruérunt.
+$Qui vivis
+
+[Secreta]
+Véniam nobis, Dómine, et grátiam cónferat Agni occísi ab orígine mundi jugis hæc oblátio: ac imploráta eórum intercéssio, qui Regínam Mártyrum pio ritu salutántes, stolam in ejúsdem Agni sánguine dealbare meruérunt.
+$Qui tecum
+
+[Postcommunio]
+Mensa cæléstis, et celebráta sollémnia ad salutárem nos, Dómine, éxcitent meditationem instántis judícii: ac, Jesu benedícti et Maríæ Vírginis Matris láudibus in finem usque inténtos, Mártyrum tuórum felicitátis fáciant sine fine consórtes.
+$Per eumdem

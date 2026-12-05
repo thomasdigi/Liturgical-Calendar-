@@ -1,0 +1,15 @@
+[OratioL1]
+Deus, qui nos, in tantis perículis constitútos, pro humána scis fragilitáte non posse subsístere: da nobis salútem mentis et córporis; ut ea, quæ pro peccátis nostris pátimur, te adjuvánte vincámus.
+$Per Dominum
+
+[OratioL2]
+Protéctor noster, áspice, Deus: ut, qui malórum nostrórum póndere prémimur, percépta misericórdia, líbera tibi mente famulémur.
+$Per Dominum
+
+[OratioL3]
+Adésto, quǽsumus, Dómine, supplicatiónibus nostris: ut esse, te largiénte, mereámur et inter próspera húmiles, et inter advérsa secúri.
+$Per Dominum
+
+[OratioL4]
+Preces pópuli tui, quǽsumus, Dómine, cleménter exáudi: ut, qui juste pro peccátis nostris afflígimur, pro tui nóminis glória misericórditer liberémur.
+$Per Dominum

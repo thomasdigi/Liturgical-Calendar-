@@ -1,0 +1,14 @@
+[Oratio]
+Da, quǽsumus, omnípotens Deus: ut beatórum Confessórum tuórum atque Pontíficum Vedásti et Amándi veneránda solémnitas, et devotiónem nobis áugeat et salútem.
+$Per Dominum
+
+[Name]
+Vedásti et Amándi
+
+[Secreta]
+Sancti tui, quǽsumus, Dómine, nos ubíque lætificent: ut, dum eórum mérita recólimus, patrocínia sentiámus.
+$Per Dominum
+
+[Postcommunio]
+Quǽsumus, Dómine, salutáribus repléti mystériis: ut, quorum sollémnia celebrámus, eórum oratiónibus adjuvémur.
+$Per Dominum

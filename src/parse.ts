@@ -63,6 +63,8 @@ export function parsePage(html: string): ParsedPage {
   const rank = headP.find('span[style*="maroon"]').first().text().trim();
   const commemorations: string[] = [];
   headP.find('i font[color]').each((_, el) => {
+    // "Transfer: In Annuntiatione…" (a feast impeded today and kept on another day) is not a commemoration.
+    if (/^\s*Transfer/i.test($(el).prev('span').text())) return;
     const t = $(el).text().trim();
     if (t) commemorations.push(t);
   });
@@ -100,7 +102,7 @@ export function parsePage(html: string): ParsedPage {
   // DO prints the version it actually used next to its own title (it silently falls
   // back to its default for an unknown version name, so callers can check this).
   const versionShown = $('font[color="RED"][size="+1"], font[color="red"][size="+1"]')
-    .filter((_, el) => /\d{4}/.test($(el).text()))
+    .filter((_, el) => /\d{4}/.test($(el).text()) || /Sancta Missa|Divinum Officium/.test($(el).parent().text())) // (the Mariawald version's name has no year)
     .first()
     .text()
     .trim();

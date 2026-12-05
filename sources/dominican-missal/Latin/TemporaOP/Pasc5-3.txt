@@ -1,0 +1,30 @@
+[Introitus]
+!Ps 46:2
+v. Omnes gentes, pláudite mánibus: jubiláte Deo in voce exsultatiónis, allelúja, allelúja, allelúja.
+!Ps 46:4
+Subjécit pópulos nobis: et gentes sub pédibus nostris.
+&Gloria
+v. Omnes gentes, pláudite mánibus: jubiláte Deo in voce exsultatiónis, allelúja, allelúja, allelúja.
+
+[Oratio]
+Præsta, quǽsumus, omnípotens Deus: ut nostræ mentis inténtio, quo sollemnitátis ventúræ gloriósus auctor ingréssus est, semper inténdat; et quo fide pergit, conversatióne pervéniat.
+$Per eumdem
+
+[Graduale]
+Allelúja.
+!Joannes 16:28
+V. Exívi a Patre, et veni in mundum: íterum relínquo mundum, et vado ad Patrem. Allelúja.
+
+[Offertorium]
+@@Tempora/Pasc5-4:Offertorium
+
+[Secreta]
+Sacrifícium, Dómine, pro Fílii tui supplíces venerábili, quam prævenímus, Ascensióne deférimus: præsta, quǽsumus; ut et nos per ipsum his commérciis sacrosánctis ad cœléstia consurgámus.
+$Qui tecum
+
+[Communio]
+@@Tempora/Pasc6-0:Communio
+
+[Postcommunio]
+Tríbue, quǽsumus, Dómine: ut per hæc sacraménta, quæ súmpsimus, illuc tendat nostræ devotiónis afféctus; quo tecum est nostra substántia, Jesus Christus, Dóminus noster:
+$Qui tecum

@@ -128,6 +128,15 @@ export function initSettings() {
     }
   };
   $('print-what').onchange = syncPrintChoice;
+  // The booklet builder (web/js/booklet.js): from the Print section and the menu.
+  let builderReady = false;
+  document.querySelectorAll('.bkb-open').forEach((b) => (b.onclick = async () => {
+    close();
+    closeMenu();
+    const m = await import('./booklet.js');
+    if (!builderReady) { m.initBookletBuilder(); builderReady = true; }
+    m.openBookletBuilder();
+  }));
   document.querySelectorAll('.print-go').forEach((b) => (b.onclick = async () => {
     close();
     // The month page prints the month's Ordo; the day page, what's on screen.

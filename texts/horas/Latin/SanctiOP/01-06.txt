@@ -1,0 +1,25 @@
+[Rule]
+Psalmi Dominica
+Antiphonas horas
+Omit ad Matutinum Invitatorium Hymnus
+Doxology=Epi
+9 lectiones
+Psalm5 Vespera=116
+Psalm5 Vespera3=113
+Festum Domini
+Credo
+Prefatio=Epi
+
+[Sequentia]
+Lætabúndus exsúltet fidélis chorus: Allelúja.
+Regem regum intáctæ profúdit thorus: res miránda.
+Angelus consílii natus est de Vírgine, sol de stella.
+Sol occásum nésciens, stella semper rútilans, semper clara.
+Sicut sidus rádium, profert Virgo Fílium, pari forma.
+Neque sidus rádio, neque mater fílio fit corrúpta.
+Cedrus alta Líbani conformátur hyssópo valle nostra.
+Verbum, ens Altíssimi, corporári passum est, carne sumpta.
+Isaías cécinit, Synagóga méminit, numquam tamen désinit esse cæca.
+Si non suis vátibus, credat vel gentílibus: Sibyllínis vérsibus hæc prædícta.
+Infélix, própera, crede vel vétera: cur damnáberis, gens mísera?
+Quem docet líttera, natum consídera: ipsum génuit puérpera. Allelúja.

@@ -1,0 +1,25 @@
+[Rule]
+vide C3;
+9 lectiones
+Psalmi Dominica
+Antiphonas horas
+Responsory Breve cum Alleluja
+(deinde dicitur)
+Vesperæ Defunctorum
+(sed feria 7 aut rubrica 196 omittitur)
+Credo
+
+[Graduale]
+!Ps 33:10
+Timéte Dóminum omnes sancti ejus: quóniam nihil deest timéntibus eum.
+V. Inquiréntes autem Dóminum non defícient omni bono.
+Allelúja, allelúja.
+V. Judicabunt sancti nationes, et dominabúntur pópulis, et regnábit illórum Rex in ætérnum. Allelúja.
+
+[Offertorium]
+!Ps 67:36
+Mirábilis Deus in sanctis suis, Deus Israël ipse dabit virtútem, et fortitúdinem plebi suæ, benedíctus Deus, allelúja.
+
+[Communio]
+!Ps 32:1
+Gaudéte justi in Dómino, allelúja: rectos decet collaudátio, allelúja.

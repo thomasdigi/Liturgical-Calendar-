@@ -1,0 +1,47 @@
+[Oratio]
+Deus, qui Ecclésiam tuam beáti Domínici Confessóris tui, Patris nostri, illumináre dignátus es méritis et doctrínis: concéde; ut ejus intercessióne temporálibus non destituátur auxíliis, et spirituálibus semper profíciat increméntis.
+$Per Dominum
+
+[Introitus]
+@Commune/C4a:Introitus
+
+[Lectio]
+@Commune/C4a:Lectio
+
+[Graduale]
+!Ps 36:30-31
+Os justi meditábitur sapiéntiam, et lingua ejus loquétur judícium.
+V. Lex Dei ejus in corde ipsíus: et non supplantabúntur gressus ejus.
+Allelúja, allelúja.
+V. Pie pater Domínice, tuórum memor óperum, sta coram summo Júdice pro tuo cœtu páuperum. Allelúja.
+
+[Offertorium]
+!Ps 20:3-4
+Desidérium ánimæ ejus tribuísti ei, Dómine, et voluntáte labiórum ejus non fraudásti eum: posuísti in cápite ejus corónam de lápide pretióso.
+
+[Secreta]
+Múnera tibi, Dómine, dicáta sanctífica: ut, méritis beáti Domínici Confessóris tui, Patris nostri, nobis profíciant ad medélam.
+$Per Dominum
+
+[Communio]
+!Luc 12:42
+Fidélis servus et prudens, quem constítuit dóminus super famíliam suam: ut det illis in témpore trítici mensúram.
+
+[Postcommunio]
+Concéde, quǽsumus, omnípotens Deus: ut, qui peccatórum nostrórum póndere prémimur, beáti Domínici Confessóris tui, Patris nostri, patrocínio sublevémur.
+$Per Dominum
+
+[GradualeP]
+Allelúja, allelúja.
+V. Pie pater Domínice, tuórum memor óperum, sta coram summo Júdice pro tuo cœtu páuperum. Allelúja.
+!Rom 6:9
+V. Christus resúrgens ex mórtuis jam non móritur: mors illi ultra non dominábitur. Allelúja.
+
+[Sequentia]
+Laudes ergo Domínico personémus mirifico voce plena:
+Clama petens suffrágia, ejus sequens vestígia, plebs egéna.
+Sed tu, pater pie, bone, pastor gregis et patróne, prece semper sédula,
+Apud cúriam summi Regis derelicti vices gregis comménda per sǽcula. Amen. Allelúja.
+
+[Evangelium]
+@Commune/C4a:Evangelium

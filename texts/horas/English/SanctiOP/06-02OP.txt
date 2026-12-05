@@ -1,0 +1,11 @@
+[Oratio]
+After this our exile, O Lord Jesus, may the clement and loving Virgin Mary, Your Mother, show You to us: she whom blessed Sadoc and his companions greeted with ceaseless voice amid the hostile assaults of unbelievers, and so were worthy to receive from You the longed-for palm of martyrdom.
+$Qui vivis
+
+[Secreta]
+May this unceasing offering of the Lamb slain from the beginning of the world bring us pardon and grace, O Lord: together with the intercession we implore of those who, devoutly greeting the Queen of Martyrs, were worthy to wash their robes in the blood of the same Lamb.
+$Qui tecum
+
+[Postcommunio]
+May the heavenly table and the solemnity we have kept, O Lord, stir us to wholesome thought of the judgment to come: and, keeping us intent to the end on the praises of blessed Jesus and of the Virgin Mary His Mother, make us for ever sharers in the happiness of Your Martyrs.
+$Per eumdem

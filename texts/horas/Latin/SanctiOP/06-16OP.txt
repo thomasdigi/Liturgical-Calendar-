@@ -1,0 +1,11 @@
+[Oratio]
+Deus, qui nos concédis sanctórum Mártyrum tuórum Quirici et Julíttæ natalítia cólere: da nobis in ætérna beatitúdine de eórum societáte gaudére.
+$Per Dominum
+
+[Secreta]
+Múnera tibi, Dómine, nostræ devotiónis offérimus: quæ et pro tuórum tibi grata sint honóre Sanctórum, et nobis salutária, te miseránte, reddántur.
+$Per Dominum
+
+[Postcommunio]
+Præsta nobis, quǽsumus, Dómine, intercedéntibus sanctis Martýribus tuis Quirico et Julítta: ut, quod ore contigimus, pura mente capiámus.
+$Per Dominum

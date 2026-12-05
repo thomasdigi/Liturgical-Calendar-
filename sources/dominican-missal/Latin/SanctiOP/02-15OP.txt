@@ -1,0 +1,11 @@
+[Oratio]
+Deus, qui beátum Henrícum Confessórem tuum córporis mortificatióne et caritáte mirábilem effecísti: concéde; ut Christum crucifíxum ópere in nobis exprímere, et corde dilígere valeámus.
+$Per eumdem
+
+[Secreta]
+Dómine Jesu Christe, qui hæc sacra in tui commemoratiónem fíeri præcepísti: præsta; ut, beáti Henrici imitatióne, te júgiter cogitémus atque sapiámus.
+$Qui vivis
+
+[Postcommunio]
+Divínæ sapiéntiæ mensa refécti, quǽsumus, omnípotens Deus: ut per sacraménta, quæ súmpsimus, beáto Henríco intercedénte, ad vitam ætérnam enutriamur.
+$Per Dominum

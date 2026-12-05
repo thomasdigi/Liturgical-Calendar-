@@ -1,0 +1,8 @@
+[Graduale]
+@@Tempora/Pent03-0:Graduale:head
+Allelúja, allelúja.
+!Ps 17:2-3
+V. Díligam te, Dómine, virtus mea: Dóminus firmaméntum meum, et refúgium meum, et liberátor meus. Allelúja.
+
+[Communio]
+@@Tempora/Pent22-0:Communio

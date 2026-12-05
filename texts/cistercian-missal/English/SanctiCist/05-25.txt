@@ -1,0 +1,25 @@
+[Oratio]
+O God, the strength of those who trust in You, Who fortified blessed Gregory, Your Confessor and Pontiff, with the virtue of firmness to protect the freedom of the Church, grant us, by his example and intercession, bravely to overcome all evil.
+$Per Dominum
+
+[Graduale]
+!Eccli 44:16
+Behold a great priest, who in his days pleased God.
+!Eccli 44:20
+V. There was not any found the like to him, who kept the law of the Most High.
+Alleluia, alleluia.
+!Ps 88:20
+V. I have laid help upon one that is mighty, and have exalted one chosen out of My people. Alleluia.
+
+[GradualeP]
+Alleluia, alleluia.
+!Ps 88:20
+V. I have laid help upon one that is mighty, and have exalted one chosen out of My people. Alleluia.
+!Ps 88:21-22
+V. I have found David my servant: with my holy oil I have anointed him. Alleluia.
+
+[Evangelium]
+Continuation ++ of the Holy Gospel according to Matthew
+!Matt 24:42-47
+At that time: Watch ye therefore, because you know not what hour your Lord will come. But this know ye, that, if the goodman of the house knew at what hour the thief would come, he would certainly watch and would not suffer his house to be broken open. Wherefore be you also ready, because at what hour you know not the Son of man will come. Who, thinkest thou, is a faithful and wise servant, whom his lord hath appointed over his family, to give them meat in season? Blessed is that servant, whom when his lord shall come he shall find so doing. Amen I say to you: he shall place him over all his goods.
+

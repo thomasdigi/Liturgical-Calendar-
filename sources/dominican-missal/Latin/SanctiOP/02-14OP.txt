@@ -1,0 +1,11 @@
+[Oratio]
+Deus, qui salútis animárum zelo et ampliandæ religiónis grátia beátum Jordánum mirábilem effecísti: ejus intercedéntibus méritis, fac nos in eódem semper spíritu vívere, ac repósitam in cælis glóriam inveníre.
+$Per Dominum
+
+[Secreta]
+Cæléstis convívii munus, quod offérimus, beátus Jordanus in conspéctu majestátis tuæ, Dómine, præsentet: et dignáre; ut, sicut illi confert ad glóriam, ita per ipsíus suffragium pignus veræ viæ et vitæ sempitérnæ nobis efficiátur.
+$Per Dominum
+
+[Postcommunio]
+Ætérnæ salútis spes, quam per córporis et sánguinis tui, Dómine, perceptionem habére nos voluísti, secúra permáneat: et beáti Jordani precátio ad glóriam capessendam sit semper intercéssio salutáris.
+$Qui vivis

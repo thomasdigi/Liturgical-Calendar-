@@ -1,0 +1,54 @@
+[Oratio]
+Præsta, quǽsumus, omnípotens Deus: ut, qui in memóriam passiónis Dómini nostri Jesu Christi corónam ejus spíneam venerámur in terris, ab ipso gloria et honóre coronári mereámur in cælis.
+$Qui tecum
+
+[Rule]
+1 nocturn
+Festum Dómini
+Prefatio=Quad5
+Credo
+
+[Introitus]
+v. Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre Corónæ Dómini: de cujus sollemnitáte gaudent Angeli, et colláudant Fílium Dei, allelúja, allelúja, allelúja.
+!Ps 46:2
+Omnes gentes, pláudite mánibus: jubiláte Deo in voce exsultatiónis.
+&Gloria
+v. Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre Corónæ Dómini: de cujus sollemnitáte gaudent Angeli, et colláudant Fílium Dei, allelúja, allelúja, allelúja.
+
+[Lectio]
+Léctio libri Sapiéntiæ
+!Cant 3:7-11; 4:1; 4:8
+Léctulum Salomónis sexagínta fortes ámbiunt ex fortíssimis Israël, omnes tenéntes gládios, et ad bella doctíssimi: uniuscujúsque ensis super femur suum propter timóres noctúrnos. Férculum fecit sibi rex Sálomon de lignis Líbani: colúmnas ejus fecit argénteas, reclinatórium áureum, ascénsum purpúreum: média caritáte constrávit propter fílias Jerúsalem. Egredímini et vidéte, fíliæ Sion, regem Salomónem in diadémate, quo coronávit illum mater sua in die desponsatiónis illíus, et in die lætítiæ cordis ejus. Quam pulchra es, amíca mea, quam pulchra es! Óculi tui columbárum, absque eo quod intrínsecus latet. Veni de Líbano, sponsa mea, veni de Líbano, veni: coronáberis.
+
+[Graduale]
+!Ps 20:4; 20:3
+Posuísti, Dómine, super caput ejus corónam de lápide pretióso.
+V. Desidérium ánimæ ejus tribuísti ei: et voluntáte labiórum ejus non fraudásti eum.
+Allelúja, allelúja.
+V. Diadéma spineum venerémur hódie, cujus per aculeum sertum datur glóriæ. Allelúja.
+
+[Evangelium]
+Sequéntia ++ sancti Evangélii secúndum Joánnem
+!Joann 19:1-5
+In illo témpore: Apprehéndit Pilátus Jesum, et flagellávit. Et mílites plecténtes corónam de spinis, imposuérunt cápiti ejus: et veste purpúrea circumdedérunt eum. Et veniébant ad eum, et dicébant: Ave, Rex Judæórum: et dabant ei álapas. Exívit ergo íterum Pilátus foras, et dicit eis: Ecce addúco vobis eum foras, ut cognoscátis quia nullam invénio in eo causam. Exívit ergo Jesus portans corónam spíneam, et purpúreum vestiméntum.
+
+[Offertorium]
+!Ps 8:6-7
+Gloria et honóre coronásti eum: et constituísti eum super ópera mánuum tuárum, Dómine, allelúja.
+
+[Secreta]
+Tuórum mílitum, Rex omnípotens, virtútem corróbora: ut, quos in hujus mortalitátis stádio unigéniti Fílii tui coróna lætíficat, consummáto cursu certáminis, immortalitátis bravíum apprehéndant.
+$Per eumdem
+
+[Communio]
+!Ps 20:4
+Posuísti, Dómine, in cápite ejus corónam de lápide pretióso, allelúja.
+
+[Postcommunio]
+Súpplices te rogámus, omnípotens Deus: ut hæc sacraménta, quæ súmpsimus, per sacrosánctæ Fílii tui corónæ, cujus sollémnia recensémus, virtútem nobis profíciant ad medélam.
+$Per eumdem
+
+[GradualeP]
+Allelúja, allelúja.
+V. Diadéma spineum venerémur hódie, cujus per aculeum sertum datur glóriæ. Allelúja.
+V. Surréxit Christus, et illúxit pópulo suo, quem redémit sánguine suo. Allelúja.

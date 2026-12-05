@@ -1,0 +1,52 @@
+[Oratio]
+Deus, qui beátam Agnetem Vírginem tuam cælésti rore sæpe perfundere, et oratiónis ejus loca divérsis enatis flóribus decoráre dignátus es: concéde propítius; ut, ejus précibus, perpétuo tuæ benedictiónis rore conspersi, æternitátis fructus percípere mereámur.
+$Per Dominum
+
+[Name]
+Agnétis
+
+[Introitus]
+v. Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Agnetis Vírginis: de cujus sollemnitáte gaudent Angeli, et colláudant Fílium Dei, allelúja, allelúja.
+!Ps 44:2
+Eructávit cor meum verbum bonum: dico ego ópera mea Regi.
+&Gloria
+v. Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Agnetis Vírginis: de cujus sollemnitáte gaudent Angeli, et colláudant Fílium Dei, allelúja, allelúja.
+
+[Lectio]
+Léctio Epístolæ beáti Pauli Apóstoli ad Corínthios
+!2 Cor 10:17-18; 11:1-2
+Fratres: Qui gloriátur, in Dómino gloriétur. Non enim qui seípsum comméndat, ille probátus est: sed quem Deus comméndat. Utinam sustinerétis módicum quid insipiéntiæ meæ, sed et supportáte me: æmulor enim vos Dei æmulatióne. Despóndi enim vos uni viro vírginem castam exhibére Christo.
+
+[Graduale]
+!Ps 45:6; 45:5
+Adjuvábit eam Deus vultu suo: Deus in médio ejus, non commovébitur.
+V. Flúminis ímpetus lætíficat civitátem Dei: sanctificávit tabernáculum suum Altíssimus.
+Allelúja, allelúja.
+V. O beáta Agnes, Agno sponso juncta: ipsum secúta es, et accepísti palmam. Allelúja.
+
+[GradualeP]
+Allelúja, allelúja.
+V. O beáta Agnes, Agno sponso juncta: ipsum secúta es, et accepísti palmam. Allelúja.
+!Matt 28:9
+V. Surréxit Dóminus, et occúrrens muliéribus, ait: Avéte. Tunc accessérunt, et tenuérunt pedes ejus. Allelúja.
+
+[Evangelium]
+Sequéntia ++ sancti Evangélii secúndum Matthǽum
+!Matt 13:31-35
+In illo témpore: Dixit Jesus turbis parábolam hanc: Símile est regnum cælórum grano sinápis, quod accípiens homo seminávit in agro suo: quod mínimum quidem est ómnibus semínibus: cum autem créverit, majus est ómnibus oléribus, et fit arbor, ita ut vólucres cæli véniant, et hábitent in ramis ejus. Áliam parábolam locútus est eis: Símile est regnum cælórum ferménto, quod accéptum múlier abscóndit in farínæ satis tribus, donec fermentátum est totum. Hæc ómnia locútus est Jesus in parábolis ad turbas: et sine parábolis non loquebátur eis: ut implerétur quod dictum erat per Prophétam dicéntem: Apériam in parábolis os meum, eructabo abscóndita a constitutióne mundi.
+
+[Offertorium]
+!Ps 44:3
+Diffúsa est grátia in lábiis tuis: proptérea benedíxit te Deus in ætérnum, et in sǽculum sǽculi, allelúja.
+
+[Secreta]
+Oblátis, Dómine, placáre munéribus: et, sicut beátam Agnetem Vírginem vexíllo sanctæ crucis insignire dignátus es; ita, ejus méritis, holocáusti tui in ara crucis obláti partícipes nos esse concéde.
+$Qui vivis
+
+[Communio]
+!Ps 44:3
+Diffúsa est grátia in lábiis tuis: proptérea benedíxit te Deus in ætérnum, allelúja.
+
+[Postcommunio]
+Sacratíssimi córporis et sánguinis tui, Dómine, sanctificáti libámine: præsta; ut, hujus vitæ cursu lætánter expléto, intercedénte beáta Agnéte, Vírgine tibi acceptissima, ætérnis gáudiis pérfrui mereámur.
+$Qui vivis

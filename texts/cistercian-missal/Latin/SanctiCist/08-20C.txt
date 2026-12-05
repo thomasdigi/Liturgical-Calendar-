@@ -1,0 +1,34 @@
+[Introitus]
+!Eccli 15:5
+v. In médio Ecclesiæ apéruit os ejus: et implévit eum Dóminus spíritu sapiéntiæ et intelléctus: stolam glóriæ índuit eum.
+!Ps 91:2
+Bonum est confitéri Dómino: et psállere nómini tuo, Altíssime.
+&Gloria
+v. In médio Ecclesiæ apéruit os ejus: et implévit eum Dóminus spíritu sapiéntiæ et intelléctus: stolam glóriæ índuit eum.
+
+[Graduale]
+!Sap 8
+Sapiéntiam amávi, et exquisívi a juventúte mea, et quæsívi sponsam mihi eam assúmere, et amátor factus sum formæ illíus.
+V. Habébo propter sapiéntiam claritátem ad turbas, et in conspéctu poténtium admirabils ero, et fácies príncipum mirabúntur me.
+Allelúja, allelúja.
+V. Charitáte vulnerátus, castitáte dealbátus, verbo vitæ laureátus est Bernardus, sublimátus in Gloria. Allelúja.
+
+[Offertorium]
+!Cant 1
+Fascículus myrrhæ diléctus meus mihi, inter úbera mea commorábitur.
+
+[Secreta]
+Grata tibi sit, Deus, intercedénte beáto Bernárdo, hujus oblátio Sacraménti, quod in memóriam passiónis Unigéniti tui, tuæ offérimus Majestáti.
+$Per eumdem
+
+[Communio]
+!Eccli 51:22
+Dedit mihi Dóminus linguam mercédem meam: et in ipsa laudábo eum.
+
+[Postcommunio]
+Suum in nobis, omnípotens Deus, intercedénte beáto Bernárdo, cibus, quem súmpsimus, operétur efféctum: ut incórporet nos sibi esus edéntes.
+$Per Dominum
+
+[Evangelium]
+@Commune/C4a
+

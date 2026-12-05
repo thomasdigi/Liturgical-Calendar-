@@ -1,0 +1,52 @@
+[Oratio]
+O God, who often deigned to bathe blessed Agnes, Your Virgin, with heavenly dew, and to adorn the places where she prayed with flowers of every kind springing up: mercifully grant that, by her prayers, being ever sprinkled with the dew of Your blessing, we may be worthy to gather the fruits of eternity.
+$Per Dominum
+
+[Name]
+Agnes
+
+[Introitus]
+v. Let us all rejoice in the Lord, keeping a festival day in honour of blessed Agnes, Virgin: at whose solemnity the Angels rejoice, and give praise to the Son of God, alleluia, alleluia.
+!Ps 44:2
+My heart hath uttered a good word: I speak my works to the King.
+&Gloria
+v. Let us all rejoice in the Lord, keeping a festival day in honour of blessed Agnes, Virgin: at whose solemnity the Angels rejoice, and give praise to the Son of God, alleluia, alleluia.
+
+[Lectio]
+Lesson from the Epistle of blessed Paul the Apostle to the Corinthians
+!2 Cor 10:17-18; 11:1-2
+Brethren: He that glorieth, let him glory in the Lord. For not he who commendeth himself, is approved, but he, whom God commendeth. Would to God you could bear with some little of my folly: but do bear with me. For I am jealous of you with the jealousy of God. For I have espoused you to one husband, that I may present you as a chaste virgin to Christ.
+
+[Graduale]
+!Ps 45:6; 45:5
+God will help her with his countenance: God is in the midst thereof, it shall not be moved.
+V. The stream of the river maketh the city of God joyful: the most High hath sanctified his own tabernacle.
+Alleluia, alleluia.
+V. O blessed Agnes, joined to the Lamb your Spouse: you have followed Him, and have received the palm. Alleluia.
+
+[GradualeP]
+Alleluia, alleluia.
+V. O blessed Agnes, joined to the Lamb your Spouse: you have followed Him, and have received the palm. Alleluia.
+!Matt 28:9
+V. The Lord arose, and meeting the women, said: All hail. But they came up and took hold of his feet. Alleluia.
+
+[Evangelium]
+Continuation ++ of the Holy Gospel according to Matthew
+!Matt 13:31-35
+At that time: Jesus spoke this parable to the multitudes: The kingdom of heaven is like to a grain of mustard seed, which a man took and sowed in his field. Which is the least indeed of all seeds; but when it is grown up, it is greater than all herbs, and becometh a tree, so that the birds of the air come, and dwell in the branches thereof. Another parable he spoke to them: The kingdom of heaven is like to leaven, which a woman took and hid in three measures of meal, until the whole was leavened. All these things Jesus spoke in parables to the multitudes: and without parables he did not speak to them. That it might be fulfilled which was spoken by the prophet, saying: I will open my mouth in parables, I will utter things hidden from the foundation of the world.
+
+[Offertorium]
+!Ps 44:3
+Grace is poured abroad in thy lips; therefore hath God blessed thee for ever, and for ages of ages, alleluia.
+
+[Secreta]
+Be appeased, O Lord, by the gifts we offer: and as You deigned to mark blessed Agnes, Your Virgin, with the standard of the holy Cross, so by her merits grant us to be partakers of Your holocaust offered on the altar of the Cross.
+$Qui vivis
+
+[Communio]
+!Ps 44:3
+Grace is poured abroad in thy lips; therefore hath God blessed thee for ever, alleluia.
+
+[Postcommunio]
+Hallowed by partaking of Your most sacred Body and Blood, O Lord, grant that, the course of this life being joyfully ended, we may, at the intercession of blessed Agnes, a Virgin most pleasing to You, be worthy to enjoy everlasting gladness.
+$Qui vivis

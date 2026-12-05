@@ -1,0 +1,36 @@
+[Introitus]
+!Ps 63:3
+v. Protexísti me, Deus, a convéntu malignántium, allelúja: a multitúdine operántium iniquitátem, allelúja, allelúja.
+!Ps 63:2
+Exáudi, Deus, oratiónem meam cum déprecor: a timóre inimíci éripe ánimam meam.
+&Gloria
+v. Protexísti me, Deus, a convéntu malignántium, allelúja: a multitúdine operántium iniquitátem, allelúja, allelúja.
+
+[Lectio]
+Lectio libri sapiéntiæ
+!Sap 5:1-5
+Stabunt justi in magna constántia advérsus eos, qui se angustiavérunt et qui abstulérunt labóres eórum. Vidéntes turbabúntur timóre horríbili, et mirabúntur in subitatióne insperátæ salútis, dicéntes intra se, pœniténtiam agéntes, et præ angústia spíritus geméntes: Hi sunt, quos habúimus aliquándo in derísum, et in similitúdinem impropérii. Nos insensáti vitam illórum æstimabámus insániam, et finem illórum sine honóre: ecce quómodo computáti sunt inter fílios Dei, et inter Sanctos sors illórum est.
+
+[Graduale]
+Allelúja, allelúja.
+!Ps 91:13
+V. Justus ut palma florébit: sicut cedrus Líbani multiplicábitur. Allelúja.
+!Ps 20:4
+Posuísti, Dómine, super caput ejus corónam de lápide pretióso. Allelúja.
+
+[Offertorium]
+!Ps 88:6
+Confitebúntur cœli mirabília tua, Dómine: et veritátem tuam in ecclésia sanctórum, allelúja, allelúja.
+
+[Secreta]
+Múnera tibi, Dómine, dicáta sanctífica: et, intercedénte beáto Stanisláo, Mártyre tuo atque Pontífice, per eádem nos placátus inténde.
+$Per Dominum
+
+[Communio]
+!Ps 63:11
+Lætábitur justus in Dómino, et sperábit in eo: et laudabúntur omnes recti corde, allelúja, allelúja.
+
+[Postcommunio]
+Hæc nos communio, Dómine, purget a crímine: et, intercedénte beáto Stanisláo, Mártyre tuo atque Pontífice, cæléstis remédii fáciat esse consórtes.
+$Per Dominum
+

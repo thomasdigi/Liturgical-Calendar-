@@ -1,0 +1,47 @@
+[Introitus]
+@Commune/C4a:Introitus
+
+[Oratio]
+O God, who deigned to enlighten Your Church by the merits and teaching of blessed Dominic, Your Confessor and our Father: grant that by his intercession she may not be left without temporal help, and may ever advance in spiritual growth.
+$Per Dominum
+
+[Lectio]
+@Commune/C4a:Lectio
+
+[Graduale]
+!Ps 36:30-31
+The mouth of the just shall meditate wisdom: and his tongue shall speak judgment.
+V. The law of his God is in his heart: and his steps shall not be supplanted.
+Alleluia, alleluia.
+V. O loving father Dominic, mindful of your works, stand before the supreme Judge for your company of the poor. Alleluia.
+
+[GradualeP]
+Alleluia, alleluia.
+V. O loving father Dominic, mindful of your works, stand before the supreme Judge for your company of the poor. Alleluia.
+!Rom 6:9
+V. Christ rising again from the dead, dieth now no more: death shall no more have dominion over him. Alleluia.
+
+[Sequentia]
+Therefore let us sound forth with full voice our praises to the wonderful Dominic:
+Cry out for his prayers, O needy people, following in his footsteps.
+But you, loving and good father, shepherd and patron of the flock, with ever earnest prayer,
+At the court of the supreme King commend the cause of your forsaken flock for ever. Amen. Alleluia.
+
+[Evangelium]
+@Commune/C4a:Evangelium
+
+[Offertorium]
+!Ps 20:3-4
+Thou hast given him his heart's desire, O Lord, and hast not withholden from him the will of his lips: thou hast set on his head a crown of precious stones.
+
+[Secreta]
+Sanctify, O Lord, the gifts dedicated to You: that by the merits of blessed Dominic, Your Confessor and our Father, they may avail for our healing.
+$Per Dominum
+
+[Communio]
+!Luke 12:42
+A faithful and wise steward, whom his lord setteth over his family, to give them their measure of wheat in due season.
+
+[Postcommunio]
+Grant, we beseech You, almighty God, that we who are weighed down by the burden of our sins may be raised up by the patronage of blessed Dominic, Your Confessor and our Father.
+$Per Dominum

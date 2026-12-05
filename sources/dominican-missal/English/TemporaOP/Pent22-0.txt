@@ -1,0 +1,8 @@
+[Graduale]
+@@Tempora/Pent22-0:Graduale:head
+Alleluia, alleluia.
+!Ps 146:3
+V. Who heals the broken of heart, and binds up their bruises. Alleluia.
+
+[Communio]
+@@Tempora/Pent03-0:Communio

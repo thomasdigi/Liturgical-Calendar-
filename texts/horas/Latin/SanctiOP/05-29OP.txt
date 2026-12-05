@@ -1,0 +1,11 @@
+[Oratio]
+Deus, pro cujus amóre ac fídei tuéndæ zelo beáti Guillelmus et sócii gládiis impiórum occubuere: præsta, quǽsumus; ut, eórum suffrágiis, in fide stábiles, te semper ex ánimo diligámus.
+$Per Dominum
+
+[Secreta]
+Sanctífica, Dómine, múnera in beatórum Guillelmi et Sociórum festivitáte propósita: et, sicut per hæc divína mystéria illis glóriam contulísti; ita nobis indulgéntiam tríbuas placátus et pacem.
+$Per Dominum
+
+[Postcommunio]
+Súmpsimus, Dómine, ætérnæ vitæ sacraménta, te humíliter deprecántes: ut, quorum mérita venerándo recólimus, fídei constántiam imitémur.
+$Per Dominum

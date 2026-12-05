@@ -1,0 +1,14 @@
+[Name]
+Medárdi
+
+[Oratio]
+Exáudi, quǽsumus, Dómine, preces nostras, quas in beáti Medárdi Confessóris tui atque Pontíficis sollemnitáte deférimus: ut, qui tibi digne méruit famulári, ejus intercedéntibus méritis, ab ómnibus nos absólvas peccátis.
+$Per Dominum
+
+[Secreta]
+Accépta sit in conspéctu tuo, Dómine, nostra devótio: et ejus nobis fiat supplicatióne salutáris, pro cujus sollemnitáte defertur.
+$Per Dominum
+
+[Postcommunio]
+Da, quǽsumus, Dómine, fidélibus tuis Sanctórum tuórum semper veneratióne lætári: et eórum perpétua supplicatióne muníri.
+$Per Dominum

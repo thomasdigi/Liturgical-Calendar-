@@ -1,0 +1,14 @@
+[Oratio]
+Grant, we beseech You, almighty God: that the venerable festival of blessed Albinus, Your Confessor and Bishop, may increase in us both devotion and salvation.
+$Per Dominum
+
+[Name]
+Albinus
+
+[Secreta]
+May Your Saints, we beseech You, O Lord, gladden us everywhere: that, while we recall their merits, we may feel their patronage.
+$Per Dominum
+
+[Postcommunio]
+Grant, we beseech You, almighty God: that, giving thanks for the gifts we have received, we may, at the intercession of blessed Albinus, Your Confessor and Bishop, obtain still greater benefits.
+$Per Dominum

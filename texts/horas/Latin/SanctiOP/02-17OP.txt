@@ -1,0 +1,14 @@
+[Oratio]
+Omnípotens sempitérne Deus, qui beátum Confessórem tuum Reginaldum singulári sanctíssimæ Genitrícis tuæ protectióne donásti: illíus nobis méritis et précibus concéde; ut ejúsdem gloriósæ semper Vírginis Maríæ perpétuo muniámur auxílio.
+$Qui vivis
+
+[Name]
+Regináldi
+
+[Secreta]
+Adésto supplicatiónibus nostris, miséricors Deus: ut hæc oblátio salutáris, in honórem beáti Confessóris tui Reginaldi exhíbita, ad úberem grátiam tuam nobis impetrándam in odórem suavitátis ascéndat.
+$Per Dominum
+
+[Postcommunio]
+Ineffabílibus refécti sacraméntis, quǽsumus, clementíssime Jesu: intercedénte beáto Regínaldo Confessóre tuo, ab omni nos ánimæ et córporis infirmitáte custódi; ut, divíni óperis fructum propénsius exsequéntes, in ætérnam íngredi réquiem festinémus.
+$Qui vivis

@@ -1,0 +1,52 @@
+[Oratio]
+O Lord Jesus Christ, who willed that blessed Catherine, Your Virgin, on fire with Your love, should shine in the contemplation of Your Passion: grant by her intercession that, devoutly recalling the mysteries of Your Passion, we may be worthy to receive its fruit.
+$Qui vivis
+
+[Name]
+Catherine
+
+[Introitus]
+!Gal 6:14
+v. God forbid that I should glory, save in the cross of our Lord Jesus Christ: by whom the world is crucified to me, and I to the world.
+!Gal 2:20
+And I live, now not I: but Christ liveth in me.
+&Gloria
+v. God forbid that I should glory, save in the cross of our Lord Jesus Christ: by whom the world is crucified to me, and I to the world.
+
+[Lectio]
+Lesson from the Canticle of Canticles
+!Cant 8:1-4
+Who shall give thee to me for my brother, sucking the breasts of my mother, that I may find thee without, and kiss thee, and now no man may despise me? I will take hold of thee, and bring thee into my mother's house: there thou shalt teach me, and I will give thee a cup of spiced wine and new wine of my pomegranates. His left hand under my head, and his right hand shall embrace me. I adjure you, O daughters of Jerusalem, that you stir not up, nor awake my love till she please.
+
+[Graduale]
+!Ps 72:21; 72:23-24
+My heart hath been inflamed, and my reins have been changed.
+V. Thou hast held me by my right hand: and by thy will thou hast conducted me, and with thy glory thou hast received me.
+Alleluia, alleluia.
+!Cant 4:16
+V. Arise, O north wind, and come, O south wind: blow through my garden, and let the aromatical spices thereof flow. Alleluia.
+
+[Tractus]
+!Ps 72:21; 72:23-24
+My heart hath been inflamed, and my reins have been changed.
+V. Thou hast held me by my right hand: and by thy will thou hast conducted me, and with thy glory thou hast received me.
+!Ps 72:25-26; 72:28
+For what have I in heaven? and besides thee what do I desire upon earth?
+V. For thee my flesh and my heart hath fainted away: thou art the God of my heart, and the God that is my portion for ever.
+V. But it is good for me to adhere to my God: to put my hope in the Lord God.
+
+[Offertorium]
+!Isa 26:9
+My soul hath desired thee in the night: yea, and with my spirit within me in the morning early I will watch to thee.
+
+[Secreta]
+Make us, we beseech You, O Lord, partakers of Your holocaust offered on the altar of the Cross: in the contemplation of which sacred mystery You made blessed Catherine, Your Virgin, wonderful.
+$Qui vivis
+
+[Communio]
+!Ps 118:103
+How sweet are thy words to my palate! more than honey to my mouth.
+
+[Postcommunio]
+Grant, we beseech You, almighty and merciful God: that these pledges of unspeakable love which we have received may inflame us to love You in return; and that, by the intercession and example of blessed Catherine, Your Virgin, we may ever live in Your love.
+$Per Dominum

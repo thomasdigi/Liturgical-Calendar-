@@ -1,0 +1,29 @@
+[Oratio]
+Deus, qui beátum Albértum, Pontíficem tuum atque Doctórem, in humána sapiéntia divínæ fídei subjiciénda magnum efficísti: da nobis, quǽsumus; ita ejus magistérii inhærére vestígiis, ut luce perfécta fruámur in cælis.
+$Per Dominum
+
+[Lectio]
+@@Sancti/03-07:Lectio
+
+[Graduale]
+!Eccli 44:16; 44:17
+Ecce sacerdos magnus, qui in diébus suis plácuit Deo.
+V. Invéntus est justus: et in témpore iracúndiæ factus est reconciliátio.
+Allelúja, allelúja.
+V. Vere magnus est in cælis Albértus ille fidélis, qui fecit quod dócuit. Allelúja.
+
+[Secreta]
+Sacrifíciis præséntibus, Dómine, quǽsumus, inténde placátus: ut, quod passiónis Fílii tui Dómini nostri mystério gérimus, beáti Alberti intercessióne et exémplo pio consequámur afféctu.
+$Per eumdem
+
+[Postcommunio]
+Per hæc sancta, quæ súmpsimus, ab hóstium nos, Dómine, impugnatióne defénde: et, intercedénte beáto Alberto Confessóre tuo atque Pontífice, perpétua pace respiráre concéde.
+$Per Dominum
+
+[Offertorium]
+!Ps 88:25
+Veritas mea, et misericórdia mea cum ipso: et in nómine meo exaltábitur cornu ejus. (Allelúja.)
+
+[Communio]
+!Matt 25:20-23
+Domine, quinque talénta tradidísti mihi, ecce ália quinque superlucrátus sum. Euge serve bone, et fidélis, quia in pauca fuísti fidélis, supra multa te constítuam, intra in gáudium Dómini tui. (Allelúja.)

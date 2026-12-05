@@ -1,0 +1,40 @@
+[Introitus]
+v. Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Maríæ Magdalénæ: de cujus sollemnitáte gaudent Angeli, et colláudant Fílium Dei.
+!Ps 44:2
+Eructávit cor meum verbum bonum: dico ego ópera mea Regi.
+&Gloria
+v. Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Maríæ Magdalénæ: de cujus sollemnitáte gaudent Angeli, et colláudant Fílium Dei.
+
+[Oratio]
+Largíre nobis, clementíssime Pater: ut, sicut beáta María Magdaléna Dominum nostrum Jesum Christum super ómnia diligéndo suórum obtínuit véniam peccatórum; ita nobis apud misericórdiam tuam sempitérnam impetret beatitúdinem.
+$Per eumdem
+
+[Lectio]
+@@SanctiOP/05-13OP:Lectio
+
+[Graduale]
+!Ps 44:5; 44:11-12
+Propter veritátem, et mansuetúdinem, et justítiam: et dedúcet te mirabíliter déxtera tua.
+V. Audi, fília, et vide, et inclína aurem tuam: quia concupívit Rex spéciem tuam.
+Allelúja, allelúja.
+!Matt 28:9
+V. Surréxit Dóminus, et occúrrens muliéribus, ait: Avéte. Tunc accessérunt, et tenuérunt pedes ejus. Allelúja.
+
+[Evangelium]
+@@Sancti/07-22:Evangelium
+
+[Offertorium]
+!Matt 28:2; 28:5-6
+Angelus Dómini descéndit de cælo, et dixit muliéribus: Quem quǽritis, surréxit, sicut dixit, allelúja.
+
+[Secreta]
+Hanc nostræ oblatiónis hóstiam, terríbilis et piíssime Deus, beáta María Magdaléna suárum precum cumulet increméntis: et ad remédium nobis proveníre depóscat.
+$Per Dominum
+
+[Communio]
+!Ps 44:3
+Diffúsa est grátia in lábiis tuis: proptérea benedíxit te Deus in ætérnum.
+
+[Postcommunio]
+Sanctíficet nos, quǽsumus, Dómine, et múniat, intercedénte beáta María Magdaléna, divíni múneris sacra libátio: et cæléstium virtútum coherédes effíciat.
+$Per Dominum

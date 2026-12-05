@@ -1,0 +1,39 @@
+[Rule]
+1 nocturn;
+Omit Hymnus Capitulum Preces Suffragium Commemoratio;
+Capitulum Versum 2 nisi ad Laudes;
+Psalmi Dominica;
+no prima vespera
+Credo
+
+[Introitus]
+@Tempora/Pasc0-2:Introitus
+
+[Lectio]
+@Tempora/Pasc0-2:Lectio
+
+[Graduale]
+!Ps 117:24
+Hæc dies, quam fecit Dóminus: exsultémus et lætémur in ea.
+V. Dicant nunc, qui redémpti sunt a Dómino: quos redémit de manu inimíci, et de regiónibus congregávit eos.
+Allelúja, allelúja.
+!Matt 28:9
+V. Surréxit Dóminus, et occúrrens muliéribus ait: Avéte. Tunc accessérunt, et tenuérunt pedes ejus.
+
+[Sequentia]
+@Tempora/Pasc0-2:Sequentia
+
+[Evangelium]
+@Tempora/Pasc0-2:Evangelium
+
+[Offertorium]
+@Tempora/Pasc0-2:Offertorium
+
+[Secreta]
+@Tempora/Pasc0-2:Secreta
+
+[Communio]
+@Tempora/Pasc0-2:Communio
+
+[Postcommunio]
+@Tempora/Pasc0-2:Postcommunio

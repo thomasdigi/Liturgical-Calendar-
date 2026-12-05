@@ -1,0 +1,54 @@
+[Oratio]
+Dómine Jesu Christe, qui beátam vírginem Imeldam igníto caritátis amóre sauciatam et immaculáta Hóstia mirabíliter refectam in cælum suscepísti: fac nos, ejus intercessióne, eódem caritátis fervóre ad sacram Mensam accédere; ut appetámus dissólvi, et esse tecum mereámur.
+$Qui vivis
+
+[Name]
+Imeldæ
+
+[Introitus]
+!Ps 41:3-4
+v. Sitívit ánima mea ad Deum fortem vivum: quando véniam et apparébo ante fáciem Dei? Fuérunt mihi lácrimæ meæ panes die ac nocte, dum dicitur mihi quotídie: Ubi est Deus tuus? allelúja, allelúja.
+!Ps 41:2
+Quemádmodum desíderat cervus ad fontes aquárum: ita desíderat ánima mea ad te, Deus.
+&Gloria
+v. Sitívit ánima mea ad Deum fortem vivum: quando véniam et apparébo ante fáciem Dei? Fuérunt mihi lácrimæ meæ panes die ac nocte, dum dicitur mihi quotídie: Ubi est Deus tuus? allelúja, allelúja.
+
+[Lectio]
+Léctio libri Sapiéntiæ
+!Cant 3:2-5; 8:6-7
+Surgam, et circuíbo civitátem, per vicos et platéas quæram quem díligit ánima mea: quæsívi illum, et non invéni. Invenérunt me vígiles, qui custódiunt civitátem. Num quem díligit ánima mea, vidístis? Páululum cum pertransíssem eos, invéni quem díligit ánima mea: ténui eum, nec dimíttam, donec introdúcam illum in domum matris meæ, et in cubículum genitrícis meæ. Adjúro vos, fíliæ Jerúsalem, per cápreas cervósque campórum, ne suscitétis, neque evigiláre faciátis diléctam, donec ipsa velit. Pone me ut signáculum super cor tuum, ut signáculum super bráchium tuum: quia fortis est ut mors diléctio, dura sicut inférnus æmulátio: lámpades ejus lámpades ignis atque flammárum. Aquæ multæ non potuérunt exstínguere caritátem, nec flúmina óbruent illam: si déderit homo omnem substántiam domus suæ pro dilectióne, quasi nihil despíciet eam.
+
+[Graduale]
+!Ps 83:2-3
+Quam dilécta tabernácula tua, Dómine virtútum! concupíscit et déficit ánima mea in átria Dómini: cor meum et caro mea exsultavérunt in Deum vivum.
+!Cant 5:6
+V. Ánima mea liquefácta est, ut diléctus meus locútus est.
+Allelúja, allelúja.
+V. Ave, vírginum gemma, Imelda; ave, sponsa Regis regum gloriósa; ave, viva Christi hóstia. Allelúja.
+
+[GradualeP]
+Allelúja, allelúja.
+V. Ave, vírginum gemma, Imelda; ave, sponsa Regis regum gloriósa; ave, viva Christi hóstia. Allelúja.
+!Luc 24:32
+V. Nonne cor nostrum ardens erat in nobis de Jesu, dum nobis loquerétur in via? Allelúja.
+
+[Evangelium]
+Sequéntia ++ sancti Evangélii secúndum Joánnem
+!Joann 6:32-37
+In illo témpore: Dixit Jesus turbis Judæórum: Amen, amen dico vobis: Non Móyses dedit vobis panem de cælo, sed Pater meus dat vobis panem de cælo verum. Panis enim Dei est, qui de cælo descéndit, et dat vitam mundo. Dixérunt ergo ad eum: Dómine, semper da nobis panem hunc. Dixit autem eis Jesus: Ego sum panis vitæ: qui venit ad me, non esuriet, et qui credit in me, non sítiet umquam. Sed dixi vobis, quia et vidístis me, et non créditis. Omne quod dat mihi Pater, ad me véniet: et eum, qui venit ad me, non ejíciam foras.
+
+[Offertorium]
+!Ps 42:4
+Introíbo ad altare Dei: ad Deum, qui lætíficat juventútem meam, allelúja.
+
+[Secreta]
+Súscipe, Dómine, múnera, quæ tibi offérimus: et, beátæ Imeldæ Vírginis intercedéntibus méritis, amóris tui nobis spíritum infúnde; ut, terrénis affectionibus despectis, nostra fixa sint in te corda, ubi vera sunt gáudia.
+$Per Dominum
+
+[Communio]
+!Cant 6:2
+Ego dilécto meo, et diléctus meus mihi, qui páscitur inter lília, allelúja.
+
+[Postcommunio]
+Sit nobis, Dómine, ad thronum misericórdiæ tuæ pro nobis beáta Imelda Virgo indefíciens exoratrix: ut, sicut illa, salutári Hóstia percépta, ad ætérnam glóriam evolávit; ita tanti participátio mystérii sit nobis ablútio scélerum in vita, et in morte via, qua ad vitam perveniámus ætérnam.
+$Per Dominum

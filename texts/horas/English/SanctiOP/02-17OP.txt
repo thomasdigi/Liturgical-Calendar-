@@ -1,0 +1,14 @@
+[Oratio]
+Almighty and everlasting God, who bestowed upon blessed Reginald, Your Confessor, the singular protection of Your most holy Mother: grant us by his merits and prayers that we may be defended for ever by the help of the same glorious ever-Virgin Mary.
+$Qui vivis
+
+[Name]
+Reginald
+
+[Secreta]
+Give ear to our prayers, O merciful God: that this saving offering, made in honour of blessed Reginald Your Confessor, may ascend as an odour of sweetness to obtain for us the abundance of Your grace.
+$Per Dominum
+
+[Postcommunio]
+Refreshed by the unspeakable sacraments, we beseech You, most merciful Jesus: at the intercession of blessed Reginald Your Confessor, guard us from every infirmity of soul and body; that, carrying out more readily the fruit of the divine work, we may hasten to enter into eternal rest.
+$Qui vivis
