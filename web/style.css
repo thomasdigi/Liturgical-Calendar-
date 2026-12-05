@@ -651,6 +651,7 @@ body.comparing #layout { display: none; }
 .menu-list { display: grid; gap: 4px; padding-top: 12px; }
 .drawer .menu-item { display: block; width: 100%; text-align: left; border: 0; border-radius: 8px; background: none; padding: 10px 12px; font: 16px var(--sans); }
 .drawer .menu-item:hover { background: var(--tab-bg); }
+.drawer .menu-item[hidden], .menu-group[hidden] { display: none; }
 .menu-group > summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; padding: 10px 12px; border-radius: 8px; font: 16px var(--sans); }
 .menu-group > summary::-webkit-details-marker { display: none; }
 .menu-group > summary::after { content: '›'; font-size: 20px; line-height: 1; color: var(--muted); transition: transform .15s; }
@@ -987,6 +988,10 @@ header.top[hidden] { display: none; }
 .rubrics-text h4 { font-size: 15px; margin: 18px 0 6px; font-style: italic; }
 .rubrics-text p { margin: 0 0 12px; line-height: 1.6; text-align: justify; hyphens: auto; }
 .rubrics-text .rn { color: var(--rubric); font-weight: 700; }
+/* Rubrics in Latin (the Dominican Missal, the Monastic Breviary): English headings, the Latin under them. */
+.rubrics-text h2 .rb-h-la, .rubrics-text h3 .rb-h-la, .ap-name .rb-h-la { display: block; font-size: .82em; font-weight: normal; font-style: italic; color: var(--muted); margin-top: 2px; }
+.rubrics-text .rb-sub { margin: 14px 0 8px; }
+.rubrics-text ol { margin: 0 0 12px; padding-left: 1.6em; line-height: 1.6; }
 .rubrics-text .ri { display: block; padding-left: 1.4em; text-indent: -1em; margin-top: 4px; }
 .rb-nav { display: flex; justify-content: space-between; gap: 12px; margin: 20px 0; }
 .rb-nav button, .rb-nav span { flex: 1; }

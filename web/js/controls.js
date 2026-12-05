@@ -1,5 +1,5 @@
 // Keeping the controls in step with the state; the translation pop-up; the page address.
-import { RANGE, SIZES, altLangId, maxSizeIndex, versionHasMass, versionHasOrdinary, built, calendarHas, chantAvailable, chanting, cistercianLatinOnly, shownDisplay, comboBuilt, config, day, fullAvailable, lang, offers, showFull, shownLangId, sizeIndex, state, viewKey } from './state.js';
+import { RANGE, SIZES, altLangId, maxSizeIndex, versionHasMass, versionHasOrdinary, built, calendarHas, chantAvailable, chanting, cistercianLatinOnly, shownDisplay, comboBuilt, config, day, fullAvailable, lang, offers, showFull, shownLangId, sizeIndex, state, viewKey, rubricsFor } from './state.js';
 import { $, INFO_ICON, esc } from './util.js';
 import { t } from './ui.js';
 import { easter } from './easter.js';
@@ -38,6 +38,10 @@ export function syncControls() {
     ? t('Largest size for two columns on this screen. Choose Interlinear for bigger text.') : t('Largest size');
   document.body.dataset.reading = state.reading ? 'on' : 'off';
   $('reading').setAttribute('aria-pressed', String(state.reading));
+  // The rubrics in the menu: those of the version chosen (state.js, rubricsFor).
+  const rubrics = rubricsFor();
+  document.querySelectorAll('#rubrics [data-devotion]').forEach((b) => (b.hidden = !rubrics.includes(b.dataset.devotion)));
+  $('rubrics').hidden = !rubrics.length;
   const viewWord = state.view === 'mass' ? 'Mass' : 'Office';
   $('calendar').innerHTML = config.calendars.map((c) => {
     const exists = c.versions.includes(state.version);

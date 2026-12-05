@@ -5,7 +5,7 @@ import { defaultComparison, fixComparison, openInfo, syncControls, syncMasses, s
 import { fetchDay, fetchPart, nearestBuiltDay, skeletonAfter } from './data.js';
 import { clearRecent, renderRecent, runFeastSearch, runSearch, syncSearchOptions } from './search.js';
 import { initA11y, reducedMotion } from './a11y.js';
-import { RANGE, avail, calendarHas, clampDate, comboBuilt, config, currentPartId, day, maxSizeIndex, params, setAvail, setConfig, setDay, setRANGE, shownLangId, sizeIndex, state, versionHasMass } from './state.js';
+import { RANGE, avail, calendarHas, clampDate, comboBuilt, config, currentPartId, day, maxSizeIndex, params, setAvail, setConfig, setDay, setRANGE, shownLangId, sizeIndex, state, versionHasMass, rubricsFor } from './state.js';
 import { render, setPendingScroll } from './text.js';
 import { renderSacristan } from './sacristan.js';
 import { renderWheel } from './wheel.js';
@@ -256,10 +256,16 @@ function openFromYear(date) { state.page = 'day'; syncControls(); go(date); wind
 export let loadSeq = 0;
 
 /** The devotions in the menu. Latin names stay Latin in every language of the app. */
-export const DEVOTIONS = { rosary: 'Rosary', mercy: 'Divine Mercy', stations: 'Stations of the Cross', 'via-petri': 'Via Petri', angelus: 'Angelus', 'rubrics-mass': 'Mass rubrics', 'rubrics-office': 'Office rubrics', appendix: 'Breviary appendix' };
+export const DEVOTIONS = { rosary: 'Rosary', mercy: 'Divine Mercy', stations: 'Stations of the Cross', 'via-petri': 'Via Petri', angelus: 'Angelus', 'rubrics-mass': 'Mass rubrics', 'rubrics-office': 'Office rubrics', 'rubrics-op-mass': 'Dominican Mass rubrics', 'rubrics-monastic': 'Monastic Office rubrics', appendix: 'Breviary appendix' };
 const LATIN_NAMES = new Set(['via-petri', 'angelus']);
 function renderDevotion() {
   if (!(state.devotion in DEVOTIONS)) state.devotion = 'rosary';
+  // Rubrics of another version (an old link): the version's own, or none.
+  if (state.devotion.startsWith('rubrics') && !rubricsFor().includes(state.devotion)) {
+    const mine = rubricsFor();
+    state.devotion = (state.devotion.includes('office') || state.devotion.includes('monastic') ? mine.find((r) => /office|monastic/.test(r)) : null) ?? mine[0] ?? 'rosary';
+    state.appendix = '';
+  }
   const name = DEVOTIONS[state.devotion];
   $('devotion-title').textContent = LATIN_NAMES.has(state.devotion) ? name : t(name);
   $('devotion-title').lang = LATIN_NAMES.has(state.devotion) ? 'la' : '';

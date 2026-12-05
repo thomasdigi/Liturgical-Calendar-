@@ -37,6 +37,8 @@ export const DYNAMIC = [
   'No nocturns, {lessons} lessons', 'One nocturn, {lessons} lessons', 'Two nocturns, {lessons} lessons', 'Three nocturns, {lessons} lessons',
   'Rank', 'Liturgical colour', 'Gloria', 'Credo', 'Preface', 'After the Epistle', 'Sequence', 'Commemorations', 'Votive Masses',
   'Masses today', 'Mass of', 'Psalms', 'Te Deum', 'Commemorations at Lauds', 'Preces', 'Suffrage',
+  // rubrics in Latin (scripts/rubrics-latin.ts): their names, titles and notes
+  'Dominican Mass rubrics', 'Monastic Office rubrics', 'Rubrics of the Dominican Missal (1939)', 'General Rubrics of the Monastic Breviary (1963)', 'The rubrics of the Dominican Missal of 1939, before the changes of 1955 and 1960: in places they differ from the Dominican Mass shown on this site (the 1962 calendar). Latin as transcribed by dominicanrite.com; the English headings are this site’s.', 'The rubrics of the Monastic Breviary of 1963, in Latin, as Divinum Officium has them (nn. 133–257: the general part before them, nn. 1–132, is not there); the English headings are this site’s.',
   // Holy Week: the old or the new rite (web/js/holyweek.js, web/js/text.js)
   'New (1955 reform)', 'Old (before 1955)', 'Holy Week before 1955',
   // outline and messages built from parts

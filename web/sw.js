@@ -5,7 +5,7 @@
 //  - Texts (data/…): saved as they're read, and by "Save for offline" (web/js/offline.js),
 //    in the DATA cache. Served from there at once, refreshed in the background when online.
 //  - Site settings (data/config.json, data/available.json): network first.
-const SHELL = 'shell-v26';
+const SHELL = 'shell-v27';
 const DATA = 'data-v1'; // keep in step with web/js/offline.js
 
 const SHELL_FILES = [
@@ -75,6 +75,8 @@ const SHELL_FILES = [
   'js/devotions/rubrics/general.js',
   'js/devotions/rubrics/breviary.js',
   'js/devotions/rubrics/missal.js',
+  'js/devotions/rubrics/op-missal.js',
+  'js/devotions/rubrics/monastic.js',
   'js/saints/01.js',
   'js/saints/02.js',
   'js/saints/03.js',

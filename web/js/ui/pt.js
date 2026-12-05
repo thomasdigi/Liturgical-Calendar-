@@ -604,5 +604,11 @@ export default {
  "US Letter": "US Letter",
  "Which Holy Week?": "Qual Semana Santa?",
  "{paper} · about {n} pages · 1 day (page breaks in the preview are approximate)": "{paper} · cerca de {n} páginas · 1 dia (as quebras de página da pré-visualização são aproximadas)",
- "{paper} · about {n} pages · {days} days (page breaks in the preview are approximate)": "{paper} · cerca de {n} páginas · {days} dias (as quebras de página da pré-visualização são aproximadas)"
+ "{paper} · about {n} pages · {days} days (page breaks in the preview are approximate)": "{paper} · cerca de {n} páginas · {days} dias (as quebras de página da pré-visualização são aproximadas)",
+ "Dominican Mass rubrics": "Rubricas da Missa dominicana",
+ "General Rubrics of the Monastic Breviary (1963)": "Rubricas gerais do Breviário monástico (1963)",
+ "Monastic Office rubrics": "Rubricas do Ofício monástico",
+ "Rubrics of the Dominican Missal (1939)": "Rubricas do Missal dominicano (1939)",
+ "The rubrics of the Dominican Missal of 1939, before the changes of 1955 and 1960: in places they differ from the Dominican Mass shown on this site (the 1962 calendar). Latin as transcribed by dominicanrite.com; the English headings are this site’s.": "As rubricas do Missal dominicano de 1939, antes das mudanças de 1955 e 1960: em alguns pontos diferem da Missa dominicana deste site (calendário de 1962). Latim transcrito por dominicanrite.com; os títulos em inglês são deste site.",
+ "The rubrics of the Monastic Breviary of 1963, in Latin, as Divinum Officium has them (nn. 133–257: the general part before them, nn. 1–132, is not there); the English headings are this site’s.": "As rubricas do Breviário monástico de 1963, em latim, como as tem o Divinum Officium (nn. 133–257: a parte geral anterior, nn. 1–132, não está lá); os títulos em inglês são deste site."
 };
