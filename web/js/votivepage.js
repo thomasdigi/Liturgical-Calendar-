@@ -31,6 +31,7 @@ let seq = 0;
 /** The list of votive Masses (the page the menu opens). */
 const LIST = [
   ['Votive Masses', ['bvm', 'joseph', 'passion', 'propaganda', 'pope']],
+  ['Masses of the Saints (the Commons)', ['c2', 'c2-1', 'c2a', 'c2a-1', 'c2b', 'c2p', 'c3', 'c3a', 'c3a-1', 'c3b', 'c3p', 'c4', 'c4-1', 'c4a', 'c4b', 'c5', 'c5-1', 'c5a', 'c5b', 'c6', 'c6-1', 'c6a', 'c6a-1', 'c6b', 'c7', 'c7a', 'c7b', 'c8']],
   ['Masses for the Dead', ['requiem', 'souls-1', 'souls-2', 'souls-3']],
 ];
 function renderList() {

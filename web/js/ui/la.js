@@ -646,5 +646,6 @@ export default {
  "1st Friday": "Feria VI prima",
  "1st Saturday": "Sabbato primo",
  "First Friday: the Sacred Heart of Jesus": "Feria VI prima: Sacratissimum Cor Jesu",
- "First Saturday: the Immaculate Heart of Mary": "Sabbato primo: Immaculatum Cor Mariæ"
+ "First Saturday: the Immaculate Heart of Mary": "Sabbato primo: Immaculatum Cor Mariæ",
+ "Masses of the Saints (the Commons)": "Missae Sanctorum (Communia)"
 };

@@ -646,5 +646,6 @@ export default {
  "1st Friday": "1.er viernes",
  "1st Saturday": "1.er sábado",
  "First Friday: the Sacred Heart of Jesus": "Primer viernes: el Sagrado Corazón de Jesús",
- "First Saturday: the Immaculate Heart of Mary": "Primer sábado: el Inmaculado Corazón de María"
+ "First Saturday: the Immaculate Heart of Mary": "Primer sábado: el Inmaculado Corazón de María",
+ "Masses of the Saints (the Commons)": "Misas de los santos (los Comunes)"
 };
