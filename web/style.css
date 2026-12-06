@@ -919,6 +919,13 @@ kbd { display: inline-block; min-width: 1.6em; padding: 1px 5px; border: 1px sol
 .mv-n:empty { border-color: transparent; }
 .mv-date { font: 14px var(--sans); color: var(--muted); white-space: nowrap; }
 .year-sundays { text-align: center; }
+.year-fold { margin: 14px 0; text-align: left; }
+.year-fold summary { cursor: pointer; font: 600 16px var(--sans); padding: 6px 0; }
+.year-fold h3 { font: 600 14px var(--sans); color: var(--muted); margin: 14px 0 0; }
+.seasons { list-style: none; margin: 8px 0; padding: 0; border-top: 1px solid var(--rule); }
+.seasons button { display: grid; grid-template-columns: 12px minmax(0, 1fr) auto; gap: 10px; align-items: center; width: 100%; padding: 9px 6px; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--rule); color: var(--ink); cursor: pointer; font: inherit; }
+.seasons button:hover { background: var(--tab-bg); }
+.seasons .dot { width: 10px; height: 10px; border-radius: 50%; }
 
 /* ---------- a feast's page ---------- */
 .feastpage { max-width: 720px; margin: 0 auto; text-align: center; }

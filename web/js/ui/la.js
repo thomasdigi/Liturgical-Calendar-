@@ -721,5 +721,19 @@ export default {
  "Not in churches with only one Mass when a conventual or Rogation Mass is due (Rubrics of the Missal 304).": "Non in ecclesiis unius Missae, quando Missa conventualis vel Rogationum debetur (Rubricae Missalis 304).",
  "A feria of the III class. The decree allows these Masses “on all III class days” (Cum sanctissima n. 1), which by its words takes in the ferias of Lent and Advent; check your Ordo for how this is applied.": "Feria III classis. Decretum has Missas permittit «in omnibus diebus III classis» (Cum sanctissima n. 1), quibus verbis feriae Quadragesimae et Adventus comprehenduntur; de usu videatur Ordo.",
  "A day of the IV class: the Mass of a saint or blessed of the Martyrology, of a commemoration, or of a saint canonized after 1960 may be said (Rubrics of the Missal 302–303; Cum sanctissima n. 2).": "Dies IV classis: dici potest Missa Sancti vel Beati Martyrologii, commemorationis, vel Sancti post annum 1960 canonizati (Rubricae Missalis 302–303; Cum sanctissima n. 2).",
- "A III class feast not among the 70 that cannot be impeded: the Mass of a saint or blessed of the Martyrology, of a commemoration, or of a saint canonized after 1960 may be said instead (Cum sanctissima nn. 1–2).": "Festum III classis non inter 70 quae impediri nequeunt: eius loco dici potest Missa Sancti vel Beati Martyrologii, commemorationis, vel Sancti post annum 1960 canonizati (Cum sanctissima nn. 1–2)."
+ "A III class feast not among the 70 that cannot be impeded: the Mass of a saint or blessed of the Martyrology, of a commemoration, or of a saint canonized after 1960 may be said instead (Cum sanctissima nn. 1–2).": "Festum III classis non inter 70 quae impediri nequeunt: eius loco dici potest Missa Sancti vel Beati Martyrologii, commemorationis, vel Sancti post annum 1960 canonizati (Cum sanctissima nn. 1–2).",
+ "Seasons": "Tempora",
+ "Antiphons of Our Lady": "Antiphonae B. M. V.",
+ "Feasts of Our Lady": "Festa B. M. V.",
+ "Time throughout the year": "Tempus per annum",
+ "Paschaltide": "Tempus paschale",
+ "The seasons as the rubrics of 1960 define them (General Rubrics, nn. 71–77).": "Tempora prout rubricae anni 1960 ea definiunt (Rubricae generales, nn. 71–77).",
+ "Each begins at First Vespers of its first day; the Ave Regina caelorum, at Compline of 2 February.": "Quaeque incipit a primis Vesperis primi sui diei; Ave Regina caelorum, a Completorio diei 2 Februarii.",
+ "The antiphons, in Latin and English ›": "Antiphonae, Latine et Anglice ›",
+ "Not on this site for this year.": "Hoc anno non in hoc situ.",
+ "Only the dates this site has.": "Tantum dies quos hic situs habet.",
+ "Tenebrae: the Matins and Lauds of tomorrow.": "Tenebrae: Matutinum et Laudes diei crastini.",
+ "Since 1955, in choir or in common, it is said in the morning, not the evening before; on Holy Thursday it may be said the evening before where the Chrism Mass is in the morning (decree of 1955, n. 5).": "Ab anno 1955, in choro vel in communi, non anticipantur de sero, sed dicuntur mane; feria V in Cena Domini anticipari possunt de sero, ubi Missa chrismatis mane celebratur (decretum anni 1955, n. 5).",
+ "Before 1955 it was sung the evening before.": "Ante annum 1955 de sero praecedenti cantabantur.",
+ "Open tomorrow’s Matins ›": "Matutinum crastinum aperire ›"
 };

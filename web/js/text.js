@@ -14,6 +14,7 @@ import { partActionsHtml, wirePartActions } from './bookmarks.js';
 import { fmtDate, t } from './ui.js';
 import { showLives } from './lives.js';
 import { addMartyrologyButton } from './martyrology.js';
+import { easter } from './easter.js';
 import { holyWeekChoiceHtml, holyWeekForm, holyWeekKey, loadOldHolyWeek, setHolyWeekForm } from './holyweek.js';
 
 /**
@@ -195,6 +196,11 @@ export async function render() {
   };
   $('mass-from').textContent = state.view === 'mass' ? (sameDay(day.header.title, h.title) ? '' : `${t('Office of the day:')} ${day.header.title}`)
     : (sameDay(day.header.title, massTitle) ? '' : `${t('Mass:')} ${massTitle}`);
+  // This evening's Vespers, when they are the First Vespers of tomorrow's feast (Office only).
+  const vesp = day.ordo?.office?.vespers;
+  $('vespers-note').textContent = state.view !== 'mass' && state.office === 'day' && vesp?.kind === 'first'
+    ? `${t('Vespers')}: ${t('First Vespers of {feast}', { feast: vesp.of })}` : '';
+  tenebraeNote();
   showLives(day, h);
   addMartyrologyButton();
   // The rules of the day are on the Sacristan page.
@@ -333,3 +339,22 @@ async function oldHolyWeekPart(key, shown, id) {
 }
 
 export function setPendingScroll(value) { pendingScroll = value; }
+
+/**
+ * Wednesday to Friday of Holy Week: Tenebrae, the Matins and Lauds of the next day. The time is set
+ * by the decree of 1955 (Maxima Redemptionis, AAS 47 (1955) 838, n. 5), which binds the other Latin
+ * rites too as to the time.
+ */
+const AFTER_1955 = ['1962', 'op1962', 'm1963'];
+function tenebraeNote() {
+  const el = $('tenebrae-note');
+  const e = Date.parse(`${easter(+state.date.slice(0, 4))}T12:00:00Z`);
+  const n = Math.round((Date.parse(`${state.date}T12:00:00Z`) - e) / 864e5);
+  if (state.view === 'mass' || state.office !== 'day' || n < -4 || n > -2) { el.innerHTML = ''; return; }
+  const tomorrow = new Date(e + (n + 1) * 864e5).toISOString().slice(0, 10);
+  const why = AFTER_1955.includes(state.version)
+    ? t('Since 1955, in choir or in common, it is said in the morning, not the evening before; on Holy Thursday it may be said the evening before where the Chrism Mass is in the morning (decree of 1955, n. 5).')
+    : t('Before 1955 it was sung the evening before.');
+  el.innerHTML = `${esc(t('Tenebrae: the Matins and Lauds of tomorrow.'))} ${esc(why)} <button type="button" class="linklike" id="tenebrae-btn">${esc(t('Open tomorrow’s Matins ›'))}</button>`;
+  $('tenebrae-btn').onclick = () => window.dispatchEvent(new CustomEvent('open-hour', { detail: { date: tomorrow, hour: 'matins' } }));
+}

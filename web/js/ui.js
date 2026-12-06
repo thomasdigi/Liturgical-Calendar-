@@ -56,6 +56,8 @@ const STYLES = {
   weekday: { weekday: 'long' },
   weekdayShort: { weekday: 'short' },
   monthYear: { month: 'long', year: 'numeric' }, // November 2026
+  month: { month: 'long' }, // November
+  dayMonth: { month: 'short', day: 'numeric' }, // Nov 14
 };
 /** A number in the app's language (1.5 → "1,5" in French). */
 export const fmtNum = (n, digits = 1) =>
@@ -70,13 +72,15 @@ export function fmtDate(iso, style = 'long') {
       case 'weekday': return LATIN.weekdays[wd];
       case 'weekdayShort': return LATIN.weekdaysShort[wd];
       case 'monthYear': return `${LATIN.months[m]} ${y}`;
+      case 'month': return LATIN.months[m];
+      case 'dayMonth': return `${day} ${LATIN.monthsShort[m]}`;
       case 'medium': return `${LATIN.weekdaysShort[wd]}, ${day} ${LATIN.monthsShort[m]} ${y}`;
       default: return `${LATIN.weekdays[wd]}, ${day} ${LATIN.monthsOf[m]} ${y}`;
     }
   }
   const s = d.toLocaleDateString(info().locale, { ...STYLES[style], timeZone: 'UTC' });
   // German, French and Spanish write weekdays and months in small letters mid-sentence; a heading starts with a capital.
-  return style === 'long' || style === 'weekday' || style === 'monthYear' ? s.charAt(0).toUpperCase() + s.slice(1) : s;
+  return style === 'long' || style === 'weekday' || style === 'monthYear' || style === 'month' ? s.charAt(0).toUpperCase() + s.slice(1) : s;
 }
 
 // ---------- the page's own text ----------

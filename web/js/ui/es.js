@@ -721,5 +721,19 @@ export default {
  "Not in churches with only one Mass when a conventual or Rogation Mass is due (Rubrics of the Missal 304).": "No en iglesias con una sola Misa, cuando se debe una Misa conventual o de Rogativas (rúbricas del Misal 304).",
  "A feria of the III class. The decree allows these Masses “on all III class days” (Cum sanctissima n. 1), which by its words takes in the ferias of Lent and Advent; check your Ordo for how this is applied.": "Una feria de III clase. El decreto permite estas Misas «en todos los días de III clase» (Cum sanctissima n. 1), lo que según su letra incluye las ferias de Cuaresma y Adviento; consulte su Ordo sobre cómo se aplica.",
  "A day of the IV class: the Mass of a saint or blessed of the Martyrology, of a commemoration, or of a saint canonized after 1960 may be said (Rubrics of the Missal 302–303; Cum sanctissima n. 2).": "Un día de IV clase: puede decirse la Misa de un santo o beato del Martirologio, de una conmemoración o de un santo canonizado después de 1960 (rúbricas del Misal 302–303; Cum sanctissima n. 2).",
- "A III class feast not among the 70 that cannot be impeded: the Mass of a saint or blessed of the Martyrology, of a commemoration, or of a saint canonized after 1960 may be said instead (Cum sanctissima nn. 1–2).": "Una fiesta de III clase fuera de las 70 que no pueden impedirse: puede decirse en su lugar la Misa de un santo o beato del Martirologio, de una conmemoración o de un santo canonizado después de 1960 (Cum sanctissima n. 1–2)."
+ "A III class feast not among the 70 that cannot be impeded: the Mass of a saint or blessed of the Martyrology, of a commemoration, or of a saint canonized after 1960 may be said instead (Cum sanctissima nn. 1–2).": "Una fiesta de III clase fuera de las 70 que no pueden impedirse: puede decirse en su lugar la Misa de un santo o beato del Martirologio, de una conmemoración o de un santo canonizado después de 1960 (Cum sanctissima n. 1–2).",
+ "Seasons": "Tiempos",
+ "Antiphons of Our Lady": "Antífonas de Nuestra Señora",
+ "Feasts of Our Lady": "Fiestas de Nuestra Señora",
+ "Time throughout the year": "Tiempo durante el año",
+ "Paschaltide": "Tiempo pascual",
+ "The seasons as the rubrics of 1960 define them (General Rubrics, nn. 71–77).": "Los tiempos según las rúbricas de 1960 (Rúbricas generales, nn. 71–77).",
+ "Each begins at First Vespers of its first day; the Ave Regina caelorum, at Compline of 2 February.": "Cada una comienza en las primeras vísperas de su primer día; el Ave Regina caelorum, en las completas del 2 de febrero.",
+ "The antiphons, in Latin and English ›": "Las antífonas, en latín e inglés ›",
+ "Not on this site for this year.": "No está en este sitio para este año.",
+ "Only the dates this site has.": "Solo las fechas que tiene este sitio.",
+ "Tenebrae: the Matins and Lauds of tomorrow.": "Tinieblas: maitines y laudes de mañana.",
+ "Since 1955, in choir or in common, it is said in the morning, not the evening before; on Holy Thursday it may be said the evening before where the Chrism Mass is in the morning (decree of 1955, n. 5).": "Desde 1955, en coro o en común, se dicen por la mañana, no la tarde anterior; el Jueves Santo pueden decirse la tarde anterior donde la Misa crismal es por la mañana (decreto de 1955, n. 5).",
+ "Before 1955 it was sung the evening before.": "Antes de 1955 se cantaban la tarde anterior.",
+ "Open tomorrow’s Matins ›": "Abrir los maitines de mañana ›"
 };

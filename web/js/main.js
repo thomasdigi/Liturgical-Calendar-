@@ -462,6 +462,7 @@ initDevotions();
 $('sac-prev').onclick = () => go(shift(state.date, -1));
 $('sac-next').onclick = () => go(shift(state.date, 1));
 initMartyrology();
+window.addEventListener('open-hour', (e) => { openHit({ date: e.detail.date, part: e.detail.hour, section: 0 }); setPendingScroll(null); });
 $('week-month').onclick = () => window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'month' } }));
 initVotive((id) => { state.votive = id; syncControls(); load(); window.scrollTo(0, 0); });
 initBeforeOffice(() => load());
