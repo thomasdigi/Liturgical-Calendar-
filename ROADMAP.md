@@ -162,3 +162,4 @@ the holy days of obligation for each country.
 
 ## Progress log
 - 6 Dec 2026 — Roadmap written (60 photos of the SSPX Ordo, dominicanrite.com, DO).
+- 6 Dec 2026 — Scripts bundled for a faster first visit (41 script files → 6; 3.3 s → 2.1 s on a slow connection). Not yet published.

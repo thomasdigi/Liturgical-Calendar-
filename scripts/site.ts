@@ -8,7 +8,7 @@
 import { cp, mkdir, readdir, readFile, rm, stat, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { existsSync } from 'node:fs';
-import { resolve } from 'node:path';
+import { relative, resolve } from 'node:path';
 import { publicConfig } from '../src/config.ts';
 import { DATA_DIR } from '../src/day.ts';
 import { CHUNK, splitPieces } from '../web/js/packed.js';
@@ -57,22 +57,52 @@ await cp(DATA_DIR, resolve(DIST, 'data'), {
 });
 await writeFile(resolve(DIST, 'data/config.json'), JSON.stringify(publicConfig()));
 
-// Every script the app starts with, listed in the page (<link rel="modulepreload">), so the browser
-// fetches them all at once instead of discovering them one level of imports at a time.
+// The app's scripts bundled (esbuild): a few files instead of about fifty, so a first visit
+// doesn't wait on one level of imports after another. Parts loaded only when needed (the
+// e-book, booklets, saints, devotions, translations) stay separate files, loaded as before.
+// The unbundled js/ folder stays too (the local server and the tests use it).
 {
-  const seen = new Set<string>();
-  const walk = async (file: string) => {
-    if (seen.has(file)) return;
-    seen.add(file);
-    const src = await readFile(resolve(DIST, 'js', file), 'utf8');
-    // Static imports and re-exports only: import('…') is loaded later, when needed.
-    for (const m of src.matchAll(/^\s*(?:import|export)\s[^;'"]*?from\s+['"]\.\/([\w/.-]+\.js)['"]/gm)) await walk(m[1]);
-  };
-  await walk('main.js');
-  const links = [...seen].map((f) => `  <link rel="modulepreload" href="js/${f}">`).join('\n');
+  const { build } = await import('esbuild');
+  const out = resolve(DIST, 'js/app');
+  const result = await build({
+    entryPoints: [resolve(DIST, 'js/main.js')],
+    bundle: true,
+    splitting: true,
+    format: 'esm',
+    minify: true,
+    target: 'es2022',
+    outdir: out,
+    chunkNames: 'c-[hash]',
+    metafile: true,
+    logLevel: 'warning',
+  });
+  const outputs = Object.entries(result.metafile.outputs);
+  const rel = (f: string) => relative(DIST, resolve(ROOT, f)).replaceAll('\\', '/');
+  const entry = outputs.find(([, o]) => o.entryPoint?.endsWith('js/main.js'))!;
+  // What the start page needs at once (static imports): listed so the browser fetches them together.
+  const preload = entry[1].imports.filter((i) => i.kind === 'import-statement').map((i) => rel(i.path));
   const page = resolve(DIST, 'index.html');
-  await writeFile(page, (await readFile(page, 'utf8')).replace('</head>', `${links}\n</head>`));
-  console.log(`Scripts listed for loading at once: ${seen.size}.`);
+  let html = await readFile(page, 'utf8');
+  if (!html.includes('src="js/main.js"')) throw new Error('index.html: js/main.js not found');
+  html = html.replace('src="js/main.js"', `src="${rel(entry[0])}"`)
+    .replace('</head>', `${preload.map((f) => `  <link rel="modulepreload" href="${f}">`).join('\n')}\n</head>`);
+  // The early dictionary preload (index.html) names the bundled file of each language.
+  const dicts: Record<string, string> = {};
+  for (const [f, o] of outputs) {
+    const m = Object.keys(o.inputs).map((i) => i.match(/js\/ui\/(\w+)\.js$/)).find(Boolean);
+    if (m && f.endsWith('.js')) dicts[m[1]] = rel(f);
+  }
+  if (!html.includes('href: `js/ui/${u}.js`')) throw new Error('index.html: dictionary preload not found');
+  html = html.replace('href: `js/ui/${u}.js`', `href: ${JSON.stringify(dicts)}[u]`);
+  await writeFile(page, html);
+  // The offline copy (sw.js) saves the bundled files instead of the separate ones.
+  const sw = resolve(DIST, 'sw.js');
+  const files = outputs.map(([f]) => rel(f)).filter((f) => f.endsWith('.js'));
+  const src = (await readFile(sw, 'utf8')).replace(/^\s*'js\/[^']*\.js',\n/gm, '');
+  if (!src.includes("'index.html',")) throw new Error('sw.js: shell list not found');
+  await writeFile(sw, src.replace("'index.html',", `'index.html',\n${files.map((f) => `  '${f}',`).join('\n')}`));
+  const kb = outputs.reduce((n, [, o]) => n + o.bytes, 0) / 1024;
+  console.log(`Scripts bundled: ${files.length} files, ${kb.toFixed(0)} KB (start: ${preload.length + 1} files).`);
 }
 
 // ---------- texts stored once (see web/js/packed.js) ----------
