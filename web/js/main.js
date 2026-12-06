@@ -1,5 +1,6 @@
 // Start-up and loading: wires the controls to the state.
 import { fastTipHtml, renderMonth, renderWeek } from './calendar.js';
+import { initRankTips } from './ranks.js';
 import { hideTip, initLongPress, initTips, toggleTip } from './tip.js';
 import { defaultComparison, fixComparison, openInfo, syncControls, syncMasses, syncOffice, updateUrl } from './controls.js';
 import { fetchDay, fetchPart, nearestBuiltDay, skeletonAfter } from './data.js';
@@ -465,6 +466,7 @@ initLongPress((b) => (b.dataset.tip ? t(b.dataset.tip) : b.title || b.getAttribu
 initOffline();
 initSettings();
 initTips();
+initRankTips();
 initSwipe();
 trackReading();
 init();

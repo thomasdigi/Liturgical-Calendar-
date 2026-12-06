@@ -6,7 +6,7 @@
 //    in the DATA cache. Served from there at once, refreshed in the background when online.
 //  - Lives of the saints (lives/…): like the texts, saved as they're read.
 //  - Site settings (data/config.json, data/available.json): network first.
-const SHELL = 'shell-v33';
+const SHELL = 'shell-v34';
 const DATA = 'data-v1'; // keep in step with web/js/offline.js
 
 const SHELL_FILES = [
@@ -52,6 +52,7 @@ const SHELL_FILES = [
   'js/booklet.js',
   'js/holyweek.js',
   'js/lives.js',
+  'js/ranks.js',
   'js/lifekey.js',
   'js/yearpage.js',
   'js/feastpage.js',

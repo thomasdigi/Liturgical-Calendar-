@@ -1,6 +1,7 @@
 // The week strip, the month view, and fasting marks.
 import { renderNovenas } from './novenas.js';
 import { fetchMonth, summariesFor } from './data.js';
+import { rankHtml } from './ranks.js';
 import { RANGE, day, inRange, state } from './state.js';
 import { $, COLORS, COLOR_NAMES, esc, isoToday, monthOf, shift } from './util.js';
 import { fmtDate, t } from './ui.js';
@@ -131,7 +132,7 @@ export async function renderMonth() {
         <span class="md"><b>${dt.getUTCDate()}</b> ${fmtDate(s.date, 'weekdayShort')}</span>
         <span class="mc"><span class="swatch" style="background:${COLORS[s.color]}" title="${t(COLOR_NAMES[s.color] ?? s.color)}"></span></span>
         <span class="mt">${firstMark(dt)}${esc(s.title)}${s.commemorations.length ? `<small>${t('Com.')} ${esc(s.commemorations.join('; '))}</small>` : ''}</span>
-        <span class="mr">${esc(s.rank)}</span>
+        <span class="mr">${rankHtml(s.rank)}</span>
         <span class="mf">${fastMarks(s.fasting, { inButton: true })}</span>
       </button></li>`;
   }).join('');

@@ -167,7 +167,7 @@ export async function render() {
   const h = state.view === 'mass' || state.office !== 'day' ? part.header : day.header;
   $('weekday').textContent = fmtDate(day.date, 'long');
   $('title').textContent = h.title;
-  $('rank').textContent = [h.rank, COLOR_NAMES[h.color] && t(COLOR_NAMES[h.color])].filter(Boolean).join(' · ');
+  $('rank').innerHTML = [rankHtml(h.rank), COLOR_NAMES[h.color] && esc(t(COLOR_NAMES[h.color]))].filter(Boolean).join(' · ');
   $('swatch').style.background = COLORS[h.color] || 'transparent';
   $('comm').textContent = h.commemorations.length ? `${t('Commemoration:')} ${h.commemorations.join('; ')}` : '';
   showLives(day, h);
