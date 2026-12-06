@@ -35,10 +35,13 @@ V. Das Lob des Herrn soll mein Mund verkünden, und alles Fleisch preise seinen 
 Gegrüßet seist du, Maria, voll der Gnade, der Herr ist mit dir; du bist gebenedeit unter den Frauen, und gebenedeit ist die Frucht deines Leibes.
 
 [Evangelium]
-@Tempora/Adv3-6
+Fortsetzung des heiligen Evangeliums nach Lukas
+!Lk 3,1-6
+Im fünfzehnten Jahre der Regierung des Kaisers Tiberius, als Pontius Pilatus Statthalter von Judäa war, Herodes Vierfürst von Galiläa, sein Bruder Philippus Vierfürst von Ituräa und der Landschaft Trachonitis und Lysanias Vierfürst von Abilene, unter den Hohenpriestern Annas und Kaiphas, erging das Wort des Herrn an Johannes, den Sohn des Zacharias, in der Wüste. Und er kam in die ganze Gegend am Jordan und predigte die Taufe der Buße zur Vergebung der Sünden, wie geschrieben steht im Buche der Reden des Propheten Isaias: Stimme eines Rufenden in der Wüste: Bereitet den Weg des Herrn, machet gerade seine Pfade! Jedes Tal soll ausgefüllt und jeder Berg und Hügel erniedrigt werden; was krumm ist, soll gerade, und was uneben ist, soll ebener Weg werden; und alles Fleisch wird das Heil Gottes schauen.
 
 [Secreta]
-@Tempora/Adv3-6:Secreta
+Wir bitten dich, o Herr, schau versöhnt auf die gegenwärtigen Opfergaben, daß sie unserer Andacht und unserem Heile nützen.
+$Per Dominum
 
 [Communio]
 @Commune/C10a:Communio

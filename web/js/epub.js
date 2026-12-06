@@ -116,12 +116,13 @@ const longDate = (d) => fmtDate(d, 'long');
 const COLOURS = { white: 'White', red: 'Red', green: 'Green', violet: 'Violet', rose: 'Rose', black: 'Black' };
 
 /** HTML (to become XHTML) for one day. */
-export async function dayChapter(date, n, { langId, contents, display }) {
+export async function dayChapter(date, n, { langId, contents, display, hours }) {
   const index = await getJson(`${dir(langId, date)}/index.json`);
   const L = lang(langId);
+  // `hours`: only these Hours (the booklet builder's choice); all of them if not given.
   const want = index.parts.filter((p) =>
     (contents !== 'office' && /^mass(-\d+)?$/.test(p.id)) ||
-    (contents !== 'mass' && config.hours.some((h) => h.id === p.id)));
+    (contents !== 'mass' && config.hours.some((h) => h.id === p.id) && (!hours || hours.includes(p.id))));
   const toc = [];
   let html = `<h1 id="d${n}">${esc(longDate(date))}</h1>
     <p class="feast" lang="la">${esc(index.header.title)}</p>
@@ -148,6 +149,59 @@ export async function dayChapter(date, n, { langId, contents, display }) {
     html += '</section>';
   }
   return { html, toc, title: index.header.title };
+}
+
+/** The parts of the Mass that change with the day: in the Ordinary they are left out, with a note.
+ * (Not the Preface: the Sunday chosen has the Preface of the Trinity, which is kept.) */
+const PROPER = /^(Introitus|Oratio|Lectio|Graduale|Tractus|Sequentia|Alleluja|Evangelium|Offertorium|Secreta|Communio|Postcommunio)$/i;
+const plain = (h) => (h || '').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+const BR = /<br\s*\/?>/i;
+
+/**
+ * The Ordinary of the Mass: the full Mass of `date` (a Sunday), less the texts of its Proper.
+ * Each part of the Proper (the Introit, the Collect…) is found in the full Mass where its longest
+ * line stands; the lines around it that belong to that part go, and a red note takes their place
+ * ("Introit: proper of the day"). The same words elsewhere (the Glória Patri of the Lavabo) stay.
+ */
+export async function ordinaryChapter(date, { langId, display }) {
+  const L = lang(langId);
+  const [full, propers] = await Promise.all([loadPart(langId, date, 'massFull'), loadPart(langId, date, 'mass')]);
+  // Each column of the full Mass as one list of lines.
+  const cols = {};
+  for (const k of ['la', 'vn']) {
+    cols[k] = full.map((s) => (k === 'la' ? s.latin : s.vernacular) || '').map((h) => h.split(BR).map((raw) => ({ raw, text: plain(raw), note: null, drop: false })));
+  }
+  for (const s of propers) {
+    if (!PROPER.test((s.heading || '').trim())) continue;
+    for (const k of ['la', 'vn']) {
+      const lines = ((k === 'la' ? s.latin : s.vernacular) || '').split(BR).map(plain).filter(Boolean);
+      const mine = new Set(lines);
+      const key = lines.reduce((a, b) => (b.length > a.length ? b : a), '');
+      if (key.length < 15) continue;
+      const label = k === 'la' ? s.heading : s.headingVn || s.heading;
+      for (const [n, sec] of cols[k].entries()) {
+        const at = sec.findIndex((l) => !l.drop && l.text === key);
+        if (at < 0) continue;
+        let a = at, b = at;
+        while (a > 0 && !sec[a - 1].drop && mine.has(sec[a - 1].text)) a--;
+        while (b < sec.length - 1 && !sec[b + 1].drop && (mine.has(sec[b + 1].text) || !sec[b + 1].text)) b++;
+        while (b > at && !sec[b].text) b--;
+        for (let x = a; x <= b; x++) sec[x].drop = true;
+        sec[a].note = k === 'vn' && (!s.headingVn || s.headingVn === s.heading) && full[n].heading === s.heading && full[n].headingVn ? full[n].headingVn : label;
+        break;
+      }
+    }
+  }
+  const rebuilt = (k, n) => cols[k][n].flatMap((l) => (l.note ? [`<span class="rubric">${esc(t('{part}: proper of the day', { part: l.note }))}</span>`] : l.drop ? [] : [l.raw])).join('<br>');
+  let html = `<h1>${esc(t('The Ordinary of the Mass'))}</h1><p class="orn" aria-hidden="true">✠</p><section class="part">`;
+  full.forEach((s, n) => {
+    const head = s.heading || s.headingVn;
+    if (!s.latin && !s.vernacular) { if (s.heading) html += `<p class="marker">${s.heading}</p>`; return; }
+    if (head) html += `<h3><span lang="la">${s.heading}</span>${s.headingVn && s.headingVn !== s.heading ? ` <span class="vnh">· ${s.headingVn}</span>` : ''}</h3>`;
+    if (display !== 'vernacular') html += `<div class="la" lang="la">${rebuilt('la', n)}</div>`;
+    if (display !== 'latin') html += `<div class="vn" lang="${L.htmlLang}"${L.rtl ? ' dir="rtl"' : ''}>${rebuilt('vn', n)}</div>`;
+  });
+  return { html: `${html}</section>`, title: t('The Ordinary of the Mass') };
 }
 
 const XHTML = 'http://www.w3.org/1999/xhtml';

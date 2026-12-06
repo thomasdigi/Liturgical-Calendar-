@@ -9,6 +9,7 @@ import { offlineHint } from './offline.js';
 import { markStructure, renderOutline } from './outline.js';
 import { $, COLORS, COLOR_NAMES, INFO_ICON, esc } from './util.js';
 import { fmtDate, t } from './ui.js';
+import { showLives } from './lives.js';
 import { holyWeekChoiceHtml, holyWeekForm, holyWeekKey, loadOldHolyWeek, setHolyWeekForm } from './holyweek.js';
 
 /**
@@ -93,7 +94,7 @@ export async function render() {
   const oldHw = !!hwKey && holyWeekForm() === 'old';
   const stopSkeleton = skeletonAfter($('text'));
   try {
-    main = oldHw ? await oldHolyWeekPart(hwKey) : await loadPart(shown, id);
+    main = oldHw ? await oldHolyWeekPart(hwKey, shown, id) : await loadPart(shown, id);
     stopSkeleton();
   } catch {
     stopSkeleton();
@@ -138,7 +139,9 @@ export async function render() {
   $('rank').textContent = [h.rank, COLOR_NAMES[h.color] && t(COLOR_NAMES[h.color])].filter(Boolean).join(' · ');
   $('swatch').style.background = COLORS[h.color] || 'transparent';
   $('comm').textContent = h.commemorations.length ? `${t('Commemoration:')} ${h.commemorations.join('; ')}` : '';
-  $('source-version').textContent = oldHw ? `${t('Missal:')} Missale O.P. (1939).`
+  showLives(day, h);
+  $('source-version').textContent = oldHw && state.version === 'op1962' ? `${t('Missal:')} Missale O.P. (1939).`
+    : oldHw ? `${t('Missal:')} ${t('Divino Afflatu 1954')} (${t('Holy Week before 1955')}).`
     : state.view === 'mass' ? `${t('Missal:')} ${day.versionName.mass}.` : `${t('Breviary:')} ${day.versionName.office}.`;
 
   // Hour tabs (a votive office may have only some Hours)
@@ -173,7 +176,8 @@ export async function render() {
     // The prayer before the Office, when chosen (Settings → Divine Office); not in chant.
     const before = state.view !== 'mass' && !chanted && prayerBeforeOn() ? beforeOfficeHtml(L) : '';
     $('text').innerHTML = (hwKey ? holyWeekChoiceHtml() : '') + title + before + sectionsHtml(part, altPart, L, notes, 's') +
-      (oldHw ? `<p class="hint hw-source">${esc(t('The rite before 1955, as printed in the Dominican Missal of 1939 (Latin transcribed by dominicanrite.com). English: Divinum Officium, the Douay-Rheims Bible and this site.'))}</p>` : '');
+      (oldHw && state.version === 'op1962' ? `<p class="hint hw-source">${esc(t('The rite before 1955, as printed in the Dominican Missal of 1939 (Latin transcribed by dominicanrite.com). English: Divinum Officium, the Douay-Rheims Bible and this site.'))}</p>`
+        : oldHw ? `<p class="hint hw-source">${esc(t('The rite before 1955, as in the Roman Missal under the rubrics of 1954 (Divinum Officium).'))}</p>` : '');
     $('text').querySelectorAll('[data-hw-form]').forEach((b) => (b.onclick = () => { setHolyWeekForm(b.dataset.hwForm); render(); }));
   }
   document.body.classList.toggle('comparing', state.compare);
@@ -232,8 +236,16 @@ export async function render() {
   rememberPlace(); // this day's Mass or Hour, for next time
   prefetchNeighbours(shown, id); // the day before and after, so moving to them is instant
 }
-/** The Dominican rite of this day of Holy Week before 1955, shaped like a built part. */
-async function oldHolyWeekPart(key) {
+/**
+ * The rite of this day of Holy Week before 1955. 1962: the Mass of the 1954 version (in the language
+ * shown if the site has it, else in English). Dominican: the 1939 Missal's, shaped like a built part.
+ */
+async function oldHolyWeekPart(key, shown, id) {
+  if (state.version !== 'op1962') {
+    const lang = built(shown, 'general', '1954') ? shown : 'en';
+    const old = await loadPart(lang, id, 'general', '1954');
+    return { ...old, part: { ...old.part, header: day.header } };
+  }
   const data = await loadOldHolyWeek(key);
   return { part: { id: 'mass', title: { latin: 'Ritus ante annum MCMLV', label: 'Holy Week before 1955' }, header: day.header, sections: data.sections }, altPart: null };
 }

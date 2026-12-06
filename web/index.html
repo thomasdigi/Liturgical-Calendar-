@@ -21,7 +21,7 @@
   <meta name="apple-mobile-web-app-title" content="Office & Mass">
   <script>
     // Apply a saved light/dark choice before first paint (no saved choice = follow the system).
-    try { const t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t; } catch {}
+    /* Dark unless the reader chose Light or Automatic. */ try { const t = localStorage.getItem('theme') || 'dark'; if (t === 'dark' || t === 'light') document.documentElement.dataset.theme = t; } catch { document.documentElement.dataset.theme = 'dark'; }
     // …and the chosen typeface (Settings → Typography).
     try {
       let f = localStorage.getItem('font'); if (f === 'garamond') f = 'alegreya'; // Garamond was replaced by Alegreya
@@ -45,6 +45,7 @@
     </button>
     <span class="appbar-title">Office &amp; Mass</span>
     <span id="offline-badge" class="offline-badge" hidden>Offline</span>
+    <button type="button" id="appbar-today" class="appbar-today" data-tip="Go to today">Today</button>
     <button type="button" id="search-btn" class="icon-btn" aria-label="Search texts, feasts and saints" aria-pressed="false">
       <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
     </button>
@@ -231,6 +232,7 @@
       <h1 id="title" tabindex="0" role="link" title="About this feast" data-tip="About this feast: its dates and its rank in each version">Loading…</h1>
       <p class="meta"><span class="swatch" id="swatch"></span><span id="rank"></span></p>
       <p class="comm" id="comm"></p>
+      <p class="lifeline" id="lifeline" hidden></p>
       <p class="fastline" id="fastline" hidden></p>
       <p class="novenaline" id="novenaline" hidden></p>
     </section>
@@ -312,6 +314,17 @@
     </form>
   </dialog>
 
+  <!-- The life of the day's saint (web/js/lives.js) -->
+  <dialog id="life-dialog" class="info-dialog life-dialog" aria-labelledby="life-title">
+    <form method="dialog">
+      <h2 id="life-title"></h2>
+      <div id="life-sources" class="life-sources" role="group" aria-label="Source"></div>
+      <div id="life-body" class="life-body"></div>
+      <label class="life-other"><span>Other saints today</span><select id="life-other"></select></label>
+      <div class="info-actions"><button type="button" id="life-lang" class="secondary" hidden>Latin</button> <button type="submit">Close</button></div>
+    </form>
+  </dialog>
+
   <!-- Add to your website: what the box is and the code to copy (web/js/settings.js) -->
   <dialog id="embed-dialog" class="info-dialog embed-dialog" aria-labelledby="embed-title">
     <form method="dialog">
@@ -335,9 +348,14 @@
         <h2 id="bkb-title">Booklet builder</h2>
         <button type="button" class="drawer-close" id="bkb-close" aria-label="Close the booklet builder">×</button>
       </div>
-      <div class="bkb-body">
+      <div class="bkb-ask" id="bkb-ask">
+        <p>What would you like in the booklet?</p>
+        <div class="bkb-ask-btns" id="bkb-ask-btns"><button type="button" data-contents="mass">The Mass</button><button type="button" data-contents="office">The Divine Office</button><button type="button" data-contents="ordinary">The Ordinary of the Mass</button></div>
+        <p class="hint">The Ordinary: the parts of the Mass that are the same every day, without the day’s own texts.</p>
+      </div>
+      <div class="bkb-body" id="bkb-body" hidden>
         <form class="bkb-opts" id="bkb-form">
-          <label class="bkb-field"><span>Days</span><select id="bkb-days" data-t>
+          <label class="bkb-field" id="bkb-days-field"><span>Days</span><select id="bkb-days" data-t>
             <option value="day">This day</option><option value="sunday">The coming Sunday</option><option value="week">7 days from this day</option><option value="custom">Choose the dates</option>
           </select></label>
           <div class="bkb-dates" id="bkb-range" hidden>
@@ -345,8 +363,9 @@
             <label class="bkb-field"><span>To</span><input type="date" id="bkb-to"></label>
           </div>
           <label class="bkb-field"><span>Texts</span><select id="bkb-contents" data-t>
-            <option value="mass">Mass only</option><option value="office">Office only</option><option value="both">Mass and Office</option>
+            <option value="mass">Mass only</option><option value="office">Office only</option><option value="both">Mass and Office</option><option value="ordinary">The Ordinary of the Mass</option>
           </select></label>
+          <fieldset class="bkb-hours" id="bkb-hours" hidden><legend>Hours</legend><div id="bkb-hours-list"></div></fieldset>
           <label class="bkb-field"><span>Languages</span><select id="bkb-display" data-t>
             <option value="both">Latin and English</option><option value="latin">Latin</option><option value="vernacular">English</option>
           </select></label>
@@ -396,7 +415,10 @@
         <details class="menu-group" id="rubrics">
           <summary>Rubrics</summary>
           <button type="button" class="menu-item" data-devotion="rubrics-mass">Mass rubrics</button>
+          <button type="button" class="menu-item" data-devotion="rubrics-op-mass" hidden>Dominican Mass rubrics</button>
           <button type="button" class="menu-item" data-devotion="rubrics-office">Office rubrics</button>
+          <button type="button" class="menu-item" data-devotion="rubrics-monastic" hidden>Monastic Office rubrics</button>
+          <button type="button" class="menu-item" data-devotion="rubrics-office-old" hidden>Office rubrics (before 1955)</button>
         </details>
         <button type="button" class="menu-item" data-devotion="appendix">Breviary appendix</button>
       </nav>
@@ -422,8 +444,8 @@
         <h3 id="set-appearance">Appearance</h3>
         <div class="seg theme-seg" id="theme" role="group" aria-label="Light or dark">
           <button type="button" data-theme="light" aria-pressed="false">Light</button>
-          <button type="button" data-theme="dark" aria-pressed="false">Dark</button>
-          <button type="button" data-theme="auto" aria-pressed="true">Automatic</button>
+          <button type="button" data-theme="dark" aria-pressed="true">Dark</button>
+          <button type="button" data-theme="auto" aria-pressed="false">Automatic</button>
         </div>
         <p class="hint">Automatic follows your phone or computer.</p>
       </section>

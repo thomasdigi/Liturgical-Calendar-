@@ -1,5 +1,6 @@
 [Secreta]
-@Tempora/Quad4-6:Secreta
+Laß dich, wir bitten dich, o Herr, durch die Annahme unserer Opfergaben versöhnen und zwinge gnädig auch unsern widerstrebenden Willen zu dir.
+$Per Dominum
 
 [Introitus]
 !Ps 26,1; 26,2

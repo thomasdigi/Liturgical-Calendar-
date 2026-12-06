@@ -57,4 +57,28 @@ describe('the Cistercian Mass and Office', () => {
     expect(text(sext)).not.toMatch(/\bmissing\b/);
     expect(text(sext)).toContain('Let us prove ourselves');
   });
+  // Mass commons: for the Mass, the Cistercian commons of virgins and of holy women follow the
+  // Roman Missal (as the Cistercian Missal does), not the Breviary's martyrs' texts.
+  it('St Margaret (a widow) has the Mass Cognovi, not a martyr\'s Secret', async () => {
+    const t = text(await page('2027-06-10', 'mass', 'c1951'));
+    expect(t).toContain('Cognóvi, Dómine');
+    expect(t).toContain('Accépta tibi sit');
+    expect(t).not.toContain('Mártyris tuæ sollemnitáte');
+  });
+  it('St Gertrude (a virgin) has the Mass Dilexisti, not a virgin martyr\'s Secret', async () => {
+    const t = text(await page('2027-11-17', 'mass', 'cav'));
+    expect(t).toContain('Quinque prudéntes vírgines');
+    expect(t).not.toContain('Vírginis et Mártyris tuæ');
+  });
+  it('martyrs in Eastertide have their whole Mass (Sts Tiburtius and companions, St Anicetus)', async () => {
+    expect(text(await page('2026-04-14', 'mass', 'c1951'))).toContain('regni tui dicent, all');
+    expect(text(await page('2026-04-17', 'mass', 'c1951'))).toContain('Protexísti me, Deus');
+  });
+  it('saints whose files lack a name get it in the prayers (Bl. Eugene III, Sts Cyril and Methodius)', async () => {
+    expect(text(await page('2026-07-08', 'mass', 'c1951'))).toContain('beáto Eugénio Confessóre');
+    expect(text(await page('2026-07-05', 'mass', 'cav'))).toContain('Cyríllo et Methódio, despícere');
+  });
+  it('Matins has no gaps: St Basil, the octave of the Visitation', async () => {
+    for (const [d, v] of [['2027-06-14', 'cav'], ['2026-07-03', 'c1951']] as const) expect(text(await page(d, 'matins', v))).not.toMatch(/is missing/);
+  });
 });

@@ -1,7 +1,9 @@
-// The Dominican Holy Week (version op1962): the reformed rite of 1955 (Divinum Officium's texts, the
-// default) or the rite from before 1955, as the Dominican Missal of 1939 prints it (web/holyweek/op1939/,
-// the Latin from dominicanrite.com's transcription; the English from Divinum Officium, the Douay-Rheims
-// Bible and this site's own translation). Each day from Palm Sunday to Holy Saturday asks which to show.
+// Holy Week in the 1962 and Dominican Masses: the reformed rite of 1955 (the default) or the rite from
+// before 1955. Each day from Palm Sunday to Holy Saturday asks which to show.
+//  - 1962: the old rite is the Mass of the 1954 version (Divino Afflatu) of the same day.
+//  - Dominican (op1962): the old rite as the Dominican Missal of 1939 prints it (web/holyweek/op1939/,
+//    the Latin from dominicanrite.com's transcription; the English from Divinum Officium, the
+//    Douay-Rheims Bible and this site's own translation).
 import { easter } from './easter.js';
 import { state } from './state.js';
 import { esc, store } from './util.js';
@@ -10,9 +12,12 @@ import { t } from './ui.js';
 const KEYS = ['Quad6', 'Quad6m', 'Quad6t', 'Quad6w', 'Quad6h', 'Quad6f', 'Quad6s']; // Palm Sunday … Holy Saturday
 const DAY = 86_400_000;
 
-/** The day's key in Holy Week (Dominican version only), or null. */
+/** The versions that offer the old Holy Week. */
+export const OLD_HOLY_WEEK = ['1962', 'op1962'];
+
+/** The day's key in Holy Week (1962 and Dominican versions only), or null. */
 export function holyWeekKey(date = state.date, version = state.version) {
-  if (version !== 'op1962' || !date) return null;
+  if (!OLD_HOLY_WEEK.includes(version) || !date) return null;
   const e = easter(+date.slice(0, 4));
   const n = Math.round((Date.parse(`${e}T00:00:00Z`) - Date.parse(`${date}T00:00:00Z`)) / DAY);
   return n >= 1 && n <= 7 ? KEYS[7 - n] : null;

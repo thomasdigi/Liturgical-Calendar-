@@ -40,4 +40,5 @@ Damit wir, o Herr, der heiligen Gaben würdig werden, laß uns, wir bitten dich,
 $Per Dominum
 
 [Communio]
-@Tempora/Quad5-4:Communio
+!Ps 118,49-50
+Gedenke deines Wortes an deinen Knecht, o Herr, auf das du mir Hoffnung gegeben hast; dies hat mich getröstet in meiner Niedrigkeit.

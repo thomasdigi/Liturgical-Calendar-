@@ -11,7 +11,7 @@ import { trackEvent } from './analytics.js';
 import { state } from './state.js';
 
 /** The devotions that have their page (the others are still to come). */
-export const BUILT = new Set(['via-petri', 'angelus', 'mercy', 'rosary', 'stations', 'appendix', 'rubrics-mass', 'rubrics-office']);
+export const BUILT = new Set(['via-petri', 'angelus', 'mercy', 'rosary', 'stations', 'appendix', 'rubrics-mass', 'rubrics-office', 'rubrics-op-mass', 'rubrics-monastic', 'rubrics-office-old']);
 
 let mode = store.get('devotionLang', 'both'); // 'la' | 'native' | 'both'
 const native = () => uiLang(); // the app's language (en, de, fr, es, pt, or la)
@@ -103,27 +103,38 @@ async function appendixPage(T) {
 /**
  * The rubrics (menu → Rubrics): the documents and their chapters, or one chapter (with a button
  * back to the list). Mass: the General Rubrics and those of the Missal; Office: the General
- * Rubrics and those of the Breviary. Divinum Officium's English translation (scripts/rubrics.ts).
+ * Rubrics and those of the Breviary: Divinum Officium's English translation (scripts/rubrics.ts).
+ * The Dominican Missal's and the Monastic Breviary's: in Latin, with English headings
+ * (scripts/rubrics-latin.ts). Which are offered depends on the version (rubricsFor in state.js).
  */
-const RUBRIC_DOCS = { 'rubrics-mass': ['general', 'missal'], 'rubrics-office': ['general', 'breviary'] };
+const RUBRIC_DOCS = {
+  'rubrics-mass': ['general', 'missal'], 'rubrics-office': ['general', 'breviary'],
+  'rubrics-op-mass': ['op-missal'], 'rubrics-monastic': ['monastic'],
+  // Before 1955: in 1954, the changes of 1911 with the General Rubrics they change; in 1906 and 1570, those alone.
+  get 'rubrics-office-old'() { return state.version === '1954' ? ['breviary-additiones', 'breviary-rubricae'] : ['breviary-rubricae']; },
+};
+const RUBRIC_NAMES = { 'rubrics-mass': 'Mass rubrics', 'rubrics-office': 'Office rubrics', 'rubrics-op-mass': 'Dominican Mass rubrics', 'rubrics-monastic': 'Monastic Office rubrics', 'rubrics-office-old': 'Office rubrics (before 1955)' };
 async function rubricsPage(id) {
   $('dv-langs').hidden = true;
   const docs = await Promise.all(RUBRIC_DOCS[id].map(async (d) => (await import(`./devotions/rubrics/${d}.js`)).default));
   const [docId, chId] = (state.appendix || '').split(':');
   const doc = docs.find((d) => d.id === docId);
   const ch = doc?.chapters.find((c) => c.id === chId);
-  const englishOnly = uiLang() !== 'en' ? `<p class="hint rb-lang">${esc(t('The rubrics are given in English, the translation in Divinum Officium.'))}</p>` : '';
+  const latin = docs.every((d) => d.lang === 'la');
+  const englishOnly = !latin && uiLang() !== 'en' ? `<p class="hint rb-lang">${esc(t('The rubrics are given in English, the translation in Divinum Officium.'))}</p>` : '';
+  const name = (c) => (c.latin ? `${esc(c.title)}<span class="rb-h-la" lang="la">${esc(c.latin)}</span>` : esc(c.title));
   if (!ch) {
-    return `${englishOnly}${docs.map((d) => `<h2 class="rb-doc">${esc(t(d.title))}<i lang="la">${esc(d.latin)} · ${esc(t('nn. {n}', { n: d.numbers }))}</i></h2>
+    return `${englishOnly}${docs.map((d) => `<h2 class="rb-doc">${esc(t(d.title))}<i lang="la">${esc(d.latin)}${d.numbers ? ` · ${esc(t('nn. {n}', { n: d.numbers }))}` : ''}</i></h2>
       <ul class="votive-list appendix-list">${d.chapters.map((c) =>
-        `<li><button type="button" data-rubric="${d.id}:${c.id}"><span class="ap-name" lang="en">${esc(c.title)}</span><span aria-hidden="true">›</span></button></li>`).join('')}</ul>`).join('')}
-      <p class="cnote-foot">${esc(t('The 1960 rubrics (Code of Rubrics), in the English translation of Divinum Officium (from Seasoltz, The New Liturgy, 1966).'))}</p>`;
+        `<li><button type="button" data-rubric="${d.id}:${c.id}"><span class="ap-name" lang="en">${name(c)}</span><span aria-hidden="true">›</span></button></li>`).join('')}</ul>`).join('')}
+      <p class="cnote-foot">${latin ? docs.map((d) => esc(t(d.note))).join(' ')
+        : esc(t('The 1960 rubrics (Code of Rubrics), in the English translation of Divinum Officium (from Seasoltz, The New Liturgy, 1966).'))}</p>`;
   }
   const i = doc.chapters.indexOf(ch);
   const nav = (c, label) => (c ? `<button type="button" data-rubric="${doc.id}:${c.id}">${label}</button>` : '<span></span>');
-  return `<p class="feast-back"><button type="button" data-rubric="">‹ ${esc(id === 'rubrics-office' ? t('Office rubrics') : t('Mass rubrics'))}</button></p>
+  return `<p class="feast-back"><button type="button" data-rubric="">‹ ${esc(t(RUBRIC_NAMES[id]))}</button></p>
     ${englishOnly}<p class="rb-from">${esc(t(doc.title))}</p>
-    <article class="rubrics-text" lang="en"><h2>${esc(ch.title)}</h2>${ch.html}</article>
+    <article class="rubrics-text" lang="${doc.lang === 'la' ? 'la' : 'en'}"><h2 lang="en">${name(ch)}</h2>${ch.html}</article>
     <p class="rb-nav">${nav(doc.chapters[i - 1], `‹ ${esc(t('Previous'))}`)}${nav(doc.chapters[i + 1], `${esc(t('Next'))} ›`)}</p>`;
 }
 

@@ -181,7 +181,21 @@ function cleanCell($: cheerio.CheerioAPI, td: cheerio.Cheerio<AnyNode>): { headi
     .replace(/<b>\s*<i>\s*<\/i>\s*<\/b>/gi, '')
     .trim();
   html = html.replace(/(\s*<br\s*\/?>\s*){3,}/gi, '<br><br>');
+  html = markMissing(html);
   return { heading, html };
+}
+
+/**
+ * Divinum Officium's notes where its files lack a text ("Sancti/01-21:Ant Vespera 3 is missing!",
+ * "Ant 3 missing", "Introitus missing!"): an empty marker, which the app fills with a note in the
+ * reader's language ("This part is missing in the source.").
+ */
+export const MISSING = '<span class="src-missing"></span>';
+export function markMissing(html: string): string {
+  return html
+    .replace(/(?:(?:[\w-]+\/)+[\w -]+:)?[\w -]{1,40}? is missing!?/g, MISSING)
+    .replace(/\b(?:Ant|Antiphona|Versum|Versus|Responsory|Responsorium|Lectio|Capitulum|Hymnus|Oratio|Psalmus)\s*\d*\s+missing\b!?/g, MISSING)
+    .replace(/\b[A-Z][a-z]+ missing!/g, MISSING);
 }
 
 function escapeHtml(s: string): string {

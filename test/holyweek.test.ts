@@ -18,7 +18,8 @@ describe('the old Dominican Holy Week', () => {
     expect(holyWeekKey('2027-03-27', 'op1962')).toBe('Quad6s');
     expect(holyWeekKey('2027-03-28', 'op1962')).toBeNull(); // Easter
     expect(holyWeekKey('2027-03-20', 'op1962')).toBeNull();
-    expect(holyWeekKey('2027-03-25', '1962')).toBeNull();
+    expect(holyWeekKey('2027-03-25', '1962')).toBe('Quad6h'); // the 1962 Mass offers it too (the 1954 Mass)
+    expect(holyWeekKey('2027-03-25', '1954')).toBeNull();
   });
 
   it('every day has its texts in Latin and English, with nothing missing', () => {

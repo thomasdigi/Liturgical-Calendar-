@@ -50,6 +50,8 @@ button, input, select { font: inherit; color: inherit; }
 .appbar-title { flex: 1; font: 600 18px var(--serif); letter-spacing: .02em; padding-left: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .icon-btn { display: inline-grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: none; color: inherit; cursor: pointer; }
 .icon-btn:hover, .icon-btn[aria-pressed="true"] { background: rgb(255 255 255 / .16); }
+.appbar-today { border: 1px solid rgb(255 255 255 / .55); background: none; color: inherit; border-radius: 999px; padding: 0 12px; min-height: 32px; font: 600 14px var(--sans); cursor: pointer; margin-right: 2px; }
+.appbar-today:hover { background: rgb(255 255 255 / .16); }
 .appbar .offline-badge { background: var(--on-accent); color: var(--accent); }
 
 /* ---------- control bar ---------- */
@@ -131,6 +133,30 @@ main { max-width: 1080px; margin: 0 auto; padding: 24px 16px 48px; }
 .info-actions { display: flex; justify-content: flex-end; }
 .info-actions button { background: var(--accent); color: var(--on-accent); border-color: var(--accent); cursor: pointer; padding-inline: 18px; }
 .fallback[hidden] { display: none; }
+/* The life of the day's saint */
+.lifeline { margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+.lifeline[hidden] { display: none; }
+.lifebtn { font: 14px var(--sans); color: var(--accent-ink); background: none; border: 1px solid var(--rule); border-radius: 999px; padding: 5px 14px; cursor: pointer; }
+.lifebtn:hover:not(:disabled), .lifebtn:focus-visible { background: var(--tab-bg, var(--rule)); }
+.lifebtn:disabled { color: var(--muted); opacity: .55; cursor: default; }
+.life-sources { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
+.life-src { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.life-src button { font: 13px var(--sans); color: var(--ink); background: var(--bg); border: 1px solid var(--rule); border-radius: 8px; padding: 6px 10px; cursor: pointer; }
+.life-src button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.life-src button:disabled { color: var(--muted); opacity: .5; cursor: default; }
+.life-src small { font: 11px var(--sans); color: var(--muted); }
+.life-other { display: flex; flex-direction: column; gap: 4px; margin: 0 0 12px; }
+.life-other span { color: var(--muted); font-size: 13px; }
+.life-other select { font: inherit; color: inherit; border: 1px solid var(--rule); background: var(--bg); border-radius: 8px; padding: 7px 10px; min-height: 38px; max-width: 100%; }
+.life-other option:disabled { color: var(--muted); }
+.life-dialog { max-width: min(640px, calc(100vw - 32px)); }
+.life-dialog form { display: flex; flex-direction: column; max-height: calc(100dvh - 80px); }
+.life-body { flex: 1 1 auto; min-height: 120px; max-height: 600px; overflow-y: auto; font: 17px/1.55 var(--serif, serif); margin-bottom: 12px; }
+.life-body h3 { font: 600 13px var(--sans); text-transform: uppercase; letter-spacing: .05em; color: var(--rubric); margin: 14px 0 6px; }
+.life-body h3:first-child { margin-top: 0; }
+.life-body .hint { font-family: var(--sans); margin-top: 14px; }
+.info-actions { gap: 8px; }
+.info-actions button.secondary { background: var(--bg); color: var(--ink); border-color: var(--rule); }
 /* Days with several Masses: Christmas, All Souls, … */
 .masschoice { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
 .masschoice[hidden] { display: none; }
@@ -316,6 +342,7 @@ body[data-display="vernacular"] .text .col.la { display: none; }
 
 .rubric { color: var(--rubric); font-style: italic; }
 .rubric.cross { font-style: normal; }
+.src-missing { color: var(--muted); font-style: italic; font-size: .9em; }
 .verse { color: var(--rubric); font-size: .7em; vertical-align: .15em; margin-right: 2px; font-family: var(--sans); }
 .initial { color: var(--rubric); font-size: 1.6em; line-height: 1; font-weight: 600; }
 .small { color: var(--muted); font-size: .8em; }
@@ -568,7 +595,7 @@ body.comparing #layout { display: none; }
 
 /* Report a mistake */
 .report-btns { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
-.report-btns .btn { display: inline-block; padding: 8px 14px; border-radius: 9px; font: 15px var(--sans); text-decoration: none; background: var(--accent); color: var(--on-accent); border: 1px solid var(--accent); }
+.report-btns .btn { display: inline-flex; align-items: center; justify-content: center; line-height: 1.2; text-align: center; padding: 8px 14px; border-radius: 9px; font: 15px var(--sans); text-decoration: none; background: var(--accent); color: var(--on-accent); border: 1px solid var(--accent); }
 .report-btns .btn-quiet { background: var(--paper); color: var(--accent-ink); border-color: var(--rule); }
 .report-line { display: block; margin-top: 6px; }
 @media print { .report-line { display: none; } }
@@ -651,6 +678,7 @@ body.comparing #layout { display: none; }
 .menu-list { display: grid; gap: 4px; padding-top: 12px; }
 .drawer .menu-item { display: block; width: 100%; text-align: left; border: 0; border-radius: 8px; background: none; padding: 10px 12px; font: 16px var(--sans); }
 .drawer .menu-item:hover { background: var(--tab-bg); }
+.drawer .menu-item[hidden], .menu-group[hidden] { display: none; }
 .menu-group > summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; padding: 10px 12px; border-radius: 8px; font: 16px var(--sans); }
 .menu-group > summary::-webkit-details-marker { display: none; }
 .menu-group > summary::after { content: '›'; font-size: 20px; line-height: 1; color: var(--muted); transition: transform .15s; }
@@ -987,6 +1015,10 @@ header.top[hidden] { display: none; }
 .rubrics-text h4 { font-size: 15px; margin: 18px 0 6px; font-style: italic; }
 .rubrics-text p { margin: 0 0 12px; line-height: 1.6; text-align: justify; hyphens: auto; }
 .rubrics-text .rn { color: var(--rubric); font-weight: 700; }
+/* Rubrics in Latin (the Dominican Missal, the Monastic Breviary): English headings, the Latin under them. */
+.rubrics-text h2 .rb-h-la, .rubrics-text h3 .rb-h-la, .ap-name .rb-h-la { display: block; font-size: .82em; font-weight: normal; font-style: italic; color: var(--muted); margin-top: 2px; }
+.rubrics-text .rb-sub { margin: 14px 0 8px; }
+.rubrics-text ol { margin: 0 0 12px; padding-left: 1.6em; line-height: 1.6; }
 .rubrics-text .ri { display: block; padding-left: 1.4em; text-indent: -1em; margin-top: 4px; }
 .rb-nav { display: flex; justify-content: space-between; gap: 12px; margin: 20px 0; }
 .rb-nav button, .rb-nav span { flex: 1; }
@@ -1022,6 +1054,16 @@ header.top[hidden] { display: none; }
 .bkb-field select, .bkb-field input { font: inherit; padding: 6px 8px; border: 1px solid var(--rule); border-radius: 8px; background: var(--bg); color: var(--ink); min-height: 36px; }
 .bkb-dates { display: flex; gap: 8px; }
 .bkb-dates[hidden], .bkb-field[hidden] { display: none; }
+.bkb-body[hidden], .bkb-ask[hidden], .bkb-hours[hidden] { display: none; }
+.bkb-hours { border: 1px solid var(--rule); border-radius: 8px; margin: 0; padding: 6px 10px 8px; }
+.bkb-hours legend { color: var(--muted); font-size: 13px; padding: 0 4px; }
+#bkb-hours-list { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 10px; }
+.bkb-ask .hint { max-width: 420px; color: var(--muted); font-size: 14px; }
+.bkb-ask { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 24px 16px; text-align: center; }
+.bkb-ask p { margin: 0; font-size: 18px; }
+.bkb-ask-btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.bkb-ask-btns button { min-width: 180px; min-height: 52px; padding: 10px 20px; border-radius: 10px; border: 1px solid var(--accent); background: var(--accent); color: var(--on-accent); font: inherit; font-size: 17px; cursor: pointer; }
+.bkb-ask-btns button:disabled { opacity: .45; cursor: not-allowed; }
 .bkb-dates .bkb-field { flex: 1; min-width: 0; }
 .bkb-check { display: flex; align-items: center; gap: 8px; }
 .bkb-opts .primary { margin-top: 4px; min-height: 42px; border-radius: 9px; border: 1px solid var(--accent); background: var(--accent); color: var(--on-accent); font: inherit; cursor: pointer; }
