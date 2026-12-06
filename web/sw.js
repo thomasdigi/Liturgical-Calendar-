@@ -4,8 +4,9 @@
 //    always gets the latest version; the saved copy is used offline.
 //  - Texts (data/…): saved as they're read, and by "Save for offline" (web/js/offline.js),
 //    in the DATA cache. Served from there at once, refreshed in the background when online.
+//  - Lives of the saints (lives/…): like the texts, saved as they're read.
 //  - Site settings (data/config.json, data/available.json): network first.
-const SHELL = 'shell-v30';
+const SHELL = 'shell-v31';
 const DATA = 'data-v1'; // keep in step with web/js/offline.js
 
 const SHELL_FILES = [
@@ -165,7 +166,7 @@ self.addEventListener('fetch', (event) => {
   const path = url.pathname;
   if (/\/data\/(config|available)\.json$/.test(path)) {
     event.respondWith(networkFirst(request, DATA));
-  } else if (/\/data\//.test(path)) {
+  } else if (/\/(data|lives)\//.test(path)) {
     event.respondWith(savedFirst(request, event));
   } else {
     // The app itself; a page address with ?date=… is the same page.

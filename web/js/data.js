@@ -6,16 +6,21 @@ import { CHUNK, unpack } from './packed.js';
 
 export const cache = new Map();
 
+const KEEP = 400; // files kept in memory (the yearly e-book reads thousands: the oldest are let go)
 export async function getJson(path) {
-  if (!cache.has(path)) {
-    const p = fetch(path).then((res) => {
+  let p = cache.get(path);
+  if (p) {
+    cache.delete(path); // most recently used goes last
+  } else {
+    p = fetch(path).then((res) => {
       if (!res.ok) throw new Error(String(res.status));
       return res.json();
     });
-    cache.set(path, p);
-    p.catch(() => cache.delete(path)); // let a failed request be retried later
+    p.catch(() => { if (cache.get(path) === p) cache.delete(path); }); // let a failed request be retried later
+    if (cache.size >= KEEP) cache.delete(cache.keys().next().value);
   }
-  return cache.get(path);
+  cache.set(path, p);
+  return p;
 }
 
 export const dayDir = (langId, cal = state.calendar, ver = state.version) =>
@@ -125,6 +130,9 @@ const shiftDay = (date, n) => new Date(Date.parse(`${date}T12:00:00Z`) + n * 86_
  */
 export function prefetchNeighbours(langId, partId, date = state.date) {
   const idle = window.requestIdleCallback ?? ((f) => setTimeout(f, 400));
+  // Not on a slow connection or when the reader asked to save data.
+  const net = navigator.connection;
+  if (net?.saveData || /2g/.test(net?.effectiveType ?? '')) return;
   idle(async () => {
     for (const d of [shiftDay(date, 1), shiftDay(date, -1)]) {
       try {
