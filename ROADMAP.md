@@ -28,10 +28,6 @@ or Herder. Latin from any source.
 | # | Feature | Plan | Status |
 |---|---|---|---|
 | 3 | "At Vespers" note | e.g. "First Vespers of the II Sunday of Advent" | To do |
-| 5 | Rules of the day with rubric numbers | e.g. "No Te Deum n. 238", linked to the Code of Rubrics (in DO) | To do |
-| 6 | "Masses allowed today" | Which votive Masses the rubrics allow, with numbers | To do |
-| 7 | "The days to come" | Swipeable cards, "Whole month" button | To do |
-| 8 | "Other saints of the day" | From our Martyrology | To do |
 
 ## Step 3 — Year and saints pages (no sources needed)
 
@@ -174,3 +170,5 @@ and quieter).
   full, A5 booklets, basic/full rubrics (Reading mode), fasting marks and colour dots.
 - 6 Dec 2026 — Roadmap renumbered 1–54; finished and dropped features removed.
 - 6 Dec 2026 — #4 done: a quiet line under the title names the Mass (or the Office) when it is not the same day as the other. Number 4 left out of the list; the other numbers stay the same.
+- 6 Dec 2026 — #5–#8 done. On the day page: "Martyrology" (the saints of the day, Latin and English, from the 1962 Martyrology), "Rules of the day" (opens the Sacristan page), "Whole month" under the week. On the Sacristan page each rule now shows its number in the 1960 rubrics, and which votive Masses the day allows.
+- 6 Dec 2026 — Rules checked against the official texts (AAS 52 (1960) 593–740; Cum sanctissima, vatican.va). Corrected: funeral Mass was wrongly allowed on Christmas Eve, Trinity Sunday, the Sacred Heart and Christ the King; daily Requiem wrongly allowed in Christmastide (to 13 Jan); "no votive Masses on I/II class days" was too strong; Masses of saints used the 2004 Martyrology and left out the Blesseds (the 1962 Martyrology is used now; Blesseds are included, n. 302 c). Votive notes for the pre-1960 versions removed until checked. Where the rubrics leave a point open (III class ferias under Cum sanctissima, holy days of obligation by country, the closed time), the app says "check" instead of yes or no.

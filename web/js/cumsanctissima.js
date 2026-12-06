@@ -107,7 +107,7 @@ const VIGIL = /^\s*(in\s+)?vigili/i;
 /**
  * May the Masses of saints be said today, and which? (1962 only; null otherwise.)
  * `mass`: the day's Mass in the ordo ({ title, rank, commemorations }).
- * Returns { ok, why, lentFeast?, impeded? }: `ok` for the Masses of the Martyrology, of the
+ * Returns { ok, why, lentFeast?, impeded? }: `ok` (true, false or 'check': not certain) for the Masses of the Martyrology, of the
  * commemorations and of the saints canonized after 1960; `lentFeast`: a protected feast that may
  * be kept on a Lenten feria (n. 8); `why`: the reason, in English (to translate).
  */
@@ -118,7 +118,7 @@ export function cumSanctissima(date, mass, version) {
   const title = mass.title || '';
   const feria = FERIA.test(title) && !/^\s*(s\.|ss\.|sanct)/i.test(title);
   if (cls <= 2) return { ok: false, why: cls === 1 ? 'A day of the I class: only the Mass of the day.' : 'A day of the II class: only the Mass of the day.' };
-  if (cls === 4) return { ok: true, why: 'A day of the IV class: the Mass of a saint of the Martyrology, of a commemoration, or of a saint canonized after 1960 may be said (Rubrics of the Missal 302–303; Cum sanctissima n. 2).' };
+  if (cls === 4) return { ok: true, why: 'A day of the IV class: the Mass of a saint or blessed of the Martyrology, of a commemoration, or of a saint canonized after 1960 may be said (Rubrics of the Missal 302–303; Cum sanctissima n. 2).' };
   // III class.
   if (VIGIL.test(title)) return { ok: true, why: 'A vigil of the III class: these Masses may be said (Cum sanctissima n. 1).' };
   if (feria) {
@@ -128,12 +128,14 @@ export function cumSanctissima(date, mass, version) {
     if (lent && prot && (mass.commemorations || []).length) {
       return { ok: false, lentFeast: prot, why: 'A III class feria: the Masses of other saints are not allowed. But the feast of the day, one of the 70 feasts of Cum sanctissima, may be kept with its Mass, with a commemoration of the feria (n. 8).' };
     }
-    return { ok: false, why: 'A feria of the III class (Lent, Passiontide, Advent…): the Masses of saints are not allowed (Rubrics of the Missal 303 b).' };
+    // The decree allows them "on all III class days" (n. 1); by its words this takes in the ferias of
+    // Lent and Advent, but the rubrics alone did not (303 b): not stated as certain.
+    return { ok: 'check', why: 'A feria of the III class. The decree allows these Masses “on all III class days” (Cum sanctissima n. 1), which by its words takes in the ferias of Lent and Advent; check your Ordo for how this is applied.' };
   }
   if (PROTECTED[md]) {
     return { ok: false, impeded: true, why: 'One of the 70 III class feasts that cannot be impeded (Cum sanctissima n. 8): only its Mass. The Mass of another III class feast commemorated today may still be said (Rubrics of the Missal 303 a).' };
   }
-  return { ok: true, why: 'A III class feast not among the 70 that cannot be impeded: the Mass of a saint of the Martyrology, of a commemoration, or of a saint canonized after 1960 may be said instead (Cum sanctissima nn. 1–2).' };
+  return { ok: true, why: 'A III class feast not among the 70 that cannot be impeded: the Mass of a saint or blessed of the Martyrology, of a commemoration, or of a saint canonized after 1960 may be said instead (Cum sanctissima nn. 1–2).' };
 }
 
 /** The saints of the Martyrology (2004) for a day: [[title, common], …]. */

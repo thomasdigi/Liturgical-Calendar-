@@ -1139,3 +1139,8 @@ header.top[hidden] { display: none; }
 .menu-group > summary { flex-wrap: wrap; }
 .menu-group > summary::after { order: 2; }
 .menu-group > summary .mi-desc { order: 3; flex-basis: 100%; }
+.rule-check { color: var(--muted); font-weight: 700; }
+.rule-n { font: 12px var(--sans); color: var(--muted); white-space: nowrap; }
+
+.weekmore { margin: -10px 0 14px; text-align: right; font: 13px var(--sans); }
+.cnote-foot a { color: var(--accent-ink); }

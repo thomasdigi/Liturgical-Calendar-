@@ -13,6 +13,7 @@ import { asPriest, priestOn } from './priest.js';
 import { partActionsHtml, wirePartActions } from './bookmarks.js';
 import { fmtDate, t } from './ui.js';
 import { showLives } from './lives.js';
+import { addMartyrologyButton } from './martyrology.js';
 import { holyWeekChoiceHtml, holyWeekForm, holyWeekKey, loadOldHolyWeek, setHolyWeekForm } from './holyweek.js';
 
 /**
@@ -195,6 +196,10 @@ export async function render() {
   $('mass-from').textContent = state.view === 'mass' ? (sameDay(day.header.title, h.title) ? '' : `${t('Office of the day:')} ${day.header.title}`)
     : (sameDay(day.header.title, massTitle) ? '' : `${t('Mass:')} ${massTitle}`);
   showLives(day, h);
+  addMartyrologyButton();
+  // The rules of the day are on the Sacristan page.
+  $('lifeline').insertAdjacentHTML('beforeend', `<button type="button" class="lifebtn" id="rules-btn">${esc(t('Rules of the day'))}</button>`);
+  $('rules-btn').onclick = () => window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'sacristan' } }));
   $('source-version').textContent = oldHw && state.version === 'op1962' ? `${t('Missal:')} Missale O.P. (1939).`
     : oldHw ? `${t('Missal:')} ${t('Divino Afflatu 1954')} (${t('Holy Week before 1955')}).`
     : state.view === 'mass' ? `${t('Missal:')} ${day.versionName.mass}.` : `${t('Breviary:')} ${day.versionName.office}.`;

@@ -23,6 +23,7 @@ import { initReport } from './report.js';
 import { initAngelus } from './angelus.js';
 import { initDevotions, renderDevotionBody } from './devotions.js';
 import { initVotive, renderVotive } from './votivepage.js';
+import { initMartyrology } from './martyrology.js';
 import { initBeforeOffice } from './beforeoffice.js';
 import { initPriest } from './priest.js';
 import { initBookmarks } from './bookmarks.js';
@@ -460,6 +461,8 @@ initDevotions();
 // The Sacristan page's own day arrows (the top bar isn't shown there).
 $('sac-prev').onclick = () => go(shift(state.date, -1));
 $('sac-next').onclick = () => go(shift(state.date, 1));
+initMartyrology();
+$('week-month').onclick = () => window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'month' } }));
 initVotive((id) => { state.votive = id; syncControls(); load(); window.scrollTo(0, 0); });
 initBeforeOffice(() => load());
 initPriest(() => load());

@@ -241,6 +241,7 @@
     </section>
 
     <nav class="week" id="week" aria-label="This week"></nav>
+    <p class="weekmore"><button type="button" class="linklike" id="week-month">Whole month ›</button></p>
 
     <div class="view seg big" id="view" role="group" aria-label="Mass or Office">
       <button type="button" data-view="mass" aria-pressed="false" data-tip="The Mass of the day">Mass</button>
@@ -303,6 +304,13 @@
     <span id="source-version"></span>
     <span class="report-line">Found a mistake? <a data-report="mail" href="mailto:thomasdigi2@gmail.com">Report it</a>.</span>
   </footer>
+
+  <dialog id="mart-dialog" class="info-dialog" aria-labelledby="mart-title">
+    <h2 id="mart-title">Martyrology</h2>
+    <p class="hint">The saints of this day in the Roman Martyrology, as read at Prime the day before.</p>
+    <div class="text both" id="mart-body"></div>
+    <div class="info-actions"><button type="button" id="mart-close">Done</button></div>
+  </dialog>
 
   <dialog id="bm-dialog" class="info-dialog" aria-labelledby="bm-title">
     <h2 id="bm-title">Bookmarks</h2>
