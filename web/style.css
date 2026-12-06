@@ -188,6 +188,19 @@ main { max-width: 1080px; margin: 0 auto; padding: 24px 16px 48px; }
 body[data-layout="side"][data-display="both"] .text section { grid-template-columns: 1fr 1fr; gap: 8px 32px; max-width: none; }
 body[data-layout="side"][data-display="both"] .text .col.vn { padding-top: 0; border-top: 0; }
 body:not([data-display="both"]) .text .col.vn { padding-top: 0; border-top: 0; }
+/* Interlinear, line by line (sections whose Latin and translation have the same lines, text.js):
+   each line of Latin, then its translation under it, smaller and quieter. Side by side and one
+   language alone are unchanged. */
+.text section.paired .ln { min-width: 0; }
+body[data-display="both"]:is([data-layout="interlinear"], .comparing) .text section.paired { row-gap: 0; }
+body[data-display="both"]:is([data-layout="interlinear"], .comparing) .text section.paired > .col { display: contents; }
+body[data-display="both"]:is([data-layout="interlinear"], .comparing) .text section.paired .ln { grid-row: var(--r); grid-column: 1 / -1; }
+body[data-display="both"]:is([data-layout="interlinear"], .comparing) .text section.paired .col.la .ln { padding-top: 10px; }
+body[data-display="both"]:is([data-layout="interlinear"], .comparing) .text section.paired .col.la .ln:first-child { padding-top: 8px; }
+body[data-display="both"]:is([data-layout="interlinear"], .comparing) .text section.paired .col.vn .ln { font-size: .86em; line-height: 1.45; color: var(--muted); padding-top: 2px; }
+body[data-display="both"]:is([data-layout="interlinear"], .comparing) .text section.paired .col.vn .ln:empty { display: none; }
+.col.vn[dir="auto"] .ln { unicode-bidi: plaintext; text-align: start; }
+:root[data-initials="fancy"] .text section.paired .ln { display: flow-root; }
 .text section.marker { display: block; padding: 8px 0; }
 .text h3 { grid-column: 1 / -1; margin: 0; font: 600 15px var(--sans); text-transform: uppercase; letter-spacing: .06em; color: var(--rubric); display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
 .text h3 .vn { color: var(--muted); font-weight: 400; }
