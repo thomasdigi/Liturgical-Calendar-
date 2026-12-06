@@ -85,12 +85,14 @@ export async function renderSacristan() {
   const mark = (ok) => (ok ? '<span class="rule-ok" aria-hidden="true">✓</span>' : '<span class="rule-no" aria-hidden="true">⦸</span>');
   const rulesHtml = rules ? `
     <section class="ccard">
-      <h2>${t('Rubrics for the Day')}</h2>
+      <details class="rules-fold">
+      <summary><h2>${t('Rubrics for the Day')}</h2><span class="rules-count">${((n) => (n ? t('{n} Masses permitted', { n }) : t('No other Masses permitted')))(rules.masses.filter((r) => r.ok).length)}${rules.notices.length ? ` · ${t(rules.notices.length === 1 ? '1 notice' : '{n} notices', { n: rules.notices.length })}` : ''}</span></summary>
       <ul class="rules">
         ${rules.masses.map((r) => `<li class="${r.ok ? 'ok' : 'no'}">${mark(r.ok)} <span class="sr">${t(r.ok ? 'Permitted' : 'Not permitted')}:</span> ${esc(t(r.name))}${r.note ? `<span class="rule-note">${esc(t(r.note))}</span>` : ''}</li>`).join('')}
       </ul>
       ${rules.notices.map((n) => `<p class="rule-notice">${esc(t(n))}</p>`).join('')}
       <p class="cnote-foot">${t('The general rules of the 1960 rubrics and the 1917 Code; the bishop’s permissions and local law are not taken into account.')}</p>
+      </details>
     </section>` : '';
   const vespers = f ? (f.vespers.kind === 'first' ? t('First Vespers of {feast}', { feast: esc(f.vespers.of) }) : t('Second Vespers')) : '';
   const officeHtml = f ? `

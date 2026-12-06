@@ -127,11 +127,14 @@ export async function renderMonth() {
     const dt = new Date(`${s.date}T12:00:00Z`);
     const sunday = dt.getUTCDay() === 0;
     const ok = inRange(s.date);
-    return `<li class="mrow${sunday ? ' sunday' : ''}${s.date === state.date ? ' current' : ''}${s.date === isoToday() ? ' today' : ''}">
+    // A quiet heading above each Sunday that names the week ("Week · Dominica II Adventus").
+    const week = sunday && /^Dominica/i.test(s.title)
+      ? `<li class="mweek" aria-hidden="true">${esc(t('Week'))} <i class="rlatin">${esc(s.title)}</i></li>` : '';
+    return `${week}<li class="mrow${sunday ? ' sunday' : ''}${s.date === state.date ? ' current' : ''}${s.date === isoToday() ? ' today' : ''}">
       <button type="button" data-date="${s.date}"${ok ? '' : ' disabled'}>
         <span class="md"><b>${dt.getUTCDate()}</b> ${fmtDate(s.date, 'weekdayShort')}</span>
         <span class="mc"><span class="swatch" style="background:${COLORS[s.color]}" title="${t(COLOR_NAMES[s.color] ?? s.color)}"></span></span>
-        <span class="mt">${firstMark(dt)}${esc(s.title)}${s.commemorations.length ? `<small>${t('Com.')} ${esc(s.commemorations.join('; '))}</small>` : ''}</span>
+        <span class="mt">${firstMark(dt)}${esc(s.title)}${s.commemorations.length ? `<small><span class="plus" aria-label="${esc(t('Com.'))}">+</span> ${esc(s.commemorations.join(', '))}</small>` : ''}</span>
         <span class="mr">${rankHtml(s.rank)}</span>
         <span class="mf">${fastMarks(s.fasting, { inButton: true })}</span>
       </button></li>`;

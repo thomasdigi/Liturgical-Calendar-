@@ -24,6 +24,8 @@ import { initAngelus } from './angelus.js';
 import { initDevotions, renderDevotionBody } from './devotions.js';
 import { initVotive, renderVotive } from './votivepage.js';
 import { initBeforeOffice } from './beforeoffice.js';
+import { initPriest } from './priest.js';
+import { initBookmarks } from './bookmarks.js';
 import { initNovenas } from './novenas.js';
 import { initAnalytics, trackEvent, trackPage } from './analytics.js';
 import { initPsalms } from './psalms.js';
@@ -49,7 +51,7 @@ export async function init() {
   if (!has(config.versions, state.version)) state.version = config.versions[0].id;
   if (!has(config.languages, state.lang)) state.lang = config.defaultLanguage ?? 'en';
   if (!has(config.languages, state.altLang)) state.altLang = config.fallbackLanguage;
-  if (!has(config.hours, state.hour)) state.hour = config.hours[0].id;
+  if (state.hour !== 'all' && !has(config.hours, state.hour)) state.hour = config.hours[0].id;
   if (!calendarHas(state.calendar, state.version)) state.calendar = config.calendars[0].id;
   if (!comboBuilt(state.calendar, state.version)) {
     const [c, v] = Object.keys(avail.combos)[0].split('/');
@@ -311,7 +313,7 @@ export async function load() {
     renderWheel((date, open) => { if (open) state.page = 'day'; if (open) syncControls(); go(date); });
     return;
   }
-  if (state.page === 'search') { syncSearchOptions(); return; }
+  if (state.page === 'search') { syncSearchOptions(); if (!$('q').value.trim()) runFeastSearch(); return; }
   if (state.page === 'sacristan') { renderWeek(); renderSacristan(); return; }
   if (state.page === 'devotion') { renderDevotion(); return; }
   if (state.page === 'year') { renderYear(openFromYear); return; }
@@ -460,6 +462,8 @@ $('sac-prev').onclick = () => go(shift(state.date, -1));
 $('sac-next').onclick = () => go(shift(state.date, 1));
 initVotive((id) => { state.votive = id; syncControls(); load(); window.scrollTo(0, 0); });
 initBeforeOffice(() => load());
+initPriest(() => load());
+initBookmarks();
 const drawNovenaSettings = initNovenas(() => load());
 // Hold a button: what it does (its data-tip, else its title or label, in the app's language).
 initLongPress((b) => (b.dataset.tip ? t(b.dataset.tip) : b.title || b.getAttribute('aria-label') || ''));

@@ -15,6 +15,8 @@ const opts = {
   ligatures: store.get('latinLigatures', 'on') === 'on',
   uAsV: store.get('latinUV', 'off') === 'on', // every u written v (U → V)
   jAsI: store.get('latinJI', 'off') === 'on', // every j written i (J → I)
+  leading: store.get('leading', 'normal'), // line spacing: tight, normal, loose
+  justify: store.get('justify', 'off') === 'on', // straight right edge
 };
 
 /** Where Latin appears: the Latin column and Latin headings, and the feast titles from DO. */
@@ -66,6 +68,10 @@ function applyFont() {
   else root.font = opts.font;
   if (opts.initials === 'normal') delete root.initials;
   else root.initials = opts.initials;
+  if (opts.leading === 'normal') delete root.leading;
+  else root.leading = opts.leading;
+  if (opts.justify) root.justify = 'on';
+  else delete root.justify;
 }
 
 function sync() {
@@ -76,6 +82,8 @@ function sync() {
   document.getElementById('latin-ligatures').checked = !opts.ligatures;
   document.getElementById('latin-uv').checked = opts.uAsV;
   document.getElementById('latin-ji').checked = opts.jAsI;
+  document.querySelectorAll('#leading button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.leading === opts.leading)));
+  document.getElementById('justify').checked = opts.justify;
 }
 
 /** `rerender` redraws the page from the original texts (needed to turn an option back off). */
@@ -102,6 +110,17 @@ export function initTypography(rerender) {
     applyFont();
     sync();
   }));
+  document.querySelectorAll('#leading button').forEach((b) => (b.onclick = () => {
+    opts.leading = b.dataset.leading;
+    store.set('leading', opts.leading);
+    applyFont();
+    sync();
+  }));
+  document.getElementById('justify').onchange = (e) => {
+    opts.justify = e.target.checked;
+    store.set('justify', opts.justify ? 'on' : 'off');
+    applyFont();
+  };
   document.getElementById('latin-accents').onchange = (e) => {
     opts.accents = !e.target.checked;
     store.set('latinAccents', opts.accents ? 'on' : 'off');
