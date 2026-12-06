@@ -164,3 +164,24 @@ export function initSettings() {
     }
   }));
 }
+
+// Settings → Default settings: forget every choice, but keep the bookmarks and reading places.
+const KEEP_KEYS = ['bookmarks', 'lastRead'];
+const reset = document.getElementById('reset-settings');
+if (reset) reset.onclick = () => {
+  if (!confirm(t('Restore every setting to how it was at first? Your bookmarks are kept.'))) return;
+  try {
+    const kept = KEEP_KEYS.map((k) => [k, localStorage.getItem(k)]);
+    localStorage.clear();
+    for (const [k, v] of kept) if (v !== null) localStorage.setItem(k, v);
+  } catch { /* storage unavailable */ }
+  location.href = location.pathname;
+};
+
+// Settings → Print: the page on screen as a Word document (web/js/docx.js, loaded when used).
+const docxGo = document.getElementById('docx-go');
+if (docxGo) docxGo.onclick = async () => {
+  const panel = document.getElementById('settings-panel');
+  const { saveDocx } = await import('./docx.js');
+  try { await saveDocx(); panel.close?.(); } catch (e) { $('print-status').textContent = e.message; }
+};

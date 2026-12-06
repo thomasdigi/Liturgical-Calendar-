@@ -8,8 +8,13 @@ import { rememberPlace } from './lastread.js';
 import { offlineHint } from './offline.js';
 import { markStructure, renderOutline } from './outline.js';
 import { $, COLORS, COLOR_NAMES, INFO_ICON, esc } from './util.js';
+import { rankHtml } from './ranks.js';
+import { asPriest, priestOn } from './priest.js';
+import { partActionsHtml, wirePartActions } from './bookmarks.js';
 import { fmtDate, t } from './ui.js';
 import { showLives } from './lives.js';
+import { addMartyrologyButton } from './martyrology.js';
+import { easter } from './easter.js';
 import { holyWeekChoiceHtml, holyWeekForm, holyWeekKey, loadOldHolyWeek, setHolyWeekForm } from './holyweek.js';
 
 /**
@@ -93,11 +98,17 @@ export function sectionsHtml(part, altPart, L, notes, prefix) {
       out.push(`<section class="marker" id="${sid}"${jump}>${head}</section>`); // e.g. "Gloria", "Credo" in the Mass
       return;
     }
-    const vn = vernacularOf(s, i, altPart);
+    let vn = vernacularOf(s, i, altPart);
+    let latin = s.latin;
+    // Said by a priest or deacon (Settings → Divine Office): "Dóminus vobíscum" in the Office.
+    if (state.view !== 'mass' && priestOn()) {
+      latin = asPriest(latin, hl);
+      vn = asPriest(vn, hl);
+    }
     // Line by line when the Latin and the translation have the same lines: in the interlinear
     // layout each line of Latin is then followed by its own translation (see style.css).
-    const lines = pairLines(s.latin, vn);
-    const la = lines ? lines[0].map((x, n) => `<div class="ln" style="--r:${2 * n + 2}">${x}</div>`).join('') : s.latin;
+    const lines = pairLines(latin, vn);
+    const la = lines ? lines[0].map((x, n) => `<div class="ln" style="--r:${2 * n + 2}">${x}</div>`).join('') : latin;
     const vv = lines ? lines[1].map((x, n) => `<div class="ln" style="--r:${2 * n + 3}">${x}</div>`).join('') : vn;
     const all = [cls, lines ? 'paired' : ''].filter(Boolean).join(' ');
     out.push(`<section id="${sid}"${jump}${all ? ` class="${all}"` : ''}>${head}<div class="col la" lang="la">${la}</div><div class="col vn" lang="${L.htmlLang}"${L.rtl ? ' dir="auto"' : ''}>${vv}</div></section>`);
@@ -116,7 +127,9 @@ export let pendingScroll = null; // a section to scroll to once drawn (from a se
 export async function render() {
   if (!day) return;
   const seq = ++renderSeq;
-  if (state.view === 'office' && !officeHours().includes(state.hour)) state.hour = officeHours()[0] ?? 'lauds';
+  // "All": every Hour of the day on one page (not when comparing).
+  const allHours = state.view === 'office' && state.hour === 'all' && !state.compare;
+  if (state.view === 'office' && !allHours && !officeHours().includes(state.hour)) state.hour = officeHours()[0] ?? 'lauds';
   const id = currentPartId();
   const shown = shownLangId();
   let main;
@@ -125,7 +138,7 @@ export async function render() {
   const oldHw = !!hwKey && holyWeekForm() === 'old';
   const stopSkeleton = skeletonAfter($('text'));
   try {
-    main = oldHw ? await oldHolyWeekPart(hwKey, shown, id) : await loadPart(shown, id);
+    main = oldHw ? await oldHolyWeekPart(hwKey, shown, id) : allHours ? await loadAllHours(shown) : await loadPart(shown, id);
     stopSkeleton();
   } catch {
     stopSkeleton();
@@ -152,7 +165,7 @@ export async function render() {
   // Chant: DO's chant edition has the same sections, with the Latin as notation (GABC).
   // Put each one in place of the Latin; keep the translation column.
   let chanted = false;
-  if (chanting()) {
+  if (chanting() && !allHours) {
     try {
       const gabc = await fetchPart(config.chant, main.part.id);
       if (gabc.length === main.part.sections.length) {
@@ -167,10 +180,32 @@ export async function render() {
   const h = state.view === 'mass' || state.office !== 'day' ? part.header : day.header;
   $('weekday').textContent = fmtDate(day.date, 'long');
   $('title').textContent = h.title;
-  $('rank').textContent = [h.rank, COLOR_NAMES[h.color] && t(COLOR_NAMES[h.color])].filter(Boolean).join(' · ');
+  $('rank').innerHTML = [rankHtml(h.rank), COLOR_NAMES[h.color] && esc(t(COLOR_NAMES[h.color]))].filter(Boolean).join(' · ');
   $('swatch').style.background = COLORS[h.color] || 'transparent';
   $('comm').textContent = h.commemorations.length ? `${t('Commemoration:')} ${h.commemorations.join('; ')}` : '';
+  // The Mass and the Office of a day are not always the same one (a Mass of another day, a votive Mass):
+  // say which the other is, quietly, when the titles differ.
+  const massTitle = day.parts?.find((x) => x.id === 'mass')?.header?.title;
+  const words = (x) => new Set(x.toLowerCase().split(/\s+/).filter((w) => w.length > 3));
+  const sameDay = (a, b) => { // the same day named a little differently ("Adventus" / "in Adventu")
+    if (!a || !b) return true;
+    const A = words(a), B = words(b);
+    let n = 0;
+    for (const w of A) if ([...B].some((v) => v.slice(0, 5) === w.slice(0, 5))) n++;
+    return n >= Math.min(A.size, B.size) * 0.6;
+  };
+  $('mass-from').textContent = state.view === 'mass' ? (sameDay(day.header.title, h.title) ? '' : `${t('Office of the day:')} ${day.header.title}`)
+    : (sameDay(day.header.title, massTitle) ? '' : `${t('Mass:')} ${massTitle}`);
+  // This evening's Vespers, when they are the First Vespers of tomorrow's feast (Office only).
+  const vesp = day.ordo?.office?.vespers;
+  $('vespers-note').textContent = state.view !== 'mass' && state.office === 'day' && vesp?.kind === 'first'
+    ? `${t('Vespers')}: ${t('First Vespers of {feast}', { feast: vesp.of })}` : '';
+  tenebraeNote();
   showLives(day, h);
+  addMartyrologyButton();
+  // The rules of the day are on the Sacristan page.
+  $('lifeline').insertAdjacentHTML('beforeend', `<button type="button" class="lifebtn" id="rules-btn">${esc(t('Rules of the day'))}</button>`);
+  $('rules-btn').onclick = () => window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'sacristan' } }));
   $('source-version').textContent = oldHw && state.version === 'op1962' ? `${t('Missal:')} Missale O.P. (1939).`
     : oldHw ? `${t('Missal:')} ${t('Divino Afflatu 1954')} (${t('Holy Week before 1955')}).`
     : state.view === 'mass' ? `${t('Missal:')} ${day.versionName.mass}.` : `${t('Breviary:')} ${day.versionName.office}.`;
@@ -187,6 +222,17 @@ export async function render() {
     b.disabled = !hours.includes(hr.id);
     b.setAttribute('aria-selected', String(hr.id === state.hour));
     b.onclick = () => { state.hour = hr.id; updateUrl(); render(); };
+    $('hours').append(b);
+  }
+  if (hours.length > 1 && !state.compare) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('role', 'tab');
+    b.className = 'hour-all';
+    b.textContent = t('All');
+    b.title = t('Every Hour on one page');
+    b.setAttribute('aria-selected', String(allHours));
+    b.onclick = () => { state.hour = 'all'; updateUrl(); render(); };
     $('hours').append(b);
   }
 
@@ -206,9 +252,13 @@ export async function render() {
   } else {
     // The prayer before the Office, when chosen (Settings → Divine Office); not in chant.
     const before = state.view !== 'mass' && !chanted && prayerBeforeOn() ? beforeOfficeHtml(L) : '';
-    $('text').innerHTML = (hwKey ? holyWeekChoiceHtml() : '') + title + before + sectionsHtml(part, altPart, L, notes, 's') +
+    const body = allHours
+      ? main.all.map((x, k) => `<h2 class="part-title"><span class="la">${x.part.title.latin}</span><span class="vn">${esc(t(x.part.title.label))}</span></h2>${k === 0 ? partActionsHtml() : ''}${sectionsHtml(x.part, x.altPart, L, notes, `a${k}-`)}`).join('')
+      : title + partActionsHtml() + before + sectionsHtml(part, altPart, L, notes, 's');
+    $('text').innerHTML = (hwKey ? holyWeekChoiceHtml() : '') + body +
       (oldHw && state.version === 'op1962' ? `<p class="hint hw-source">${esc(t('The rite before 1955, as printed in the Dominican Missal of 1939 (Latin transcribed by dominicanrite.com). English: Divinum Officium, the Douay-Rheims Bible and this site.'))}</p>`
         : oldHw ? `<p class="hint hw-source">${esc(t('The rite before 1955, as in the Roman Missal under the rubrics of 1954 (Divinum Officium).'))}</p>` : '');
+    wirePartActions();
     $('text').querySelectorAll('[data-hw-form]').forEach((b) => (b.onclick = () => { setHolyWeekForm(b.dataset.hwForm); render(); }));
   }
   document.body.classList.toggle('comparing', state.compare);
@@ -267,6 +317,13 @@ export async function render() {
   rememberPlace(); // this day's Mass or Hour, for next time
   prefetchNeighbours(shown, id); // the day before and after, so moving to them is instant
 }
+/** Every Hour of the day (the office on screen), loaded together, for the "All" tab. */
+async function loadAllHours(shown) {
+  const ids = officeHours().map((hr) => (state.office === 'day' ? hr : `${state.office}-${hr}`));
+  const all = await Promise.all(ids.map((pid) => loadPart(shown, pid)));
+  return { ...all[0], all: all.map((x) => ({ part: x.part, altPart: x.altPart })) };
+}
+
 /**
  * The rite of this day of Holy Week before 1955. 1962: the Mass of the 1954 version (in the language
  * shown if the site has it, else in English). Dominican: the 1939 Missal's, shaped like a built part.
@@ -282,3 +339,22 @@ async function oldHolyWeekPart(key, shown, id) {
 }
 
 export function setPendingScroll(value) { pendingScroll = value; }
+
+/**
+ * Wednesday to Friday of Holy Week: Tenebrae, the Matins and Lauds of the next day. The time is set
+ * by the decree of 1955 (Maxima Redemptionis, AAS 47 (1955) 838, n. 5), which binds the other Latin
+ * rites too as to the time.
+ */
+const AFTER_1955 = ['1962', 'op1962', 'm1963'];
+function tenebraeNote() {
+  const el = $('tenebrae-note');
+  const e = Date.parse(`${easter(+state.date.slice(0, 4))}T12:00:00Z`);
+  const n = Math.round((Date.parse(`${state.date}T12:00:00Z`) - e) / 864e5);
+  if (state.view === 'mass' || state.office !== 'day' || n < -4 || n > -2) { el.innerHTML = ''; return; }
+  const tomorrow = new Date(e + (n + 1) * 864e5).toISOString().slice(0, 10);
+  const why = AFTER_1955.includes(state.version)
+    ? t('Since 1955, in choir or in common, it is said in the morning, not the evening before; on Holy Thursday it may be said the evening before where the Chrism Mass is in the morning (decree of 1955, n. 5).')
+    : t('Before 1955 it was sung the evening before.');
+  el.innerHTML = `${esc(t('Tenebrae: the Matins and Lauds of tomorrow.'))} ${esc(why)} <button type="button" class="linklike" id="tenebrae-btn">${esc(t('Open tomorrow’s Matins ›'))}</button>`;
+  $('tenebrae-btn').onclick = () => window.dispatchEvent(new CustomEvent('open-hour', { detail: { date: tomorrow, hour: 'matins' } }));
+}

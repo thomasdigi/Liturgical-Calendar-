@@ -2,7 +2,8 @@
 // colour, Gloria, Credo, Preface, votive Masses…; Office: Matins, Lauds scheme, Vespers…).
 // The facts come from the day's index (`ordo`, computed at build time in src/ordo.ts).
 import { rulesOfDay } from './rules.js';
-import { COMMONS, cumSanctissima, martyrologySaints, newSaints, paschaltide } from './cumsanctissima.js';
+import { COMMONS, cumSanctissima, newSaints, paschaltide } from './cumsanctissima.js';
+import { openMartyrology } from './martyrology.js';
 import { fastMarks, fastText } from './calendar.js';
 import { fetchDay, summariesFor } from './data.js';
 import { comboLabel, shownLangId, state } from './state.js';
@@ -75,22 +76,27 @@ export async function renderSacristan() {
         ${row('After the Epistle', m.between ? esc(t(m.between)) : '')}
         ${m.sequence ? row('Sequence', t('Yes')) : ''}
         ${row('Commemorations', m.commemorations.length ? esc(m.commemorations.join('; ')) : '—')}
-        ${row('Votive Masses', esc(t(m.votive.status[0].toUpperCase() + m.votive.status.slice(1))), t(m.votive.note))}
         ${m.masses.length ? row('Masses today', m.masses.map(esc).join('<br>')) : ''}
       </dl>
       <p class="clinks"><button type="button" data-open="mass">${t('Open the Mass')}</button></p>
     </section>` : '';
   // Rules of the day (1962): the Masses that may be said, and notices.
   const rules = m ? rulesOfDay(state.date, m.rank, state.version, m.title) : null;
-  const mark = (ok) => (ok ? '<span class="rule-ok" aria-hidden="true">✓</span>' : '<span class="rule-no" aria-hidden="true">⦸</span>');
+  const mark = (ok) => (ok === 'check' ? '<span class="rule-check" aria-hidden="true">?</span>' : ok ? '<span class="rule-ok" aria-hidden="true">✓</span>' : '<span class="rule-no" aria-hidden="true">⦸</span>');
+  const num = (n) => `<span class="rule-n">${esc(/^can/.test(n) ? n : `n. ${n}`)}</span>`;
+  const OK_TEXT = { check: 'Depends', true: 'Permitted', false: 'Not permitted' };
+  const okText = (ok) => t(OK_TEXT[String(ok)]);
   const rulesHtml = rules ? `
     <section class="ccard">
-      <h2>${t('Rubrics for the Day')}</h2>
+      <details class="rules-fold">
+      <summary><h2>${t('Rubrics for the Day')}</h2><span class="rules-count">${((n) => (n ? t('{n} Masses permitted', { n }) : t('No other Masses permitted')))(rules.masses.filter((r) => r.ok === true).length)}${rules.notices.length ? ` · ${t(rules.notices.length === 1 ? '1 notice' : '{n} notices', { n: rules.notices.length })}` : ''}</span></summary>
       <ul class="rules">
-        ${rules.masses.map((r) => `<li class="${r.ok ? 'ok' : 'no'}">${mark(r.ok)} <span class="sr">${t(r.ok ? 'Permitted' : 'Not permitted')}:</span> ${esc(t(r.name))}${r.note ? `<span class="rule-note">${esc(t(r.note))}</span>` : ''}</li>`).join('')}
+        <li class="votive"><span class="rule-ok" aria-hidden="true">•</span> <span><b>${esc(t('Votive Masses'))}:</b> ${esc(t(rules.votive.text))} ${num(rules.votive.n)}</span></li>
+        ${rules.masses.map((r) => `<li class="${r.ok === true ? 'ok' : r.ok ? 'check' : 'no'}">${mark(r.ok)} <span class="sr">${okText(r.ok)}:</span> <span>${esc(t(r.name))} ${num(r.n)}</span>${r.note ? `<span class="rule-note">${[r.note].flat().filter(Boolean).map((x) => esc(t(x))).join(' ')}</span>` : ''}</li>`).join('')}
       </ul>
-      ${rules.notices.map((n) => `<p class="rule-notice">${esc(t(n))}</p>`).join('')}
-      <p class="cnote-foot">${t('The general rules of the 1960 rubrics and the 1917 Code; the bishop’s permissions and local law are not taken into account.')}</p>
+      ${rules.notices.map((n) => `<p class="rule-notice">${esc(t(n.text))} ${num(n.n)}</p>`).join('')}
+      <p class="cnote-foot">${t('Numbers: the General Rubrics of the Roman Missal (1960); “can.”: the 1917 Code of Canon Law. The general rules only: local feasts (title, dedication, patrons), exposition of the Blessed Sacrament, the conventual Mass and the bishop’s permissions are not taken into account.')} <a href="?page=devotion&amp;d=rubrics-mass">${t('Read the rubrics')}</a></p>
+      </details>
     </section>` : '';
   const vespers = f ? (f.vespers.kind === 'first' ? t('First Vespers of {feast}', { feast: esc(f.vespers.of) }) : t('Second Vespers')) : '';
   const officeHtml = f ? `
@@ -117,7 +123,9 @@ export async function renderSacristan() {
   const saintsHtml = m ? await saintsCard(m) : '';
   if (mine !== seq) return;
   out.innerHTML = `${fast}${massHtml}${officeHtml}
-    <p class="cnote-foot">${t('Summary drawn from Divinum Officium’s texts for this day. Votive Masses: the general rule for the day’s class; particular cases follow the rubrics.')}</p>${rulesHtml}${saintsHtml}`;
+    <p class="cnote-foot">${t('Summary drawn from Divinum Officium’s texts for this day.')}</p>${rulesHtml}${saintsHtml}`;
+  const cm = $('cs-mart');
+  if (cm) cm.onclick = openMartyrology;
 }
 
 /**
@@ -127,8 +135,6 @@ export async function renderSacristan() {
 async function saintsCard(m) {
   const cs = cumSanctissima(state.date, m, state.version);
   if (!cs) return '';
-  let saints = [];
-  try { saints = await martyrologySaints(state.date); } catch { /* offline: the list is left out */ }
   const lang = uiLang();
   const pasch = paschaltide(state.date);
   const swatch = (c) => `<span class="swatch" style="background:${COLORS[c]}" title="${esc(t(COLOR_NAMES[c]))}"></span>`;
@@ -140,17 +146,16 @@ async function saintsCard(m) {
     return `${swatch(c.color)} <span class="cs-mass">${esc(t(c.name))}${introit ? ` · <i lang="la">${esc(introit)}</i>` : ''} · ${esc(t(COLOR_NAMES[c.color]))}</span>`;
   };
   const fresh = newSaints(state.date);
-  // A saint already listed as canonized after 1960 isn't repeated from the Martyrology.
-  const base = (n) => n.replace(/^(St|Sts|Saint|Saints)\s+/i, '').split(',')[0].trim().toLowerCase();
-  const listed = new Set(fresh.map((s) => base(s.name.en)));
-  saints = saints.filter(([name]) => !listed.has(base(name)));
   const item = (name, how, latin = false) => `<li><span class="cs-name"${latin ? ' lang="la"' : ''}>${esc(name)}</span><span class="cs-how">${how}</span></li>`;
   // A commemorated feria of Advent, Lent or Passiontide, or an Ember day: violet; a martyr: red.
   const ownMass = (title) => {
-    const c = /feria|hebdomad|advent|quadrages|passion|quattuor|vigil/i.test(title) && !/^\s*(s\.|ss\.|sanct)/i.test(title) ? 'violet' : /mart/i.test(title) ? 'red' : 'white';
+    const c = /feria|hebdomad|advent|quadrages|passion|quattuor|vigil/i.test(title) && !/^\s*(s\.|ss\.|sanct)/i.test(title) ? 'violet'
+      : /mart|decollat/i.test(title) || (/apostol/i.test(title) && !/ioannis|joannis/i.test(title)) ? 'red' : 'white';
     return `${swatch(c)} <span class="cs-mass">${esc(t('Its own Mass in the Missal'))} · ${esc(t(COLOR_NAMES[c]))}</span>`;
   };
-  const coms = m.commemorations ?? [];
+  // On one of the 70 protected feasts only an impeded III class feast's Mass remains (303 a): not a feria's.
+  const isFeria = (c) => /feria|hebdomad|quattuor|adventus|quadrages|vigil/i.test(c) && !/^\s*(s\.|ss\.|sanct)/i.test(c);
+  const coms = (m.commemorations ?? []).filter((c) => !cs.impeded || !isFeria(c));
   const lists = [];
   if (cs.lentFeast) lists.push(`<h3>${t('The feast of the day')}</h3><ul class="cs-list">${item(cs.lentFeast, ownMass(cs.lentFeast), true)}</ul>`);
   if (cs.ok || cs.impeded) {
@@ -158,18 +163,19 @@ async function saintsCard(m) {
   }
   if (cs.ok) {
     if (fresh.length) lists.push(`<h3>${t('Canonized after 1960')}</h3><ul class="cs-list">${fresh.map((s) => item(`${s.name[lang] ?? s.name.en} (${s.year})`, mass(s.common))).join('')}</ul>`);
-    if (saints.length) lists.push(`<h3>${t('In the Roman Martyrology (2004) today ({n})', { n: saints.length })}</h3><ul class="cs-list">${saints.map(([name, code]) => item(name, mass(code))).join('')}</ul><p class="cs-src">${t('Roman Martyrology (2004): the saints, from the list of GCatholic. Blesseds are left out: their Mass needs a particular grant.')}</p>`);
+    // The saints and blesseds of the day in the Martyrology of the 1962 books (Divinum Officium's), not the 2004 one.
+    lists.push(`<h3>${t('In the Martyrology today')}</h3><p class="cs-src">${t('The Mass of any saint or blessed named in today’s Martyrology may be said, from the Common that fits, or a proper Mass “for certain places” (Rubrics of the Missal 302 c, 305).')}</p><p class="clinks"><button type="button" id="cs-mart">${t('Read the Martyrology')}</button></p>`);
   } else if (fresh.length) {
     lists.push(`<h3>${t('Canonized after 1960')}</h3><ul class="cs-list cs-not">${fresh.map((s) => item(`${s.name[lang] ?? s.name.en} (${s.year})`, `${t('Not today: the day does not allow it.')}`)).join('')}</ul>`);
   }
   return `
     <section class="ccard cs-card">
       <h2>${t('Masses of saints (Cum sanctissima)')}</h2>
-      <p class="cs-why ${cs.ok ? 'ok' : 'no'}">${cs.ok ? '<span class="rule-ok" aria-hidden="true">✓</span>' : '<span class="rule-no" aria-hidden="true">⦸</span>'} ${esc(t(cs.why))}</p>
+      <p class="cs-why ${cs.ok === true ? 'ok' : cs.ok ? 'check' : 'no'}">${cs.ok === 'check' ? '<span class="rule-check" aria-hidden="true">?</span>' : cs.ok ? '<span class="rule-ok" aria-hidden="true">✓</span>' : '<span class="rule-no" aria-hidden="true">⦸</span>'} ${esc(t(cs.why))}</p>
       <details class="cs-all">
         <summary>${t(cs.ok ? 'The Masses that may be said' : 'Details')}</summary>
         ${lists.join('')}
-        <p class="cnote-foot">${t('The Common of each saint of the Martyrology is read from its entry (Martyr, Bishop, Virgin…); where it isn’t certain, none is given. A proper Mass “for certain places” may be used instead of the Common. Not in churches with only one Mass when a conventual or Rogation Mass is due (Rubrics of the Missal 304).')}</p>
+        <p class="cnote-foot">${t('Not in churches with only one Mass when a conventual or Rogation Mass is due (Rubrics of the Missal 304).')}</p>
       </details>
     </section>`;
 }

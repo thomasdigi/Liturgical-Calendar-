@@ -2,8 +2,9 @@
 // Easter calculator: pick any year and see when Easter, Ash Wednesday, Pentecost… fall.
 // Computed (Gregorian Easter), so it works for any year from 1583, not only the dates on the site.
 import { computus } from './computus.js';
-import { state } from './state.js';
-import { $, esc } from './util.js';
+import { inRange, state } from './state.js';
+import { summariesFor } from './data.js';
+import { $, COLORS, esc } from './util.js';
 import { adventStart, easter, ringSvg, tapToDate } from './wheel.js';
 import { fmtDate, t } from './ui.js';
 
@@ -78,11 +79,83 @@ export function renderYear(onOpen) {
     ['Sundays after Epiphany', epiphanySundays],
     ['Sundays after Pentecost', pentecostSundays],
   ].map(([k, v]) => `<div><dt>${esc(t(k))}</dt><dd>${esc(String(v))}</dd></div>`).join('');
+  renderSeasons(year);
   $('year-sundays').textContent = t('{e} Sundays after Epiphany · {p} Sundays after Pentecost', { e: epiphanySundays, p: pentecostSundays });
   $('year-wheel').onclick = (e) => {
     const d = tapToDate(e, $('year-svg'), ring);
     if (d) onOpen(d);
   };
+}
+
+/**
+ * The seasons of the liturgical year whose Easter falls in `year`, as the 1960 rubrics define them
+ * (Rubricae generales nn. 71–77). Dates are whole days; a season that begins at First Vespers is
+ * shown from its first full day.
+ */
+export function seasons(year) {
+  const E = easter(year);
+  const advPrev = adventStart(year - 1);
+  const advNext = adventStart(year);
+  return [
+    { key: 'Advent', color: 'violet', from: advPrev, to: `${year - 1}-12-24` },
+    { key: 'Christmastide', color: 'white', from: `${year - 1}-12-25`, to: `${year}-01-13` },
+    { key: 'Time throughout the year', color: 'green', from: `${year}-01-14`, to: add(E, -64) },
+    { key: 'Septuagesima', color: 'violet', from: add(E, -63), to: add(E, -47) },
+    { key: 'Lent', color: 'violet', from: add(E, -46), to: add(E, -15) },
+    { key: 'Passiontide', color: 'violet', from: add(E, -14), to: add(E, -1) },
+    { key: 'Paschaltide', color: 'white', from: E, to: add(E, 55) },
+    { key: 'Time throughout the year', color: 'green', from: add(E, 56), to: add(advNext, -1) },
+  ];
+}
+
+/** When each antiphon of Our Lady is said after Compline (the Psalter of the Breviary). */
+export function marianAntiphons(year) {
+  const E = easter(year);
+  return [
+    { key: 'Alma Redemptoris Mater', from: adventStart(year - 1), to: `${year}-02-02` },
+    { key: 'Ave Regina caelorum', from: `${year}-02-02`, to: add(E, -4) },
+    { key: 'Regina caeli', from: E, to: add(E, 55) },
+    { key: 'Salve Regina', from: add(E, 56), to: add(adventStart(year), -1) },
+  ];
+}
+
+const span = (a, b) => `${fmtDate(a, 'medium')} – ${fmtDate(b, 'medium')}`;
+// Feasts of Our Lady: her name or title in the day's title (not the Saturday Office of Our Lady).
+const MARIAN = /Mari(æ|ae)|B\. ?M\. ?V|Beat(æ|ae) Virginis|Deiparæ|Immaculat|Assumptione|Annuntiatione|Purificatione|Visitatione|Septem Dolorum|Rosarii|Carmelo|Nivibus|Lourdes|Maternitatis/i;
+let bvmSeq = 0;
+async function bvmFeasts(year) {
+  const mine = ++bvmSeq;
+  const out = $('bvm-feasts');
+  const dates = [];
+  for (let d = `${year}-01-01`; d <= `${year}-12-31`; d = add(d, 1)) dates.push(d);
+  const usable = dates.filter(inRange);
+  if (!usable.length) { out.innerHTML = `<p class="hint">${esc(t('Not on this site for this year.'))}</p>`; return; }
+  const sums = await summariesFor(usable);
+  if (mine !== bvmSeq) return;
+  // Not saints who bear her name, nor St Joseph, St Anne or the Holy Family ("S. … B.M.V.").
+  const ours = (title) => MARIAN.test(title) && !/Sabbato|^S{1,2}\. |^Sanct(æ|ae) Famil/i.test(title);
+  // Her feasts, and her feasts that are only commemorated this year (impeded by a Sunday or a feria).
+  const feasts = sums.flatMap((s) => !s ? [] : ours(s.title) ? [s]
+    : (s.commemorations ?? []).filter(ours).map((c) => ({ ...s, title: c, comm: true })))
+    // A feast moved to another day is listed on that day only.
+    .filter((f, _, all) => !f.comm || !all.some((g) => !g.comm && g.title === f.title));
+  const months = new Map();
+  for (const f of feasts) {
+    const m = f.date.slice(0, 7);
+    if (!months.has(m)) months.set(m, []);
+    months.get(m).push(f);
+  }
+  out.innerHTML = feasts.length ? [...months].map(([m, list]) => `<h3>${esc(fmtDate(`${m}-01`, 'month'))}</h3><ul class="seasons">${list.map((f) =>
+    `<li><button type="button" data-date="${f.date}"><span class="dot" style="background:${COLORS[f.color] || 'transparent'}"></span><span class="mv-name"><span lang="la">${esc(f.title)}</span>${f.comm ? ` <small>(${esc(t('Commemoration'))})</small>` : ''}</span><span class="mv-date">${esc(fmtDate(f.date, 'dayMonth'))}</span></button></li>`).join('')}</ul>`).join('')
+    + (usable.length < dates.length ? `<p class="hint">${esc(t('Only the dates this site has.'))}</p>` : '')
+    : `<p class="hint">${esc(t('Not on this site for this year.'))}</p>`;
+}
+
+function renderSeasons(year) {
+  const row = (s) => `<li><button type="button" data-date="${s.from}"><span class="dot" style="background:${COLORS[s.color] || 'transparent'}"></span><span class="mv-name">${esc(t(s.key))}</span><span class="mv-date">${esc(span(s.from, s.to))}</span></button></li>`;
+  $('seasons').innerHTML = seasons(year).map(row).join('');
+  $('marian-ant').innerHTML = marianAntiphons(year).map((a) => row({ ...a, color: '' })).join('');
+  bvmFeasts(year);
 }
 
 export function initYear(onOpen) {
@@ -94,8 +167,9 @@ export function initYear(onOpen) {
   $('year-prev').onclick = () => set(shownYear - 1);
   $('year-next').onclick = () => set(shownYear + 1);
   $('year-input').onchange = (e) => set(Number(e.target.value));
-  $('moveable').addEventListener('click', (e) => {
+  for (const id of ['moveable', 'seasons', 'marian-ant', 'bvm-feasts']) $(id).addEventListener('click', (e) => {
     const b = e.target.closest('button[data-date]');
     if (b) onOpen(b.dataset.date);
   });
+  $('marian-ant-open').onclick = () => window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: 'appendix', appendix: 'antiphonae' } }));
 }

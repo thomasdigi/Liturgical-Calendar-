@@ -919,6 +919,13 @@ kbd { display: inline-block; min-width: 1.6em; padding: 1px 5px; border: 1px sol
 .mv-n:empty { border-color: transparent; }
 .mv-date { font: 14px var(--sans); color: var(--muted); white-space: nowrap; }
 .year-sundays { text-align: center; }
+.year-fold { margin: 14px 0; text-align: left; }
+.year-fold summary { cursor: pointer; font: 600 16px var(--sans); padding: 6px 0; }
+.year-fold h3 { font: 600 14px var(--sans); color: var(--muted); margin: 14px 0 0; }
+.seasons { list-style: none; margin: 8px 0; padding: 0; border-top: 1px solid var(--rule); }
+.seasons button { display: grid; grid-template-columns: 12px minmax(0, 1fr) auto; gap: 10px; align-items: center; width: 100%; padding: 9px 6px; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--rule); color: var(--ink); cursor: pointer; font: inherit; }
+.seasons button:hover { background: var(--tab-bg); }
+.seasons .dot { width: 10px; height: 10px; border-radius: 50%; }
 
 /* ---------- a feast's page ---------- */
 .feastpage { max-width: 720px; margin: 0 auto; text-align: center; }
@@ -1090,3 +1097,57 @@ header.top[hidden] { display: none; }
   .bkb-opts { border-right: 0; border-bottom: 1px solid var(--rule); max-height: 45dvh; }
 }
 .linklike { border: 0; background: none; padding: 0; font: inherit; color: var(--accent-ink, var(--accent)); text-decoration: underline; cursor: pointer; }
+
+/* "1st Friday" / "1st Saturday" in the month list */
+.firstmark { display: inline-block; margin: 0 6px 2px 0; padding: 0 8px; border: 1px solid var(--accent-ink, var(--rubric)); border-radius: 999px; font: 600 11px/1.6 var(--sans); letter-spacing: .03em; color: var(--accent-ink, var(--rubric)); cursor: pointer; vertical-align: middle; }
+.firstmark:hover, .firstmark:focus-visible { background: var(--accent-ink, var(--rubric)); color: var(--paper); }
+
+/* A rank you can tap for its meaning */
+.rankbtn { cursor: pointer; border-bottom: 1px dotted currentColor; }
+.rankbtn:focus-visible { outline: 2px solid var(--accent-ink, var(--rubric)); outline-offset: 2px; }
+
+/* Line spacing and justified text (Settings → Typography) */
+:root[data-leading="tight"] .text { line-height: 1.35; }
+:root[data-leading="loose"] .text { line-height: 1.85; }
+:root[data-justify="on"] .text .col { text-align: justify; hyphens: auto; }
+
+/* Bookmark and share, under the title of the Mass or Hour */
+.partactions { display: flex; justify-content: center; gap: 2px; margin: 0 0 6px; }
+.icon-btn.quiet { color: var(--muted); }
+.icon-btn.quiet[aria-pressed="true"], .icon-btn.quiet.done { color: var(--rubric); }
+.bm-list { list-style: none; padding: 0; margin: 8px 0; max-height: 60vh; overflow: auto; }
+.bm-list li { display: flex; align-items: center; gap: 6px; border-bottom: 1px solid var(--rule); }
+.bm-list a { flex: 1; padding: 10px 2px; color: var(--ink); text-decoration: none; }
+.bm-list .drawer-close { font-size: 22px; width: 36px; height: 36px; color: var(--muted); }
+
+/* Listen to the chant (▶ and speed above each piece of notation) */
+.chantplay { display: flex; justify-content: flex-end; gap: 2px; margin: 0 0 -6px; }
+.chantplay button { border: 0; background: none; color: var(--muted); font: 13px var(--sans); min-width: 34px; height: 30px; border-radius: 15px; cursor: pointer; }
+.chantplay button:hover { color: var(--rubric); }
+.chantplay .cp-play { font-size: 14px; color: var(--rubric); }
+@media print { .chantplay, .partactions { display: none; } }
+
+/* Month list: the week's name above each Sunday; commemorations marked + */
+.mweek { list-style: none; padding: 14px 4px 2px; font: 12px var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.mweek:first-child { padding-top: 2px; }
+.mweek i { font: italic 14px var(--serif); text-transform: none; letter-spacing: 0; margin-left: 4px; }
+.mt small .plus { color: var(--rubric); font-weight: 600; }
+
+/* Sacristan: the rules of the day fold away, with a count */
+.rules-fold > summary { list-style: none; cursor: pointer; display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px; }
+.rules-fold > summary::-webkit-details-marker { display: none; }
+.rules-fold > summary h2 { margin: 0; }
+.rules-fold > summary::after { content: '›'; margin-left: auto; font-size: 20px; color: var(--muted); transition: transform .15s; }
+.rules-fold[open] > summary::after { transform: rotate(90deg); }
+.rules-count { font: 12px var(--sans); color: var(--muted); border: 1px solid var(--rule); border-radius: 10px; padding: 1px 8px; }
+
+/* Menu: one quiet line under each item saying what it is */
+.mi-desc { display: block; font: 12.5px/1.3 var(--sans); color: var(--muted); margin-top: 2px; font-weight: normal; }
+.menu-group > summary { flex-wrap: wrap; }
+.menu-group > summary::after { order: 2; }
+.menu-group > summary .mi-desc { order: 3; flex-basis: 100%; }
+.rule-check { color: var(--muted); font-weight: 700; }
+.rule-n { font: 12px var(--sans); color: var(--muted); white-space: nowrap; }
+
+.weekmore { margin: -10px 0 14px; text-align: right; font: 13px var(--sans); }
+.cnote-foot a { color: var(--accent-ink); }

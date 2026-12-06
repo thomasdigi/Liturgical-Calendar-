@@ -463,4 +463,10 @@ export const APPENDIX = [
   ['gratiarum-actio', m('Gratiarum actio post Missam', 'Thanksgiving after Mass', 'Danksagung nach der Messe', 'Action de grâces après la Messe', 'Acción de gracias después de la Misa', 'Ação de graças depois da Missa')],
   ['poenitentiales', m('Septem Psalmi Poenitentiales', 'The Seven Penitential Psalms', 'Die sieben Bußpsalmen', 'Les sept Psaumes de la pénitence', 'Los siete Salmos penitenciales', 'Os sete Salmos penitenciais')],
   ['graduales', m('Psalmi Graduales', 'The Gradual Psalms', 'Die Stufenpsalmen', 'Les Psaumes graduels', 'Los Salmos graduales', 'Os Salmos graduais')],
+  ['litaniae', m('Litaniæ Sanctorum', 'The Litany of the Saints', 'Allerheiligenlitanei', 'Litanie des Saints', 'Letanía de los Santos', 'Ladainha de Todos os Santos')],
+  ['hymni', m('Veni Creator · Te Deum · Anima Christi', 'Veni Creator · Te Deum · Anima Christi', 'Veni Creator · Te Deum · Anima Christi', 'Veni Creator · Te Deum · Anima Christi', 'Veni Creator · Te Deum · Anima Christi', 'Veni Creator · Te Deum · Anima Christi')],
+  ['antiphonae', m('Antiphonæ finales B. Mariæ Virginis', 'The Antiphons of Our Lady', 'Die Marianischen Antiphonen', 'Les Antiennes à la Vierge', 'Las Antífonas de la Virgen', 'As Antífonas de Nossa Senhora')],
+  ['benedictio-mensae', m('Benedictio mensæ', 'Blessing at table', 'Tischsegen', 'Bénédicité et grâces', 'Bendición de la mesa', 'Bênção da mesa')],
+  ['itinerarium', m('Itinerarium Clericorum', 'Prayers before a journey', 'Reisegebet', 'Prière avant un voyage', 'Oración antes de un viaje', 'Oração antes de uma viagem')],
+  ['commendatio', m('Ordo Commendationis Animæ', 'Commendation of a departing soul', 'Empfehlung der Seele des Sterbenden', 'Recommandation de l’âme', 'Recomendación del alma', 'Encomendação da alma')],
 ];

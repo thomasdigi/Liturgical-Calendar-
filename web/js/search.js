@@ -1,8 +1,8 @@
 // Search across the texts.
-import { getJson } from './data.js';
+import { getJson, summariesFor } from './data.js';
 import { findFeasts } from './feasts.js';
-import { avail, built, config, lang, state } from './state.js';
-import { $, addMonths, esc, monthOf, store } from './util.js';
+import { avail, built, config, inRange, lang, state } from './state.js';
+import { $, addMonths, esc, isoToday, monthOf, shift, store } from './util.js';
 import { fmtDate, t } from './ui.js';
 import { fromHebrew, hebrewNumbering } from './psalms.js';
 
@@ -189,8 +189,9 @@ let feastSeq = 0;
 export async function runFeastSearch() {
   const mine = ++feastSeq;
   const q = $('q').value.trim();
-  const found = q.length >= 3 ? await findFeasts(q) : [];
+  const found = q.length >= 3 ? await findFeasts(q) : q ? [] : await comingFeasts();
   if (mine !== feastSeq) return;
+  $('feasthits-title').textContent = t(q ? 'Feasts and saints' : 'Coming feasts');
   $('feasthits').hidden = !found.length;
   $('feastlist').innerHTML = found.map((f) => {
     return `<li><button type="button" data-date="${f.date}">
@@ -199,6 +200,15 @@ export async function runFeastSearch() {
       ${f.also ? `<span class="falso rlatin">${t('Com.')} ${esc(f.also)}</span>` : ''}
       <span class="frank">${esc(f.rank)}</span></button></li>`;
   }).join('');
+}
+
+/** Before anything is typed: the great feasts of the next six weeks (I and II class). */
+async function comingFeasts() {
+  const from = isoToday() > state.date ? isoToday() : state.date;
+  const dates = Array.from({ length: 42 }, (_, i) => shift(from, i));
+  const sums = await summariesFor(dates);
+  return sums.filter((s) => s && inRange(s.date) && /\bI{1,2}\. classis/.test(s.rank)).slice(0, 5)
+    .map((s) => ({ date: s.date, title: s.title, rank: s.rank, also: '' }));
 }
 
 export function renderHits(hits) {

@@ -30,6 +30,8 @@
       if (localStorage.getItem('a11yContrast') === 'on') document.documentElement.dataset.contrast = 'high';
       if (localStorage.getItem('a11yDyslexia') === 'on') document.documentElement.dataset.dyslexia = 'on';
       if (localStorage.getItem('a11yMotion') === 'on') document.documentElement.dataset.motion = 'reduce';
+      const ld = localStorage.getItem('leading'); if (ld === 'tight' || ld === 'loose') document.documentElement.dataset.leading = ld;
+      if (localStorage.getItem('justify') === 'on') document.documentElement.dataset.justify = 'on';
       const i = localStorage.getItem('initials'); if (i === 'off' || i === 'fancy') document.documentElement.dataset.initials = i;
       // The app's dictionary, if not English: start loading it with the scripts.
       const u = localStorage.getItem('uiLang');
@@ -159,6 +161,9 @@
       </div>
       <ol class="moveable" id="moveable"></ol>
       <p class="hint year-sundays" id="year-sundays"></p>
+      <details class="year-fold"><summary>Seasons</summary><ul class="seasons" id="seasons"></ul><p class="hint">The seasons as the rubrics of 1960 define them (General Rubrics, nn. 71–77).</p></details>
+      <details class="year-fold"><summary>Antiphons of Our Lady</summary><ul class="seasons" id="marian-ant"></ul><p class="hint">Each begins at First Vespers of its first day; the Ave Regina caelorum, at Compline of 2 February. </p><p class="hint"><button type="button" class="linklike" id="marian-ant-open">The antiphons, in Latin and English ›</button></p></details>
+      <details class="year-fold" id="bvm-fold"><summary>Feasts of Our Lady</summary><div id="bvm-feasts"></div></details>
       <h2 class="computus-title">Computus</h2>
       <dl class="computus" id="computus"></dl>
     </section>
@@ -232,12 +237,16 @@
       <h1 id="title" tabindex="0" role="link" title="About this feast" data-tip="About this feast: its dates and its rank in each version">Loading…</h1>
       <p class="meta"><span class="swatch" id="swatch"></span><span id="rank"></span></p>
       <p class="comm" id="comm"></p>
+      <p class="comm" id="mass-from"></p>
+      <p class="comm" id="vespers-note"></p>
+      <p class="comm" id="tenebrae-note"></p>
       <p class="lifeline" id="lifeline" hidden></p>
       <p class="fastline" id="fastline" hidden></p>
       <p class="novenaline" id="novenaline" hidden></p>
     </section>
 
     <nav class="week" id="week" aria-label="This week"></nav>
+    <p class="weekmore"><button type="button" class="linklike" id="week-month">Whole month ›</button></p>
 
     <div class="view seg big" id="view" role="group" aria-label="Mass or Office">
       <button type="button" data-view="mass" aria-pressed="false" data-tip="The Mass of the day">Mass</button>
@@ -300,6 +309,19 @@
     <span id="source-version"></span>
     <span class="report-line">Found a mistake? <a data-report="mail" href="mailto:thomasdigi2@gmail.com">Report it</a>.</span>
   </footer>
+
+  <dialog id="mart-dialog" class="info-dialog" aria-labelledby="mart-title">
+    <h2 id="mart-title">Martyrology</h2>
+    <p class="hint">The saints of this day in the Roman Martyrology, as read at Prime the day before.</p>
+    <div class="text both" id="mart-body"></div>
+    <div class="info-actions"><button type="button" id="mart-close">Done</button></div>
+  </dialog>
+
+  <dialog id="bm-dialog" class="info-dialog" aria-labelledby="bm-title">
+    <h2 id="bm-title">Bookmarks</h2>
+    <ul class="bm-list" id="bm-list"></ul>
+    <div class="info-actions"><button type="button" id="bm-close">Done</button></div>
+  </dialog>
 
   <dialog id="info" class="info-dialog" aria-labelledby="info-title">
     <form method="dialog">
@@ -400,27 +422,28 @@
     </div>
     <div class="drawer-body">
       <nav class="menu-list" aria-label="Menu">
-        <button type="button" class="menu-item" data-menu-page="day">Home</button>
-        <button type="button" class="menu-item" data-menu-page="sacristan">Sacristan</button>
+        <button type="button" class="menu-item" data-menu-page="day">Home<span class="mi-desc">The day: its Mass and Office</span></button>
+        <button type="button" class="menu-item" id="bookmarks-open" hidden>Bookmarks<span class="mi-desc">The Masses and Hours you starred</span></button>
+        <button type="button" class="menu-item" data-menu-page="sacristan">Sacristan<span class="mi-desc">The day’s rules at a glance: rank, colour, Gloria, Credo</span></button>
         <details class="menu-group" id="devotions">
-          <summary>Devotions</summary>
+          <summary>Devotions<span class="mi-desc">Rosary, Stations, Angelus and more</span></summary>
           <button type="button" class="menu-item" data-devotion="rosary">Rosary</button>
           <button type="button" class="menu-item" data-devotion="mercy">Divine Mercy</button>
           <button type="button" class="menu-item" data-devotion="stations">Stations of the Cross</button>
           <button type="button" class="menu-item" data-devotion="via-petri" lang="la">Via Petri</button>
           <button type="button" class="menu-item" data-devotion="angelus" lang="la">Angelus</button>
         </details>
-        <button type="button" class="menu-item" data-votive="">Votive Masses</button>
-        <button type="button" class="menu-item bkb-open">Booklet builder</button>
+        <button type="button" class="menu-item" data-votive="">Votive Masses<span class="mi-desc">For a devotion or an intention, and for the dead</span></button>
+        <button type="button" class="menu-item bkb-open">Booklet builder<span class="mi-desc">Print a Sunday or a week, with a preview</span></button>
         <details class="menu-group" id="rubrics">
-          <summary>Rubrics</summary>
+          <summary>Rubrics<span class="mi-desc">The rules of the Missal and the Breviary</span></summary>
           <button type="button" class="menu-item" data-devotion="rubrics-mass">Mass rubrics</button>
           <button type="button" class="menu-item" data-devotion="rubrics-op-mass" hidden>Dominican Mass rubrics</button>
           <button type="button" class="menu-item" data-devotion="rubrics-office">Office rubrics</button>
           <button type="button" class="menu-item" data-devotion="rubrics-monastic" hidden>Monastic Office rubrics</button>
           <button type="button" class="menu-item" data-devotion="rubrics-office-old" hidden>Office rubrics (before 1955)</button>
         </details>
-        <button type="button" class="menu-item" data-devotion="appendix">Breviary appendix</button>
+        <button type="button" class="menu-item" data-devotion="appendix">Breviary appendix<span class="mi-desc">Prayers before and after Office and Mass, the psalms</span></button>
       </nav>
     </div>
   </dialog>
@@ -453,7 +476,7 @@
       <section aria-labelledby="set-typography">
         <h3 id="set-typography">Typography</h3>
         <details class="submenu" id="typography">
-          <summary>Typeface, accents and ligatures</summary>
+          <summary>Typeface, spacing, accents and ligatures</summary>
           <p class="sublabel">Typeface</p>
           <!-- A button showing the typeface chosen; it opens the list of typefaces, each shown in itself -->
           <details class="fontdrop" id="fontdrop">
@@ -472,6 +495,13 @@
             <button type="button" data-initials="fancy" aria-pressed="false">Medieval</button>
           </div>
           <p class="initials-demo" aria-hidden="true"><span class="initial">G</span>lória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.</p>
+          <p class="sublabel">Line spacing</p>
+          <div class="seg" id="leading" role="group" aria-label="Line spacing">
+            <button type="button" data-leading="tight" aria-pressed="false">Tight</button>
+            <button type="button" data-leading="normal" aria-pressed="true">Normal</button>
+            <button type="button" data-leading="loose" aria-pressed="false">Loose</button>
+          </div>
+          <label class="check"><input type="checkbox" id="justify"> Justified (straight right edge)</label>
           <p class="sublabel">Latin text</p>
           <label class="check"><input type="checkbox" id="latin-accents"> No accents (Dóminus → Dominus)</label>
           <label class="check"><input type="checkbox" id="latin-ligatures"> No ligatures (æ, œ → ae, oe)</label>
@@ -492,6 +522,8 @@
         <h3 id="set-office">Divine Office</h3>
         <label class="check"><input type="checkbox" id="before-office"> Prayer before the Office (Aperi, Domine)</label>
         <p class="hint">Shown before each Hour, as the Breviary gives it. Off unless chosen.</p>
+        <label class="check"><input type="checkbox" id="priest-on"> Said by a priest or deacon</label>
+        <p class="hint">Then “Dóminus vobíscum” is said where one praying alone says “Dómine, exáudi oratiónem meam”.</p>
       </section>
 
       <section aria-labelledby="set-novenas">
@@ -583,7 +615,7 @@
               <option value="both">Mass and Office</option><option value="mass">Mass only</option><option value="office">Office only</option>
             </select></label>
           </div>
-          <p><button type="button" class="primary print-go">Print this page</button></p>
+          <p><button type="button" class="primary print-go">Print this page</button> <button type="button" class="linklike" id="docx-go">Save as a Word document</button></p>
           <p class="hint" id="print-status" aria-live="polite"></p>
           <p class="hint">For more choices (the dates, the paper size, the layout) with a preview: <button type="button" class="linklike bkb-open">Booklet builder</button></p>
         </div>
@@ -627,6 +659,12 @@
           <a class="btn btn-quiet" data-report="issue" href="https://github.com/thomasdigi/Liturgical-Calendar-/issues" target="_blank" rel="noopener">Report on GitHub</a>
         </p>
         <p class="hint">GitHub needs a free account; its list of reports is public, so you can follow when a mistake is fixed.</p>
+      </section>
+
+      <section aria-labelledby="set-reset">
+        <h3 id="set-reset">Default settings</h3>
+        <p><button type="button" id="reset-settings" class="btn-quiet linklike">Restore the default settings</button></p>
+        <p class="hint">Your bookmarks and the places you were reading are kept.</p>
       </section>
 
       <section aria-labelledby="set-about">

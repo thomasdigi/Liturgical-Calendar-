@@ -1,0 +1,278 @@
+# Prayers of the Breviary appendix that Divinum Officium has in Latin only
+# (horas/Latin/Appendix/*.txt). Latin: Divinum Officium's, with its misprints corrected.
+# English: this site's own translation from the Latin.
+#
+# Format (read by scripts/appendix.ts): "== id" starts a part; each line is "Latin | English";
+# "#" a heading, "!" a rubric, "V." "R." versicle and response, a blank line a new paragraph;
+# "&psalm N" puts in Psalm N (Divinum Officium's numbering; 231 = the Benedictus), with Glória Patri;
+# "&pater" the Our Father said silently, then Et ne nos indúcas.
+
+== benedictio-mensae
+# Ante prandium | Before dinner
+! Sacerdos incipit: | The priest begins:
+Benedícite. | Bless ye.
+! Et alii repetunt: | And the others repeat:
+Benedícite. | Bless ye.
+
+V. Óculi ómnium in te sperant, Dómine, * et tu das escam illórum in témpore opportúno. Áperis tu manum tuam, * et imples omne ánimal benedictióne. | V. The eyes of all hope in thee, O Lord, * and thou givest them meat in due season. Thou openest thy hand, * and fillest every living creature with blessing.
+Glória Patri, et Fílio, * et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, * et in sǽcula sæculórum. Amen. | Glory be to the Father, and to the Son, * and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, * world without end. Amen.
+&pater
+
+! Sacerdos dicit: | The priest says:
+Orémus. Bénedic, Dómine, nos et hæc tua dona, quæ de tua largitáte sumus sumptúri. Per Christum Dóminum nostrum. | Let us pray. Bless us, O Lord, and these thy gifts, which we are about to receive from thy bounty. Through Christ our Lord.
+R. Amen. | R. Amen.
+! Deinde Lector: | Then the reader:
+Jube, domne, benedícere. | Pray, father, a blessing.
+! Benedictio: | The blessing:
+Mensæ cæléstis partícipes fáciat nos Rex ætérnæ glóriæ. | May the King of eternal glory make us partakers of the heavenly table.
+R. Amen. | R. Amen.
+
+# Post prandium | After dinner
+! Lector, finita lectione: | The reader, at the end of the reading:
+Tu autem, Dómine, miserére nobis. | But thou, O Lord, have mercy on us.
+R. Deo grátias. | R. Thanks be to God.
+! Omnes surgunt, et Sacerdos incipit: | All rise, and the priest begins:
+V. Confiteántur tibi, Dómine, ómnia ópera tua. | V. Let all thy works praise thee, O Lord.
+R. Et Sancti tui benedícant tibi. | R. And let thy saints bless thee.
+Glória Patri, et Fílio, * et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, * et in sǽcula sæculórum. Amen. | Glory be to the Father, and to the Son, * and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, * world without end. Amen.
+! Sacerdos absolute dicit: | The priest says, without Let us pray:
+Ágimus tibi grátias, omnípotens Deus, pro univérsis benefíciis tuis: Qui vivis et regnas in sǽcula sæculórum. | We give thee thanks, almighty God, for all thy benefits: who livest and reignest world without end.
+R. Amen. | R. Amen.
+! Deinde alternatim dicitur Psalmus 50; in tempore Nativitatis Ps. 97, in tempore Paschali Ps. 117, ab Ascensione Ps. 46, in octava Pentecostes Ps. 47. | Then Psalm 50 is said alternately; at Christmastide Ps. 97, in Paschaltide Ps. 117, from the Ascension Ps. 46, in the octave of Pentecost Ps. 47.
+&psalm 50
+&pater
+
+V. Dispérsit, dedit paupéribus. | V. He hath distributed, he hath given to the poor.
+R. Justítia ejus manet in sǽculum sǽculi. | R. His justice remaineth for ever and ever.
+V. Benedícam Dóminum in omni témpore. | V. I will bless the Lord at all times.
+R. Semper laus ejus in ore meo. | R. His praise shall be always in my mouth.
+V. In Dómino laudábitur ánima mea. | V. In the Lord shall my soul be praised.
+R. Áudiant mansuéti, et læténtur. | R. Let the meek hear and rejoice.
+V. Magnificáte Dóminum mecum. | V. O magnify the Lord with me.
+R. Et exaltémus nomen ejus in idípsum. | R. And let us extol his name together.
+V. Sit nomen Dómini benedíctum. | V. Blessed be the name of the Lord.
+R. Ex hoc nunc et usque in sǽculum. | R. From henceforth now and for ever.
+! Deinde sine Orémus: | Then, without Let us pray:
+Retribúere dignáre, Dómine, ómnibus nobis bona faciéntibus propter nomen tuum vitam ætérnam. | Vouchsafe, O Lord, to reward with eternal life all those who do us good for thy name's sake.
+R. Amen. | R. Amen.
+V. Benedicámus Dómino. | V. Let us bless the Lord.
+R. Deo grátias. | R. Thanks be to God.
+V. Fidélium ánimæ per misericórdiam Dei requiéscant in pace. | V. May the souls of the faithful departed, through the mercy of God, rest in peace.
+R. Amen. | R. Amen.
+! Pater noster totum secreto. Quo finito, dicit Sacerdos: | The Our Father, all in silence. Then the priest says:
+V. Deus det nobis suam pacem. | V. May God give us his peace.
+R. Amen. | R. Amen.
+
+# Ad cenam | At supper
+! Omnia ut ante prandium, præter Versum et Benedictionem: | All as before dinner, except the verse and the blessing:
+V. Edent páuperes, et saturabúntur, et laudábunt Dóminum, qui requírunt eum: * vivent corda eórum in sǽculum sǽculi. | V. The poor shall eat and shall be filled, and they shall praise the Lord that seek him: * their hearts shall live for ever and ever.
+Benedictio: Ad cenam vitæ ætérnæ perdúcat nos Rex ætérnæ glóriæ. | The blessing: May the King of eternal glory bring us to the supper of life everlasting.
+R. Amen. | R. Amen.
+
+# Post cenam | After supper
+! Omnia ut post prandium, præter hæc: | All as after dinner, except these:
+V. Memóriam fecit mirabílium suórum miséricors et miserátor Dóminus: | V. The merciful and gracious Lord hath made a remembrance of his wonderful works:
+R. Escam dedit timéntibus se. | R. He hath given food to them that fear him.
+Benedíctus Deus in donis suis, et sanctus in ómnibus opéribus suis: Qui vivit et regnat in sǽcula sæculórum. | Blessed be God in his gifts, and holy in all his works: who liveth and reigneth world without end.
+R. Amen. | R. Amen.
+! Loco Psalmi 50 dicitur Psalmus 116. | Instead of Psalm 50, Psalm 116 is said.
+&psalm 116
+
+! Textus Latinus ex Divino Officio. | The Latin from Divinum Officium; the English translated for this site.
+
+== itinerarium
+! Clericus, in ipso itineris ingressu, si solus fuerit, dicat quæ sequuntur in singulari; si cum sociis, in plurali. | A cleric, as he sets out on a journey, says the following in the singular if alone, in the plural if with companions.
+Ant. In viam pacis * et prosperitátis dírigat nos omnípotens et miséricors Dóminus: et Angelus Ráphael comitétur nobíscum in via, ut cum pace, salúte et gáudio revertámur ad própria. | Ant. May the almighty and merciful Lord direct us into the way of peace * and prosperity: and may the Angel Raphael accompany us on the way, that we may return home in peace, health and joy.
+&psalm 231
+Ant. In viam pacis * et prosperitátis dírigat nos omnípotens et miséricors Dóminus: et Angelus Ráphael comitétur nobíscum in via, ut cum pace, salúte et gáudio revertámur ad própria. | Ant. May the almighty and merciful Lord direct us into the way of peace * and prosperity: and may the Angel Raphael accompany us on the way, that we may return home in peace, health and joy.
+
+Kýrie, eléison. Christe, eléison. Kýrie, eléison. | Lord, have mercy. Christ, have mercy. Lord, have mercy.
+&pater
+V. Salvos fac servos tuos. | V. Save thy servants.
+R. Deus meus, sperántes in te. | R. Who hope in thee, O my God.
+V. Mitte nobis, Dómine, auxílium de sancto. | V. Send us help, O Lord, from the sanctuary.
+R. Et de Sion tuére nos. | R. And defend us out of Sion.
+V. Esto nobis, Dómine, turris fortitúdinis. | V. Be unto us, O Lord, a tower of strength.
+R. A fácie inimíci. | R. From the face of the enemy.
+V. Nihil profíciat inimícus in nobis. | V. Let the enemy have no advantage over us.
+R. Et fílius iniquitátis non appónat nocére nobis. | R. Nor the son of iniquity have power to hurt us.
+V. Benedíctus Dóminus die quotídie. | V. Blessed be the Lord day by day.
+R. Prósperum iter fáciat nobis Deus salutárium nostrórum. | R. May the God of our salvation make our journey prosperous.
+V. Vias tuas, Dómine, demónstra nobis. | V. Show us thy ways, O Lord.
+R. Et sémitas tuas édoce nos. | R. And teach us thy paths.
+V. Útinam dirigántur viæ nostræ. | V. O that our ways may be directed.
+R. Ad custodiéndas justificatiónes tuas. | R. To keep thy justifications.
+V. Erunt prava in dirécta. | V. The crooked ways shall be made straight.
+R. Et áspera in vias planas. | R. And the rough ways plain.
+V. Ángelis suis Deus mandávit de te. | V. God hath given his angels charge over thee.
+R. Ut custódiant te in ómnibus viis tuis. | R. To keep thee in all thy ways.
+V. Dómine, exáudi oratiónem meam. | V. O Lord, hear my prayer.
+R. Et clamor meus ad te véniat. | R. And let my cry come unto thee.
+V. Dóminus vobíscum. | V. The Lord be with you.
+R. Et cum spíritu tuo. | R. And with thy spirit.
+
+Orémus. | Let us pray.
+Deus, qui fílios Israël per maris médium sicco vestígio ire fecísti, quique tribus Magis iter ad te stella duce pandísti: tríbue nobis, quǽsumus, iter prósperum tempúsque tranquíllum; ut, Angelo tuo sancto cómite, ad eum, quo pérgimus, locum, ac demum ad ætérnæ salútis portum perveníre felíciter valeámus. | O God, who didst make the children of Israel to go dry-shod through the midst of the sea, and who didst open to the three Wise Men the way to thee by the leading of a star: grant us, we beseech thee, a prosperous journey and a time of calm; that, with thy holy Angel for our companion, we may happily come to the place whither we are going, and at length to the haven of everlasting salvation.
+Deus, qui Ábraham púerum tuum, de Ur Chaldæórum edúctum, per omnes suæ peregrinatiónis vias illǽsum custodísti: quǽsumus; ut nos fámulos tuos custodíre dignéris: esto nobis, Dómine, in procínctu suffrágium, in via solátium, in æstu umbráculum, in plúvia et frígore teguméntum, in lassitúdine vehículum, in adversitáte præsídium, in lúbrico báculus, in naufrágio portus: ut, te duce, quo téndimus, próspere perveniámus, et demum incólumes ad própria redeámus. | O God, who didst bring thy servant Abraham out of Ur of the Chaldees, and didst keep him unharmed in all the ways of his pilgrimage: we beseech thee to vouchsafe to keep us thy servants also. Be unto us, O Lord, a help when we set out, comfort on the way, shade in the heat, shelter in the rain and cold, a carriage in weariness, a defence in adversity, a staff on slippery ground, a harbour in shipwreck: that under thy guidance we may happily reach the place whither we are going, and at length return home in safety.
+Adésto, quǽsumus, Dómine, supplicatiónibus nostris: et viam famulórum tuórum in salútis tuæ prosperitáte dispóne; ut inter omnes viæ et vitæ hujus varietátes tuo semper protegámur auxílio. | Give ear, we beseech thee, O Lord, to our prayers, and order the way of thy servants in the prosperity of thy salvation: that among all the changes of this way and of this life we may ever be protected by thy help.
+Præsta, quǽsumus, omnípotens Deus: ut família tua per viam salútis incédat; et, beáti Joánnis Præcursóris hortaménta sectándo, ad eum, quem prædíxit, secúra pervéniat, Dóminum nostrum Jesum Christum Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. | Grant, we beseech thee, almighty God, that thy household may walk in the way of salvation, and, following the exhortations of blessed John the Forerunner, may come safely to him whom he foretold, our Lord Jesus Christ, thy Son: who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.
+R. Amen. | R. Amen.
+V. Procedámus in pace. | V. Let us go forth in peace.
+R. In nómine Dómini. Amen. | R. In the name of the Lord. Amen.
+
+! Textus Latinus ex Divino Officio. | The Latin from Divinum Officium; the English translated for this site.
+
+== commendatio
+! Primum dicuntur Litaniæ breves in hunc modum. (Pro muliere dicitur ea, eam, etc.) | First the short Litany is said in this way. (For a woman: her, etc.)
+Kýrie, eléison. Christe, eléison. Kýrie, eléison. | Lord, have mercy. Christ, have mercy. Lord, have mercy.
+Sancta María, ora pro eo. | Holy Mary, pray for him.
+Omnes sancti Ángeli et Archángeli, oráte pro eo. | All ye holy Angels and Archangels, pray for him.
+Sancte Abel, ora pro eo. | Holy Abel, pray for him.
+Omnis chorus Justórum, ora pro eo. | All ye choir of the Just, pray for him.
+Sancte Ábraham, ora pro eo. | Holy Abraham, pray for him.
+Sancte Joánnes Baptísta, ora pro eo. | Saint John the Baptist, pray for him.
+Sancte Joseph, ora pro eo. | Saint Joseph, pray for him.
+Omnes sancti Patriárchæ et Prophétæ, oráte pro eo. | All ye holy Patriarchs and Prophets, pray for him.
+Sancte Petre, ora pro eo. | Saint Peter, pray for him.
+Sancte Paule, ora pro eo. | Saint Paul, pray for him.
+Sancte Andréa, ora pro eo. | Saint Andrew, pray for him.
+Sancte Joánnes, ora pro eo. | Saint John, pray for him.
+Omnes sancti Apóstoli et Evangelístæ, oráte pro eo. | All ye holy Apostles and Evangelists, pray for him.
+Omnes sancti Discípuli Dómini, oráte pro eo. | All ye holy Disciples of the Lord, pray for him.
+Omnes sancti Innocéntes, oráte pro eo. | All ye holy Innocents, pray for him.
+Sancte Stéphane, ora pro eo. | Saint Stephen, pray for him.
+Sancte Laurénti, ora pro eo. | Saint Lawrence, pray for him.
+Omnes sancti Mártyres, oráte pro eo. | All ye holy Martyrs, pray for him.
+Sancte Silvéster, ora pro eo. | Saint Sylvester, pray for him.
+Sancte Gregóri, ora pro eo. | Saint Gregory, pray for him.
+Sancte Augustíne, ora pro eo. | Saint Augustine, pray for him.
+Omnes sancti Pontífices et Confessóres, oráte pro eo. | All ye holy Bishops and Confessors, pray for him.
+Sancte Benedícte, ora pro eo. | Saint Benedict, pray for him.
+Sancte Francísce, ora pro eo. | Saint Francis, pray for him.
+Sancte Camílle, ora pro eo. | Saint Camillus, pray for him.
+Sancte Joánnes de Deo, ora pro eo. | Saint John of God, pray for him.
+Omnes sancti Mónachi et Eremítæ, oráte pro eo. | All ye holy Monks and Hermits, pray for him.
+Sancta María Magdaléna, ora pro eo. | Saint Mary Magdalen, pray for him.
+Sancta Lúcia, ora pro eo. | Saint Lucy, pray for him.
+Omnes sanctæ Vírgines et Víduæ, oráte pro eo. | All ye holy Virgins and Widows, pray for him.
+Omnes Sancti et Sanctæ Dei, intercédite pro eo. | All ye holy men and women, Saints of God, make intercession for him.
+Propítius esto, parce ei, Dómine. | Be merciful, spare him, O Lord.
+Propítius esto, líbera eum, Dómine. | Be merciful, deliver him, O Lord.
+Ab ira tua, líbera eum, Dómine. | From thy wrath, deliver him, O Lord.
+A perículo mortis, líbera eum, Dómine. | From the danger of death, deliver him, O Lord.
+A mala morte, líbera eum, Dómine. | From an evil death, deliver him, O Lord.
+A pœnis inférni, líbera eum, Dómine. | From the pains of hell, deliver him, O Lord.
+Ab omni malo, líbera eum, Dómine. | From all evil, deliver him, O Lord.
+A potestáte diáboli, líbera eum, Dómine. | From the power of the devil, deliver him, O Lord.
+Per nativitátem tuam, líbera eum, Dómine. | Through thy nativity, deliver him, O Lord.
+Per crucem et passiónem tuam, líbera eum, Dómine. | Through thy cross and passion, deliver him, O Lord.
+Per mortem et sepultúram tuam, líbera eum, Dómine. | Through thy death and burial, deliver him, O Lord.
+Per gloriósam resurrectiónem tuam, líbera eum, Dómine. | Through thy glorious resurrection, deliver him, O Lord.
+Per admirábilem ascensiónem tuam, líbera eum, Dómine. | Through thy admirable ascension, deliver him, O Lord.
+Per grátiam Spíritus Sancti Parácliti, líbera eum, Dómine. | Through the grace of the Holy Ghost, the Paraclete, deliver him, O Lord.
+In die judícii, líbera eum, Dómine. | In the day of judgement, deliver him, O Lord.
+Peccatóres, te rogámus, audi nos. | We sinners, we beseech thee, hear us.
+Ut ei parcas, te rogámus, audi nos. | That thou spare him, we beseech thee, hear us.
+Kýrie, eléison. Christe, eléison. Kýrie, eléison. | Lord, have mercy. Christ, have mercy. Lord, have mercy.
+
+! Deinde, cum in agone sui exitus anima anxiatur, dicuntur sequentes Orationes. | Then, when the soul is in the agony of its departure, the following prayers are said.
+Profíciscere, ánima christiána, de hoc mundo, in nómine Dei Patris omnipoténtis, qui te creávit: in nómine Jesu Christi Fílii Dei vivi, qui pro te passus est: in nómine Spíritus Sancti, qui in te effúsus est: in nómine Angelórum et Archangelórum: in nómine Thronórum et Dominatiónum: in nómine Principátuum et Potestátum: in nómine Chérubim et Séraphim: in nómine Patriarchárum et Prophetárum: in nómine sanctórum Apostolórum et Evangelistárum: in nómine sanctórum Mártyrum et Confessórum: in nómine sanctórum Monachórum et Eremitárum: in nómine sanctárum Vírginum, et ómnium Sanctórum et Sanctárum Dei: hódie sit in pace locus tuus, et habitátio tua in sancta Sion. Per eúmdem Christum Dóminum nostrum. | Go forth, Christian soul, out of this world, in the name of God the Father almighty, who created thee: in the name of Jesus Christ, Son of the living God, who suffered for thee: in the name of the Holy Ghost, who was poured forth upon thee: in the name of the Angels and Archangels: in the name of the Thrones and Dominations: in the name of the Principalities and Powers: in the name of the Cherubim and Seraphim: in the name of the Patriarchs and Prophets: in the name of the holy Apostles and Evangelists: in the name of the holy Martyrs and Confessors: in the name of the holy Monks and Hermits: in the name of the holy Virgins, and of all the holy men and women, Saints of God: may thy place be this day in peace, and thy dwelling in holy Sion. Through the same Christ our Lord.
+R. Amen. | R. Amen.
+
+Deus miséricors, Deus clemens, Deus, qui secúndum multitúdinem miseratiónum tuárum peccáta pœniténtium deles, et præteritórum críminum culpas vénia remissiónis evácuas: réspice propítius super hunc fámulum tuum N., et remissiónem ómnium peccatórum suórum tota cordis confessióne poscéntem deprecátus exáudi. Rénova in eo, piíssime Pater, quidquid terréna fragilitáte corrúptum, vel quidquid diabólica fraude violátum est: et unitáti córporis Ecclésiæ membrum redemptiónis annécte. Miserére, Dómine, gemítuum, miserére lacrimárum ejus: et non habéntem fidúciam nisi in tua misericórdia, ad tuæ sacraméntum reconciliatiónis admítte. Per Christum Dóminum nostrum. | O merciful God, O gracious God, O God who, according to the multitude of thy mercies, blottest out the sins of the penitent, and by the pardon of thy forgiveness takest away the guilt of past offences: look favourably upon this thy servant N., and, being entreated, hear him who with all the confession of his heart asks the forgiveness of all his sins. Renew in him, most loving Father, whatever has been corrupted by earthly frailty or violated by the deceit of the devil, and join him, a member redeemed, to the unity of the body of the Church. Have pity, O Lord, on his sighs, have pity on his tears: and admit him, who has no trust but in thy mercy, to the sacrament of thy reconciliation. Through Christ our Lord.
+R. Amen. | R. Amen.
+
+Comméndo te omnipoténti Deo, caríssime frater, et ei, cujus es creatúra, commítto: ut, cum humanitátis débitum morte interveniénte persólveris, ad auctórem tuum, qui te de limo terræ formáverat, revertáris. Egrediénti ítaque ánimæ tuæ de córpore spléndidus Angelórum cœtus occúrrat: judex Apostolórum tibi senátus advéniat: candidatórum tibi Mártyrum triumphátor exércitus óbviet: liliáta rutilántium te Confessórum turma circúmdet: jubilántium te Vírginum chorus excípiat: et beátæ quiétis in sinu Patriarchárum te compléxus astríngat: mitis atque festívus Christi Jesu tibi aspéctus appáreat, qui te inter assisténtes sibi júgiter interésse decérnat. Ignóres omne quod horret in ténebris, quod stridet in flammis, quod crúciat in torméntis. Cedat tibi tetérrimus sátanas cum satellítibus suis: in advéntu tuo te comitántibus Ángelis contremíscat, atque in ætérnæ noctis chaos immáne diffúgiat. Exsúrgat Deus, et dissipéntur inimíci ejus: et fúgiant, qui odérunt eum, a fácie ejus. Sicut déficit fumus, defíciant: sicut fluit cera a fácie ignis, sic péreant peccatóres a fácie Dei: et justi epuléntur, et exsúltent in conspéctu Dei. Confundántur ígitur et erubéscant omnes tartáreæ legiónes, et minístri sátanæ iter tuum impedíre non áudeant. Líberet te a cruciátu Christus, qui pro te crucifíxus est. Líberet te ab ætérna morte Christus, qui pro te mori dignátus est. Constítuat te Christus, Fílius Dei vivi, intra paradísi sui semper amœna viréntia, et inter oves suas te verus ille Pastor agnóscat. Ille ab ómnibus peccátis tuis te absólvat, atque ad déxteram suam in electórum suórum te sorte constítuat. Redemptórem tuum fácie ad fáciem vídeas, et præsens semper assístens, manifestíssimam beátis óculis aspícias veritátem. Constitútus ígitur inter ágmina Beatórum, contemplatiónis divínæ dulcédine potiáris in sǽcula sæculórum. | I commend thee, dearest brother, to almighty God, and entrust thee to him whose creature thou art: that, when thou hast paid the debt of humanity by the coming of death, thou mayest return to thy Maker, who formed thee from the slime of the earth. As thy soul goes forth from the body, may the shining company of the Angels come to meet thee: may the court of the Apostles, thy judges, come to thee: may the triumphant army of white-robed Martyrs meet thee: may the lily-bearing band of glowing Confessors surround thee: may the choir of rejoicing Virgins receive thee: and may the embrace of blessed rest enfold thee in the bosom of the Patriarchs: may the face of Christ Jesus appear to thee mild and joyful, and may he give thee a place for ever among those who stand about him. Mayest thou know nothing of all that is dreadful in darkness, that crackles in flames, that tortures in torments. May the most foul Satan give way before thee, with his followers: at thy coming, with the Angels around thee, may he tremble, and flee into the vast chaos of eternal night. Let God arise, and let his enemies be scattered: and let them that hate him flee from before his face. As smoke vanisheth, so let them vanish away: as wax melteth before the fire, so let the wicked perish at the presence of God: and let the just feast, and rejoice before God. Let all the legions of hell, then, be confounded and put to shame, and let the ministers of Satan not dare to hinder thy way. May Christ, who was crucified for thee, deliver thee from torment. May Christ, who vouchsafed to die for thee, deliver thee from eternal death. May Christ, the Son of the living God, set thee within the ever-pleasant green places of his paradise, and may he, the true Shepherd, know thee among his sheep. May he absolve thee from all thy sins, and set thee at his right hand in the lot of his elect. Mayest thou see thy Redeemer face to face, and, standing always in his presence, behold with blessed eyes the truth made plain. Set, then, among the ranks of the blessed, mayest thou enjoy the sweetness of the contemplation of God for ever and ever.
+R. Amen. | R. Amen.
+
+Súscipe, Dómine, servum tuum in locum sperándæ sibi salvatiónis a misericórdia tua. | Receive, O Lord, thy servant into the place of salvation which he hopes to obtain from thy mercy.
+R. Amen. | R. Amen.
+Líbera, Dómine, ánimam servi tui ex ómnibus perículis inférni, et de láqueis pœnárum, et ex ómnibus tribulatiónibus. | Deliver, O Lord, the soul of thy servant from all the dangers of hell, from the snares of punishment, and from all tribulations.
+R. Amen. | R. Amen.
+Líbera, Dómine, ánimam servi tui, sicut liberásti Henoch et Elíam de commúni morte mundi. | Deliver, O Lord, the soul of thy servant, as thou didst deliver Enoch and Elias from the common death of the world.
+R. Amen. | R. Amen.
+Líbera, Dómine, ánimam servi tui, sicut liberásti Noë de dilúvio. | Deliver, O Lord, the soul of thy servant, as thou didst deliver Noe from the flood.
+R. Amen. | R. Amen.
+Líbera, Dómine, ánimam servi tui, sicut liberásti Ábraham de Ur Chaldæórum. | Deliver, O Lord, the soul of thy servant, as thou didst deliver Abraham from Ur of the Chaldees.
+R. Amen. | R. Amen.
+Líbera, Dómine, ánimam servi tui, sicut liberásti Job de passiónibus suis. | Deliver, O Lord, the soul of thy servant, as thou didst deliver Job from his sufferings.
+R. Amen. | R. Amen.
+Líbera, Dómine, ánimam servi tui, sicut liberásti Isaac de hóstia et de manu patris sui Ábrahæ. | Deliver, O Lord, the soul of thy servant, as thou didst deliver Isaac from being sacrificed by the hand of his father Abraham.
+R. Amen. | R. Amen.
+Líbera, Dómine, ánimam servi tui, sicut liberásti Lot de Sódomis et de flamma ignis. | Deliver, O Lord, the soul of thy servant, as thou didst deliver Lot from Sodom and from the flame of fire.
+R. Amen. | R. Amen.
+Líbera, Dómine, ánimam servi tui, sicut liberásti Móysen de manu Pharaónis regis Ægyptiórum. | Deliver, O Lord, the soul of thy servant, as thou didst deliver Moses from the hand of Pharao, king of the Egyptians.
+R. Amen. | R. Amen.
+Líbera, Dómine, ánimam servi tui, sicut liberásti Daniélem de lacu leónum. | Deliver, O Lord, the soul of thy servant, as thou didst deliver Daniel from the lions' den.
+R. Amen. | R. Amen.
+Líbera, Dómine, ánimam servi tui, sicut liberásti tres púeros de camíno ignis ardéntis, et de manu regis iníqui. | Deliver, O Lord, the soul of thy servant, as thou didst deliver the three children from the furnace of burning fire, and from the hand of the wicked king.
+R. Amen. | R. Amen.
+Líbera, Dómine, ánimam servi tui, sicut liberásti Susánnam de falso crímine. | Deliver, O Lord, the soul of thy servant, as thou didst deliver Susanna from the false accusation.
+R. Amen. | R. Amen.
+Líbera, Dómine, ánimam servi tui, sicut liberásti David de manu regis Saul et de manu Golíæ. | Deliver, O Lord, the soul of thy servant, as thou didst deliver David from the hand of king Saul and from the hand of Goliath.
+R. Amen. | R. Amen.
+Líbera, Dómine, ánimam servi tui, sicut liberásti Petrum et Paulum de carcéribus. | Deliver, O Lord, the soul of thy servant, as thou didst deliver Peter and Paul out of prison.
+R. Amen. | R. Amen.
+Et sicut beatíssimam Theclam Vírginem et Mártyrem tuam de tribus atrocíssimis torméntis liberásti, sic liberáre dignéris ánimam hujus servi tui, et tecum fácias in bonis congaudére cæléstibus. | And as thou didst deliver the most blessed Thecla, thy Virgin and Martyr, from three most cruel torments, so vouchsafe to deliver the soul of this thy servant, and make it rejoice with thee in the good things of heaven.
+R. Amen. | R. Amen.
+
+Commendámus tibi, Dómine, ánimam fámuli tui N., precamúrque te, Dómine Jesu Christe, Salvátor mundi: ut, propter quam ad terram misericórditer descendísti, Patriarchárum tuórum sínibus insinuáre non rénuas. Agnósce, Dómine, creatúram tuam, non a diis aliénis creátam, sed a te solo Deo vivo et vero: quia non est álius Deus præter te, et non est secúndum ópera tua. Lætífica, Dómine, ánimam ejus in conspéctu tuo, et ne memíneris iniquitátum ejus antiquárum et ebrietátum, quas suscitávit furor sive fervor mali desidérii. Licet enim peccáverit, tamen Patrem, et Fílium, et Spíritum Sanctum non negávit, sed crédidit, et zelum Dei in se hábuit, et Deum, qui fecit ómnia, fidéliter adorávit. | We commend to thee, O Lord, the soul of thy servant N., and we beseech thee, Lord Jesus Christ, Saviour of the world, that thou refuse not to receive into the bosom of thy Patriarchs the soul for whose sake thou didst mercifully come down upon earth. Acknowledge, O Lord, thy creature, not made by strange gods, but by thee, the only living and true God: for there is no other God but thee, and none that worketh as thou. Gladden his soul, O Lord, in thy presence, and remember not his former iniquities and excesses, stirred up by the rage or heat of evil desire. For though he has sinned, yet he has not denied the Father, and the Son, and the Holy Ghost, but has believed, and has had zeal for God, and has faithfully adored God, who made all things.
+
+Delícta juventútis et ignorántias ejus, quǽsumus, ne memíneris, Dómine; sed secúndum magnam misericórdiam tuam memor esto illíus in glória claritátis tuæ. Aperiántur ei cæli, collæténtur illi Ángeli. In regnum tuum, Dómine, servum tuum súscipe. Suscípiat eum sanctus Míchaël Archángelus Dei, qui milítiæ cæléstis méruit principátum. Véniant illi óbviam sancti Ángeli Dei, et perdúcant eum in civitátem cæléstem Jerúsalem. Suscípiat eum beátus Petrus Apóstolus, cui a Deo claves regni cæléstis tráditæ sunt. Adjuvet eum sanctus Paulus Apóstolus, qui dignus fuit esse vas electiónis. Intercédat pro eo sanctus Joánnes, eléctus Dei Apóstolus, cui reveláta sunt secréta cæléstia. Orent pro eo omnes sancti Apóstoli, quibus a Dómino data est potéstas ligándi atque solvéndi. Intercédant pro eo omnes Sancti et Elécti Dei, qui pro Christi nómine torménta in hoc sǽculo sustinuérunt: ut, vínculis carnis exútus, perveníre mereátur ad glóriam regni cæléstis, præstánte Dómino nostro Jesu Christo: Qui cum Patre et Spíritu Sancto vivit et regnat in sǽcula sæculórum. | Remember not, O Lord, we beseech thee, the sins of his youth and his ignorances; but according to thy great mercy be mindful of him in the glory of thy brightness. Let the heavens be opened to him, let the Angels rejoice with him. Receive, O Lord, thy servant into thy kingdom. Let Saint Michael, the Archangel of God, receive him, who has merited the leadership of the heavenly host. Let the holy Angels of God come forth to meet him, and lead him into the heavenly city Jerusalem. Let blessed Peter the Apostle receive him, to whom God gave the keys of the kingdom of heaven. Let Saint Paul the Apostle help him, who was worthy to be a vessel of election. Let Saint John, the chosen Apostle of God, to whom the secrets of heaven were revealed, intercede for him. Let all the holy Apostles pray for him, to whom the Lord gave the power of binding and loosing. Let all the Saints and Elect of God, who in this world suffered torments for the name of Christ, intercede for him: that, freed from the bonds of the flesh, he may be found worthy to come to the glory of the heavenly kingdom, by the gift of our Lord Jesus Christ: who with the Father and the Holy Ghost liveth and reigneth world without end.
+R. Amen. | R. Amen.
+
+Clementíssima Virgo, Dei Génetrix María, mæréntium piíssima consolátrix, fámuli N. spíritum Fílio suo comméndet: ut, hoc matérno intervéntu, terróres mortis non tímeat; sed desiderátam cæléstis pátriæ mansiónem, ea cómite, lætus ádeat. | May the most gracious Virgin Mary, Mother of God, most loving comforter of the sorrowful, commend to her Son the spirit of his servant N.: that, through her motherly intercession, he may not fear the terrors of death, but with her as his companion may come joyfully to the longed-for dwelling of the heavenly country.
+R. Amen. | R. Amen.
+
+Ad te confúgio, sancte Joseph, Patróne moriéntium, tibíque, in cujus beáto tránsitu vígiles astitérunt Jesus et María, per hoc utrúmque caríssimum pignus, ánimam hujus fámuli N. in extrémo agóne laborántem eníxe comméndo, ut ab insídiis diáboli et a morte perpétua, te protegénte, liberétur, et ad gáudia ætérna perveníre mereátur. Per eúmdem Christum Dóminum nostrum. | To thee I fly, Saint Joseph, patron of the dying, and to thee, at whose blessed passing Jesus and Mary stood watching, I earnestly commend, by that twofold most dear pledge, the soul of this servant N., labouring in his last agony: that under thy protection he may be delivered from the snares of the devil and from everlasting death, and may be found worthy to come to everlasting joys. Through the same Christ our Lord.
+R. Amen. | R. Amen.
+! Si anxiatur adhuc anima, dicuntur Psalmi 117 «Confitémini» et 118 «Beáti immaculáti». | If the soul is still in anguish, Psalm 117 «Confitemini» and Psalm 118 «Beati immaculati» are said.
+
+# In exspiratione | At the moment of death
+! Moriens, si potest, dicat; vel si non potest, assistens sive Sacerdos pro eo clara voce pronuntiet: | Let the dying person say, if he can; or if he cannot, let one present or the priest say for him in a clear voice:
+Jesu, Jesu, Jesu. | Jesus, Jesus, Jesus.
+! Quod et ea quæ sequuntur ad illius aures, si videbitur, etiam sæpius repetat: | This and what follows may be repeated often into his ear, as seems fit:
+In manus tuas, Dómine, comméndo spíritum meum. Dómine Jesu Christe, súscipe spíritum meum. | Into thy hands, O Lord, I commend my spirit. Lord Jesus Christ, receive my spirit.
+Sancta María, ora pro me. María, mater grátiæ, mater misericórdiæ, tu me ab hoste prótege, et hora mortis súscipe. | Holy Mary, pray for me. Mary, mother of grace, mother of mercy, protect me from the enemy, and receive me at the hour of death.
+Sancte Joseph, ora pro me. Sancte Joseph, cum beáta Vírgine Sponsa tua, áperi mihi divínæ misericórdiæ sinum. | Saint Joseph, pray for me. Saint Joseph, with the blessed Virgin thy Spouse, open to me the bosom of the divine mercy.
+Jesu, María, Joseph, vobis cor et ánimam meam dono. | Jesus, Mary, Joseph, I give you my heart and my soul.
+Jesu, María, Joseph, assístite mihi in extrémo agóne. | Jesus, Mary, Joseph, assist me in my last agony.
+Jesu, María, Joseph, in pace vobíscum dórmiam et requiéscam. | Jesus, Mary, Joseph, may I sleep and rest in peace with you.
+
+# Egressa anima | When the soul has departed
+R. Subveníte, Sancti Dei, occúrrite, Ángeli Dómini, * Suscipiéntes ánimam ejus, * Offeréntes eam in conspéctu Altíssimi. | R. Come to his help, ye Saints of God; come forth to meet him, ye Angels of the Lord, * Receiving his soul, * Offering it in the sight of the Most High.
+V. Suscípiat te Christus, qui vocávit te, et in sinum Ábrahæ Ángeli dedúcant te. | V. May Christ receive thee, who hath called thee, and may the Angels bear thee into Abraham's bosom.
+R. Suscipiéntes ánimam ejus, * Offeréntes eam in conspéctu Altíssimi. | R. Receiving his soul, * Offering it in the sight of the Most High.
+V. Réquiem ætérnam dona ei, Dómine, et lux perpétua lúceat ei. | V. Eternal rest grant unto him, O Lord, and let perpetual light shine upon him.
+R. Offeréntes eam in conspéctu Altíssimi. | R. Offering it in the sight of the Most High.
+Kýrie, eléison. Christe, eléison. Kýrie, eléison. | Lord, have mercy. Christ, have mercy. Lord, have mercy.
+&pater
+V. Réquiem ætérnam dona ei, Dómine. | V. Eternal rest grant unto him, O Lord.
+R. Et lux perpétua lúceat ei. | R. And let perpetual light shine upon him.
+V. A porta ínferi. | V. From the gate of hell.
+R. Érue, Dómine, ánimam ejus. | R. Deliver his soul, O Lord.
+V. Requiéscat in pace. | V. May he rest in peace.
+R. Amen. | R. Amen.
+V. Dómine, exáudi oratiónem meam. | V. O Lord, hear my prayer.
+R. Et clamor meus ad te véniat. | R. And let my cry come unto thee.
+V. Dóminus vobíscum. | V. The Lord be with you.
+R. Et cum spíritu tuo. | R. And with thy spirit.
+Orémus. Tibi, Dómine, commendámus ánimam fámuli tui N., ut defúnctus sǽculo tibi vivat: et quæ per fragilitátem humánæ conversatiónis peccáta commísit, tu vénia misericordíssimæ pietátis abstérge. Per Christum Dóminum nostrum. | Let us pray. To thee, O Lord, we commend the soul of thy servant N., that, being dead to the world, he may live to thee: and whatever sins he has committed through the frailty of human life, do thou wipe away by the pardon of thy most merciful love. Through Christ our Lord.
+R. Amen. | R. Amen.
+
+! Textus Latinus ex Divino Officio. | The Latin from Divinum Officium; the English translated for this site.
+
+== anima-christi
+Ánima Christi, sanctífica me. | Soul of Christ, sanctify me.
+Corpus Christi, salva me. | Body of Christ, save me.
+Sanguis Christi, inébria me. | Blood of Christ, inebriate me.
+Aqua láteris Christi, lava me. | Water from the side of Christ, wash me.
+Pássio Christi, confórta me. | Passion of Christ, strengthen me.
+O bone Jesu, exáudi me. | O good Jesus, hear me.
+Intra tua vúlnera abscónde me. | Within thy wounds hide me.
+Ne permíttas me separári a te. | Suffer me not to be separated from thee.
+Ab hoste malígno defénde me. | From the malicious enemy defend me.
+In hora mortis meæ voca me. | In the hour of my death call me.
+Et jube me veníre ad te, | And bid me come to thee,
+Ut cum Sanctis tuis laudem te | That with thy Saints I may praise thee
+In sǽcula sæculórum. Amen. | For ever and ever. Amen.
