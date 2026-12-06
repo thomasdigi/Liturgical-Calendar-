@@ -28,7 +28,6 @@ or Herder. Latin from any source.
 | # | Feature | Plan | Status |
 |---|---|---|---|
 | 3 | "At Vespers" note | e.g. "First Vespers of the II Sunday of Advent" | To do |
-| 4 | "Mass taken from…" line | For votive and transferred Masses | To do |
 | 5 | Rules of the day with rubric numbers | e.g. "No Te Deum n. 238", linked to the Code of Rubrics (in DO) | To do |
 | 6 | "Masses allowed today" | Which votive Masses the rubrics allow, with numbers | To do |
 | 7 | "The days to come" | Swipeable cards, "Whole month" button | To do |
@@ -174,3 +173,4 @@ and quieter).
   day, menu descriptions, restore default settings. Already there before: prayers printed in
   full, A5 booklets, basic/full rubrics (Reading mode), fasting marks and colour dots.
 - 6 Dec 2026 — Roadmap renumbered 1–54; finished and dropped features removed.
+- 6 Dec 2026 — #4 done: a quiet line under the title names the Mass (or the Office) when it is not the same day as the other. Number 4 left out of the list; the other numbers stay the same.

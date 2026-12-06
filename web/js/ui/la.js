@@ -684,5 +684,7 @@ export default {
  "Print a Sunday or a week, with a preview": "Dominicam vel hebdomadam imprime, cum prospectu",
  "The rules of the Missal and the Breviary": "Rubricae Missalis et Breviarii",
  "Prayers before and after Office and Mass, the psalms": "Preces ante et post Officium et Missam, psalmi",
- "No other Masses permitted": "Nulla alia Missa permissa"
+ "No other Masses permitted": "Nulla alia Missa permissa",
+ "Office of the day:": "Officium diei:",
+ "Mass:": "Missa:"
 };

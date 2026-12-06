@@ -181,6 +181,19 @@ export async function render() {
   $('rank').innerHTML = [rankHtml(h.rank), COLOR_NAMES[h.color] && esc(t(COLOR_NAMES[h.color]))].filter(Boolean).join(' · ');
   $('swatch').style.background = COLORS[h.color] || 'transparent';
   $('comm').textContent = h.commemorations.length ? `${t('Commemoration:')} ${h.commemorations.join('; ')}` : '';
+  // The Mass and the Office of a day are not always the same one (a Mass of another day, a votive Mass):
+  // say which the other is, quietly, when the titles differ.
+  const massTitle = day.parts?.find((x) => x.id === 'mass')?.header?.title;
+  const words = (x) => new Set(x.toLowerCase().split(/\s+/).filter((w) => w.length > 3));
+  const sameDay = (a, b) => { // the same day named a little differently ("Adventus" / "in Adventu")
+    if (!a || !b) return true;
+    const A = words(a), B = words(b);
+    let n = 0;
+    for (const w of A) if ([...B].some((v) => v.slice(0, 5) === w.slice(0, 5))) n++;
+    return n >= Math.min(A.size, B.size) * 0.6;
+  };
+  $('mass-from').textContent = state.view === 'mass' ? (sameDay(day.header.title, h.title) ? '' : `${t('Office of the day:')} ${day.header.title}`)
+    : (sameDay(day.header.title, massTitle) ? '' : `${t('Mass:')} ${massTitle}`);
   showLives(day, h);
   $('source-version').textContent = oldHw && state.version === 'op1962' ? `${t('Missal:')} Missale O.P. (1939).`
     : oldHw ? `${t('Missal:')} ${t('Divino Afflatu 1954')} (${t('Holy Week before 1955')}).`

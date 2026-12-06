@@ -684,5 +684,7 @@ export default {
  "Print a Sunday or a week, with a preview": "Einen Sonntag oder eine Woche drucken, mit Vorschau",
  "The rules of the Missal and the Breviary": "Die Regeln des Missale und des Breviers",
  "Prayers before and after Office and Mass, the psalms": "Gebete vor und nach Offizium und Messe, die Psalmen",
- "No other Masses permitted": "Keine anderen Messen erlaubt"
+ "No other Masses permitted": "Keine anderen Messen erlaubt",
+ "Office of the day:": "Offizium des Tages:",
+ "Mass:": "Messe:"
 };
