@@ -180,6 +180,15 @@ export async function init() {
     if (!b.dataset.monthGo) state.page = 'day'; // "Go to {month}" stays on the month page
     go(b.dataset.date);
   };
+  // "1st Friday" / "1st Saturday" in the month list: that page (before the day's own button gets the click).
+  const openFirst = (e) => {
+    const m = e.target.closest('[data-first]');
+    if (!m || (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ')) return;
+    e.preventDefault(); e.stopPropagation();
+    window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'votive', votive: m.dataset.first } }));
+  };
+  $('month-list').addEventListener('click', openFirst, true);
+  $('month-list').addEventListener('keydown', openFirst, true);
   $('month-list').addEventListener('click', openDay);
   $('month-today').onclick = () => go(isoToday());
   initYear(openFromYear);

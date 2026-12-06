@@ -179,6 +179,9 @@ export const VOTIVE_MASSES = [
   { id: 'passion', group: 'votive', label: 'Of the Passion of Our Lord', do: 'V6', date: '2026-09-09' },
   { id: 'propaganda', group: 'votive', label: 'For the Propagation of the Faith', do: 'Propaganda', date: '2026-09-09' },
   { id: 'pope', group: 'votive', label: 'For the Pope: the anniversary of his election', do: 'Coronatio', date: '2026-09-09' },
+  // First Friday and First Saturday (the Mass of the feast, 1962 Missal; page opened from the calendar)
+  { id: 'first-friday', group: 'first', label: 'First Friday: the Sacred Heart of Jesus', date: '2026-06-12' },
+  { id: 'first-saturday', group: 'first', label: 'First Saturday: the Immaculate Heart of Mary', date: '2026-08-22' },
   // Masses for the Dead
   { id: 'requiem', group: 'dead', label: 'Daily Mass for the Dead', do: 'C9', date: '2026-09-09' },
   { id: 'souls-1', group: 'dead', label: 'All Souls: the first Mass', date: '2026-11-02', missanumber: 1 },

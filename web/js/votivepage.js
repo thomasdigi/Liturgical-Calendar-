@@ -49,10 +49,11 @@ export async function renderVotive() {
   if (!state.votive) return renderList();
   $('votive-list').innerHTML = '';
   $('vt-langs').hidden = false;
-  $('votive-back-p').hidden = false;
   const id = state.votive === 'bvm' ? bvmForm() : state.votive;
   const entry = config.votiveMasses?.find((m) => m.id === id) ?? config.votiveMasses?.[0];
-  const version = config.versions.find((v) => v.id === state.version)?.mass ? state.version : '1962';
+  $('votive-back-p').hidden = id.startsWith('first-');
+  const first = id.startsWith('first-'); // the feast's Mass, in the 1962 Missal
+  const version = !first && config.versions.find((v) => v.id === state.version)?.mass ? state.version : '1962';
   const langId = lang(state.lang).mass ? state.lang : 'en';
   $('votive-title').textContent = state.votive === 'bvm' ? t('Of Our Lady') : t(entry?.label ?? '');
   $('votive-meta').textContent = '';

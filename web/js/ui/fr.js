@@ -642,5 +642,9 @@ export default {
  "Source": "Source",
  "The historical lessons of Matins, as given by Divinum Officium.": "Les leçons historiques des Matines, telles que les donne Divinum Officium.",
  "The Roman Martyrology, as given by Divinum Officium.": "Le Martyrologe romain, tel que le donne Divinum Officium.",
- "Alban Butler, The Lives of the Fathers, Martyrs, and Other Principal Saints (edition of 1895), from Project Gutenberg. Only January to March and July are there.": "Alban Butler, The Lives of the Fathers, Martyrs, and Other Principal Saints (édition de 1895), du Project Gutenberg. Seuls janvier à mars et juillet y sont."
+ "Alban Butler, The Lives of the Fathers, Martyrs, and Other Principal Saints (edition of 1895), from Project Gutenberg. Only January to March and July are there.": "Alban Butler, The Lives of the Fathers, Martyrs, and Other Principal Saints (édition de 1895), du Project Gutenberg. Seuls janvier à mars et juillet y sont.",
+ "1st Friday": "1er vendredi",
+ "1st Saturday": "1er samedi",
+ "First Friday: the Sacred Heart of Jesus": "Premier vendredi : le Sacré-Cœur de Jésus",
+ "First Saturday: the Immaculate Heart of Mary": "Premier samedi : le Cœur immaculé de Marie"
 };

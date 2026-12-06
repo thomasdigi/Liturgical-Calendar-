@@ -115,6 +115,13 @@ export async function renderMonth() {
       ${near ? `<p class="empty-actions"><button type="button" class="primary" data-date="${near}" data-month-go="1">${t('Go to {month}', { month: fmtDate(near, 'monthYear') })}</button></p>` : ''}</li>`;
     return;
   }
+  /** "1st Friday" / "1st Saturday" on the first Friday and Saturday of the month: opens that page. */
+  const firstMark = (dt) => {
+    const wd = dt.getUTCDay();
+    if (dt.getUTCDate() > 7 || (wd !== 5 && wd !== 6)) return '';
+    const id = wd === 5 ? 'first-friday' : 'first-saturday';
+    return `<span class="firstmark" role="button" tabindex="0" data-first="${id}">${esc(t(wd === 5 ? '1st Friday' : '1st Saturday'))}</span> `;
+  };
   $('month-list').innerHTML = data.days.map((s) => {
     const dt = new Date(`${s.date}T12:00:00Z`);
     const sunday = dt.getUTCDay() === 0;
@@ -123,7 +130,7 @@ export async function renderMonth() {
       <button type="button" data-date="${s.date}"${ok ? '' : ' disabled'}>
         <span class="md"><b>${dt.getUTCDate()}</b> ${fmtDate(s.date, 'weekdayShort')}</span>
         <span class="mc"><span class="swatch" style="background:${COLORS[s.color]}" title="${t(COLOR_NAMES[s.color] ?? s.color)}"></span></span>
-        <span class="mt">${esc(s.title)}${s.commemorations.length ? `<small>${t('Com.')} ${esc(s.commemorations.join('; '))}</small>` : ''}</span>
+        <span class="mt">${firstMark(dt)}${esc(s.title)}${s.commemorations.length ? `<small>${t('Com.')} ${esc(s.commemorations.join('; '))}</small>` : ''}</span>
         <span class="mr">${esc(s.rank)}</span>
         <span class="mf">${fastMarks(s.fasting, { inButton: true })}</span>
       </button></li>`;

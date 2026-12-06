@@ -1090,3 +1090,7 @@ header.top[hidden] { display: none; }
   .bkb-opts { border-right: 0; border-bottom: 1px solid var(--rule); max-height: 45dvh; }
 }
 .linklike { border: 0; background: none; padding: 0; font: inherit; color: var(--accent-ink, var(--accent)); text-decoration: underline; cursor: pointer; }
+
+/* "1st Friday" / "1st Saturday" in the month list */
+.firstmark { display: inline-block; margin: 0 6px 2px 0; padding: 0 8px; border: 1px solid var(--accent-ink, var(--rubric)); border-radius: 999px; font: 600 11px/1.6 var(--sans); letter-spacing: .03em; color: var(--accent-ink, var(--rubric)); cursor: pointer; vertical-align: middle; }
+.firstmark:hover, .firstmark:focus-visible { background: var(--accent-ink, var(--rubric)); color: var(--paper); }
