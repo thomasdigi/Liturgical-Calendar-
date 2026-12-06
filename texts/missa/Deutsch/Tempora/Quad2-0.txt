@@ -4,10 +4,12 @@ Lesung aus dem ersten Brief des heiligen Apostels Paulus an die Thessalonicher
 Brüder! Wir bitten und ermahnen euch im Herrn Jesus: Wie ihr von uns gelernt habt, wie ihr wandeln und Gott gefallen sollt, so wandelt auch, damit ihr noch mehr zunehmet. Ihr wißt ja, welche Gebote ich euch gegeben habe durch den Herrn Jesus. Denn das ist der Wille Gottes: eure Heiligung, daß ihr euch der Unzucht enthaltet, daß ein jeder von euch sein Gefäß in Heiligkeit und Ehrbarkeit zu besitzen wisse, nicht in leidenschaftlicher Begierde wie die Heiden, die Gott nicht kennen, und daß niemand im Geschäfte seinen Bruder übervorteile und betrüge; denn der Herr ist ein Rächer für dies alles, wie wir euch schon vorher gesagt und bezeugt haben. Denn Gott hat uns nicht zur Unreinigkeit berufen, sondern zur Heiligung, in Christus Jesus, unserm Herrn.
 
 [Secreta]
-@Tempora/Quadp3-4:Secreta
+Wir bitten dich, o Herr, schau versöhnt auf die gegenwärtigen Opfergaben, daß sie unserer Andacht und unserem Heile nützen.
+$Per Dominum
 
 [Communio]
-@Tempora/Quad1-3:Communio
+!Ps 5,2-4
+Vernimm mein Rufen, achte auf die Stimme meines Gebetes, mein König und mein Gott; denn zu dir will ich beten, o Herr.
 
 [Introitus]
 !Ps 24,6; 24,3; 24,22

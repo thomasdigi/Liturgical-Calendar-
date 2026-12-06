@@ -79,17 +79,23 @@ function section(lang: string, path: string, name: string, depth = 0): string[] 
   let lines = secs.get(name) ?? [...secs].find(([h]) => h.startsWith(`${name} (`))?.[1];
   if (!lines) return null;
   lines = trim(lines);
-  if (lines.length === 1) {
-    const m = /^@([\w/-]*)(?::([\w ]+))?(?::s\/(.*?)\/(.*?)\/(\w*))?$/.exec(lines[0].trim());
+  // The text for these rubrics is what comes before "(sed rubrica …)" (another rubric's text follows).
+  const cut = lines.findIndex((l) => /^\s*\(sed\b/i.test(l));
+  const plain = cut > 0 ? trim(lines.slice(0, cut)) : lines;
+  if (plain.length === 1) {
+    // "@Sancti/01-20:Lectio4", "@:Lectio6_", with substitutions after it: ":s/a/b/ s/c/d/g".
+    const m = /^@([\w/-]*)(?::([\w ]+?))?(?::(s\/.*))?$/.exec(plain[0].trim());
     if (m) {
-      const got = section(lang, m[1] || path, m[2]?.trim() || name, depth + 1);
-      if (!got || !m[3]) return got;
-      try {
-        const re = new RegExp(m[3], m[5].includes('g') ? 'g' : '');
-        return got.map((x) => x.replace(re, m[4]));
-      } catch {
-        return got;
+      let got = section(lang, m[1] || path, m[2]?.trim() || name, depth + 1);
+      if (got && m[3]) {
+        for (const [, from, to, flags] of m[3].matchAll(/s\/((?:\\.|[^/\\])*)\/((?:\\.|[^/\\])*)\/([gimsx]*)/g)) {
+          try {
+            const re = new RegExp(from, flags.includes('g') ? 'g' : '');
+            got = got.map((x) => x.replace(re, to));
+          } catch { /* a Perl-only pattern: left as it is */ }
+        }
       }
+      return got;
     }
   }
   return lines;
@@ -119,17 +125,27 @@ function paragraphs(lines: string[]): string[] {
     if (!line || /^[&$_#]/.test(line) || line === '~') continue;
     if (/^@/.test(line)) continue;
     raw = line.replace(/^[vr]\.\s+/, '').replace(/~$/, '');
-    if (raw.startsWith('!')) out.push(`<i>${esc(raw.slice(1).trim())}</i>`);
-    else out.push(esc(raw));
+    // No space before a stop (some files have "natus ; et"); "/:…:/" marks a rubric, in italics.
+    raw = raw.replace(/\s+([,.;:?!])(?=\s|$)/g, '$1');
+    const html = esc(raw).replace(/\/:\s*(.*?)\s*:\//g, '<i>$1</i>');
+    if (html.startsWith('!')) out.push(`<i>${html.slice(1).trim()}</i>`);
+    else if (html.trim()) out.push(html);
   }
   return out;
 }
 
 /** A sermon, homily, treatise or letter, not a life (the first line of lesson 4 names the source).
  * A life of the saint from another writer ("Ex Theodorico de Apoldia…", "Ex Actis…") is kept. */
-const SERMON = /^!?\s*(\/s|(\d\s*)?[A-Z][a-z]+\.?\s*\d+[:,]|Sermo|De Serm|Homil|Tractat|Epist|Liber|Lectio|Litter|Idem|Breve|Cap\.|Ex (libro|sermon|tractat|epist|homil|bulla|commentar|litteris|encycl|concili|exposition|opere|opusc|lib\.|meditat|apologia|oratione|enarrat|ser\.)|E (libro|sermone|tractatu))/i;
+const SERMON = /^!?\s*(\/s|De (Exposit|Tract|Libro|Epist|Homil|Commentar)|(\d\s*)?[A-Z][a-z]+\.?\s*\d+[:,]|Sermo|De Serm|Homil|Tractat|Epist|Liber|Lectio|Litter|Idem|Breve|Cap\.|Ex (libro|sermon|tractat|constitut|epist|homil|bulla|commentar|litteris|encycl|concili|exposition|opere|opusc|lib\.|meditat|apologia|oratione|enarrat|ser\.)|E (libro|sermone|tractatu))/i;
 const LIFE_OF = /Scriptoribus Ecclesiasticis|viris illustribus|vita /i;
-const isSermon = (first: string) => SERMON.test(first) && !LIFE_OF.test(first);
+const LIFE_LESSONS = ['Lectio4', 'Lectio5', 'Lectio6'];
+/** The same in the translations ("From a Sermon by…", "Homily", "Bk. ix."). */
+const SERMON_VN = /^!?\s*(From (the|a|an) (Sermon|Homily|Book|Treatise|Letter|Epistle|Commentary)|Sermon|Homily|Treatise|Bk\.|Predigt|Homilie|Aus (der|dem) (Predigt|Buch|Homilie|Abhandlung)|Sermon de|Homélie|Du (livre|sermon|traité)|Sermón|Homilía|Del (libro|sermón|tratado)|Omelia|Dal (libro|sermone|trattato)|Kazanie|Homilia|Z kazania)/i;
+const plainLatin = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+const isSermon = (first: string) => {
+  const t = plainLatin(first);
+  return (SERMON.test(t) || /^!?\s*Ex (Actis|Constitutione|Allocutione|Litteris) (Pii|Leonis|Benedicti|Apostolica)/i.test(t)) && !LIFE_OF.test(t);
+};
 
 const key = (title: string): string => lifeKey(title);
 
@@ -191,6 +207,13 @@ function life(folder: string, name: string): Life | null {
   // Whether lessons 4–6 are a life: decided from the Latin (the 1960 short lesson is always one).
   const la4 = section('Latin', path, 'Lectio4');
   const latinLife = !!la4 && !isSermon(la4.find((x) => x.trim())?.trim() ?? '');
+  // How many of lessons 4–6 are the life (the first that is a sermon ends it).
+  let lifeCount = 0;
+  for (const s of LIFE_LESSONS) {
+    const first = section('Latin', path, s)?.find((x) => x.trim())?.trim() ?? '';
+    if (!first || isSermon(first)) break;
+    lifeCount++;
+  }
   for (const [id, lang] of LANGS) {
     const t = paragraphs(section(lang, path, 'Officium') ?? [])[0];
     if (t && (id === 'la' || t !== esc(titleLa))) out.title[id] = t;
@@ -199,7 +222,16 @@ function life(folder: string, name: string): Life | null {
     const bio = l4 && latinLife;
     // A language that has only Latin here (Divinum Officium falls back to Latin) is skipped.
     if (bio && (id === 'la' || l4.join() !== section('Latin', path, 'Lectio4')?.join())) {
-      const ps = ['Lectio4', 'Lectio5', 'Lectio6'].flatMap((s) => paragraphs(section(lang, path, s) ?? []));
+      // The lessons that are the life (lesson 6 is sometimes a sermon): as many as in Latin, and
+      // not one that is a sermon in this language (a translation of another rubric's lesson).
+      const ps: string[] = [];
+      for (const s of LIFE_LESSONS.slice(0, lifeCount)) {
+        const lines = section(lang, path, s) ?? [];
+        const first = lines.find((x) => x.trim())?.trim() ?? '';
+        if (isSermon(first) || SERMON_VN.test(first)) break;
+        // The line naming the source ("Ex libro sancti Hierónymi de Scriptóribus ecclesiásticis"), in italics.
+        ps.push(...paragraphs(lines).map((p, i) => (i === 0 && p.length < 160 && /^(Ex|E|De|From|Aus|Du|Del|Dal|Z) /.test(p) && !/[.;:!?]$/.test(p) ? `<i>${p}</i>` : p)));
+      }
       if (ps.length) out.lessons[id] = ps;
     }
     if (l94 && (id === 'la' || l94.join() !== (section('Latin', path, 'Lectio94') ?? section('Latin', path, 'Lectio93'))?.join())) {

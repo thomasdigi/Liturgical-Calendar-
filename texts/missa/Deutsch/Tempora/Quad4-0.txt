@@ -43,4 +43,5 @@ Gib uns, wir bitten dich, barmherziger Gott, daß wir deine heiligen Gaben, mit 
 $Per Dominum
 
 [Secreta]
-@Tempora/Quadp3-4:Secreta
+Wir bitten dich, o Herr, schau versöhnt auf die gegenwärtigen Opfergaben, daß sie unserer Andacht und unserem Heile nützen.
+$Per Dominum

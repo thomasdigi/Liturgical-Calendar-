@@ -1,5 +1,5 @@
 [Oratio]
-Deus, in te sperántium fortitude, qui beátum Gregórium, Confessórem tuum atque Pontíficem, pro tuénda Ecclesiæ libertáte, virtúte constántiæ roborásti: da nobis, ejus exémplo et intercessióne, ómnia adversántia fórtiter superáre.
+Deus, in te sperántium fortitúdo, qui beátum Gregórium, Confessórem tuum atque Pontíficem, pro tuénda Ecclesiæ libertáte, virtúte constántiæ roborásti: da nobis, ejus exémplo et intercessióne, ómnia adversántia fórtiter superáre.
 $Per Dominum
 
 [Graduale]

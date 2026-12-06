@@ -1,5 +1,5 @@
 [Oratio]
-Deus, qui beátum Bernárdum, Confessórem tuum atque Pontíficem, fidélem in Evangélio Fílii tui minístrum in Ecclésia tua constituísti: dírige in caritáte tua et confírma corda nostra; ut et in fide inveniámur stábiles, et in ópera efficáces.
+Deus, qui beátum Bernárdum, Confessórem tuum atque Pontíficem, fidélem in Evangélio Fílii tui minístrum in Ecclésia tua constituísti: dírige in caritáte tua et confírma corda nostra; ut et in fide inveniámur stábiles, et in ópere efficáces.
 $Per eumdem
 
 [Graduale]

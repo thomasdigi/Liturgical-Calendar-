@@ -4,7 +4,8 @@ Aus dem heiligen Evangelium nach Johannes
 In jener Zeit sprach Jesus zu seinen Jüngern: Wahrlich, wahrlich, ich sage euch: Wenn ihr den Vater um etwas bitten werdet in meinem Namen, so wird er es euch geben. Bisher habt ihr um nichts gebeten in meinem Namen. Bittet, und ihr werdet empfangen, damit eure Freude vollkommen sei. Dies habe ich in Gleichnissen zu euch geredet. Es kommt die Stunde, da ich nicht mehr in Gleichnissen zu euch reden, sondern euch offen vom Vater verkünden werde. An jenem Tage werdet ihr in meinem Namen bitten, und ich sage euch nicht, daß ich den Vater für euch bitten werde; denn der Vater selbst liebt euch, weil ihr mich geliebt und geglaubt habt, daß ich von Gott ausgegangen bin. Ich bin vom Vater ausgegangen und in die Welt gekommen; wiederum verlasse ich die Welt und gehe zum Vater. Da sprachen seine Jünger zu ihm: Siehe, jetzt redest du offen und sagst kein Gleichnis mehr. Nun wissen wir, daß du alles weißt und nicht nötig hast, daß dich jemand frage; darum glauben wir, daß du von Gott ausgegangen bist.
 
 [Secreta]
-@Tempora/Pasc0-2:Secreta
+Nimm, o Herr, die Bitten deiner Gläubigen mit den dargebrachten Opfergaben an, damit wir durch diese Dienste frommer Andacht zur himmlischen Herrlichkeit gelangen.
+$Per Dominum
 
 [Introitus]
 !Jes 48,20
