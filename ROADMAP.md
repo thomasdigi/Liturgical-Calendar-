@@ -3,7 +3,7 @@
 Features from the SSPX Ordo (ordo.fsspx.org), dominicanrite.com and Divinum Officium (DO)
 that this app does not have yet, with the plan for each and the sources needed.
 
-*Rewritten 6 December 2026. Features are numbered 1–40 in the order they will be done:
+*Rewritten 6 December 2026. Features are numbered 1–43 in the order they will be done:
 use the number to talk about one. Status: **To do**, **Doing**, **Done**, **Waiting** (for a
 source), **Undecided**.*
 
@@ -45,7 +45,7 @@ or Herder. Latin from any source.
 | 8 | Pius XII (Bea) psalter | Setting | To do |
 | 9 | Rule of St Benedict, daily | Monastic and Cistercian Prime, and its own page | To do |
 | 10 | Dominican necrology | After the Martyrology in the Dominican version | To do |
-| 11 | More versions: Tridentine 1888/1906/1910, Divino Afflatu 1939, Monastic 1617/1930, 1960 USA, Ambrosian, Mozarabic, Sarum | Menu entries and builds; the last three marked "incomplete" | To do |
+| 11 | More versions: Tridentine 1888/1906/1910, Divino Afflatu 1939, Monastic 1617/1930, 1960 USA | Menu entries and builds; only those Divinum Officium has | To do |
 
 ## Step 5 — The Missal upload
 
@@ -101,6 +101,16 @@ the holy days of obligation for each country.
 | 39 | 1909 Cormier psalter (Dominican Office) | Breviary/psalter PDF; low priority | Waiting |
 | 40 | Mass centres | A link to a list you choose | Waiting |
 
+## Step 9 — Non-Roman rites (last: the hardest)
+
+**Needs:** printed or scanned editions I can read. Divinum Officium has no data for these three rites, so each is a project of its own, with its own calendar and rules. Each would be marked "incomplete" until checked against its books.
+
+| # | Feature | Source | Status |
+|---|---|---|---|
+| 41 | Ambrosian rite (Milan) | *Breviarium* and *Missale Ambrosianum* — **you send** | Waiting |
+| 42 | Mozarabic (Hispanic) rite | Toledo breviary and missal — **you send** | Waiting |
+| 43 | Sarum rite (Salisbury) | *Breviarium ad usum Sarum* and the Sarum Missal — **you send** | Waiting |
+
 ## Not planned
 - A Bible site with commentaries (SSPX "Scriptura"): could link to a public Douay-Rheims site.
 - An API: the calendar feed and embed already cover it.
@@ -138,6 +148,7 @@ and quieter).
 | Holy days of obligation for each country | Calendar pages | #34 |
 | Your First Friday / First Saturday notes; seasonal devotion notes | Devotions | #26, #27 |
 | Optional: paintings; 1869 *Cæremoniale O.P.*; Cormier psalter | Extras | Step 8 |
+| Ambrosian, Mozarabic and Sarum books (printed or scanned) | Non-Roman rites | Step 9 |
 
 ## Not yet published
 Nothing: everything below was published on 6 December 2026.
@@ -156,3 +167,4 @@ Nothing: everything below was published on 6 December 2026.
 - 6 Dec 2026 — Rules checked against the official texts (AAS 52 (1960) 593–740; Cum sanctissima, vatican.va). Corrected: funeral Mass was wrongly allowed on Christmas Eve, Trinity Sunday, the Sacred Heart and Christ the King; daily Requiem wrongly allowed in Christmastide (to 13 Jan); "no votive Masses on I/II class days" was too strong; Masses of saints used the 2004 Martyrology and left out the Blesseds (the 1962 Martyrology is used now; Blesseds are included, n. 302 c). Votive notes for the pre-1960 versions removed until checked. Where the rubrics leave a point open (III class ferias under Cum sanctissima, holy days of obligation by country, the closed time), the app says "check" instead of yes or no.
 - 6 Dec 2026 — Done and taken off the list: the "At Vespers" note (First Vespers of tomorrow's feast); Blessing at table, Itinerarium, Litany of the Saints, Commendation of a departing soul, Veni Creator, Te Deum, Anima Christi and the four antiphons of Our Lady (Breviary appendix; English translated for this site); on the Year page the seasons (1960 rubrics nn. 71–77), the dates of the antiphons of Our Lady, and her feasts month by month; a Tenebrae note on Wednesday–Friday of Holy Week (time from the 1955 decree, AAS 47 (1955) 838, n. 5). Votive Offices: the Office of the Dead (any day but the Triduum) and Our Lady on Saturday were already in the Office menu; a votive Office of the Dedication was not added, because the 1960 rubrics have no votive Offices; the Dedication of one's own church belongs with "My local feasts". List renumbered 1–41. Everything published.
 - 6 Dec 2026 — "Saints by century" taken off the list by you; list renumbered 1–40.
+- 6 Dec 2026 — Ambrosian, Mozarabic and Sarum taken out of #11 (Divinum Officium has no data for them) and made their own last step, Step 9 (#41–#43). List now 1–43.
