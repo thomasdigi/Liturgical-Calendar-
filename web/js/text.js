@@ -47,6 +47,31 @@ export async function loadPart(langId, id, cal = state.calendar, ver = state.ver
 }
 
 /** HTML for a part's sections. `prefix` keeps ids unique when two parts are shown side by side. */
+const VOID = /^(br|img|hr|wbr|input|col|source)$/i;
+/** Whether every tag opened in this piece of HTML is closed in it. */
+function balanced(html) {
+  const open = [];
+  for (const [, close, name] of html.matchAll(/<(\/?)([a-z][\w-]*)[^>]*>/gi)) {
+    if (VOID.test(name)) continue;
+    if (!close) open.push(name.toLowerCase());
+    else if (open.pop() !== name.toLowerCase()) return false;
+  }
+  return open.length === 0;
+}
+const splitLines = (html) => {
+  const parts = (html || '').split(/<br\s*\/?>\n?/i);
+  while (parts.length && !parts[parts.length - 1].trim()) parts.pop();
+  return parts;
+};
+/** The Latin and the translation as matching lines ([latin, vernacular]), or null when they don't match. */
+function pairLines(latin, vn) {
+  if (!latin || !vn || /class="(?:[^"]*\s)?(?:chant|gabc)/i.test(latin)) return null;
+  const a = splitLines(latin);
+  const b = splitLines(vn);
+  if (a.length < 2 || a.length !== b.length || !a.every(balanced) || !b.every(balanced)) return null;
+  return [a, b];
+}
+
 export function sectionsHtml(part, altPart, L, notes, prefix) {
   const out = [];
   part.sections.forEach((s, i) => {
@@ -69,7 +94,13 @@ export function sectionsHtml(part, altPart, L, notes, prefix) {
       return;
     }
     const vn = vernacularOf(s, i, altPart);
-    out.push(`<section id="${sid}"${jump}${cls ? ` class="${cls}"` : ''}>${head}<div class="col la" lang="la">${s.latin}</div><div class="col vn" lang="${L.htmlLang}"${L.rtl ? ' dir="auto"' : ''}>${vn}</div></section>`);
+    // Line by line when the Latin and the translation have the same lines: in the interlinear
+    // layout each line of Latin is then followed by its own translation (see style.css).
+    const lines = pairLines(s.latin, vn);
+    const la = lines ? lines[0].map((x, n) => `<div class="ln" style="--r:${2 * n + 2}">${x}</div>`).join('') : s.latin;
+    const vv = lines ? lines[1].map((x, n) => `<div class="ln" style="--r:${2 * n + 3}">${x}</div>`).join('') : vn;
+    const all = [cls, lines ? 'paired' : ''].filter(Boolean).join(' ');
+    out.push(`<section id="${sid}"${jump}${all ? ` class="${all}"` : ''}>${head}<div class="col la" lang="la">${la}</div><div class="col vn" lang="${L.htmlLang}"${L.rtl ? ' dir="auto"' : ''}>${vv}</div></section>`);
   });
   return out.join('');
 }
