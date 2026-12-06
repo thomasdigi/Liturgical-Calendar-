@@ -24,7 +24,7 @@ function lastSundayOfOctober(year) {
  */
 export function moveableFeasts(year, version = state.version) {
   const E = easter(year);
-  const old = version === '1570' || version === '1906';
+  const old = ['1570', '1888', '1906', 'm1617'].includes(version);
   const list = [
     { key: 'Septuagesima Sunday', date: add(E, -63), mark: true },
     { key: 'Ash Wednesday', date: add(E, -46), mark: true },
@@ -35,7 +35,7 @@ export function moveableFeasts(year, version = state.version) {
     { key: 'Pentecost', date: add(E, 49), mark: true },
     { key: 'Trinity Sunday', date: add(E, 56) },
     { key: 'Corpus Christi', date: add(E, 60), mark: true },
-    version === '1570' ? null : { key: 'Sacred Heart', date: add(E, 68) },
+    ['1570', 'm1617'].includes(version) ? null : { key: 'Sacred Heart', date: add(E, 68) },
     old ? null : { key: 'Christ the King', date: lastSundayOfOctober(year), mark: true },
     { key: 'First Sunday of Advent', date: adventStart(year), mark: true },
   ].filter(Boolean);

@@ -27,8 +27,8 @@ on:
         description: Calendars (general, usa, brazil)
         default: general
       combos:
-        description: 'Versions with their languages: "1962:en,es;1906:en" (versions 1962, 1954, 1906, 1570, op1962 = Dominican, m1963 = Monastic, c1951 = Cistercian 1951, cav = Cistercian (Mariawald); languages en, la-bea, cs, da, de, es, fr, it, hu, hu-kaldi, nl, pl, pl-newer, pt, vi, uk, he; la-gabc is the chant notation)'
-        default: '1962:en,es,fr,de,it,pt,pl,he,la-gabc;1906:en,es,fr;1570:en,es,fr;1954:en;op1962:en;m1963:en;c1951:en;cav:en'
+        description: 'Versions with their languages: "1962:en,es;1906:en" (versions 1962, 1955 = Reduced, 1954, 1939, 1906, 1888, 1570, op1962 = Dominican, m1963 / m1930 / m1617 = Monastic, c1951 = Cistercian 1951, cav = Cistercian (Mariawald); languages en, la-bea, cs, da, de, es, fr, it, hu, hu-kaldi, nl, pl, pl-newer, pt, vi, uk, he; la-gabc is the chant notation)'
+        default: '1962:en,es,fr,de,it,pt,pl,he,la-gabc,la-bea;1955:en,la-bea;1954:en,la-bea;1939:en;1906:en,es,fr;1888:en;1570:en,es,fr;op1962:en;m1963:en;m1930:en;m1617:en;c1951:en;cav:en'
       votives:
         description: Votive offices (dead, parvum, sabbato, or none)
         default: dead,parvum,sabbato
@@ -55,7 +55,7 @@ jobs:
       START: ${{ inputs.start || '' }}
       MONTHS: ${{ inputs.months || '12' }}
       CALENDARS: ${{ inputs.calendars || 'general' }}
-      COMBOS: ${{ inputs.combos || '1962:en,es,fr,de,it,pt,pl,he,la-gabc;1906:en,es,fr;1570:en,es,fr;1954:en;op1962:en;m1963:en;c1951:en;cav:en' }}
+      COMBOS: ${{ inputs.combos || '1962:en,es,fr,de,it,pt,pl,he,la-gabc,la-bea;1955:en,la-bea;1954:en,la-bea;1939:en;1906:en,es,fr;1888:en;1570:en,es,fr;op1962:en;m1963:en;m1930:en;m1617:en;c1951:en;cav:en' }}
       VOTIVE_OFFICES: ${{ inputs.votives || 'dead,parvum,sabbato' }}
       # Private visit counts (optional): your GoatCounter code, set as a repository variable
       # (Settings → Secrets and variables → Actions → Variables → GOATCOUNTER_CODE). Empty = off.

@@ -735,5 +735,16 @@ export default {
  "Tenebrae: the Matins and Lauds of tomorrow.": "Tenebrae: Matutinum et Laudes diei crastini.",
  "Since 1955, in choir or in common, it is said in the morning, not the evening before; on Holy Thursday it may be said the evening before where the Chrism Mass is in the morning (decree of 1955, n. 5).": "Ab anno 1955, in choro vel in communi, non anticipantur de sero, sed dicuntur mane; feria V in Cena Domini anticipari possunt de sero, ubi Missa chrismatis mane celebratur (decretum anni 1955, n. 5).",
  "Before 1955 it was sung the evening before.": "Ante annum 1955 de sero praecedenti cantabantur.",
- "Open tomorrow’s Matins ›": "Matutinum crastinum aperire ›"
+ "Open tomorrow’s Matins ›": "Matutinum crastinum aperire ›",
+ "Reduced 1955": "Reductum 1955",
+ "Divino Afflatu 1939": "Divino Afflatu 1939",
+ "Tridentine 1888": "Tridentinum 1888",
+ "Monastic 1930": "Monasticum 1930",
+ "Monastic 1617": "Monasticum 1617",
+ "Rule of St Benedict": "Regula S. Benedicti",
+ "Today's reading from the Rule, as read at Prime in monasteries.": "Lectio hodierna ex Regula, ut in monasteriis ad Primam legitur.",
+ "Psalter": "Psalterium",
+ "Vulgate (the traditional psalter)": "Vulgata (psalterium traditum)",
+ "Pius XII (the new Latin psalter of 1945)": "Pius XII (novum psalterium Latinum anni 1945)",
+ "Pius XII allowed the new psalter in 1945 to all who say the Office, if they wish. It is offered with the Roman Office of 1954, 1955 and 1962; the chant keeps the Vulgate.": "Pius XII anno 1945 novum psalterium omnibus qui Officium recitant, si libuerit, concessit. Praebetur cum Officio Romano annorum 1954, 1955 et 1962; cantus Vulgatam retinet."
 };

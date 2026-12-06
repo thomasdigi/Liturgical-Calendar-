@@ -3,7 +3,7 @@
 Features from the SSPX Ordo (ordo.fsspx.org), dominicanrite.com and Divinum Officium (DO)
 that this app does not have yet, with the plan for each and the sources needed.
 
-*Rewritten 6 December 2026. Features are numbered 1–43 in the order they will be done:
+*Rewritten 6 December 2026. Features are numbered 1–42 in the order they will be done:
 use the number to talk about one. Status: **To do**, **Doing**, **Done**, **Waiting** (for a
 source), **Undecided**.*
 
@@ -42,10 +42,9 @@ or Herder. Latin from any source.
 
 | # | Feature | Plan | Status |
 |---|---|---|---|
-| 8 | Pius XII (Bea) psalter | Setting | To do |
-| 9 | Rule of St Benedict, daily | Monastic and Cistercian Prime, and its own page | To do |
-| 10 | Dominican necrology | After the Martyrology in the Dominican version | To do |
-| 11 | More versions: Tridentine 1888/1906/1910, Divino Afflatu 1939, Monastic 1617/1930, 1960 USA | Menu entries and builds; only those Divinum Officium has | To do |
+| 8 | Dominican necrology | After the Martyrology in the Dominican version. Divinum Officium's necrology is a Cistercian one (Vyšší Brod), not the Dominican: needs a Dominican necrology — **you send** | Waiting |
+| 9 | Chant: learn the melodies | The ▶ button already plays each chant. Make it a learning tool: the note being sung lights up, repeat a line, choose the starting pitch, slower speeds, a softer tone | To do |
+| 10 | Chant: psalm tones on or off | A switch to show the notes for antiphons and hymns only. The psalms are then printed as text marked for singing: bold for the accented syllable, italics for the preparatory notes, † for the flex and * for the middle, with the tone named and its pattern shown once above the psalm. Divinum Officium's chant files already mark these syllables, so the marking is made from them | To do |
 
 ## Step 5 — The Missal upload
 
@@ -53,27 +52,27 @@ or Herder. Latin from any source.
 
 | # | Feature | Status |
 |---|---|---|
-| 12 | Weekly votive Masses: Trinity, Angels, Peter & Paul, Apostles, Holy Ghost, Eucharist, High Priest, Holy Cross | Waiting |
-| 13 | Votive Masses for various needs, 1–28 | Waiting |
-| 14 | St Peter, St Paul, Sacred Heart, Immaculate Heart in the votive list | Waiting |
-| 15 | Masses for the Dead: day of death or burial, anniversary | Waiting |
-| 16 | Rogations with the Litany | Waiting |
-| 17 | Masses for the Dead page with introduction | To do |
-| 18 | Low, Sung, Solemn, Conventual Mass | To do |
-| 19 | Mass rubric choices (Communion, prelate, Sacrament exposed, servers) with "i" buttons | To do |
-| 20 | Chant choices: Kyriale by season, Credo, Asperges / Vidi aquam | To do |
-| 21 | Print: Choir book, Priest's Missal, Congregation booklet | To do |
-| 22 | Edit the chant (advanced) | To do |
+| 11 | Weekly votive Masses: Trinity, Angels, Peter & Paul, Apostles, Holy Ghost, Eucharist, High Priest, Holy Cross | Waiting |
+| 12 | Votive Masses for various needs, 1–28 | Waiting |
+| 13 | St Peter, St Paul, Sacred Heart, Immaculate Heart in the votive list | Waiting |
+| 14 | Masses for the Dead: day of death or burial, anniversary | Waiting |
+| 15 | Rogations with the Litany | Waiting |
+| 16 | Masses for the Dead page with introduction | To do |
+| 17 | Low, Sung, Solemn, Conventual Mass | To do |
+| 18 | Mass rubric choices (Communion, prelate, Sacrament exposed, servers) with "i" buttons | To do |
+| 19 | Chant choices: Kyriale by season, Credo, Asperges / Vidi aquam | To do |
+| 20 | Print: Choir book, Priest's Missal, Congregation booklet | To do |
+| 21 | Edit the chant (advanced) | To do |
 
 ## Step 6 — Dated votives, local feasts, devotions
 
 | # | Feature | Source | Status |
 |---|---|---|---|
-| 23 | My local feasts: parish patron, church dedication | You enter them; uses the Commons | To do |
-| 24 | Votive Mass for a chosen date, seasonal forms, ‹ › arrows | None | To do |
-| 25 | Suggest a translation | Opens a pre-filled GitHub issue or e-mail | To do |
-| 26 | Devotions of the season with dates | **Your notes** and public-domain prayers | Waiting |
-| 27 | First Friday / First Saturday note at the top of those pages | **Your text** | Waiting |
+| 22 | My local feasts: parish patron, church dedication | You enter them; uses the Commons | To do |
+| 23 | Votive Mass for a chosen date, seasonal forms, ‹ › arrows | None | To do |
+| 24 | Suggest a translation | Opens a pre-filled GitHub issue or e-mail | To do |
+| 25 | Devotions of the season with dates | **Your notes** and public-domain prayers | Waiting |
+| 26 | First Friday / First Saturday note at the top of those pages | **Your text** | Waiting |
 
 ## Step 7 — Proper calendars and congregations
 
@@ -82,24 +81,24 @@ the holy days of obligation for each country.
 
 | # | Feature | Status |
 |---|---|---|
-| 28 | Proper calendars of countries and dioceses | Waiting |
-| 29 | Congregations' calendars (incl. Dominican provinces) | Waiting |
-| 30 | "Proper to other calendars" on the day page | Waiting |
-| 31 | Calendar picker by country (US by province), search, counts, Congregation menu | Waiting |
-| 32 | "Local third classes" switch | Waiting |
-| 33 | A page for each proper calendar | Waiting |
-| 34 | Holy days of obligation for each country | Waiting |
-| 35 | "Sources of the texts" on each calendar page | Waiting |
+| 27 | Proper calendars of countries and dioceses | Waiting |
+| 28 | Congregations' calendars (incl. Dominican provinces) | Waiting |
+| 29 | "Proper to other calendars" on the day page | Waiting |
+| 30 | Calendar picker by country (US by province), search, counts, Congregation menu | Waiting |
+| 31 | "Local third classes" switch | Waiting |
+| 32 | A page for each proper calendar | Waiting |
+| 33 | Holy days of obligation for each country | Waiting |
+| 34 | "Sources of the texts" on each calendar page | Waiting |
 
 ## Step 8 — Optional
 
 | # | Feature | Source | Status |
 |---|---|---|---|
-| 36 | Picture of the day (old manuscript paintings) | You choose, or public-domain ones from Gallica / Wikimedia | Waiting |
-| 37 | Ritual: blessings | *Rituale Romanum* PDF, pre-1962 (Latin); English mine | Waiting |
-| 38 | 1869 Dominican Ceremonial page | *Cæremoniale O.P.* PDF | Waiting |
-| 39 | 1909 Cormier psalter (Dominican Office) | Breviary/psalter PDF; low priority | Waiting |
-| 40 | Mass centres | A link to a list you choose | Waiting |
+| 35 | Picture of the day (old manuscript paintings) | You choose, or public-domain ones from Gallica / Wikimedia | Waiting |
+| 36 | Ritual: blessings | *Rituale Romanum* PDF, pre-1962 (Latin); English mine | Waiting |
+| 37 | 1869 Dominican Ceremonial page | *Cæremoniale O.P.* PDF | Waiting |
+| 38 | 1909 Cormier psalter (Dominican Office) | Breviary/psalter PDF; low priority | Waiting |
+| 39 | Mass centres | A link to a list you choose | Waiting |
 
 ## Step 9 — Non-Roman rites (last: the hardest)
 
@@ -107,9 +106,9 @@ the holy days of obligation for each country.
 
 | # | Feature | Source | Status |
 |---|---|---|---|
-| 41 | Ambrosian rite (Milan) | *Breviarium* and *Missale Ambrosianum* — **you send** | Waiting |
-| 42 | Mozarabic (Hispanic) rite | Toledo breviary and missal — **you send** | Waiting |
-| 43 | Sarum rite (Salisbury) | *Breviarium ad usum Sarum* and the Sarum Missal — **you send** | Waiting |
+| 40 | Ambrosian rite (Milan) | *Breviarium* and *Missale Ambrosianum* — **you send** | Waiting |
+| 41 | Mozarabic (Hispanic) rite | Toledo breviary and missal — **you send** | Waiting |
+| 42 | Sarum rite (Salisbury) | *Breviarium ad usum Sarum* and the Sarum Missal — **you send** | Waiting |
 
 ## Not planned
 - A Bible site with commentaries (SSPX "Scriptura"): could link to a public Douay-Rheims site.
@@ -143,15 +142,16 @@ and quieter).
 |---|---|---|
 | 1962 Missale Romanum PDF (or 1920) | Votive Masses, Masses for the Dead, Rogations | Step 5 |
 | Raccolta (1910 English) or pre-1928 prayer book | Litanies and devotions | #6, #7 |
-| Rituale Romanum PDF (pre-1962, Latin) | Blessings | #37 |
+| A Dominican necrology (old printed *Necrologium O.P.*) | Dominican necrology | #8 |
+| Rituale Romanum PDF (pre-1962, Latin) | Blessings | #36 |
 | List of countries, dioceses, orders + a *Proprium* PDF for each | Proper calendars | Step 7 |
-| Holy days of obligation for each country | Calendar pages | #34 |
-| Your First Friday / First Saturday notes; seasonal devotion notes | Devotions | #26, #27 |
+| Holy days of obligation for each country | Calendar pages | #33 |
+| Your First Friday / First Saturday notes; seasonal devotion notes | Devotions | #25, #26 |
 | Optional: paintings; 1869 *Cæremoniale O.P.*; Cormier psalter | Extras | Step 8 |
 | Ambrosian, Mozarabic and Sarum books (printed or scanned) | Non-Roman rites | Step 9 |
 
-## Not yet published
-Nothing: everything below was published on 6 December 2026.
+## Not yet published (on the branch, waiting for "merge")
+- The Pius XII psalter, the Rule of St Benedict, five more versions (see the log)
 
 ## Progress log
 - 6 Dec 2026 — Roadmap written (60 photos of the SSPX Ordo, dominicanrite.com, DO).
@@ -168,3 +168,4 @@ Nothing: everything below was published on 6 December 2026.
 - 6 Dec 2026 — Done and taken off the list: the "At Vespers" note (First Vespers of tomorrow's feast); Blessing at table, Itinerarium, Litany of the Saints, Commendation of a departing soul, Veni Creator, Te Deum, Anima Christi and the four antiphons of Our Lady (Breviary appendix; English translated for this site); on the Year page the seasons (1960 rubrics nn. 71–77), the dates of the antiphons of Our Lady, and her feasts month by month; a Tenebrae note on Wednesday–Friday of Holy Week (time from the 1955 decree, AAS 47 (1955) 838, n. 5). Votive Offices: the Office of the Dead (any day but the Triduum) and Our Lady on Saturday were already in the Office menu; a votive Office of the Dedication was not added, because the 1960 rubrics have no votive Offices; the Dedication of one's own church belongs with "My local feasts". List renumbered 1–41. Everything published.
 - 6 Dec 2026 — "Saints by century" taken off the list by you; list renumbered 1–40.
 - 6 Dec 2026 — Ambrosian, Mozarabic and Sarum taken out of #11 (Divinum Officium has no data for them) and made their own last step, Step 9 (#41–#43). List now 1–43.
+- 7 Dec 2026 — Done and taken off the list: **Pius XII psalter** (Settings → Divine Office → Psalter; offered for the Roman Office of 1954, 1955 and 1962 only, because the 1945 motu proprio *In cotidianis precibus*, AAS 37 (1945) 65–67, allowed it "adapted to the psalter of the Roman Breviary"; the chant keeps the Vulgate); **Rule of St Benedict** (a button on the Monastic and Cistercian versions, the day's reading as read at Prime, Divinum Officium's Latin and English); **more versions**: Reduced 1955, Divino Afflatu 1939, Tridentine 1888 (Office only), Monastic 1930 and 1617 (Office only). Tridentine 1910 is already the Mass of "Tridentine 1906", and 1960 USA is the USA calendar. The Rules of the day and the votive notes stay 1962 only; the rubrics menu offers nothing for 1955 and the older Monastic versions, whose rubrics are not on the site. Dominican necrology: no source (see #8). Added the two chant items. List renumbered 1–42.

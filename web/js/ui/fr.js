@@ -735,5 +735,16 @@ export default {
  "Tenebrae: the Matins and Lauds of tomorrow.": "Ténèbres : les matines et laudes de demain.",
  "Since 1955, in choir or in common, it is said in the morning, not the evening before; on Holy Thursday it may be said the evening before where the Chrism Mass is in the morning (decree of 1955, n. 5).": "Depuis 1955, au chœur ou en commun, on les dit le matin, non la veille au soir ; le Jeudi saint, on peut les dire la veille au soir là où la messe chrismale est le matin (décret de 1955, n. 5).",
  "Before 1955 it was sung the evening before.": "Avant 1955, on les chantait la veille au soir.",
- "Open tomorrow’s Matins ›": "Ouvrir les matines de demain ›"
+ "Open tomorrow’s Matins ›": "Ouvrir les matines de demain ›",
+ "Reduced 1955": "Réduit 1955",
+ "Divino Afflatu 1939": "Divino Afflatu 1939",
+ "Tridentine 1888": "Tridentin 1888",
+ "Monastic 1930": "Monastique 1930",
+ "Monastic 1617": "Monastique 1617",
+ "Rule of St Benedict": "Règle de saint Benoît",
+ "Today's reading from the Rule, as read at Prime in monasteries.": "La lecture du jour de la Règle, telle qu’on la lit à prime dans les monastères.",
+ "Psalter": "Psautier",
+ "Vulgate (the traditional psalter)": "Vulgate (le psautier traditionnel)",
+ "Pius XII (the new Latin psalter of 1945)": "Pie XII (le nouveau psautier latin de 1945)",
+ "Pius XII allowed the new psalter in 1945 to all who say the Office, if they wish. It is offered with the Roman Office of 1954, 1955 and 1962; the chant keeps the Vulgate.": "Pie XII a permis en 1945 le nouveau psautier à tous ceux qui disent l’office, s’ils le veulent. Il est proposé avec l’office romain de 1954, 1955 et 1962 ; le chant garde la Vulgate."
 };

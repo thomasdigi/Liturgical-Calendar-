@@ -735,5 +735,16 @@ export default {
  "Tenebrae: the Matins and Lauds of tomorrow.": "Tinieblas: maitines y laudes de mañana.",
  "Since 1955, in choir or in common, it is said in the morning, not the evening before; on Holy Thursday it may be said the evening before where the Chrism Mass is in the morning (decree of 1955, n. 5).": "Desde 1955, en coro o en común, se dicen por la mañana, no la tarde anterior; el Jueves Santo pueden decirse la tarde anterior donde la Misa crismal es por la mañana (decreto de 1955, n. 5).",
  "Before 1955 it was sung the evening before.": "Antes de 1955 se cantaban la tarde anterior.",
- "Open tomorrow’s Matins ›": "Abrir los maitines de mañana ›"
+ "Open tomorrow’s Matins ›": "Abrir los maitines de mañana ›",
+ "Reduced 1955": "Reducido 1955",
+ "Divino Afflatu 1939": "Divino Afflatu 1939",
+ "Tridentine 1888": "Tridentino 1888",
+ "Monastic 1930": "Monástico 1930",
+ "Monastic 1617": "Monástico 1617",
+ "Rule of St Benedict": "Regla de san Benito",
+ "Today's reading from the Rule, as read at Prime in monasteries.": "La lectura de hoy de la Regla, como se lee en Prima en los monasterios.",
+ "Psalter": "Salterio",
+ "Vulgate (the traditional psalter)": "Vulgata (el salterio tradicional)",
+ "Pius XII (the new Latin psalter of 1945)": "Pío XII (el nuevo salterio latino de 1945)",
+ "Pius XII allowed the new psalter in 1945 to all who say the Office, if they wish. It is offered with the Roman Office of 1954, 1955 and 1962; the chant keeps the Vulgate.": "Pío XII permitió en 1945 el nuevo salterio a todos los que rezan el Oficio, si lo desean. Se ofrece con el Oficio romano de 1954, 1955 y 1962; el canto conserva la Vulgata."
 };

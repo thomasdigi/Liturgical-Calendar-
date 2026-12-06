@@ -83,6 +83,12 @@ export function initPsalms(rerender) {
     store.set('psalmNumbering', sel.value);
     rerender(); // drawn again from the original (Vulgate) numbers
   };
+  const psalter = document.getElementById('psalter');
+  psalter.value = store.get('psalter', 'vulgate') === 'bea' ? 'bea' : 'vulgate';
+  psalter.onchange = () => {
+    store.set('psalter', psalter.value);
+    rerender();
+  };
   new MutationObserver((records) => {
     if (!hebrew) return;
     for (const r of records) {
