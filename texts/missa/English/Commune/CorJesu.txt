@@ -1,0 +1,19 @@
+@Tempora/Pent02-5
+
+[Officium]
+Votive Mass of the Most Sacred Heart of Jesus
+
+[Rank]
+Of the Most Sacred Heart of Jesus;;Simplex;;1
+
+[Rank] (rubrica 196)
+Of the Most Sacred Heart of Jesus;;Simplex;;1
+
+[Rule]
+Prefatio=Cord
+
+[Offertorium] (tempore paschali)
+@Tempora/Pent02-5:OffertoriumP
+
+[Communio] (tempore paschali)
+@Tempora/Pent02-5:CommunioP

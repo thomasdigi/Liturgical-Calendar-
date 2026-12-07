@@ -1,0 +1,67 @@
+[Officium]
+Votive Mass of the Angels
+
+[Rank]
+Of the Angels;;Simplex;;1
+
+[Rule]
+Gloria
+
+[Introitus]
+!Ps 102:20
+v. Bless the Lord, all you His Angels, you mighty in strength, who do His bidding, obeying His spoken word. (Alleluia, alleluia.)
+!Ps 102:1
+Bless the Lord, O my soul; and, all my being, bless His holy name.
+&Gloria
+v. Bless the Lord, all you His Angels, you mighty in strength, who do His bidding, obeying His spoken word. (Alleluia, alleluia.)
+
+[Oratio]
+@Sancti/05-08:Oratio
+
+[Lectio]
+Lesson from the book of the Apocalypse of St. John the Apostle
+!Apoc 5:11-14
+In those days: I heard the voice of many angels round about the throne, and the living creatures, and the ancients; and the number of them was thousands of thousands, saying with a loud voice: The Lamb that was slain is worthy to receive power, and divinity, and wisdom, and strength, and honour, and glory, and benediction. And every creature, which is in heaven, and on the earth, and under the earth, and such as are in the sea, and all that are in them: I heard all saying: To him that sitteth on the throne, and to the Lamb, benediction, and honour, and glory, and power, for ever and ever. And the four living creatures said: Amen. And the four and twenty ancients fell down on their faces, and adored him that liveth for ever and ever.
+
+[Graduale]
+!Ps 148:1-2
+Praise the Lord from the heavens: praise Him in the heights.
+V. Praise Him, all His Angels: praise Him, all His hosts. Alleluia, alleluia.
+!Ps 137:1-2
+V. In the sight of the Angels I will sing praise to You: I will worship towards Your holy temple, and I will give glory to Your name. Alleluia.
+
+[Tractus]
+!Ps 148:1-2
+Praise the Lord from the heavens: praise Him in the heights.
+V. Praise Him, all His Angels: praise Him, all His hosts.
+!Ps 102:20
+Bless the Lord, all you His Angels: you mighty in strength who do his bidding.
+!Ps 102:21-22
+V. Bless the Lord, all you His hosts: you ministers, who do His will.
+V. Bless the Lord, all His works, everywhere in His domain. Bless the Lord, O my soul!
+
+[GradualeP]
+Alleluia, alleluia.
+!Ps 137:1-2
+V. In the sight of the Angels I will sing praise to You: I will worship towards Your holy temple, and I will give glory to Your name. Alleluia.
+!Matt 28:2
+V. An Angel of the Lord came down from heaven, and coming, rolled back the stone, and sat upon it. Alleluia.
+
+[Evangelium]
+Continuation + of the Holy Gospel according to John
+!John 1:47-51
+At that time, Jesus saw Nathanael coming to him: and he saith of him: Behold an Israelite indeed, in whom there is no guile. Nathanael saith to him: Whence knowest thou me? Jesus answered, and said to him: Before that Philip called thee, when thou wast under the fig tree, I saw thee. Nathanael answered him, and said: Rabbi, thou art the Son of God, thou art the King of Israel. Jesus answered, and said to him: Because I said unto thee, I saw thee under the fig tree, thou believest: greater things than these shalt thou see. And he saith to him: Amen, amen I say to you, you shall see the heaven opened, and the angels of God ascending and descending upon the Son of man.
+
+[Offertorium]
+!Apoc 8:3-4
+An Angel stood near the altar of the temple, having a golden censer in his hand, and there was given to him much incense; and the smoke of the perfumes ascended before God. (Alleluia.)
+
+[Secreta]
+@Sancti/05-08:Secreta
+
+[Communio]
+Angels, Archangels, Thrones and Dominations, Principalities and Powers, Virtues of the heavens, Cherubim and Seraphim, bless the Lord for ever. (Alleluia.)
+
+[Postcommunio]
+Filled with heavenly blessing, O Lord, we humbly beseech You: that what we celebrate in our frail service, we may feel to profit us by the help of the holy Angels and Archangels.
+$Per Dominum

@@ -1,0 +1,61 @@
+[Officium]
+Missa votiva de Sanctissima Trinitate
+
+[Rank]
+De Sanctissima Trinitate;;Simplex;;1
+
+[Rank] (rubrica 1960)
+De Sanctissima Trinitate;;Votiva IV. classis;;1
+
+[Rule]
+Prefatio=Trinitate
+
+[Introitus]
+!Tob 12:6
+v. Benedícta sit sancta Trínitas atque indivísa Unitas: confitébimur ei, quia fecit nobíscum misericórdiam suam. (Allelúja, allelúja.)
+!Ps 8:2
+Dómine, Dóminus noster, quam admirábile est nomen tuum in univérsa terra!
+&Gloria
+v. Benedícta sit sancta Trínitas atque indivísa Unitas: confitébimur ei, quia fecit nobíscum misericórdiam suam. (Allelúja, allelúja.)
+
+[Oratio]
+@Tempora/Pent01-0:Oratio
+
+[Lectio]
+Léctio Epístolæ beáti Pauli Apóstoli ad Corínthios
+!2 Cor 13:11; 13:13
+Fratres: Gaudéte, perfécti estóte, exhortámini, idem sápite, pacem habéte, et Deus pacis et dilectiónis erit vobíscum. Grátia Dómini nostri Jesu Christi, et cáritas Dei, et communicátio Sancti Spíritus sit cum ómnibus vobis. Amen.
+
+[Graduale]
+@Tempora/Pent01-0:Graduale
+
+[Tractus]
+!Dan 3:55-56
+Benedíctus es, Dómine, qui intuéris abýssos, et sedes super Chérubim.
+V. Benedíctus es, Dómine, in firmaménto cæli, et laudábilis in sǽcula.
+Te Deum Patrem ingénitum, te Fílium unigénitum, te Spíritum Sanctum Paráclitum, sanctam et indivíduam Trinitátem, toto corde confitémur, laudámus atque benedícimus.
+V. Quóniam magnus es tu, et fáciens mirabília: tu es Deus solus.
+V. Tibi laus, tibi glória, tibi gratiárum áctio in sǽcula sempitérna, o beáta Trínitas.
+
+[GradualeP]
+Allelúja, allelúja.
+!Dan 3:52
+V. Benedíctus es, Dómine, Deus patrum nostrórum, et laudábilis in sǽcula. Allelúja.
+V. Benedicámus Patrem et Fílium cum Sancto Spíritu. Allelúja.
+
+[Evangelium]
+@Tempora/Pasc6-0:Evangelium
+
+[Offertorium]
+!Tob 12:6
+Benedíctus sit Deus Pater, unigenitúsque Dei Fílius, Sanctus quoque Spíritus: quia fecit nobíscum misericórdiam suam. (Allelúja.)
+
+[Secreta]
+@Tempora/Pent01-0:Secreta
+
+[Communio]
+!Tob 12:6
+Benedícimus Deum cæli, et coram ómnibus vivéntibus confitébimur ei: quia fecit nobíscum misericórdiam suam. (Allelúja.)
+
+[Postcommunio]
+@Tempora/Pent01-0:Postcommunio

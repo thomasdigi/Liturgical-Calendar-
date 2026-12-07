@@ -206,8 +206,21 @@ export const VOTIVE_MASSES = [
   { id: 'bvm-lent', group: 'votive', label: 'Of Our Lady (Purification to Easter)', do: 'C11', date: '2026-03-04' },
   { id: 'bvm-easter', group: 'votive', label: 'Of Our Lady (Eastertide)', do: 'C11', date: '2026-04-29' },
   { id: 'bvm-pentecost', group: 'votive', label: 'Of Our Lady (Pentecost to Advent)', do: 'C11', date: '2026-09-09' },
-  { id: 'joseph', group: 'votive', label: 'Of St Joseph', do: 'V4', date: '2026-09-09' },
-  { id: 'passion', group: 'votive', label: 'Of the Passion of Our Lord', do: 'V6', date: '2026-09-09' },
+  { id: 'joseph', group: 'votive', label: 'Of St Joseph', do: 'V4', date: '2026-09-09', day: 3 },
+  { id: 'passion', group: 'votive', label: 'Of the Passion of Our Lord', do: 'V6', date: '2026-09-09', day: 5 },
+  // The votive Masses of the week (1962 Missal, Missae votivae I; our own files in texts/missa/*/Commune):
+  // votive Masses of the IV class, without Gloria (except the Angels, n. 389) and without Creed.
+  { id: 'trinity', group: 'week', label: 'Of the Most Holy Trinity', do: 'Trinitas', date: '2026-09-09', day: 1 },
+  { id: 'angels', group: 'week', label: 'Of the Angels', do: 'Angeli', date: '2026-09-09', day: 2, gloria: true },
+  { id: 'peter-paul', group: 'week', label: 'Of Saints Peter and Paul', do: 'PetrusPaulus', date: '2026-09-09', day: 3 },
+  { id: 'apostles', group: 'week', label: 'Of all the Apostles', do: 'Apostoli', date: '2026-09-09', day: 3 },
+  { id: 'apostle', group: 'week', label: 'Of one Apostle', do: 'Apostolus', date: '2026-09-09', day: 3 },
+  { id: 'holy-ghost', group: 'week', label: 'Of the Holy Ghost', do: 'SpiritusSanctus', date: '2026-09-09', day: 4 },
+  { id: 'eucharist', group: 'week', label: 'Of the Most Holy Eucharist', do: 'Eucharistia', date: '2026-09-09', day: 4 },
+  { id: 'high-priest', group: 'week', label: 'Of Jesus Christ, the Supreme and Eternal Priest', do: 'Sacerdos', date: '2026-09-09', day: 4 },
+  { id: 'cross', group: 'week', label: 'Of the Holy Cross', do: 'Crux', date: '2026-09-09', day: 5 },
+  { id: 'sacred-heart', group: 'week', label: 'Of the Sacred Heart of Jesus', do: 'CorJesu', date: '2026-09-09', day: 5 },
+  { id: 'immaculate-heart', group: 'week', label: 'Of the Immaculate Heart of Mary', do: 'CorMariae', date: '2026-09-09', day: 6 },
   { id: 'propaganda', group: 'votive', label: 'For the Propagation of the Faith', do: 'Propaganda', date: '2026-09-09' },
   { id: 'pope', group: 'votive', label: 'For the Pope: the anniversary of his election', do: 'Coronatio', date: '2026-09-09' },
   // First Friday and First Saturday (the Mass of the feast, 1962 Missal; page opened from the calendar)
@@ -324,7 +337,7 @@ export function publicConfig() {
     defaultLanguage: DEFAULT_LANGUAGE,
     hours: HOURS.map(({ id, label, latin }) => ({ id, label, latin })),
     // Votive Masses and Masses for the Dead (src/votivemass.ts; built under data/votive/)
-    votiveMasses: VOTIVE_MASSES.map(({ id, group, label }) => ({ id, group, label })),
+    votiveMasses: VOTIVE_MASSES.map((m) => ({ id: m.id, group: m.group, label: m.label, ...('day' in m ? { day: m.day } : {}) })),
     votives: VOTIVES.map((v) => ({
       id: v.id,
       label: v.label,

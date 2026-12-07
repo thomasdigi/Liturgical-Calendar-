@@ -1,0 +1,59 @@
+[Officium]
+Votive Mass of all the Holy Apostles
+
+[Rank]
+Of all the Holy Apostles;;Simplex;;1
+
+[Rule]
+Prefatio=Apostolis
+
+[Introitus]
+@Sancti/02-24:Introitus
+
+[Introitus] (tempore paschali)
+@Commune/C2p:Introitus
+
+[Oratio]
+O God, Who through Your blessed Apostles have brought us to the knowledge of Your name, grant us to honour their everlasting glory by growing in holiness, and to grow in holiness by honouring it.
+$Per Dominum
+
+[Lectio]
+@Tempora/Pasc5-3:Lectio
+
+[Graduale]
+@Sancti/10-28:Graduale
+
+[Tractus]
+@Commune/PetrusPaulus:Tractus
+
+[GradualeP]
+Alleluia, alleluia.
+!Ps 88:6
+V. The heavens shall confess Your wonders, O Lord: and Your truth in the church of the saints. Alleluia.
+!John 15:16
+V. I have chosen you out of the world, that you should go and bear fruit, and that your fruit should remain. Alleluia.
+
+[Evangelium]
+@Commune/C5b:Evangelium
+
+[Offertorium]
+@Commune/PetrusPaulus:Offertorium
+
+[Offertorium] (tempore paschali)
+!Ps 44:17-18
+You shall make them princes through all the land; they shall remember Your name, O Lord, through all generations, alleluia, alleluia.
+
+[Secreta]
+Honouring, O Lord, the everlasting glory of Your holy Apostles, we beseech You that, cleansed by these sacred mysteries, we may celebrate it the more worthily.
+$Per Dominum
+
+[Communio]
+@Sancti/02-24:Communio
+
+[Communio] (tempore paschali)
+!Ps 18:5
+Their sound has gone forth into all the earth: and their words unto the ends of the world, alleluia, alleluia.
+
+[Postcommunio]
+Having received Your sacraments, O Lord, we humbly beseech You that, by the intercession of Your blessed Apostles, what we do in honour of their passion may profit us as a healing remedy.
+$Per Dominum

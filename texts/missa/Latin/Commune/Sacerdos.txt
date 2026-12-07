@@ -1,0 +1,68 @@
+[Officium]
+Missa votiva de D. N. Jesu Christo summo et æterno Sacerdote
+
+[Rank]
+De D. N. Jesu Christo summo et æterno Sacerdote;;Simplex;;1
+
+[Rule]
+
+[Introitus]
+!Ps 109:4
+v. Jurávit Dóminus, et non pœnitébit eum: Tu es sacérdos in ætérnum secúndum órdinem Melchísedech. (Allelúja, allelúja.)
+!Ps 109:1
+Dixit Dóminus Dómino meo: Sede a dextris meis.
+&Gloria
+v. Jurávit Dóminus, et non pœnitébit eum: Tu es sacérdos in ætérnum secúndum órdinem Melchísedech. (Allelúja, allelúja.)
+
+[Oratio]
+Deus, qui, ad majestátis tuæ glóriam et géneris humáni salútem, Unigénitum tuum summum atque ætérnum constituísti Sacerdótem: præsta; ut, quos minístros et mysteriórum suórum dispensatóres elégit, in accépto ministério adimpléndo fidéles inveniántur.
+$Per eundem
+
+[Lectio]
+Léctio Epístolæ beáti Pauli Apóstoli ad Hebrǽos
+!Hebr 5:1-11
+Fratres: Omnis póntifex ex homínibus assúmptus, pro homínibus constitúitur in iis quæ sunt ad Deum, ut ófferat dona et sacrifícia pro peccátis: qui condolére possit iis qui ignórant et errant: quóniam et ipse circúmdatus est infirmitáte: et proptérea debet, quemádmodum pro pópulo, ita étiam et pro semetípso offérre pro peccátis. Nec quisquam sumit sibi honórem, sed qui vocátur a Deo, tamquam Aaron. Sic et Christus non semetípsum clarificávit ut póntifex fíeret: sed qui locútus est ad eum: Fílius meus es tu, ego hódie génui te. Quemádmodum et in álio loco dicit: Tu es sacérdos in ætérnum, secúndum órdinem Melchísedech. Qui in diébus carnis suæ preces supplicationésque ad eum, qui possit illum salvum fácere a morte, cum clamóre válido et lácrimis ófferens, exaudítus est pro sua reveréntia. Et quidem, cum esset Fílius Dei, dídicit ex iis quæ passus est, obediéntiam: et consummátus, factus est, ómnibus obtemperántibus sibi, causa salútis ætérnæ, appellátus a Deo póntifex juxta órdinem Melchísedech. De quo nobis grandis sermo et ininterpretábilis ad dicéndum.
+
+[Graduale]
+!Luc 4:18
+Spíritus Dómini super me: propter quod unxit me.
+V. Evangelizáre paupéribus misit me, sanáre contrítos corde. Allelúja, allelúja.
+!Hebr 7:24
+V. Jesus autem eo quod máneat in ætérnum, sempitérnum habet sacerdótium. Allelúja.
+
+[Tractus]
+!Luc 4:18
+Spíritus Dómini super me: propter quod unxit me.
+V. Evangelizáre paupéribus misit me, sanáre contrítos corde.
+!Ps 9:33-35
+Exsúrge, Dómine Deus, exaltétur manus tua: ne obliviscáris páuperum.
+V. Vide quóniam tu labórem et dolórem consíderas.
+V. Tibi derelíctus est pauper: órphano tu eris adjútor.
+
+[GradualeP]
+Allelúja, allelúja.
+!Hebr 7:24
+V. Jesus autem eo quod máneat in ætérnum, sempitérnum habet sacerdótium. Allelúja.
+!Luc 4:18
+V. Spíritus Dómini super me: propter quod unxit me, evangelizáre paupéribus misit me, sanáre contrítos corde. Allelúja.
+
+[Evangelium]
+Sequéntia ++ sancti Evangélii secúndum Lucam
+!Luc 22:14-20
+In illo témpore: Discúbuit Jesus, et duódecim Apóstoli cum eo. Et ait illis: Desidério desiderávi hoc Pascha manducáre vobíscum, ántequam pátiar. Dico enim vobis, quia ex hoc non manducábo illud, donec impleátur in regno Dei. Et accépto cálice, grátias egit, et dixit: Accípite, et divídite inter vos. Dico enim vobis quod non bibam de generatióne vitis, donec regnum Dei véniat. Et accépto pane, grátias egit, et fregit, et dedit eis, dicens: Hoc est corpus meum, quod pro vobis datur: hoc fácite in meam commemoratiónem. Simíliter et cálicem, postquam cenávit, dicens: Hic est calix novum testaméntum in sánguine meo, qui pro vobis fundétur.
+
+[Offertorium]
+!Hebr 10:12-14
+Christus unam pro peccátis ófferens hóstiam, in sempitérnum sedet in déxtera Dei: una enim oblatióne consummávit in ætérnum sanctificátos. (Allelúja.)
+
+[Secreta]
+Hæc múnera, Dómine, mediátor noster Jesus Christus tibi reddat accépta: et nos, una secum, hóstias tibi gratas exhíbeat:
+$Qui tecum
+
+[Communio]
+!1 Cor 11:24-25
+Hoc Corpus, quod pro vobis tradétur: hic calix novi testaménti est in meo Sánguine, dicit Dóminus: hoc fácite, quotiescúmque súmitis, in meam commemoratiónem. (Allelúja.)
+
+[Postcommunio]
+Vivíficet nos, quǽsumus, Dómine, divína quam obtúlimus et súmpsimus hóstia: ut, perpétua tibi caritáte conjúncti, fructum, qui semper máneat, afferámus.
+$Per Dominum

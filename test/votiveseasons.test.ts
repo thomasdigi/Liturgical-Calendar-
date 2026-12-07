@@ -83,4 +83,24 @@ describe('votive Masses through the year', () => {
     for (const id of ['c8', 'pope', 'first-friday']) expect(gloria(id), id).toBeDefined();
     expect(plain(gloria('bvm-pentecost').vernacular)).toMatch(/only on Saturday/);
   }, 180_000);
+  it('the votive Masses of the week (1962 Missal): no Creed; Gloria only for the Angels; their seasons', async () => {
+    const heads = (d: { sections: { heading: { latin: string } }[] }) => d.sections.map((x) => x.heading.latin);
+    for (const id of ['trinity', 'angels', 'peter-paul', 'holy-ghost', 'high-priest', 'cross', 'sacred-heart'] as const) {
+      await buildVotiveMass(id, '1962', 'en', { refresh: true });
+      for (const f of [id, `${id}.sept`, `${id}.pasc`]) {
+        const d = read(f);
+        expect(heads(d)).not.toContain('Credo');
+        expect(heads(d).includes('Gloria')).toBe(id === 'angels');
+        expect(JSON.stringify(d)).not.toMatch(/missing/i);
+      }
+    }
+    expect(gradual(read('trinity.sept'))).toMatch(/Te Deum Patrem ingénitum/); // the Tract after the Gradual
+    expect(gradual(read('trinity.sept'))).not.toMatch(/Allelúia/);
+    expect(gradual(read('trinity.pasc'))).toMatch(/Benedicámus Patrem/);
+    const pp = read('peter-paul.pasc').sections.find((x: { heading: { latin: string } }) => x.heading.latin === 'Introitus');
+    expect(plain(pp.latin)).toMatch(/Protexísti me/); // the paschal Introit
+    const hp = plain(read('high-priest').sections.find((x: { heading: { latin: string } }) => x.heading.latin === 'Introitus').latin);
+    expect(hp).toMatch(/Iurávit Dóminus/);
+    expect(hp).not.toMatch(/Allelúia/); // the paschal Alleluias only in Eastertide
+  }, 300_000);
 });

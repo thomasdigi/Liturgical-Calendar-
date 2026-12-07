@@ -1,0 +1,62 @@
+[Officium]
+Missa votiva de Sanctissimo Eucharistiæ Sacramento
+
+[Rank]
+De Sanctissimo Eucharistiæ Sacramento;;Simplex;;1
+
+[Rule]
+
+[Introitus]
+!Ps 80:17
+v. Cibávit eos ex ádipe fruménti: et de petra, melle saturávit eos. (Allelúja, allelúja.)
+!Ps 80:2
+Exsultáte Deo, adjutóri nostro: jubiláte Deo Jacob.
+&Gloria
+v. Cibávit eos ex ádipe fruménti: et de petra, melle saturávit eos. (Allelúja, allelúja.)
+
+[Oratio]
+@Tempora/Pent01-4:Oratio
+
+[Lectio]
+@Tempora/Pent01-4:Lectio
+
+[Graduale]
+!Ps 144:15-16
+Oculi ómnium in te sperant, Dómine: et tu das illis escam in témpore opportúno.
+V. Aperis tu manum tuam: et imples omne ánimal benedictióne. Allelúja, allelúja.
+!Joann 6:56-57
+V. Caro mea vere est cibus, et sanguis meus vere est potus: qui mandúcat meam carnem, et bibit meum sánguinem, in me manet, et ego in eo. Allelúja.
+
+[Tractus]
+!Ps 144:15-16
+Oculi ómnium in te sperant, Dómine: et tu das illis escam in témpore opportúno.
+V. Aperis tu manum tuam: et imples omne ánimal benedictióne.
+!Malach 1:11
+Ab ortu solis usque ad occásum, magnum est nomen meum in géntibus.
+V. Et in omni loco sacrificátur, et offértur nómini meo oblátio munda: quia magnum est nomen meum in géntibus.
+!Prov 9:5
+V. Veníte, comédite panem meum: et bíbite vinum, quod míscui vobis.
+
+[GradualeP]
+Allelúja, allelúja.
+!Luc 24:35
+V. Cognovérunt discípuli Dóminum Jesum in fractióne panis. Allelúja.
+!Joann 6:56-57
+V. Caro mea vere est cibus, et sanguis meus vere est potus: qui mandúcat meam carnem, et bibit meum sánguinem, in me manet, et ego in eo. Allelúja.
+
+[Evangelium]
+@Tempora/Pent01-4:Evangelium
+
+[Offertorium]
+!Levit 21:6
+Sacerdótes Dómini incénsum et panes ófferunt Deo: et ideo sancti erunt Deo suo, et non pólluent nomen ejus. (Allelúja.)
+
+[Secreta]
+@Tempora/Pent01-4:Secreta
+
+[Communio]
+!1 Cor 11:26-27
+Quotiescúmque manducábitis panem hunc, et cálicem bibétis, mortem Dómini annuntiábitis, donec véniat: itaque quicúmque manducáverit panem, vel bíberit cálicem Dómini indígne, reus erit córporis et sánguinis Dómini. (Allelúja.)
+
+[Postcommunio]
+@Tempora/Pent01-4:Postcommunio

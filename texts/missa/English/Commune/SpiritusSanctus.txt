@@ -1,0 +1,77 @@
+[Officium]
+Votive Mass of the Holy Ghost
+
+[Rank]
+Of the Holy Ghost;;Simplex;;1
+
+[Rule]
+Prefatio=Spiritu
+
+[Introitus]
+!Wis 1:7
+v. The Spirit of the Lord fills the world, is all-embracing, and knows man’s utterance. (Alleluia, alleluia.)
+!Ps 67:2
+God arises; His enemies are scattered, and those who hate Him flee before Him.
+&Gloria
+v. The Spirit of the Lord fills the world, is all-embracing, and knows man’s utterance. (Alleluia, alleluia.)
+
+[Oratio]
+O God, Who have taught the hearts of the faithful by the light of the Holy Spirit, grant us by the same Spirit to know what is right, and ever to rejoice in His consolation.
+$Per Dominum eiusdem
+!Or, to ask for the grace of the Holy Ghost:
+O God, to Whom every heart is open, every wish speaks, and from Whom no secret is hidden: cleanse the thoughts of our hearts by the inpouring of the Holy Spirit, that we may deserve to love You perfectly and to praise You worthily.
+$Per Dominum eiusdem
+
+[Lectio]
+@Tempora/Pasc7-2:Lectio
+
+[Graduale]
+!Ps 32:12; 32:6
+Happy the nation whose God is the Lord, the people whom He has chosen for His own inheritance.
+V. By the word of the Lord the heavens were made; by the breath of His mouth all their host. Alleluia, alleluia.
+V. (Kneel.) Come, O Holy Spirit, fill the hearts of Your faithful: and kindle in them the fire of Your love. Alleluia.
+
+[Tractus]
+!Ps 32:12; 32:6
+Happy the nation whose God is the Lord, the people whom He has chosen for His own inheritance.
+V. By the word of the Lord the heavens were made; by the breath of His mouth all their host.
+!Ps 103:30
+Send forth Your Spirit, and they shall be created: and You shall renew the face of the earth.
+V. O how good and sweet, O Lord, is Your Spirit within us!
+V. (Kneel.) Come, O Holy Spirit, fill the hearts of Your faithful: and kindle in them the fire of Your love.
+
+[GradualeP]
+Alleluia, alleluia.
+!Ps 103:30
+V. Send forth Your Spirit, and they shall be created: and You shall renew the face of the earth. Alleluia.
+V. (Kneel.) Come, O Holy Spirit, fill the hearts of Your faithful: and kindle in them the fire of Your love. Alleluia.
+
+[Evangelium]
+@Tempora/Pasc7-0:Evangelium
+
+[Offertorium]
+@Tempora/Pasc7-0:Offertorium
+
+[Offertorium] (tempore post Septuagesimam)
+!Ps 67:29-30
+Confirm, O God, what You have wrought in us; from Your temple, which is in Jerusalem, kings shall offer gifts to You.
+
+[Secreta]
+@Tempora/Pasc7-0:Secreta
+!Or, to ask for the grace of the Holy Ghost:
+May this offering, we beseech You, O Lord, cleanse the stains of our hearts: that they may be made a worthy dwelling for the Holy Spirit.
+$Per Dominum eiusdem
+
+[Communio]
+!Acts 2:2; 2:4
+Suddenly there came a sound from heaven, as of a violent wind blowing, where they were sitting: and they were all filled with the Holy Spirit, speaking of the wonderful works of God, alleluia.
+
+[Communio] (tempore post Septuagesimam)
+!Acts 2:2; 2:4
+Suddenly there came a sound from heaven, as of a violent wind blowing, where they were sitting: and they were all filled with the Holy Spirit, speaking of the wonderful works of God.
+
+[Postcommunio]
+@Tempora/Pasc7-0:Postcommunio
+!Or, to ask for the grace of the Holy Ghost:
+Grant, we beseech You, almighty God, that by earnest prayer we may deserve the Holy Spirit: so that by His grace we may be freed from all temptations, and may deserve to receive the forgiveness of our sins.
+$Per Dominum eiusdem

@@ -1025,6 +1025,8 @@ header.top[hidden] { display: none; }
 .votive-list button { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 14px 16px; border: 0; background: none; color: var(--ink); font: 17px var(--serif); text-align: left; cursor: pointer; }
 .votive-list button span { color: var(--muted); font-size: 20px; }
 .votive-list button:hover { background: var(--tab-bg); }
+.votive-list button .vt-name { display: grid; gap: 2px; color: var(--ink); font-size: inherit; }
+.votive-list button .vt-name small { font: 13px var(--sans); color: var(--muted); }
 .votivepage .feast-back { margin: 0 0 10px; }
 .embed-dialog { max-width: 460px; }
 .embed-sample { display: block; width: 100%; max-width: 320px; height: 150px; border: 0; margin: 0 0 12px; }
