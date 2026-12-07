@@ -34,6 +34,17 @@ const LIST = [
   ['Masses of the Saints (the Commons)', ['c2', 'c2-1', 'c2a', 'c2a-1', 'c2b', 'c2p', 'c3', 'c3a', 'c3a-1', 'c3b', 'c3p', 'c4', 'c4-1', 'c4a', 'c4b', 'c5', 'c5-1', 'c5a', 'c5b', 'c6', 'c6-1', 'c6a', 'c6a-1', 'c6b', 'c7', 'c7a', 'c7b', 'c8']],
   ['Masses for the Dead', ['requiem', 'souls-1', 'souls-2', 'souls-3']],
 ];
+/** When each Mass for the dead may be said, by the 1960 rubrics (the same rules as the Sacristan page). */
+function deadIntro() {
+  const li = (a, n) => `<li>${esc(t(a))} <span class="rule-n">n. ${n}</span></li>`;
+  return `<div class="vt-intro"><p>${esc(t('When they may be said, by the 1962 rubrics:'))}</p><ul>
+    ${li('Funeral Mass: any day except the highest days of the year and holy days of obligation.', '406')}
+    ${li('On the day of death or burial: on days of the II, III and IV class, not on Sundays.', '411')}
+    ${li('Anniversary, and the 3rd, 7th and 30th day: on days of the III and IV class, or the next free day.', '416–419')}
+    ${li('The daily Mass for the dead: on ferias of the IV class outside Christmastide; in the eight days after All Souls, also on days of the III class.', '422–423')}
+    </ul><p>${esc(t('The Sacristan page shows which of these today allows. The Masses for the day of death and for anniversaries have their own texts in the Missal, which are not in the app yet.'))}</p></div>`;
+}
+
 function renderList() {
   $('votive-title').textContent = t('Votive Masses');
   $('votive-meta').textContent = '';
@@ -41,7 +52,7 @@ function renderList() {
   $('vt-langs').hidden = true;
   $('votive-back-p').hidden = true;
   const label = (id) => (id === 'bvm' ? t('Of Our Lady') : t(config.votiveMasses?.find((m) => m.id === id)?.label ?? id));
-  $('votive-list').innerHTML = LIST.map(([head, ids], i) => `${i ? `<h2>${esc(t(head))}</h2>` : ''}<ul>${ids.map((id) =>
+  $('votive-list').innerHTML = LIST.map(([head, ids], i) => `${i ? `<h2>${esc(t(head))}</h2>` : ''}${head === 'Masses for the Dead' ? deadIntro() : ''}<ul>${ids.map((id) =>
     `<li><button type="button" data-open-votive="${id}">${esc(label(id))}<span aria-hidden="true">›</span></button></li>`).join('')}</ul>`).join('');
 }
 

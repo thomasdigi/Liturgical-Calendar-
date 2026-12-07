@@ -25,7 +25,8 @@ export const BIBLES = {
   pt: { file: 'PorBLivre', name: 'Bíblia Livre' },
 } as const;
 
-/** The passages: [id, book, chapter, first verse, last verse]. */
+/** The passages: [id, book, chapter, first verse, last verse, and where a Bible numbers the psalm
+ * otherwise (Hebrew numbering): { lang: [chapter, verse] }]. */
 export const PASSAGES = [
   ['vp1', 'Luke', 5, 1, 11],
   ['vp2', 'Matthew', 14, 23, 33],
@@ -39,6 +40,11 @@ export const PASSAGES = [
   ['vp10', 'Acts', 12, 5, 11],
   ['vp11', 'I Peter', 5, 1, 11],
   ['vp12', 'John', 12, 23, 26],
+  // The Rosary: one verse for each mystery (the Assumption and the Coronation from the liturgy:
+  // Apoc 12:1 is the Introit of the Assumption Mass of 1950; Ps 44:10 "Astitit regina").
+  ['rj1', 'Luke', 1, 28, 28], ['rj2', 'Luke', 1, 42, 42], ['rj3', 'Luke', 2, 7, 7], ['rj4', 'Luke', 2, 22, 22], ['rj5', 'Luke', 2, 46, 46],
+  ['rs1', 'Luke', 22, 43, 44], ['rs2', 'John', 19, 1, 1], ['rs3', 'Matthew', 27, 29, 29], ['rs4', 'John', 19, 17, 17], ['rs5', 'Luke', 23, 46, 46],
+  ['rg1', 'Mark', 16, 6, 6], ['rg2', 'Acts', 1, 9, 9], ['rg3', 'Acts', 2, 4, 4], ['rg4', 'Revelation of John', 12, 1, 1], ['rg5', 'Psalms', 44, 10, 10, { de: [45, 10], fr: [45, 10], pt: [45, 9] }],
 ] as const;
 
 type Bible = { books: { name: string; chapters: { chapter: number; verses: { verse: number; text: string }[] }[] }[] };
@@ -54,13 +60,14 @@ function bible(file: string): Bible {
 
 /** Small clean-ups of the digitised texts (a missing space after a full stop, stray spaces in quotes). */
 const tidy = (s: string) =>
-  s.replace(/\s+/g, ' ').replace(/([.,;:!?])(?=[A-ZÀ-ÖØ-Þ])/g, '$1 ').replace(/« /g, '« ').replace(/^" /, '"').trim();
+  s.replace(/affrighted\. you seek/, 'affrighted; you seek').replace(/die Gemahlin\."$/, 'die Gemahlin.').replace(/\s+/g, ' ').replace(/([.,;:!?])(?=[A-ZÀ-ÖØ-Þ])/g, '$1 ').replace(/« /g, '« ').replace(/^" /, '"').trim();
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const out: Record<string, Record<string, [number, string][]>> = {};
   for (const [lang, { file }] of Object.entries(BIBLES)) {
     const b = bible(file);
-    for (const [id, book, ch, v1, v2] of PASSAGES) {
+    for (const [id, book, ch0, a, z, other] of PASSAGES as unknown as [string, string, number, number, number, Record<string, [number, number]>?][]) {
+      const [ch, v1, v2] = other?.[lang] ? [other[lang][0], other[lang][1], other[lang][1] + z - a] : [ch0, a, z];
       const chapter = b.books.find((x) => x.name === book)?.chapters.find((c) => c.chapter === ch);
       const verses = chapter?.verses.filter((v) => v.verse >= v1 && v.verse <= v2) ?? [];
       if (verses.length !== v2 - v1 + 1) throw new Error(`${file}: ${book} ${ch}:${v1}-${v2} has ${verses.length} verses`);

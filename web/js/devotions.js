@@ -49,9 +49,12 @@ const BOOKS = {
   Luke: { la: 'Lucas', en: 'Luke', de: 'Lukas', fr: 'Luc', es: 'Lucas', pt: 'Lucas' },
   John: { la: 'Ioannes', en: 'John', de: 'Johannes', fr: 'Jean', es: 'Juan', pt: 'João' },
   'I Peter': { la: 'I Petri', en: '1 Peter', de: '1 Petrus', fr: '1 Pierre', es: '1 Pedro', pt: '1 Pedro' },
+  Mark: { la: 'Marcus', en: 'Mark', de: 'Markus', fr: 'Marc', es: 'Marcos', pt: 'Marcos' },
+  Psalms: { la: 'Psalmus', en: 'Psalm', de: 'Psalm', fr: 'Psaume', es: 'Salmo', pt: 'Salmo' },
+  'Revelation of John': { la: 'Apocalypsis', en: 'Apocalypse', de: 'Offenbarung', fr: 'Apocalypse', es: 'Apocalipsis', pt: 'Apocalipse' },
   Acts: { la: 'Actus Apostolorum', en: 'Acts', de: 'Apostelgeschichte', fr: 'Actes des Apôtres', es: 'Hechos de los Apóstoles', pt: 'Atos dos Apóstolos' },
 };
-const refText = (r, l) => `${BOOKS[r.book][l] ?? r.book} ${r.ch}${l === 'en' ? ':' : ', '}${r.v1}–${r.v2}`;
+const refText = (r, l) => `${BOOKS[r.book][l] ?? r.book} ${r.ch}${l === 'en' ? ':' : ', '}${r.v1}${r.v2 !== r.v1 ? `–${r.v2}` : ''}`;
 
 function reading(id, R) {
   const r = R.REFS[id];
@@ -197,7 +200,7 @@ const todaysSet = (T) => T.mysteriesFor(new Date().getDay(), seasonName(isoToday
 const setNow = (T) => (rosarySet in T.MYSTERIES ? rosarySet : todaysSet(T));
 const stepsOf = (id, T) => (id === 'mercy' ? T.mercySteps() : T.rosarySteps(setNow(T)));
 
-function guidePage(id, T) {
+function guidePage(id, T, R) {
   const list = stepsOf(id, T);
   if (steps[id] >= list.length) steps[id] = 0;
   const at = steps[id];
@@ -221,6 +224,8 @@ function guidePage(id, T) {
       <p class="mercy-where">${esc(fill(pick(label), vars))}</p>
       ${s.text.la.startsWith(s.name.la) ? '' : pair(s.name, 'h2', 'mercy-name')}
       ${s.note ? `<p class="dv-note">${esc(pick(s.note))}</p>` : ''}
+      ${s.fruit ? `<p class="dv-note dv-fruit">${esc(pick(T.ROSARY_LABELS.fruit))}: ${esc(pick(s.fruit))}</p>` : ''}
+      ${s.reading && R ? reading(s.reading, R) : ''}
       ${s.count ? `<p class="dv-times"><span class="dv-count">×${s.count}</span> ${esc(fill(pick(T.TIMES), { count: s.count }))}</p>` : ''}
       ${pair(s.text, 'p', 'dv-prayer')}
     </div>
@@ -319,7 +324,7 @@ async function draw() {
   texts ??= await import('./devotions/texts.js');
   const T = texts;
   const html = id === 'via-petri' ? await blocks(T.VIA_PETRI, T) : id === 'angelus' ? await angelusPage(T)
-    : id === 'stations' ? await blocks(T.STATIONS_OF_THE_CROSS, T) : id === 'appendix' ? await appendixPage(T) : id.startsWith('rubrics') ? await rubricsPage(id) : guidePage(id, T);
+    : id === 'stations' ? await blocks(T.STATIONS_OF_THE_CROSS, T) : id === 'appendix' ? await appendixPage(T) : id.startsWith('rubrics') ? await rubricsPage(id) : guidePage(id, T, id === 'rosary' ? await import('./devotions/readings.js') : null);
   if (seq !== drawSeq) return;
   body.innerHTML = html;
   body.dataset.devotion = id;

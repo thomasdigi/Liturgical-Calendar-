@@ -794,11 +794,17 @@ export default {
  "{n} saints": "{n} Heilige",
  "No saint found.": "Kein Heiliger gefunden.",
  "Not kept in {year}: a higher day falls on it.": "{year} nicht gefeiert: ein höherer Tag fällt darauf.",
- "Not in this calendar’s list for {years}. Check: on a day of Lent or Advent, or a vigil, a saint may be commemorated only in the day’s Lauds and Mass, which this list does not show, or kept under another title.": "Nicht in der Liste dieses Kalenders für {years}. Prüfen: an einem Tag der Fasten- oder Adventszeit oder einer Vigil wird ein Heiliger vielleicht nur in Laudes und Messe des Tages kommemoriert, was diese Liste nicht zeigt, oder unter einem anderen Titel gefeiert.",
+ "Not in this calendar’s list for {years}. Check: it may be kept under another title, or not at all in this calendar.": "Nicht in der Liste dieses Kalenders für {years}. Prüfen: vielleicht unter einem anderen Titel gefeiert, oder in diesem Kalender gar nicht.",
  "Commemorated, on:": "Kommemoriert, am Tag von:",
  "In the calendar, {year}": "Im Kalender, {year}",
  "From each version’s own calendar, where the feast has this Latin title. A feast moved by a higher one this year is shown on the day it is kept, or as commemorated.": "Aus dem eigenen Kalender jeder Fassung, wo das Fest diesen lateinischen Titel hat. Ein Fest, das in diesem Jahr von einem höheren verdrängt wird, erscheint an dem Tag, an dem es gefeiert wird, oder als Kommemoration.",
  "Life": "Leben",
  "The Office and Mass of {date}": "Offizium und Messe vom {date}",
- "A–Z": "A–Z"
+ "A–Z": "A–Z",
+ "When they may be said, by the 1962 rubrics:": "Wann sie gefeiert werden dürfen, nach den Rubriken von 1962:",
+ "Funeral Mass: any day except the highest days of the year and holy days of obligation.": "Begräbnismesse: an jedem Tag außer den höchsten Tagen des Jahres und den gebotenen Feiertagen.",
+ "On the day of death or burial: on days of the II, III and IV class, not on Sundays.": "Am Todes- oder Begräbnistag: an Tagen der II., III. und IV. Klasse, nicht an Sonntagen.",
+ "Anniversary, and the 3rd, 7th and 30th day: on days of the III and IV class, or the next free day.": "Jahrgedächtnis sowie 3., 7. und 30. Tag: an Tagen der III. und IV. Klasse oder am nächsten freien Tag.",
+ "The daily Mass for the dead: on ferias of the IV class outside Christmastide; in the eight days after All Souls, also on days of the III class.": "Die tägliche Totenmesse: an Wochentagen der IV. Klasse außerhalb der Weihnachtszeit; in den acht Tagen nach Allerseelen auch an Tagen der III. Klasse.",
+ "The Sacristan page shows which of these today allows. The Masses for the day of death and for anniversaries have their own texts in the Missal, which are not in the app yet.": "Die Seite „Sakristan“ zeigt, welche davon heute erlaubt sind. Die Messen am Todestag und zum Jahrgedächtnis haben im Missale eigene Texte, die noch nicht in der App sind."
 };

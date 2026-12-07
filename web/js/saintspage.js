@@ -180,7 +180,7 @@ export async function renderSaint() {
         const g = findIn(next[i], titles, year + 1, md);
         const why = g?.date ? `${t('Not kept in {year}: a higher day falls on it.', { year })} ${dateButton(g.date)}`
           : g?.comm ? `${t('Not kept in {year}: a higher day falls on it.', { year })} ${t('Commemorated, on:')} ${dateButton(g.comm)}`
-            : t('Not in this calendar’s list for {years}. Check: on a day of Lent or Advent, or a vigil, a saint may be commemorated only in the day’s Lauds and Mass, which this list does not show, or kept under another title.', { years: `${year}–${year + 1}` });
+            : t('Not in this calendar’s list for {years}. Check: it may be kept under another title, or not at all in this calendar.', { years: `${year}–${year + 1}` });
         return `<tr${cur}><th scope="row">${esc(label(v))}</th><td colspan="3" class="cnote">${why}</td></tr>`;
       }
       if (v === state.version) thisYear = f.date || f.comm;

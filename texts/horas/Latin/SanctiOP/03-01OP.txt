@@ -1,3 +1,6 @@
+[Officium]
+S. Albini Episcopi et Confessoris
+
 [Oratio]
 Da, quǽsumus, omnípotens Deus: ut beáti Albini Confessóris tui atque Pontíficis veneránda sollémnitas, et devotiónem nobis áugeat et salútem.
 $Per Dominum
