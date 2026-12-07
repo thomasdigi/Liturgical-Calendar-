@@ -1017,6 +1017,11 @@ header.top[hidden] { display: none; }
 .votive-list h2 { font: 600 13px var(--sans); text-transform: uppercase; letter-spacing: .07em; color: var(--muted); margin: 26px 0 8px; }
 .votive-list ul { list-style: none; padding: 0; margin: 0; border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; background: var(--paper); }
 .votive-list li + li { border-top: 1px solid var(--rule); }
+.votive-list .vt-intro { color: var(--muted); font-size: 15px; line-height: 1.45; margin: 0 0 12px; }
+.votive-list .vt-intro p { margin: 0 0 6px; }
+.votive-list .vt-intro ul { list-style: disc; border: 0; border-radius: 0; background: none; padding-left: 20px; margin: 0 0 8px; overflow: visible; }
+.votive-list .vt-intro li + li { border-top: 0; }
+.votive-list .vt-intro li { margin: 0 0 3px; }
 .votive-list button { display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 14px 16px; border: 0; background: none; color: var(--ink); font: 17px var(--serif); text-align: left; cursor: pointer; }
 .votive-list button span { color: var(--muted); font-size: 20px; }
 .votive-list button:hover { background: var(--tab-bg); }
