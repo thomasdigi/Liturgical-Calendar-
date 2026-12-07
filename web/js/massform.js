@@ -54,18 +54,23 @@ export function applyMassForm(sections, langId) {
 
 const info = (i) => `<button type="button" class="info" data-mf-info="${i}" aria-label="${esc(t('Rubric'))}">${INFO_ICON}</button>`;
 
-/** The chooser under "Propers only · Full Mass" (shown with the Full Mass). */
+let open = false; // the chooser stays folded until the reader opens it
+
+/** The chooser under "Propers only · Full Mass": one small button naming the choice; the rest folded behind it. */
 export function renderMassForm(full) {
   const box = $('massform');
   if (!box) return;
   box.hidden = !full;
   if (!full) return;
   const form = massForm();
-  box.innerHTML = `<div class="seg" role="group" aria-label="${esc(t('Form of the Mass'))}">${FORMS.map(([id, label]) =>
-    `<button type="button" data-mf="${id}" aria-pressed="${id === form}">${esc(t(label))}</button>`).join('')}</div>${info(`f-${form}`)}
+  const label = t(FORMS.find(([id]) => id === form)[1]) + (communionOn() ? ` · ${t('Communion')}` : '');
+  box.innerHTML = `<details class="mf-fold"${open ? ' open' : ''}><summary>${esc(label)}</summary><div class="mf-body">
+    <div class="seg" role="group" aria-label="${esc(t('Form of the Mass'))}">${FORMS.map(([id, name]) =>
+    `<button type="button" data-mf="${id}" aria-pressed="${id === form}">${esc(t(name))}</button>`).join('')}</div>${info(`f-${form}`)}
     <label class="mf-check"><input type="checkbox" id="mf-communion"${communionOn() ? ' checked' : ''}> ${esc(t('Communion of the faithful'))}</label>${info('n-0')}
-    <span class="mf-more">${NOTES.slice(1).map(([label], k) => `<span>${esc(t(label))}${info(`n-${k + 1}`)}</span>`).join('')}</span>
-    <p class="hint mf-note" id="mf-note" hidden></p>`;
+    <span class="mf-more">${NOTES.slice(1).map(([name], k) => `<span>${esc(t(name))}${info(`n-${k + 1}`)}</span>`).join('')}</span>
+    <p class="hint mf-note" id="mf-note" hidden></p></div></details>`;
+  box.querySelector('details').addEventListener('toggle', (e) => { open = e.target.open; });
 }
 
 export function initMassForm(rerender) {
@@ -86,6 +91,6 @@ export function initMassForm(rerender) {
     }
   });
   box.addEventListener('change', (e) => {
-    if (e.target.id === 'mf-communion') { store.set('massCommunion', e.target.checked ? 'on' : 'off'); rerender(); }
+    if (e.target.id === 'mf-communion') { store.set('massCommunion', e.target.checked ? 'on' : 'off'); renderMassForm(true); rerender(); }
   });
 }

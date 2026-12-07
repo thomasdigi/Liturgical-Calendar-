@@ -884,7 +884,8 @@ export default {
  "Before the Pope, a Cardinal, a Legate, or the Patriarch, Archbishop or Bishop in his own territory: at the blessing the priest turns to him and, with head bowed (to the Pope, kneeling), asks leave, then blesses the people on the side where the prelate is not; after the last Gospel he makes a reverence to him (Ritus servandus XII).": "Ante el Papa, un cardenal, un legado, o el patriarca, arzobispo u obispo en su propio territorio: en la bendición el sacerdote se vuelve hacia él y, con la cabeza inclinada (ante el Papa, de rodillas), pide licencia, y luego bendice al pueblo por el lado donde no está el prelado; tras el último Evangelio le hace la reverencia (Ritus servandus XII).",
  "When the Sacrament is uncovered on the altar, the priest genuflects whenever he comes to the middle of the altar or leaves it (n. 517 b).": "Cuando el Sacramento está descubierto sobre el altar, el sacerdote hace genuflexión cada vez que llega al centro del altar o se aparta de él (n. 517 b).",
  "Blessings from the Ritual": "Bendiciones del Ritual",
- "Holy water, houses, candles, a child, a mother": "Agua bendita, casas, velas, un niño, una madre",
+ "Holy water, houses, the sick, medals, scapulars, vestments": "Agua bendita, casas, los enfermos, medallas, escapularios, ornamentos",
  "The blessings are translated into English only.": "Las bendiciones solo están traducidas al inglés.",
- "From the Roman Ritual (1962). The ✠ marks where the priest makes the sign of the cross.": "Del Ritual Romano (1962). La ✠ indica dónde el sacerdote hace la señal de la cruz."
+ "From the Roman Ritual (1962). The ✠ marks where the priest makes the sign of the cross.": "Del Ritual Romano (1962). La ✠ indica dónde el sacerdote hace la señal de la cruz.",
+ "Communion": "Comunión"
 };

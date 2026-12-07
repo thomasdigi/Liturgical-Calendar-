@@ -884,7 +884,8 @@ export default {
  "Before the Pope, a Cardinal, a Legate, or the Patriarch, Archbishop or Bishop in his own territory: at the blessing the priest turns to him and, with head bowed (to the Pope, kneeling), asks leave, then blesses the people on the side where the prelate is not; after the last Gospel he makes a reverence to him (Ritus servandus XII).": "Devant le pape, un cardinal, un légat, ou le patriarche, l’archevêque ou l’évêque sur son propre territoire : à la bénédiction, le prêtre se tourne vers lui et, la tête inclinée (devant le pape, à genoux), en demande la permission, puis bénit le peuple du côté où n’est pas le prélat ; après le dernier évangile, il lui fait la révérence (Ritus servandus XII).",
  "When the Sacrament is uncovered on the altar, the priest genuflects whenever he comes to the middle of the altar or leaves it (n. 517 b).": "Quand le Sacrement est découvert sur l’autel, le prêtre fait la génuflexion chaque fois qu’il vient au milieu de l’autel ou le quitte (n. 517 b).",
  "Blessings from the Ritual": "Bénédictions du Rituel",
- "Holy water, houses, candles, a child, a mother": "Eau bénite, maisons, cierges, un enfant, une mère",
+ "Holy water, houses, the sick, medals, scapulars, vestments": "Eau bénite, maisons, les malades, médailles, scapulaires, ornements",
  "The blessings are translated into English only.": "Les bénédictions ne sont traduites qu’en anglais.",
- "From the Roman Ritual (1962). The ✠ marks where the priest makes the sign of the cross.": "Du Rituel romain (1962). La ✠ indique où le prêtre fait le signe de la croix."
+ "From the Roman Ritual (1962). The ✠ marks where the priest makes the sign of the cross.": "Du Rituel romain (1962). La ✠ indique où le prêtre fait le signe de la croix.",
+ "Communion": "Communion"
 };
