@@ -42,7 +42,7 @@ const LIST = [
 function deadIntro() {
   const li = (a, n) => `<li>${esc(t(a))} <span class="rule-n">n. ${n}</span></li>`;
   return `<div class="vt-intro"><p>${esc(t('When they may be said, by the 1962 rubrics:'))}</p><ul>
-    ${li('Funeral Mass: any day except the highest days of the year, holy days of obligation, the dedication and titular of that church, the feast of the town's patron, and the titular and founder of its order.', '406')}
+    ${li('Funeral Mass: any day except the highest days of the year, holy days of obligation, the dedication and titular of that church, the feast of the town’s patron, and the titular and founder of its order.', '406')}
     ${li('On the day of death or burial: on days of the II, III and IV class, not on Sundays.', '411')}
     ${li('Anniversary, and the 3rd, 7th and 30th day: on days of the III and IV class, or the next free day.', '416–419')}
     ${li('The daily Mass for the dead: on ferias of the IV class outside Christmastide; in the eight days after All Souls, also on days of the III class.', '422–423')}

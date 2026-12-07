@@ -30,6 +30,7 @@ import { initPriest } from './priest.js';
 import { initBookmarks } from './bookmarks.js';
 import { initNovenas } from './novenas.js';
 import { initChurch } from './mychurch.js';
+import { initMassForm } from './massform.js';
 import { initAnalytics, trackEvent, trackPage } from './analytics.js';
 import { initPsalms } from './psalms.js';
 import { $, isoToday, monthOf, shift, store } from './util.js';
@@ -477,6 +478,7 @@ initBeforeOffice(() => load());
 initPriest(() => load());
 initBookmarks();
 const drawNovenaSettings = initNovenas(() => load());
+initMassForm(() => render());
 const drawChurchSettings = initChurch(() => load());
 // Hold a button: what it does (its data-tip, else its title or label, in the app's language).
 initLongPress((b) => (b.dataset.tip ? t(b.dataset.tip) : b.title || b.getAttribute('aria-label') || ''));

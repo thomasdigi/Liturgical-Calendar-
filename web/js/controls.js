@@ -1,4 +1,5 @@
 // Keeping the controls in step with the state; the translation pop-up; the page address.
+import { renderMassForm } from './massform.js';
 import { RANGE, SIZES, altLangId, maxSizeIndex, versionHasMass, versionHasOrdinary, built, calendarHas, chantAvailable, chanting, cistercianLatinOnly, shownDisplay, comboBuilt, config, day, fullAvailable, lang, offers, showFull, shownLangId, sizeIndex, state, viewKey, rubricsFor } from './state.js';
 import { $, INFO_ICON, esc } from './util.js';
 import { t } from './ui.js';
@@ -129,6 +130,7 @@ export function syncControls() {
   $('full-hint').textContent = full ? '' : noOrdinary
     ? t('Divinum Officium has no Dominican Missal: this is the Mass of the Dominican calendar, with the proper texts of the Roman Missal and the collects of the Dominican Breviary.')
     : t('Full Mass is not available in {lang}.', { lang: shownLabel });
+  renderMassForm(showFull());
   document.querySelectorAll('#massmode button[data-mass]').forEach((b) =>
     b.setAttribute('aria-pressed', String(b.dataset.mass === (showFull() ? 'full' : 'propers'))));
 
