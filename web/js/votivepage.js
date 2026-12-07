@@ -5,6 +5,7 @@ import { sectionsHtml } from './text.js';
 import { $, esc, isoToday, store } from './util.js';
 import { t } from './ui.js';
 import { adventStart, easter } from './wheel.js';
+import { votiveSeason } from './easter.js';
 
 let display = store.get('votiveDisplay', 'both'); // 'latin' | 'vernacular' | 'both'
 
@@ -20,6 +21,8 @@ export function bvmForm(today = isoToday()) {
   if (today <= add(e, 55)) return 'bvm-easter';
   return 'bvm-pentecost';
 }
+
+const SEASON_LABEL = { sept: 'Septuagesima to Easter', pasc: 'Eastertide' };
 
 async function getJson(url) {
   const r = await fetch(url);
@@ -73,22 +76,23 @@ export async function renderVotive() {
   out.innerHTML = `<p class="msg">${t('Loading…')}</p>`;
   let data;
   let shown = langId;
-  try {
-    data = await getJson(`data/votive/${version}/${langId}/${entry.id}.json`);
-  } catch {
-    try { // not built in this language or version: the 1962 English
-      shown = 'en';
-      data = await getJson(`data/votive/1962/en/${entry.id}.json`);
-    } catch {
-      if (mine === seq) out.innerHTML = `<p class="msg">${t('No texts for this day on this site.')}</p>`;
-      return;
-    }
+  // The form for the season of the day shown (the votive Masses and the Commons have one for
+  // Septuagesima to Easter and one for Eastertide); else the form of the rest of the year.
+  const season = votiveSeason(state.date);
+  const tries = [[version, langId], ['1962', 'en']].flatMap(([v, l]) => [...(season ? [[v, l, `${entry.id}.${season}`]] : []), [v, l, entry.id]]);
+  for (const [v, l, f] of tries) {
+    try { data = await getJson(`data/votive/${v}/${l}/${f}.json`); shown = l; break; } catch { /* the next */ }
+  }
+  if (!data) {
+    if (mine === seq) out.innerHTML = `<p class="msg">${t('No texts for this day on this site.')}</p>`;
+    return;
   }
   if (mine !== seq) return;
   const L = lang(shown);
   $('vt-native').textContent = L.label;
   for (const b of document.querySelectorAll('#vt-langs button')) b.setAttribute('aria-pressed', String(b.dataset.vtlang === display));
-  $('votive-meta').innerHTML = `<span lang="la">${esc(data.header.title)}</span> · ${esc(config.versions.find((v) => v.id === version)?.label ?? version)}`;
+  const form = data.season ? ` · ${esc(t('Form for {season} ({date})', { season: t(SEASON_LABEL[data.season]), date: state.date }))}` : '';
+  $('votive-meta').innerHTML = `<span lang="la">${esc(data.header.title)}</span> · ${esc(config.versions.find((v) => v.id === version)?.label ?? version)}${form}`;
   out.innerHTML = sectionsHtml({ sections: data.sections }, null, L, false, 'v');
   out.className = `text votive-text ${display === 'both' ? 'both' : `only-${display}`}`;
 }

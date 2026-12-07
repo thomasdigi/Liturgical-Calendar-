@@ -809,5 +809,7 @@ export default {
  "The Sacristan page shows which of these today allows. The Masses for the day of death and for anniversaries have their own texts in the Missal, which are not in the app yet.": "La page Sacristain indique lesquelles sont permises aujourd’hui. Les messes du jour du décès et de l’anniversaire ont leurs propres textes dans le Missel, qui ne sont pas encore dans l’application.",
  "Suggest a better translation": "Proposer une meilleure traduction",
  "The text as it is now:": "Le texte tel qu’il est :",
- "Your better translation:": "Votre meilleure traduction :"
+ "Your better translation:": "Votre meilleure traduction :",
+ "Septuagesima to Easter": "De la Septuagésime à Pâques",
+ "Form for {season} ({date})": "Forme pour {season} ({date})"
 };

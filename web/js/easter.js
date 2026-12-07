@@ -20,3 +20,11 @@ export function adventStart(year) {
   return add(christmas, -(wd === 0 ? 7 : wd) - 21);
 }
 
+/** The season of `date` in which a votive Mass changes: '' (none), 'sept' (Septuagesima to Easter:
+ * a Tract, no Alleluia) or 'pasc' (Eastertide, to the Saturday after Pentecost). */
+export function votiveSeason(date) {
+  const e = easter(+date.slice(0, 4));
+  if (date >= add(e, -63) && date < e) return 'sept';
+  if (date >= e && date <= add(e, 55)) return 'pasc';
+  return '';
+}

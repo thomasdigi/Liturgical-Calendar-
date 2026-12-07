@@ -17,7 +17,7 @@ import { refreshForLocalTexts, useLocalTexts } from './localtexts.ts';
 // Our own texts (texts/) too; days built before a text changed are made again.
 useLocalTexts();
 refreshForLocalTexts().done();
-import { buildVotiveMass, votiveMassPath, VOTIVE_MASSES, type VotiveMassId } from '../src/votivemass.ts';
+import { buildVotiveMass, seasonalForms, votiveMassPath, VOTIVE_MASSES, type Season, type VotiveMassId } from '../src/votivemass.ts';
 
 const WEB = resolve(import.meta.dirname, '../web');
 const EXSURGE = resolve(import.meta.dirname, '../vendor/divinum-officium/web/www/js/exsurge.js');
@@ -47,12 +47,14 @@ createServer(async (req, res) => {
     if (path === '/data/available.json') throw notFound();
 
     // data/votive/<ver>/<lang>/<id>.json: a votive Mass (built if missing)
-    const vm = /^\/data\/votive\/([\w-]+)\/([\w-]+)\/([\w-]+)\.json$/.exec(path);
+    // (or <id>.sept.json, <id>.pasc.json: its form for Septuagesima to Easter, for Eastertide)
+    const vm = /^\/data\/votive\/([\w-]+)\/([\w-]+)\/([\w-]+)(?:\.(sept|pasc))?\.json$/.exec(path);
     if (vm) {
       if (!VOTIVE_MASSES.some((m) => m.id === vm[3])) throw notFound();
       const [version, lang, id] = [getVersion(vm[1]).id as VersionId, getLanguage(vm[2]).id as LanguageId, vm[3] as VotiveMassId];
+      if (vm[4] && !seasonalForms(id).includes(vm[4] as Season)) throw notFound();
       await buildVotiveMass(id, version, lang);
-      return sendJson(res, JSON.parse(await readFile(votiveMassPath(version, lang, id), 'utf8')));
+      return sendJson(res, JSON.parse(await readFile(votiveMassPath(version, lang, vm[4] ? `${id}.${vm[4]}` : id), 'utf8')));
     }
 
     // data/<cal>/<ver>/summary/YYYY-MM.json
