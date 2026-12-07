@@ -36,4 +36,33 @@ export function addMartyrologyButton() {
 
 export function initMartyrology() {
   $('mart-close').onclick = () => $('mart-dialog').close();
+  $('rule-close').onclick = () => $('rule-dialog').close();
+}
+
+// "Rule of St Benedict": the day's reading from the Rule, read at Prime in the Monastic and
+// Cistercian Offices (Divinum Officium divides the Rule over the year; its own Latin and English).
+const RULE_VERSIONS = ['m1963', 'm1930', 'm1617', 'c1951', 'cav'];
+
+export async function openRule() {
+  const dlg = $('rule-dialog');
+  const body = $('rule-body');
+  body.innerHTML = `<p class="msg">${esc(t('Loading…'))}</p>`;
+  dlg.showModal();
+  const langId = shownLangId();
+  try {
+    const prime = await readPart(langId, 'prime', state.date);
+    const sec = prime.find((s) => /^Regula/i.test(s.heading.latin));
+    if (!sec) throw new Error('none');
+    body.innerHTML = sectionsHtml({ sections: [{ ...sec, heading: { latin: '', vernacular: '' } }] }, null, lang(langId), false, 'rl');
+  } catch {
+    body.innerHTML = `<p class="msg">${esc(t('No texts for this day on this site.'))}</p>`;
+  }
+}
+
+/** The button, on the Monastic and Cistercian versions only. */
+export function addRuleButton() {
+  const line = $('lifeline');
+  if (!line || $('rule-btn') || !RULE_VERSIONS.includes(state.version)) return;
+  line.insertAdjacentHTML('beforeend', `<button type="button" class="lifebtn" id="rule-btn">${esc(t('Rule of St Benedict'))}</button>`);
+  $('rule-btn').onclick = openRule;
 }

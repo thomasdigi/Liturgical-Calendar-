@@ -1,6 +1,6 @@
 // Fetching and caching the JSON files (see scripts/site.ts for their layout).
-import { config, state } from './state.js';
-import { $, esc, monthOf } from './util.js';
+import { built, config, state } from './state.js';
+import { $, esc, monthOf, store } from './util.js';
 import { t } from './ui.js';
 import { CHUNK, unpack } from './packed.js';
 
@@ -50,10 +50,23 @@ async function packOf(folder, file) {
  * together (the published site), or as they are (the local server).
  */
 const parts = new Map(); // finished parts (the same part is asked for by the page and by prefetching)
+/**
+ * The psalter of Pius XII (1945) in place of the Vulgate, if chosen in Settings. Pius XII allowed it,
+ * if one wished, to all bound to the Office, in private or in public, "adapted to the psalter of the
+ * Roman Breviary" (motu proprio In cotidianis precibus, 24 March 1945, AAS 37 (1945) 65–67): so it is
+ * offered for the Roman Office after 1945 only. The chant keeps the Vulgate.
+ */
+export const BEA_VERSIONS = ['1962', '1955', '1954'];
+export const BEA = 'la-bea';
+export const beaChosen = () => store.get('psalter', 'vulgate') === 'bea';
+export const useBea = (cal = state.calendar, ver = state.version) =>
+  beaChosen() && BEA_VERSIONS.includes(ver) && built(BEA, cal, ver);
+
 export function readPart(langId, id, date, cal = state.calendar, ver = state.version) {
-  const key = `${cal}/${ver}/${langId}/${date}/${id}`;
+  const bea = langId !== config.chant && langId !== BEA && !/^mass/.test(id) && useBea(cal, ver);
+  const key = `${cal}/${ver}/${langId}/${date}/${id}${bea ? '/bea' : ''}`;
   if (!parts.has(key)) {
-    const p = assemblePart(langId, id, date, cal, ver);
+    const p = assemblePart(langId, id, date, cal, ver, bea);
     parts.set(key, p);
     p.catch(() => parts.delete(key));
     if (parts.size > 60) parts.delete(parts.keys().next().value); // keep memory small
@@ -65,7 +78,7 @@ export function readPart(langId, id, date, cal = state.calendar, ver = state.ver
 const noteMissing = (html) => (html && html.includes('src-missing')
   ? html.replace(/<span class="src-missing"><\/span>/g, `<span class="src-missing">[${esc(t('This part is missing in the source.'))}]</span>`) : html);
 
-async function assemblePart(langId, id, date, cal, ver) {
+async function assemblePart(langId, id, date, cal, ver, bea = false) {
   const dir = (l) => `data/${cal}/${ver}/${l}/${date.slice(0, 4)}/${date.slice(5)}`;
   const folder = (l) => `data/${cal}/${ver}/${l}`;
   // Ask for the part's own file and the shared Latin at once (getJson keeps the request, used
@@ -83,6 +96,17 @@ async function assemblePart(langId, id, date, cal, ver) {
     const shared = await getJson(`${dir('latin')}/${id}.json`);
     latin = shared.sections;
     latinPack = await packOf(folder('latin'), shared);
+  }
+  // The Pius XII psalter: the Latin of the 'la-bea' build (its sections match the Latin's one for one).
+  if (bea) {
+    try {
+      const b = await getJson(`${dir(BEA)}/${id}.json`);
+      const bPack = await packOf(folder(BEA), b);
+      if (b.sections.length === own.sections.length) {
+        latin = b.sections.map((x, i) => ({ heading: latin[i]?.heading ?? '', latin: x.vernacular }));
+        latinPack = bPack;
+      }
+    } catch { /* not built for this day: the Vulgate */ }
   }
   return own.sections.map((s, i) => ({
     heading: { latin: latin[i]?.heading ?? '', vernacular: s.heading },

@@ -13,7 +13,7 @@ import { asPriest, priestOn } from './priest.js';
 import { partActionsHtml, wirePartActions } from './bookmarks.js';
 import { fmtDate, t } from './ui.js';
 import { showLives } from './lives.js';
-import { addMartyrologyButton } from './martyrology.js';
+import { addMartyrologyButton, addRuleButton } from './martyrology.js';
 import { easter } from './easter.js';
 import { holyWeekChoiceHtml, holyWeekForm, holyWeekKey, loadOldHolyWeek, setHolyWeekForm } from './holyweek.js';
 
@@ -203,6 +203,7 @@ export async function render() {
   tenebraeNote();
   showLives(day, h);
   addMartyrologyButton();
+  addRuleButton();
   // The rules of the day are on the Sacristan page.
   $('lifeline').insertAdjacentHTML('beforeend', `<button type="button" class="lifebtn" id="rules-btn">${esc(t('Rules of the day'))}</button>`);
   $('rules-btn').onclick = () => window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'sacristan' } }));
@@ -345,7 +346,7 @@ export function setPendingScroll(value) { pendingScroll = value; }
  * by the decree of 1955 (Maxima Redemptionis, AAS 47 (1955) 838, n. 5), which binds the other Latin
  * rites too as to the time.
  */
-const AFTER_1955 = ['1962', 'op1962', 'm1963'];
+const AFTER_1955 = ['1962', '1955', 'op1962', 'm1963'];
 function tenebraeNote() {
   const el = $('tenebrae-note');
   const e = Date.parse(`${easter(+state.date.slice(0, 4))}T12:00:00Z`);

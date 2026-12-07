@@ -2,7 +2,12 @@
 // exsurge (MIT License; shipped with Divinum Officium), loaded only when chant is shown.
 
 import { addPlayer, stopChant } from './chantplay.js';
+import { isGospelCanticle, splitPsalm, versesHtml } from './psalmtext.js';
 import { t } from './ui.js';
+import { store } from './util.js';
+
+/** Settings → Chant: the psalm tones in notes (default), or the first verse in notes and the rest as text. */
+export const psalmNotes = () => store.get('psalmNotes', 'on') !== 'off';
 
 let loading = null;
 function loadExsurge() {
@@ -28,8 +33,7 @@ function header(src) {
   return out;
 }
 
-function draw(ex, source, target) {
-  const src = source.textContent;
+function draw(ex, src, source, target) {
   const h = header(src);
   const ctxt = new ex.ChantContext();
   // Single quotes only: the font goes into SVG attributes.
@@ -49,7 +53,7 @@ function draw(ex, source, target) {
       lastWidth = width;
       score.layoutChantLines(ctxt, Math.max(200, width), () => {
         target.innerHTML = score.createSvg(ctxt);
-        resolve();
+        resolve(score);
       });
     });
   });
@@ -73,13 +77,47 @@ export async function renderChant(root) {
       target.className = 'GCHANT';
       source.after(target);
     }
+    // Psalm tones as text: the first verse in notes, the others marked for singing.
+    let src = source.textContent;
+    const after = target.nextElementSibling?.classList.contains('ps-text') ? target.nextElementSibling : null;
+    const split = psalmNotes() ? null : splitPsalm(src);
+    if (split) src = split.first;
     try {
-      await draw(ex, source, target);
+      const score = await draw(ex, src, source, target);
       source.hidden = true; // the notation replaces the GABC text
-      addPlayer(source, { play: t('Listen'), stop: t('Stop'), speed: t('Speed') });
+      addPlayer(source, target, score, {
+        play: t('Listen'), stop: t('Stop'), speed: t('Speed'), loop: t('Repeat'), first: t('The first note'),
+      });
     } catch {
       source.hidden = false; // couldn't draw this one: leave the text
+      continue;
     }
+    if (split) {
+      const box = after || document.createElement('div');
+      box.className = 'ps-text';
+      box.lang = 'la';
+      box.innerHTML = versesHtml(split.verses);
+      if (!after) target.after(box);
+      if (isGospelCanticle(source.textContent)) box.dataset.canticle = '1';
+    } else after?.remove();
+  }
+  const texts = [...root.querySelectorAll('.ps-text')];
+  root.querySelectorAll('.ps-key').forEach((k) => k.remove());
+  if (texts.length) {
+    const key = document.createElement('p');
+    key.className = 'ps-key';
+    key.innerHTML = `${t('The psalms: the first verse in notes, the others as text marked for singing.')} `
+      + `<b>${t('Bold')}</b>: ${t('the accented syllables')}; <i>${t('italics')}</i>: ${t('the preparatory syllables')}; `
+      + `†: ${t('the flex (the voice drops after the last accent before it)')}; *: ${t('the pause in the middle')}.`
+      + (texts.some((x) => x.querySelector('.ps-brace')) ? ` <span class="ps-brace"><b>fú</b><b>e</b></span>ro: ${t('a line over two bold syllables: the notes of the accent are divided between them.')}` : '')
+      + (texts.some((x) => x.dataset.canticle) ? ` ${t('In the Benedictus, Magnificat and Nunc dimittis every verse begins with the intonation.')}` : '')
+      + ` <button type="button" class="linklike" id="ps-notes-on">${t('Show the notes of the psalms')}</button>`;
+    // Before the first psalm's player bar (bar, GABC source, drawing, text).
+    const drawing = texts[0].previousElementSibling;
+    const src0 = drawing?.previousElementSibling;
+    const bar = src0?.previousElementSibling?.classList.contains('chantplay') ? src0.previousElementSibling : src0;
+    (bar || texts[0]).before(key);
+    key.querySelector('#ps-notes-on').onclick = () => window.dispatchEvent(new CustomEvent('psalm-notes', { detail: true }));
   }
   return true;
 }

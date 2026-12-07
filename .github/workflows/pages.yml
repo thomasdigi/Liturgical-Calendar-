@@ -7,7 +7,7 @@
 #
 # Size: each psalm and prayer is stored once (scripts/site.ts). Roughly, a month of one version
 # costs 3 MB (its Latin) plus 3 MB for each language, with the search index. GitHub Pages sites
-# must stay under 1 GB, so the defaults below (twelve months from the current one; 1962, 1906 and 1570
+# must stay under 1 GB, so the defaults below (for testing now: two months from the current one; 1962, 1906 and 1570
 # in English, Spanish and French; 1954, Dominican and Monastic in English; German, Italian,
 # Portuguese, Polish, Hebrew and the chant
 # for 1962; every votive Mass and office) come to about 600 MB. The build stops with a message
@@ -22,13 +22,13 @@ on:
         default: ''
       months:
         description: Number of months to build
-        default: '12'
+        default: '2'
       calendars:
         description: Calendars (general, usa, brazil)
         default: general
       combos:
-        description: 'Versions with their languages: "1962:en,es;1906:en" (versions 1962, 1954, 1906, 1570, op1962 = Dominican, m1963 = Monastic, c1951 = Cistercian 1951, cav = Cistercian (Mariawald); languages en, la-bea, cs, da, de, es, fr, it, hu, hu-kaldi, nl, pl, pl-newer, pt, vi, uk, he; la-gabc is the chant notation)'
-        default: '1962:en,es,fr,de,it,pt,pl,he,la-gabc;1906:en,es,fr;1570:en,es,fr;1954:en;op1962:en;m1963:en;c1951:en;cav:en'
+        description: 'Versions with their languages: "1962:en,es;1906:en" (versions 1962, 1955 = Reduced, 1954, 1939, 1906, 1888, 1570, op1962 = Dominican, m1963 / m1930 / m1617 = Monastic, c1951 = Cistercian 1951, cav = Cistercian (Mariawald); languages en, la-bea, cs, da, de, es, fr, it, hu, hu-kaldi, nl, pl, pl-newer, pt, vi, uk, he; la-gabc is the chant notation)'
+        default: '1962:en,es,fr,de,it,pt,pl,he,la-gabc,la-bea;1955:en,la-bea;1954:en,la-bea;1939:en;1906:en,es,fr;1888:en;1570:en,es,fr;op1962:en;m1963:en;m1930:en;m1617:en;c1951:en;cav:en'
       votives:
         description: Votive offices (dead, parvum, sabbato, or none)
         default: dead,parvum,sabbato
@@ -53,9 +53,9 @@ jobs:
     timeout-minutes: 330
     env:
       START: ${{ inputs.start || '' }}
-      MONTHS: ${{ inputs.months || '12' }}
+      MONTHS: ${{ inputs.months || '2' }}
       CALENDARS: ${{ inputs.calendars || 'general' }}
-      COMBOS: ${{ inputs.combos || '1962:en,es,fr,de,it,pt,pl,he,la-gabc;1906:en,es,fr;1570:en,es,fr;1954:en;op1962:en;m1963:en;c1951:en;cav:en' }}
+      COMBOS: ${{ inputs.combos || '1962:en,es,fr,de,it,pt,pl,he,la-gabc,la-bea;1955:en,la-bea;1954:en,la-bea;1939:en;1906:en,es,fr;1888:en;1570:en,es,fr;op1962:en;m1963:en;m1930:en;m1617:en;c1951:en;cav:en' }}
       VOTIVE_OFFICES: ${{ inputs.votives || 'dead,parvum,sabbato' }}
       # Private visit counts (optional): your GoatCounter code, set as a repository variable
       # (Settings → Secrets and variables → Actions → Variables → GOATCOUNTER_CODE). Empty = off.
@@ -100,7 +100,8 @@ jobs:
 
       - name: Build texts
         run: |
-          # By default the twelve months from this one, so the coming months are always there.
+          # By default this month and the next (for testing: a small build that finishes well within the
+          # time limit even when everything must be built again; more months can be chosen when run by hand).
           if [ -n "$START" ]; then FROM="$START-01"; else FROM=$(date -u +%Y-%m-01); fi
           TO=$(date -u -d "$FROM +${MONTHS} month -1 day" +%Y-%m-%d)
           echo "Building $FROM to $TO: calendars=$CALENDARS combos=$COMBOS"

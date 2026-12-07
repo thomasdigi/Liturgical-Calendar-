@@ -83,6 +83,28 @@ export function initPsalms(rerender) {
     store.set('psalmNumbering', sel.value);
     rerender(); // drawn again from the original (Vulgate) numbers
   };
+  const psalter = document.getElementById('psalter');
+  psalter.value = store.get('psalter', 'vulgate') === 'bea' ? 'bea' : 'vulgate';
+  psalter.onchange = () => {
+    store.set('psalter', psalter.value);
+    rerender();
+  };
+  // Settings → Chant: the notes of the psalm tones, the pitch and the sound of ▶ Listen.
+  const notes = document.getElementById('psalm-notes');
+  notes.checked = store.get('psalmNotes', 'on') !== 'off';
+  const setNotes = (on) => {
+    store.set('psalmNotes', on ? 'on' : 'off');
+    notes.checked = on;
+    rerender();
+  };
+  notes.onchange = () => setNotes(notes.checked);
+  window.addEventListener('psalm-notes', (e) => setNotes(!!e.detail));
+  for (const [id, key, def] of [['chant-pitch', 'chantPitch', '0'], ['chant-sound', 'chantSound', 'soft']]) {
+    const s = document.getElementById(id);
+    s.value = store.get(key, def);
+    if (s.selectedIndex < 0) s.value = def;
+    s.onchange = () => store.set(key, s.value);
+  }
   new MutationObserver((records) => {
     if (!hebrew) return;
     for (const r of records) {

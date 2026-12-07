@@ -110,8 +110,8 @@ async function appendixPage(T) {
 const RUBRIC_DOCS = {
   'rubrics-mass': ['general', 'missal'], 'rubrics-office': ['general', 'breviary'],
   'rubrics-op-mass': ['op-missal'], 'rubrics-monastic': ['monastic'],
-  // Before 1955: in 1954, the changes of 1911 with the General Rubrics they change; in 1906 and 1570, those alone.
-  get 'rubrics-office-old'() { return state.version === '1954' ? ['breviary-additiones', 'breviary-rubricae'] : ['breviary-rubricae']; },
+  // Before 1955: in 1954 and 1939, the changes of 1911 with the General Rubrics they change; in 1906 and 1570, those alone.
+  get 'rubrics-office-old'() { return ['1954', '1939'].includes(state.version) ? ['breviary-additiones', 'breviary-rubricae'] : ['breviary-rubricae']; },
 };
 const RUBRIC_NAMES = { 'rubrics-mass': 'Mass rubrics', 'rubrics-office': 'Office rubrics', 'rubrics-op-mass': 'Dominican Mass rubrics', 'rubrics-monastic': 'Monastic Office rubrics', 'rubrics-office-old': 'Office rubrics (before 1955)' };
 async function rubricsPage(id) {

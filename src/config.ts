@@ -21,11 +21,30 @@ export const VERSIONS = [
     mass: 'Divino Afflatu - 1954',
   },
   {
+    id: '1955',
+    label: 'Reduced 1955',
+    office: 'Reduced - 1955',
+    mass: 'Reduced - 1955',
+  },
+  {
+    id: '1939',
+    label: 'Divino Afflatu 1939',
+    office: 'Divino Afflatu - 1939',
+    mass: 'Divino Afflatu - 1939',
+  },
+  {
     id: '1906',
     label: 'Tridentine 1906',
     office: 'Tridentine - 1906',
     // DO's missal has no separate 1906 setting; its nearest is the 1910 missal.
     mass: 'Tridentine - 1910',
+  },
+  {
+    id: '1888',
+    label: 'Tridentine 1888',
+    office: 'Tridentine - 1888',
+    // Office only: DO has no 1888 missal (it would show the 1910 missal, whose calendar differs).
+    mass: null,
   },
   {
     id: '1570',
@@ -48,6 +67,18 @@ export const VERSIONS = [
     label: 'Monastic 1963',
     office: 'Monastic - 1963',
     // Office only: DO has no monastic Missal (its Mass page would follow the Roman calendar).
+    mass: null,
+  },
+  {
+    id: 'm1930',
+    label: 'Monastic 1930',
+    office: 'Monastic - 1930',
+    mass: null,
+  },
+  {
+    id: 'm1617',
+    label: 'Monastic 1617',
+    office: 'Monastic - 1617',
     mass: null,
   },
   {

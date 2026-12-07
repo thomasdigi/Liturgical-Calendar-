@@ -1125,6 +1125,14 @@ header.top[hidden] { display: none; }
 .chantplay button { border: 0; background: none; color: var(--muted); font: 13px var(--sans); min-width: 34px; height: 30px; border-radius: 15px; cursor: pointer; }
 .chantplay button:hover { color: var(--rubric); }
 .chantplay .cp-play { font-size: 14px; color: var(--rubric); }
+.chantplay .cp-loop[aria-pressed="true"] { color: var(--rubric); background: color-mix(in srgb, var(--rubric) 12%, transparent); }
+.GCHANT g.chantLine { cursor: pointer; }
+.GCHANT g.cp-on, .GCHANT g.cp-on * { fill: var(--rubric); }
+.ps-text { margin: 4px 0 14px; line-height: 1.7; }
+.ps-text .ps-verse { display: inline-block; padding-left: 1.6em; text-indent: -1.6em; }
+.ps-text .ps-n { color: var(--rubric); font-size: 0.85em; }
+.ps-brace { border-top: 1px solid var(--rubric); border-radius: 0.5em 0.5em 0 0; padding-top: 1px; }
+.ps-key { color: var(--muted); font: 13px/1.5 var(--sans); margin: 8px 0 4px; }
 @media print { .chantplay, .partactions { display: none; } }
 
 /* Month list: the week's name above each Sunday; commemorations marked + */

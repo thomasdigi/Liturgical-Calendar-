@@ -316,6 +316,12 @@
     <div class="text both" id="mart-body"></div>
     <div class="info-actions"><button type="button" id="mart-close">Done</button></div>
   </dialog>
+  <dialog id="rule-dialog" class="info-dialog" aria-labelledby="rule-title">
+    <h2 id="rule-title">Rule of St Benedict</h2>
+    <p class="hint">Today's reading from the Rule, as read at Prime in monasteries.</p>
+    <div class="text both" id="rule-body"></div>
+    <div class="info-actions"><button type="button" id="rule-close">Done</button></div>
+  </dialog>
 
   <dialog id="bm-dialog" class="info-dialog" aria-labelledby="bm-title">
     <h2 id="bm-title">Bookmarks</h2>
@@ -522,8 +528,40 @@
         <h3 id="set-office">Divine Office</h3>
         <label class="check"><input type="checkbox" id="before-office"> Prayer before the Office (Aperi, Domine)</label>
         <p class="hint">Shown before each Hour, as the Breviary gives it. Off unless chosen.</p>
+        <p class="sublabel">Psalter</p>
+        <label class="select font-select"><span class="sr">Psalter</span>
+          <select id="psalter" data-t>
+            <option value="vulgate">Vulgate (the traditional psalter)</option>
+            <option value="bea">Pius XII (the new Latin psalter of 1945)</option>
+          </select>
+        </label>
+        <p class="hint">Pius XII allowed the new psalter in 1945 to all who say the Office, if they wish. It is offered with the Roman Office of 1954, 1955 and 1962; the chant keeps the Vulgate.</p>
         <label class="check"><input type="checkbox" id="priest-on"> Said by a priest or deacon</label>
         <p class="hint">Then “Dóminus vobíscum” is said where one praying alone says “Dómine, exáudi oratiónem meam”.</p>
+      </section>
+
+      <section aria-labelledby="set-chant">
+        <h3 id="set-chant">Chant</h3>
+        <label class="check"><input type="checkbox" id="psalm-notes"> Notes for the psalm tones</label>
+        <p class="hint">Off: only the first verse of each psalm is in notes; the other verses are printed as text marked for singing. The antiphons and hymns keep their notes.</p>
+        <p class="sublabel">Pitch of ▶ Listen</p>
+        <label class="select font-select"><span class="sr">Pitch of ▶ Listen</span>
+          <select id="chant-pitch" data-t>
+            <option value="-5">Lower (a fourth)</option>
+            <option value="-2">Lower (a tone)</option>
+            <option value="0">As written</option>
+            <option value="2">Higher (a tone)</option>
+            <option value="4">Higher (a third)</option>
+          </select>
+        </label>
+        <p class="sublabel">Sound</p>
+        <label class="select font-select"><span class="sr">Sound</span>
+          <select id="chant-sound" data-t>
+            <option value="soft">Soft</option>
+            <option value="clear">Bright</option>
+          </select>
+        </label>
+        <p class="hint">Chant has no fixed pitch: choose the one that suits your voice. Tap a line of notes to hear that line.</p>
       </section>
 
       <section aria-labelledby="set-novenas">
