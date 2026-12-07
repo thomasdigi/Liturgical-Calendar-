@@ -54,6 +54,33 @@ export function moveableFeasts(year, version = state.version) {
 
 let shownYear = null;
 
+/**
+ * Inside the ring, one short line per day: its liturgical colour, and longer for a higher class
+ * (from the year indexes, data/<cal>/<ver>/year/YYYY.json; drawn only where the site has them).
+ */
+let barsSeq = 0;
+async function dayBars(year, { start, total }) {
+  const mine = ++barsSeq;
+  const file = (y) => fetch(`data/${state.calendar}/${state.version}/year/${y}.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  const [a, b] = await Promise.all([file(year - 1), file(year)]);
+  if (mine !== barsSeq || (!a && !b)) return;
+  const lvl = (rank) => (/\bI\. ?class|Duplex I\b/i.test(rank) ? 1 : /\bII\. ?class|Duplex II\b/i.test(rank) ? 2
+    : /\bIII\. ?class|Duplex/i.test(rank) ? 3 : 4);
+  const LEN = [0, 13, 9, 6, 3];
+  let out = '';
+  for (let i = 0; i < total; i++) {
+    const d = new Date(start + i * DAY).toISOString().slice(0, 10);
+    const day = (d.startsWith(String(year - 1)) ? a : b)?.days?.[d.slice(5)];
+    if (!day) continue;
+    const ang = ((i + 0.5) / total) * 2 * Math.PI;
+    const [r0, r1] = [117, 117 - LEN[lvl(day[1])]];
+    const p = (r) => `${(200 + r * Math.sin(ang)).toFixed(1)} ${(200 - r * Math.cos(ang)).toFixed(1)}`;
+    out += `<path d="M${p(r0)} L${p(r1)}" stroke="${COLORS[day[2]] ?? COLORS.white}"/>`;
+  }
+  $('year-svg').insertAdjacentHTML('beforeend', `<g class="y-days" stroke-width="1.6" stroke-linecap="round">${out}</g>`);
+  $('year-days-note').hidden = false;
+}
+
 export function renderYear(onOpen) {
   const year = shownYear ?? +state.date.slice(0, 4);
   shownYear = year;
@@ -62,6 +89,7 @@ export function renderYear(onOpen) {
   // The liturgical year whose Easter is in this year: from Advent of the year before.
   const ring = ringSvg(easter(year), { prefix: 'y', arrow: false, marks: list.filter((f) => f.mark).map((f) => ({ date: f.date, n: f.n })) });
   $('year-svg').innerHTML = ring.svg;
+  dayBars(year, ring);
   $('year-num').textContent = String(year);
   $('year-easter').textContent = `${t('Easter Sunday')}: ${fmtDate(easter(year), 'medium')}`;
   $('moveable').innerHTML = list.map((f) => `<li><button type="button" data-date="${f.date}">
@@ -158,7 +186,34 @@ function renderSeasons(year) {
   bvmFeasts(year);
 }
 
+/** The wheel as a stand-alone SVG file: the page's styles written onto each part, so it looks the same anywhere. */
+function saveSvg() {
+  const live = $('year-svg');
+  const copy = live.cloneNode(true);
+  const a = [live, ...live.querySelectorAll('*')], b = [copy, ...copy.querySelectorAll('*')];
+  const PROPS = ['fill', 'stroke', 'stroke-width', 'stroke-linecap', 'opacity', 'font-family', 'font-size', 'font-weight', 'letter-spacing'];
+  a.forEach((el, i) => {
+    const cs = getComputedStyle(el);
+    b[i].setAttribute('style', PROPS.map((p) => `${p}:${cs.getPropertyValue(p)}`).join(';'));
+    b[i].removeAttribute('class');
+  });
+  copy.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+  copy.setAttribute('width', '800'); copy.setAttribute('height', '800');
+  copy.insertAdjacentHTML('afterbegin', `<rect width="400" height="400" fill="${getComputedStyle(document.body).backgroundColor}"/>`);
+  const ink = getComputedStyle($('year-num'));
+  const yr = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+  for (const [k, v] of Object.entries({ x: 200, y: 214, 'text-anchor': 'middle' })) yr.setAttribute(k, String(v));
+  Object.assign(yr.style, { fill: ink.color, fontFamily: ink.fontFamily, fontSize: '44px', fontWeight: '600' });
+  yr.textContent = String(shownYear);
+  copy.append(yr);
+  const url = URL.createObjectURL(new Blob([copy.outerHTML], { type: 'image/svg+xml' }));
+  const link = Object.assign(document.createElement('a'), { href: url, download: `liturgical-year-${shownYear}.svg` });
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 5000);
+}
+
 export function initYear(onOpen) {
+  $('year-svg-save').onclick = (e) => { e.preventDefault(); saveSvg(); };
   const set = (y) => {
     if (!(y >= 1583 && y <= 4099)) return;
     shownYear = y;

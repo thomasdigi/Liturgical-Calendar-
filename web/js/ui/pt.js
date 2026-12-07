@@ -811,5 +811,7 @@ export default {
  "The text as it is now:": "O texto como está agora:",
  "Your better translation:": "A sua tradução melhor:",
  "Septuagesima to Easter": "Da Septuagésima à Páscoa",
- "Form for {season} ({date})": "Forma para {season} ({date})"
+ "Form for {season} ({date})": "Forma para {season} ({date})",
+ "Inside the ring, a line for each day: its colour, and longer for a higher class.": "Dentro do anel, uma linha para cada dia: a sua cor, e mais longa para uma classe mais alta.",
+ "Save the wheel as a picture (SVG)": "Guardar a roda como imagem (SVG)"
 };

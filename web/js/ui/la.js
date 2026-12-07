@@ -811,5 +811,7 @@ export default {
  "The text as it is now:": "Textus ut nunc est:",
  "Your better translation:": "Tua melior translatio:",
  "Septuagesima to Easter": "A Septuagesima ad Pascha",
- "Form for {season} ({date})": "Forma pro {season} ({date})"
+ "Form for {season} ({date})": "Forma pro {season} ({date})",
+ "Inside the ring, a line for each day: its colour, and longer for a higher class.": "Intra anulum, linea pro quoque die: color eius, et longior pro classe altiore.",
+ "Save the wheel as a picture (SVG)": "Rotam ut imaginem serva (SVG)"
 };
