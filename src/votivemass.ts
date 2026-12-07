@@ -52,6 +52,14 @@ function dropCommemorations(html: string): string {
   return html.slice(0, cut).replace(/(\s|<br>)+$/, '');
 }
 
+/**
+ * Votive Masses of the 2nd, 3rd and 4th class have no Creed (1960 rubrics n. 476 c, d): Our Lady on
+ * Saturday (4th), the Pope's anniversary (2nd, nn. 362 and 365), the First Friday and First Saturday
+ * (3rd). DO's files for them carry "Credo" from its older rubrics. Only the Creed of a votive Mass of the
+ * 1st class (n. 475 b), such as the Mass at the consecration of a church, is kept. Other versions are DO's.
+ */
+const NO_CREDO_1960 = new Set(['bvm-advent', 'bvm-christmas', 'bvm-lent', 'bvm-easter', 'bvm-pentecost', 'pope', 'first-friday', 'first-saturday']);
+
 const FERIA_NOTE = {
   'bvm-advent': { la: 'Commemoratio Feriæ Adventus occurrentis, ut in Missa diei.', en: 'Commemoration of the weekday of Advent, as in the Mass of the day.' },
   'bvm-lent': { la: 'In Quadragesima: commemoratio Feriæ occurrentis, ut in Missa diei.', en: 'In Lent: commemoration of the weekday, as in the Mass of the day.' },
@@ -66,6 +74,7 @@ export async function buildVotiveMass(id: VotiveMassId, version: VersionId, lang
     const m = VOTIVE_MASSES.find((x) => x.id === id)!;
     const date = m.group === 'votive' && !id.startsWith('bvm') || m.group === 'commons' || id === 'requiem' ? seasonDate(version, season) : m.date;
     const page = parsePage(await renderPart(date, 'mass', version, lang, 'general', 'missanumber' in m ? m.missanumber : 1, 'do' in m ? m.do : undefined));
+    if (version === '1962' && NO_CREDO_1960.has(id)) page.sections = page.sections.filter((sec) => sec.heading.latin !== 'Credo');
     for (const sec of page.sections) {
       supplyNames(sec, page.header.title);
       if (m.group === 'first') { sec.latin = dropCommemorations(sec.latin); sec.vernacular = dropCommemorations(sec.vernacular); }
