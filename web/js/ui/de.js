@@ -886,5 +886,6 @@ export default {
  "Blessings from the Ritual": "Segnungen aus dem Rituale",
  "Holy water, houses, candles, a child, a mother": "Weihwasser, Häuser, Kerzen, ein Kind, eine Mutter",
  "The blessings are translated into English only.": "Die Segnungen sind nur ins Englische übersetzt.",
- "From the Roman Ritual (1962). The ✠ marks where the priest makes the sign of the cross.": "Aus dem Rituale Romanum (1962). Das ✠ zeigt, wo der Priester das Kreuzzeichen macht."
+ "From the Roman Ritual (1962). The ✠ marks where the priest makes the sign of the cross.": "Aus dem Rituale Romanum (1962). Das ✠ zeigt, wo der Priester das Kreuzzeichen macht.",
+ "Communion": "Kommunion"
 };

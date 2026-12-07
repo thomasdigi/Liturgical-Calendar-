@@ -158,13 +158,18 @@ main { max-width: 1080px; margin: 0 auto; padding: 24px 16px 48px; }
 .info-actions { gap: 8px; }
 .info-actions button.secondary { background: var(--bg); color: var(--ink); border-color: var(--rule); }
 /* Days with several Masses: Christmas, All Souls, … */
-.massform { display: flex; flex-wrap: wrap; gap: 6px 10px; justify-content: center; align-items: center; margin-top: 8px; font: 13px var(--sans); }
+.massform { margin-top: 8px; font: 13px var(--sans); text-align: center; }
+.massform .mf-fold > summary { display: inline-block; cursor: pointer; color: var(--muted); padding: 2px 8px; border-radius: 999px; list-style: none; }
+.massform .mf-fold > summary::-webkit-details-marker { display: none; }
+.massform .mf-fold > summary::after { content: ' ▾'; }
+.massform .mf-fold[open] > summary::after { content: ' ▴'; }
+.massform .mf-body { display: flex; flex-wrap: wrap; gap: 6px 10px; justify-content: center; align-items: center; margin-top: 6px; }
 .massform[hidden] { display: none; }
 .massform .seg button { font-size: 13px; padding: 4px 10px; }
 .massform .mf-check { display: inline-flex; gap: 4px; align-items: center; }
 .massform .mf-more { display: inline-flex; flex-wrap: wrap; gap: 4px 10px; color: var(--muted); }
 .massform .mf-more span { display: inline-flex; align-items: center; }
-.massform .mf-note { flex-basis: 100%; text-align: center; max-width: 40em; }
+.massform .mf-note { flex-basis: 100%; text-align: center; max-width: 40em; margin: 0 auto; }
 .masschoice { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
 .masschoice[hidden] { display: none; }
 .masschoice button {

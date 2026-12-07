@@ -886,5 +886,6 @@ export default {
  "Blessings from the Ritual": "Benedictiones ex Rituali",
  "Holy water, houses, candles, a child, a mother": "Aqua benedicta, domus, candelæ, infans, mater",
  "The blessings are translated into English only.": "Benedictiones Anglice tantum redduntur.",
- "From the Roman Ritual (1962). The ✠ marks where the priest makes the sign of the cross.": "Ex Rituali Romano (1962). Signum ✠ notat ubi sacerdos signum crucis facit."
+ "From the Roman Ritual (1962). The ✠ marks where the priest makes the sign of the cross.": "Ex Rituali Romano (1962). Signum ✠ notat ubi sacerdos signum crucis facit.",
+ "Communion": "Communio"
 };
