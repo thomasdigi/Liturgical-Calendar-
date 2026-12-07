@@ -39,18 +39,18 @@ or Herder. Latin from any source.
 
 ## Step 4 — The Missal upload
 
-**Needs:** a 1962 Missale Romanum PDF (a 1920 one covers most of it).
+**Source:** received — *Missale Romanum* 1962 and 1920, the 1920 General Rubrics, ceremonial books (Fortescue 1920, O'Connell 1943, Wapelhorst 1931 and others). Latin from the Missal; English translated here.
 
 | # | Feature | Status |
 |---|---|---|
-| 7 | Weekly votive Masses: Trinity, Angels, Peter & Paul, Apostles, Holy Ghost, Eucharist, High Priest, Holy Cross | Waiting |
-| 8 | Votive Masses for various needs, 1–28 | Waiting |
-| 9 | St Peter, St Paul, Sacred Heart, Immaculate Heart in the votive list | Waiting |
-| 10 | Masses for the Dead: day of death or burial, anniversary | Waiting |
-| 11 | Rogations with the Litany | Waiting |
+| 7 | Weekly votive Masses: Trinity, Angels, Peter & Paul, Apostles, Holy Ghost, Eucharist, High Priest, Holy Cross | To do |
+| 8 | Votive Masses for various needs, 1–28 | To do |
+| 9 | St Peter, St Paul, Sacred Heart, Immaculate Heart in the votive list | To do |
+| 10 | Masses for the Dead: day of death or burial, anniversary | To do |
+| 11 | Rogations with the Litany | To do |
 | 12 | Low, Sung, Solemn, Conventual Mass | To do |
 | 13 | Mass rubric choices (Communion, prelate, Sacrament exposed, servers) with "i" buttons | To do |
-| 14 | Chant choices: Kyriale by season, Credo, Asperges / Vidi aquam | **Blocked**: Divinum Officium has no Kyriale chant; GregoBase (the public chant database) cannot be reached from my workspace. Needs the Kyriale chant files (GABC) or a *Liber Usualis* / *Kyriale* PDF — **you send** |
+| 14 | Chant choices: Kyriale by season, Credo, Asperges / Vidi aquam | **Waiting**: the *Graduale* 1961 and *Liber Usualis* 1913 are in the Drive, so the choice of Mass by season can be done; but the notes in a scan are pictures, and copying them into notation by hand would risk errors. Needs the Kyriale as chant files (GABC), e.g. downloaded from GregoBase — **you send** |
 | 15 | Print: Choir book, Priest's Missal, Congregation booklet | To do |
 | 16 | Edit the chant (advanced) | To do |
 
@@ -82,7 +82,7 @@ the holy days of obligation for each country.
 | # | Feature | Source | Status |
 |---|---|---|---|
 | 27 | Picture of the day (old manuscript paintings) | You choose, or public-domain ones from Gallica / Wikimedia | Waiting |
-| 28 | Ritual: blessings | *Rituale Romanum* PDF, pre-1962 (Latin); English mine | Waiting |
+| 28 | Ritual: blessings | Latin from the 1962 Priest's Ritual in the Drive; English mine (the 1964 English Ritual is only for checking) | To do |
 | 29 | 1869 Dominican Ceremonial page | *Cæremoniale O.P.* PDF | Waiting |
 | 30 | 1909 Cormier psalter (Dominican Office) | Breviary/psalter PDF; low priority | Waiting |
 | 31 | Mass centres | A link to a list you choose | Waiting |
@@ -93,7 +93,7 @@ the holy days of obligation for each country.
 
 | # | Feature | Source | Status |
 |---|---|---|---|
-| 32 | Ambrosian rite (Milan) | *Breviarium* and *Missale Ambrosianum* — **you send** | Waiting |
+| 32 | Ambrosian rite (Milan) | Received: Missal rubrics, Ordinary and Canon, Proper of the Season part II, Commons, votive Masses, Masses for the Dead, Vespers, Compline. Still needed: Proper of the Season part I, Proper of the Saints, the calendar, and the *Breviarium Ambrosianum* — **you send** | Waiting |
 | 33 | Mozarabic (Hispanic) rite | Toledo breviary and missal — **you send** | Waiting |
 | 34 | Sarum rite (Salisbury) | *Breviarium ad usum Sarum* and the Sarum Missal — **you send** | Waiting |
 
@@ -138,18 +138,23 @@ and quieter).
 
 ## Sources to give me
 
+Put them in the Drive folder "Mass & Office". Latin books of any date; English only if printed before 1929 (or the translation is mine).
+
 | Source | For | Needed for |
 |---|---|---|
-| 1962 Missale Romanum PDF (or 1920) | Votive Masses, Masses for the Dead, Rogations | Step 4 |
-| Raccolta (1910 English) or pre-1928 prayer book | Litanies and devotions | #3, #4 |
-| *Kyriale* or *Liber Usualis* (1961 or older), PDF | Kyriale by season, Credo, Asperges | #14 |
-| A Dominican necrology (old printed *Necrologium O.P.*) | Dominican necrology | #6 |
-| Rituale Romanum PDF (pre-1962, Latin) | Blessings | #28 |
-| List of countries, dioceses, orders + a *Proprium* PDF for each | Proper calendars | Step 6 |
-| Holy days of obligation for each country | Calendar pages | #25 |
+| Raccolta (1910 English) or a prayer book printed before 1929 | Litanies and devotions | #3, #4 |
+| Kyriale as chant files (GABC, e.g. from GregoBase) | Kyriale by season, Credo, Asperges | #14 |
+| *Necrologium O.P.* (old printed Dominican necrology) | Dominican necrology | #6 |
+| *Cæremoniale O.P.* (1869) | Dominican ceremonial page | #29 |
+| *Breviarium O.P.* with the Cormier psalter (1909) | Cormier psalter | #30 |
+| List of countries, dioceses and orders you want, with a *Proprium* or *Ordo* for each | Proper calendars | Step 6 |
+| Holy days of obligation for each country (an *Ordo* or bishops' list) | Calendar pages | #25 |
 | Your First Friday / First Saturday notes; seasonal devotion notes | Devotions | #17, #18 |
-| Optional: paintings; 1869 *Cæremoniale O.P.*; Cormier psalter | Extras | Step 7 |
-| Ambrosian, Mozarabic and Sarum books (printed or scanned) | Non-Roman rites | Step 8 |
+| Ambrosian: *Missale Ambrosianum* (Proper of the Season part I, Proper of the Saints, calendar) and *Breviarium Ambrosianum* | Ambrosian rite | #32 |
+| Mozarabic: *Breviarium Gothicum* (Lorenzana, 1775) and *Missale Mixtum* (1500 or Migne PL 85) | Mozarabic rite | #33 |
+| Sarum: *Breviarium ad usum Sarum* (Procter and Wordsworth, 1879–86) and the Sarum Missal (Dickinson, 1861–83) | Sarum rite | #34 |
+| For checking the Office: *Breviarium Romanum* 1961; *Martyrologium Romanum* 1956 | A second check of the Office and Martyrology | — |
+| For the Cistercian Mass: *Missale Cisterciense* (1951 or the Mariawald Missal) | Cistercian Mass on every day | — |
 
 ## Not yet published
 - Nothing: everything is published.
@@ -176,3 +181,4 @@ and quieter).
 - 7 Dec 2026 — **Commemorations fixed.** The saints commemorated only at Lauds and Mass in Lent and Advent (found in the check above) now show in the year list, the calendar feed and the saint's table: they are read from Lauds itself. In the Dominican Office the Hours were titled with Divinum Officium's English notice, and five feasts showed an English title in the Latin column; both fixed.
 - 7 Dec 2026 — Done and taken off the list: **Mysteries of the Rosary**, text part (each mystery now shows the fruit traditionally asked for and a short Douay-Rheims verse; the Assumption takes Psalm 44:10, the Coronation Apocalypse 12:1. The fruits are the usual list and should be checked against an old Rosary manual. The pictures stay on the list as #5). **Masses for the Dead page with introduction** (the 1962 rules for the funeral Mass, the Mass on the day of death or burial, the anniversary and the daily Mass, with their numbers in the rubrics). **Votive Mass for a chosen date** (on votive Masses that change with the season, the form for Septuagesima to Easter, with the Tract, or for Eastertide, with the alleluias, is chosen from the date; the votive Masses no longer carry the commemoration of the day they were built on; Divinum Officium's Graduals were wrong or missing in four votive Masses and are corrected from its own texts). **Suggest a translation** (a footer link opens a pre-filled e-mail; select the text first and it is included). **The year as a ring** (on the Year page, one small bar for each day inside the ring, in its colour, longer for higher classes; "Save as picture" downloads the ring). **My church** (Settings → My church: your church's titular and its feast day, the Mass to use, and the anniversary of its dedication; on those days a quiet line under the feast names them as I class and opens the Mass; if the day is already of the I class, it says to check where the feast goes). List renumbered 1–34.
 - 7 Dec 2026 — **Creed in votive Masses.** The 1960 rubrics (nn. 475–476) give the Creed only to votive Masses of the 1st class. Divinum Officium printed it in Our Lady's votive Masses, the Pope's anniversary, and First Friday and First Saturday (all 2nd to 4th class); removed for the 1962 version. Kept for the Dedication of a Church. Other versions follow Divinum Officium. Also to check: the Gloria of Our Lady's votive Masses in Advent and Lent (no Gloria where violet is worn, n. 432 b).
+- 7 Dec 2026 — **Check against the printed 1962 Missal** (from the Drive). Creed and Gloria in votive Masses corrected for 1962 (nn. 330, 343, 386, 389, 129 a): no Gloria in the votive Masses of St Joseph, the Passion and the Commons, or in the Mass for the Propagation of the Faith (violet), even in Eastertide; Our Lady's votive Masses say the Gloria only on Saturday. The same for the older Roman versions (1920 General Rubrics VIII 4 and XI). The Passion Mass checked line by line against the Missal. Masses for the Dead: the funeral Mass is also forbidden on the dedication and titular of the church, the town's patron, and the titular and founder of the order (n. 406 c–e). My church: the titular is I class only if the church is consecrated or solemnly blessed, the dedication only if consecrated (n. 45); both have the Gloria and Creed. #7–#11 and #28 can now be done.

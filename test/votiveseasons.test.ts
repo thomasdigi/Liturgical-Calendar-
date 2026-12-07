@@ -75,4 +75,12 @@ describe('votive Masses through the year', () => {
     for (const id of ['bvm-advent', 'bvm-pentecost', 'pope', 'first-friday', 'first-saturday']) expect(has(id), id).toBe(false);
     expect(has('c8')).toBe(true); // the dedication of a church: a feast of the 1st class
   }, 120_000);
+
+  it('the Gloria in votive Masses (1962 rubrics nn. 343 a, 389 a, 129 a)', async () => {
+    for (const id of ['joseph', 'passion', 'propaganda', 'c4a', 'c8', 'pope', 'first-friday', 'bvm-pentecost'] as const) await buildVotiveMass(id, '1962', 'en', { refresh: true });
+    const gloria = (id: string) => read(id).sections.find((s: { heading: { latin: string } }) => s.heading.latin === 'Gloria');
+    for (const id of ['joseph.pasc', 'passion.pasc', 'propaganda.pasc', 'c4a', 'c4a.pasc']) expect(gloria(id), id).toBeUndefined();
+    for (const id of ['c8', 'pope', 'first-friday']) expect(gloria(id), id).toBeDefined();
+    expect(plain(gloria('bvm-pentecost').vernacular)).toMatch(/only on Saturday/);
+  }, 180_000);
 });

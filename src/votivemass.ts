@@ -60,6 +60,22 @@ function dropCommemorations(html: string): string {
  */
 const NO_CREDO_1960 = new Set(['bvm-advent', 'bvm-christmas', 'bvm-lent', 'bvm-easter', 'bvm-pentecost', 'pope', 'first-friday', 'first-saturday']);
 
+/**
+ * The Gloria in votive Masses (1962): votive Masses of the 4th class have none, except those of the
+ * Angels on any day and of Our Lady on Saturday (n. 389 a); one of the 2nd class has it unless violet is
+ * worn (n. 343 a): the Mass for the Propagation of the Faith is violet (n. 129 a). DO adds it in
+ * Eastertide and for the Commons of Doctors and Abbots. The Dedication (c8, 1st class) keeps it.
+ */
+const NO_GLORIA_1962 = (id: string) => ['joseph', 'passion', 'propaganda'].includes(id) || (/^c\d/.test(id) && id !== 'c8');
+/** Before 1960 (General Rubrics of the Missal, 1920 edition, VIII 4 and XI): no Gloria in votive
+ * Masses, even in Eastertide, except Our Lady on Saturday and the Angels; no Creed, except in solemn
+ * votive Masses for a grave or public cause and on the Pope's anniversary. Roman versions only; the First
+ * Friday and First Saturday (special privileges), the Pope and the Dedication are left as DO has them. */
+const OLD_ROMAN = new Set(['1570', '1906', '1939', '1954', '1955']);
+const OLD_PLAIN_VOTIVE = (id: string) => ['joseph', 'passion', 'propaganda'].includes(id) || (/^c\d/.test(id) && id !== 'c8');
+
+const SATURDAY_GLORIA = { la: 'Glória in excélsis dicitur tantum in sabbato.', en: 'The Gloria is said only on Saturday.' };
+
 const FERIA_NOTE = {
   'bvm-advent': { la: 'Commemoratio Feriæ Adventus occurrentis, ut in Missa diei.', en: 'Commemoration of the weekday of Advent, as in the Mass of the day.' },
   'bvm-lent': { la: 'In Quadragesima: commemoratio Feriæ occurrentis, ut in Missa diei.', en: 'In Lent: commemoration of the weekday, as in the Mass of the day.' },
@@ -74,7 +90,15 @@ export async function buildVotiveMass(id: VotiveMassId, version: VersionId, lang
     const m = VOTIVE_MASSES.find((x) => x.id === id)!;
     const date = m.group === 'votive' && !id.startsWith('bvm') || m.group === 'commons' || id === 'requiem' ? seasonDate(version, season) : m.date;
     const page = parsePage(await renderPart(date, 'mass', version, lang, 'general', 'missanumber' in m ? m.missanumber : 1, 'do' in m ? m.do : undefined));
+    if (OLD_ROMAN.has(version) && (id.startsWith('bvm-') || OLD_PLAIN_VOTIVE(id))) page.sections = page.sections.filter((sec) => sec.heading.latin !== 'Credo' && (id.startsWith('bvm-') || sec.heading.latin !== 'Gloria'));
     if (version === '1962' && NO_CREDO_1960.has(id)) page.sections = page.sections.filter((sec) => sec.heading.latin !== 'Credo');
+    if (version === '1962' && NO_GLORIA_1962(id)) page.sections = page.sections.filter((sec) => sec.heading.latin !== 'Gloria');
+    if ((version === '1962' || OLD_ROMAN.has(version)) && id.startsWith('bvm-')) {
+      for (const sec of page.sections) if (sec.heading.latin === 'Gloria') {
+        sec.latin = `<span class="rubric">${SATURDAY_GLORIA.la}</span>`;
+        sec.vernacular = `<span class="rubric">${lang === 'en' ? SATURDAY_GLORIA.en : SATURDAY_GLORIA.la}</span>`;
+      }
+    }
     for (const sec of page.sections) {
       supplyNames(sec, page.header.title);
       if (m.group === 'first') { sec.latin = dropCommemorations(sec.latin); sec.vernacular = dropCommemorations(sec.vernacular); }
