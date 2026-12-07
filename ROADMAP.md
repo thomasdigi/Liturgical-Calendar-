@@ -90,6 +90,7 @@ the holy days of obligation for each country.
 | 33 | Mozarabic (Hispanic) rite | Toledo breviary and missal — **you send** | Waiting |
 | 34 | Sarum rite (Salisbury) | *Breviarium ad usum Sarum* and the Sarum Missal — **you send** | Waiting |
 | 35 | Roman rite in Church Slavonic (the Croatian Glagolitic use), in three scripts: Latin, Cyrillic and Glagolitic | *Missale Romanum Glagolitice* (1483, public domain) and the later Slavonic Missals and Breviary — **you send**, or I look for them. Needs Glagolitic and Cyrillic fonts, and a switch between the three scripts. The Proper is the same as the Roman rite; only the language and script change | Waiting |
+| 36 | *Messe grecque en l'honneur de Saint Denys* (the Greek Mass of St Denis, kept at the abbey of Saint-Denis near Paris) | The printed book of this Mass, with its Greek and Latin texts — **you send**, or I look for it. To check: which Greek and Latin parts it has, and on which days it is sung. Needs Greek text and a way to show Greek beside the Latin | Waiting |
 
 ## Not planned
 - A Bible site with commentaries (SSPX "Scriptura"): could link to a public Douay-Rheims site.
