@@ -29,6 +29,7 @@ import { initBeforeOffice } from './beforeoffice.js';
 import { initPriest } from './priest.js';
 import { initBookmarks } from './bookmarks.js';
 import { initNovenas } from './novenas.js';
+import { initChurch } from './mychurch.js';
 import { initAnalytics, trackEvent, trackPage } from './analytics.js';
 import { initPsalms } from './psalms.js';
 import { $, isoToday, monthOf, shift, store } from './util.js';
@@ -457,7 +458,7 @@ document.addEventListener('keydown', (e) => {
 }, true);
 
 // The app's own language first: it notes the page's English before anything else changes it.
-initUi(() => { syncControls(); load(); syncSettingsText(); syncNetState(); drawNovenaSettings?.(); });
+initUi(() => { syncControls(); load(); syncSettingsText(); syncNetState(); drawNovenaSettings?.(); drawChurchSettings?.(); });
 initTheme();
 initA11y();
 initTypography(() => { syncControls(); load(); });
@@ -476,6 +477,7 @@ initBeforeOffice(() => load());
 initPriest(() => load());
 initBookmarks();
 const drawNovenaSettings = initNovenas(() => load());
+const drawChurchSettings = initChurch(() => load());
 // Hold a button: what it does (its data-tip, else its title or label, in the app's language).
 initLongPress((b) => (b.dataset.tip ? t(b.dataset.tip) : b.title || b.getAttribute('aria-label') || ''));
 initOffline();

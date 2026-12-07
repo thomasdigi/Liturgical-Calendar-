@@ -1,5 +1,6 @@
 // The week strip, the month view, and fasting marks.
 import { renderNovenas } from './novenas.js';
+import { renderChurch } from './mychurch.js';
 import { fetchMonth, summariesFor } from './data.js';
 import { rankHtml } from './ranks.js';
 import { RANGE, day, inRange, state } from './state.js';
@@ -97,6 +98,7 @@ export async function renderWeek() {
   $('fastline').hidden = !ft;
   $('fastline').innerHTML = ft ? `${fastMarks(today.fasting)} <span>${esc(ft)}</span>` : '';
   renderNovenas(state.date);
+  renderChurch(state.date, today);
 }
 
 export let monthSeq = 0;

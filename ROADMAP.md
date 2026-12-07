@@ -3,7 +3,7 @@
 Features from the SSPX Ordo (ordo.fsspx.org), dominicanrite.com and Divinum Officium (DO)
 that this app does not have yet, with the plan for each and the sources needed.
 
-*Rewritten 6 December 2026. Features are numbered 1–39 in the order they will be done:
+*Rewritten 7 December 2026. Features are numbered 1–34 in the order they will be done:
 use the number to talk about one. Status: **To do**, **Doing**, **Done**, **Waiting** (for a
 source), **Blocked**, **Undecided**.*
 
@@ -23,89 +23,79 @@ or Herder. Latin from any source.
 | 1 | Colour bars on the week strip; rank and colour chips on the day title | See "Number 1 explained" below | Undecided |
 | 2 | Martyrology date picker | The Martyrology is read inside Prime, and the date arrows already move it. Only worth doing if the Martyrology gets its own page. | Undecided |
 
-## Step 2 — Year page (no sources needed)
-
-| # | Feature | Plan | Status |
-|---|---|---|---|
-| 3 | The year as a ring | One bar per day, colour and class, layers, SVG download | To do |
-
-## Step 3 — Prayers
+## Step 2 — Prayers
 
 | # | Feature | Source | Status |
 |---|---|---|---|
-| 4 | Litanies of the Sacred Heart, Loreto, St Joseph | Latin public; English from the Raccolta (1910) or a pre-1928 prayer book — **you send** | Waiting |
-| 5 | Novena of St Pius X, Examination of conscience, Enthronement of the Sacred Heart, Consecrations | Old public-domain prayer books — **you send** | Waiting |
-| 6 | Mysteries of the Rosary | See \"Number 6 explained\" below. Scripture from Douay-Rheims; pictures public-domain (Wikimedia / Gallica) | To do |
+| 3 | Litanies of the Sacred Heart, Loreto, St Joseph | Latin public; English from the Raccolta (1910) or a pre-1928 prayer book — **you send** | Waiting |
+| 4 | Novena of St Pius X, Examination of conscience, Enthronement of the Sacred Heart, Consecrations | Old public-domain prayer books — **you send** | Waiting |
+| 5 | Rosary: a picture for each mystery | See "Number 5 explained" below. Public-domain paintings (Wikimedia / Gallica), **you approve** each | To do |
 
-## Step 4 — Extras already in Divinum Officium
+## Step 3 — Extras already in Divinum Officium
 
 | # | Feature | Plan | Status |
 |---|---|---|---|
-| 7 | Dominican necrology | After the Martyrology in the Dominican version. Divinum Officium's necrology is a Cistercian one (Vyšší Brod), not the Dominican: needs a Dominican necrology — **you send** | Waiting |
+| 6 | Dominican necrology | After the Martyrology in the Dominican version. Divinum Officium's necrology is a Cistercian one (Vyšší Brod), not the Dominican: needs a Dominican necrology — **you send** | Waiting |
 
-## Step 5 — The Missal upload
+## Step 4 — The Missal upload
 
 **Needs:** a 1962 Missale Romanum PDF (a 1920 one covers most of it).
 
 | # | Feature | Status |
 |---|---|---|
-| 8 | Weekly votive Masses: Trinity, Angels, Peter & Paul, Apostles, Holy Ghost, Eucharist, High Priest, Holy Cross | Waiting |
-| 9 | Votive Masses for various needs, 1–28 | Waiting |
-| 10 | St Peter, St Paul, Sacred Heart, Immaculate Heart in the votive list | Waiting |
-| 11 | Masses for the Dead: day of death or burial, anniversary | Waiting |
-| 12 | Rogations with the Litany | Waiting |
-| 13 | Masses for the Dead page with introduction | To do |
-| 14 | Low, Sung, Solemn, Conventual Mass | To do |
-| 15 | Mass rubric choices (Communion, prelate, Sacrament exposed, servers) with "i" buttons | To do |
-| 16 | Chant choices: Kyriale by season, Credo, Asperges / Vidi aquam | **Blocked**: Divinum Officium has no Kyriale chant; GregoBase (the public chant database) cannot be reached from my workspace. Needs the Kyriale chant files (GABC) or a *Liber Usualis* / *Kyriale* PDF — **you send** |
-| 17 | Print: Choir book, Priest's Missal, Congregation booklet | To do |
-| 18 | Edit the chant (advanced) | To do |
+| 7 | Weekly votive Masses: Trinity, Angels, Peter & Paul, Apostles, Holy Ghost, Eucharist, High Priest, Holy Cross | Waiting |
+| 8 | Votive Masses for various needs, 1–28 | Waiting |
+| 9 | St Peter, St Paul, Sacred Heart, Immaculate Heart in the votive list | Waiting |
+| 10 | Masses for the Dead: day of death or burial, anniversary | Waiting |
+| 11 | Rogations with the Litany | Waiting |
+| 12 | Low, Sung, Solemn, Conventual Mass | To do |
+| 13 | Mass rubric choices (Communion, prelate, Sacrament exposed, servers) with "i" buttons | To do |
+| 14 | Chant choices: Kyriale by season, Credo, Asperges / Vidi aquam | **Blocked**: Divinum Officium has no Kyriale chant; GregoBase (the public chant database) cannot be reached from my workspace. Needs the Kyriale chant files (GABC) or a *Liber Usualis* / *Kyriale* PDF — **you send** |
+| 15 | Print: Choir book, Priest's Missal, Congregation booklet | To do |
+| 16 | Edit the chant (advanced) | To do |
 
-## Step 6 — Dated votives, local feasts, devotions
+## Step 5 — Devotions
 
 | # | Feature | Source | Status |
 |---|---|---|---|
-| 19 | My local feasts: parish patron, church dedication | You enter them; uses the Commons | To do |
-| 20 | Votive Mass for a chosen date, seasonal forms, ‹ › arrows | None | To do |
-| 21 | Suggest a translation | Opens a pre-filled GitHub issue or e-mail | To do |
-| 22 | Devotions of the season with dates | **Your notes** and public-domain prayers | Waiting |
-| 23 | First Friday / First Saturday note at the top of those pages | **Your text** | Waiting |
+| 17 | Devotions of the season with dates | **Your notes** and public-domain prayers | Waiting |
+| 18 | First Friday / First Saturday note at the top of those pages | **Your text** | Waiting |
 
-## Step 7 — Proper calendars and congregations
+## Step 6 — Proper calendars and congregations
 
 **Needs:** your list of countries, dioceses and orders; an old *Proprium* PDF for each;
 the holy days of obligation for each country.
 
 | # | Feature | Status |
 |---|---|---|
-| 24 | Proper calendars of countries and dioceses | Waiting |
-| 25 | Congregations' calendars (incl. Dominican provinces) | Waiting |
-| 26 | "Proper to other calendars" on the day page | Waiting |
-| 27 | Calendar picker by country (US by province), search, counts, Congregation menu | Waiting |
-| 28 | "Local third classes" switch | Waiting |
-| 29 | A page for each proper calendar | Waiting |
-| 30 | Holy days of obligation for each country | Waiting |
-| 31 | "Sources of the texts" on each calendar page | Waiting |
+| 19 | Proper calendars of countries and dioceses | Waiting |
+| 20 | Congregations' calendars (incl. Dominican provinces) | Waiting |
+| 21 | "Proper to other calendars" on the day page | Waiting |
+| 22 | Calendar picker by country (US by province), search, counts, Congregation menu | Waiting |
+| 23 | "Local third classes" switch | Waiting |
+| 24 | A page for each proper calendar | Waiting |
+| 25 | Holy days of obligation for each country | Waiting |
+| 26 | "Sources of the texts" on each calendar page | Waiting |
 
-## Step 8 — Optional
+## Step 7 — Optional
 
 | # | Feature | Source | Status |
 |---|---|---|---|
-| 32 | Picture of the day (old manuscript paintings) | You choose, or public-domain ones from Gallica / Wikimedia | Waiting |
-| 33 | Ritual: blessings | *Rituale Romanum* PDF, pre-1962 (Latin); English mine | Waiting |
-| 34 | 1869 Dominican Ceremonial page | *Cæremoniale O.P.* PDF | Waiting |
-| 35 | 1909 Cormier psalter (Dominican Office) | Breviary/psalter PDF; low priority | Waiting |
-| 36 | Mass centres | A link to a list you choose | Waiting |
+| 27 | Picture of the day (old manuscript paintings) | You choose, or public-domain ones from Gallica / Wikimedia | Waiting |
+| 28 | Ritual: blessings | *Rituale Romanum* PDF, pre-1962 (Latin); English mine | Waiting |
+| 29 | 1869 Dominican Ceremonial page | *Cæremoniale O.P.* PDF | Waiting |
+| 30 | 1909 Cormier psalter (Dominican Office) | Breviary/psalter PDF; low priority | Waiting |
+| 31 | Mass centres | A link to a list you choose | Waiting |
 
-## Step 9 — Non-Roman rites (last: the hardest)
+## Step 8 — Non-Roman rites (last: the hardest)
 
 **Needs:** printed or scanned editions I can read. Divinum Officium has no data for these three rites, so each is a project of its own, with its own calendar and rules. Each would be marked "incomplete" until checked against its books.
 
 | # | Feature | Source | Status |
 |---|---|---|---|
-| 37 | Ambrosian rite (Milan) | *Breviarium* and *Missale Ambrosianum* — **you send** | Waiting |
-| 38 | Mozarabic (Hispanic) rite | Toledo breviary and missal — **you send** | Waiting |
-| 39 | Sarum rite (Salisbury) | *Breviarium ad usum Sarum* and the Sarum Missal — **you send** | Waiting |
+| 32 | Ambrosian rite (Milan) | *Breviarium* and *Missale Ambrosianum* — **you send** | Waiting |
+| 33 | Mozarabic (Hispanic) rite | Toledo breviary and missal — **you send** | Waiting |
+| 34 | Sarum rite (Salisbury) | *Breviarium ad usum Sarum* and the Sarum Missal — **you send** | Waiting |
 
 ## Not planned
 - A Bible site with commentaries (SSPX "Scriptura"): could link to a public Douay-Rheims site.
@@ -116,29 +106,16 @@ the holy days of obligation for each country.
 
 ---
 
-## Number 6 explained: the Mysteries of the Rosary
+## Number 5 explained: pictures for the Rosary
 
-A small "Rosary" page under Prayers, quiet like the others.
+The text part is done (the day's mysteries, the fruits, a Douay-Rheims verse for each). What is left:
 
-1. **The day's mysteries first.** Joyful on Monday and Thursday, Sorrowful on Tuesday and
-   Friday, Glorious on Wednesday and Saturday. On Sunday: Joyful in Advent and from Christmas to
-   Septuagesima, Sorrowful from Septuagesima to Easter, Glorious from Easter to Advent. (The usual traditional custom; places differ, so I will check it against an old Rosary manual; the
-   Luminous mysteries of 2002 are not part of it, so they are left out.) The other two sets stay
-   one tap away.
-2. **Each mystery:** its name (Latin and English), the fruit traditionally asked for (e.g.
-   humility for the Annunciation), and a short Scripture verse from the Douay-Rheims (Luke 1:28
-   for the Annunciation). The Assumption and the Coronation have no Scripture verse: the
-   Apocalypse 12:1 verse is used for the Coronation, and the Assumption gets none.
-3. **The prayers** (Credo, Pater, Ave, Gloria, Fatima prayer, Salve Regina, the final prayer
-   *Deus, cuius Unigenitus*) in Latin and English: most are already in the app.
-4. **A picture for each mystery (optional, setting on/off).** 15 public-domain paintings or
+1. **A picture for each mystery (optional, setting on/off).** 15 public-domain paintings or
    old engravings (e.g. Fra Angelico, Giotto, Duccio, or old Rosary-book woodcuts), from
    Wikimedia Commons or Gallica, each with its painter, date and source. Small and below the
    text, so the page stays quiet; about 15 × 60 KB, loaded only when the page is opened.
-5. **Optional later:** a decade counter (tap for each Ave), off by default.
-
-Order of work: text and day choice first (no source needed); then the pictures, which I can
-propose and you approve one by one.
+   I propose them and you approve them one by one.
+2. **Optional later:** a decade counter (tap for each Ave), off by default.
 
 ---
 
@@ -163,16 +140,16 @@ and quieter).
 
 | Source | For | Needed for |
 |---|---|---|
-| 1962 Missale Romanum PDF (or 1920) | Votive Masses, Masses for the Dead, Rogations | Step 5 |
-| Raccolta (1910 English) or pre-1928 prayer book | Litanies and devotions | #4, #5 |
-| *Kyriale* or *Liber Usualis* (1961 or older), PDF | Kyriale by season, Credo, Asperges | #16 |
-| A Dominican necrology (old printed *Necrologium O.P.*) | Dominican necrology | #7 |
-| Rituale Romanum PDF (pre-1962, Latin) | Blessings | #33 |
-| List of countries, dioceses, orders + a *Proprium* PDF for each | Proper calendars | Step 7 |
-| Holy days of obligation for each country | Calendar pages | #30 |
-| Your First Friday / First Saturday notes; seasonal devotion notes | Devotions | #22, #23 |
-| Optional: paintings; 1869 *Cæremoniale O.P.*; Cormier psalter | Extras | Step 8 |
-| Ambrosian, Mozarabic and Sarum books (printed or scanned) | Non-Roman rites | Step 9 |
+| 1962 Missale Romanum PDF (or 1920) | Votive Masses, Masses for the Dead, Rogations | Step 4 |
+| Raccolta (1910 English) or pre-1928 prayer book | Litanies and devotions | #3, #4 |
+| *Kyriale* or *Liber Usualis* (1961 or older), PDF | Kyriale by season, Credo, Asperges | #14 |
+| A Dominican necrology (old printed *Necrologium O.P.*) | Dominican necrology | #6 |
+| Rituale Romanum PDF (pre-1962, Latin) | Blessings | #28 |
+| List of countries, dioceses, orders + a *Proprium* PDF for each | Proper calendars | Step 6 |
+| Holy days of obligation for each country | Calendar pages | #25 |
+| Your First Friday / First Saturday notes; seasonal devotion notes | Devotions | #17, #18 |
+| Optional: paintings; 1869 *Cæremoniale O.P.*; Cormier psalter | Extras | Step 7 |
+| Ambrosian, Mozarabic and Sarum books (printed or scanned) | Non-Roman rites | Step 8 |
 
 ## Not yet published
 - Nothing: everything is published.
@@ -196,3 +173,5 @@ and quieter).
 - 7 Dec 2026 — Done and taken off the list: **Chant: learn the melodies** (a small bar above each chant: ▶ listen, ⟲ repeat, ♪ the first note, speed ½× to 1½×; the note being sung lights up; tap a line to hear that line; Settings → Chant: the pitch, and a soft or bright sound. The notes heard are read from the notation as drawn, with its flats, which hold to the end of the word or the next bar as in the chant books; checked against a second, separate reading of the chant text on every chant of five Hours: all 146 agree). **Chant: psalm tones on or off** (Settings → Chant → Notes for the psalm tones. When off, each psalm keeps its first verse in notes, which shows the tone, and the other verses are printed as text marked for singing: bold accents, italic preparatory syllables, † flex, * middle, a line over two bold syllables where the accent's notes are divided. The marks are Divinum Officium's own; checked twice: every one of its 2,340 psalm-tone files (78,938 half-verses) and every psalm of the 16 days built (437 psalms), with no difference between text and notes. Divinum Officium hides the flex mark; it is put back from the notes, where it is the only held note inside a half-verse in all its files. Kept in notes: canticles whose files have no marks, and Psalm 88, whose verse 49 lacks its second half in the source.) List renumbered 1–40. Publishing builds two months for now (this month and the next), so the build finishes well within its time limit.
 - 7 Dec 2026 — Done and taken off the list: **Saints index** (menu → Saints: the 770 saints who have a life in the app; search by name in any language, filters by month and by kind — martyr, virgin, bishop, pope, doctor…; A–Z) and **a page for each saint** (date, name in Latin and English, the Roman Martyrology entry, the lives, a button to the day's Office and Mass, and a table showing how each version of the calendar keeps the saint this year, or "not kept" and why). Lives that do not exist are now hidden, not greyed out. **Chant choices (#16) is blocked** (see the row). Added **Mysteries of the Rosary** (#6). List renumbered 1–39.
 - 7 Dec 2026 — **Check of the texts.** Looked for places where someone praying the Office or saying Mass could be given the wrong text: the Gloria, Credo and preface (always from the Mass of the day: consistent); the app's own corrections of Divinum Officium's Latin (all deliberate Dominican and Cistercian fixes, plus one Roman fix: the Secret of 18 August, which Divinum Officium was missing); the "said by a priest" swap (checked in every Hour: "Dóminus vobíscum" replaces "Dómine, exáudi" where it should, and the Preces end correctly); the Pius XII psalter (all 246 parts line up; a safeguard added so it is never used where the headings do not match); Lenten commemorations of saints (present in Lauds and the Mass, as the rubrics require). Found: on days of Lent and Advent, a saint commemorated only at Lauds and Mass does not show in the year list, the calendar feed or the saint's table, because Divinum Officium's day heading leaves it out. The texts themselves are right; only these lists miss it. The saint's page says "check" in that case.
+- 7 Dec 2026 — **Commemorations fixed.** The saints commemorated only at Lauds and Mass in Lent and Advent (found in the check above) now show in the year list, the calendar feed and the saint's table: they are read from Lauds itself. In the Dominican Office the Hours were titled with Divinum Officium's English notice, and five feasts showed an English title in the Latin column; both fixed.
+- 7 Dec 2026 — Done and taken off the list: **Mysteries of the Rosary**, text part (each mystery now shows the fruit traditionally asked for and a short Douay-Rheims verse; the Assumption takes Psalm 44:10, the Coronation Apocalypse 12:1. The fruits are the usual list and should be checked against an old Rosary manual. The pictures stay on the list as #5). **Masses for the Dead page with introduction** (the 1962 rules for the funeral Mass, the Mass on the day of death or burial, the anniversary and the daily Mass, with their numbers in the rubrics). **Votive Mass for a chosen date** (on votive Masses that change with the season, the form for Septuagesima to Easter, with the Tract, or for Eastertide, with the alleluias, is chosen from the date; the votive Masses no longer carry the commemoration of the day they were built on; Divinum Officium's Graduals were wrong or missing in four votive Masses and are corrected from its own texts). **Suggest a translation** (a footer link opens a pre-filled e-mail; select the text first and it is included). **The year as a ring** (on the Year page, one small bar for each day inside the ring, in its colour, longer for higher classes; "Save as picture" downloads the ring). **My church** (Settings → My church: your church's titular and its feast day, the Mass to use, and the anniversary of its dedication; on those days a quiet line under the feast names them as I class and opens the Mass; if the day is already of the I class, it says to check where the feast goes). List renumbered 1–34.

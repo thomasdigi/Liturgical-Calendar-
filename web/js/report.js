@@ -26,6 +26,19 @@ const subject = () => `Error report: ${state.date}`;
 // The request is in the reader's language; the details below it stay in English.
 const body = () => `${t('Please describe the error:')}\n\n\n\n--\n${details()}\n`;
 
+// Suggesting a better translation: the same report, asking for the text and the better wording.
+// If the reader had selected some of the text, it is put in already.
+let picked = '';
+document.addEventListener('selectionchange', () => {
+  const sel = document.getSelection();
+  const txt = sel?.toString().trim() ?? '';
+  if (txt && sel.anchorNode?.parentElement?.closest('#text, #votive-text, #devotion-body')) picked = txt.slice(0, 600);
+});
+const tSubject = () => `Translation suggestion: ${state.date}`;
+const tBody = () => `${t('The text as it is now:')}\n${picked}\n\n${t('Your better translation:')}\n\n\n--\n${details()}\n`;
+const translationLink = () =>
+  `mailto:${REPORT_EMAIL}?subject=${encodeURIComponent(tSubject())}&body=${encodeURIComponent(tBody())}`;
+
 export const mailLink = () =>
   `mailto:${REPORT_EMAIL}?subject=${encodeURIComponent(subject())}&body=${encodeURIComponent(body())}`;
 
@@ -36,6 +49,7 @@ export const issueLink = () =>
 export function syncReportLinks() {
   document.querySelectorAll('a[data-report="mail"]').forEach((a) => (a.href = mailLink()));
   document.querySelectorAll('a[data-report="issue"]').forEach((a) => (a.href = issueLink()));
+  document.querySelectorAll('a[data-report="translation"]').forEach((a) => (a.href = translationLink()));
 }
 
 export function initReport() {
