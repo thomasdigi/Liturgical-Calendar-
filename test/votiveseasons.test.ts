@@ -120,4 +120,13 @@ describe('votive Masses through the year', () => {
     const th = plain(read('thanksgiving').sections.find((x: { heading: { latin: string } }) => x.heading.latin === 'Oratio').latin);
     expect(th).toMatch(/Trinitátis[\s\S]*cujus misericórdiæ|Trinitátis[\s\S]*cuius misericórdiæ/); // two prayers under one conclusion
   }, 600_000);
+  it('the Masses for the dead on the day of death and on the anniversary: their own prayers and readings', async () => {
+    for (const id of ['obitus', 'anniversary'] as const) await buildVotiveMass(id, '1962', 'en', { refresh: true });
+    const sec = (id: string, h: string) => plain(read(id).sections.find((x: { heading: { latin: string } }) => x.heading.latin === h).latin);
+    expect(sec('obitus', 'Oratio')).toMatch(/cui próprium est miseréri[\s\S]*tértium/);
+    expect(sec('obitus', 'Lectio')).toMatch(/Thess/);
+    expect(sec('obitus', 'Graduale')).toMatch(/Dies iræ/);
+    expect(sec('anniversary', 'Oratio')).toMatch(/indulgentiárum Dómine/);
+    expect(sec('anniversary', 'Evangelium')).toMatch(/Omne, quod dat mihi Pater/);
+  }, 120_000);
 });

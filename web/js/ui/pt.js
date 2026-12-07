@@ -806,7 +806,6 @@ export default {
  "On the day of death or burial: on days of the II, III and IV class, not on Sundays.": "No dia da morte ou do enterro: nos dias de II, III e IV classe, não aos domingos.",
  "Anniversary, and the 3rd, 7th and 30th day: on days of the III and IV class, or the next free day.": "Aniversário, e 3.º, 7.º e 30.º dia: nos dias de III e IV classe, ou no dia livre seguinte.",
  "The daily Mass for the dead: on ferias of the IV class outside Christmastide; in the eight days after All Souls, also on days of the III class.": "A Missa quotidiana de defuntos: nas férias de IV classe fora do tempo do Natal; nos oito dias depois de Fiéis Defuntos, também nos dias de III classe.",
- "The Sacristan page shows which of these today allows. The Masses for the day of death and for anniversaries have their own texts in the Missal, which are not in the app yet.": "A página Sacristão mostra quais são permitidas hoje. As Missas do dia da morte e de aniversário têm textos próprios no Missal, que ainda não estão na aplicação.",
  "Suggest a better translation": "Sugerir uma tradução melhor",
  "The text as it is now:": "O texto como está agora:",
  "Your better translation:": "A sua tradução melhor:",
@@ -863,5 +862,9 @@ export default {
  "For the grace of a good death": "Pela graça de uma boa morte",
  "In any necessity": "Em qualquer necessidade",
  "Of thanksgiving": "De ação de graças",
- "Said for a need, on days the rubrics allow. No Creed; no Gloria, except in the Nuptial Mass and the Masses of religious profession, which the Missal gives with the Gloria.": "Dizem-se por uma necessidade, nos dias que as rubricas permitem. Sem Credo; sem Glória, exceto na Missa nupcial e nas Missas de profissão religiosa, que o Missal dá com o Glória."
+ "Said for a need, on days the rubrics allow. No Creed; no Gloria, except in the Nuptial Mass and the Masses of religious profession, which the Missal gives with the Gloria.": "Dizem-se por uma necessidade, nos dias que as rubricas permitem. Sem Credo; sem Glória, exceto na Missa nupcial e nas Missas de profissão religiosa, que o Missal dá com o Glória.",
+ "The Sacristan page shows which of these today allows.": "A página Sacristão mostra quais são permitidas hoje.",
+ "On the day of death or burial; the 3rd, 7th and 30th day": "No dia da morte ou do enterro; no 3.º, 7.º e 30.º dia",
+ "On the anniversary of the dead": "No aniversário dos defuntos",
+ "The Litany of the Saints": "Ladainha de Todos os Santos"
 };

@@ -18,6 +18,11 @@ describe('computus', () => {
 });
 
 describe('rules of the day (1962)', () => {
+  it('on Rogation days points to the Litany of the Saints (Easter 2027: 28 March; Rogation Monday 3 May)', () => {
+    const n = rulesOfDay('2027-05-03', 'IV. classis', '1962').notices.find((x: any) => x.appendix);
+    expect(n?.appendix).toBe('litaniae');
+    expect(rulesOfDay('2027-05-06', 'I. classis', '1962').notices.some((x: any) => x.appendix)).toBe(false);
+  });
   it('closes the marriage season the evening before Advent, and warns of no funeral Mass on Sunday', () => {
     const r = rulesOfDay('2026-11-28', 'IV. classis', '1962');
     expect(r.notices).toHaveLength(2);

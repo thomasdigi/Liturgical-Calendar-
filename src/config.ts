@@ -276,6 +276,8 @@ export const VOTIVE_MASSES = [
   { id: 'c7b', group: 'commons', label: 'Of several Martyrs, not Virgins: Me exspectaverunt (second)', do: 'C7b', date: '2026-09-09' },
   { id: 'c8', group: 'commons', label: 'Dedication of a Church: Terribilis', do: 'C8', date: '2026-09-09' },
   // Masses for the Dead
+  { id: 'obitus', group: 'dead', label: 'On the day of death or burial; the 3rd, 7th and 30th day', do: 'DefunctObitus', date: '2026-09-09' },
+  { id: 'anniversary', group: 'dead', label: 'On the anniversary of the dead', do: 'DefunctAnniv', date: '2026-09-09' },
   { id: 'requiem', group: 'dead', label: 'Daily Mass for the Dead', do: 'C9', date: '2026-09-09' },
   { id: 'souls-1', group: 'dead', label: 'All Souls: the first Mass', date: '2026-11-02', missanumber: 1 },
   { id: 'souls-2', group: 'dead', label: 'All Souls: the second Mass', date: '2026-11-02', missanumber: 2 },

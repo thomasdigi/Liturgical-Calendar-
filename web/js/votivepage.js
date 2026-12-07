@@ -36,7 +36,7 @@ const LIST = [
   ['Votive Masses of the week', ['trinity', 'angels', 'joseph', 'peter-paul', 'apostles', 'apostle', 'holy-ghost', 'eucharist', 'high-priest', 'cross', 'passion', 'sacred-heart', 'bvm', 'immaculate-heart']],
   ['Votive Masses for various needs', ['eligendo', 'pope', 'sponsis', 'profession', 'profession-sisters', 'vocations', 'vocations-keep', 'vocations-religious', 'propaganda', 'defence', 'unity', 'war', 'peace', 'pestilence', 'forgiveness', 'pilgrims', 'sick', 'good-death', 'necessity', 'thanksgiving']],
   ['Masses of the Saints (the Commons)', ['c2', 'c2-1', 'c2a', 'c2a-1', 'c2b', 'c2p', 'c3', 'c3a', 'c3a-1', 'c3b', 'c3p', 'c4', 'c4-1', 'c4a', 'c4b', 'c5', 'c5-1', 'c5a', 'c5b', 'c6', 'c6-1', 'c6a', 'c6a-1', 'c6b', 'c7', 'c7a', 'c7b', 'c8']],
-  ['Masses for the Dead', ['requiem', 'souls-1', 'souls-2', 'souls-3']],
+  ['Masses for the Dead', ['obitus', 'anniversary', 'requiem', 'souls-1', 'souls-2', 'souls-3']],
 ];
 /** When each Mass for the dead may be said, by the 1960 rubrics (the same rules as the Sacristan page). */
 function deadIntro() {
@@ -46,7 +46,7 @@ function deadIntro() {
     ${li('On the day of death or burial: on days of the II, III and IV class, not on Sundays.', '411')}
     ${li('Anniversary, and the 3rd, 7th and 30th day: on days of the III and IV class, or the next free day.', '416–419')}
     ${li('The daily Mass for the dead: on ferias of the IV class outside Christmastide; in the eight days after All Souls, also on days of the III class.', '422–423')}
-    </ul><p>${esc(t('The Sacristan page shows which of these today allows. The Masses for the day of death and for anniversaries have their own texts in the Missal, which are not in the app yet.'))}</p></div>`;
+    </ul><p>${esc(t('The Sacristan page shows which of these today allows.'))}</p></div>`;
 }
 
 /** The rules for the votive Masses for various needs (1962 Missal). */

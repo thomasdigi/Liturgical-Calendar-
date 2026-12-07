@@ -144,7 +144,7 @@ export function rulesOfDay(date, rank, version, title = '') {
   if (tomorrow === add(e, -46)) notices.push({ text: 'Tomorrow, Ash Wednesday, the closed time begins: until Easter Sunday, the solemn nuptial blessing only with the bishop’s permission.', n: 'can. 1108' });
   if (date === `${y}-12-26` || date === add(e, 1)) notices.push({ text: 'The closed time for the nuptial blessing ended yesterday.', n: 'can. 1108' });
   if (tableNo(tomorrow) >= 1 && tableNo(tomorrow) <= 6 && funeral.ok === true) notices.push({ text: 'Tomorrow, no funeral Mass.', n: '406' });
-  if (rogation(date)) notices.push({ text: 'Rogation day: after the procession or the supplications, the Rogation Mass is said.', n: '346; 80–89' });
+  if (rogation(date)) notices.push({ text: 'Rogation day: after the procession or the supplications, the Rogation Mass is said.', n: '346; 80–89', appendix: 'litaniae', link: 'The Litany of the Saints' });
   const souls = allSouls(y);
   if (date > souls && date <= add(souls, 7) && cls >= 3) notices.push({ text: 'Within eight days of All Souls: any Mass applied for the dead may be a Requiem (the daily Mass).', n: '422' });
   return { masses, votive, notices };
