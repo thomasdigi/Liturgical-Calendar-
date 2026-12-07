@@ -89,6 +89,7 @@ the holy days of obligation for each country.
 | 32 | Ambrosian rite (Milan) | Received: Missal rubrics, Ordinary and Canon, Proper of the Season part II, Commons, votive Masses, Masses for the Dead, Vespers, Compline. Still needed: Proper of the Season part I, Proper of the Saints, the calendar, and the *Breviarium Ambrosianum* — **you send** | Waiting |
 | 33 | Mozarabic (Hispanic) rite | Toledo breviary and missal — **you send** | Waiting |
 | 34 | Sarum rite (Salisbury) | *Breviarium ad usum Sarum* and the Sarum Missal — **you send** | Waiting |
+| 35 | Roman rite in Church Slavonic (the Croatian Glagolitic use), in three scripts: Latin, Cyrillic and Glagolitic | *Missale Romanum Glagolitice* (1483, public domain) and the later Slavonic Missals and Breviary — **you send**, or I look for them. Needs Glagolitic and Cyrillic fonts, and a switch between the three scripts. The Proper is the same as the Roman rite; only the language and script change | Waiting |
 
 ## Not planned
 - A Bible site with commentaries (SSPX "Scriptura"): could link to a public Douay-Rheims site.
