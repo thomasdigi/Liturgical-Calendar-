@@ -214,3 +214,10 @@ Points the app cannot settle yet. Each needs a look at the book named, or a deci
 
 **Other**
 18. The copyright of Divinum Officium's English texts, before the site is shared widely.
+
+## Ideas to consider
+
+Not planned yet. Each is a possibility, to be decided later.
+
+- **Follow the Mass.** A step-by-step view that shows one part of the Mass at a time (Introit, Collect, Epistle…), with a button for the next part. For beginners and for use at the altar. The full Mass page stays as it is.
+- **Pronounce.** A switch that shows a simple respelling under the Latin, so that anyone can read it aloud (for example "Dóminus vobíscum" as "DOH-mee-noos voh-BEES-koom"). I would write the guide myself, following Ecclesiastical Latin pronunciation.
