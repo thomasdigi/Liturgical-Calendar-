@@ -6,7 +6,7 @@
 //    in the DATA cache. Served from there at once, refreshed in the background when online.
 //  - Lives of the saints (lives/…): like the texts, saved as they're read.
 //  - Site settings (data/config.json, data/available.json): network first.
-const SHELL = 'shell-v45';
+const SHELL = 'shell-v46';
 const DATA = 'data-v1'; // keep in step with web/js/offline.js
 
 const SHELL_FILES = [
@@ -75,6 +75,8 @@ const SHELL_FILES = [
   'js/rules.js',
   'js/martyrology.js',
   'js/votivepage.js',
+  'js/massform.js',
+  'js/devotions/ritual.js',
   'js/beforeoffice.js',
   'js/novenas.js',
   'js/devotions/appendix/ante-officium.js',
