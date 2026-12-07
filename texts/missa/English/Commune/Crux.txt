@@ -1,0 +1,65 @@
+[Officium]
+Votive Mass of the Holy Cross
+
+[Rank]
+Of the Holy Cross;;Simplex;;1
+
+[Rule]
+Prefatio=Quad5
+
+[Introitus]
+!Gal 6:14
+v. But it behooves us to glory in the Cross of our Lord Jesus Christ: in Whom is our salvation, life, and resurrection: by Whom we are saved, and delivered. (Alleluia, alleluia.)
+!Ps 66:2
+May God have pity on us and bless us; may He let His face shine upon us; and may He have pity on us.
+&Gloria
+v. But it behooves us to glory in the Cross of our Lord Jesus Christ: in Whom is our salvation, life, and resurrection: by Whom we are saved, and delivered. (Alleluia, alleluia.)
+
+[Oratio]
+O God, Who willed to hallow the standard of the life-giving Cross with the precious blood of Your only-begotten Son: grant, we beseech You, that those who rejoice in honouring the same holy Cross may rejoice also in Your protection everywhere.
+$Per eundem
+
+[Oratio] (tempore paschali)
+O God, Who willed that Your Son should undergo for us the gibbet of the Cross, to drive from us the power of the enemy: grant to us Your servants that we may obtain the grace of the resurrection.
+$Per eundem
+
+[Lectio]
+Lesson from the letter of St. Paul the Apostle to the Philippians
+!Phil 2:8-11
+Brethren: Christ became obedient for us unto death, even to the death of the cross. For which cause God also hath exalted him, and hath given him a name which is above all names: (here all kneel) that in the name of Jesus every knee should bow, of those that are in heaven, on earth, and under the earth: and that every tongue should confess that the Lord Jesus Christ is in the glory of God the Father.
+
+[Graduale]
+@Sancti/09-14:Graduale
+
+[Tractus]
+!Phil 2:8-9
+Christ became obedient for us to death, even to death on a cross.
+V. Therefore God also has exalted Him, and has bestowed upon Him the name that is above every name.
+We adore You, O Christ, and we bless You: because by Your Cross You have redeemed the world.
+V. We adore Your Cross, O Lord, we recall Your glorious passion: have mercy on us, You Who suffered for us.
+V. O blessed Cross, which alone was worthy to bear the King and Lord of heaven.
+
+[GradualeP]
+Alleluia, alleluia.
+!Ps 95:10
+V. Say among the Gentiles that the Lord has reigned from the wood. Alleluia.
+V. Sweet the wood, sweet the nails, sweet the load that hangs on you: to bear up the King and Lord of heaven, you alone were worthy. Alleluia.
+
+[Evangelium]
+Continuation + of the Holy Gospel according to Matthew
+!Matt 20:17-19
+At that time, Jesus took the twelve disciples apart, and said to them: Behold we go up to Jerusalem, and the Son of man shall be betrayed to the chief priests and the scribes, and they shall condemn him to death, and shall deliver him to the Gentiles to be mocked, and scourged, and crucified, and the third day he shall rise again.
+
+[Offertorium]
+Through the sign of the Holy Cross protect Your people, O Lord, from the snares of all their enemies, that we may pay You a worthy service, and our sacrifice may be acceptable to You. (Alleluia.)
+
+[Secreta]
+May this offering, O Lord, we beseech You, cleanse us from all our offences: which on the altar of the Cross took away the offence of the whole world.
+$Per eundem
+
+[Communio]
+Through the sign of the Cross, deliver us from our enemies, O our God. (Alleluia.)
+
+[Postcommunio]
+Be with us, O Lord our God: and those whom You make to rejoice in honouring the holy Cross, defend also by its unfailing help.
+$Per Dominum

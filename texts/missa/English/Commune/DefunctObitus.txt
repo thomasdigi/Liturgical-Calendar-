@@ -1,0 +1,41 @@
+@Commune/C9
+
+[Officium]
+Mass on the day of death or burial
+
+[Oratio]
+!On the day of death or burial
+O God, whose property is ever to have mercy and to spare, we humbly entreat You for the soul of Your servant N., whom You have this day called out of this world: that You would not deliver it into the hands of the enemy, nor forget it for ever, but command it to be received by the holy Angels and led to our home in paradise; that, as it hoped and believed in You, it may not suffer the pains of hell, but may possess everlasting joys.
+$Per Dominum
+_
+!On the third, seventh and thirtieth day
+We beseech You, O Lord, that You would deign to grant to the soul of Your servant N., the third (or seventh, or thirtieth) day of whose burial we commemorate, the fellowship of Your Saints and elect: and pour upon it the unfailing dew of Your mercy.
+$Per Dominum
+
+[Lectio]
+Lesson from the Epistle of blessed Paul the Apostle to the Thessalonians
+!1 Thess 4:13-18
+Brethren: We will not have you ignorant concerning them that are asleep, that you be not sorrowful, even as others who have no hope. For if we believe that Jesus died, and rose again; even so them who have slept through Jesus, will God bring with him. For this we say unto you in the word of the Lord, that we who are alive, who remain unto the coming of the Lord, shall not prevent them who have slept. For the Lord himself shall come down from heaven with commandment, and with the voice of an archangel, and with the trumpet of God: and the dead who are in Christ shall rise first. Then we who are alive, who are left, shall be taken up together with them in the clouds to meet Christ, into the air, and so shall we be always with the Lord. Wherefore, comfort ye one another with these words.
+
+[Evangelium]
+Continuation ✠ of the holy Gospel according to John
+!John 11:21-27
+At that time: Martha said to Jesus: Lord, if thou hadst been here, my brother had not died: but now also I know that whatsoever thou wilt ask of God, God will give it thee. Jesus saith to her: Thy brother shall rise again. Martha saith to him: I know that he shall rise again in the resurrection at the last day. Jesus said to her: I am the resurrection and the life: he that believeth in me, although he be dead, shall live: and every one that liveth, and believeth in me, shall not die for ever. Believest thou this? She saith to him: Yea, Lord, I have believed that thou art Christ the Son of the living God, who art come into this world.
+
+[Secreta]
+!On the day of death or burial
+Be merciful, we beseech You, O Lord, to the soul of Your servant N., for which we offer You this sacrifice of praise, humbly beseeching Your majesty: that by these offices of loving atonement it may be worthy to come to everlasting rest.
+$Per Dominum
+_
+!On the third, seventh and thirtieth day
+Look favourably, we beseech You, O Lord, upon the gifts which we offer You for the soul of Your servant N.: that, cleansed by heavenly remedies, it may rest in Your loving kindness.
+$Per Dominum
+
+[Postcommunio]
+!On the day of death or burial
+Grant, we beseech You, almighty God, that the soul of Your servant N., which has this day departed from this world, cleansed by these sacrifices and freed from sins, may receive both pardon and everlasting rest.
+$Per Dominum
+_
+!On the third, seventh and thirtieth day
+Receive, O Lord, our prayers for the soul of Your servant N.: that, if any stains from earthly contagion have clung to it, they may be blotted out by the mercy of Your forgiveness.
+$Per Dominum

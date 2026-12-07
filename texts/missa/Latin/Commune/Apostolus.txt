@@ -1,0 +1,19 @@
+@Commune/Apostoli
+
+[Officium]
+Missa votiva de uno Apostolo
+
+[Rank]
+De uno Apostolo;;Simplex;;1
+
+[Oratio]
+Majestátem tuam, Dómine, supplíciter exorámus: ut, sicut Ecclésiæ tuæ beátus N. Apóstolus éxstitit prædicátor et rector; ita apud te sit pro nobis perpétuus intercéssor.
+$Per Dominum
+
+[Secreta]
+Sacrifícium nostrum tibi, Dómine, quǽsumus, beáti N. Apóstoli precátio sancta concíliet: ut, in cujus honóre sollémniter exhibétur, ejus méritis efficiátur accéptum.
+$Per Dominum
+
+[Postcommunio]
+Súmpsimus, Dómine, divína mystéria, beáti N. Apóstoli memória lætántes: quæ, sicut tuis Sanctis ad glóriam, ita nobis, quǽsumus, ad véniam prodésse perfícias.
+$Per Dominum

@@ -1,0 +1,71 @@
+[Officium]
+Votive Mass to ask for and foster religious vocations
+
+[Rank]
+To ask for and foster religious vocations;;Simplex;;1
+
+[Rank] (rubrica 1960)
+To ask for and foster religious vocations;;Votiva IV. classis;;1
+
+[Rule]
+
+[Introitus]
+!Ps 79:15-16
+v. Look down from heaven, and see, and visit this vineyard: and perfect the same which Your right hand hath planted. (Alleluia, alleluia.)
+!Ps 79:2
+Give ear, O You that rule Israel: You that lead Joseph like a sheep.
+&Gloria
+v. Look down from heaven, and see, and visit this vineyard: and perfect the same which Your right hand hath planted. (Alleluia, alleluia.)
+
+[Oratio]
+Look graciously, we beseech You, O Lord, upon Your family, and enlarge it always with new offspring: that it may lead its sons to the holiness set before them, and labour effectively for the salvation of others.
+$Per Dominum
+
+[Lectio]
+Lesson from the Epistle of blessed Paul the Apostle to the Ephesians
+!Eph 4:1-6; 23-24
+Brethren: I, a prisoner in the Lord, beseech you that you walk worthy of the vocation in which you are called, with all humility and mildness, with patience, supporting one another in charity, careful to keep the unity of the Spirit in the bond of peace. One body and one Spirit, as you are called in one hope of your calling. One Lord, one faith, one baptism. One God and Father of all, who is above all, and through all, and in us all. And be renewed in the spirit of your mind, and put on the new man, who according to God is created in justice and holiness of truth.
+
+[Graduale]
+!Ps 99:2-3
+Serve ye the Lord with gladness: come in before His presence with exceeding great joy.
+V. Know ye that the Lord He is God: He made us, and not we ourselves. Alleluia, alleluia.
+!Ps 113:15
+V. Blessed be you of the Lord, who made heaven and earth. Alleluia.
+
+[Tractus]
+!Ps 99:2-3
+Serve ye the Lord with gladness: come in before His presence with exceeding great joy.
+V. Know ye that the Lord He is God: He made us, and not we ourselves.
+!Ps 121:6; 8-9
+Pray ye for the things that are for the peace of Jerusalem: and abundance for them that love you.
+V. For the sake of my brethren and of my neighbours, I spoke peace of you.
+V. Because of the house of the Lord our God, I have sought good things for you.
+
+[GradualeP]
+Alleluia, alleluia.
+!Ps 113:15
+V. Blessed be you of the Lord, who made heaven and earth. Alleluia.
+!Ps 32:12
+V. Blessed is the nation whose God is the Lord: the people whom He hath chosen for His inheritance. Alleluia.
+
+[Evangelium]
+Continuation ✠ of the holy Gospel according to Luke
+!Luke 9:57-62
+At that time: As the disciples walked in the way, a certain man said to Jesus: I will follow thee whithersoever thou goest. Jesus said to him: The foxes have holes, and the birds of the air nests; but the Son of man hath not where to lay his head. But he said to another: Follow me. And he said: Lord, suffer me first to go, and to bury my father. And Jesus said to him: Let the dead bury their dead: but go thou, and preach the kingdom of God. And another said: I will follow thee, Lord; but let me first take my leave of them that are at my house. Jesus said to him: No man putting his hand to the plough, and looking back, is fit for the kingdom of God.
+
+[Offertorium]
+!Ps 42:4
+I will go in to the altar of God: to God who giveth joy to my youth. (Alleluia.)
+
+[Secreta]
+Graciously receive, O Lord, the sacrifice of our devotion which we offer You: that Your family may be worthy to serve You faithfully, and may ever receive new increase.
+$Per Dominum
+
+[Communio]
+!Ps 132:1; 132:3
+Behold how good and how pleasant it is for brethren to dwell together in unity: for there the Lord hath commanded blessing. (Alleluia.)
+
+[Postcommunio]
+By the power of this sacrament, O Lord, grant us, we beseech You, persevering service in Your will: that in our days the family that serves You may grow both in merit and in number.
+$Per Dominum

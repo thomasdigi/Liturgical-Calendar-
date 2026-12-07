@@ -1,0 +1,59 @@
+[Officium]
+Missa votiva de omnibus Sanctis Apostolis
+
+[Rank]
+De omnibus Sanctis Apostolis;;Simplex;;1
+
+[Rule]
+Prefatio=Apostolis
+
+[Introitus]
+@Sancti/02-24:Introitus
+
+[Introitus] (tempore paschali)
+@Commune/C2p:Introitus
+
+[Oratio]
+Deus, qui nos per beátos Apóstolos tuos ad agnitiónem tui nóminis veníre tribuísti: da nobis eórum glóriam sempitérnam et proficiéndo celebráre, et celebrándo profícere.
+$Per Dominum
+
+[Lectio]
+@Tempora/Pasc5-3:Lectio
+
+[Graduale]
+@Sancti/10-28:Graduale
+
+[Tractus]
+@Commune/PetrusPaulus:Tractus
+
+[GradualeP]
+Allelúja, allelúja.
+!Ps 88:6
+V. Confitebúntur cæli mirabília tua, Dómine: étenim veritátem tuam in ecclésia sanctórum. Allelúja.
+!Joann 15:16
+V. Ego vos elégi de mundo, ut eátis, et fructum afferátis: et fructus vester máneat. Allelúja.
+
+[Evangelium]
+@Commune/C5b:Evangelium
+
+[Offertorium]
+@Commune/PetrusPaulus:Offertorium
+
+[Offertorium] (tempore paschali)
+!Ps 44:17-18
+Constítues eos príncipes super omnem terram: mémores erunt nóminis tui, Dómine, in omni progénie et generatióne, allelúja, allelúja.
+
+[Secreta]
+Glóriam, Dómine, sanctórum Apostolórum tuórum perpétuam venerántes: quǽsumus; ut eam, sacris mystériis expiáti, dígnius celebrémus.
+$Per Dominum
+
+[Communio]
+@Sancti/02-24:Communio
+
+[Communio] (tempore paschali)
+!Ps 18:5
+In omnem terram exívit sonus eórum: et in fines orbis terræ verba eórum, allelúja, allelúja.
+
+[Postcommunio]
+Percéptis, Dómine, sacraméntis, supplíciter exorámus: ut, intercedéntibus beátis Apóstolis tuis, quæ pro illórum veneránda gérimus passióne, nobis profíciant ad medélam.
+$Per Dominum

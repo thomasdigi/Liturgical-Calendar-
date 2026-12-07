@@ -1,0 +1,62 @@
+[Officium]
+Votive Mass of Saints Peter and Paul, Apostles
+
+[Rank]
+Of Saints Peter and Paul;;Simplex;;1
+
+[Rule]
+Prefatio=Apostolis
+
+[Introitus]
+@Sancti/02-24:Introitus
+
+[Introitus] (tempore paschali)
+@Commune/C2p:Introitus
+
+[Oratio]
+@Sancti/07-06:Oratio
+
+[Lectio]
+@Tempora/Pasc7-3:Lectio
+
+[Graduale]
+@Sancti/10-28:Graduale
+
+[Tractus]
+!Ps 44:17-18
+You shall make them princes through all the land; they shall remember Your name, O Lord.
+V. The place of your fathers your sons shall have; therefore shall nations praise You.
+!Ps 125:5-6
+They that sow in tears shall reap in joy.
+V. Going they went and wept, casting their seeds.
+V. But coming they shall come with joyfulness, carrying their sheaves.
+
+[GradualeP]
+Alleluia, alleluia.
+!Ps 88:6
+V. The heavens shall confess Your wonders, O Lord: and Your truth in the church of the saints. Alleluia.
+!Ps 20:4
+V. You have set on his head, O Lord, a crown of precious stones. Alleluia.
+
+[Evangelium]
+@Commune/C5b:Evangelium
+
+[Offertorium]
+!Ps 18:5
+Their sound has gone forth into all the earth: and their words unto the ends of the world.
+
+[Offertorium] (tempore paschali)
+@Commune/C2p:Offertorium
+
+[Secreta]
+@Sancti/07-06:Secreta
+
+[Communio]
+@Sancti/02-24:Communio
+
+[Communio] (tempore paschali)
+@Commune/C2p:Communio
+
+[Postcommunio]
+Protect Your people, O Lord, and as they trust in the patronage of Your Apostles Peter and Paul, keep them by Your unfailing defence.
+$Per Dominum

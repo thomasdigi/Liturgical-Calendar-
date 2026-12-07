@@ -1,0 +1,19 @@
+@Tempora/Pent02-5
+
+[Officium]
+Missa votiva de Sacratissimo Corde Jesu
+
+[Rank]
+De Sacratissimo Corde Jesu;;Simplex;;1
+
+[Rank] (rubrica 196)
+De Sacratissimo Corde Jesu;;Simplex;;1
+
+[Rule]
+Prefatio=Cord
+
+[Offertorium] (tempore paschali)
+@Tempora/Pent02-5:OffertoriumP
+
+[Communio] (tempore paschali)
+@Tempora/Pent02-5:CommunioP

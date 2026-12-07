@@ -1,0 +1,71 @@
+[Officium]
+Missa votiva ad vocationes ecclesiasticas servandas
+
+[Rank]
+Ad vocationes ecclesiasticas servandas;;Simplex;;1
+
+[Rank] (rubrica 1960)
+Ad vocationes ecclesiasticas servandas;;Votiva IV. classis;;1
+
+[Rule]
+
+[Introitus]
+!Ps 104:3-4
+v. Lætétur cor quæréntium Dóminum: quǽrite Dóminum, et confirmámini: quǽrite fáciem ejus semper. (Allelúja, allelúja.)
+!Ps 104:1
+Confitémini Dómino, et invocáte nomen ejus: annuntiáte inter gentes ópera ejus.
+&Gloria
+v. Lætétur cor quæréntium Dóminum: quǽrite Dóminum, et confirmámini: quǽrite fáciem ejus semper. (Allelúja, allelúja.)
+
+[Oratio]
+Excita, Dómine, in Ecclésia tua spíritum pietátis et fortitúdinis: qui dignos altáribus tuis minístros, et verbi tui strénuos assertóres effíciat.
+$Per Dominum
+
+[Lectio]
+Léctio Epístolæ beáti Joánnis Apóstoli
+!1 Joann 2:14-17
+Caríssimi: Scribo vobis, júvenes, quóniam fortes estis, et verbum Dei manet in vobis, et vicístis malígnum. Nolíte dilígere mundum, neque ea quæ in mundo sunt. Si quis díligit mundum, non est cáritas Patris in eo: quóniam omne quod est in mundo, concupiscéntia carnis est, et concupiscéntia oculórum, et supérbia vitæ: quæ non est ex Patre, sed ex mundo est. Et mundus transit et concupiscéntia ejus. Qui autem facit voluntátem Dei, manet in ætérnum.
+
+[Graduale]
+!Ps 72:24; 72:1
+Tenuísti manum déxteram meam, et in voluntáte tua deduxísti me, et cum glória suscepísti me.
+V. Quam bonus Israël Deus, his qui recto sunt corde! Allelúja, allelúja.
+!Ps 51:10
+V. Ego sicut olíva fructífera in domo Dei; sperávi in misericórdia Dei in ætérnum et in sǽculum sǽculi. Allelúja.
+
+[Tractus]
+!Ps 72:24; 72:1
+Tenuísti manum déxteram meam, et in voluntáte tua deduxísti me, et cum glória suscepísti me.
+V. Quam bonus Israël Deus, his qui recto sunt corde!
+!Ps 23:3-5
+Quis ascéndet in montem Dómini, aut quis stabit in loco sancto ejus?
+V. Ínnocens mánibus et mundo corde, qui non accépit in vano ánimam suam, nec jurávit in dolo próximo suo.
+V. Hic accípiet benedictiónem a Dómino, et misericórdiam a Deo salutári suo.
+
+[GradualeP]
+Allelúja, allelúja.
+!Ps 51:10
+V. Ego sicut olíva fructífera in domo Dei; sperávi in misericórdia Dei in ætérnum et in sǽculum sǽculi. Allelúja.
+!Ps 65:16
+V. Veníte, audíte, et narrábo, omnes qui timétis Deum, quanta fecit ánimæ meæ. Allelúja.
+
+[Evangelium]
+Sequéntia ✠ sancti Evangélii secúndum Joánnem
+!Joann 15:1-9
+In illo témpore: Dixit Jesus discípulis suis: Ego sum vitis vera: et Pater meus agrícola est. Omnem pálmitem in me non feréntem fructum tollet eum: et omnem qui fert fructum, purgábit eum, ut fructum plus áfferat. Jam vos mundi estis propter sermónem, quem locútus sum vobis. Manéte in me: et ego in vobis. Sicut palmes non potest ferre fructum a semetípso, nisi mánserit in vite: sic nec vos, nisi in me manséritis. Ego sum vitis, vos pálmites: qui manet in me, et ego in eo, hic fert fructum multum; quia sine me nihil potéstis fácere. Si quis in me non mánserit, mittétur foras sicut palmes, et aréscet, et cólligent eum, et in ignem mittent, et ardet. Si manséritis in me, et verba mea in vobis mánserint: quodcúmque voluéritis petétis, et fiet vobis. In hoc clarificátus est Pater meus, ut fructum plúrimum afferátis, et efficiámini mei discípuli. Sicut diléxit me Pater, et ego diléxi vos. Manéte in dilectióne mea.
+
+[Offertorium]
+!Ps 91:2
+Bonum est confitéri Dómino, et psállere nómini tuo, Altíssime. (Allelúja.)
+
+[Secreta]
+Plebis tuæ, quǽsumus, Dómine, preces et múnera benígnus inténde: ut dispensatóres mysteriórum tuórum multiplicéntur, et in amóre tuo júgiter persevérent.
+$Per Dominum
+
+[Communio]
+!Joann 17:11; 17:17
+Pater sancte, serva eos in nómine tuo, quos dedísti mihi, ut sint unum, sicut et nos: sanctífica eos in veritáte. (Allelúja.)
+
+[Postcommunio]
+Fac nos, quǽsumus, Dómine, recénsitis mystériis respiráre: et, quos minístros Redemptiónis elégeris, imménsæ tuæ caritáti pura mente servíre.
+$Per Dominum

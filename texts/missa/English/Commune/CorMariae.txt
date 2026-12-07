@@ -1,0 +1,10 @@
+@Sancti/08-22
+
+[Officium]
+Votive Mass of the Immaculate Heart of the Blessed Virgin Mary
+
+[Rank]
+Of the Immaculate Heart of the B.V.M.;;Simplex;;1
+
+[Rule]
+Prefatio=Maria=veneration;

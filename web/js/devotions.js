@@ -11,7 +11,7 @@ import { trackEvent } from './analytics.js';
 import { state } from './state.js';
 
 /** The devotions that have their page (the others are still to come). */
-export const BUILT = new Set(['via-petri', 'angelus', 'mercy', 'rosary', 'stations', 'appendix', 'rubrics-mass', 'rubrics-office', 'rubrics-op-mass', 'rubrics-monastic', 'rubrics-office-old']);
+export const BUILT = new Set(['via-petri', 'angelus', 'mercy', 'rosary', 'stations', 'appendix', 'ritual', 'rubrics-mass', 'rubrics-office', 'rubrics-op-mass', 'rubrics-monastic', 'rubrics-office-old']);
 
 let mode = store.get('devotionLang', 'both'); // 'la' | 'native' | 'both'
 const native = () => uiLang(); // the app's language (en, de, fr, es, pt, or la)
@@ -19,7 +19,7 @@ const native = () => uiLang(); // the app's language (en, de, fr, es, pt, or la)
 /* ---------- drawing a text ---------- */
 
 /** Lines of a prayer, with ℣. and ℟. in red. */
-const lines = (s) => esc(s).split('\n').map((l) => l.replace(/^(℣\.|℟\.)/, '<span class="vr">$1</span>')).join('<br>');
+const lines = (s) => esc(s).split('\n').map((l) => l.replace(/^(℣\.|℟\.)/, '<span class="vr">$1</span>').replace(/✠/g, '<span class="vr">✠</span>')).join('<br>');
 
 /** Ready-made HTML (Divinum Officium's texts, web/js/devotions/appendix/), in the chosen language(s). */
 function pairHtml(text, tag = 'div', cls = '') {
@@ -94,13 +94,27 @@ async function appendixPage(T) {
   const part = state.appendix;
   const entry = T.APPENDIX.find(([id]) => id === part);
   $('dv-langs').hidden = !entry || uiLang() === 'la';
-  if (!entry) {
-    return `<ul class="votive-list appendix-list">${T.APPENDIX.map(([id, name]) =>
-      `<li><button type="button" data-appendix="${id}"><span class="ap-name">${esc(pick(name))}<i lang="la">${esc(name.la)}</i></span><span aria-hidden="true">›</span></button></li>`).join('')}</ul>`;
-  }
+  if (!entry) return partList(T.APPENDIX);
   const { default: list } = await import(`./devotions/appendix/${part}.js`);
   return `<p class="feast-back"><button type="button" data-appendix="">‹ ${esc(t('Breviary appendix'))}</button></p>
     ${pair(entry[1], 'h2', 'ap-title')}${await blocks(list, T)}`;
+}
+
+const partList = (parts) => `<ul class="votive-list appendix-list">${parts.map(([id, name]) =>
+  `<li><button type="button" data-appendix="${id}"><span class="ap-name">${esc(pick(name))}<i lang="la">${esc(name.la)}</i></span><span aria-hidden="true">›</span></button></li>`).join('')}</ul>`;
+
+/**
+ * Blessings from the Roman Ritual (web/js/devotions/ritual.js): the list, or one blessing.
+ * Latin and English only: in another language, the English is shown beside the Latin.
+ */
+async function ritualPage(T) {
+  const { RITUAL } = await import('./devotions/ritual.js');
+  const entry = RITUAL.find(([id]) => id === state.appendix);
+  $('dv-langs').hidden = !entry || uiLang() === 'la';
+  const englishOnly = !['en', 'la'].includes(uiLang()) ? `<p class="hint rb-lang">${esc(t('The blessings are translated into English only.'))}</p>` : '';
+  if (!entry) return `<p class="hint">${esc(t('From the Roman Ritual (1962). The ✠ marks where the priest makes the sign of the cross.'))}</p>${englishOnly}${partList(RITUAL)}`;
+  return `<p class="feast-back"><button type="button" data-appendix="">‹ ${esc(t('Blessings from the Ritual'))}</button></p>${englishOnly}
+    ${pair(entry[1], 'h2', 'ap-title')}${await blocks(entry[2], T)}`;
 }
 
 /**
@@ -286,7 +300,7 @@ export function initDevotions() {
     const toneBtn = e.target.closest('[data-tone]');
     if (toneBtn) { tone = toneBtn.dataset.tone; store.set('chantTone', tone); return draw(); }
     const ap = e.target.closest('[data-appendix]');
-    if (ap) { window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: 'appendix', appendix: ap.dataset.appendix } })); return; }
+    if (ap) { window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: current === 'ritual' ? 'ritual' : 'appendix', appendix: ap.dataset.appendix } })); return; }
     const rb = e.target.closest('[data-rubric]');
     if (rb) { window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: current, appendix: rb.dataset.rubric } })); window.scrollTo(0, 0); return; }
     const set = e.target.closest('[data-set]');
@@ -324,7 +338,7 @@ async function draw() {
   texts ??= await import('./devotions/texts.js');
   const T = texts;
   const html = id === 'via-petri' ? await blocks(T.VIA_PETRI, T) : id === 'angelus' ? await angelusPage(T)
-    : id === 'stations' ? await blocks(T.STATIONS_OF_THE_CROSS, T) : id === 'appendix' ? await appendixPage(T) : id.startsWith('rubrics') ? await rubricsPage(id) : guidePage(id, T, id === 'rosary' ? await import('./devotions/readings.js') : null);
+    : id === 'stations' ? await blocks(T.STATIONS_OF_THE_CROSS, T) : id === 'appendix' ? await appendixPage(T) : id === 'ritual' ? await ritualPage(T) : id.startsWith('rubrics') ? await rubricsPage(id) : guidePage(id, T, id === 'rosary' ? await import('./devotions/readings.js') : null);
   if (seq !== drawSeq) return;
   body.innerHTML = html;
   body.dataset.devotion = id;

@@ -1,0 +1,74 @@
+[Officium]
+Missa votiva pro remissione peccatorum
+
+[Rank]
+Pro remissione peccatorum;;Simplex;;1
+
+[Rank] (rubrica 1960)
+Pro remissione peccatorum;;Votiva IV. classis;;1
+
+[Rule]
+
+[Introitus]
+!Sap 11:24-25; 11:27
+v. Miseréris ómnium, Dómine, et nihil odísti eórum, quæ fecísti: dissímulans peccáta hóminum propter pæniténtiam, et parcens illis: quia tu es Dóminus Deus noster. (Allelúja, allelúja.)
+!Ps 56:2
+Miserére mei, Deus, miserére mei: quóniam in te confídit ánima mea.
+&Gloria
+v. Miseréris ómnium, Dómine, et nihil odísti eórum, quæ fecísti: dissímulans peccáta hóminum propter pæniténtiam, et parcens illis: quia tu es Dóminus Deus noster. (Allelúja, allelúja.)
+
+[Oratio]
+Exáudi, quǽsumus, Dómine, súpplicum preces, et confiténtium tibi parce peccátis: ut páriter nobis indulgéntiam tríbuas benígnus, et pacem.
+$Per Dominum
+
+[Lectio]
+Léctio Epístolæ beáti Pauli Apóstoli ad Romános
+!Rom 7:22-25
+Fratres: Condeléctor legi Dei secúndum interiórem hóminem: vídeo autem áliam legem in membris meis, repugnántem legi mentis meæ, et captivántem me in lege peccáti, quæ est in membris meis. Infélix ego homo, quis me liberábit de córpore mortis hujus? Grátia Dei per Jesum Christum Dóminum nostrum.
+
+[Graduale]
+!Ps 78:9-10
+Propítius esto, Dómine, peccátis nostris, ne quando dicant gentes: Ubi est Deus eórum?
+!Ps 78:9
+V. Ádjuva nos, Deus salutáris noster: et propter honórem nóminis tui, Dómine, líbera nos. Allelúja, allelúja.
+!Ps 7:12
+V. Deus judex justus, fortis et pátiens: numquid irascétur per síngulos dies? Allelúja.
+
+[Tractus]
+!Ps 78:9-10
+Propítius esto, Dómine, peccátis nostris, ne quando dicant gentes: Ubi est Deus eórum?
+!Ps 78:9
+V. Ádjuva nos, Deus salutáris noster: et propter honórem nóminis tui, Dómine, líbera nos.
+!Ps 129:1-4
+De profúndis clamávi ad te, Dómine: Dómine, exáudi vocem meam.
+V. Fiant aures tuæ intendéntes in oratiónem servi tui.
+V. Si iniquitátes observáveris, Dómine: Dómine, quis sustinébit?
+V. Quia apud te propitiátio est: et propter legem tuam sustínui te, Dómine.
+
+[GradualeP]
+Allelúja, allelúja.
+!Ps 7:12
+V. Deus judex justus, fortis et pátiens: numquid irascétur per síngulos dies? Allelúja.
+!Ps 50:10
+V. Audítui meo dabis gáudium et lætítiam: et exsultábunt ossa humiliáta. Allelúja.
+
+[Evangelium]
+Sequéntia ✠ sancti Evangélii secúndum Lucam
+!Luc 11:9-13
+In illo témpore: Dixit Jesus discípulis suis: Pétite, et dábitur vobis: quǽrite, et inveniétis: pulsáte, et aperiétur vobis. Omnis enim qui petit, áccipit: et qui quærit, invénit: et pulsánti aperiétur. Quis autem ex vobis patrem petit panem: numquid lápidem dabit illi? Aut piscem: numquid pro pisce serpéntem dabit illi? Aut si petíerit ovum: numquid pórriget illi scorpiónem? Si ergo vos, cum sitis mali, nostis bona data dare fíliis vestris: quanto magis Pater vester de cælo dabit spíritum bonum peténtibus se?
+
+[Offertorium]
+!Ps 101:2
+Dómine, exáudi oratiónem meam: et clamor meus ad te pervéniat. (Allelúja.)
+
+[Secreta]
+Hóstias tibi, Dómine, placatiónis et laudis offérimus: ut et delícta nostra miserátus absólvas, et nutántia corda tu dírigas.
+$Per Dominum
+
+[Communio]
+!Luc 11:9-10
+Pétite, et accipiétis: quǽrite, et inveniétis: pulsáte, et aperiétur vobis. Omnis enim qui petit, áccipit: et qui quærit, invénit: et pulsánti aperiétur. (Allelúja.)
+
+[Postcommunio]
+Præsta nobis, ætérne Salvátor: ut, percipiéntes hoc múnere véniam peccatórum, deínceps peccáta vitémus.
+$Per Dominum

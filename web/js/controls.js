@@ -1,4 +1,5 @@
 // Keeping the controls in step with the state; the translation pop-up; the page address.
+import { renderMassForm } from './massform.js';
 import { RANGE, SIZES, altLangId, maxSizeIndex, versionHasMass, versionHasOrdinary, built, calendarHas, chantAvailable, chanting, cistercianLatinOnly, shownDisplay, comboBuilt, config, day, fullAvailable, lang, offers, showFull, shownLangId, sizeIndex, state, viewKey, rubricsFor } from './state.js';
 import { $, INFO_ICON, esc } from './util.js';
 import { t } from './ui.js';
@@ -129,6 +130,7 @@ export function syncControls() {
   $('full-hint').textContent = full ? '' : noOrdinary
     ? t('Divinum Officium has no Dominican Missal: this is the Mass of the Dominican calendar, with the proper texts of the Roman Missal and the collects of the Dominican Breviary.')
     : t('Full Mass is not available in {lang}.', { lang: shownLabel });
+  renderMassForm(showFull());
   document.querySelectorAll('#massmode button[data-mass]').forEach((b) =>
     b.setAttribute('aria-pressed', String(b.dataset.mass === (showFull() ? 'full' : 'propers'))));
 
@@ -230,7 +232,7 @@ export function updateUrl() {
   const p = new URLSearchParams({ date: state.date, view: state.view, calendar: state.calendar, version: state.version, lang: state.lang });
   if (state.page !== 'day') p.set('page', state.page);
   if (state.page === 'devotion') p.set('d', state.devotion);
-  if (state.page === 'devotion' && (state.devotion === 'appendix' || state.devotion.startsWith('rubrics')) && state.appendix) p.set('a', state.appendix);
+  if (state.page === 'devotion' && (['appendix', 'ritual'].includes(state.devotion) || state.devotion.startsWith('rubrics')) && state.appendix) p.set('a', state.appendix);
   if (state.page === 'feast' && state.feastDate) p.set('f', state.feastDate);
   if (state.page === 'votive' && state.votive) p.set('v', state.votive);
   if (state.page === 'saint' && state.saint) p.set('s', state.saint);

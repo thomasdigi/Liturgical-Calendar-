@@ -1,0 +1,26 @@
+@Commune/Trinitas
+
+[Officium]
+Votive Mass of thanksgiving
+
+[Rank]
+Of thanksgiving;;Simplex;;1
+
+[Rank] (rubrica 1960)
+Of thanksgiving;;Votiva IV. classis;;1
+
+[Oratio]
+!The Mass of the Most Holy Trinity is said, or of the Holy Ghost, or of the Blessed Virgin Mary, or of a canonized Saint listed in the Roman Martyrology, with the following prayers added under one conclusion. Here, the Mass of the Most Holy Trinity.
+Almighty and everlasting God, who have granted to Your servants, in the confession of the true faith, to acknowledge the glory of the eternal Trinity, and in the power of Your majesty to adore the Unity: we beseech You, that by steadfastness in this same faith we may ever be defended from all adversities.
+O God, whose mercies are without number, and whose treasure of goodness is infinite: we give thanks to Your most gracious majesty for the gifts we have received, ever beseeching Your clemency; that, as You grant the petitions of those who ask You, You may not forsake them, but prepare them for the rewards to come.
+$Per Dominum
+
+[Secreta]
+Sanctify, we beseech You, O Lord our God, by the invocation of Your holy name, the victim of this oblation: and through it make us ourselves an eternal offering to You.
+Receive, O Lord, the fragrance of this sacrifice with our thanksgiving, and grant: that those whom You have deigned to hear and to keep safe, You may guard from all adversity hereafter; and that they may grow in Your service and love.
+$Per Dominum
+
+[Postcommunio]
+May the receiving of this sacrament, O Lord our God, and the confession of the eternal holy Trinity and of its undivided Unity, profit us for the salvation of body and soul.
+O God, who allow no one who hopes in You to be afflicted overmuch, but lend a loving ear to their prayers: we give thanks to You for having received our petitions and vows, most humbly beseeching You; that through these gifts which we have received we may be worthy to be delivered from all adversities.
+$Per Dominum

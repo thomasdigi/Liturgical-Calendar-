@@ -1,0 +1,70 @@
+[Officium]
+Missa votiva in die professionis religiosarum
+
+[Rank]
+In die professionis religiosarum;;Duplex;;3
+
+[Rank] (rubrica 1960)
+In die professionis religiosarum;;Votiva II. classis;;1
+
+[Rule]
+Gloria
+
+[Introitus]
+!Ps 44:11-12
+v. Audi, fília, et vide, et inclína aurem tuam, et oblivíscere pópulum tuum et domum patris tui; et concupíscet Rex decórem tuum. (Allelúja, allelúja.)
+!Ps 44:2
+Eructávit cor meum verbum bonum: dico ego ópera mea Regi.
+&Gloria
+v. Audi, fília, et vide, et inclína aurem tuam, et oblivíscere pópulum tuum et domum patris tui; et concupíscet Rex decórem tuum. (Allelúja, allelúja.)
+
+[Oratio]
+Deus, qui has fámulas tuas, a sǽculi vanitáte convérsas, ad supérnæ vocatiónis bravíum accéndis: grátiam tuam eis infúnde; ut professiónis suæ mémores, quæ te inspiránte promíttunt, te auxiliánte perfíciant.
+$Per Dominum
+
+[Lectio]
+Léctio Epístolæ beáti Pauli Apóstoli ad Corínthios
+!1 Cor 7:6-8; 25; 29-32; 34
+Fratres: Hoc dico secúndum indulgéntiam, non secúndum impérium. Volo enim omnes vos esse sicut meípsum; sed unusquísque próprium donum habet ex Deo, álius quidem sic, álius vero sic. Dico autem non nuptis, et víduis: Bonum est illis si sic permáneant, sicut et ego. De virgínibus autem præcéptum Dómini non hábeo; consílium autem do, tamquam misericórdiam consecútus a Dómino, ut sim fidélis. Hoc ítaque dico, fratres: Tempus breve est; réliquum est, ut et qui habent uxóres, tamquam non habéntes sint; et qui flent, tamquam non flentes; et qui gaudent, tamquam non gaudéntes; et qui emunt, tamquam non possidéntes; et qui utúntur hoc mundo, tamquam non utántur: prætérit enim figúra hujus mundi. Volo autem vos sine sollicitúdine esse. Et múlier innúpta, et virgo cógitat quæ Dómini sunt, ut sit sancta córpore et spíritu: in Christo Jesu Dómino nostro.
+
+[Graduale]
+Regnum mundi et omnem ornátum sǽculi contémpsi, propter amórem Dómini mei Jesu Christi: quem vidi, quem amávi, in quem crédidi, quem diléxi.
+!Ps 44:2
+V. Eructávit cor meum verbum bonum, dico ego ópera mea Regi. Allelúja, allelúja.
+!Cant 2:16
+V. Diléctus meus mihi, et ego illi, qui páscitur inter lília. Allelúja.
+
+[Tractus]
+Regnum mundi et omnem ornátum sǽculi contémpsi, propter amórem Dómini mei Jesu Christi: quem vidi, quem amávi, in quem crédidi, quem diléxi.
+!Ps 44:2
+V. Eructávit cor meum verbum bonum, dico ego ópera mea Regi.
+!Ps 26:7-9
+Exáudi, Dómine, vocem meam, qua clamávi ad te; miserére mei et exáudi me.
+V. Tibi dixit cor meum, exquisívit te fácies mea; fáciem tuam, Dómine, requíram.
+V. Adjútor meus esto, ne derelínquas me; neque despícias me, Deus salutáris meus.
+
+[GradualeP]
+Allelúja, allelúja.
+!Cant 2:16
+V. Diléctus meus mihi, et ego illi, qui páscitur inter lília. Allelúja.
+!Ps 83:5
+V. Beáti qui hábitant in domo tua, Dómine; in sǽcula sæculórum laudábunt te. Allelúja.
+
+[Evangelium]
+@Commune/C6:Evangelium
+
+[Offertorium]
+!Ps 115:16-17
+Dirupísti, Dómine, víncula mea; tibi sacrificábo hóstiam laudis, et nomen Dómini invocábo. (Allelúja.)
+
+[Secreta]
+Súscipe, quǽsumus, Dómine, oblatiónem nostram: et has fámulas tuas, quæ se majestáti tuæ in paupertáte, castitáte, obœdiéntia dévovent, benígnus áspice, et ad prǽmia futúra dispóne.
+$Per Dominum
+
+[Communio]
+!Ps 72:28
+Mihi autem adhærére Deo bonum est, pónere in Dómino Deo spem meam. (Allelúja.)
+
+[Postcommunio]
+Deus, qui ómnia pro te in hoc sǽculo relinquéntibus ætérnum in cælis prǽparas habitáculum: confírma corda famulárum tuárum, et concéde; ut ad cæléstes Agni núptias perveníre mereántur.
+$Per Dominum

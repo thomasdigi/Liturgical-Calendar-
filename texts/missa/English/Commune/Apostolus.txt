@@ -1,0 +1,19 @@
+@Commune/Apostoli
+
+[Officium]
+Votive Mass of one Apostle
+
+[Rank]
+Of one Apostle;;Simplex;;1
+
+[Oratio]
+We humbly pray Your majesty, O Lord, that, as blessed N. Your Apostle was a preacher and ruler of Your Church, so he may always intercede for us with You.
+$Per Dominum
+
+[Secreta]
+May the holy prayer of blessed N. Your Apostle, we beseech You, O Lord, make our sacrifice pleasing to You: that, offered solemnly in his honour, it may be made acceptable by his merits.
+$Per Dominum
+
+[Postcommunio]
+We have received the divine mysteries, O Lord, rejoicing in the memory of blessed N. Your Apostle: as You make them avail Your Saints for glory, so, we beseech You, make them avail us for pardon.
+$Per Dominum

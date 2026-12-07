@@ -1,0 +1,58 @@
+[Officium]
+Votive Mass of the Most Holy Sacrament of the Eucharist
+
+[Rank]
+Of the Most Holy Sacrament of the Eucharist;;Simplex;;1
+
+[Rule]
+
+[Introitus]
+!Ps 80:17
+v. He fed them with the best of wheat; and filled them with honey from the rock. (Alleluia, alleluia.)
+!Ps 80:2
+Sing joyfully to God our strength; acclaim the God of Jacob.
+&Gloria
+v. He fed them with the best of wheat; and filled them with honey from the rock. (Alleluia, alleluia.)
+
+[Oratio]
+@Tempora/Pent01-4:Oratio
+
+[Lectio]
+@Tempora/Pent01-4:Lectio
+
+[Graduale]
+@Tempora/Pent01-4:Graduale
+
+[Tractus]
+!Ps 144:15-16
+The eyes of all look hopefully to You, O Lord; and You give them their food in due season.
+V. You open Your hand; and satisfy the desire of every living thing.
+!Mal 1:11
+From the rising of the sun even to the going down, My name is great among the Gentiles.
+V. And in every place there is sacrifice, and there is offered to My name a clean oblation: for My name is great among the Gentiles.
+!Prov 9:5
+V. Come, eat My bread, and drink the wine which I have mingled for you.
+
+[GradualeP]
+Alleluia, alleluia.
+!Luke 24:35
+V. The disciples knew the Lord Jesus in the breaking of bread. Alleluia.
+!John 6:56-57
+V. My Flesh is food indeed, and My Blood is drink indeed. He who eats My Flesh, and drinks My Blood, abides in Me and I in him. Alleluia.
+
+[Evangelium]
+@Tempora/Pent01-4:Evangelium
+
+[Offertorium]
+!Lev 21:6
+The priests of the Lord offer incense and loaves to God, and therefore they shall be sacred to their God and shall not profane His name. (Alleluia.)
+
+[Secreta]
+@Tempora/Pent01-4:Secreta
+
+[Communio]
+!1 Cor 11:26-27
+As often as you shall eat this Bread and drink the cup, you proclaim the death of the Lord, until He comes. Therefore whoever eats this Bread or drinks the cup of the Lord unworthily, will be guilty of the Body and Blood of the Lord. (Alleluia.)
+
+[Postcommunio]
+@Tempora/Pent01-4:Postcommunio

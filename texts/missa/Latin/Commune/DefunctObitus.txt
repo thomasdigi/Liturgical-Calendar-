@@ -1,0 +1,41 @@
+@Commune/C9
+
+[Officium]
+Missa in die obitus seu depositionis defuncti
+
+[Oratio]
+!In die óbitus seu depositiónis
+Deus, cui próprium est miseréri semper et párcere, te súpplices exorámus pro ánima fámuli tui N. (fámulæ tuæ N.), quam hódie de hoc sǽculo migráre jussísti: ut non tradas eam in manus inimíci, neque obliviscáris in finem, sed júbeas eam a sanctis Ángelis súscipi et ad pátriam paradísi perdúci; ut, quia in te sperávit et crédidit, non pœnas inférni sustíneat, sed gáudia ætérna possídeat.
+$Per Dominum
+_
+!In die tértio, séptimo et trigésimo
+Quǽsumus, Dómine, ut ánimæ fámuli tui N. (fámulæ tuæ N.), cujus depositiónis diem tértium (vel séptimum vel trigésimum) commemorámus, Sanctórum atque electórum tuórum largíri dignéris consórtium: et rorem misericórdiæ tuæ perénnem infúndas.
+$Per Dominum
+
+[Lectio]
+Léctio Epístolæ beáti Pauli Apóstoli ad Thessalonicénses
+!1 Thess 4:13-18
+Fratres: Nólumus vos ignoráre de dormiéntibus, ut non contristémini, sicut et céteri, qui spem non habent. Si enim crédimus quod Jesus mórtuus est, et resurréxit: ita et Deus eos, qui dormiérunt per Jesum, addúcet cum eo. Hoc enim vobis dícimus in verbo Dómini, quia nos, qui vívimus, qui resídui sumus in advéntum Dómini, non præveniémus eos, qui dormiérunt. Quóniam ipse Dóminus in jussu, et in voce Archángeli, et in tuba Dei descéndet de cælo: et mórtui, qui in Christo sunt, resúrgent primi. Deínde nos, qui vívimus, qui relinquímur, simul rapiémur cum illis in núbibus óbviam Christo in áëra, et sic semper cum Dómino érimus. Ítaque consolámini ínvicem in verbis istis.
+
+[Evangelium]
+Sequéntia ✠ sancti Evangélii secúndum Joánnem
+!Joann 11:21-27
+In illo témpore: Dixit Martha ad Jesum: Dómine, si fuísses hic, frater meus non fuísset mórtuus: sed et nunc scio, quia, quæcúmque popósceris a Deo, dabit tibi Deus. Dicit illi Jesus: Resúrget frater tuus. Dicit ei Martha: Scio quia resúrget in resurrectióne in novíssimo die. Dixit ei Jesus: Ego sum resurréctio et vita: qui credit in me, étiam si mórtuus fúerit, vivet: et omnis qui vivit et credit in me, non moriétur in ætérnum. Credis hoc? Ait illi: Útique, Dómine, ego crédidi, quia tu es Christus Fílius Dei vivi, qui in hunc mundum venísti.
+
+[Secreta]
+!In die óbitus seu depositiónis
+Propitiáre, quǽsumus, Dómine, ánimæ fámuli tui N. (fámulæ tuæ N.), pro qua hóstiam laudis tibi immolámus, majestátem tuam supplíciter deprecántes: ut, per hæc piæ placatiónis offícia, perveníre mereátur ad réquiem sempitérnam.
+$Per Dominum
+_
+!In die tértio, séptimo et trigésimo
+Múnera, quǽsumus, Dómine, quæ tibi pro ánima fámuli tui N. (fámulæ tuæ N.) offérimus, placátus inténde: ut, remédiis purgáta cæléstibus, in tua pietáte requiéscat.
+$Per Dominum
+
+[Postcommunio]
+!In die óbitus seu depositiónis
+Præsta, quǽsumus, omnípotens Deus, ut ánima fámuli tui N. (fámulæ tuæ N.), quæ hódie de hoc sǽculo migrávit, his sacrifíciis purgáta et a peccátis expedíta, indulgéntiam páriter et réquiem cápiat sempitérnam.
+$Per Dominum
+_
+!In die tértio, séptimo et trigésimo
+Súscipe, Dómine, preces nostras pro ánima fámuli tui N. (fámulæ tuæ N.): ut, si quæ ei máculæ de terrénis contágiis adhæsérunt, remissiónis tuæ misericórdia deleántur.
+$Per Dominum

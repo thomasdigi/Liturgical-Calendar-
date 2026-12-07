@@ -1,0 +1,71 @@
+[Officium]
+Votive Mass to ask for the grace of a good death
+
+[Rank]
+For the grace of a good death;;Simplex;;1
+
+[Rank] (rubrica 1960)
+For the grace of a good death;;Votiva IV. classis;;1
+
+[Rule]
+
+[Introitus]
+!Ps 12:4-5
+v. Enlighten my eyes, that I never sleep in death: lest at any time my enemy say: I have prevailed against him. (Alleluia, alleluia.)
+!Ps 12:1
+How long, O Lord, will You forget me unto the end? How long do You turn away Your face from me?
+&Gloria
+v. Enlighten my eyes, that I never sleep in death: lest at any time my enemy say: I have prevailed against him. (Alleluia, alleluia.)
+
+[Oratio]
+Almighty and merciful God, who have bestowed on mankind both the remedies of salvation and the gifts of eternal life: look graciously upon us Your servants, and refresh the souls which You have created; that at the hour of their departure they may be worthy to be presented without stain of sin to You, their Creator, by the hands of the holy Angels.
+$Per Dominum
+
+[Lectio]
+Lesson from the Epistle of blessed Paul the Apostle to the Romans
+!Rom 14:7-12
+Brethren: None of us liveth to himself; and no man dieth to himself. For whether we live, we live unto the Lord; or whether we die, we die unto the Lord. Therefore, whether we live, or whether we die, we are the Lord's. For to this end Christ died and rose again; that he might be Lord both of the dead and of the living. But thou, why judgest thou thy brother? or thou, why dost thou despise thy brother? For we shall all stand before the judgment seat of Christ. For it is written: As I live, saith the Lord, every knee shall bow to me, and every tongue shall confess to God. Therefore every one of us shall render account to God for himself.
+
+[Graduale]
+!Ps 22:4
+For though I should walk in the midst of the shadow of death, I will fear no evils: for You are with me, O Lord.
+V. Your rod and Your staff, they have comforted me. Alleluia, alleluia.
+!Ps 30:2-3
+V. In You, O Lord, have I hoped, let me never be confounded: deliver me in Your justice, and rescue me: bow down Your ear to me, make haste to deliver me. Alleluia.
+
+[Tractus]
+!Ps 22:4
+For though I should walk in the midst of the shadow of death, I will fear no evils: for You are with me, O Lord.
+V. Your rod and Your staff, they have comforted me.
+!Ps 24:17-18; 24:1-4
+Deliver me from my necessities, O Lord: see my abjection and my labour, and forgive me all my sins.
+V. To You, O Lord, have I lifted up my soul: in You, O my God, I put my trust; let me not be ashamed: neither let my enemies laugh at me.
+V. For none of them that wait on You shall be confounded: let all them be confounded that act unjust things without cause.
+
+[GradualeP]
+Alleluia, alleluia.
+!Ps 113:1
+V. When Israel went out of Egypt, the house of Jacob from a barbarous people. Alleluia.
+!Ps 107:2
+V. My heart is ready, O God, my heart is ready: I will sing, and will give praise to You, my glory. Alleluia.
+
+[Evangelium]
+Continuation ✠ of the holy Gospel according to Luke
+!Luke 21:34-36
+At that time: Jesus said to His disciples: Take heed to yourselves, lest perhaps your hearts be overcharged with surfeiting and drunkenness, and the cares of this life, and that day come upon you suddenly. For as a snare shall it come upon all that sit upon the face of the whole earth. Watch ye, therefore, praying at all times, that you may be accounted worthy to escape all these things that are to come, and to stand before the Son of man.
+
+[Offertorium]
+!Ps 30:15-16
+In You, O Lord, have I hoped; I said: You are my God, my times are in Your hands. (Alleluia.)
+
+[Secreta]
+Receive, we beseech You, O Lord, the offering which we make to You for the end of our life, and grant that through it all our sins may be cleansed; that we who in this life are worn by the scourges of Your providence may in the life to come obtain eternal rest.
+$Per Dominum
+
+[Communio]
+!Ps 70:16-18
+O Lord, I will be mindful of Your justice alone: You have taught me, O God, from my youth: and unto old age and grey hairs, O God, forsake me not. (Alleluia.)
+
+[Postcommunio]
+We beseech Your clemency, almighty God, that by the power of this sacrament You would deign to strengthen us Your servants with Your grace: that at the hour of our death the adversary may not prevail against us, but that we may be worthy to pass with Your Angels into life.
+$Per Dominum

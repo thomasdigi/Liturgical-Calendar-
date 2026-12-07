@@ -1,0 +1,61 @@
+[Officium]
+Votive Mass of the Most Holy Trinity
+
+[Rank]
+Of the Most Holy Trinity;;Simplex;;1
+
+[Rank] (rubrica 1960)
+Of the Most Holy Trinity;;Votive IV class;;1
+
+[Rule]
+Prefatio=Trinitate
+
+[Introitus]
+!Tob 12:6
+v. Blessed be the Holy Trinity and undivided Unity: we will give glory to Him, because He has shown His mercy to us. (Alleluia, alleluia.)
+!Ps 8:2
+O Lord, our Lord, how glorious is Your Name over all the earth!
+&Gloria
+v. Blessed be the Holy Trinity and undivided Unity: we will give glory to Him, because He has shown His mercy to us. (Alleluia, alleluia.)
+
+[Oratio]
+@Tempora/Pent01-0:Oratio
+
+[Lectio]
+Lesson from the letter of St. Paul the Apostle to the Corinthians
+!2 Cor 13:11; 13:13
+Brethren: Rejoice, be perfect, take exhortation, be of one mind, have peace; and the God of peace and of love shall be with you. The grace of our Lord Jesus Christ, and the charity of God, and the communication of the Holy Ghost be with you all. Amen.
+
+[Graduale]
+@Tempora/Pent01-0:Graduale
+
+[Tractus]
+!Dan 3:55-56
+Blessed are You, O Lord, Who look into the depths from Your throne upon the Cherubim.
+V. Blessed are You, O Lord, in the firmament of heaven, and praiseworthy forever.
+You, God the Father unbegotten, You, the only-begotten Son, You, the Holy Spirit the Paraclete, holy and undivided Trinity, with all our heart we confess, we praise and we bless.
+V. For You are great, and do wondrous things: You alone are God.
+V. To You be praise, to You be glory, to You be thanksgiving for ever and ever, O blessed Trinity.
+
+[GradualeP]
+Alleluia, alleluia.
+!Dan 3:52
+V. Blessed are You, O Lord, the God of our fathers, and praiseworthy forever. Alleluia.
+V. Let us bless the Father and the Son with the Holy Spirit. Alleluia.
+
+[Evangelium]
+@Tempora/Pasc6-0:Evangelium
+
+[Offertorium]
+!Tob 12:6
+Blessed be God the Father, and the only-begotten Son of God, and also the Holy Spirit: because He has shown His mercy to us. (Alleluia.)
+
+[Secreta]
+@Tempora/Pent01-0:Secreta
+
+[Communio]
+!Tob 12:6
+We bless the God of heaven, and before all living we will praise Him; because He has shown His mercy to us. (Alleluia.)
+
+[Postcommunio]
+@Tempora/Pent01-0:Postcommunio

@@ -1,0 +1,70 @@
+[Officium]
+Votive Mass on the day of religious profession (women)
+
+[Rank]
+On the day of religious profession;;Duplex;;3
+
+[Rank] (rubrica 1960)
+On the day of religious profession;;Votiva II. classis;;1
+
+[Rule]
+Gloria
+
+[Introitus]
+!Ps 44:11-12
+v. Hearken, O daughter, and see, and incline thy ear: and forget thy people and thy father's house; and the King shall greatly desire thy beauty. (Alleluia, alleluia.)
+!Ps 44:2
+My heart hath uttered a good word: I speak my works to the King.
+&Gloria
+v. Hearken, O daughter, and see, and incline thy ear: and forget thy people and thy father's house; and the King shall greatly desire thy beauty. (Alleluia, alleluia.)
+
+[Oratio]
+O God, who kindle in these Your handmaids, turned away from the vanity of the world, the desire of the prize of their heavenly calling: pour forth Your grace upon them; that, mindful of their profession, they may by Your help fulfil what by Your inspiration they promise.
+$Per Dominum
+
+[Lectio]
+Lesson from the Epistle of blessed Paul the Apostle to the Corinthians
+!1 Cor 7:6-8; 25; 29-32; 34
+Brethren: I speak this by indulgence, not by commandment. For I would that all men were even as myself; but every one hath his proper gift from God, one after this manner, and another after that. But I say to the unmarried, and to the widows: It is good for them if they so continue, even as I. Now concerning virgins, I have no commandment of the Lord; but I give counsel, as having obtained mercy of the Lord, to be faithful. This therefore I say, brethren: The time is short; it remaineth, that they also who have wives, be as if they had none; and they that weep, as though they wept not; and they that rejoice, as if they rejoiced not; and they that buy, as though they possessed not; and they that use this world, as if they used it not: for the fashion of this world passeth away. But I would have you to be without solicitude. And the unmarried woman and the virgin thinketh on the things of the Lord, that she may be holy both in body and in spirit: in Christ Jesus our Lord.
+
+[Graduale]
+The kingdom of the world and all the adornment of this age I have despised, for the love of my Lord Jesus Christ: whom I have seen, whom I have loved, in whom I have believed, whom I have cherished.
+!Ps 44:2
+V. My heart hath uttered a good word: I speak my works to the King. Alleluia, alleluia.
+!Cant 2:16
+V. My beloved to me, and I to him, who feedeth among the lilies. Alleluia.
+
+[Tractus]
+The kingdom of the world and all the adornment of this age I have despised, for the love of my Lord Jesus Christ: whom I have seen, whom I have loved, in whom I have believed, whom I have cherished.
+!Ps 44:2
+V. My heart hath uttered a good word: I speak my works to the King.
+!Ps 26:7-9
+Hear, O Lord, my voice, with which I have cried to You: have mercy on me and hear me.
+V. My heart hath said to You: My face hath sought You: Your face, O Lord, will I still seek.
+V. Be my helper, forsake me not; do not despise me, O God my Saviour.
+
+[GradualeP]
+Alleluia, alleluia.
+!Cant 2:16
+V. My beloved to me, and I to him, who feedeth among the lilies. Alleluia.
+!Ps 83:5
+V. Blessed are they that dwell in Your house, O Lord: they shall praise You for ever and ever. Alleluia.
+
+[Evangelium]
+@Commune/C6:Evangelium
+
+[Offertorium]
+!Ps 115:16-17
+You have broken my bonds, O Lord: I will sacrifice to You the sacrifice of praise, and I will call upon the name of the Lord. (Alleluia.)
+
+[Secreta]
+Receive, we beseech You, O Lord, our offering: and look graciously upon these Your handmaids, who devote themselves to Your majesty in poverty, chastity and obedience, and make them ready for the rewards to come.
+$Per Dominum
+
+[Communio]
+!Ps 72:28
+It is good for me to adhere to my God, to put my hope in the Lord God. (Alleluia.)
+
+[Postcommunio]
+O God, who prepare an everlasting dwelling in heaven for those who leave all things in this world for You: strengthen the hearts of Your handmaids, and grant that they may be worthy to come to the heavenly marriage feast of the Lamb.
+$Per Dominum

@@ -1,0 +1,57 @@
+[Officium]
+Votive Mass for peace
+
+[Rank]
+For peace;;Simplex;;1
+
+[Rank] (rubrica 1960)
+For peace;;Votiva IV. classis;;1
+
+[Rule]
+
+[Introitus]
+!Ecclus 36:18
+v. Give peace, O Lord, to them that patiently wait for You, that Your prophets may be found faithful: hear the prayers of Your servant, and of Your people Israel. (Alleluia, alleluia.)
+!Ps 121:1
+I rejoiced at the things that were said to me: We shall go into the house of the Lord.
+&Gloria
+v. Give peace, O Lord, to them that patiently wait for You, that Your prophets may be found faithful: hear the prayers of Your servant, and of Your people Israel. (Alleluia, alleluia.)
+
+[Oratio]
+O God, from whom are holy desires, right counsels and just works: give to Your servants that peace which the world cannot give; that our hearts may be devoted to Your commandments, and, the fear of enemies being taken away, the times by Your protection may be peaceful.
+$Per Dominum
+
+[Lectio]
+Lesson from the Book of Machabees
+!2 Mach 1:1-5
+To the brethren, the Jews that are throughout Egypt, the brethren, the Jews that are in Jerusalem, and in the land of Judea, send health and good peace. May God be gracious to you, and remember his covenant that he made with Abraham, and Isaac, and Jacob, his faithful servants: and give you all a heart to worship him, and to do his will with a great heart, and a willing mind. May he open your heart in his law, and in his commandments, and send you peace. May he hear your prayers, and be reconciled unto you, and never forsake you in the evil time, the Lord our God.
+
+[Graduale]
+@Commune/Unitas:Graduale
+
+[Tractus]
+@Commune/Unitas:Tractus
+
+[GradualeP]
+@Commune/Unitas:GradualeP
+
+[Evangelium]
+Continuation ✠ of the holy Gospel according to John
+!John 20:19-23
+At that time: When it was late that same day, the first of the week, and the doors were shut, where the disciples were gathered together, for fear of the Jews, Jesus came and stood in the midst, and said to them: Peace be to you. And when he had said this, he shewed them his hands and his side. The disciples therefore were glad, when they saw the Lord. He said therefore to them again: Peace be to you. As the Father hath sent me, I also send you. When he had said this, he breathed on them; and he said to them: Receive ye the Holy Ghost. Whose sins you shall forgive, they are forgiven them; and whose sins you shall retain, they are retained.
+
+[Offertorium]
+!Ps 134:3; 134:6
+Praise the Lord, for He is good: sing to His name, for it is sweet: whatsoever the Lord pleased He has done, in heaven and on earth. (Alleluia.)
+
+[Secreta]
+O God, who suffer not the peoples that believe in You to be shaken by any terrors: deign to receive the prayers and offerings of the people dedicated to You; that the peace granted by Your goodness may keep the lands of Christians safe from every enemy.
+$Per Dominum
+
+[Communio]
+!John 14:27
+Peace I leave with you: My peace I give unto you, saith the Lord. (Alleluia.)
+
+[Postcommunio]
+O God, author and lover of peace, to know whom is to live, to serve whom is to reign: protect Your suppliants from all assaults; that we who trust in Your defence may fear the weapons of no enemy.
+$Per Dominum

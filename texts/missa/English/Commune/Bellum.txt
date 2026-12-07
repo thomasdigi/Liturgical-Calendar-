@@ -1,0 +1,72 @@
+[Officium]
+Votive Mass in time of war
+
+[Rank]
+In time of war;;Simplex;;1
+
+[Rank] (rubrica 1960)
+In time of war;;Votiva IV. classis;;1
+
+[Rule]
+
+[Introitus]
+!Ps 24:6; 24:3; 24:22
+v. Remember, O Lord, Your compassions and Your mercies that are from the beginning of the world: let not our enemies ever rule over us: deliver us, O God of Israel, from all our distress. (Alleluia, alleluia.)
+!Ps 24:1-2
+To You, O Lord, have I lifted up my soul: in You, O my God, I put my trust; let me not be ashamed.
+&Gloria
+v. Remember, O Lord, Your compassions and Your mercies that are from the beginning of the world: let not our enemies ever rule over us: deliver us, O God of Israel, from all our distress. (Alleluia, alleluia.)
+
+[Oratio]
+O God, who crush wars, and by the power of Your protection overthrow the assailants of those who hope in You: help Your servants who implore Your mercy; that, the fierceness of their enemies being subdued, we may praise You with unceasing thanksgiving.
+$Per Dominum
+
+[Lectio]
+Lesson from the Prophet Jeremias
+!Jer 42:1-2; 7-12
+In those days: All the captains of the warriors came near, and they said to Jeremias the prophet: Pray for us to the Lord thy God. And the word of the Lord came to Jeremias. And he called all the captains of the warriors, and all the people from the least even to the greatest. And he said to them: Thus saith the Lord the God of Israel, to whom you sent me, to present your supplications before him: If you will be quiet and remain in this land, I will build you up, and not pull you down: I will plant you, and not pluck you up: for now I am appeased for the evil that I have done to you. Fear not because of the king of Babylon, of whom you are greatly afraid; fear him not, saith the Lord: for I am with you, to save you, and to deliver you from his hand. And I will show mercies to you, and will take pity on you, and will cause you to dwell in your own land: saith the Lord almighty.
+
+[Graduale]
+!Ps 76:15-16
+You are the God that alone do wonders: You have made Your power known among the nations.
+V. With Your arm You have redeemed Your people, the children of Israel and of Joseph. Alleluia, alleluia.
+!Ps 58:2
+V. Deliver me from my enemies, O my God: and defend me from them that rise up against me. Alleluia.
+
+[Tractus]
+!Ps 76:15-16
+You are the God that alone do wonders: You have made Your power known among the nations.
+V. With Your arm You have redeemed Your people, the children of Israel and of Joseph.
+!Ps 102:10
+O Lord, deal not with us according to our sins, which we have committed: nor reward us according to our iniquities.
+!Ps 78:8-9
+V. O Lord, remember not our former iniquities: let Your mercies speedily prevent us, for we are become exceeding poor.
+V. Help us, O God our Saviour: and for the glory of Your name, O Lord, deliver us: and forgive us our sins for Your name's sake.
+
+[GradualeP]
+Alleluia, alleluia.
+!Ps 58:2
+V. Deliver me from my enemies, O my God: and defend me from them that rise up against me. Alleluia.
+!Ps 58:17
+V. But I will sing Your strength: and will extol Your mercy in the morning. Alleluia.
+
+[Evangelium]
+Continuation ✠ of the holy Gospel according to Matthew
+!Matt 24:3-8
+At that time: The disciples came to Jesus privately, saying: Tell us when shall these things be? and what shall be the sign of thy coming, and of the consummation of the world? And Jesus answering, said to them: Take heed that no man seduce you. For many will come in my name, saying, I am Christ: and they will seduce many. For you shall hear of wars and rumours of wars. See that ye be not troubled. For these things must come to pass, but the end is not yet. For nation shall rise against nation, and kingdom against kingdom; and there shall be pestilences, and famines, and earthquakes in places. Now all these are the beginnings of sorrows.
+
+[Offertorium]
+!Ps 17:28; 17:32
+You will save the humble people, O Lord, and will bring down the eyes of the proud: for who is God but You, O Lord? (Alleluia.)
+
+[Secreta]
+Look favourably, O Lord, upon the sacrifice which we offer: that it may deliver us from all the evil of war, and establish us in the safety of Your protection.
+$Per Dominum
+
+[Communio]
+!Ps 30:3
+Bow down Your ear: make haste to deliver us. (Alleluia.)
+
+[Postcommunio]
+O God, ruler of all kingdoms and of all kings, who both heal us by striking and preserve us by pardoning: stretch forth Your mercy upon us; that, the quiet of peace being secured by Your power, we may use it for the remedy of our amendment.
+$Per Dominum

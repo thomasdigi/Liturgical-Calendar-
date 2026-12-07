@@ -1,0 +1,10 @@
+@Sancti/08-22
+
+[Officium]
+Missa votiva de Immaculato Corde Beatæ Mariæ Virginis
+
+[Rank]
+De Immaculato Corde B.M.V.;;Simplex;;1
+
+[Rule]
+Prefatio=Maria=veneratione;

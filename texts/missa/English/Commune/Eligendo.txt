@@ -1,0 +1,71 @@
+[Officium]
+Votive Mass for the election of a Supreme Pontiff
+
+[Rank]
+For the election of a Supreme Pontiff;;Simplex;;1
+
+[Rank] (rubrica 1960)
+For the election of a Supreme Pontiff;;Votiva IV. classis;;1
+
+[Rule]
+
+[Introitus]
+!1 Kings 2:35
+v. I will raise up to Myself a faithful priest, who shall do according to My heart and My soul: and I will build him a faithful house, and he shall walk before My anointed all days. (Alleluia, alleluia.)
+!Ps 131:1
+O Lord, remember David, and all his meekness.
+&Gloria
+v. I will raise up to Myself a faithful priest, who shall do according to My heart and My soul: and I will build him a faithful house, and he shall walk before My anointed all days. (Alleluia, alleluia.)
+
+[Oratio]
+With humble supplication, O Lord, we pray that Your boundless goodness may grant to the most holy Roman Church a Pontiff who, by his loving zeal for us, may be always pleasing to You, and who, for his wholesome government, may be ever held in reverence by Your people, to the glory of Your name.
+$Per Dominum
+
+[Lectio]
+Lesson from the letter of St. Paul the Apostle to the Hebrews
+!Heb 4:16; 5:1-7
+Brethren: Let us go with confidence to the throne of grace, that we may obtain mercy, and find grace in seasonable aid. For every high priest taken from among men is ordained for men in the things that appertain to God, that he may offer up gifts and sacrifices for sins: who can have compassion on them that are ignorant and that err: because he himself also is compassed with infirmity. And therefore he ought, as for the people, so also for himself, to offer for sins. Neither doth any man take the honour to himself, but he that is called by God, as Aaron was. So Christ also did not glorify himself, that he might be made a high priest: but he that said unto him: Thou art my Son, this day have I begotten thee. As he saith also in another place: Thou art a priest for ever, according to the order of Melchisedech. Who in the days of his flesh, with a strong cry and tears, offering up prayers and supplications to him that was able to save him from death, was heard for his reverence.
+
+[Graduale]
+!Lev 21:10
+The high priest, the greatest among his brethren, upon whose head the oil of unction has been poured, whose hands have been consecrated for the priesthood, and who has been vested with the holy vestments: it behoved him in all things to be made like unto his brethren.
+!Heb 2:17
+V. That he might become a merciful and faithful high priest before God, to be a propitiation for the sins of the people. Alleluia, alleluia.
+!Lev 21:8
+V. Let the priest be holy, as I also am holy, the Lord, who sanctify you. Alleluia.
+
+[Tractus]
+!Lev 21:10
+The high priest, the greatest among his brethren, upon whose head the oil of unction has been poured, whose hands have been consecrated for the priesthood, and who has been vested with the holy vestments: it behoved him in all things to be made like unto his brethren.
+!Heb 2:17
+V. That he might become a merciful and faithful high priest before God, to be a propitiation for the sins of the people.
+!Ps 131:8-10
+Arise, O Lord, into Your resting place: You and the ark which You have sanctified.
+V. Let Your priests be clothed with justice: and let Your saints rejoice.
+V. For Your servant David's sake, turn not away the face of Your anointed.
+
+[GradualeP]
+Alleluia, alleluia.
+!Lev 21:8
+V. Let the priest be holy, as I also am holy, the Lord, who sanctify you. Alleluia.
+!John 10:14
+V. I am the good shepherd: and I know Mine, and Mine know Me. Alleluia.
+
+[Evangelium]
+@Tempora/Pasc6-6r:Evangelium
+
+[Offertorium]
+!3 Esdras 5:40
+Let not the holy things be shared, until a high priest arise for manifestation and truth. (Alleluia.)
+
+[Secreta]
+May the abundance of Your goodness, O Lord, grant us that, through the sacred gifts which we reverently offer You, we may rejoice that a Pontiff pleasing to Your majesty presides over the government of holy mother Church.
+$Per Dominum
+
+[Communio]
+!Exod 29:29-30
+The high priest who shall be appointed shall wear the holy vesture, and shall enter into the tabernacle of the testimony, to minister in the sanctuary. (Alleluia.)
+
+[Postcommunio]
+Refreshed by the sacrament of Your precious Body and Blood, O Lord, may the wondrous grace of Your majesty gladden us with the gift of that Supreme Pontiff who will instruct Your people in virtue, and fill the minds of the faithful with the fragrance of spiritual perfumes:
+$Qui vivis

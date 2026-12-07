@@ -94,7 +94,7 @@ export async function renderSacristan() {
         <li class="votive"><span class="rule-ok" aria-hidden="true">•</span> <span><b>${esc(t('Votive Masses'))}:</b> ${esc(t(rules.votive.text))} ${num(rules.votive.n)}</span></li>
         ${rules.masses.map((r) => `<li class="${r.ok === true ? 'ok' : r.ok ? 'check' : 'no'}">${mark(r.ok)} <span class="sr">${okText(r.ok)}:</span> <span>${esc(t(r.name))} ${num(r.n)}</span>${r.note ? `<span class="rule-note">${[r.note].flat().filter(Boolean).map((x) => esc(t(x))).join(' ')}</span>` : ''}</li>`).join('')}
       </ul>
-      ${rules.notices.map((n) => `<p class="rule-notice">${esc(t(n.text))} ${num(n.n)}</p>`).join('')}
+      ${rules.notices.map((n) => `<p class="rule-notice">${esc(t(n.text))} ${num(n.n)}${n.appendix ? ` <button type="button" class="linkbtn" data-cs-appendix="${n.appendix}">${esc(t(n.link))}</button>` : ''}</p>`).join('')}
       <p class="cnote-foot">${t('Numbers: the General Rubrics of the Roman Missal (1960); “can.”: the 1917 Code of Canon Law. The general rules only: local feasts (title, dedication, patrons), exposition of the Blessed Sacrament, the conventual Mass and the bishop’s permissions are not taken into account.')} <a href="?page=devotion&amp;d=rubrics-mass">${t('Read the rubrics')}</a></p>
       </details>
     </section>` : '';
@@ -126,6 +126,10 @@ export async function renderSacristan() {
     <p class="cnote-foot">${t('Summary drawn from Divinum Officium’s texts for this day.')}</p>${rulesHtml}${saintsHtml}`;
   const cm = $('cs-mart');
   if (cm) cm.onclick = openMartyrology;
+  // A notice's text in the Breviary appendix (the Litany of the Saints on Rogation days).
+  for (const b of out.querySelectorAll('[data-cs-appendix]')) {
+    b.onclick = () => window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: 'appendix', appendix: b.dataset.csAppendix } }));
+  }
 }
 
 /**

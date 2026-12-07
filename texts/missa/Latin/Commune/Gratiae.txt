@@ -1,0 +1,26 @@
+@Commune/Trinitas
+
+[Officium]
+Missa votiva pro gratiarum actione
+
+[Rank]
+Pro gratiarum actione;;Simplex;;1
+
+[Rank] (rubrica 1960)
+Pro gratiarum actione;;Votiva IV. classis;;1
+
+[Oratio]
+!Dícitur Missa de Ss.ma Trinitáte, vel de Spíritu Sancto, vel de beáta María Vírgine, aut de áliquo Sancto canonizáto, in Martyrológio románo descrípto, ádditis, sub única conclusióne, sequéntibus oratiónibus. Hic Missa de Ss.ma Trinitáte.
+Omnípotens sempitérne Deus, qui dedísti fámulis tuis in confessióne veræ fídei, ætérnæ Trinitátis glóriam agnóscere, et in poténtia majestátis adoráre unitátem: quǽsumus; ut, ejúsdem fídei firmitáte, ab ómnibus semper muniámur advérsis.
+Deus, cujus misericórdiæ non est númerus, et bonitátis infinítus est thesáurus: piíssimæ majestáti tuæ pro collátis donis grátias ágimus, tuam semper cleméntiam exorántes; ut, qui peténtibus postuláta concédis, eósdem non déserens, ad prǽmia futúra dispónas.
+$Per Dominum
+
+[Secreta]
+Sanctífica, quǽsumus, Dómine Deus noster, per tui sancti nóminis invocatiónem, hujus oblatiónis hóstiam: et per eam nosmetípsos tibi pérfice munus ætérnum.
+Odórem, Dómine, sacrifícii hujus cum gratiárum actiónibus súscipe, et præsta: ut, quos exaudíre et incólumes serváre dignátus es, ab omni in pósterum adversitáte custódias; et in tuo servítio et amóre concréscant.
+$Per Dominum
+
+[Postcommunio]
+Profíciat nobis ad salútem córporis et ánimæ, Dómine Deus noster, hujus sacraménti suscéptio: et sempitérnæ sanctæ Trinitátis ejusdémque indivíduæ Unitátis conféssio.
+Deus, qui néminem, in te sperántem, nímium afflígi permíttis, sed pium précibus præstas audítum: pro postulatiónibus nostris votísque suscéptis grátias ágimus, te piíssime deprecántes; ut per hæc, quæ súmpsimus, a cunctis erípi mereámur advérsis.
+$Per Dominum

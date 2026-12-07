@@ -1,0 +1,110 @@
+[Officium]
+Votive Mass for the sick
+
+[Rank]
+For the sick;;Simplex;;1
+
+[Rank] (rubrica 1960)
+For the sick;;Votiva IV. classis;;1
+
+[Rule]
+
+[Introitus]
+!Ps 54:2-3
+v. Hear, O God, my prayer, and despise not my supplication: be attentive to me, and hear me. (Alleluia, alleluia.)
+!Ps 54:3-4
+I am grieved in my exercise, and am troubled at the voice of the enemy, and at the tribulation of the sinner.
+&Gloria
+v. Hear, O God, my prayer, and despise not my supplication: be attentive to me, and hear me. (Alleluia, alleluia.)
+
+[Oratio]
+!For several sick persons
+Almighty and everlasting God, the eternal salvation of those who believe: hear us on behalf of Your sick servants, for whom we implore the help of Your mercy; that, their health being restored, they may give thanks to You in Your Church.
+$Per Dominum
+_
+!For one sick person
+Almighty and everlasting God, the eternal salvation of those who believe: hear us on behalf of Your sick servant, for whom we implore the help of Your mercy; that, his (her) health being restored, he (she) may give thanks to You in Your Church.
+$Per Dominum
+_
+!For one sick person near death
+Almighty and merciful God, who have bestowed on mankind both the remedies of salvation and the gifts of eternal life: look graciously upon Your servant, who is suffering from weakness of body, and refresh the soul which You have created; that at the hour of its departure it may be worthy to be presented without stain of sin to You, its Creator, by the hands of the holy Angels.
+$Per Dominum
+_
+!For several near death
+Almighty and merciful God, who have bestowed on mankind both the remedies of salvation and the gifts of eternal life: look graciously upon Your servants, who are suffering from weakness of body, and refresh the souls which You have created; that at the hour of their departure they may be worthy to be presented without stain of sin to You, their Creator, by the hands of the holy Angels.
+$Per Dominum
+
+[Lectio]
+Lesson from the Epistle of blessed James the Apostle
+!Jas 5:13-16
+Dearly beloved: Is any of you sad? Let him pray. Is he cheerful in mind? Let him sing. Is any man sick among you? Let him bring in the priests of the Church, and let them pray over him, anointing him with oil in the name of the Lord. And the prayer of faith shall save the sick man: and the Lord shall raise him up: and if he be in sins, they shall be forgiven him. Confess therefore your sins one to another: and pray one for another, that you may be saved.
+
+[Graduale]
+!Ps 6:3-4
+Have mercy on me, O Lord, for I am weak: heal me, O Lord.
+V. All my bones are troubled: and my soul is troubled exceedingly. Alleluia, alleluia.
+!Ps 101:2
+V. O Lord, hear my prayer: and let my cry come to You. Alleluia.
+
+[Tractus]
+!Ps 6:3-4
+Have mercy on me, O Lord, for I am weak: heal me, O Lord.
+V. All my bones are troubled: and my soul is troubled exceedingly.
+!Ps 30:10-11
+Have mercy on me, O Lord, for I am afflicted: my eye is troubled with wrath, my soul, and my belly.
+V. For my life is wasted with grief: and my years in sighs.
+V. My strength is weakened through poverty: and my bones are disturbed.
+
+[GradualeP]
+Alleluia, alleluia.
+!Ps 101:2
+V. O Lord, hear my prayer: and let my cry come to You. Alleluia.
+!Ps 27:7
+V. In God has my heart confided, and I have been helped: and my flesh has flourished again, and with my will I will give praise to Him. Alleluia.
+
+[Evangelium]
+Continuation ✠ of the holy Gospel according to Matthew
+!Matt 8:5-13
+At that time: When Jesus had entered into Capharnaum, there came to him a centurion, beseeching him, and saying: Lord, my servant lieth at home sick of the palsy, and is grievously tormented. And Jesus saith to him: I will come and heal him. And the centurion making answer, said: Lord, I am not worthy that thou shouldst enter under my roof: but only say the word, and my servant shall be healed. For I also am a man subject to authority, having under me soldiers; and I say to this, Go, and he goeth; and to another, Come, and he cometh; and to my servant, Do this, and he doeth it. And Jesus hearing this, marvelled; and said to them that followed him: Amen I say to you, I have not found so great faith in Israel. And I say to you that many shall come from the east and the west, and shall sit down with Abraham, and Isaac, and Jacob in the kingdom of heaven: but the children of the kingdom shall be cast out into the exterior darkness: there shall be weeping and gnashing of teeth. And Jesus said to the centurion: Go, and as thou hast believed, so be it done to thee. And the servant was healed at the same hour.
+
+[Offertorium]
+!Ps 54:2-3
+Hear, O God, my prayer, and despise not my supplication: be attentive to me, and hear me. (Alleluia.)
+
+[Secreta]
+!For several sick persons
+O God, by whose will the moments of our life run their course: receive the prayers and offerings of Your servants, for whom in their sickness we implore Your mercy; that we may rejoice over the health of those whose danger we fear.
+$Per Dominum
+_
+!For one sick person
+O God, by whose will the moments of our life run their course: receive the prayers and offerings of Your servant, for whom in his (her) sickness we implore Your mercy; that we may rejoice over the health of him (her) whose danger we fear.
+$Per Dominum
+_
+!For one sick person near death
+Receive, we beseech You, O Lord, the offering which we make to You for Your servant at the end of life: and grant that through it all his (her) sins may be cleansed; that he (she) who in this life is worn by the scourges of Your providence may in the life to come obtain eternal rest.
+$Per Dominum
+_
+!For several near death
+Receive, we beseech You, O Lord, the offering which we make to You for Your servants at the end of life: and grant that through it all their sins may be cleansed; that they who in this life are worn by the scourges of Your providence may in the life to come obtain eternal rest.
+$Per Dominum
+
+[Communio]
+!Ps 30:17-18
+Make Your face to shine upon Your servant, and save me in Your mercy: let me not be confounded, O Lord, for I have called upon You. (Alleluia.)
+
+[Postcommunio]
+!For several sick persons
+O God, the sole defence of human weakness: show the power of Your help upon Your sick servants; that, aided by Your mercy, they may be worthy to be presented sound and well in Your holy Church.
+$Per Dominum
+_
+!For one sick person
+O God, the sole defence of human weakness: show the power of Your help upon Your sick servant; that, aided by Your mercy, he (she) may be worthy to be presented sound and well in Your holy Church.
+$Per Dominum
+_
+!For one sick person near death
+We beseech Your clemency, almighty God, that by the power of this sacrament You would deign to strengthen Your servant with Your grace: that at the hour of death the adversary may not prevail against him (her), but that he (she) may be worthy to pass with Your Angels into life.
+$Per Dominum
+_
+!For several near death
+We beseech Your clemency, almighty God, that by the power of this sacrament You would deign to strengthen Your servants with Your grace: that at the hour of their death the adversary may not prevail against them, but that they may be worthy to pass with Your Angels into life.
+$Per Dominum

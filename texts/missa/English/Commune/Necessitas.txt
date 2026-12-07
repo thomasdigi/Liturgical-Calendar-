@@ -1,0 +1,70 @@
+[Officium]
+Votive Mass in any necessity
+
+[Rank]
+In any necessity;;Simplex;;1
+
+[Rank] (rubrica 1960)
+In any necessity;;Votiva IV. classis;;1
+
+[Rule]
+
+[Introitus]
+v. I am the salvation of the people, saith the Lord: in whatever tribulation they shall cry to Me, I will hear them: and I will be their Lord for ever. (Alleluia, alleluia.)
+!Ps 77:1
+Attend, O My people, to My law: incline your ears to the words of My mouth.
+&Gloria
+v. I am the salvation of the people, saith the Lord: in whatever tribulation they shall cry to Me, I will hear them: and I will be their Lord for ever. (Alleluia, alleluia.)
+
+[Oratio]
+Mercifully show us, O Lord, Your unspeakable mercy: that You may both free us from all our sins, and deliver us from the punishments which we deserve for them.
+$Per Dominum
+
+[Lectio]
+Lesson from the Prophet Jeremias
+!Jer 14:7-9
+If our iniquities have testified against us: O Lord, do it for Thy name's sake, for our rebellions are many: we have sinned against Thee. O expectation of Israel, the saviour thereof in time of trouble. But Thou, O Lord, art among us, and Thy name is called upon by us; forsake us not, O Lord our God.
+
+[Graduale]
+!Ps 43:8-9
+You have saved us, O Lord, from them that afflict us: and have put them to shame that hate us.
+V. In God shall we glory all the day long: and in Your name we will give praise for ever. Alleluia, alleluia.
+!Ps 78:9-10
+V. Forgive us our sins, O Lord, lest the Gentiles should say: Where is their God? Alleluia.
+
+[Tractus]
+!Ps 43:8-9
+You have saved us, O Lord, from them that afflict us: and have put them to shame that hate us.
+V. In God shall we glory all the day long: and in Your name we will give praise for ever.
+!Ps 24:17-18; 24:1-4
+Deliver me from my necessities, O Lord: see my abjection and my labour, and forgive me all my sins.
+V. To You, O Lord, have I lifted up my soul: in You, O my God, I put my trust; let me not be ashamed: neither let my enemies laugh at me.
+V. For none of them that wait on You shall be confounded: let all them be confounded that act unjust things without cause.
+
+[GradualeP]
+Alleluia, alleluia.
+!Ps 78:9-10
+V. Forgive us our sins, O Lord, lest the Gentiles should say: Where is their God? Alleluia.
+!Ps 30:8
+V. I will be glad and rejoice in Your mercy, for You have regarded my humility: You have saved my soul out of distresses. Alleluia.
+
+[Evangelium]
+Continuation ✠ of the holy Gospel according to Mark
+!Mark 11:22-26
+At that time: Jesus said to His disciples: Have the faith of God. Amen I say to you, that whosoever shall say to this mountain, Be thou removed and be cast into the sea, and shall not stagger in his heart, but believe, that whatsoever he saith shall be done; it shall be done unto him. Therefore I say unto you, all things, whatsoever you ask when ye pray, believe that you shall receive; and they shall come unto you. And when you shall stand to pray, forgive, if you have aught against any man; that your Father also, who is in heaven, may forgive you your sins. But if you will not forgive, neither will your Father that is in heaven forgive you your sins.
+
+[Offertorium]
+!Ps 137:7
+If I shall walk in the midst of tribulation, You will quicken me, O Lord: and You will stretch forth Your hand against the wrath of my enemies, and Your right hand shall save me. (Alleluia.)
+
+[Secreta]
+May the offering of this present gift, we beseech You, O Lord, cleanse us: and make us worthy to partake of it in holiness.
+$Per Dominum
+
+[Communio]
+!Ps 118:49-50
+Be mindful of Your word to Your servant, O Lord, in which You have given me hope: this has comforted me in my humiliation. (Alleluia.)
+
+[Postcommunio]
+Grant, we beseech You, O Lord, that, cleansed from earthly affections, we may press on towards the fulness of the heavenly sacrament, whose holy gifts we have tasted.
+$Per Dominum

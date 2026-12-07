@@ -30,6 +30,7 @@ import { initPriest } from './priest.js';
 import { initBookmarks } from './bookmarks.js';
 import { initNovenas } from './novenas.js';
 import { initChurch } from './mychurch.js';
+import { initMassForm } from './massform.js';
 import { initAnalytics, trackEvent, trackPage } from './analytics.js';
 import { initPsalms } from './psalms.js';
 import { $, isoToday, monthOf, shift, store } from './util.js';
@@ -281,7 +282,7 @@ function openFromYear(date) { state.page = 'day'; syncControls(); go(date); wind
 export let loadSeq = 0;
 
 /** The devotions in the menu. Latin names stay Latin in every language of the app. */
-export const DEVOTIONS = { rosary: 'Rosary', mercy: 'Divine Mercy', stations: 'Stations of the Cross', 'via-petri': 'Via Petri', angelus: 'Angelus', 'rubrics-mass': 'Mass rubrics', 'rubrics-office': 'Office rubrics', 'rubrics-op-mass': 'Dominican Mass rubrics', 'rubrics-monastic': 'Monastic Office rubrics', 'rubrics-office-old': 'Office rubrics (before 1955)', appendix: 'Breviary appendix' };
+export const DEVOTIONS = { rosary: 'Rosary', mercy: 'Divine Mercy', stations: 'Stations of the Cross', 'via-petri': 'Via Petri', angelus: 'Angelus', 'rubrics-mass': 'Mass rubrics', 'rubrics-office': 'Office rubrics', 'rubrics-op-mass': 'Dominican Mass rubrics', 'rubrics-monastic': 'Monastic Office rubrics', 'rubrics-office-old': 'Office rubrics (before 1955)', appendix: 'Breviary appendix', ritual: 'Blessings from the Ritual' };
 const LATIN_NAMES = new Set(['via-petri', 'angelus']);
 function renderDevotion() {
   if (!(state.devotion in DEVOTIONS)) state.devotion = 'rosary';
@@ -477,6 +478,7 @@ initBeforeOffice(() => load());
 initPriest(() => load());
 initBookmarks();
 const drawNovenaSettings = initNovenas(() => load());
+initMassForm(() => render());
 const drawChurchSettings = initChurch(() => load());
 // Hold a button: what it does (its data-tip, else its title or label, in the app's language).
 initLongPress((b) => (b.dataset.tip ? t(b.dataset.tip) : b.title || b.getAttribute('aria-label') || ''));

@@ -15,6 +15,7 @@ import { fmtDate, t } from './ui.js';
 import { showLives } from './lives.js';
 import { addMartyrologyButton, addRuleButton } from './martyrology.js';
 import { easter } from './easter.js';
+import { applyMassForm } from './massform.js';
 import { holyWeekChoiceHtml, holyWeekForm, holyWeekKey, loadOldHolyWeek, setHolyWeekForm } from './holyweek.js';
 
 /**
@@ -47,6 +48,11 @@ export async function loadPart(langId, id, cal = state.calendar, ver = state.ver
   const alt = altLangId();
   if (alt !== langId && alt !== config.fallbackLanguage && sections.some((s) => s.fallback) && built(alt, cal, ver)) {
     try { altPart = { sections: await fetchPart(alt, meta.id, cal, ver) }; } catch { altPart = null; }
+  }
+  // The Full Mass in the chosen form (Low, Sung, Solemn, Conventual; Communion of the faithful).
+  if (/^massFull/.test(meta.id)) {
+    const form = (list) => applyMassForm(list, langId);
+    return { index, part: { ...meta, sections: form(sections) }, altPart: altPart && { sections: form(altPart.sections) } };
   }
   return { index, part: { ...meta, sections }, altPart };
 }

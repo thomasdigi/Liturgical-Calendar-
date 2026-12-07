@@ -1,0 +1,86 @@
+[Officium]
+Votive Mass for the bride and bridegroom
+
+[Rank]
+For the bride and bridegroom;;Duplex;;3
+
+[Rank] (rubrica 1960)
+For the bride and bridegroom;;Votiva II. classis;;1
+
+[Rule]
+Gloria
+
+[Introitus]
+!Tob 7:15; 8:19
+v. May the God of Israel join you together: and may He be with you, Who was merciful to two only children: and now, O Lord, make them bless You more fully. (Alleluia, alleluia.)
+!Ps 127:1
+Blessed are all they that fear the Lord: that walk in His ways.
+&Gloria
+v. May the God of Israel join you together: and may He be with you, Who was merciful to two only children: and now, O Lord, make them bless You more fully. (Alleluia, alleluia.)
+
+[Oratio]
+Graciously hear us, almighty and merciful God: that what is done by our ministry may be abundantly fulfilled by Your blessing.
+$Per Dominum
+
+[Lectio]
+Lesson from the letter of St. Paul the Apostle to the Ephesians
+!Eph 5:22-33
+Brethren: Let women be subject to their husbands, as to the Lord: because the husband is the head of the wife, as Christ is the head of the church. He is the saviour of his body. Therefore as the church is subject to Christ, so also let the wives be to their husbands in all things. Husbands, love your wives, as Christ also loved the church, and delivered himself up for it: that he might sanctify it, cleansing it by the laver of water in the word of life: that he might present it to himself a glorious church, not having spot or wrinkle, or any such thing; but that it should be holy, and without blemish. So also ought men to love their wives as their own bodies. He that loveth his wife, loveth himself. For no man ever hated his own flesh; but nourisheth and cherisheth it, as also Christ doth the church: because we are members of his body, of his flesh, and of his bones. For this cause shall a man leave his father and mother, and shall cleave to his wife, and they shall be two in one flesh. This is a great sacrament; but I speak in Christ and in the church. Nevertheless let every one of you in particular love his wife as himself: and let the wife fear her husband.
+
+[Graduale]
+!Ps 127:3
+Your wife shall be as a fruitful vine, on the sides of your house.
+V. Your children as olive plants, round about your table. Alleluia, alleluia.
+!Ps 19:3
+V. May the Lord send you help from the sanctuary: and defend you out of Sion. Alleluia.
+
+[Tractus]
+!Ps 127:3
+Your wife shall be as a fruitful vine, on the sides of your house.
+V. Your children as olive plants, round about your table.
+!Ps 127:4-6
+Behold, thus shall every man be blessed that fears the Lord.
+V. May the Lord bless you out of Sion: and may you see the good things of Jerusalem all the days of your life.
+V. And may you see your children's children: peace upon Israel.
+
+[GradualeP]
+Alleluia, alleluia.
+!Ps 19:3
+V. May the Lord send you help from the sanctuary: and defend you out of Sion. Alleluia.
+!Ps 133:3
+V. May the Lord bless you out of Sion: He that made heaven and earth. Alleluia.
+
+[Evangelium]
+Continuation + of the Holy Gospel according to Matthew
+!Matt 19:3-6
+At that time, there came to Jesus the Pharisees tempting him, and saying: Is it lawful for a man to put away his wife for every cause? Who answering, said to them: Have ye not read, that he who made man from the beginning, made them male and female? And he said: For this cause shall a man leave father and mother, and shall cleave to his wife, and they two shall be in one flesh. Therefore now they are not two, but one flesh. What therefore God hath joined together, let no man put asunder.
+
+[Offertorium]
+!Ps 30:15-16
+In You, O Lord, I have hoped: I said: You are my God: my times are in Your hands. (Alleluia.)
+
+[Secreta]
+Receive, we beseech You, O Lord, the gift offered for the sacred law of marriage: and be the disposer of the work of which You are the giver.
+$Per Dominum
+_
+!After the Pater noster, before saying Libera nos, the priest, standing at the Epistle side and turned towards the bride and bridegroom kneeling before the altar, says over them the following prayers:
+v. Let us pray.
+Be favourable, O Lord, to our supplications, and graciously assist Your institutions, by which You have ordained the propagation of mankind: that what is joined together by Your authority may be preserved by Your help.
+$Per Dominum
+v. Let us pray.
+O God, Who by Your mighty power made all things out of nothing: Who, having set in order the beginnings of the universe, made for man, made to the image of God, the inseparable help of woman, so that You gave to woman's body its beginning from the flesh of man, teaching that what it had pleased You to form from one may never lawfully be put asunder: O God, Who consecrated the union of marriage by so excellent a mystery, that in the covenant of marriage You foreshadowed the sacrament of Christ and the Church: O God, by Whom woman is joined to man, and the fellowship ordained from the beginning is endowed with that blessing which alone was not taken away either by the punishment of original sin or by the sentence of the flood: look graciously upon this Your handmaid, who, about to be joined in wedlock, asks to be strengthened by Your protection: may it be to her a yoke of love and of peace: faithful and chaste may she wed in Christ, and remain a follower of holy women: may she be loving to her husband, like Rachel; wise, like Rebecca; long-lived and faithful, like Sara: may the author of sin claim nothing in her for his works: firmly bound to the faith and the commandments, may she remain: joined to one bed, may she flee all unlawful contact: may she fortify her weakness by the strength of discipline: grave in modesty, honoured for her purity, learned in heavenly doctrine: may she be fruitful in offspring, approved and innocent: and may she come to the rest of the blessed and to the kingdom of heaven: and may they both see their children's children unto the third and fourth generation, and reach the old age they desire.
+$Per eundem
+!Then the priest, returning to the middle of the altar, says Libera nos and the rest as usual; and, after he has received the Blood, he gives Communion to the bride and bridegroom, and continues the Mass.
+
+[Communio]
+!Ps 127:4; 127:6
+Behold, thus shall every man be blessed that fears the Lord: and may you see your children's children: peace upon Israel. (Alleluia.)
+
+[Postcommunio]
+We beseech You, almighty God: accompany with Your loving favour what Your providence has instituted; that You may keep in lasting peace those whom You join in lawful union.
+$Per Dominum
+_
+!After the Ite, missa est, before blessing the people, the priest turns to the bride and bridegroom and says:
+May the God of Abraham, the God of Isaac, and the God of Jacob be with you: and may He fulfil His blessing in you: that you may see your children's children unto the third and fourth generation, and afterwards have life everlasting without end: by the help of our Lord Jesus Christ, Who with the Father and the Holy Ghost lives and reigns God, world without end.
+R. Amen.
+!The priest earnestly exhorts them to remain in the fear of God and to love one another, to keep mutual faith and conjugal chastity, and to bring up their children carefully in the Catholic religion. Then he sprinkles them with holy water, and, after the Placeat tibi, sancta Trinitas, gives the blessing; and reads, as usual, the beginning of the Gospel according to John.

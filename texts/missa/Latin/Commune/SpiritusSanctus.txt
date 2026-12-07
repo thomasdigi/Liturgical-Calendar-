@@ -1,0 +1,79 @@
+[Officium]
+Missa votiva de Spiritu Sancto
+
+[Rank]
+De Spiritu Sancto;;Simplex;;1
+
+[Rule]
+Prefatio=Spiritu
+
+[Introitus]
+!Sap 1:7
+v. Spíritus Dómini replévit orbem terrárum: et hoc, quod cóntinet ómnia, sciéntiam habet vocis. (Allelúja, allelúja.)
+!Ps 67:2
+Exsúrgat Deus, et dissipéntur inimíci ejus: et fúgiant, qui odérunt eum, a fácie ejus.
+&Gloria
+v. Spíritus Dómini replévit orbem terrárum: et hoc, quod cóntinet ómnia, sciéntiam habet vocis. (Allelúja, allelúja.)
+
+[Oratio]
+Deus, qui corda fidélium Sancti Spíritus illustratióne docuísti: da nobis in eódem Spíritu recta sápere; et de ejus semper consolatióne gaudére.
+$Per Dominum eiusdem
+!Vel, ad postulandam gratiam Spiritus Sancti:
+Deus, cui omne cor patet, et omnis volúntas lóquitur, et quem nullum latet secrétum: purífica per infusiónem Sancti Spíritus cogitatiónes cordis nostri; ut te perfécte dilígere, et digne laudáre mereámur.
+$Per Dominum eiusdem
+
+[Lectio]
+@Tempora/Pasc7-2:Lectio
+
+[Graduale]
+!Ps 32:12; 32:6
+Beáta gens, cujus est Dóminus Deus eórum: pópulus, quem elégit Dóminus in hereditátem sibi.
+V. Verbo Dómini cæli firmáti sunt: et spíritu oris ejus omnis virtus eórum. Allelúja, allelúja.
+V. (Hic genuflectitur) Veni, Sancte Spíritus, reple tuórum corda fidélium: et tui amóris in eis ignem accénde. Allelúja.
+
+[Tractus]
+!Ps 32:12; 32:6
+Beáta gens, cujus est Dóminus Deus eórum: pópulus, quem elégit Dóminus in hereditátem sibi.
+V. Verbo Dómini cæli firmáti sunt: et spíritu oris ejus omnis virtus eórum.
+!Ps 103:30
+Emítte Spíritum tuum, et creabúntur: et renovábis fáciem terræ.
+V. O quam bonus et suávis est, Dómine, Spíritus tuus in nobis!
+V. (Hic genuflectitur) Veni, Sancte Spíritus, reple tuórum corda fidélium: et tui amóris in eis ignem accénde.
+
+[GradualeP]
+Allelúja, allelúja.
+!Ps 103:30
+V. Emítte Spíritum tuum, et creabúntur: et renovábis fáciem terræ. Allelúja.
+V. (Hic genuflectitur) Veni, Sancte Spíritus, reple tuórum corda fidélium: et tui amóris in eis ignem accénde. Allelúja.
+
+[Evangelium]
+@Tempora/Pasc7-0:Evangelium
+
+[Offertorium]
+@Tempora/Pasc7-0:Offertorium
+
+[Offertorium] (tempore post Septuagesimam)
+!Ps 67:29-30
+Confírma hoc, Deus, quod operátus es in nobis: a templo tuo, quod est in Jerúsalem, tibi ófferent reges múnera.
+
+[Secreta]
+Múnera, quǽsumus, Dómine, obláta sanctífica: et corda nostra Sancti Spíritus illustratióne emúnda.
+$Per Dominum eiusdem
+!Vel, ad postulandam gratiam Spiritus Sancti:
+Hæc oblátio, quǽsumus, Dómine, cordis nostri máculas emúndet: ut Sancti Spíritus digna efficiátur habitátio.
+$Per Dominum eiusdem
+
+[Communio]
+!Act 2:2; 2:4
+Factus est repénte de cælo sonus, tamquam adveniéntis spíritus veheméntis, ubi erant sedéntes: et repléti sunt omnes Spíritu Sancto, loquéntes magnália Dei, allelúja.
+
+[Communio] (tempore post Septuagesimam)
+!Act 2:2; 2:4
+Factus est repénte de cælo sonus, tamquam adveniéntis spíritus veheméntis, ubi erant sedéntes: et repléti sunt omnes Spíritu Sancto, loquéntes magnália Dei.
+
+[Postcommunio]
+Sancti Spíritus, Dómine, corda nostra mundet infúsio: et sui roris íntima aspersióne fecúndet.
+$Per Dominum eiusdem
+!Vel, ad postulandam gratiam Spiritus Sancti:
+Concéde, quǽsumus, omnípotens Deus, Sanctum nos Spíritum votis promeréri sédulis: quaténus, ejus grátia, et ab ómnibus liberémur tentatiónibus, et peccatórum nostrórum indulgéntiam percípere mereámur.
+$Per Dominum eiusdem

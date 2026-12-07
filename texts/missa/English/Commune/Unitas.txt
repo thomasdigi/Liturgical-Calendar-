@@ -1,0 +1,71 @@
+[Officium]
+Votive Mass for the unity of the Church
+
+[Rank]
+For the unity of the Church;;Simplex;;1
+
+[Rank] (rubrica 1960)
+For the unity of the Church;;Votiva IV. classis;;1
+
+[Rule]
+
+[Introitus]
+!Ps 105:47
+v. Save us, O Lord our God, and gather us from among the nations: that we may give thanks to Your holy name, and may glory in Your praise. (Alleluia, alleluia.)
+!Ps 105:1
+Give glory to the Lord, for He is good: for His mercy endureth for ever.
+&Gloria
+v. Save us, O Lord our God, and gather us from among the nations: that we may give thanks to Your holy name, and may glory in Your praise. (Alleluia, alleluia.)
+
+[Oratio]
+O God, who set right what has gone astray, gather what is scattered, and keep what You have gathered: we beseech You, mercifully pour out upon the Christian people the grace of union with You; that, putting away division and uniting themselves to the true shepherd of Your Church, they may be able to serve You worthily.
+$Per Dominum
+
+[Lectio]
+Lesson from the Epistle of blessed Paul the Apostle to the Ephesians
+!Eph 4:1-7; 13-21
+Brethren: I beseech you that you walk worthy of the vocation in which you are called, with all humility and mildness, with patience, supporting one another in charity, careful to keep the unity of the Spirit in the bond of peace. One body and one Spirit, as you are called in one hope of your calling. One Lord, one faith, one baptism. One God and Father of all, who is above all, and through all, and in us all. But to every one of us is given grace, according to the measure of the giving of Christ: until we all meet into the unity of faith, and of the knowledge of the Son of God, unto a perfect man, unto the measure of the age of the fulness of Christ: that henceforth we be no more children tossed to and fro, and carried about with every wind of doctrine by the wickedness of men, by cunning craftiness, by which they lie in wait to deceive. But doing the truth in charity, we may in all things grow up in him who is the head, even Christ: from whom the whole body, being compacted and fitly joined together by what every joint supplieth, according to the operation in the measure of every part, maketh increase of the body, unto the edifying of itself in charity. This then I say and testify in the Lord, that henceforward you walk not as also the Gentiles walk in the vanity of their mind, having their understanding darkened, being alienated from the life of God through the ignorance that is in them, because of the blindness of their hearts, who despairing, have given themselves up to lasciviousness, unto the working of all uncleanness, unto covetousness. But you have not so learned Christ: if so be that you have heard him, and have been taught in him, as the truth is in Christ Jesus our Lord.
+
+[Graduale]
+!Ps 121:6-7
+Pray for the things that are for the peace of Jerusalem: and abundance for them that love you.
+V. Let peace be in your strength: and abundance in your towers. Alleluia, alleluia.
+!Ps 147:12
+V. Praise the Lord, O Jerusalem: praise your God, O Sion. Alleluia.
+
+[Tractus]
+!Ps 121:6-7
+Pray for the things that are for the peace of Jerusalem: and abundance for them that love you.
+V. Let peace be in your strength: and abundance in your towers.
+!Ps 75:2-4
+In Judea God is known: His name is great in Israel.
+V. And His place is in peace: and His abode in Sion.
+V. There has He broken the powers of bows, the shield, the sword, and the battle.
+
+[GradualeP]
+Alleluia, alleluia.
+!Ps 147:12
+V. Praise the Lord, O Jerusalem: praise your God, O Sion. Alleluia.
+!Ps 147:14
+V. Who has placed peace in your borders, and fills you with the fat of corn. Alleluia.
+
+[Evangelium]
+Continuation ✠ of the holy Gospel according to John
+!John 17:1; 11-23
+At that time: Jesus, lifting up His eyes to heaven, said: Holy Father, keep them in thy name whom thou hast given me; that they may be one, as we also are. While I was with them, I kept them in thy name. Those whom thou gavest me have I kept; and none of them is lost, but the son of perdition, that the scripture may be fulfilled. And now I come to thee; and these things I speak in the world, that they may have my joy filled in themselves. I have given them thy word, and the world hath hated them, because they are not of the world, as I also am not of the world. I pray not that thou shouldst take them out of the world, but that thou shouldst keep them from evil. They are not of the world, as I also am not of the world. Sanctify them in truth. Thy word is truth. As thou hast sent me into the world, I also have sent them into the world. And for them do I sanctify myself, that they also may be sanctified in truth. And not for them only do I pray, but for them also who through their word shall believe in me; that they all may be one, as thou, Father, in me, and I in thee; that they also may be one in us; that the world may believe that thou hast sent me. And the glory which thou hast given me, I have given to them; that they may be one, as we also are one: I in them, and thou in me; that they may be made perfect in one.
+
+[Offertorium]
+!Rom 15:5-6
+May God grant you to be of one mind one towards another: that with one mind and with one mouth you may glorify our God. (Alleluia.)
+
+[Secreta]
+Sanctify, O Lord, these gifts offered to You for the union of the Christian people: and through them grant us the gifts of unity and peace in Your Church.
+$Per Dominum
+
+[Communio]
+!1 Cor 10:17
+We being many are one bread, one body: all that partake of one bread and of one chalice. (Alleluia.)
+
+[Postcommunio]
+May this holy communion which we have received, O Lord, as it foreshadows the union of the faithful in You, so, we beseech You, work the effect of unity in Your Church.
+$Per Dominum
