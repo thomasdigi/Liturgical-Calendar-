@@ -68,5 +68,11 @@ describe('votive Masses through the year', () => {
     expect(plain(pas.sections[0].vernacular)).toMatch(/humbled himself unto death/);
     expect(plain(pas.sections[0].latin)).not.toMatch(/moretemm|susper/);
   }, 120_000);
-});
 
+  it('no Creed in votive Masses of the 2nd to 4th class (1960 rubrics n. 476)', async () => {
+    for (const id of ['bvm-advent', 'bvm-pentecost', 'pope', 'first-friday', 'first-saturday', 'c8'] as const) await buildVotiveMass(id, '1962', 'en', { refresh: true });
+    const has = (id: string) => read(id).sections.some((s: { heading: { latin: string } }) => s.heading.latin === 'Credo');
+    for (const id of ['bvm-advent', 'bvm-pentecost', 'pope', 'first-friday', 'first-saturday']) expect(has(id), id).toBe(false);
+    expect(has('c8')).toBe(true); // the dedication of a church: a feast of the 1st class
+  }, 120_000);
+});
