@@ -12,6 +12,7 @@ import { renderSacristan } from './sacristan.js';
 import { renderWheel } from './wheel.js';
 import { initYear, renderYear } from './yearpage.js';
 import { renderFeast } from './feastpage.js';
+import { initSaints, renderSaint, renderSaints } from './saintspage.js';
 import { initOffline, offlineHint, syncNetState } from './offline.js';
 import { scrollToTarget } from './outline.js';
 import { initSettings, syncSettingsText } from './settings.js';
@@ -145,8 +146,12 @@ export async function init() {
     state.page = e.detail.page;
     if (e.detail.devotion) { state.devotion = e.detail.devotion; state.appendix = e.detail.appendix ?? ''; }
     if (e.detail.votive !== undefined) state.votive = e.detail.votive;
+    if (e.detail.saint) state.saint = e.detail.saint;
     syncControls(); load(); window.scrollTo(0, 0);
   });
+  // A saint's page opens a day (its Office and Mass).
+  window.addEventListener('open-day', (e) => openFromYear(e.detail.date));
+  initSaints();
   // Top bar: Today goes back to today's texts from any page.
   $('appbar-today').onclick = () => {
     const was = state.page;
@@ -320,6 +325,8 @@ export async function load() {
   if (state.page === 'year') { renderYear(openFromYear); return; }
   if (state.page === 'feast') { renderFeast(); return; }
   if (state.page === 'votive') { renderVotive(); return; }
+  if (state.page === 'saints') { renderSaints(); return; }
+  if (state.page === 'saint') { renderSaint(); return; }
   renderWeek();
   const shown = shownLangId();
   const stopSkeleton = skeletonAfter($('text'));

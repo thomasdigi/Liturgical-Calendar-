@@ -29,7 +29,11 @@ let names = null;
 const loadNames = () => (names ??= fetch('lives/names.json').then((r) => (r.ok ? r.json() : [])).catch(() => { names = null; return []; }));
 const days = new Map();
 const loadDay = (md) => {
-  if (!days.has(md)) days.set(md, fetch(`lives/${md}.json`).then((r) => (r.ok ? r.json() : [])).catch(() => { days.delete(md); return []; }));
+  if (!days.has(md)) {
+    days.set(md, fetch(`lives/${md}.json`).then((r) => (r.ok ? r.json() : []))
+      .then((list) => list.map((x, i) => Object.assign(x, { ref: `${md}#${i}` }))) // its place, for the saint's page
+      .catch(() => { days.delete(md); return []; }));
+  }
   return days.get(md);
 };
 
@@ -124,20 +128,34 @@ export async function showLives(day, header) {
   if (mine !== seq) return;
   const btn = $('life-btn');
   const first = list.findIndex((x) => hasLife(x.saint));
-  btn.disabled = first < 0;
-  btn.title = first < 0 ? t('No life of a saint for this day.') : '';
+  // No life of any saint of the day: no button.
+  if (first < 0) { line.hidden = true; line.innerHTML = ''; return; }
+  btn.disabled = false;
   btn.onclick = () => openLives(list, first);
+}
+
+/** The saint at `ref` ("12-06#0"), or null. */
+export async function saintAt(ref) {
+  const [md, n] = String(ref).split('#');
+  if (!/^\d\d-\d\d$/.test(md)) return null;
+  return (await loadDay(md))[+n] ?? null;
+}
+
+/** Open the life of one saint (from the saint's page), in the source `src` if given. */
+export function openLife(saint, label, src) {
+  openLives([{ label, latin: false, saint }], 0, src);
 }
 
 let latin = false;
 let source = 'roman';
-function openLives(list, i) {
+function openLives(list, i, src = '') {
   const dlg = $('life-dialog');
   latin = isLatin();
-  source = '';
-  // The other saints of the day, at the bottom: those with no life can't be chosen.
-  $('life-other').innerHTML = list.map((x, n) =>
-    `<option value="${n}"${hasLife(x.saint) ? '' : ' disabled'}${x.latin ? ' lang="la"' : ''}>${esc(x.label)}${hasLife(x.saint) ? '' : ` — ${esc(t('no biography'))}`}</option>`).join('');
+  source = src;
+  // The other saints of the day, at the bottom: only those with a life.
+  $('life-other').innerHTML = list.map((x, n) => (hasLife(x.saint)
+    ? `<option value="${n}"${x.latin ? ' lang="la"' : ''}>${esc(x.label)}</option>` : '')).join('');
+  $('life-other').closest('label, .life-other, div')?.toggleAttribute('hidden', list.filter((x) => hasLife(x.saint)).length < 2);
   $('life-other').value = String(i);
   $('life-other').onchange = () => { source = ''; show(list[+$('life-other').value]); };
   show(list[i]);
@@ -171,14 +189,13 @@ function show(item) {
     const own = OWN[state.version] ?? 'roman';
     source = [own, ...SOURCES.map((s) => s.id)].find((id) => available(saint, id));
   }
-  // The sources: a button each, grey when the saint has no life there; "only in Latin" under it.
+  // The sources the saint has a life in (the others are not shown); "only in Latin" under it.
   const L = shownLangId();
-  $('life-sources').innerHTML = SOURCES.filter((s) => !saint[s.id]?.hidden).map((s) => {
-    const ok = available(saint, s.id);
-    const langs = ok ? langsOf(saint, s.id) : [];
-    const only = !ok || isLatin() ? '' : langs.every((l) => l === 'la') ? t('only in Latin')
+  $('life-sources').innerHTML = SOURCES.filter((s) => !saint[s.id]?.hidden && available(saint, s.id)).map((s) => {
+    const langs = langsOf(saint, s.id);
+    const only = isLatin() ? '' : langs.every((l) => l === 'la') ? t('only in Latin')
       : s.id === 'butler' && !L.startsWith('en') ? t('only in English') : '';
-    return `<div class="life-src"><button type="button" data-src="${s.id}" aria-pressed="${s.id === source}"${ok ? '' : ' disabled'}>${esc(t(s.label))}</button>${only ? `<small>${esc(only)}</small>` : ''}</div>`;
+    return `<div class="life-src"><button type="button" data-src="${s.id}" aria-pressed="${s.id === source}">${esc(t(s.label))}</button>${only ? `<small>${esc(only)}</small>` : ''}</div>`;
   }).join('');
   $('life-sources').querySelectorAll('[data-src]').forEach((b) => { b.onclick = () => { source = b.dataset.src; show(item); }; });
 
@@ -204,6 +221,14 @@ function show(item) {
   $('life-title').lang = useLatin ? 'la' : '';
   $('life-body').innerHTML = `${html}<p class="hint">${esc(t(src.note))}</p>`;
   $('life-body').scrollTop = 0;
+  // The saint's page (menu → Saints), when not already on it.
+  const page = $('life-page');
+  page.hidden = !saint.ref || state.page === 'saint';
+  page.onclick = () => {
+    const dlg = $('life-dialog');
+    if (dlg.close) dlg.close(); else dlg.removeAttribute('open');
+    window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'saint', saint: saint.ref } }));
+  };
   // Latin or the language shown (the Breviaries and the Martyrology, when both are there).
   const btn = $('life-lang');
   btn.hidden = isLatin() || source === 'butler' || onlyLatin;
