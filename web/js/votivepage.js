@@ -34,7 +34,7 @@ let seq = 0;
 /** The list of votive Masses (the page the menu opens). */
 const LIST = [
   ['Votive Masses of the week', ['trinity', 'angels', 'joseph', 'peter-paul', 'apostles', 'apostle', 'holy-ghost', 'eucharist', 'high-priest', 'cross', 'passion', 'sacred-heart', 'bvm', 'immaculate-heart']],
-  ['Votive Masses for various needs', ['propaganda', 'pope']],
+  ['Votive Masses for various needs', ['eligendo', 'pope', 'sponsis', 'profession', 'profession-sisters', 'vocations', 'vocations-keep', 'vocations-religious', 'propaganda', 'defence', 'unity', 'war', 'peace', 'pestilence', 'forgiveness', 'pilgrims', 'sick', 'good-death', 'necessity', 'thanksgiving']],
   ['Masses of the Saints (the Commons)', ['c2', 'c2-1', 'c2a', 'c2a-1', 'c2b', 'c2p', 'c3', 'c3a', 'c3a-1', 'c3b', 'c3p', 'c4', 'c4-1', 'c4a', 'c4b', 'c5', 'c5-1', 'c5a', 'c5b', 'c6', 'c6-1', 'c6a', 'c6a-1', 'c6b', 'c7', 'c7a', 'c7b', 'c8']],
   ['Masses for the Dead', ['requiem', 'souls-1', 'souls-2', 'souls-3']],
 ];
@@ -47,6 +47,11 @@ function deadIntro() {
     ${li('Anniversary, and the 3rd, 7th and 30th day: on days of the III and IV class, or the next free day.', '416–419')}
     ${li('The daily Mass for the dead: on ferias of the IV class outside Christmastide; in the eight days after All Souls, also on days of the III class.', '422–423')}
     </ul><p>${esc(t('The Sacristan page shows which of these today allows. The Masses for the day of death and for anniversaries have their own texts in the Missal, which are not in the app yet.'))}</p></div>`;
+}
+
+/** The rules for the votive Masses for various needs (1962 Missal). */
+function needsIntro() {
+  return `<div class="vt-intro"><p>${esc(t('Said for a need, on days the rubrics allow. No Creed; no Gloria, except in the Nuptial Mass and the Masses of religious profession, which the Missal gives with the Gloria.'))}</p></div>`;
 }
 
 const DAYS = ['', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
@@ -65,7 +70,7 @@ function renderList() {
   // The day of the week the Missal gives each votive Mass of the week (Our Lady: Saturday).
   const day = (id) => { const d = id === 'bvm' ? 6 : config.votiveMasses?.find((m) => m.id === id)?.day; return d ? t(DAYS[d]) : ''; };
   const name = (id) => (day(id) ? `<span class="vt-name">${esc(label(id))}<small>${esc(day(id))}</small></span>` : esc(label(id)));
-  $('votive-list').innerHTML = LIST.map(([head, ids]) => `<h2>${esc(t(head))}</h2>${head === 'Masses for the Dead' ? deadIntro() : ''}${head === 'Votive Masses of the week' ? weekIntro() : ''}<ul>${ids.map((id) =>
+  $('votive-list').innerHTML = LIST.map(([head, ids]) => `<h2>${esc(t(head))}</h2>${head === 'Masses for the Dead' ? deadIntro() : ''}${head === 'Votive Masses of the week' ? weekIntro() : ''}${head === 'Votive Masses for various needs' ? needsIntro() : ''}<ul>${ids.map((id) =>
     `<li><button type="button" data-open-votive="${id}">${name(id)}<span aria-hidden="true">›</span></button></li>`).join('')}</ul>`).join('');
 }
 

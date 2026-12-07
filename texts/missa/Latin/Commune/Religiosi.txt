@@ -1,0 +1,71 @@
+[Officium]
+Missa votiva ad vocationes religiosas petendas et fovendas
+
+[Rank]
+Ad vocationes religiosas petendas et fovendas;;Simplex;;1
+
+[Rank] (rubrica 1960)
+Ad vocationes religiosas petendas et fovendas;;Votiva IV. classis;;1
+
+[Rule]
+
+[Introitus]
+!Ps 79:15-16
+v. Réspice de cælo et vide, et vísita víneam istam: et pérfice eam, quam plantávit déxtera tua. (Allelúja, allelúja.)
+!Ps 79:2
+Qui regis Israël, inténde: qui dedúcis velut ovem Joseph.
+&Gloria
+v. Réspice de cælo et vide, et vísita víneam istam: et pérfice eam, quam plantávit déxtera tua. (Allelúja, allelúja.)
+
+[Oratio]
+Famíliam tuam, quǽsumus, Dómine, propítius réspice et nova prole semper amplífica: ut et fílios suos ad propósitam sanctitátem perdúcere, et aliórum salútem efficáciter váleat procuráre.
+$Per Dominum
+
+[Lectio]
+Léctio Epístolæ beáti Pauli Apóstoli ad Ephésios
+!Eph 4:1-6; 23-24
+Fratres: Óbsecro vos ego vinctus in Dómino, ut digne ambulétis vocatióne, qua vocáti estis, cum omni humilitáte et mansuetúdine, cum patiéntia, supportántes ínvicem in caritáte, sollíciti serváre unitátem spíritus in vínculo pacis. Unum corpus, et unus spíritus, sicut vocáti estis in una spe vocatiónis vestræ. Unus Dóminus, una fides, unum baptísma. Unus Deus, et Pater ómnium, qui est super omnes, et per ómnia, et in ómnibus nobis. Renovámini autem spíritu mentis vestræ, et indúite novum hóminem, qui secúndum Deum creátus est in justítia et sanctitáte veritátis.
+
+[Graduale]
+!Ps 99:2-3
+Servíte Dómino in lætítia: introíte in conspéctu ejus in exsultatióne.
+V. Scitóte quóniam Dóminus ipse est Deus: ipse fecit nos, et non ipsi nos. Allelúja, allelúja.
+!Ps 113:15
+V. Benedícti vos a Dómino, qui fecit cælum et terram. Allelúja.
+
+[Tractus]
+!Ps 99:2-3
+Servíte Dómino in lætítia: introíte in conspéctu ejus in exsultatióne.
+V. Scitóte quóniam Dóminus ipse est Deus: ipse fecit nos, et non ipsi nos.
+!Ps 121:6; 8-9
+Rogáte quæ ad pacem sunt Jerúsalem: et abundántia diligéntibus te.
+V. Propter fratres meos et próximos meos loquébar pacem de te.
+V. Propter domum Dómini Dei nostri quæsívi bona tibi.
+
+[GradualeP]
+Allelúja, allelúja.
+!Ps 113:15
+V. Benedícti vos a Dómino, qui fecit cælum et terram. Allelúja.
+!Ps 32:12
+V. Beáta gens, cujus est Dóminus Deus, pópulus quem elégit in hereditátem sibi. Allelúja.
+
+[Evangelium]
+Sequéntia ✠ sancti Evangélii secúndum Lucam
+!Luc 9:57-62
+In illo témpore: Ambulántibus discípulis in via, dixit quidam ad Jesum: Sequar te quocúmque íeris. Dixit illi Jesus: Vulpes fóveas habent, et vólucres cæli nidos; Fílius autem hóminis non habet ubi caput reclínet. Ait autem ad álterum: Séquere me. Ille autem dixit: Dómine, permítte mihi primum ire, et sepelíre patrem meum. Dixítque ei Jesus: Sine ut mórtui sepéliant mórtuos suos; tu autem vade, et annúntia regnum Dei. Et ait alter: Sequar te, Dómine, sed permítte mihi primum renuntiáre his quæ domi sunt. Ait ad illum Jesus: Nemo mittens manum suam ad arátrum, et respíciens retro, aptus est regno Dei.
+
+[Offertorium]
+!Ps 42:4
+Introíbo ad altáre Dei: ad Deum qui lætíficat juventútem meam. (Allelúja.)
+
+[Secreta]
+Sacrifícium nostræ devotiónis, quod tibi, Dómine, offérimus, benígnus assúme: ut família tua fidéliter tibi servíre mereátur, et nova semper accípiat increménta.
+$Per Dominum
+
+[Communio]
+!Ps 132:1; 132:3
+Ecce quam bonum et quam jucúndum habitáre fratres in unum: quóniam illic mandávit Dóminus benedictiónem. (Allelúja.)
+
+[Postcommunio]
+Hujus, Dómine, virtúte sacraménti, da nobis, quǽsumus, perseverántem in tua voluntáte famulátum: ut in diébus nostris, et mérito et número, família tibi sérviens augeátur.
+$Per Dominum

@@ -1,0 +1,71 @@
+[Officium]
+Missa votiva pro Ecclesiæ defensione
+
+[Rank]
+Pro Ecclesiæ defensione;;Simplex;;1
+
+[Rank] (rubrica 1960)
+Pro Ecclesiæ defensione;;Votiva IV. classis;;1
+
+[Rule]
+
+[Introitus]
+!Ps 43:23-24; 43:25-26
+v. Exsúrge, quare obdórmis, Dómine? exsúrge, et ne repéllas in finem: quare fáciem tuam avértis, oblivísceris tribulatiónem nostram? Adhǽsit in terra venter noster: exsúrge, Dómine, ádjuva nos, et líbera nos. (Allelúja, allelúja.)
+!Ps 43:2
+Deus, áuribus nostris audívimus: patres nostri annuntiavérunt nobis.
+&Gloria
+v. Exsúrge, quare obdórmis, Dómine? exsúrge, et ne repéllas in finem: quare fáciem tuam avértis, oblivísceris tribulatiónem nostram? Adhǽsit in terra venter noster: exsúrge, Dómine, ádjuva nos, et líbera nos. (Allelúja, allelúja.)
+
+[Oratio]
+Omnípotens sempitérne Deus, in cujus manu sunt ómnium potestátes et ómnium jura regnórum: réspice in auxílium christianórum; ut gentes paganórum, quæ in sua feritáte confídunt, déxteræ tuæ poténtia conterántur.
+$Per Dominum
+
+[Lectio]
+Léctio libri Esther
+!Esth 13:8-11; 15-17
+In diébus illis: Orávit Mardochǽus ad Dóminum, dicens: Dómine, Dómine Rex omnípotens, in ditióne enim tua cuncta sunt pósita, et non est qui possit tuæ resístere voluntáti, si decréveris salváre Israël. Tu fecísti cælum et terram, et quidquid cæli ámbitu continétur. Dóminus ómnium es, nec est qui resístat majestáti tuæ. Et nunc, Dómine Rex, Deus Abraham, miserére pópuli tui, quia volunt nos inimíci nostri pérdere, et hereditátem tuam delére. Ne despícias partem tuam, quam redemísti tibi de Ægýpto. Exáudi deprecatiónem meam, et propítius esto sorti et funículo tuo, et convérte luctum nostrum in gáudium, ut vivéntes laudémus nomen tuum, Dómine, et ne claudas ora te canéntium, Dómine Deus noster.
+
+[Graduale]
+!Ps 82:19; 82:14
+Sciant gentes, quóniam nomen tibi Deus: tu solus Altíssimus super omnem terram.
+V. Deus meus, pone illos ut rotam, et sicut stípulam ante fáciem venti. Allelúja, allelúja.
+!Ps 79:3
+V. Éxcita, Dómine, poténtiam tuam, et veni: ut salvos fácias nos. Allelúja.
+
+[Tractus]
+!Ps 82:19; 82:14
+Sciant gentes, quóniam nomen tibi Deus: tu solus Altíssimus super omnem terram.
+V. Deus meus, pone illos ut rotam, et sicut stípulam ante fáciem venti.
+!Ps 78:9-11
+Adjuva nos, Deus salutáris noster: et propter honórem nóminis tui, Dómine, líbera nos: et propítius esto peccátis nostris, propter nomen tuum.
+V. Ne quando dicant gentes: Ubi est Deus eórum? et innotéscat in natiónibus coram óculis nostris.
+V. Víndica sánguinem servórum tuórum, qui effúsus est: intret in conspéctu tuo gémitus compeditórum.
+
+[GradualeP]
+Allelúja, allelúja.
+!Ps 79:3
+V. Éxcita, Dómine, poténtiam tuam, et veni: ut salvos fácias nos. Allelúja.
+!Ps 79:15-16
+V. Deus virtútum, convértere, réspice de cælo, et vide, et vísita víneam istam: et pérfice eam, quam plantávit déxtera tua. Allelúja.
+
+[Evangelium]
+Sequéntia ✠ sancti Evangélii secúndum Lucam
+!Luc 11:5-13
+In illo témpore: Dixit Jesus discípulis suis: Quis vestrum habébit amícum, et ibit ad illum média nocte, et dicet illi: Amíce, cómmoda mihi tres panes, quóniam amícus meus venit de via ad me, et non hábeo quod ponam ante illum: et ille deíntus respóndens, dicat: Noli mihi moléstus esse, jam óstium clausum est, et púeri mei mecum sunt in cubíli, non possum súrgere et dare tibi. Et si ille perseveráverit pulsans: dico vobis, et si non dabit illi surgens eo quod amícus ejus sit, propter improbitátem tamen ejus surget, et dabit illi quotquot habet necessários. Et ego dico vobis: Pétite, et dábitur vobis: quǽrite, et inveniétis: pulsáte, et aperiétur vobis. Omnis enim qui petit, áccipit: et qui quærit, invénit: et pulsánti aperiétur. Quis autem ex vobis patrem petit panem: numquid lápidem dabit illi? Aut piscem: numquid pro pisce serpéntem dabit illi? Aut si petíerit ovum: numquid pórriget illi scorpiónem? Si ergo vos, cum sitis mali, nostis bona data dare fíliis vestris: quanto magis Pater vester de cælo dabit spíritum bonum peténtibus se?
+
+[Offertorium]
+!Ps 17:28; 17:32
+Pópulum húmilem salvum fácies: et óculos superbórum humiliábis: quóniam quis Deus præter te, Dómine? (Allelúja.)
+
+[Secreta]
+Sacrifícium, Dómine, quod immolámus, inténde: ut propugnatóres tuos ab omni éruas paganórum nequítia, et in tuæ protectiónis securitáte constítuas.
+$Per Dominum
+
+[Communio]
+!Ps 118:81; 118:84; 118:86
+In salutári tuo ánima mea, et in verbum tuum sperávi: quando fácies de persequéntibus me judícium? Iníqui persecúti sunt me, ádjuva me, Dómine Deus meus. (Allelúja.)
+
+[Postcommunio]
+Protéctor noster, áspice, Deus: et propugnatóres tuos a paganórum defénde perículis; ut, omni perturbatióne submóta, líberis tibi méntibus desérviant.
+$Per Dominum

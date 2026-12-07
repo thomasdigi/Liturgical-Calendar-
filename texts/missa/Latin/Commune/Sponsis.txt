@@ -1,0 +1,86 @@
+[Officium]
+Missa votiva pro sponsis
+
+[Rank]
+Pro sponsis;;Duplex;;3
+
+[Rank] (rubrica 1960)
+Pro sponsis;;Votiva II. classis;;1
+
+[Rule]
+Gloria
+
+[Introitus]
+!Tob 7:15; 8:19
+v. Deus Israël conjúngat vos: et ipse sit vobíscum, qui misértus est duóbus únicis: et nunc, Dómine, fac eos plénius benedícere te. (Allelúja, allelúja.)
+!Ps 127:1
+Beáti omnes, qui timent Dóminum: qui ámbulant in viis ejus.
+&Gloria
+v. Deus Israël conjúngat vos: et ipse sit vobíscum, qui misértus est duóbus únicis: et nunc, Dómine, fac eos plénius benedícere te. (Allelúja, allelúja.)
+
+[Oratio]
+Exáudi nos, omnípotens et miséricors Deus: ut, quod nostro ministrátur offício, tua benedictióne pótius impleátur.
+$Per Dominum
+
+[Lectio]
+Léctio Epístolæ beáti Pauli Apóstoli ad Ephésios
+!Eph 5:22-33
+Fratres: Mulíeres viris suis súbditæ sint, sicut Dómino: quóniam vir caput est mulíeris, sicut Christus caput est Ecclésiæ: ipse, salvátor córporis ejus. Sed sicut Ecclésia subjécta est Christo, ita et mulíeres viris suis in ómnibus. Viri, dilígite uxóres vestras, sicut et Christus diléxit Ecclésiam, et seípsum trádidit pro ea, ut illam sanctificáret, mundans lavácro aquæ in verbo vitæ, ut exhibéret ipse sibi gloriósam Ecclésiam, non habéntem máculam, aut rugam, aut áliquid hujúsmodi, sed ut sit sancta et immaculáta. Ita et viri debent dilígere uxóres suas, ut córpora sua. Qui suam uxórem díligit, seípsum díligit. Nemo enim umquam carnem suam ódio hábuit: sed nutrit et fovet eam, sicut et Christus Ecclésiam: quia membra sumus córporis ejus, de carne ejus et de óssibus ejus. Propter hoc relínquet homo patrem et matrem suam, et adhærébit uxóri suæ: et erunt duo in carne una. Sacraméntum hoc magnum est, ego autem dico in Christo et in Ecclésia. Verúmtamen et vos sínguli, unusquísque uxórem suam sicut seípsum díligat: uxor autem tímeat virum suum.
+
+[Graduale]
+!Ps 127:3
+Uxor tua sicut vitis abúndans in latéribus domus tuæ.
+V. Fílii tui sicut novéllæ olivárum in circúitu mensæ tuæ. Allelúja, allelúja.
+!Ps 19:3
+V. Mittat vobis Dóminus auxílium de sancto: et de Sion tueátur vos. Allelúja.
+
+[Tractus]
+!Ps 127:3
+Uxor tua sicut vitis abúndans in latéribus domus tuæ.
+V. Fílii tui sicut novéllæ olivárum in circúitu mensæ tuæ.
+!Ps 127:4-6
+Ecce sic benedicétur omnis homo, qui timet Dóminum.
+V. Benedícat tibi Dóminus ex Sion: et vídeas bona Jerúsalem ómnibus diébus vitæ tuæ.
+V. Et vídeas fílios filiórum tuórum: pax super Israël.
+
+[GradualeP]
+Allelúja, allelúja.
+!Ps 19:3
+V. Mittat vobis Dóminus auxílium de sancto: et de Sion tueátur vos. Allelúja.
+!Ps 133:3
+V. Benedícat vobis Dóminus ex Sion: qui fecit cælum et terram. Allelúja.
+
+[Evangelium]
+Sequéntia ++ sancti Evangélii secúndum Matthǽum
+!Matt 19:3-6
+In illo témpore: Accessérunt ad Jesum pharisǽi tentántes eum, et dicéntes: Si licet hómini dimíttere uxórem suam quacúmque ex causa? Qui respóndens, ait eis: Non legístis, quia qui fecit hóminem ab inítio, másculum et féminam fecit eos? et dixit: Propter hoc dimíttet homo patrem et matrem, et adhærébit uxóri suæ, et erunt duo in carne una. Itaque jam non sunt duo, sed una caro. Quod ergo Deus conjúnxit, homo non séparet.
+
+[Offertorium]
+!Ps 30:15-16
+In te sperávi, Dómine: dixi: Tu es Deus meus: in mánibus tuis témpora mea. (Allelúja.)
+
+[Secreta]
+Súscipe, quǽsumus, Dómine, pro sacra connúbii lege munus oblátum: et, cujus largítor es óperis, esto dispósitor.
+$Per Dominum
+_
+!Dicto Pater noster, sacerdos, antequam dicat Libera nos, stans in latere Epistolæ versus sponsos ante altare genuflexos, dicit super eos sequentes orationes:
+v. Orémus.
+Propitiáre, Dómine, supplicatiónibus nostris, et institútis tuis, quibus propagatiónem humáni géneris ordinásti, benígnus assíste: ut, quod te auctóre júngitur, te auxiliánte servétur.
+$Per Dominum
+v. Orémus.
+Deus, qui potestáte virtútis tuæ de níhilo cuncta fecísti: qui, dispósitis universitátis exórdiis, hómini, ad imáginem Dei facto, ídeo inseparábile mulíeris adjutórium condidísti, ut femíneo córpori de viríli dares carne princípium, docens, quod ex uno placuísset ínstitui, numquam licére disjúngi: Deus, qui tam excellénti mystério conjugálem cópulam consecrásti, ut Christi et Ecclésiæ sacraméntum præsignáres in fœdere nuptiárum: Deus, per quem múlier júngitur viro, et socíetas principáliter ordináta ea benedictióne donátur, quæ sola nec per originális peccáti pœnam nec per dilúvii est abláta senténtiam: réspice propítius super hanc fámulam tuam, quæ, maritáli jungénda consórtio, tua se éxpetit protectióne muníri: sit in ea jugum dilectiónis et pacis: fidélis et casta nubat in Christo, imitatríxque sanctárum permáneat feminárum: sit amábilis viro suo, ut Rachel: sápiens, ut Rebécca: longǽva et fidélis, ut Sara: nihil in ea ex áctibus suis ille auctor prævaricatiónis usúrpet: nexa fídei mandatísque permáneat: uni thoro juncta, contáctus illícitos fúgiat: múniat infirmitátem suam róbore disciplínæ: sit verecúndia gravis, pudóre venerábilis, doctrínis cæléstibus erudíta: sit fecúnda in sóbole, sit probáta et ínnocens: et ad beatórum réquiem atque ad cæléstia regna pervéniat: et vídeant ambo fílios filiórum suórum usque in tértiam et quartam generatiónem, et ad optátam pervéniant senectútem.
+$Per eundem
+!Tunc sacerdos reversus ad medium altaris dicit Libera nos, et reliqua more solito; et, postquam sumpserit Sanguinem, communicat sponsos, et prosequitur Missam.
+
+[Communio]
+!Ps 127:4; 127:6
+Ecce sic benedicétur omnis homo, qui timet Dóminum: et vídeas fílios filiórum tuórum: pax super Israël. (Allelúja.)
+
+[Postcommunio]
+Quǽsumus, omnípotens Deus: instituta providéntiæ tuæ pio favóre comitáre; ut, quos legítima societáte connéctis, longǽva pace custódias.
+$Per Dominum
+_
+!Dicto Ite, missa est, sacerdos, antequam populo benedicat, conversus ad sponsos, dicit:
+Deus Abraham, Deus Isaac, et Deus Jacob sit vobíscum: et ipse adímpleat benedictiónem suam in vobis: ut videátis fílios filiórum vestrórum usque ad tértiam et quartam generatiónem, et póstea vitam ætérnam habeátis sine fine: adjuvánte Dómino nostro Jesu Christo, qui cum Patre et Spíritu Sancto vivit et regnat Deus, per ómnia sǽcula sæculórum.
+R. Amen.
+!Moneat eos sacerdos gravi sermone, ut, in Dei timore manentes et alterutrum diligentes, mutuam fidem et conjugalem castitatem servent, atque prolem in catholica religione sedulo instituant. Postea eos aspergit aqua benedicta, et, dicto Placeat tibi, sancta Trinitas, dat benedictionem; et legit, ut solitum est, initium Evangelii secundum Joannem.

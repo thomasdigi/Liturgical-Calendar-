@@ -1,0 +1,71 @@
+[Officium]
+Missa votiva ad postulandam gratiam bene moriendi
+
+[Rank]
+Ad postulandam gratiam bene moriendi;;Simplex;;1
+
+[Rank] (rubrica 1960)
+Ad postulandam gratiam bene moriendi;;Votiva IV. classis;;1
+
+[Rule]
+
+[Introitus]
+!Ps 12:4-5
+v. Illúmina óculos meos, ne umquam obdórmiam in morte: ne quando dicat inimícus meus: Præválui advérsus eum. (Allelúja, allelúja.)
+!Ps 12:1
+Úsquequo, Dómine, oblivísceris me in finem? úsquequo avértis fáciem tuam a me?
+&Gloria
+v. Illúmina óculos meos, ne umquam obdórmiam in morte: ne quando dicat inimícus meus: Præválui advérsus eum. (Allelúja, allelúja.)
+
+[Oratio]
+Omnípotens et miséricors Deus, qui humáno géneri et salútis remédia et vitæ ætérnæ múnera contulísti: réspice propítius nos fámulos tuos, et ánimas réfove, quas creásti; ut, in hora éxitus eárum, absque peccáti mácula tibi Creatóri suo per manus sanctórum Angelórum repræsentári mereántur.
+$Per Dominum
+
+[Lectio]
+Léctio Epístolæ beáti Pauli Apóstoli ad Romános
+!Rom 14:7-12
+Fratres: Nemo nostrum sibi vivit, et nemo sibi móritur. Sive enim vívimus, Dómino vívimus: sive mórimur, Dómino mórimur. Sive ergo vívimus, sive mórimur, Dómini sumus. In hoc enim Christus mórtuus est, et resurréxit: ut et mortuórum et vivórum dominétur. Tu autem quid júdicas fratrem tuum? aut tu quare spernis fratrem tuum? Omnes enim stábimus ante tribúnal Christi. Scriptum est enim: Vivo ego, dicit Dóminus, quóniam mihi flectétur omne genu: et omnis lingua confitébitur Deo. Ítaque unusquísque nostrum pro se ratiónem reddet Deo.
+
+[Graduale]
+!Ps 22:4
+Si ámbulem in médio umbræ mortis, non timébo mala: quóniam tu mecum es, Dómine.
+V. Virga tua et báculus tuus, ipsa me consoláta sunt. Allelúja, allelúja.
+!Ps 30:2-3
+V. In te, Dómine, sperávi, non confúndar in ætérnum: in justítia tua líbera me, et éripe me: inclína ad me aurem tuam, accélera, ut erípias me. Allelúja.
+
+[Tractus]
+!Ps 22:4
+Si ámbulem in médio umbræ mortis, non timébo mala: quóniam tu mecum es, Dómine.
+V. Virga tua et báculus tuus, ipsa me consoláta sunt.
+!Ps 24:17-18; 24:1-4
+De necessitátibus meis éripe me, Dómine: vide humilitátem meam, et labórem meum: et dimítte ómnia peccáta mea.
+V. Ad te, Dómine, levávi ánimam meam: Deus meus, in te confído, non erubéscam: neque irrídeant me inimíci mei.
+V. Étenim univérsi, qui te exspéctant, non confundéntur: confundántur omnes faciéntes vana.
+
+[GradualeP]
+Allelúja, allelúja.
+!Ps 113:1
+V. In éxitu Israël de Ægýpto, domus Jacob de pópulo bárbaro. Allelúja.
+!Ps 107:2
+V. Parátum cor meum, Deus, parátum cor meum: cantábo, et psallam tibi, glória mea. Allelúja.
+
+[Evangelium]
+Sequéntia ✠ sancti Evangélii secúndum Lucam
+!Luc 21:34-36
+In illo témpore: Dixit Jesus discípulis suis: Atténdite vobis, ne forte gravéntur corda vestra in crápula et ebrietáte, et curis hujus vitæ: et supervéniat in vos repentína dies illa: tamquam láqueus enim supervéniet in omnes, qui sedent super fáciem omnis terræ. Vigiláte ítaque, omni témpore orántes, ut digni habeámini fúgere ista ómnia, quæ futúra sunt, et stare ante Fílium hóminis.
+
+[Offertorium]
+!Ps 30:15-16
+In te sperávi, Dómine; dixi: Tu es Deus meus, in mánibus tuis témpora mea. (Allelúja.)
+
+[Secreta]
+Súscipe, quǽsumus, Dómine, hóstiam, quam tibi offérimus pro extrémo vitæ nostræ, et concéde: ut per eam univérsa nostra purgéntur delícta; ut, qui tuæ dispositiónis flagéllis in hac vita attérimur, in futúra réquiem consequámur ætérnam.
+$Per Dominum
+
+[Communio]
+!Ps 70:16-18
+Dómine, memorábor justítiæ tuæ solíus: Deus, docuísti me a juventúte mea: et usque in senéctam et sénium, Deus, ne derelínquas me. (Allelúja.)
+
+[Postcommunio]
+Quǽsumus cleméntiam tuam, omnípotens Deus, ut per hujus virtútem sacraménti nos fámulos tuos grátia tua confirmáre dignéris: ut in hora mortis nostræ non præváleat contra nos adversárius; sed cum Ángelis tuis tránsitum habére mereámur ad vitam.
+$Per Dominum

@@ -103,4 +103,21 @@ describe('votive Masses through the year', () => {
     expect(hp).toMatch(/Iurávit Dóminus/);
     expect(hp).not.toMatch(/Allelúia/); // the paschal Alleluias only in Eastertide
   }, 300_000);
+  it('the votive Masses for various needs (1962 Missal): no Creed; Gloria only at a wedding or profession', async () => {
+    const heads = (d: { sections: { heading: { latin: string } }[] }) => d.sections.map((x) => x.heading.latin);
+    const ids = ['eligendo', 'sponsis', 'profession', 'profession-sisters', 'vocations', 'vocations-keep', 'vocations-religious', 'defence', 'unity', 'war', 'peace', 'pestilence', 'forgiveness', 'pilgrims', 'sick', 'good-death', 'necessity', 'thanksgiving'];
+    for (const id of ids) {
+      await buildVotiveMass(id as never, '1962', 'en', { refresh: true });
+      for (const f of [id, `${id}.sept`, `${id}.pasc`]) {
+        const d = read(f);
+        expect(heads(d), f).not.toContain('Credo');
+        expect(heads(d).includes('Gloria'), f).toBe(['sponsis', 'profession', 'profession-sisters'].includes(id));
+        expect(JSON.stringify(d), f).not.toMatch(/missing/i);
+      }
+    }
+    expect(gradual(read('peace.sept'))).toMatch(/Notus in Iudǽa/); // the Tract, borrowed from the Mass for unity
+    expect(gradual(read('sick.pasc'))).toMatch(/In Deo sperávit/);
+    const th = plain(read('thanksgiving').sections.find((x: { heading: { latin: string } }) => x.heading.latin === 'Oratio').latin);
+    expect(th).toMatch(/Trinitátis[\s\S]*cujus misericórdiæ|Trinitátis[\s\S]*cuius misericórdiæ/); // two prayers under one conclusion
+  }, 600_000);
 });

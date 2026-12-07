@@ -1,0 +1,75 @@
+[Officium]
+Votive Mass on the day of religious profession (men)
+
+[Rank]
+On the day of religious profession;;Duplex;;3
+
+[Rank] (rubrica 1960)
+On the day of religious profession;;Votiva II. classis;;1
+
+[Rule]
+Gloria
+
+[Introitus]
+!Ps 39:8-9
+v. In the head of the book it is written of me that I should do Your will: O my God, I have desired it, and Your law in the midst of my heart. (Alleluia, alleluia.)
+!Ps 39:2
+With expectation I have waited for the Lord, and He was attentive to me.
+&Gloria
+v. In the head of the book it is written of me that I should do Your will: O my God, I have desired it, and Your law in the midst of my heart. (Alleluia, alleluia.)
+
+[Oratio]
+Almighty and everlasting God, who have deigned to call these Your servants, rescued from the dangers of the world, to follow more fully the footsteps of Your Son: grant, we beseech You, that they may attain the perfection of the Gospel which they have set before them.
+$Per eundem
+
+[Lectio]
+Lesson from the Epistle of blessed Paul the Apostle to the Philippians
+!Phil 3:7-14
+Brethren: The things that were gain to me, the same I have counted loss for Christ. Furthermore I count all things to be but loss for the excellent knowledge of Jesus Christ my Lord; for whom I have suffered the loss of all things, and count them but as dung, that I may gain Christ, and may be found in him, not having my justice, which is of the law, but that which is of the faith of Christ Jesus, which is of God, justice in faith: that I may know him, and the power of his resurrection, and the fellowship of his sufferings, being made conformable to his death; if by any means I may attain to the resurrection which is from the dead. Not as though I had already attained, or were already perfect; but I follow after, if I may by any means apprehend, wherein I am also apprehended by Christ Jesus. Brethren, I do not count myself to have apprehended. But one thing I do: forgetting the things that are behind, and stretching forth myself to those that are before, I pursue towards the mark, for the prize of the supernal vocation of God in Christ Jesus our Lord.
+
+[Graduale]
+!Ps 65:13-14
+I will go into Your house with burnt offerings: I will pay You my vows, which my lips have uttered.
+!Ps 65:16
+V. Come and hear, all ye that fear God, and I will tell you what great things He has done for my soul. Alleluia, alleluia.
+!Gal 6:14
+V. God forbid that I should glory, save in the Cross of our Lord Jesus Christ, by whom the world is crucified to me, and I to the world. Alleluia.
+
+[Tractus]
+!Ps 65:13-14
+I will go into Your house with burnt offerings: I will pay You my vows, which my lips have uttered.
+!Ps 65:16
+V. Come and hear, all ye that fear God, and I will tell you what great things He has done for my soul.
+!Ps 62:2
+O God, my God, to You do I watch at break of day.
+V. For You my soul hath thirsted; for You my flesh, O how many ways!
+!Ps 50:12
+V. Create a clean heart in me, O God, and renew a right spirit within my bowels.
+
+[GradualeP]
+Alleluia, alleluia.
+!Gal 6:14
+V. God forbid that I should glory, save in the Cross of our Lord Jesus Christ, by whom the world is crucified to me, and I to the world. Alleluia.
+!Ps 132:1
+V. Behold how good and how pleasant it is for brethren to dwell together in unity! Alleluia.
+
+[Evangelium]
+Continuation ✠ of the holy Gospel according to Mark
+!Mark 10:17-21
+At that time: When Jesus was gone forth into the way, a certain man running up and kneeling before him, asked him: Good Master, what shall I do that I may receive life everlasting? And Jesus said to him: Why callest thou me good? None is good but one, that is God. Thou knowest the commandments: Do not commit adultery, do not kill, do not steal, bear not false witness, do no fraud, honour thy father and mother. But he answering, said to him: Master, all these things I have observed from my youth. And Jesus looking on him, loved him, and said to him: One thing is wanting unto thee: go, sell whatsoever thou hast, and give to the poor, and thou shalt have treasure in heaven; and come, follow me.
+
+[Offertorium]
+!1 Par 29:17-18
+O Lord God, in the simplicity of my heart I have joyfully offered all these things: O God of Israel, keep this will for ever. (Alleluia.)
+
+[Secreta]
+Graciously accept, O Lord, the sacrifice of Your servants; and, as they vow to You poverty, chastity and obedience, strengthen them with Your love.
+$Per Dominum
+
+[Communio]
+!Ps 33:9
+O taste and see that the Lord is sweet: blessed is the man that hopeth in Him. (Alleluia.)
+
+[Postcommunio]
+Refreshed with the precious Body and Blood of Your Son, we pray You, O Lord, that those who by Your inspiration have made holy vows may by Your help keep them.
+$Per eundem

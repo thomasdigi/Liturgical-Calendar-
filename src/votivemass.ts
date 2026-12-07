@@ -28,7 +28,7 @@ export const votiveMassPath = (version: string, lang: string, id: string) => res
 export type Season = '' | 'sept' | 'pasc';
 export const seasonalForms = (id: string): Season[] => {
   const m = VOTIVE_MASSES.find((x) => x.id === id)!;
-  return ((m.group === 'votive' || m.group === 'week') && !id.startsWith('bvm')) || (m.group === 'commons' && !/p$/.test(id)) ? ['', 'sept', 'pasc'] : [''];
+  return ((m.group === 'votive' || m.group === 'week' || m.group === 'needs') && !id.startsWith('bvm')) || (m.group === 'commons' && !/p$/.test(id)) ? ['', 'sept', 'pasc'] : [''];
 };
 
 /** A weekday of that season with no saint in this version's calendar, so that no commemoration of
@@ -88,13 +88,13 @@ export async function buildVotiveMass(id: VotiveMassId, version: VersionId, lang
     const file = votiveMassPath(version, lang, season ? `${id}.${season}` : id);
     if (!refresh && existsSync(file)) continue;
     const m = VOTIVE_MASSES.find((x) => x.id === id)!;
-    const date = (m.group === 'votive' || m.group === 'week') && !id.startsWith('bvm') || m.group === 'commons' || id === 'requiem' ? seasonDate(version, season) : m.date;
+    const date = (m.group === 'votive' || m.group === 'week' || m.group === 'needs') && !id.startsWith('bvm') || m.group === 'commons' || id === 'requiem' ? seasonDate(version, season) : m.date;
     const page = parsePage(await renderPart(date, 'mass', version, lang, 'general', 'missanumber' in m ? m.missanumber : 1, 'do' in m ? m.do : undefined));
     if (OLD_ROMAN.has(version) && (id.startsWith('bvm-') || OLD_PLAIN_VOTIVE(id))) page.sections = page.sections.filter((sec) => sec.heading.latin !== 'Credo' && (id.startsWith('bvm-') || sec.heading.latin !== 'Gloria'));
     // The votive Masses of the week (IV class; before 1960, private votive Masses): no Creed, and no
     // Gloria except in the Mass of the Angels (1960 rubrics n. 389; General Rubrics 1920, VIII 4 and XI).
     // DO adds both on some days (in Eastertide, or from a feast the Mass is taken from).
-    if (m.group === 'week') page.sections = page.sections.filter((sec) => sec.heading.latin !== 'Credo' && ('gloria' in m || sec.heading.latin !== 'Gloria'));
+    if (m.group === 'week' || m.group === 'needs') page.sections = page.sections.filter((sec) => sec.heading.latin !== 'Credo' && ('gloria' in m || sec.heading.latin !== 'Gloria'));
     if (version === '1962' && NO_CREDO_1960.has(id)) page.sections = page.sections.filter((sec) => sec.heading.latin !== 'Credo');
     if (version === '1962' && NO_GLORIA_1962(id)) page.sections = page.sections.filter((sec) => sec.heading.latin !== 'Gloria');
     if ((version === '1962' || OLD_ROMAN.has(version)) && id.startsWith('bvm-')) {

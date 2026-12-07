@@ -1,0 +1,74 @@
+[Officium]
+Votive Mass for the forgiveness of sins
+
+[Rank]
+For the forgiveness of sins;;Simplex;;1
+
+[Rank] (rubrica 1960)
+For the forgiveness of sins;;Votiva IV. classis;;1
+
+[Rule]
+
+[Introitus]
+!Wis 11:24-25; 11:27
+v. You have mercy upon all, O Lord, and hate none of the things which You have made: overlooking the sins of men for the sake of repentance, and sparing them: because You are the Lord our God. (Alleluia, alleluia.)
+!Ps 56:2
+Have mercy on me, O God, have mercy on me: for my soul trusteth in You.
+&Gloria
+v. You have mercy upon all, O Lord, and hate none of the things which You have made: overlooking the sins of men for the sake of repentance, and sparing them: because You are the Lord our God. (Alleluia, alleluia.)
+
+[Oratio]
+Hear, we beseech You, O Lord, the prayers of Your suppliants, and spare the sins of those who confess to You: that in Your goodness You may grant us both pardon and peace.
+$Per Dominum
+
+[Lectio]
+Lesson from the Epistle of blessed Paul the Apostle to the Romans
+!Rom 7:22-25
+Brethren: I am delighted with the law of God, according to the inward man: but I see another law in my members, fighting against the law of my mind, and captivating me in the law of sin, that is in my members. Unhappy man that I am, who shall deliver me from the body of this death? The grace of God, by Jesus Christ our Lord.
+
+[Graduale]
+!Ps 78:9-10
+Forgive us our sins, O Lord, lest the Gentiles should say: Where is their God?
+!Ps 78:9
+V. Help us, O God our Saviour: and for the glory of Your name, O Lord, deliver us. Alleluia, alleluia.
+!Ps 7:12
+V. God is a just judge, strong and patient: is He angry every day? Alleluia.
+
+[Tractus]
+!Ps 78:9-10
+Forgive us our sins, O Lord, lest the Gentiles should say: Where is their God?
+!Ps 78:9
+V. Help us, O God our Saviour: and for the glory of Your name, O Lord, deliver us.
+!Ps 129:1-4
+Out of the depths I have cried to You, O Lord: Lord, hear my voice.
+V. Let Your ears be attentive to the prayer of Your servant.
+V. If You, O Lord, will mark iniquities: Lord, who shall endure it?
+V. For with You there is merciful forgiveness: and by reason of Your law I have waited for You, O Lord.
+
+[GradualeP]
+Alleluia, alleluia.
+!Ps 7:12
+V. God is a just judge, strong and patient: is He angry every day? Alleluia.
+!Ps 50:10
+V. To my hearing You shall give joy and gladness: and the bones that have been humbled shall rejoice. Alleluia.
+
+[Evangelium]
+Continuation ✠ of the holy Gospel according to Luke
+!Luke 11:9-13
+At that time: Jesus said to His disciples: Ask, and it shall be given you: seek, and you shall find: knock, and it shall be opened to you. For every one that asketh, receiveth; and he that seeketh, findeth; and to him that knocketh, it shall be opened. And which of you, if he ask his father bread, will he give him a stone? or a fish, will he for a fish give him a serpent? Or if he shall ask an egg, will he reach him a scorpion? If you then, being evil, know how to give good gifts to your children, how much more will your Father from heaven give the good Spirit to them that ask him?
+
+[Offertorium]
+!Ps 101:2
+O Lord, hear my prayer: and let my cry come to You. (Alleluia.)
+
+[Secreta]
+We offer You, O Lord, sacrifices of atonement and of praise: that You may mercifully forgive our offences, and Yourself guide our wavering hearts.
+$Per Dominum
+
+[Communio]
+!Luke 11:9-10
+Ask, and you shall receive: seek, and you shall find: knock, and it shall be opened to you. For every one that asketh, receiveth: and he that seeketh, findeth: and to him that knocketh, it shall be opened. (Alleluia.)
+
+[Postcommunio]
+Grant us, O eternal Saviour, that, receiving by this gift the pardon of our sins, we may henceforth avoid sin.
+$Per Dominum

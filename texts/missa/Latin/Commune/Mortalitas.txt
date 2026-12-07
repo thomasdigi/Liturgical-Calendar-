@@ -1,0 +1,72 @@
+[Officium]
+Missa votiva tempore mortalitatis
+
+[Rank]
+Tempore mortalitatis;;Simplex;;1
+
+[Rank] (rubrica 1960)
+Tempore mortalitatis;;Votiva IV. classis;;1
+
+[Rule]
+
+[Introitus]
+!2 Reg 24:16
+v. Recordáre, Dómine, testaménti tui, et dic Angelo percutiénti: Cesset jam manus tua, et non desolétur terra, et ne perdas omnem ánimam vivéntem. (Allelúja, allelúja.)
+!Ps 79:2
+Qui regis Israël, inténde: qui dedúcis, velut ovem, Joseph.
+&Gloria
+v. Recordáre, Dómine, testaménti tui, et dic Angelo percutiénti: Cesset jam manus tua, et non desolétur terra, et ne perdas omnem ánimam vivéntem. (Allelúja, allelúja.)
+
+[Oratio]
+Deus, qui non mortem, sed pæniténtiam desíderas peccatórum: pópulum tuum ad te reverténtem propítius réspice; ut, dum tibi devótus exsístit, iracúndiæ tuæ flagélla ab eo cleménter amóveas.
+$Per Dominum
+
+[Lectio]
+Léctio libri Regum
+!2 Reg 24:15-19; 25
+In diébus illis: Immísit Dóminus pestiléntiam in Israël, de mane usque ad tempus constitútum, et mórtui sunt ex pópulo, a Dan usque ad Bersabée, septuagínta míllia virórum. Cumque extendísset manum suam Angelus Dómini super Jerúsalem, ut dispérderet eam, misértus est Dóminus super afflictióne, et ait Angelo percutiénti pópulum: Súfficit: nunc cóntine manum tuam. Erat autem Angelus Dómini juxta áream Aréuna Jebusǽi. Dixítque David ad Dóminum, cum vidísset Angelum cædéntem pópulum: Ego sum qui peccávi, ego iníque egi: isti, qui oves sunt, quid fecérunt? Vertátur, óbsecro, manus tua contra me et contra domum patris mei. Venit autem Gad prophéta ad David in die illa, et dixit ei: Ascénde, et constítue altáre Dómino in área Aréuna Jebusǽi. Et ascéndit David juxta sermónem Gad, quem præcéperat ei Dóminus. Et ædificávit altáre Dómino, et óbtulit holocáusta et pacífica: et propitiátus est Dóminus terræ, et cohíbita est plaga ab Israël.
+
+[Graduale]
+!Ps 106:20-21
+Misit Dóminus verbum suum, et sanávit eos: et erípuit eos de morte eórum.
+V. Confiteántur Dómino misericórdiæ ejus: et mirabília ejus fíliis hóminum. Allelúja, allelúja.
+!Ps 68:2
+V. Salvum me fac, Deus, quóniam intravérunt aquæ usque ad ánimam meam. Allelúja.
+
+[Tractus]
+!Ps 106:20-21
+Misit Dóminus verbum suum, et sanávit eos: et erípuit eos de morte eórum.
+V. Confiteántur Dómino misericórdiæ ejus: et mirabília ejus fíliis hóminum.
+!Ps 102:10
+Dómine, non secúndum peccáta nostra, quæ fécimus nos: neque secúndum iniquitátes nostras retríbuas nobis.
+!Ps 78:8-9
+V. Dómine, ne memíneris iniquitátum nostrárum antiquárum: cito antícipent nos misericórdiæ tuæ, quia páuperes facti sumus nimis.
+V. Ádjuva nos, Deus salutáris noster: et propter glóriam nóminis tui, Dómine, líbera nos: et propítius esto peccátis nostris, propter nomen tuum.
+
+[GradualeP]
+Allelúja, allelúja.
+!Ps 68:2
+V. Salvum me fac, Deus, quóniam intravérunt aquæ usque ad ánimam meam. Allelúja.
+!Zach 8:7-8
+V. Salvábo pópulum meum Israël in die malo, et ero eis in Deum, in veritáte et justítia. Allelúja.
+
+[Evangelium]
+Sequéntia ✠ sancti Evangélii secúndum Lucam
+!Luc 4:38-44
+In illo témpore: Surgens Jesus de synagóga, introívit in domum Simónis. Socrus autem Simónis tenebátur magnis fébribus: et rogavérunt illum pro ea. Et stans super illam, imperávit febri: et dimísit illam. Et contínuo surgens, ministrábat illis. Cum autem sol occidísset, omnes qui habébant infírmos váriis languóribus, ducébant illos ad eum. At ille síngulis manus impónens, curábat eos. Exíbant autem dæmónia a multis, clamántia et dicéntia: Quia tu es Fílius Dei: et íncrepans non sinébat ea loqui, quia sciébant ipsum esse Christum. Facta autem die egréssus ibat in desértum locum, et turbæ requirébant eum, et venérunt usque ad ipsum: et detinébant illum ne discéderet ab eis. Quibus ille ait: Quia et áliis civitátibus opórtet me evangelizáre regnum Dei: quia ídeo missus sum. Et erat prǽdicans in synagógis Galilǽæ.
+
+[Offertorium]
+!Num 16:48
+Stetit póntifex inter mórtuos et vivos, habens thuríbulum áureum in manu sua: et ófferens incénsi sacrifícium, placávit iram Dei, et cessávit quassátio a Dómino. (Allelúja.)
+
+[Secreta]
+Subvéniat nobis, quǽsumus, Dómine, sacrifícii præséntis oblátio: quæ nos et ab erróribus univérsis poténter absólvat, et a totíus erípiat perditiónis incúrsu.
+$Per Dominum
+
+[Communio]
+!Luc 6:17-19
+Multitúdo languéntium, et qui vexabántur a spirítibus immúndis, veniébant ad eum: quia virtus de illo exíbat, et sanábat omnes. (Allelúja.)
+
+[Postcommunio]
+Exáudi nos, Deus salutáris noster: et pópulum tuum ab iracúndiæ tuæ terróribus líberum, et misericórdiæ tuæ fac largitáte secúrum.
+$Per Dominum

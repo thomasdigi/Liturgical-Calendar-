@@ -1,0 +1,71 @@
+[Officium]
+Missa votiva pro peregrinantibus, iter agentibus et profugis
+
+[Rank]
+Pro peregrinantibus et iter agentibus;;Simplex;;1
+
+[Rank] (rubrica 1960)
+Pro peregrinantibus et iter agentibus;;Votiva IV. classis;;1
+
+[Rule]
+
+[Introitus]
+!Ps 25:11-12
+v. Rédime me, Dómine, et miserére mei: pes enim meus stetit in via recta: in ecclésiis benedícam Dóminum. (Allelúja, allelúja.)
+!Ps 25:1
+Júdica me, Dómine, quóniam ego in innocéntia mea ingréssus sum: et in Dómino sperans non infirmábor.
+&Gloria
+v. Rédime me, Dómine, et miserére mei: pes enim meus stetit in via recta: in ecclésiis benedícam Dóminum. (Allelúja, allelúja.)
+
+[Oratio]
+Adésto, Dómine, supplicatiónibus nostris: et viam famulórum tuórum in salútis tuæ prosperitáte dispóne; ut, inter omnes viæ et vitæ hujus varietátes, tuo semper protegántur auxílio.
+$Per Dominum
+
+[Lectio]
+Léctio libri Génesis
+!Gen 28:10-12; 13-15; 18; 20-22
+In diébus illis: Egréssus Jacob de Bersabée, pergébat Haran. Cumque venísset ad quendam locum, et vellet in eo requiéscere post solis occúbitum, tulit de lapídibus qui jacébant, et suppónens cápiti suo, dormívit in eódem loco. Vidítque in somnis Dóminum dicéntem sibi: Ego sum Dóminus Deus Abraham patris tui, et Deus Isaac: terram, in qua dormis, tibi dabo et sémini tuo. Erítque semen tuum quasi pulvis terræ: dilatáberis ad Occidéntem, et Oriéntem, et Septentriónem, et Merídiem: et benedicéntur in te et in sémine tuo cunctæ tribus terræ. Et ero custos tuus quocúmque perréxeris, et redúcam te in terram hanc; nec dimíttam nisi complévero univérsa quæ dixi. Surgens ergo Jacob mane, tulit lápidem, quem supposúerat cápiti suo, et eréxit in títulum, fundens óleum désuper. Vovit étiam votum, dicens: Si fúerit Deus mecum, et custodíerit me in via per quam ego ámbulo, et déderit mihi panem ad vescéndum, et vestiméntum ad induéndum, reversúsque fúero próspere ad domum patris mei: erit mihi Dóminus in Deum, et lapis iste, quem eréxi in títulum, vocábitur domus Dei: cunctorúmque, quæ déderis mihi, décimas ófferam tibi.
+
+[Graduale]
+!Ps 22:4
+Si ámbulem in médio umbræ mortis, non timébo mala, quóniam tu mecum es, Dómine.
+V. Virga tua, et báculus tuus, ipsa me consoláta sunt. Allelúja, allelúja.
+!Ps 118:133
+V. Gressus meos dírige secúndum elóquium tuum: ut non dominétur mei omnis injustítia. Allelúja.
+
+[Tractus]
+!Ps 22:4
+Si ámbulem in médio umbræ mortis, non timébo mala, quóniam tu mecum es, Dómine.
+V. Virga tua, et báculus tuus, ipsa me consoláta sunt.
+!Ps 90:11-13
+Ángelis suis Deus mandávit de te, ut custódiant te in ómnibus viis tuis.
+V. In mánibus portábunt te, ne umquam offéndas ad lápidem pedem tuum.
+V. Super áspidem et basilíscum ambulábis, et conculcábis leónem et dracónem.
+
+[GradualeP]
+Allelúja, allelúja.
+!Ps 118:133
+V. Gressus meos dírige secúndum elóquium tuum: ut non dominétur mei omnis injustítia. Allelúja.
+!Ps 121:1
+V. Lætátus sum in his, quæ dicta sunt mihi: in domum Dómini íbimus. Allelúja.
+
+[Evangelium]
+Sequéntia ✠ sancti Evangélii secúndum Matthǽum
+!Matt 10:7-14
+In illo témpore: Dixit Jesus discípulis suis: Eúntes, prædicáte, dicéntes: Quia appropinquávit regnum cælórum. Infírmos curáte, mórtuos suscitáte, leprósos mundáte, dǽmones ejícite: gratis accepístis, gratis date. Nolíte possidére aurum, neque argéntum, neque pecúniam in zonis vestris: non peram in via, neque duas túnicas, neque calceaménta, neque virgam: dignus enim est operárius cibo suo. In quamcúmque autem civitátem, aut castéllum intravéritis, interrogáte quis in ea dignus sit: et ibi manéte donec exeátis. Intrántes autem in domum, salutáte eam, dicéntes: Pax huic dómui. Et si quidem fúerit domus illa digna, véniet pax vestra super eam: si autem non fúerit digna, pax vestra revertétur ad vos. Et quicúmque non recéperit vos, neque audíerit sermónes vestros: exeúntes foras de domo vel civitáte, excútite púlverem de pédibus vestris.
+
+[Offertorium]
+!Ps 16:5-7
+Pérfice gressus meos in sémitis tuis, ut non moveántur vestígia mea: inclína aurem tuam mihi, et exáudi verba mea: mirífica misericórdias tuas, qui salvos facis sperántes in te, Dómine. (Allelúja.)
+
+[Secreta]
+Propitiáre, Dómine, supplicatiónibus nostris, et has oblatiónes, quas tibi offérimus pro fámulis tuis, benígnus assúme: ut viam illórum et præcedénte grátia tua dírigas, et subsequénte comitári dignéris; ut de actu atque incolumitáte eórum, secúndum misericórdiæ tuæ præsídia, gaudeámus.
+$Per Dominum
+
+[Communio]
+!Ps 118:4-5
+Tu mandásti mandáta tua custodíri nimis: útinam dirigántur viæ meæ, ad custodiéndas justificatiónes tuas. (Allelúja.)
+
+[Postcommunio]
+Tua, Dómine, sacraménta, quæ súmpsimus, fámulos tuos in te sperántes custódiant: et contra omnes advérsos tueántur incúrsus.
+$Per Dominum

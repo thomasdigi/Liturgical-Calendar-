@@ -1,0 +1,71 @@
+[Officium]
+Votive Mass for pilgrims, travellers and refugees
+
+[Rank]
+For pilgrims and travellers;;Simplex;;1
+
+[Rank] (rubrica 1960)
+For pilgrims and travellers;;Votiva IV. classis;;1
+
+[Rule]
+
+[Introitus]
+!Ps 25:11-12
+v. Redeem me, O Lord, and have mercy on me: my foot has stood in the right way: in the churches I will bless the Lord. (Alleluia, alleluia.)
+!Ps 25:1
+Judge me, O Lord, for I have walked in my innocence: and I have put my trust in the Lord, and shall not be weakened.
+&Gloria
+v. Redeem me, O Lord, and have mercy on me: my foot has stood in the right way: in the churches I will bless the Lord. (Alleluia, alleluia.)
+
+[Oratio]
+Be near, O Lord, to our supplications: and order the way of Your servants in the prosperity of Your salvation; that, amid all the changes of the way and of this life, they may ever be protected by Your help.
+$Per Dominum
+
+[Lectio]
+Lesson from the Book of Genesis
+!Gen 28:10-12; 13-15; 18; 20-22
+In those days: Jacob, being departed from Bersabee, went on to Haran. And when he was come to a certain place, and would rest in it after sunset, he took of the stones that lay there, and putting under his head, slept in the same place. And in his sleep he saw the Lord saying to him: I am the Lord God of Abraham thy father, and the God of Isaac: the land wherein thou sleepest, I will give to thee and to thy seed. And thy seed shall be as the dust of the earth: thou shalt spread abroad to the west, and to the east, and to the north, and to the south: and in thee and thy seed all the tribes of the earth shall be blessed. And I will be thy keeper whithersoever thou goest, and will bring thee back into this land: neither will I leave thee, till I shall have accomplished all that I have said. And Jacob arising in the morning, took the stone which he had laid under his head, and set it up for a title, pouring oil upon the top of it. And he made a vow, saying: If God shall be with me, and shall keep me in the way by which I walk, and shall give me bread to eat, and raiment to put on, and I shall return prosperously to my father's house: the Lord shall be my God, and this stone, which I have set up for a title, shall be called the house of God: and of all things that thou shalt give to me, I will offer tithes to thee.
+
+[Graduale]
+!Ps 22:4
+For though I should walk in the midst of the shadow of death, I will fear no evils, for You are with me, O Lord.
+V. Your rod and Your staff, they have comforted me. Alleluia, alleluia.
+!Ps 118:133
+V. Direct my steps according to Your word: and let no iniquity have dominion over me. Alleluia.
+
+[Tractus]
+!Ps 22:4
+For though I should walk in the midst of the shadow of death, I will fear no evils, for You are with me, O Lord.
+V. Your rod and Your staff, they have comforted me.
+!Ps 90:11-13
+God has given His angels charge over you, to keep you in all your ways.
+V. In their hands they shall bear you up, lest you dash your foot against a stone.
+V. You shall walk upon the asp and the basilisk: and you shall trample under foot the lion and the dragon.
+
+[GradualeP]
+Alleluia, alleluia.
+!Ps 118:133
+V. Direct my steps according to Your word: and let no iniquity have dominion over me. Alleluia.
+!Ps 121:1
+V. I rejoiced at the things that were said to me: We shall go into the house of the Lord. Alleluia.
+
+[Evangelium]
+Continuation ✠ of the holy Gospel according to Matthew
+!Matt 10:7-14
+At that time: Jesus said to His disciples: Going, preach, saying: The kingdom of heaven is at hand. Heal the sick, raise the dead, cleanse the lepers, cast out devils: freely have you received, freely give. Do not possess gold, nor silver, nor money in your purses: nor scrip for your journey, nor two coats, nor shoes, nor a staff; for the workman is worthy of his meat. And into whatsoever city or town you shall enter, inquire who in it is worthy, and there abide till you go thence. And when you come into the house, salute it, saying: Peace be to this house. And if that house be worthy, your peace shall come upon it; but if it be not worthy, your peace shall return to you. And whosoever shall not receive you, nor hear your words: going forth out of that house or city shake off the dust from your feet.
+
+[Offertorium]
+!Ps 16:5-7
+Perfect my goings in Your paths, that my footsteps be not moved: incline Your ear unto me, and hear my words: show forth Your wonderful mercies, You who save them that trust in You, O Lord. (Alleluia.)
+
+[Secreta]
+Be favourable, O Lord, to our supplications, and graciously receive these offerings which we make to You for Your servants: that You may direct their way with Your grace going before them, and deign to accompany them with Your grace following after; that we may rejoice in their journey and their safety, according to the help of Your mercy.
+$Per Dominum
+
+[Communio]
+!Ps 118:4-5
+You have commanded Your commandments to be kept most diligently: O that my ways may be directed to keep Your justifications. (Alleluia.)
+
+[Postcommunio]
+May Your sacraments which we have received, O Lord, guard Your servants who hope in You: and defend them against every hostile attack.
+$Per Dominum

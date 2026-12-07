@@ -1,0 +1,72 @@
+[Officium]
+Missa votiva tempore belli
+
+[Rank]
+Tempore belli;;Simplex;;1
+
+[Rank] (rubrica 1960)
+Tempore belli;;Votiva IV. classis;;1
+
+[Rule]
+
+[Introitus]
+!Ps 24:6; 24:3; 24:22
+v. Reminíscere miseratiónum tuárum, Dómine, et misericórdiæ tuæ, quæ a sǽculo sunt: ne umquam dominéntur nobis inimíci nostri: líbera nos, Deus Israël, ex ómnibus angústiis nostris. (Allelúja, allelúja.)
+!Ps 24:1-2
+Ad te, Dómine, levávi ánimam meam: Deus meus, in te confído, non erubéscam.
+&Gloria
+v. Reminíscere miseratiónum tuárum, Dómine, et misericórdiæ tuæ, quæ a sǽculo sunt: ne umquam dominéntur nobis inimíci nostri: líbera nos, Deus Israël, ex ómnibus angústiis nostris. (Allelúja, allelúja.)
+
+[Oratio]
+Deus, qui cónteris bella, et impugnatóres in te sperántium poténtia tuæ defensiónis expúgnas: auxiliáre fámulis tuis, implorántibus misericórdiam tuam; ut, inimicórum suórum feritáte depréssa, incessábili te gratiárum actióne laudémus.
+$Per Dominum
+
+[Lectio]
+Léctio Jeremíæ Prophétæ
+!Jer 42:1-2; 7-12
+In diébus illis: Accessérunt omnes príncipes bellatórum: dixerúntque ad Jeremíam prophétam: Ora pro nobis ad Dóminum Deum tuum. Et factum est verbum Dómini ad Jeremíam. Vocavítque omnes príncipes bellatórum, et univérsum pópulum a mínimo usque ad magnum. Et dixit ad eos: Hæc dicit Dóminus Deus Israël, ad quem misístis me, ut prostérnerem preces vestras in conspéctu ejus: Si quiescéntes manséritis in terra hac, ædificábo vos, et non déstruam: plantábo, et non evéllam: jam enim placátus sum super malo, quod feci vobis. Nolíte timére a fácie regis Babylónis, quem vos pávidi formidátis; nolíte metúere eum, dicit Dóminus: quia vobíscum sum ego, ut salvos vos fáciam, et éruam de manu ejus. Et dabo vobis misericórdias, et miserébor vestri, et habitáre vos fáciam in terra vestra: dicit Dóminus omnípotens.
+
+[Graduale]
+!Ps 76:15-16
+Tu es Deus, qui facis mirabília solus: notam fecísti in géntibus virtútem tuam.
+V. Liberásti in brácchio tuo pópulum tuum, fílios Israël et Joseph. Allelúja, allelúja.
+!Ps 58:2
+V. Éripe me de inimícis meis, Deus meus: et ab insurgéntibus in me líbera me. Allelúja.
+
+[Tractus]
+!Ps 76:15-16
+Tu es Deus, qui facis mirabília solus: notam fecísti in géntibus virtútem tuam.
+V. Liberásti in brácchio tuo pópulum tuum, fílios Israël et Joseph.
+!Ps 102:10
+Dómine, non secúndum peccáta nostra, quæ fécimus nos: neque secúndum iniquitátes nostras retríbuas nobis.
+!Ps 78:8-9
+V. Dómine, ne memíneris iniquitátum nostrárum antiquárum: cito antícipent nos misericórdiæ tuæ, quia páuperes facti sumus nimis.
+V. Ádjuva nos, Deus salutáris noster: et propter glóriam nóminis tui, Dómine, líbera nos: et propítius esto peccátis nostris, propter nomen tuum.
+
+[GradualeP]
+Allelúja, allelúja.
+!Ps 58:2
+V. Éripe me de inimícis meis, Deus meus: et ab insurgéntibus in me líbera me. Allelúja.
+!Ps 58:17
+V. Ego autem cantábo fortitúdinem tuam: et exsultábo mane misericórdiam tuam. Allelúja.
+
+[Evangelium]
+Sequéntia ✠ sancti Evangélii secúndum Matthǽum
+!Matt 24:3-8
+In illo témpore: Accessérunt ad Jesum discípuli secréto, dicéntes: Dic nobis, quando hæc erunt? et quod signum advéntus tui, et consummatiónis sǽculi? Et respóndens Jesus, dixit eis: Vidéte, ne quis vos sedúcat. Multi enim vénient in nómine meo, dicéntes: Ego sum Christus: et multos sedúcent. Auditúri enim estis prǽlia et opiniónes præliórum. Vidéte ne turbémini. Opórtet enim hæc fíeri, sed nondum est finis. Consúrget enim gens in gentem, et regnum in regnum, et erunt pestiléntiæ, et fames, et terræmótus per loca. Hæc autem ómnia inítia sunt dolórum.
+
+[Offertorium]
+!Ps 17:28; 17:32
+Pópulum húmilem salvum fácies, Dómine, et óculos superbórum humiliábis: quóniam quis Deus præter te, Dómine? (Allelúja.)
+
+[Secreta]
+Sacrifícium, Dómine, quod immolámus, inténde placátus: ut ab omni nos éruat bellórum nequítia, et in tuæ protectiónis securitáte constítuat.
+$Per Dominum
+
+[Communio]
+!Ps 30:3
+Inclína aurem tuam: accélera, ut erípias nos. (Allelúja.)
+
+[Postcommunio]
+Deus, regnórum ómnium regúmque dominátor, qui nos et percutiéndo sanas et ignoscéndo consérvas: præténde nobis misericórdiam tuam; ut tranquillitáte pacis, tua potestáte serváta, ad remédia correctiónis utámur.
+$Per Dominum
