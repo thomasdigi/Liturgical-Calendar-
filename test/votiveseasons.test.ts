@@ -49,4 +49,24 @@ describe('votive Masses through the year', () => {
       expect(plain(s.vernacular).trim()).toMatch(/Amen\.$/);
     }
   }, 120_000);
+
+  it('Our Lady in Advent and Lent: no weekday of the build date, a note instead', async () => {
+    for (const id of ['bvm-advent', 'bvm-lent'] as const) {
+      await buildVotiveMass(id, '1962', 'en', { refresh: true });
+      const d = read(id);
+      const text = d.sections.map((s: { latin: string; vernacular: string }) => plain(s.latin + s.vernacular)).join(' ');
+      expect(text).not.toMatch(/Hebdomadam|Feria (V|Quarta)/);
+      expect(text).toMatch(/commemoration of the weekday/i);
+    }
+  }, 120_000);
+
+  it('Propaganda and the Passion: English Proper', async () => {
+    for (const id of ['propaganda', 'passion'] as const) await buildVotiveMass(id, '1962', 'en', { refresh: true });
+    const prop = read('propaganda.sept');
+    expect(plain(prop.sections.find((s: { heading: { latin: string } }) => /Gradu/.test(s.heading.latin)).vernacular)).toMatch(/Declare his glory among the Gentiles/);
+    const pas = read('passion');
+    expect(plain(pas.sections[0].vernacular)).toMatch(/humbled himself unto death/);
+    expect(plain(pas.sections[0].latin)).not.toMatch(/moretemm|susper/);
+  }, 120_000);
 });
+

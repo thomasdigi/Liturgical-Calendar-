@@ -52,6 +52,11 @@ function dropCommemorations(html: string): string {
   return html.slice(0, cut).replace(/(\s|<br>)+$/, '');
 }
 
+const FERIA_NOTE = {
+  'bvm-advent': { la: 'Commemoratio Feriæ Adventus occurrentis, ut in Missa diei.', en: 'Commemoration of the weekday of Advent, as in the Mass of the day.' },
+  'bvm-lent': { la: 'In Quadragesima: commemoratio Feriæ occurrentis, ut in Missa diei.', en: 'In Lent: commemoration of the weekday, as in the Mass of the day.' },
+};
+
 /** Build one votive Mass (unless it is there already), in each of its seasonal forms. */
 export async function buildVotiveMass(id: VotiveMassId, version: VersionId, lang: LanguageId, { refresh = false } = {}) {
   let built = false;
@@ -64,6 +69,15 @@ export async function buildVotiveMass(id: VotiveMassId, version: VersionId, lang
     for (const sec of page.sections) {
       supplyNames(sec, page.header.title);
       if (m.group === 'first') { sec.latin = dropCommemorations(sec.latin); sec.vernacular = dropCommemorations(sec.vernacular); }
+      // Our Lady in Advent and in Lent: DO adds the weekday of the day it was built on. The weekday of
+      // Advent or of Lent is a privileged commemoration, made in every Mass (1960 rubrics n. 109), but it
+      // is the weekday of the day the Mass is said: a note points to it instead.
+      const note = FERIA_NOTE[id as keyof typeof FERIA_NOTE];
+      if (note && /Oratio|Secreta|Postcommunio/.test(sec.heading?.latin ?? '') && sec.latin.includes('data-kind="commemoration"')) {
+        const add = (html: string, text: string) => `${dropCommemorations(html)}<br>\n<span class="rubric">${text}</span>`;
+        sec.latin = add(sec.latin, note.la);
+        sec.vernacular = add(sec.vernacular, lang === 'en' ? note.en : note.la);
+      }
     }
     await mkdir(dirname(file), { recursive: true });
     const tmp = `${file}.tmp`;
