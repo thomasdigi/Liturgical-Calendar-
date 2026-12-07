@@ -24,11 +24,12 @@ export const state = {
   layout: store.get('layout', 'side'), // 'side' (the default) | 'interlinear'
   massMode: params.get('mass') || store.get('massMode', 'propers'), // 'propers' | 'full'
   massN: Number(params.get('n')) || 1, // which Mass, on days with several
-  page: ['month', 'year', 'search', 'sacristan', 'devotion', 'feast', 'votive'].includes(params.get('page')) ? params.get('page') : params.get('page') === 'clergy' ? 'sacristan' : 'day',
+  page: ['month', 'year', 'search', 'sacristan', 'devotion', 'feast', 'votive', 'saints', 'saint'].includes(params.get('page')) ? params.get('page') : params.get('page') === 'clergy' ? 'sacristan' : 'day',
   devotion: params.get('d') || 'rosary', // which devotion page (from the menu)
   appendix: params.get('a') || '', // the Breviary appendix: one of its parts ('' = the list)
   votive: params.get('v') || '', // which votive Mass ('' = the list of them; menu → Votive Masses)
   feastDate: params.get('f') || null, // the feast page: the feast of this date
+  saint: params.get('s') || '', // a saint's page: its place in web/lives ("12-06#0")
   chant: store.get('chant', 'off') === 'on', // Gregorian notation in place of the Latin (Office)
   office: params.get('office') || 'day', // 'day' or a votive office id (dead, parvum, sabbato)
   compare: !!params.get('cmp'), // show another calendar/version beside this one

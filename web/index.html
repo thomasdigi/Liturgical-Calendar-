@@ -141,6 +141,28 @@
       <div id="feast-body"></div>
     </section>
 
+    <!-- The saints: an index, and a page for each (web/js/saintspage.js) -->
+    <section class="saintspage" id="saintspage" hidden aria-labelledby="saints-title">
+      <h1 id="saints-title">Saints</h1>
+      <div class="saints-filters">
+        <label class="sr" for="saints-q">Search the saints</label>
+        <input type="search" id="saints-q" placeholder="Search the saints" autocomplete="off">
+        <label class="select"><span class="sr">Month</span><select id="saints-month"></select></label>
+        <label class="select"><span class="sr">Kind of saint</span><select id="saints-kind"></select></label>
+      </div>
+      <p class="cnote" id="saints-count"></p>
+      <nav class="saints-az" id="saints-az" aria-label="A–Z"></nav>
+      <div id="saints-list"></div>
+      <p class="hint">The saints whose life is in this app: the historical lessons of the Roman, Dominican and Cistercian Breviaries, the Roman Martyrology, and Butler’s Lives (January to March and July).</p>
+    </section>
+    <section class="feastpage saintpage" id="saintpage" hidden aria-labelledby="saint-title">
+      <p class="feast-back"><button type="button" id="saint-back">‹ Saints</button></p>
+      <p class="weekday" id="saint-date"></p>
+      <h1 id="saint-title"></h1>
+      <p class="meta" id="saint-latin" lang="la"></p>
+      <div id="saint-body"></div>
+    </section>
+
     <!-- The year: the moveable feasts and an Easter calculator (web/js/yearpage.js) -->
     <section class="yearpage" id="yearpage" hidden aria-labelledby="year-title">
       <h1 id="year-title">The liturgical year</h1>
@@ -349,7 +371,7 @@
       <div id="life-sources" class="life-sources" role="group" aria-label="Source"></div>
       <div id="life-body" class="life-body"></div>
       <label class="life-other"><span>Other saints today</span><select id="life-other"></select></label>
-      <div class="info-actions"><button type="button" id="life-lang" class="secondary" hidden>Latin</button> <button type="submit">Close</button></div>
+      <div class="info-actions"><button type="button" id="life-page" class="secondary" hidden>The saint’s page</button> <button type="button" id="life-lang" class="secondary" hidden>Latin</button> <button type="submit">Close</button></div>
     </form>
   </dialog>
 
@@ -430,6 +452,7 @@
       <nav class="menu-list" aria-label="Menu">
         <button type="button" class="menu-item" data-menu-page="day">Home<span class="mi-desc">The day: its Mass and Office</span></button>
         <button type="button" class="menu-item" id="bookmarks-open" hidden>Bookmarks<span class="mi-desc">The Masses and Hours you starred</span></button>
+        <button type="button" class="menu-item" data-menu-page="saints">Saints<span class="mi-desc">Every saint with a life here: dates, rank, Martyrology</span></button>
         <button type="button" class="menu-item" data-menu-page="sacristan">Sacristan<span class="mi-desc">The day’s rules at a glance: rank, colour, Gloria, Credo</span></button>
         <details class="menu-group" id="devotions">
           <summary>Devotions<span class="mi-desc">Rosary, Stations, Angelus and more</span></summary>
