@@ -772,6 +772,8 @@ body.comparing #layout { display: none; }
 .bead.done { background: var(--muted); opacity: .55; }
 .bead.now { background: var(--accent); border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 30%, transparent); }
 .dv-note { font-style: italic; color: var(--muted); margin: 0 0 6px; }
+.mercy-card .dv-reading { font-size: .92em; margin: 2px 0 12px; }
+.mercy-card .dv-fruit { font-style: normal; }
 .dv-times { display: flex; align-items: center; gap: 8px; margin: 4px 0 10px; font: 600 14px var(--sans); color: var(--accent-ink); }
 .dv-count { display: inline-block; min-width: 38px; text-align: center; padding: 2px 8px; border-radius: 999px; background: var(--accent); color: var(--on-accent); }
 .mercy-card.many { border-color: var(--accent); box-shadow: inset 4px 0 0 var(--accent); }

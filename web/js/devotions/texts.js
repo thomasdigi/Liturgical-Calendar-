@@ -321,6 +321,30 @@ export const MYSTERIES = {
   },
 };
 
+/** The fruit asked for in each mystery: the traditional list (as in St Louis de Montfort's methods;
+ * old manuals word them a little differently). */
+const FR = (...rows) => rows.map((r) => m(...r));
+export const FRUITS = {
+  joyful: FR(
+    ['Humilitas', 'Humility', 'Demut', 'L’humilité', 'La humildad', 'A humildade'],
+    ['Caritas erga proximum', 'Love of neighbour', 'Nächstenliebe', 'La charité envers le prochain', 'La caridad con el prójimo', 'A caridade para com o próximo'],
+    ['Paupertas spiritus', 'The spirit of poverty', 'Der Geist der Armut', 'L’esprit de pauvreté', 'El espíritu de pobreza', 'O espírito de pobreza'],
+    ['Puritas cordis et corporis', 'Purity of heart and body', 'Reinheit des Herzens und des Leibes', 'La pureté du cœur et du corps', 'La pureza de corazón y de cuerpo', 'A pureza de coração e de corpo'],
+    ['Vera conversio', 'True conversion', 'Wahre Bekehrung', 'La vraie conversion', 'La verdadera conversión', 'A verdadeira conversão']),
+  sorrowful: FR(
+    ['Contritio peccatorum', 'Contrition for sin', 'Reue über die Sünden', 'La contrition des péchés', 'La contrición de los pecados', 'A contrição dos pecados'],
+    ['Mortificatio sensuum', 'Mortification of the senses', 'Abtötung der Sinne', 'La mortification des sens', 'La mortificación de los sentidos', 'A mortificação dos sentidos'],
+    ['Contemptus mundi', 'Contempt of the world', 'Verachtung der Welt', 'Le mépris du monde', 'El desprecio del mundo', 'O desprezo do mundo'],
+    ['Patientia in cruce ferenda', 'Patience in carrying our cross', 'Geduld im Kreuztragen', 'La patience dans les croix', 'La paciencia en las cruces', 'A paciência nas cruzes'],
+    ['Conversio peccatorum et perseverantia finalis', 'The conversion of sinners and final perseverance', 'Die Bekehrung der Sünder und die Beharrlichkeit bis ans Ende', 'La conversion des pécheurs et la persévérance finale', 'La conversión de los pecadores y la perseverancia final', 'A conversão dos pecadores e a perseverança final']),
+  glorious: FR(
+    ['Fides', 'Faith', 'Glaube', 'La foi', 'La fe', 'A fé'],
+    ['Spes et desiderium caeli', 'Hope and the desire of heaven', 'Hoffnung und Sehnsucht nach dem Himmel', 'L’espérance et le désir du ciel', 'La esperanza y el deseo del cielo', 'A esperança e o desejo do céu'],
+    ['Dona Spiritus Sancti', 'The gifts of the Holy Ghost', 'Die Gaben des Heiligen Geistes', 'Les dons du Saint-Esprit', 'Los dones del Espíritu Santo', 'Os dons do Espírito Santo'],
+    ['Devotio erga Beatam Mariam Virginem', 'Devotion to Our Lady', 'Die Andacht zur Gottesmutter', 'La dévotion à la Sainte Vierge', 'La devoción a la Santísima Virgen', 'A devoção à Santíssima Virgem'],
+    ['Perseverantia in virtute usque ad mortem', 'Perseverance in virtue until death', 'Beharrlichkeit in der Tugend bis zum Tod', 'La persévérance dans la vertu jusqu’à la mort', 'La perseverancia en la virtud hasta la muerte', 'A perseverança na virtude até à morte']),
+};
+
 export const ROSARY_LABELS = {
   intro: m(
     'Rosarium dicitur meditando mysteria vitae Christi et Mariae. Tange «Sequens» (vel globulos) ut ab oratione ad orationem procedas.',
@@ -334,6 +358,7 @@ export const ROSARY_LABELS = {
   mystery: m('Mysterium {n}', 'Mystery {n}', 'Geheimnis {n}', 'Mystère {n}', 'Misterio {n}', 'Mistério {n}'),
   closing: m('Conclusio', 'Closing', 'Abschluss', 'Conclusion', 'Conclusión', 'Conclusão'),
   end: MERCY_LABELS.end,
+  fruit: m('Fructus mysterii', 'Fruit of the mystery', 'Frucht des Geheimnisses', 'Fruit du mystère', 'Fruto del misterio', 'Fruto do mistério'),
   gloria: m('Gloria Patri · O mi Iesu', 'Glory be · O my Jesus', 'Ehre sei dem Vater · O mein Jesus', 'Gloire au Père · Ô mon Jésus', 'Gloria · Oh Jesús mío', 'Glória · Ó meu Jesus'),
 };
 
@@ -364,7 +389,7 @@ export function rosarySteps(set = 'joyful') {
   ];
   S.list.forEach((mystery, i) => {
     const n = i + 1;
-    steps.push({ name: mystery, text: PATER, label: [L.mystery, { n }], beads: ['large'], decade: n, note: NAMES.pater });
+    steps.push({ name: mystery, text: PATER, label: [L.mystery, { n }], beads: ['large'], decade: n, note: NAMES.pater, fruit: FRUITS[set][i], reading: `r${set[0]}${n}` });
     steps.push({ name: NAMES.ave, text: AVE, label: [L.mystery, { n }], beads: many('small', 10), count: 10, decade: n, note: mystery });
     steps.push({ name: L.gloria, text: join(GLORIA, O_MI_IESU), label: [L.mystery, { n }], beads: [], decade: n });
   });
