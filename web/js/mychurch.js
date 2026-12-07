@@ -23,10 +23,10 @@ export function renderChurch(date, today) {
   const open = (id, label) => `<button type="button" class="linkbtn" data-church-mass="${id}">${esc(label)}</button>`;
   if (c.name && md(c.date) === date.slice(5)) {
     const m = masses().find(([id]) => id === (c.mass || ''));
-    items.push(`<span>⛪ ${esc(t('In your church: the feast of the titular, {name} (I class).', { name: c.name }))}${c.mass ? ` ${esc(t('Mass:'))} ${open(c.mass, m?.[1] ?? c.mass)}` : ''}</span>`);
+    items.push(`<span>⛪ ${esc(t('In your church: the feast of the titular, {name} (I class, if the church is consecrated or solemnly blessed; Gloria and Creed).', { name: c.name }))}${c.mass ? ` ${esc(t('Mass:'))} ${open(c.mass, m?.[1] ?? c.mass)}` : ''}</span>`);
   }
   if (md(c.dedication) === date.slice(5)) {
-    items.push(`<span>⛪ ${esc(t('In your church: the anniversary of its dedication (I class).'))} ${esc(t('Mass:'))} ${open('c8', t('Dedication of a Church: Terribilis'))}</span>`);
+    items.push(`<span>⛪ ${esc(t('In your church: the anniversary of its dedication (I class, if the church is consecrated; Gloria and Creed).'))} ${esc(t('Mass:'))} ${open('c8', t('Dedication of a Church: Terribilis'))}</span>`);
   }
   if (items.length && high) items.push(`<span class="church-check">${esc(t('Today is already a day of the I class: check the rules of precedence, which may move your feast to another day.'))}</span>`);
   line.hidden = !items.length;
