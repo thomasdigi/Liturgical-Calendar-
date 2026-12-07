@@ -177,3 +177,38 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
 - 7 Dec 2026 — **Creed in votive Masses.** The 1960 rubrics (nn. 475–476) give the Creed only to votive Masses of the 1st class. Divinum Officium printed it in Our Lady's votive Masses, the Pope's anniversary, and First Friday and First Saturday (all 2nd to 4th class); removed for the 1962 version. Kept for the Dedication of a Church. Other versions follow Divinum Officium. Also to check: the Gloria of Our Lady's votive Masses in Advent and Lent (no Gloria where violet is worn, n. 432 b).
 - 7 Dec 2026 — **Check against the printed 1962 Missal** (from the Drive). Creed and Gloria in votive Masses corrected for 1962 (nn. 330, 343, 386, 389, 129 a): no Gloria in the votive Masses of St Joseph, the Passion and the Commons, or in the Mass for the Propagation of the Faith (violet), even in Eastertide; Our Lady's votive Masses say the Gloria only on Saturday. The same for the older Roman versions (1920 General Rubrics VIII 4 and XI). The Passion Mass checked line by line against the Missal. Masses for the Dead: the funeral Mass is also forbidden on the dedication and titular of the church, the town's patron, and the titular and founder of the order (n. 406 c–e). My church: the titular is I class only if the church is consecrated or solemnly blessed, the dedication only if consecrated (n. 45); both have the Gloria and Creed. #7–#11 and #28 can now be done.
 - 7 Dec 2026 — Done and taken off the list (numbers kept, so the others still match): **#7 and #9 weekly votive Masses** (Trinity, Angels, St Joseph, Sts Peter and Paul, the Apostles, the Holy Ghost, the Eucharist, Christ the High Priest, the Holy Cross, the Passion, the Sacred Heart, Our Lady, the Immaculate Heart; each with its day of the week, its Septuagesima and Eastertide forms, no Creed, Gloria only for the Angels and Our Lady on Saturday, n. 389). **#8 votive Masses for various needs** (from the 1962 Missal: election of a Pope, the Pope, bride and bridegroom, religious profession of men and of women, vocations three Masses, the Propagation of the Faith, defence of the Church, unity, war, peace, pestilence, forgiveness of sins, pilgrims, the sick, a good death, any necessity, thanksgiving; Latin from the Missal, English mine; Gloria only in the Nuptial Mass and the professions. To check: whether the Mass for the election of a Pope, said as a II class votive Mass, takes the Gloria). **#10 Masses for the Dead** on the day of death or burial (also the 3rd, 7th and 30th day) and on the anniversary, with their own prayers and readings; the Dies iræ as Divinum Officium prints it (outside a funeral it may be optional — check). **#11 Rogations**: the Rules of the day open the Litany of the Saints. **#12 Low, Sung, Solemn, Conventual Mass** (Full Mass: a choice under "Full Mass"; the prayers of Leo XIII only after a Low Mass; an "i" button gives the rubric, nn. 271, 285–288, 426, 511, 513, 514). **#13 rubric choices**: Communion of the faithful (adds Ecce Agnus Dei, Domine non sum dignus three times and Corpus Domini, without Confiteor or absolution, nn. 502–503); notes for a Mass before a prelate (Ritus servandus XII) and before the Blessed Sacrament exposed (n. 517 b). Servers: not added, no rubric found yet — check. **#28 blessings from the Ritual** (menu → Blessings from the Ritual: holy water, the blessing for all things, houses in and outside Eastertide, any place, a new house, a new school, a library, a private chapel, food, candles, St Blaise, rosaries, a cross, images, a car, an aeroplane, a child, a mother before childbirth and after (churching). Latin from the Priest's Ritual of 1962, with its misprints corrected; English mine, psalms Douay-Rheims). The rest of the blessings are #28b. Also fixed: an apostrophe that stopped the Votive Masses page from opening.
+- 7 Dec 2026 — Added the **To check** list below: every point found so far that still needs checking against a book. New points go there as they come up; a point is taken off when it is checked, with a line in this log.
+
+## To check
+
+Points the app cannot settle yet. Each needs a look at the book named, or a decision. The app says "check" (or shows "?") where the reader could meet one of them.
+
+**Mass**
+1. Votive Mass for the election of a Pope: said as a II class votive Mass, does it take the Gloria? Left without (1962 Missal, nn. 386–389).
+2. The Dies iræ in Masses for the Dead other than the funeral: optional or not? The app prints it, as Divinum Officium does (1962 Missal, rubrics for the Masses for the Dead).
+3. The Mass on the day of death, when said on the 3rd, 7th or 30th day or later: the prayers should leave out "hodie" where the rubric says so (n. 411). Check that the text shown does.
+4. Servers (#13): no rubric found yet on what changes with or without servers.
+5. The prayers of Leo XIII: the app shows them after a Low Mass only. Check the source of the rule (Leo XIII, 1884, and later decrees) and the cases where they may be left out (e.g. when another rite follows the Mass).
+6. Our Lady's votive Masses in Advent and Lent: the Gloria where violet is worn (n. 432 b).
+7. First Friday and First Saturday in the versions before 1960.
+8. The votive notes and the rules of the day for the versions before 1960: removed until each version's own rubrics are read.
+9. Points the 1960 rubrics leave open, where the app shows "?": Masses of the Martyrology on III class ferias of Lent and Advent (Cum sanctissima n. 1); holy days of obligation, which differ by country (n. 406 b); the nuptial Mass in the closed time (n. 378).
+10. Cum sanctissima: the Mass and colour of each saint of the Martyrology are worked out from the entry's title; about 110 saints are marked "Check the Martyrology". A check of the whole list against the 1962 Martyrology.
+11. Palm Sunday: where the Passion ends in each version (Matthew 27:60, or 27:54 after the 1955 reform?).
+
+**Office and calendar**
+12. A second check of the Office and the Martyrology against the *Breviarium Romanum* 1961 and the *Martyrologium Romanum* 1956.
+13. A day-by-day check of the calendar (feast, rank, colour) against a printed Ordo, for each calendar the app offers.
+14. The Dominican calendar is Divinum Officium's "Dominican 1962": check it, and the Dominican Mass, against a second Dominican source.
+
+**Devotions and blessings**
+15. The fruits of the mysteries of the Rosary: against an old Rosary manual.
+16. The stations of the Via Petri: chosen for this site; check them against a published Via Petri.
+17. Blessings from the Ritual (#28): against the typical edition of the *Rituale Romanum*:
+    - the misprints corrected in the 1962 Priest's Ritual (tuo, magnam, Esto ei, misereátur, expediéndas, in futúrum and others);
+    - where the ✠ signs go: the PDF lost them, and they were put back from the spacing of the text (one ✠ in the Commixtio, where other editions have three);
+    - the ending of the last prayer of the blessing of water ("Per Christum" in the Priest's Ritual);
+    - the short blessing of rosaries is proper to the Order of Preachers: who else may use it.
+
+**Other**
+18. The copyright of Divinum Officium's English texts, before the site is shared widely.
