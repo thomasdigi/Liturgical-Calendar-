@@ -806,5 +806,8 @@ export default {
  "On the day of death or burial: on days of the II, III and IV class, not on Sundays.": "In die obitus seu depositionis: diebus II, III et IV classis, non dominicis.",
  "Anniversary, and the 3rd, 7th and 30th day: on days of the III and IV class, or the next free day.": "In anniversario, et die 3, 7 et 30: diebus III et IV classis, vel proxima die non impedita.",
  "The daily Mass for the dead: on ferias of the IV class outside Christmastide; in the eight days after All Souls, also on days of the III class.": "Missa quotidiana defunctorum: in feriis IV classis extra tempus nativitatis; intra octo dies post Commemorationem omnium fidelium defunctorum, etiam diebus III classis.",
- "The Sacristan page shows which of these today allows. The Masses for the day of death and for anniversaries have their own texts in the Missal, which are not in the app yet.": "Pagina «Sacrista» ostendit quae hodie liceant. Missae in die obitus et in anniversario textus proprios in Missali habent, qui nondum in hac applicatione sunt."
+ "The Sacristan page shows which of these today allows. The Masses for the day of death and for anniversaries have their own texts in the Missal, which are not in the app yet.": "Pagina «Sacrista» ostendit quae hodie liceant. Missae in die obitus et in anniversario textus proprios in Missali habent, qui nondum in hac applicatione sunt.",
+ "Suggest a better translation": "Meliorem translationem propone",
+ "The text as it is now:": "Textus ut nunc est:",
+ "Your better translation:": "Tua melior translatio:"
 };
