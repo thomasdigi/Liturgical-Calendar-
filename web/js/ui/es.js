@@ -794,7 +794,7 @@ export default {
  "{n} saints": "{n} santos",
  "No saint found.": "No se encontró ningún santo.",
  "Not kept in {year}: a higher day falls on it.": "No se celebra en {year}: cae en un día de mayor rango.",
- "Not in this calendar’s list for {years}. Check: on a day of Lent or Advent, or a vigil, a saint may be commemorated only in the day’s Lauds and Mass, which this list does not show, or kept under another title.": "No está en la lista de este calendario para {years}. Comprobar: en un día de Cuaresma o Adviento, o una vigilia, un santo puede conmemorarse solo en laudes y en la misa del día, lo que esta lista no muestra, o celebrarse con otro título.",
+ "Not in this calendar’s list for {years}. Check: it may be kept under another title, or not at all in this calendar.": "No está en la lista de este calendario para {years}. Comprobar: quizá se celebra con otro título, o no se celebra en este calendario.",
  "Commemorated, on:": "Conmemorado, en el día de:",
  "In the calendar, {year}": "En el calendario, {year}",
  "From each version’s own calendar, where the feast has this Latin title. A feast moved by a higher one this year is shown on the day it is kept, or as commemorated.": "Según el calendario propio de cada versión, donde la fiesta tiene este título latino. Una fiesta desplazada este año por otra mayor se muestra el día en que se celebra, o como conmemoración.",

@@ -794,7 +794,7 @@ export default {
  "{n} saints": "{n} sancti",
  "No saint found.": "Nullus sanctus inventus.",
  "Not kept in {year}: a higher day falls on it.": "Anno {year} non celebratur: dies altior incidit.",
- "Not in this calendar’s list for {years}. Check: on a day of Lent or Advent, or a vigil, a saint may be commemorated only in the day’s Lauds and Mass, which this list does not show, or kept under another title.": "In indice huius calendarii annis {years} non est. Inspice: die Quadragesimæ vel Adventus vel vigilia sanctus fortasse tantum in Laudibus et Missa diei commemoratur, quod hic index non ostendit, vel alio titulo celebratur.",
+ "Not in this calendar’s list for {years}. Check: it may be kept under another title, or not at all in this calendar.": "Non in indice huius calendarii annis {years}. Inspice: fortasse alio titulo colitur, aut in hoc calendario omnino non.",
  "Commemorated, on:": "Commemoratur, in die:",
  "In the calendar, {year}": "In calendario, {year}",
  "From each version’s own calendar, where the feast has this Latin title. A feast moved by a higher one this year is shown on the day it is kept, or as commemorated.": "Ex calendario cuiusque versionis, ubi festum hunc titulum Latinum habet. Festum hoc anno ab altiore impeditum ostenditur die quo celebratur, vel ut commemoratio.",

@@ -1,3 +1,6 @@
+[Officium]
+Ss. Quirici et Julittæ Martyrum
+
 [Oratio]
 Deus, qui nos concédis sanctórum Mártyrum tuórum Quirici et Julíttæ natalítia cólere: da nobis in ætérna beatitúdine de eórum societáte gaudére.
 $Per Dominum

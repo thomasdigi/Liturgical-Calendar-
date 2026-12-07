@@ -77,7 +77,8 @@ export function parsePage(html: string): ParsedPage {
 
   // Office pages have <H2>Ad Laudes</H2>; the Mass page a "Sancta Missa" paragraph.
   const title =
-    $('h2').first().text().trim() || $('form p b i').filter((_, el) => /Missa/.test($(el).text())).first().text().trim();
+    // (DO may put a notice first, "Please note that the database for this version … is still incomplete")
+    $('h2').toArray().map((el) => $(el).text().trim()).find((t) => t && !/^Please note\b/i.test(t)) || $('form p b i').filter((_, el) => /Missa/.test($(el).text())).first().text().trim();
 
   // --- Sections: each two-cell row of the main table is one part, Latin | second language.
   const table = $('table.contrastbg')
@@ -98,6 +99,20 @@ export function parsePage(html: string): ParsedPage {
   });
 
   for (const sec of sections) markCommemorations(sec);
+
+  // DO's day heading sometimes leaves out a commemoration that Lauds makes (often a saint on a
+  // day of Lent or Advent). Lauds is where the day's commemorations are made, so add those it
+  // labels "Commemoratio …" that the heading lacks. (Not from Vespers, which may be tomorrow's.)
+  if (/^Ad Laudes/i.test(title)) {
+    const key = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/j/g, 'i').replace(/[^a-zæœ0-9]+/g, ' ').trim();
+    const have = new Set(commemorations.map(key));
+    for (const sec of sections) {
+      for (const m of sec.latin.matchAll(/data-kind="commemoration">([^<]*)</g)) {
+        const name = m[1].replace(/^\s*Commemoratio\s+/, '').trim();
+        if (name && !have.has(key(name))) { have.add(key(name)); commemorations.push(name); }
+      }
+    }
+  }
 
   // DO prints the version it actually used next to its own title (it silently falls
   // back to its default for an unknown version name, so callers can check this).
