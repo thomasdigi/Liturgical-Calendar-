@@ -813,5 +813,18 @@ export default {
  "Septuagesima to Easter": "Septuagesima bis Ostern",
  "Form for {season} ({date})": "Form für {season} ({date})",
  "Inside the ring, a line for each day: its colour, and longer for a higher class.": "Innerhalb des Rings eine Linie für jeden Tag: seine Farbe, und länger für eine höhere Klasse.",
- "Save the wheel as a picture (SVG)": "Das Rad als Bild speichern (SVG)"
+ "Save the wheel as a picture (SVG)": "Das Rad als Bild speichern (SVG)",
+ "Dedication of a Church: Terribilis": "Kirchweihe: Terribilis",
+ "Dedication of the church": "Weihetag der Kirche",
+ "In your church: the anniversary of its dedication (I class).": "In Ihrer Kirche: der Jahrestag ihrer Weihe (I. Klasse).",
+ "In your church: the feast of the titular, {name} (I class).": "In Ihrer Kirche: das Fest des Titelheiligen, {name} (I. Klasse).",
+ "Its Mass": "Seine Messe",
+ "Its feast": "Sein Fest",
+ "Its own Mass (in the Missal)": "Eigene Messe (im Missale)",
+ "My church": "Meine Kirche",
+ "Only the day and the month are used. Kept on this device only.": "Nur Tag und Monat werden verwendet. Nur auf diesem Gerät gespeichert.",
+ "The titular (patron) of your church and the anniversary of its dedication are feasts of the I class there. On their day, a line under the feast names them, with their Mass.": "Der Titelheilige (Patron) Ihrer Kirche und der Jahrestag ihrer Weihe sind dort Feste der I. Klasse. An ihrem Tag nennt eine Zeile unter dem Fest sie, mit ihrer Messe.",
+ "Titular": "Titelheiliger",
+ "Today is already a day of the I class: check the rules of precedence, which may move your feast to another day.": "Heute ist schon ein Tag der I. Klasse: prüfen Sie die Vorrangregeln, die Ihr Fest auf einen anderen Tag verlegen können.",
+ "e.g. St Michael": "z. B. hl. Michael"
 };

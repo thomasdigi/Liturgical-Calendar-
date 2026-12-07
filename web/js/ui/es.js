@@ -813,5 +813,18 @@ export default {
  "Septuagesima to Easter": "De Septuagésima a Pascua",
  "Form for {season} ({date})": "Forma para {season} ({date})",
  "Inside the ring, a line for each day: its colour, and longer for a higher class.": "Dentro del anillo, una línea para cada día: su color, y más larga para una clase más alta.",
- "Save the wheel as a picture (SVG)": "Guardar la rueda como imagen (SVG)"
+ "Save the wheel as a picture (SVG)": "Guardar la rueda como imagen (SVG)",
+ "Dedication of a Church: Terribilis": "Dedicación de una iglesia: Terribilis",
+ "Dedication of the church": "Dedicación de la iglesia",
+ "In your church: the anniversary of its dedication (I class).": "En su iglesia: el aniversario de su dedicación (I clase).",
+ "In your church: the feast of the titular, {name} (I class).": "En su iglesia: la fiesta del titular, {name} (I clase).",
+ "Its Mass": "Su Misa",
+ "Its feast": "Su fiesta",
+ "Its own Mass (in the Missal)": "Misa propia (en el Misal)",
+ "My church": "Mi iglesia",
+ "Only the day and the month are used. Kept on this device only.": "Solo se usan el día y el mes. Se guarda solo en este dispositivo.",
+ "The titular (patron) of your church and the anniversary of its dedication are feasts of the I class there. On their day, a line under the feast names them, with their Mass.": "El titular (patrono) de su iglesia y el aniversario de su dedicación son allí fiestas de I clase. En su día, una línea bajo la fiesta los indica, con su Misa.",
+ "Titular": "Titular",
+ "Today is already a day of the I class: check the rules of precedence, which may move your feast to another day.": "Hoy ya es un día de I clase: compruebe las reglas de precedencia, que pueden trasladar su fiesta a otro día.",
+ "e.g. St Michael": "p. ej. San Miguel"
 };

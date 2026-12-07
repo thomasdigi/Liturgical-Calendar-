@@ -1185,3 +1185,10 @@ header.top[hidden] { display: none; }
 
 .weekmore { margin: -10px 0 14px; text-align: right; font: 13px var(--sans); }
 .cnote-foot a { color: var(--accent-ink); }
+/* Settings → My church; its line under the day's feast */
+.church-row { margin: 6px 0; }
+.church-row label { display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.church-row input[type="text"] { flex: 1; min-width: 160px; }
+.linkbtn { background: none; border: 0; padding: 0; font: inherit; color: var(--rubric); text-decoration: underline; cursor: pointer; }
+#churchline span { display: block; }
+#churchline .church-check { color: var(--muted); font-style: italic; }

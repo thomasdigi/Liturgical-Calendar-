@@ -813,5 +813,18 @@ export default {
  "Septuagesima to Easter": "A Septuagesima ad Pascha",
  "Form for {season} ({date})": "Forma pro {season} ({date})",
  "Inside the ring, a line for each day: its colour, and longer for a higher class.": "Intra anulum, linea pro quoque die: color eius, et longior pro classe altiore.",
- "Save the wheel as a picture (SVG)": "Rotam ut imaginem serva (SVG)"
+ "Save the wheel as a picture (SVG)": "Rotam ut imaginem serva (SVG)",
+ "Dedication of a Church: Terribilis": "Dedicatio ecclesiae: Terribilis",
+ "Dedication of the church": "Dedicatio ecclesiae",
+ "In your church: the anniversary of its dedication (I class).": "In ecclesia tua: anniversarium dedicationis eius (I classis).",
+ "In your church: the feast of the titular, {name} (I class).": "In ecclesia tua: festum titularis, {name} (I classis).",
+ "Its Mass": "Missa eius",
+ "Its feast": "Festum eius",
+ "Its own Mass (in the Missal)": "Missa propria (in Missali)",
+ "My church": "Ecclesia mea",
+ "Only the day and the month are used. Kept on this device only.": "Dies tantum et mensis adhibentur. In hoc tantum instrumento servatur.",
+ "The titular (patron) of your church and the anniversary of its dedication are feasts of the I class there. On their day, a line under the feast names them, with their Mass.": "Titularis (patronus) ecclesiae tuae et anniversarium dedicationis eius ibi festa sunt I classis. Die eorum linea sub festo ea nominat, cum Missa.",
+ "Titular": "Titularis",
+ "Today is already a day of the I class: check the rules of precedence, which may move your feast to another day.": "Hodie iam dies est I classis: inspice regulas praecedentiae, quae festum tuum in alium diem transferre possunt.",
+ "e.g. St Michael": "e.g. S. Michael"
 };

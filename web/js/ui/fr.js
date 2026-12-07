@@ -813,5 +813,18 @@ export default {
  "Septuagesima to Easter": "De la Septuagésime à Pâques",
  "Form for {season} ({date})": "Forme pour {season} ({date})",
  "Inside the ring, a line for each day: its colour, and longer for a higher class.": "À l’intérieur de l’anneau, un trait pour chaque jour : sa couleur, plus long pour une classe plus haute.",
- "Save the wheel as a picture (SVG)": "Enregistrer la roue comme image (SVG)"
+ "Save the wheel as a picture (SVG)": "Enregistrer la roue comme image (SVG)",
+ "Dedication of a Church: Terribilis": "Dédicace d’une église : Terribilis",
+ "Dedication of the church": "Dédicace de l’église",
+ "In your church: the anniversary of its dedication (I class).": "Dans votre église : l’anniversaire de sa dédicace (Ire classe).",
+ "In your church: the feast of the titular, {name} (I class).": "Dans votre église : la fête du titulaire, {name} (Ire classe).",
+ "Its Mass": "Sa messe",
+ "Its feast": "Sa fête",
+ "Its own Mass (in the Missal)": "Messe propre (dans le Missel)",
+ "My church": "Mon église",
+ "Only the day and the month are used. Kept on this device only.": "Seuls le jour et le mois sont utilisés. Conservé sur cet appareil seulement.",
+ "The titular (patron) of your church and the anniversary of its dedication are feasts of the I class there. On their day, a line under the feast names them, with their Mass.": "Le titulaire (patron) de votre église et l’anniversaire de sa dédicace y sont des fêtes de Ire classe. Ce jour-là, une ligne sous la fête les indique, avec leur messe.",
+ "Titular": "Titulaire",
+ "Today is already a day of the I class: check the rules of precedence, which may move your feast to another day.": "Aujourd’hui est déjà un jour de Ire classe : vérifiez les règles de préséance, qui peuvent déplacer votre fête.",
+ "e.g. St Michael": "p. ex. saint Michel"
 };
