@@ -884,7 +884,7 @@ export default {
  "Before the Pope, a Cardinal, a Legate, or the Patriarch, Archbishop or Bishop in his own territory: at the blessing the priest turns to him and, with head bowed (to the Pope, kneeling), asks leave, then blesses the people on the side where the prelate is not; after the last Gospel he makes a reverence to him (Ritus servandus XII).": "Coram Summo Pontifice, Cardinali, Legato, vel Patriarcha, Archiepiscopo et Episcopo in suo territorio: ad benedictionem sacerdos ad eum se convertit et, capite inclinato (Summo Pontifici genuflexus), quasi licentiam petit, deinde populum benedicit a parte ubi Praelatus non adest; post ultimum Evangelium ei reverentiam facit (Ritus servandus XII).",
  "When the Sacrament is uncovered on the altar, the priest genuflects whenever he comes to the middle of the altar or leaves it (n. 517 b).": "Quando Sacramentum in altari discoopertum apparet, sacerdos genuflectit quoties ad medium altaris accedit vel e medio discedit (n. 517 b).",
  "Blessings from the Ritual": "Benedictiones ex Rituali",
- "Holy water, houses, candles, a child, a mother": "Aqua benedicta, domus, candelæ, infans, mater",
+ "Holy water, houses, the sick, medals, scapulars, vestments": "Aqua benedicta, domus, infirmi, numismata, scapularia, vestes",
  "The blessings are translated into English only.": "Benedictiones Anglice tantum redduntur.",
  "From the Roman Ritual (1962). The ✠ marks where the priest makes the sign of the cross.": "Ex Rituali Romano (1962). Signum ✠ notat ubi sacerdos signum crucis facit.",
  "Communion": "Communio"
