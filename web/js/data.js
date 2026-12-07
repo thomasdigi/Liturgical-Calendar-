@@ -102,7 +102,8 @@ async function assemblePart(langId, id, date, cal, ver, bea = false) {
     try {
       const b = await getJson(`${dir(BEA)}/${id}.json`);
       const bPack = await packOf(folder(BEA), b);
-      if (b.sections.length === own.sections.length) {
+      // Only when every section is the same one (same heading), so no text is put in another's place.
+      if (b.sections.length === own.sections.length && b.sections.every((x, i) => x.heading === (latin[i]?.heading ?? ''))) {
         latin = b.sections.map((x, i) => ({ heading: latin[i]?.heading ?? '', latin: x.vernacular }));
         latinPack = bPack;
       }
