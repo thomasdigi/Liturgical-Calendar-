@@ -1029,6 +1029,7 @@ header.top[hidden] { display: none; }
 .votive-list h2 { font: 600 13px var(--sans); text-transform: uppercase; letter-spacing: .07em; color: var(--muted); margin: 26px 0 8px; }
 .votive-list ul { list-style: none; padding: 0; margin: 0; border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; background: var(--paper); }
 .votive-list li + li { border-top: 1px solid var(--rule); }
+ul.appendix-list { list-style: none; padding: 0; border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; background: var(--paper); }
 .votive-list .vt-intro { color: var(--muted); font-size: 15px; line-height: 1.45; margin: 0 0 12px; }
 .votive-list .vt-intro p { margin: 0 0 6px; }
 .votive-list .vt-intro ul { list-style: disc; border: 0; border-radius: 0; background: none; padding-left: 20px; margin: 0 0 8px; overflow: visible; }
@@ -1206,3 +1207,6 @@ header.top[hidden] { display: none; }
 .linkbtn { background: none; border: 0; padding: 0; font: inherit; color: var(--rubric); text-decoration: underline; cursor: pointer; }
 #churchline span { display: block; }
 #churchline .church-check { color: var(--muted); font-style: italic; }
+.rite-seg { margin: 0 .5rem .6rem 0; }
+.rite-edition { margin: .2rem 0 .4rem; }
+.rite-seg button { border: 0; border-radius: 0; min-height: 34px; padding: 0 12px; }

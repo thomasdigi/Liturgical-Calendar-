@@ -887,5 +887,14 @@ export default {
  "Holy water, houses, the sick, medals, scapulars, vestments": "Água benta, casas, os doentes, medalhas, escapulários, paramentos",
  "The blessings are translated into English only.": "As bênçãos estão traduzidas apenas para o inglês.",
  "From the Roman Ritual (1962). The ✠ marks where the priest makes the sign of the cross.": "Do Ritual Romano (1962). A ✠ indica onde o sacerdote faz o sinal da cruz.",
- "Communion": "Comunhão"
+ "Communion": "Comunhão",
+ "Rite": "Rito",
+ "Roman": "Romano",
+ "Ambrosian": "Ambrosiano",
+ "Sarum": "Sarum",
+ "Edition": "Edição",
+ "Ambrosian rite": "Rito ambrosiano",
+ "Use of Sarum": "Uso de Sarum",
+ "Only part of this rite is here so far.": "Por enquanto só há aqui uma parte deste rito.",
+ "The texts of this rite are translated into English only.": "Os textos deste rito estão traduzidos só para o inglês."
 };
