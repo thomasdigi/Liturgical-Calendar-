@@ -21,13 +21,33 @@ const STEPS = [
   [() => first('#view'), 'Mass or Office', 'The Mass of the day, or the Hours of the Divine Office.'],
   [() => (state.view === 'mass' ? first('#massmode') : first('#hours')), () => (state.view === 'mass' ? 'The Mass' : 'Choose an Hour'),
     () => (state.view === 'mass' ? 'Propers only gives the parts of the day; Full Mass gives the whole Mass, Low, Sung or Solemn, with the Ordinary.' : 'Matins to Compline. Tap an Hour to pray it; “All” gives every Hour on one page.')],
+  [null, 'Who says what', 'In the Mass, P. marks the priest and S. the server, who answers for the people; ℣. is a verse and ℟. its response. In the Office, one praying alone says “Dómine, exáudi oratiónem meam” where a priest or deacon says “Dóminus vobíscum”: Settings → Divine Office chooses which.'],
   [() => first('#text .rule-h'), 'Open a rubric', 'A red heading with a dotted line has its rule: tap it to read the rubric that governs that part, with the book and the numbers.'],
   [() => first('.toolbar'), 'How it is shown', 'Latin and the translation, or one of them; side by side or line under line; Reading mode hides the notes; “Jump to” goes straight to a part.'],
   [() => first('#appbar-today'), 'Today', 'From any page, back to today.'],
-  [() => first('#search-btn'), 'Search', 'Feasts, saints and texts, in Latin or in your language. On a computer, the / key opens it.'],
+  [() => first('#feasthits', '#q') ?? first('#search-btn'), 'Search', 'Feasts, saints and texts, in Latin or in your language: here it looks for “Agnes”. On a computer, the / key opens it.', { enter: demoSearch, leave: closeSearch }],
   [() => first('#menu-btn'), 'The menu', 'The rest of the app: votive Masses, the saints, devotions, blessings from the Ritual, the rubrics, and the other rites.'],
   [() => first('#settings-btn'), 'Settings', 'Text size and typeface, chant, offline use, the calendar on your phone, printing, and this tour again.'],
 ];
+
+/** The search step: open the search page and type a word, one letter at a time. */
+function demoSearch() {
+  if (state.page !== 'search') $('search-btn').click();
+  const q = $('q');
+  const word = 'Agnes';
+  let n = 0;
+  const type = () => {
+    if (!els || !q) return;
+    q.value = word.slice(0, ++n);
+    q.dispatchEvent(new Event('input', { bubbles: true }));
+    if (n < word.length) setTimeout(type, reduceMotion() ? 0 : 140);
+    else setTimeout(() => { scrollTo(0, 0); place(); }, 500); // the feasts and saints found appear as one types
+  };
+  setTimeout(type, reduceMotion() ? 0 : 400);
+}
+function closeSearch() {
+  if (state.page === 'search') { $('q').value = ''; $('search-btn').click(); }
+}
 
 let i = 0;
 let shown = [];
@@ -65,7 +85,10 @@ function place() {
 }
 
 function show(n) {
-  i = Math.max(0, Math.min(n, shown.length - 1));
+  const before = shown[i]?.[3];
+  const next = Math.max(0, Math.min(n, shown.length - 1));
+  if (before?.leave && next !== i) before.leave();
+  i = next;
   const [target, title, text, opt = {}] = shown[i];
   const el = target ? val(target) : null;
   const { card, block } = els;
@@ -91,7 +114,8 @@ function show(n) {
     tap.addEventListener('click', fn, { once: true });
     onTarget = { el: tap, fn };
   }
-  if (el) el.scrollIntoView({ block: 'center', behavior: reduceMotion() ? 'auto' : 'smooth' });
+  if (opt.enter) { opt.enter(); setTimeout(() => { scrollTo(0, 0); place(); }, 300); }
+  if (el && !opt.enter) el.scrollIntoView({ block: 'center', behavior: reduceMotion() ? 'auto' : 'smooth' });
   place();
   setTimeout(place, reduceMotion() ? 0 : 420);
   card.querySelector('.tour-next').focus({ preventScroll: true });
@@ -109,7 +133,8 @@ export function startTour() {
   if (state.page !== 'day') window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'day' } }));
   store.set('tourSeen', '1');
   setTimeout(() => {
-    shown = STEPS.filter(([target]) => !target || val(target));
+    i = 0;
+    shown = STEPS.filter(([target, , , opt]) => !target || opt?.enter || val(target));
     els = build();
     addEventListener('resize', place);
     addEventListener('scroll', place, { passive: true });
@@ -120,6 +145,7 @@ export function startTour() {
 
 function end() {
   if (!els) return;
+  shown[i]?.[3]?.leave?.();
   if (onTarget) { onTarget.el.removeEventListener('click', onTarget.fn); onTarget = null; }
   removeEventListener('resize', place);
   removeEventListener('scroll', place);
