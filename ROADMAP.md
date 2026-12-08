@@ -142,6 +142,32 @@ Because it is the Roman rite in another language, the English can be Divinum Off
 
 ---
 
+## Step 11 — Music for the feast (CPDL and the Cantus Database)
+
+**The plan:** one new item in the left menu, **Music**. It lists the music for the day being shown, grouped by the part of the Mass or Office it sets (Introit, Gradual, Offertory, Communion, hymns, Office antiphons and responsories, Marian antiphon), then by where it comes from. No new buttons anywhere else. Each piece is one line: title, composer, voices, and links to its score (PDF), sound (MIDI) and page on the source site.
+
+**Sources:**
+1. **CPDL** (Choral Public Domain Library, cpdl.org): sheet music for choirs, mostly polyphony. Its works are sorted by feast (e.g. *Category:St. David*) and by text (one page per text, e.g. *Felix namque es*, listing every setting). It is a wiki, so its lists can be read by a program through its own API.
+2. **Cantus Database** (cantusdatabase.org): an index of the chants in medieval manuscripts, each with its feast, genre, mode and a "Cantus ID" (one number for the same text in every manuscript). Some chants have the melody written out. It has exports a program can read.
+
+**How it would work:**
+1. **Build the list, not on every build.** A script reads CPDL and Cantus once and saves a small list per feast in the project. It is run by hand (or once a month), so the 1–5 hour site build does not get longer. The music files themselves are not copied: the app links to them. So nothing to store, and the sites get the credit.
+2. **Match by feast.** A table joins our feasts to CPDL's feast pages and to Cantus's feast names (e.g. our 1 March → *Category:St. David*; Christmas → *Category:Christmas*). Made once, by hand, checked against both sites.
+3. **Match by text.** The first words of each proper (Introit, Offertory, antiphons, hymns, etc.) of the day are looked up among CPDL's text pages and Cantus's chants. "Felix namque es" finds every setting of the Offertory, even if CPDL does not file it under the feast. Spelling is made the same first (æ = ae, j = i, no accents).
+4. **The page.** Menu → Music: the day's pieces as a plain list. On a day with nothing found it says so. Chant from Cantus shows its mode and the number of manuscripts. Melodies can later be played with the chant player we already have (#9). That waits for the music to be added.
+5. **Offline:** the list works offline, the links do not (they open the other site).
+
+**How feasible:** feasible, about a medium job (two or three sessions): one for the script and the table of feasts, one for the page, one for checking. The hard parts:
+- CPDL's feast pages are incomplete and uneven. Some saints have one or two works, many none, so matching by text matters more than by feast.
+- Matching by text will find some wrong pieces (the same opening words, a different text). Each feast's list needs a quick look.
+- Cantus is medieval manuscripts, not the Vatican books of 1908–1962, so its melodies often differ from what the Missal and Liber Usualis sing. It shows what was sung in the Middle Ages (good for Sarum and the Dominican rite), not the 1962 chant.
+- Licences (check): CPDL scores are under the CPDL licence or public domain; each score's own licence must be shown. Check the Cantus Database's terms of use before using its data. Linking rather than copying keeps this simple.
+- Neither site can be reached from this cloud session (their hosts are blocked here). The script can run on GitHub (the site build), or the two hosts can be allowed in this environment.
+
+**Order:** table of feasts for one month → script (CPDL first, then Cantus) → Music page → check that month → the rest of the year.
+
+---
+
 ## Features from dominicanrite.com (their update of 7 December 2026)
 
 What their site has that this app does not, from your screenshots and their "What's new".
@@ -286,6 +312,7 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
 
 - 8 Dec 2026 — **Dominican Mass checked against the changes of 1960–62.** Source: Augustine Thompson O.P., *History of the Dominican Liturgy 1946–1969* (from the *Analecta O.P.*). The Order's new calendar began on 1 Jan 1960, and the 1960 rubrics, adapted for the Dominican Missal, on 1 Jan 1961. **Corrected:** that law "suppressed the recitation of the Confiteor before the people's communion" (*Analecta*, n. 467), but the Dominican 1962 Mass still had it (the server's Confiteor, Misereatur and Absolutionem before Ecce Agnus Dei). It is now left out, with a note in the rubric. **Already right:** the triple "Domine, non sum dignus" (made official in 1961); no St Joseph in the Canon (the friars were allowed him only in 1964); the Missal in use was still that of 1933 (the next was 1965). Still open: To check 33.
 - 8 Dec 2026 — **Our Lady's votive Mass in its five forms.** Each form now has its own texts, as in the Missal: Advent (Roráte, Is 7, Luke 1:26-38), Christmas to the Purification (Vultum tuum, Titus 3, Luke 2:15-20), Purification to Easter and Pentecost to Advent (Salve, sancta parens, Eccli 24, Luke 11:27-28) and Eastertide (John 19:25-27); before, all five showed the Mass of Our Lady's feasts. The Eastertide Introit now ends “allelúia, allelúia” (our own file, in six languages; the Dominican form points to it). **Tridentine 1906 and its Mass (DO's 1910 Missal), compared day by day for 2027** (To check 32, now taken off; the list is renumbered): both use the same calendar (DO's "1906" Kalendarium and transfer table), and most differences are only spellings of the titles. Five ranks differed at Mass, because DO's Missal files have no 1906 or Tridentine rank: Sacred Heart (I class), Transfiguration (Duplex majus), Seven Sorrows in September (Duplex majus), Dedication of the Lateran (Duplex majus) now match the 1906 Office (our files in texts/missa). Trinity Sunday is still labelled I class at Mass (II class in the Office; it is a Sunday either way), and the Octave of the Epiphany is labelled “Feria major” at Mass: labels only. **Tap for the English (#50):** with Latin only, tap a line to see its translation under it for a few seconds; tap again to hide it. **Jump bar (#52):** a setting, off by default. **Weekly Ordo (#47):** “This week” in the Print menu of the month page.
+- 8 Dec 2026 — **Music for the feast** planned (Step 11): a Music item in the left menu with the day's pieces from CPDL and the Cantus Database, as links. **Felix namque** (Offertory of the Saturday Mass of Our Lady from the Purification to Easter): agrees with Divinum Officium and with what is known of the Missal, but no printed Missal could be reached to confirm it, so it is To check 36.
 
 ## To check
 
@@ -339,6 +366,7 @@ Points the app cannot settle yet. Each needs a look at the book named, or a deci
 33. Dominican 1962: the Order's changes of 1 January 1961 (Thompson, from the *Analecta O.P.* 35, 1961–62) are partly checked (see the log of 8 Dec). Still to check against the *Variationes in Breviario et Missali O.P. ad normam novi Codicis Rubricarum*: when the prayers at the foot of the altar are left out (when another rite comes before the Mass), the Last Gospel (the beginning of St John always, except at the third Mass of Christmas), and the Holy Week of the Order (approved for Lent 1957, one altar book in 1960).
 34. Missal rubrics before 1955 (see 31): the Drive has an English translation ("general rubrics 1920.pdf", Gerhard Eger, 2020): a modern translation, to be used for checking only. The Latin is in the Missale Romanum of 1920 in the Drive (16.8 MB): split it so the rubric pages are under 10 MB.
 35. Slavonic letter table: the jer (ъ, often an apostrophe in Croatian books), the two letters for i (ⰻ and ⰹ), ы (not used in the Croatian books), and when "ju" and "št" are one letter. Check against the books (Step 10, no. 5).
+36. Saturday Mass of Our Lady from the Purification to Easter: the Offertory is "Felix namque es" (as in Divinum Officium, where Mass III takes it from Mass II, Vultum tuum; the Pentecost-to-Advent form has "Ave, María"). Check against a printed Missal (the 1920 or 1962 Missal in the Drive, Commune Festorum B.M.V.).
 
 ## Ideas to consider
 
