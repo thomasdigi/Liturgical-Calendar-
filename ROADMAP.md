@@ -122,6 +122,26 @@ otherwise mine.
 
 ---
 
+## Step 10 — The Roman rite in Church Slavonic ("Roman (Slavonic)")
+
+The Roman Mass and Office in Old Church Slavonic, as kept in Croatia (and once in Bohemia and Montenegro), printed in Glagolitic.
+A new rite beside Ambrosian and Sarum, with a switch for the script: **Glagolitic, Latin letters, Cyrillic**.
+Because it is the Roman rite in another language, the English can be Divinum Officium's English of the same Roman texts, so no new translation is needed except where the Slavonic books differ.
+
+**Ready (8 Dec 2026):** the script switch itself (`web/js/rites/slavonic-script.js`, with tests). Each text is stored once in Latin letters and shown in any of the three scripts. **Waiting:** the books, none of which are in the Drive yet. No Slavonic text is added until it can be typed from a book.
+
+**Books to get** (in the Drive, in PDFs under 10 MB each; split bigger scans into parts):
+1. **Mass, most important:** *Rimskij misal slavenskim jazikom* (*Missale Romanum Slavonico idiomate*), ed. Josef Vajs, Rome 1927, in Glagolitic. First the **Ordo Missae and the Canon**, then the Proper of the Season, the Proper of the Saints and the Commons. With it the Ordinary can be done at once and checked line by line.
+2. **The earlier Missal**, for checking: the same title, ed. Dragutin Parčić, Rome 1893 (Glagolitic). Any later reprint will also do.
+3. **A Latin-letter edition**, if one can be found: the parish books of Epistles and Gospels in Latin letters (*šćavet*). These show how the Croatian books themselves spelled the Slavonic in Latin letters, so the "Latin letters" setting can follow them (check).
+4. **Office:** a Glagolitic Breviary (*Brevijar* / *Breviarium Romanum Slavonico idiomate*), e.g. Levaković, Rome 1648, or any later edition (check which editions exist and which is last). First the **Psalter, the Ordinary and Compline**, then the Proper of the Season.
+5. **For the spelling:** a short guide to Glagolitic letters in the Croatian books (e.g. Vajs's handbook of Glagolitic palaeography, or a grammar of Croatian Church Slavonic). It settles the "check" points of the letter table: the jer, the two i's, and ы.
+6. **For the rules:** the decrees that allowed the Slavonic Mass and where (e.g. for Croatia, Dalmatia, Montenegro and Bohemia, 19th–20th c.). They say which places used it and whether the whole Mass or only some parts were said in Slavonic.
+
+**Order:** 1 (Ordinary of the Mass) → 4 (Compline and the Psalter) → the rest of 1 and 4 → 2, 3 and 5 to check.
+
+---
+
 ## Features from dominicanrite.com (their update of 7 December 2026)
 
 What their site has that this app does not, from your screenshots and their "What's new".
@@ -260,6 +280,8 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
 
 - 8 Dec 2026 — **Which rubrics were in force in which years** (checked from the decrees). Roman Missal 1570 (*Quo primum*), Breviary 1568; revised under Clement VIII (Breviary 1602, Missal 1604) and Urban VIII (1632, 1634). St Pius X: *Divino afflatu* (1 Nov 1911), new psalter and rubrics binding from 1 Jan 1913; *Abhinc duos annos* (23 Oct 1913); typical Breviary 1914; the Missal followed with the typical edition of 25 July 1920 and its *Additiones et variationes*. Pius XII: optional new psalter (1945); trial Easter Vigil (1951); *Cum nostra hac aetate* (23 Mar 1955), in force 1 Jan 1956; new Holy Week (16 Nov 1955), binding from 25 Mar 1956. John XXIII: Code of Rubrics (*Rubricarum instructum*, 25 July 1960), in force 1 Jan 1961; Breviary 1961, Missal 1962. The versions of the app pair the right Mass with the right Office, with one mismatch, now fixed: the 1954, 1939, 1906 and 1570 versions offered the 1960 Mass rubrics in the menu, though those rubrics only began in 1961. They now offer the Office rubrics of their own time only. Points still open: To check 31–36.
 
+- 8 Dec 2026 — **Roman (Slavonic) rite: started, waiting for the books.** None of the Slavonic books are in the Drive yet, so no Slavonic text could be added. The script switch is ready and tested: a text typed once in Latin letters is shown in Glagolitic, Latin letters or Cyrillic. Step 10 lists the books needed, in order.
+
 ## To check
 
 Points the app cannot settle yet. Each needs a look at the book named, or a decision. The app says "check" (or shows "?") where the reader could meet one of them.
@@ -313,6 +335,8 @@ Points the app cannot settle yet. Each needs a look at the book named, or a deci
 34. Reduced 1955: the simplified rubrics (*Cum nostra hac aetate*, 23 March 1955) came into force on 1 January 1956, and the new Holy Week (*Maxima redemptionis*, 16 November 1955) on 25 March 1956; so this version is really the rubrics of 1956–1960. Consider renaming it "Reduced 1956" (Divinum Officium calls it 1955).
 35. Cistercian 1951 and Mariawald: check whether they show the old Holy Week (before 1956) or the new one.
 36. Dominican 1962: the Order's own Holy Week reform came in 1961 and its Missal stayed the 1933 edition with changes; check that the Dominican Mass shown follows the changes of 1960–62, not the 1933 or 1939 text.
+37. Missal rubrics before 1955 (see 31): the Drive has an English translation ("general rubrics 1920.pdf", Gerhard Eger, 2020): a modern translation, to be used for checking only. The Latin is in the Missale Romanum of 1920 in the Drive (16.8 MB): split it so the rubric pages are under 10 MB.
+38. Slavonic letter table: the jer (ъ, often an apostrophe in Croatian books), the two letters for i (ⰻ and ⰹ), ы (not used in the Croatian books), and when "ju" and "št" are one letter. Check against the books (Step 10, no. 5).
 
 ## Ideas to consider
 
