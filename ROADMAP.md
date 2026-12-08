@@ -184,6 +184,8 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
 
 - 8 Dec 2026 — **Rite choice.** A new Rite choice at the top of the page: Roman (everything so far), Ambrosian and Sarum. Ambrosian and Sarum each open their own page with a Mass / Office switch and an Edition choice. In: the Ambrosian Ordinary of the Mass (1954) and daily Compline (1830); the Sarum Ordinary of the Mass and Compline. A test checks that every Latin and English text has the same number of lines. Also fixed: a stray bullet dot beside the lists of the Breviary appendix and the blessings.
 
+- 8 Dec 2026 — **Dominican and Cistercian rites.** The Rite choice now has Roman, Dominican, Cistercian, Ambrosian and Sarum. Dominican 1962 and the two Cistercian versions moved out of the Roman Version menu: choosing Dominican or Cistercian shows the day's texts in that rite's version, and the Version menu then lists only that rite's versions. The app remembers the last version used in each rite. A Congregation setting is still to come (#22).
+
 ## To check
 
 Points the app cannot settle yet. Each needs a look at the book named, or a decision. The app says "check" (or shows "?") where the reader could meet one of them.

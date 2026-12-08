@@ -127,6 +127,12 @@ export const showFull = () => state.massMode === 'full' && fullAvailable();
 
 export const viewName = () => (state.view === 'mass' ? 'the Mass' : 'the Divine Office');
 
+/** The rite of a version: the Dominican and Cistercian have their own; the others are Roman. */
+export const RITE_OF = { op1962: 'dominican', c1951: 'cistercian', cav: 'cistercian' };
+export const riteOf = (v) => RITE_OF[v] ?? 'roman';
+/** The rites whose pages are the day's texts (the others, Ambrosian and Sarum, have their own page). */
+export const DAY_RITES = ['roman', 'dominican', 'cistercian'];
+
 export const calendarHas = (cal, version) => (config.calendars.find((c) => c.id === cal)?.versions ?? []).includes(version);
 
 export const inRange = (d) => !RANGE || (d >= RANGE.first && d <= RANGE.last);

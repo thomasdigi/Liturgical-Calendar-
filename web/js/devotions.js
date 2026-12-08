@@ -136,7 +136,8 @@ async function ritePage(id, T) {
   $('dv-langs').hidden = !entry || uiLang() === 'la';
   const englishOnly = !['en', 'la'].includes(uiLang()) ? `<p class="hint rb-lang">${esc(t('The texts of this rite are translated into English only.'))}</p>` : '';
   const seg = (attr, list, on) => `<div class="seg rite-seg" role="group">${list.map(([v, label]) => `<button type="button" ${attr}="${v}" aria-pressed="${v === on}">${esc(label)}</button>`).join('')}</div>`;
-  const top = `${seg('data-rite', [['roman', t('Roman')], ['ambrosian', t('Ambrosian')], ['sarum', 'Sarum']], id.slice(5))}
+  const rites = [['roman', t('Roman')], ['dominican', t('Dominican')], ['cistercian', t('Cistercian')], ['ambrosian', t('Ambrosian')], ['sarum', 'Sarum']];
+  const top = `<p class="rite-edition"><label class="select"><span>${esc(t('Rite'))}</span><select data-rite-select>${rites.map(([v, l]) => `<option value="${v}"${v === id.slice(5) ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select></label></p>
     ${seg('data-rite-mode', [['mass', t('Mass')], ['office', t('Office')]], m)}
     <p class="rite-edition"><label class="select"><span>${esc(t('Edition'))}</span><select data-edition>${eds.map((x) => `<option value="${x.id}"${x === ed ? ' selected' : ''}>${esc(x.label)}</option>`).join('')}</select></label></p>
     <p class="hint">${esc(ed.source)}. ${esc(t('Only part of this rite is here so far.'))}</p>${englishOnly}`;
@@ -329,8 +330,6 @@ export function initDevotions() {
     if (toneBtn) { tone = toneBtn.dataset.tone; store.set('chantTone', tone); return draw(); }
     const ap = e.target.closest('[data-appendix]');
     if (ap) { window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: current === 'ritual' || current.startsWith('rite-') ? current : 'appendix', appendix: riteLink(ap.dataset.appendix) } })); return; }
-    const rite = e.target.closest('[data-rite]');
-    if (rite) { window.dispatchEvent(new CustomEvent('open-page', rite.dataset.rite === 'roman' ? { detail: { page: 'day' } } : { detail: { page: 'devotion', devotion: `rite-${rite.dataset.rite}`, appendix: current.startsWith('rite-') ? `${riteState().m}::` : '' } })); return; }
     const rm = e.target.closest('[data-rite-mode]');
     if (rm) { window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: current, appendix: `${rm.dataset.riteMode}::` } })); return; }
     const rb = e.target.closest('[data-rubric]');
@@ -339,6 +338,12 @@ export function initDevotions() {
     if (set) { rosarySet = set.dataset.set === todaysSet(T) ? '' : set.dataset.set; store.set('rosarySet', JSON.stringify({ set: rosarySet, day: isoToday() })); draw(); }
   });
   $('devotion-body').addEventListener('change', (e) => {
+    if (e.target.matches('[data-rite-select]')) {
+      const r = e.target.value;
+      if (!['ambrosian', 'sarum'].includes(r)) { window.dispatchEvent(new CustomEvent('open-rite', { detail: r })); return; }
+      window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: `rite-${r}`, appendix: `${riteState().m}::` } }));
+      return;
+    }
     if (!e.target.matches('[data-edition]')) return;
     window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: current, appendix: `${riteState().m}:${e.target.value}:` } }));
   });

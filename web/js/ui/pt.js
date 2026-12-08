@@ -896,5 +896,7 @@ export default {
  "Ambrosian rite": "Rito ambrosiano",
  "Use of Sarum": "Uso de Sarum",
  "Only part of this rite is here so far.": "Por enquanto só há aqui uma parte deste rito.",
- "The texts of this rite are translated into English only.": "Os textos deste rito estão traduzidos só para o inglês."
+ "The texts of this rite are translated into English only.": "Os textos deste rito estão traduzidos só para o inglês.",
+ "Dominican": "Dominicano",
+ "Cistercian": "Cisterciense"
 };

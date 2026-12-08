@@ -1,6 +1,6 @@
 // Keeping the controls in step with the state; the translation pop-up; the page address.
 import { renderMassForm } from './massform.js';
-import { RANGE, SIZES, altLangId, maxSizeIndex, versionHasMass, versionHasOrdinary, built, calendarHas, chantAvailable, chanting, cistercianLatinOnly, shownDisplay, comboBuilt, config, day, fullAvailable, lang, offers, showFull, shownLangId, sizeIndex, state, viewKey, rubricsFor } from './state.js';
+import { riteOf, RANGE, SIZES, altLangId, maxSizeIndex, versionHasMass, versionHasOrdinary, built, calendarHas, chantAvailable, chanting, cistercianLatinOnly, shownDisplay, comboBuilt, config, day, fullAvailable, lang, offers, showFull, shownLangId, sizeIndex, state, viewKey, rubricsFor } from './state.js';
 import { $, INFO_ICON, esc } from './util.js';
 import { t } from './ui.js';
 import { easter } from './easter.js';
@@ -53,7 +53,9 @@ export function syncControls() {
       : ok ? '' : ` (${t('not on this site')})`;
     return `<option value="${c.id}"${ok ? '' : ' disabled'}>${esc(t(c.label) + note)}</option>`;
   }).join('');
-  $('version').innerHTML = config.versions.map((v) => {
+  // The Version menu: only the versions of the rite chosen (Roman, Dominican or Cistercian).
+  $('rite').value = riteOf(state.version);
+  $('version').innerHTML = config.versions.filter((v) => riteOf(v.id) === riteOf(state.version)).map((v) => {
     const exists = calendarHas(state.calendar, v.id);
     const ok = exists && comboBuilt(state.calendar, v.id);
     return `<option value="${v.id}"${ok ? '' : ' disabled'}>${esc(t(v.label) + (!exists ? ` (${t('not in this calendar')})` : ok ? '' : ` (${t('not on this site')})`))}</option>`;
