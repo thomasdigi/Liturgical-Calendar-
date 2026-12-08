@@ -3,7 +3,7 @@
 Features from the SSPX Ordo (ordo.fsspx.org), dominicanrite.com and Divinum Officium (DO)
 that this app does not have yet, with the plan for each and the sources needed.
 
-*Rewritten 7 December 2026. Features are numbered 1–34 in the order they will be done:
+*Rewritten 7 December 2026. Features are numbered 1–60 in the order they will be done:
 use the number to talk about one. Status: **To do**, **Doing**, **Done**, **Waiting** (for a
 source), **Blocked**, **Undecided**.*
 
@@ -92,6 +92,68 @@ the holy days of obligation for each country.
 | 35 | Roman rite in Church Slavonic (the Croatian Glagolitic use), in three scripts: Latin, Cyrillic and Glagolitic | *Missale Romanum Glagolitice* (1483, public domain) and the later Slavonic Missals and Breviary — **you send**, or I look for them. Needs Glagolitic and Cyrillic fonts, and a switch between the three scripts. The Proper is the same as the Roman rite; only the language and script change | Waiting |
 | 36 | *Messe grecque en l'honneur de Saint Denys* (the Greek Mass of St Denis, kept at the abbey of Saint-Denis near Paris) | The printed book of this Mass, with its Greek and Latin texts — **you send**, or I look for it. To check: which Greek and Latin parts it has, and on which days it is sung. Needs Greek text and a way to show Greek beside the Latin | Waiting |
 
+## Step 9 — The Dominican Office of 1954
+
+The Dominican Breviary as it was before the changes of 1955, as a second version of the
+Dominican rite beside Dominican 1962. Divinum Officium has only the Dominican Office of 1962
+(with the Roman rules of 1960), so this needs its own calendar, its own rules and its own texts.
+Latin only from other sources; English from Divinum Officium where the text is the same,
+otherwise mine.
+
+| # | Part | Plan | Status |
+|---|---|---|---|
+| 37 | Calendar | The perpetual calendar of the Missale O.P. 1939 with the feasts approved up to 1954 (each date: feast, rank as printed — Totum Duplex, Duplex, Semiduplex, Simplex, Tres Lectiones, Memoria). Typed from the Missal, checked against the list dominicanrite.com publishes. Easter and the moveable feasts: already in the app | Waiting (Missal or Breviary calendar pages) |
+| 38 | Rules | My own program for the Dominican rules before 1955: which feast wins (occurrence), whose Vespers (concurrence), transfers, commemorations, octaves, the Office of Our Lady on Saturday, the Little Office and Office of the Dead days, suffrages, preces. Written from the *Rubricæ generales* of the Dominican Breviary, not from anyone's code | Waiting (the rubrics) |
+| 39 | Texts | The psalter, ordinary, Proper of the Season, Proper of the Saints and Commons in Latin. From the 1924 Breviary (public domain); dominicanrite.com's Latin and Divinum Officium's Dominican texts used to fill and check. English: DO's where the text is the same, otherwise mine | Waiting (the Breviary) |
+| 40 | Test | Compare my calendar and texts with dominicanrite.com's Office for every day from 1 Nov 2026 to 31 Dec 2027; each difference checked in the book | To do (after 37–39) |
+| 41 | In the app | "Dominican 1954" in the Version menu of the Dominican rite, for the Office (the Mass stays 1962 until a Dominican Missal of 1939–54 is added) | To do (after 40) |
+| 42 | Office chant | The antiphons and hymns of the Dominican Antiphonary in notes, as for the Roman Office | Waiting (*Antiphonarium O.P.* 1933) |
+
+**Order:** 37 → 38 → 39 (Psalter and Proper of the Season first, then the Saints) → 40 → 41 → 42.
+**Size:** large: about the size of the Cistercian work, over several sessions; the rules (38) are most of it.
+
+**Documents to get** (in the Drive, in PDFs under 10 MB each, or as text):
+- *Breviarium juxta ritum Sacri Ordinis Prædicatorum* (Theissling, Rome 1924), both volumes — or any edition 1909–1954.
+- The *Rubricæ generales Breviarii O.P.* (at the front of that Breviary) — the most important for #38.
+- *Missale O.P.* 1939: the *Kalendarium perpetuum* (pp. 14–22) and the supplements up to 1954.
+- The *Proprium* or supplement pages for feasts added 1924–1954 (e.g. the Immaculate Heart, St Albert, St Louis de Montfort, Queenship of Mary).
+- *Antiphonarium O.P.* (1933) for #42.
+- Optional: an *Ordo* or *Directorium* O.P. of any year 1946–1954, to test the rules on a real year.
+
+---
+
+## Features from dominicanrite.com (their update of 7 December 2026)
+
+What their site has that this app does not, from your screenshots and their "What's new".
+Easy = a few hours; Medium = a day or two; Hard = several sessions or needs sources.
+
+| # | Feature | What it is | We have | How easy |
+|---|---|---|---|---|
+| 43 | **Tour** | A hands-on tour on first visit (and again from Settings): a soft light moves to each part of the page with a line on what it is for; some steps ask you to try it (tap ›); search steps type a demo; stops for Today, the Mass, the Office, Booklets, the library; Back / Next / End tour; a word more for the reader's part (priest, choir, pews) | No | Medium: one small script, steps as a list; must stay quiet and skippable |
+| 44 | What's new | A small window once a week listing the changes, with "Take the tour" and "Got it" | No (the log is in this roadmap) | Easy |
+| 45 | Today page | The day's feast, colour and class in a card; four big buttons (Mass, Office, Daily Ordo, Booklets); "Now / Next / Mass" rows (the Hour for this time of day, the next one, today's Mass); a search box | Partly (the day page and Today button) | Easy–Medium |
+| 46 | Ask anything | Search that understands "next Sunday", "Vespers tonight", feasts, chants, saints, rubrics, in English or Latin, forgiving typos; Ctrl K / ⌘K from any page | Partly (search of days, feasts, saints) | Medium |
+| 47 | Daily Ordo | The day or the week in brief (feast, colour, Gloria, Credo, commemorations), ready to print | Partly (the month's Ordo to print; Sacristan page for one day) | Easy: a week view of the Ordo print |
+| 48 | "I am" | Priest / Choir / In the pews / Friar / Study: the Mass page shows only what that person needs | Partly (the form-of-Mass chooser) | Medium |
+| 49 | Practice mode | Only the Mass, larger type, screen kept awake; "Exit practice" | Partly (Reading mode) | Easy: add screen-awake and larger type to Reading mode |
+| 50 | Tap for the English | With Latin only, tap a passage to show its English below, tap again to hide | No (Latin / both / interlinear) | Easy |
+| 51 | Open a rubric | Tap a red rubric to read the whole rule, with book and page | Partly (an "i" on some rubrics) | Medium: needs the rule numbers for each rubric |
+| 52 | Jump bar | The parts of the Mass in a bar that stays at the top and marks where you are | Partly (Jump to… menu) | Easy |
+| 53 | Singing from the pews | At a Sung or Solemn Mass, the people's chant and responses in notes, English beneath | No | Medium (the chant is there; choosing the people's parts is the work) |
+| 54 | Four booklets | Choir book, Priest's Missal, People's booklet, chanted Readings; page count with ✓ when every page fits; Print all four; preview with design, paper, rubrics, Canon; a picture on the cover | Partly (booklet builder with preview and paper size) = #15 | Medium–Hard |
+| 55 | Holy Week in one book | Palm Sunday to Easter Compline in one printed book, a picture for each day, choose rite, Office and Hours | Partly (Holy Week pages; e-book) | Medium |
+| 56 | Chant library | Cards for each kind of chant (All, Mass propers, Ordinary, Hymns, Office, Priest & rites) with counts; filters by season, mode, book; search; each chant with score, English, the days it is sung, print; "opened lately" | No | Hard: needs an index of every chant and its days |
+| 57 | Chant player | Organ, flute or plain tone; slow or fast; any key; each note lit as it sounds | Yes (#9: flute and plain tones) — organ sound missing | Easy |
+| 58 | Library: Cæremoniale, Processionarium, psalm tones, priest's prayers | Each on its own page, a chapter at a time, Latin / English / both | Partly (Rubrics pages; psalm tones in the Office) | Medium per book; needs the books (#29) |
+| 59 | Kyriale, Credo, Asperges; province and house | Choose the Kyriale and Credo; Asperges automatic on Sundays; the Dominican province and house calendar | No = #14 and #20 | Hard (sources) |
+| 60 | Our Lady on Advent Saturdays | The Saturday Mass of Our Lady in its Advent form (Rorate) and its Christmas prayers; an option in 1960 | Check: our Saturday Mass of Our Lady may not use the Advent form | Easy once checked in the Missal |
+
+Already in this app and not needed: Settings panel for the whole site, Download for offline,
+dark mode, Report a mistake, Low / Sung / Solemn / Conventual.
+
+**Suggested order:** 49, 50, 52, 57, 60, 44 (easy) → 43 tour, 45, 47 → 46, 48, 53 → 54, 55, 51 → 56, 58, 59.
+
+
 ## Not planned
 - A Bible site with commentaries (SSPX "Scriptura"): could link to a public Douay-Rheims site.
 - An API: the calendar feed and embed already cover it.
@@ -149,6 +211,10 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
 | Mozarabic: *Breviarium Gothicum* (Lorenzana, 1775) and *Missale Mixtum* (1500 or Migne PL 85) | Mozarabic rite | #33 |
 | Sarum: *Breviarium ad usum Sarum* (Procter and Wordsworth, 1879–86) and the Sarum Missal (Dickinson, 1861–83) | Sarum rite | #34 |
 | For checking the Office: *Breviarium Romanum* 1961; *Martyrologium Romanum* 1956 | A second check of the Office and Martyrology | — |
+| *Breviarium O.P.* (Theissling 1924, or any edition 1909–1954), with its *Rubricæ generales* | Dominican Office 1954 | #37–#39 |
+| *Missale O.P.* 1939: *Kalendarium perpetuum* (pp. 14–22) and supplements to 1954 | Dominican calendar 1954 | #37 |
+| *Antiphonarium O.P.* (1933) | Dominican Office chant | #42 |
+| An *Ordo* / *Directorium* O.P. of a year 1946–1954 (optional) | Testing the Dominican rules | #40 |
 | For the Cistercian Mass: *Missale Cisterciense* (1951 or the Mariawald Missal) | Cistercian Mass on every day | — |
 
 ## Not yet published
@@ -185,6 +251,8 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
 - 8 Dec 2026 — **Rite choice.** A new Rite choice at the top of the page: Roman (everything so far), Ambrosian and Sarum. Ambrosian and Sarum each open their own page with a Mass / Office switch and an Edition choice. In: the Ambrosian Ordinary of the Mass (1954) and daily Compline (1830); the Sarum Ordinary of the Mass and Compline. A test checks that every Latin and English text has the same number of lines. Also fixed: a stray bullet dot beside the lists of the Breviary appendix and the blessings.
 
 - 8 Dec 2026 — **Dominican and Cistercian rites.** The Rite choice now has Roman, Dominican, Cistercian, Ambrosian and Sarum. Dominican 1962 and the two Cistercian versions moved out of the Roman Version menu: choosing Dominican or Cistercian shows the day's texts in that rite's version, and the Version menu then lists only that rite's versions. The app remembers the last version used in each rite. A Congregation setting is still to come (#22).
+
+- 8 Dec 2026 — Planned the **Dominican Office of 1954** (Step 9, #37–#42, with the documents to get) and listed the **features of dominicanrite.com's update** (#43–#60, with how easy each is), including a **tour** (#43).
 
 ## To check
 
