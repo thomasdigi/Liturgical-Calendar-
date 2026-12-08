@@ -162,7 +162,7 @@ Because it is the Roman rite in another language, the English can be Divinum Off
 - Matching by text will find some wrong pieces (the same opening words, a different text). Each feast's list needs a quick look.
 - Cantus is medieval manuscripts, not the Vatican books of 1908–1962, so its melodies often differ from what the Missal and Liber Usualis sing. It shows what was sung in the Middle Ages (good for Sarum and the Dominican rite), not the 1962 chant.
 - Licences (check): CPDL scores are under the CPDL licence or public domain; each score's own licence must be shown. Check the Cantus Database's terms of use before using its data. Linking rather than copying keeps this simple.
-- Neither site can be reached from this cloud session (their hosts are blocked here). The script can run on GitHub (the site build), or the two hosts can be allowed in this environment.
+- Both sites are now allowed in this environment (8 Dec 2026). The Cantus Database answers. **CPDL does not:** it sits behind a Cloudflare check that turns programs away ("Just a moment…"), even for its own API. That check will not be bypassed. Ways forward: ask CPDL for permission or an export of its data (it is a wiki, and its admins may give one), or start with Cantus only and add CPDL when that is settled.
 
 **Order:** table of feasts for one month → script (CPDL first, then Cantus) → Music page → check that month → the rest of the year.
 
@@ -366,7 +366,7 @@ Points the app cannot settle yet. Each needs a look at the book named, or a deci
 33. Dominican 1962: the Order's changes of 1 January 1961 (Thompson, from the *Analecta O.P.* 35, 1961–62) are partly checked (see the log of 8 Dec). Still to check against the *Variationes in Breviario et Missali O.P. ad normam novi Codicis Rubricarum*: when the prayers at the foot of the altar are left out (when another rite comes before the Mass), the Last Gospel (the beginning of St John always, except at the third Mass of Christmas), and the Holy Week of the Order (approved for Lent 1957, one altar book in 1960).
 34. Missal rubrics before 1955 (see 31): the Drive has an English translation ("general rubrics 1920.pdf", Gerhard Eger, 2020): a modern translation, to be used for checking only. The Latin is in the Missale Romanum of 1920 in the Drive (16.8 MB): split it so the rubric pages are under 10 MB.
 35. Slavonic letter table: the jer (ъ, often an apostrophe in Croatian books), the two letters for i (ⰻ and ⰹ), ы (not used in the Croatian books), and when "ju" and "št" are one letter. Check against the books (Step 10, no. 5).
-36. Saturday Mass of Our Lady from the Purification to Easter: the Offertory is "Felix namque es" (as in Divinum Officium, where Mass III takes it from Mass II, Vultum tuum; the Pentecost-to-Advent form has "Ave, María"). Check against a printed Missal (the 1920 or 1962 Missal in the Drive, Commune Festorum B.M.V.).
+36. Saturday Mass of Our Lady from the Purification to Easter: the Offertory is "Felix namque es" (as in Divinum Officium, where Mass III takes it from Mass II, Vultum tuum; the Pentecost-to-Advent form has "Ave, María"). Phone Missal (an English EF missal site) agrees. Check against a printed Missal (the 1920 or 1962 Missal in the Drive, Commune Festorum B.M.V.).
 
 ## Ideas to consider
 
