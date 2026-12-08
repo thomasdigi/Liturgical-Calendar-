@@ -1,10 +1,10 @@
 [Introitus]
 !Sap 10:20-21
-v. They sung to thy holy name, O Lord, and they praised with one accord thy victorious hand, alleluia. For wisdom opened the mouth of the dumb, and made the tongues of infants eloquent, allelúja, allelúja.
+v. They sung to thy holy name, O Lord, and they praised with one accord thy victorious hand, alleluia. For wisdom opened the mouth of the dumb, and made the tongues of infants eloquent, alleluia, alleluia.
 !Ps 97:1
 Sing to the Lord a new song, for He has done wondrous deeds.
 &Gloria
-v. They sung to thy holy name, O Lord, and they praised with one accord thy victorious hand, alleluia. For wisdom opened the mouth of the dumb, and made the tongues of infants eloquent, allelúja, allelúja.
+v. They sung to thy holy name, O Lord, and they praised with one accord thy victorious hand, alleluia. For wisdom opened the mouth of the dumb, and made the tongues of infants eloquent, alleluia, alleluia.
 
 [Lectio]
 Lesson from the Acts of Apostles
@@ -25,7 +25,7 @@ At that time: But Mary stood at the sepulchre without, weeping. Now as she was w
 
 [Offertorium]
 !Exod 13:5
-v. In the day of your solemnity, said the Lord, I will bring you into a land that floweth with milk and honey, allelúja.
+v. In the day of your solemnity, said the Lord, I will bring you into a land that floweth with milk and honey, alleluia.
 
 [Secreta]
 Graciously receive, we beseech thee, O Lord, the offering of thy people, and grant that they who are renewed by baptism and the confession of thy name, may attain to everlasting happiness.
@@ -33,7 +33,7 @@ $Per Dominum
 
 [Communio]
 !1 Pet 2:9
-v.  But you are a chosen generation, a kingly priesthood, a holy nation, a purchased people: that you may declare his virtues, who hath called you out of darkness into his marvellous light: allelúja.
+v.  But you are a chosen generation, a kingly priesthood, a holy nation, a purchased people: that you may declare his virtues, who hath called you out of darkness into his marvellous light: alleluia.
 
 [Postcommunio]
 O Lord, hear our prayers; that the holy channels of our redemption may obtain us help in this our present life, and secure us eternal joys.
