@@ -247,7 +247,6 @@ export async function init() {
   window.addEventListener('scroll', () => { $('totop').hidden = window.scrollY < 600 || state.page === 'month' || state.page === 'search'; }, { passive: true });
   $('prev').onclick = () => go(shift(state.date, -1));
   $('next').onclick = () => go(shift(state.date, 1));
-  $('today').onclick = () => go(isoToday());
   $('date').onchange = (e) => e.target.value && go(e.target.value);
   $('alt-lang').onchange = (e) => { state.altLang = e.target.value; store.set('altLang', state.altLang); syncControls(); load(); };
   $('text').addEventListener('click', (e) => { if (e.target.closest('.info')) openInfo(e.target.closest('.info').dataset.kind); });
