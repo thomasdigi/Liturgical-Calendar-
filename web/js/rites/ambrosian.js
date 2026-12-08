@@ -11,6 +11,7 @@ const H = (la, en) => ({ h: { la, en } });
 const N = (en) => ({ rubric: { en } }); // a note of mine (not from the book), in English
 
 import { KALENDAR_AMB_1954 } from './ambrosian-kal.js';
+import { AMB_PROPER } from './ambrosian-proper.js';
 
 export const AMBROSIAN_SOURCE = 'Missale Ambrosianum (Milan, 1954), Ordinarium Missae, pp. 211–244';
 
@@ -905,10 +906,8 @@ const RUBRICAE = [
   N('Still missing: the Breviary’s rules for moving feasts that clash, to which the Missal refers in § 6.'),
 ];
 
-export const AMBROSIAN_MASS = [
-  ['ordinarium', { la: 'Ordinarium Missae', en: 'The Ordinary of the Mass' }, ORDINARIUM],
-  ['kalendarium', { la: 'Kalendarium Ambrosianum', en: 'The calendar' }, KALENDARIUM],
-  ['rubricae', { la: 'Rubricae generales Missalis', en: 'The general rubrics of the Missal (summary)' }, RUBRICAE],
+// The Masses typed by hand from the scans (Advent, Epiphany II–III); the rest of the Proper is generated.
+const HAND = [
   ['adventus-1', { la: 'Dominica prima de Adventu', en: 'The first Sunday of Advent' }, ADVENT_1],
   ['adventus-2', { la: 'Dominica II de Adventu', en: 'The second Sunday of Advent' }, ADVENT_2],
   ['adventus-3', { la: 'Dominica III de Adventu', en: 'The third Sunday of Advent' }, ADVENT_3],
@@ -918,6 +917,13 @@ export const AMBROSIAN_MASS = [
   ['adventus-6-maria', { la: 'Dominica VI de Adventu (ad Sanctam Mariam)', en: 'The sixth Sunday of Advent: Mass at Saint Mary’s' }, ADVENT_6_MARIA],
   ['epiphania-2', { la: 'Dominica II post Epiphaniam', en: 'The second Sunday after Epiphany' }, EPIPHANY_2],
   ['epiphania-3', { la: 'Dominica III post Epiphaniam', en: 'The third Sunday after Epiphany' }, EPIPHANY_3],
+];
+
+export const AMBROSIAN_MASS = [
+  ['ordinarium', { la: 'Ordinarium Missae', en: 'The Ordinary of the Mass' }, ORDINARIUM],
+  ['kalendarium', { la: 'Kalendarium Ambrosianum', en: 'The calendar' }, KALENDARIUM],
+  ['rubricae', { la: 'Rubricae generales Missalis', en: 'The general rubrics of the Missal (summary)' }, RUBRICAE],
+  ...AMB_PROPER.map((x) => (typeof x === 'string' ? HAND.find(([id]) => id === x) : x)),
 ];
 
 // The Office: daily Compline (Completorium quotidianum), from the Breviarium Ambrosianum of 1830

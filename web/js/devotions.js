@@ -106,6 +106,16 @@ const riteLink = (a) => (!current.startsWith('rite-') || a.includes(':') ? a : `
 
 const partList = (parts) => `<ul class="votive-list appendix-list">${parts.map(([id, name]) =>
   `<li><button type="button" data-appendix="${id}"><span class="ap-name">${esc(pick(name))}<i lang="la">${esc(name.la)}</i></span><span aria-hidden="true">›</span></button></li>`).join('')}</ul>`;
+// A list split into sections: an entry ['§', name] starts a new section with that heading.
+function groupedList(parts) {
+  if (!parts.some(([id]) => id === '§')) return partList(parts);
+  const groups = [];
+  for (const x of parts) {
+    if (x[0] === '§') groups.push([x[1], []]);
+    else (groups.at(-1) ?? groups[groups.push([null, []]) - 1])[1].push(x);
+  }
+  return `<div class="votive-list">${groups.map(([name, list]) => `${name ? `<h2>${esc(pick(name))}</h2>` : ''}${partList(list)}`).join('')}</div>`;
+}
 
 /**
  * Blessings from the Roman Ritual (web/js/devotions/ritual.js): the list, or one blessing.
@@ -142,9 +152,11 @@ async function ritePage(id, T) {
     ${seg('data-rite-mode', [['mass', t('Mass')], ['office', t('Office')]], m)}
     <p class="rite-edition"><label class="select"><span>${esc(t('Edition'))}</span><select data-edition>${eds.map((x) => `<option value="${x.id}"${x === ed ? ' selected' : ''}>${esc(x.label)}</option>`).join('')}</select></label></p>
     <p class="hint">${esc(ed.source)}. ${esc(t('Only part of this rite is here so far.'))}</p>${englishOnly}`;
-  if (!entry) return `${top}${partList(ed.parts)}`;
+  if (!entry) return `${top}${groupedList(ed.parts)}`;
+  // A long book (the Ambrosian Proper) loads each part only when it is opened.
+  const body = typeof entry[2] === 'function' ? await entry[2]().catch(() => [{ rubric: { en: 'This text could not be loaded. Check your connection.' } }]) : entry[2];
   return `<p class="feast-back"><button type="button" data-appendix="${m}:${ed.id}:">‹ ${esc(t(m === 'mass' ? 'Mass' : 'Office'))}</button></p>${englishOnly}
-    ${pair(entry[1], 'h2', 'ap-title')}${await blocks(entry[2], T)}`;
+    ${pair(entry[1], 'h2', 'ap-title')}${await blocks(body, T)}`;
 }
 
 /**

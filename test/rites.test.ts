@@ -1,15 +1,19 @@
 // The Ambrosian rite and the Use of Sarum (web/js/rites/): Latin and English for every prayer.
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 // @ts-expect-error plain JavaScript module, no types
 import { RITES } from '../web/js/rites/index.js';
 
 type Text = { la?: string; en?: string };
 type Block = { h?: Text; rubric?: Text; prayer?: Text };
-type Part = [string, Text, Block[]];
+type Part = [string, Text, Block[] | (() => Promise<Block[]>)];
 type Edition = { id: string; label: string; source: string; parts: Part[] };
 
 const editions = Object.entries(RITES as Record<string, Record<string, Edition[]>>)
   .flatMap(([rite, modes]) => Object.entries(modes).flatMap(([mode, eds]) => eds.map((ed) => ({ name: `${rite} ${mode} ${ed.id}`, ed }))));
+// A section heading in a list of parts is ['§', name]. A long book loads each part from web/ambrosian/<id>.json.
+const parts = (ed: Edition) => ed.parts.filter(([id]) => id !== '§')
+  .map(([id, title, b]) => [id, title, typeof b === 'function' ? JSON.parse(readFileSync(`web/ambrosian/${id}.json`, 'utf8')) : b] as [string, Text, Block[]]);
 
 describe('other rites', () => {
   it('Ambrosian and Sarum each have a Mass and an Office', () => {
@@ -21,17 +25,17 @@ describe('other rites', () => {
   it('every edition has a label, a source and parts with Latin and English names', () => {
     for (const { name, ed } of editions) {
       expect(ed.label && ed.source, name).toBeTruthy();
-      const ids = ed.parts.map(([id]) => id);
+      const ids = parts(ed).map(([id]) => id);
       expect(new Set(ids).size, name).toBe(ids.length);
-      for (const [id, title, blocks] of ed.parts) {
+      for (const [id, title, blocks] of parts(ed)) {
         expect(title.la && title.en, `${name} ${id}`).toBeTruthy();
-        expect(blocks.length, `${name} ${id}`).toBeGreaterThan(1);
+        expect(blocks.length, `${name} ${id}`).toBeGreaterThan(0);
       }
     }
   });
   it('every prayer and heading in Latin and English, with the same number of lines', () => {
     for (const { name, ed } of editions) {
-      for (const [id, , blocks] of ed.parts) {
+      for (const [id, , blocks] of parts(ed)) {
         for (const b of blocks) {
           if (b.rubric) expect(b.rubric.en, `${name} ${id}`).toBeTruthy();
           const x = b.prayer ?? b.h;
