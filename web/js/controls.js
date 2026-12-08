@@ -234,7 +234,7 @@ export function updateUrl() {
   const p = new URLSearchParams({ date: state.date, view: state.view, calendar: state.calendar, version: state.version, lang: state.lang });
   if (state.page !== 'day') p.set('page', state.page);
   if (state.page === 'devotion') p.set('d', state.devotion);
-  if (state.page === 'devotion' && (['appendix', 'ritual'].includes(state.devotion) || state.devotion.startsWith('rubrics') || state.devotion.startsWith('rite-')) && state.appendix) p.set('a', state.appendix);
+  if (state.page === 'devotion' && (['appendix', 'ritual'].includes(state.devotion) || state.devotion.startsWith('rubrics') || state.devotion.startsWith('rite-') || state.devotion === 'kalendar-op') && state.appendix) p.set('a', state.appendix);
   if (state.page === 'feast' && state.feastDate) p.set('f', state.feastDate);
   if (state.page === 'votive' && state.votive) p.set('v', state.votive);
   if (state.page === 'saint' && state.saint) p.set('s', state.saint);

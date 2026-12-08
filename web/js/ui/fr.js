@@ -935,5 +935,22 @@ export default {
  "Feasts, saints and texts, in Latin or in your language. On a computer, the / key opens it.": "Fêtes, saints et textes, en latin ou dans votre langue. Sur un ordinateur, la touche / l’ouvre.",
  "The menu": "Le menu",
  "The rest of the app: votive Masses, the saints, devotions, blessings from the Ritual, the rubrics, and the other rites.": "Le reste de l’application : messes votives, les saints, dévotions, bénédictions du Rituel, les rubriques et les autres rites.",
- "Text size and typeface, chant, offline use, the calendar on your phone, printing, and this tour again.": "Taille et police du texte, chant, usage hors ligne, le calendrier sur votre téléphone, l’impression, et cette visite à nouveau."
+ "Text size and typeface, chant, offline use, the calendar on your phone, printing, and this tour again.": "Taille et police du texte, chant, usage hors ligne, le calendrier sur votre téléphone, l’impression, et cette visite à nouveau.",
+ "Dominican calendar before 1955": "Calendrier dominicain avant 1955",
+ "The fixed feasts of the Dominican calendar before the changes of 1955: the Missale O.P. of 1939 with the feasts added up to 1954. Easter and the moveable feasts are not shown.": "Les fêtes fixes du calendrier dominicain avant les changements de 1955 : le Missale O.P. de 1939 avec les fêtes ajoutées jusqu’en 1954. Pâques et les fêtes mobiles ne sont pas montrées.",
+ "The ranks": "Les rangs",
+ "The greatest feasts, of the first or second class.": "Les plus grandes fêtes, de première ou de deuxième classe.",
+ "A feast of the highest rank below the feasts of class.": "Une fête du rang le plus élevé après les fêtes de classe.",
+ "A double feast.": "Une fête double.",
+ "A semidouble feast.": "Une fête semi-double.",
+ "A simple feast.": "Une fête simple.",
+ "A feast with nine lessons at Matins, or with three.": "Une fête à neuf leçons aux matines, ou à trois.",
+ "Commemorated only, in the Office of another feast or day.": "Seulement commémoré, dans l’office d’une autre fête ou d’un autre jour.",
+ "A vigil, or the octave day of a feast.": "Une vigile, ou le jour octave d’une fête.",
+ "List of feasts as transcribed by dominicanrite.com from the Missale O.P. (1939), pp. 14–22, and its supplements; still to be checked against the Missal.": "Liste des fêtes selon la transcription de dominicanrite.com du Missale O.P. (1939), p. 14–22, et de ses suppléments ; encore à vérifier sur le Missel.",
+ "With a simple octave.": "Avec une octave simple.",
+ "With a solemn octave.": "Avec une octave solennelle.",
+ "With an octave of a commemoration only.": "Avec une octave de simple commémoraison.",
+ "With a most solemn, privileged octave.": "Avec une octave très solennelle et privilégiée.",
+ "With an octave of three lessons.": "Avec une octave de trois leçons."
 };

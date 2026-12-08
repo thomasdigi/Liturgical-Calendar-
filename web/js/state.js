@@ -110,7 +110,7 @@ export const shownDisplay = () => (chanting() || cistercianLatinOnly() ? 'latin'
  * 1955; every other version, the Roman Mass's and Office's (1960).
  */
 export function rubricsFor(ver = state.version) {
-  if (ver === 'op1962') return ['rubrics-op-mass'];
+  if (ver === 'op1962') return ['rubrics-op-mass', 'kalendar-op'];
   if (ver === 'c1951' || ver === 'cav') return [];
   if (ver === 'm1963') return ['rubrics-mass', 'rubrics-monastic'];
   if (['1954', '1939', '1906', '1888', '1570'].includes(ver)) return ['rubrics-mass', 'rubrics-office-old'];

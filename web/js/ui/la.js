@@ -935,5 +935,22 @@ export default {
  "Feasts, saints and texts, in Latin or in your language. On a computer, the / key opens it.": "Festa, sancti et textus, Latine vel lingua tua. In computatro, clavis / eam aperit.",
  "The menu": "Index",
  "The rest of the app: votive Masses, the saints, devotions, blessings from the Ritual, the rubrics, and the other rites.": "Cetera applicationis: Missae votivae, sancti, devotiones, benedictiones ex Rituali, rubricae, et ceteri ritus.",
- "Text size and typeface, chant, offline use, the calendar on your phone, printing, and this tour again.": "Magnitudo et forma litterarum, cantus, usus sine conexu, kalendarium in telephono tuo, impressio, et hic circuitus iterum."
+ "Text size and typeface, chant, offline use, the calendar on your phone, printing, and this tour again.": "Magnitudo et forma litterarum, cantus, usus sine conexu, kalendarium in telephono tuo, impressio, et hic circuitus iterum.",
+ "Dominican calendar before 1955": "Kalendarium O.P. ante 1955",
+ "The fixed feasts of the Dominican calendar before the changes of 1955: the Missale O.P. of 1939 with the feasts added up to 1954. Easter and the moveable feasts are not shown.": "Festa fixa kalendarii O.P. ante mutationes anni 1955: Missale O.P. anni 1939 cum festis usque ad 1954 additis. Pascha et festa mobilia non ostenduntur.",
+ "The ranks": "Gradus",
+ "The greatest feasts, of the first or second class.": "Festa maxima, primae vel secundae classis.",
+ "A feast of the highest rank below the feasts of class.": "Festum summi gradus infra festa classium.",
+ "A double feast.": "Festum duplex.",
+ "A semidouble feast.": "Festum semiduplex.",
+ "A simple feast.": "Festum simplex.",
+ "A feast with nine lessons at Matins, or with three.": "Festum novem lectionum ad Matutinum, vel trium.",
+ "Commemorated only, in the Office of another feast or day.": "Tantum commemoratur, in Officio alterius festi vel diei.",
+ "A vigil, or the octave day of a feast.": "Vigilia, vel dies octava festi.",
+ "List of feasts as transcribed by dominicanrite.com from the Missale O.P. (1939), pp. 14–22, and its supplements; still to be checked against the Missal.": "Index festorum ut a dominicanrite.com ex Missali O.P. (1939), pp. 14–22, eiusque supplementis transcriptus; adhuc cum Missali conferendus.",
+ "With a simple octave.": "Cum octava simplici.",
+ "With a solemn octave.": "Cum octava sollemni.",
+ "With an octave of a commemoration only.": "Cum octava solius memoriae.",
+ "With a most solemn, privileged octave.": "Cum octava sollemnissima privilegiata.",
+ "With an octave of three lessons.": "Cum octava trium lectionum."
 };

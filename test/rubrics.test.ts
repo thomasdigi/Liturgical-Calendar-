@@ -8,7 +8,7 @@ describe('the rubrics of each version', () => {
     vi.stubGlobal('window', { innerWidth: 1000 });
     // @ts-expect-error -- the app's own scripts are plain JavaScript
     const { rubricsFor } = await import('../web/js/state.js');
-    expect(rubricsFor('op1962')).toEqual(['rubrics-op-mass']);
+    expect(rubricsFor('op1962')).toEqual(['rubrics-op-mass', 'kalendar-op']);
     expect(rubricsFor('c1951')).toEqual([]);
     expect(rubricsFor('cav')).toEqual([]);
     expect(rubricsFor('m1963')).toEqual(['rubrics-mass', 'rubrics-monastic']);
