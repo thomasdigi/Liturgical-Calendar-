@@ -4,7 +4,7 @@
 //
 // Checked against the official text: Rubricae generales Missalis Romani, AAS 52 (1960) 593–740
 // (nn. 328, 341, 378–381, 384, 387, 393, 406–407, 411, 416, 422–423), the Table of liturgical days
-// (Rubricae generales, n. 91) and nn. 72, 80, 87, 443 b; and the 1917 Code, can. 1108 (closed time).
+// (Rubricae generales, n. 91) and nn. 72, 80, 87, 96 b; and the 1917 Code, can. 1108 (closed time).
 // The general rules only: local feasts (titular, dedication, patrons), exposition of the Blessed
 // Sacrament, the conventual Mass and the bishop's permissions are not taken into account.
 import { adventStart, easter } from './easter.js';
@@ -12,7 +12,7 @@ import { adventStart, easter } from './easter.js';
 const add = (iso, n) => new Date(Date.parse(`${iso}T00:00:00Z`) + n * 864e5).toISOString().slice(0, 10);
 const weekday = (iso) => new Date(`${iso}T00:00:00Z`).getUTCDay();
 
-/** All Souls: 2 November, or Monday 3 November when the 2nd is a Sunday (n. 443 b). */
+/** All Souls: 2 November, or Monday 3 November when the 2nd is a Sunday (n. 96 b). */
 function allSouls(y) {
   const d = `${y}-11-02`;
   return weekday(d) === 0 ? `${y}-11-03` : d;
@@ -144,7 +144,7 @@ export function rulesOfDay(date, rank, version, title = '') {
   if (tomorrow === add(e, -46)) notices.push({ text: 'Tomorrow, Ash Wednesday, the closed time begins: until Easter Sunday, the solemn nuptial blessing only with the bishop’s permission.', n: 'can. 1108' });
   if (date === `${y}-12-26` || date === add(e, 1)) notices.push({ text: 'The closed time for the nuptial blessing ended yesterday.', n: 'can. 1108' });
   if (tableNo(tomorrow) >= 1 && tableNo(tomorrow) <= 6 && funeral.ok === true) notices.push({ text: 'Tomorrow, no funeral Mass.', n: '406' });
-  if (rogation(date)) notices.push({ text: 'Rogation day: after the procession or the supplications, the Rogation Mass is said.', n: '346; 80–89', appendix: 'litaniae', link: 'The Litany of the Saints' });
+  if (rogation(date)) notices.push({ text: 'Rogation day: where there is a procession or supplications, the Rogation Mass is said after them; elsewhere, the Mass of the day.', n: '346; 80–89', appendix: 'litaniae', link: 'The Litany of the Saints' });
   const souls = allSouls(y);
   if (date > souls && date <= add(souls, 7) && cls >= 3) notices.push({ text: 'Within eight days of All Souls: any Mass applied for the dead may be a Requiem (the daily Mass).', n: '422' });
   return { masses, votive, notices };
