@@ -258,6 +258,8 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
 
 - 8 Dec 2026 — **Dominican Office of 1954, first part (#37).** The 1924 Breviary and its rubrics are not here yet, so the rules (#38) and the texts (#39) wait. What could be done now: the fixed feasts of the Dominican calendar before 1955 (391 feasts on 307 days, with their ranks and octaves), as a page in the Dominican rite: menu → Rubrics → Dominican calendar before 1955, one month at a time, with a short key to the ranks. The list is dominicanrite.com's transcription of the Missale O.P. 1939; it still needs checking against the Missal (To check 29–30).
 
+- 8 Dec 2026 — **Which rubrics were in force in which years** (checked from the decrees). Roman Missal 1570 (*Quo primum*), Breviary 1568; revised under Clement VIII (Breviary 1602, Missal 1604) and Urban VIII (1632, 1634). St Pius X: *Divino afflatu* (1 Nov 1911), new psalter and rubrics binding from 1 Jan 1913; *Abhinc duos annos* (23 Oct 1913); typical Breviary 1914; the Missal followed with the typical edition of 25 July 1920 and its *Additiones et variationes*. Pius XII: optional new psalter (1945); trial Easter Vigil (1951); *Cum nostra hac aetate* (23 Mar 1955), in force 1 Jan 1956; new Holy Week (16 Nov 1955), binding from 25 Mar 1956. John XXIII: Code of Rubrics (*Rubricarum instructum*, 25 July 1960), in force 1 Jan 1961; Breviary 1961, Missal 1962. The versions of the app pair the right Mass with the right Office, with one mismatch, now fixed: the 1954, 1939, 1906 and 1570 versions offered the 1960 Mass rubrics in the menu, though those rubrics only began in 1961. They now offer the Office rubrics of their own time only. Points still open: To check 31–36.
+
 ## To check
 
 Points the app cannot settle yet. Each needs a look at the book named, or a decision. The app says "check" (or shows "?") where the reader could meet one of them.
@@ -305,6 +307,12 @@ Points the app cannot settle yet. Each needs a look at the book named, or a deci
 28. Sarum Mass: on which days the Gloria with the additions in honour of Our Lady is said.
 29. Dominican calendar before 1955: check every date and rank against the *Kalendarium* of the Missale O.P. 1939 (pp. 14–22) and its supplements; the list now comes from dominicanrite.com's transcription.
 30. Dominican calendar before 1955: St Pius X (3 September) — when the Order first kept his feast (canonized 29 May 1954), and at what rank.
+31. Missal rubrics before 1955 (the *Rubricae generales Missalis* and the *Additiones et variationes* of 1920) are not on the site: find a text (Latin from any source) so the Mass rubrics can be offered again for 1954, 1939, 1906 and 1570.
+32. Tridentine 1906: its Mass is Divinum Officium's 1910 Missal. Both are before the reforms of St Pius X (1911 for the Office, 1920 for the Missal), but feasts added between 1906 and 1910 may show at Mass and not in the Office: check which.
+33. Divino Afflatu 1954: Holy Week should be the old one (the new Easter Vigil was only allowed, by way of trial, from 1951; the new Holy Week became binding on Palm Sunday, 25 March 1956). Check what the app shows for the Easter Vigil in 1954.
+34. Reduced 1955: the simplified rubrics (*Cum nostra hac aetate*, 23 March 1955) came into force on 1 January 1956, and the new Holy Week (*Maxima redemptionis*, 16 November 1955) on 25 March 1956; so this version is really the rubrics of 1956–1960. Consider renaming it "Reduced 1956" (Divinum Officium calls it 1955).
+35. Cistercian 1951 and Mariawald: check whether they show the old Holy Week (before 1956) or the new one.
+36. Dominican 1962: the Order's own Holy Week reform came in 1961 and its Missal stayed the 1933 edition with changes; check that the Dominican Mass shown follows the changes of 1960–62, not the 1933 or 1939 text.
 
 ## Ideas to consider
 
