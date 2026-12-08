@@ -23,7 +23,7 @@ const STEPS = [
     () => (state.view === 'mass' ? 'Propers only gives the parts of the day; Full Mass gives the whole Mass, Low, Sung or Solemn, with the Ordinary.' : 'Matins to Compline. Tap an Hour to pray it; “All” gives every Hour on one page.')],
   [null, 'Who says what', 'In the Mass, P. marks the priest and S. the server, who answers for the people; ℣. is a verse and ℟. its response. In the Office, one praying alone says “Dómine, exáudi oratiónem meam” where a priest or deacon says “Dóminus vobíscum”: Settings → Divine Office chooses which.'],
   [() => first('#text .rule-h'), 'Open a rubric', 'A red heading with a dotted line has its rule: tap it to read the rubric that governs that part, with the book and the numbers.'],
-  [() => first('.toolbar'), 'How it is shown', 'Latin and the translation, or one of them; side by side or line under line; Reading mode hides the notes; “Jump to” goes straight to a part.'],
+  [() => first('.toolbar'), 'How it is shown', 'Latin and the translation, or one of them; side by side or line under line; Reading mode hides the notes; “Jump to” goes straight to a part. With Latin only, tap a line to see its translation.'],
   [() => first('#appbar-today'), 'Today', 'From any page, back to today.'],
   [() => first('#feasthits', '#q') ?? first('#search-btn'), 'Search', 'Feasts, saints and texts, in Latin or in your language: here it looks for “Agnes”. On a computer, the / key opens it.', { enter: demoSearch, leave: closeSearch }],
   [() => first('#menu-btn'), 'The menu', 'The rest of the app: votive Masses, the saints, devotions, blessings from the Ritual, the rubrics, and the other rites.'],
