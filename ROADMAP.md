@@ -86,9 +86,9 @@ the holy days of obligation for each country.
 
 | # | Feature | Source | Status |
 |---|---|---|---|
-| 32 | Ambrosian rite (Milan) | **Started 8 Dec:** the Ordinary (*Ordinarium Missæ*, 34 pages, pp. 211–244 of the 1954 book, from the Drive) is a photographed scan set with chant, with no text layer. OCR gives the rubrics fairly well but the Latin only roughly, so each page has to be read from the image before it goes in the app. Plan: (1) the Ordinary and Canon, (2) the calendar (*Calendarium 1950*), (3) the Proper of the Season. English mine. Received: Missal rubrics, Ordinary and Canon, Proper of the Season part II, Commons, votive Masses, Masses for the Dead, Vespers, Compline. Still needed: Proper of the Season part I, Proper of the Saints, the calendar, and the *Breviarium Ambrosianum* — **you send** | Waiting |
+| 32 | Ambrosian rite (Milan) | **Started 8 Dec, now in the app** (Rite → Ambrosian): the whole Ordinary of the Mass from the 1954 Missal (pp. 211–244), read from the page images, and daily Compline from the *Breviarium Ambrosianum* of 1830 (Pars hiemalis, pp. 153–158). The Office page has an Edition choice, so other editions of the Ambrosian Office can be added beside the 1830 one. English mine; psalms Douay-Rheims, changed where the Ambrosian psalter differs. Next: (1) the calendar (*Calendarium 1950*), (2) the Proper of the Season, (3) Vespers. Still needed: Proper of the Season part I, Proper of the Saints, the calendar — **you send** | Started |
 | 33 | Mozarabic (Hispanic) rite | Toledo breviary and missal — **you send** | Waiting |
-| 34 | Sarum rite (Salisbury) | *Breviarium ad usum Sarum* and the Sarum Missal — **you send** | Waiting |
+| 34 | Sarum rite (Salisbury) | **Started 8 Dec, now in the app** (Rite → Sarum): the Ordinary of the Mass (from the *Breviarium ad usum Sarum*, fasc. II, pp. 481–500, which prints it) and Compline for ordinary days (pp. 221–227). Latin in the book's spelling; English mine, psalms Douay-Rheims. Next: the Proper of the Season. Still wanted: the Sarum Missal (Dickinson, 1861–83) — **you send** | Started |
 | 35 | Roman rite in Church Slavonic (the Croatian Glagolitic use), in three scripts: Latin, Cyrillic and Glagolitic | *Missale Romanum Glagolitice* (1483, public domain) and the later Slavonic Missals and Breviary — **you send**, or I look for them. Needs Glagolitic and Cyrillic fonts, and a switch between the three scripts. The Proper is the same as the Roman rite; only the language and script change | Waiting |
 | 36 | *Messe grecque en l'honneur de Saint Denys* (the Greek Mass of St Denis, kept at the abbey of Saint-Denis near Paris) | The printed book of this Mass, with its Greek and Latin texts — **you send**, or I look for it. To check: which Greek and Latin parts it has, and on which days it is sung. Needs Greek text and a way to show Greek beside the Latin | Waiting |
 
@@ -145,7 +145,7 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
 | List of countries, dioceses and orders you want, with a *Proprium* or *Ordo* for each | Proper calendars | Step 6 |
 | Holy days of obligation for each country (an *Ordo* or bishops' list) | Calendar pages | #25 |
 | Your First Friday / First Saturday notes; seasonal devotion notes | Devotions | #17, #18 |
-| Ambrosian: *Missale Ambrosianum* (Proper of the Season part I, Proper of the Saints, calendar) and *Breviarium Ambrosianum* | Ambrosian rite | #32 |
+| Ambrosian: *Missale Ambrosianum* (Proper of the Season part I, Proper of the Saints, calendar) and the other parts and editions of the *Breviarium Ambrosianum* | Ambrosian rite | #32 |
 | Mozarabic: *Breviarium Gothicum* (Lorenzana, 1775) and *Missale Mixtum* (1500 or Migne PL 85) | Mozarabic rite | #33 |
 | Sarum: *Breviarium ad usum Sarum* (Procter and Wordsworth, 1879–86) and the Sarum Missal (Dickinson, 1861–83) | Sarum rite | #34 |
 | For checking the Office: *Breviarium Romanum* 1961; *Martyrologium Romanum* 1956 | A second check of the Office and Martyrology | — |
@@ -181,6 +181,8 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
 - 7 Dec 2026 — Added the **To check** list below: every point found so far that still needs checking against a book. New points go there as they come up; a point is taken off when it is checked, with a line in this log.
 - 7 Dec 2026 — Done and taken off the list: **#28b more blessings from the Ritual**: the sick (adults) and sick children (with Psalm 112 and the beginning of St John), the sick with a relic of the True Cross (St Maurus, OSB), the Miraculous Medal, St Benedict medals, the Brown Scapular, the Five Scapulars, rosaries (long form, OP), roses of St Thérèse (Carmelite), priestly vestments, altar cloths, corporals and palls, a tabernacle or ciborium, a monstrance, oil-stocks. Latin from the Priest's Ritual of 1962, misprints corrected; English mine; psalm and Gospel Douay-Rheims. Also: the form-of-Mass chooser is folded behind one small button.
 - 8 Dec 2026 — **Night review.** All 233 tests pass and the last four site builds succeeded. The 1962 Ordinary of the Mass was compared line by line with the Latin on domvsdei.com (Vetus Ordo): Divinum Officium agrees everywhere; three places where Domus Dei differs are misprints on their side ("fide" for "fides" in the Memento, "protectióni" for "protectiónis" at the end of the Communicantes, "illis" for "illi" in the Suscipe, sancta Trinitas), so nothing was changed in the app. Started the Ambrosian rite (row 32): read the Drive folder, OCR of the Ordinary, plan above.
+
+- 8 Dec 2026 — **Rite choice.** A new Rite choice at the top of the page: Roman (everything so far), Ambrosian and Sarum. Ambrosian and Sarum each open their own page with a Mass / Office switch and an Edition choice. In: the Ambrosian Ordinary of the Mass (1954) and daily Compline (1830); the Sarum Ordinary of the Mass and Compline. A test checks that every Latin and English text has the same number of lines. Also fixed: a stray bullet dot beside the lists of the Breviary appendix and the blessings.
 
 ## To check
 
@@ -219,6 +221,14 @@ Points the app cannot settle yet. Each needs a look at the book named, or a deci
 18. The copyright of Divinum Officium's English texts, before the site is shared widely.
 19. Ambrosian rite: the Ordinary in the Drive is a scan of the 1954 book. Check that the title page names the edition (one source says the scan may be a 2014 reprint), then check every page of Latin read from it against the image.
 20. The 1962 Ordinary of the Mass was checked against domvsdei.com only for the Latin; a second check against the printed 1962 Missal (Drive) is still open.
+21. Ambrosian Compline (1830): "dena millia" in Psalm 90 (as read from the OCR; check against the page image).
+22. Ambrosian Compline: whether the Gloria Patri is said after Psalm 133 and after Psalm 116.
+23. Ambrosian Compline: whether Illumina, Noctem istam and Visita are one prayer or three.
+24. Ambrosian Compline: whether Porrige nobis belongs only with the Ave Regina caelorum.
+25. Ambrosian Mass: "beati Joseph" in the Communicantes is handwritten in the 1962 copy; check a printed edition after 1962.
+26. Sarum Compline: the Preces and the prayer are not printed on pp. 221–227; find them and add them.
+27. Sarum Compline: in which seasons "Laus tibi" replaces Alleluia (the book says only "according to the season"; set as Septuagesima to Easter).
+28. Sarum Mass: on which days the Gloria with the additions in honour of Our Lady is said.
 
 ## Ideas to consider
 

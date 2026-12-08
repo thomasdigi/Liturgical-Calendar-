@@ -11,7 +11,7 @@ import { trackEvent } from './analytics.js';
 import { state } from './state.js';
 
 /** The devotions that have their page (the others are still to come). */
-export const BUILT = new Set(['via-petri', 'angelus', 'mercy', 'rosary', 'stations', 'appendix', 'ritual', 'rubrics-mass', 'rubrics-office', 'rubrics-op-mass', 'rubrics-monastic', 'rubrics-office-old']);
+export const BUILT = new Set(['via-petri', 'angelus', 'mercy', 'rosary', 'stations', 'appendix', 'ritual', 'rubrics-mass', 'rubrics-office', 'rubrics-op-mass', 'rubrics-monastic', 'rubrics-office-old', 'rite-ambrosian', 'rite-sarum']);
 
 let mode = store.get('devotionLang', 'both'); // 'la' | 'native' | 'both'
 const native = () => uiLang(); // the app's language (en, de, fr, es, pt, or la)
@@ -100,6 +100,9 @@ async function appendixPage(T) {
     ${pair(entry[1], 'h2', 'ap-title')}${await blocks(list, T)}`;
 }
 
+/** On a rite's page, a part's button names only the part: add the Mass or Office and the edition. */
+const riteLink = (a) => (!current.startsWith('rite-') || a.includes(':') ? a : `${riteState().m}:${riteState().e ?? ''}:${a}`);
+
 const partList = (parts) => `<ul class="votive-list appendix-list">${parts.map(([id, name]) =>
   `<li><button type="button" data-appendix="${id}"><span class="ap-name">${esc(pick(name))}<i lang="la">${esc(name.la)}</i></span><span aria-hidden="true">›</span></button></li>`).join('')}</ul>`;
 
@@ -114,6 +117,31 @@ async function ritualPage(T) {
   const englishOnly = !['en', 'la'].includes(uiLang()) ? `<p class="hint rb-lang">${esc(t('The blessings are translated into English only.'))}</p>` : '';
   if (!entry) return `<p class="hint">${esc(t('From the Roman Ritual (1962). The ✠ marks where the priest makes the sign of the cross.'))}</p>${englishOnly}${partList(RITUAL)}`;
   return `<p class="feast-back"><button type="button" data-appendix="">‹ ${esc(t('Blessings from the Ritual'))}</button></p>${englishOnly}
+    ${pair(entry[1], 'h2', 'ap-title')}${await blocks(entry[2], T)}`;
+}
+
+/**
+ * The Ambrosian rite and the Use of Sarum (the Rite choice at the top): the Mass or the Office,
+ * from one of the rite's editions, as a list of parts or one part. state.appendix is
+ * 'mode:edition:part' ('' = the Mass of the first edition). The rubrics are in English only.
+ */
+const riteState = () => { const [m, e, p] = (state.appendix || '').split(':'); return { m: m === 'office' ? 'office' : 'mass', e, p }; };
+async function ritePage(id, T) {
+  const { RITES } = await import('./rites/index.js');
+  const rite = RITES[id.slice(5)];
+  const { m, e, p } = riteState();
+  const eds = rite[m];
+  const ed = eds.find((x) => x.id === e) ?? eds[0];
+  const entry = ed.parts.find(([pid]) => pid === p);
+  $('dv-langs').hidden = !entry || uiLang() === 'la';
+  const englishOnly = !['en', 'la'].includes(uiLang()) ? `<p class="hint rb-lang">${esc(t('The texts of this rite are translated into English only.'))}</p>` : '';
+  const seg = (attr, list, on) => `<div class="seg rite-seg" role="group">${list.map(([v, label]) => `<button type="button" ${attr}="${v}" aria-pressed="${v === on}">${esc(label)}</button>`).join('')}</div>`;
+  const top = `${seg('data-rite', [['roman', t('Roman')], ['ambrosian', t('Ambrosian')], ['sarum', 'Sarum']], id.slice(5))}
+    ${seg('data-rite-mode', [['mass', t('Mass')], ['office', t('Office')]], m)}
+    <p class="rite-edition"><label class="select"><span>${esc(t('Edition'))}</span><select data-edition>${eds.map((x) => `<option value="${x.id}"${x === ed ? ' selected' : ''}>${esc(x.label)}</option>`).join('')}</select></label></p>
+    <p class="hint">${esc(ed.source)}. ${esc(t('Only part of this rite is here so far.'))}</p>${englishOnly}`;
+  if (!entry) return `${top}${partList(ed.parts)}`;
+  return `<p class="feast-back"><button type="button" data-appendix="${m}:${ed.id}:">‹ ${esc(t(m === 'mass' ? 'Mass' : 'Office'))}</button></p>${englishOnly}
     ${pair(entry[1], 'h2', 'ap-title')}${await blocks(entry[2], T)}`;
 }
 
@@ -300,11 +328,19 @@ export function initDevotions() {
     const toneBtn = e.target.closest('[data-tone]');
     if (toneBtn) { tone = toneBtn.dataset.tone; store.set('chantTone', tone); return draw(); }
     const ap = e.target.closest('[data-appendix]');
-    if (ap) { window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: current === 'ritual' ? 'ritual' : 'appendix', appendix: ap.dataset.appendix } })); return; }
+    if (ap) { window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: current === 'ritual' || current.startsWith('rite-') ? current : 'appendix', appendix: riteLink(ap.dataset.appendix) } })); return; }
+    const rite = e.target.closest('[data-rite]');
+    if (rite) { window.dispatchEvent(new CustomEvent('open-page', rite.dataset.rite === 'roman' ? { detail: { page: 'day' } } : { detail: { page: 'devotion', devotion: `rite-${rite.dataset.rite}`, appendix: current.startsWith('rite-') ? `${riteState().m}::` : '' } })); return; }
+    const rm = e.target.closest('[data-rite-mode]');
+    if (rm) { window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: current, appendix: `${rm.dataset.riteMode}::` } })); return; }
     const rb = e.target.closest('[data-rubric]');
     if (rb) { window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: current, appendix: rb.dataset.rubric } })); window.scrollTo(0, 0); return; }
     const set = e.target.closest('[data-set]');
     if (set) { rosarySet = set.dataset.set === todaysSet(T) ? '' : set.dataset.set; store.set('rosarySet', JSON.stringify({ set: rosarySet, day: isoToday() })); draw(); }
+  });
+  $('devotion-body').addEventListener('change', (e) => {
+    if (!e.target.matches('[data-edition]')) return;
+    window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: current, appendix: `${riteState().m}:${e.target.value}:` } }));
   });
   document.addEventListener('keydown', (e) => {
     if (!(current in steps) || $('devotion').hidden || e.target.closest('input, select, textarea')) return;
@@ -338,7 +374,7 @@ async function draw() {
   texts ??= await import('./devotions/texts.js');
   const T = texts;
   const html = id === 'via-petri' ? await blocks(T.VIA_PETRI, T) : id === 'angelus' ? await angelusPage(T)
-    : id === 'stations' ? await blocks(T.STATIONS_OF_THE_CROSS, T) : id === 'appendix' ? await appendixPage(T) : id === 'ritual' ? await ritualPage(T) : id.startsWith('rubrics') ? await rubricsPage(id) : guidePage(id, T, id === 'rosary' ? await import('./devotions/readings.js') : null);
+    : id === 'stations' ? await blocks(T.STATIONS_OF_THE_CROSS, T) : id === 'appendix' ? await appendixPage(T) : id === 'ritual' ? await ritualPage(T) : id.startsWith('rubrics') ? await rubricsPage(id) : id.startsWith('rite-') ? await ritePage(id, T) : guidePage(id, T, id === 'rosary' ? await import('./devotions/readings.js') : null);
   if (seq !== drawSeq) return;
   body.innerHTML = html;
   body.dataset.devotion = id;

@@ -887,5 +887,14 @@ export default {
  "Holy water, houses, the sick, medals, scapulars, vestments": "Aqua benedicta, domus, infirmi, numismata, scapularia, vestes",
  "The blessings are translated into English only.": "Benedictiones Anglice tantum redduntur.",
  "From the Roman Ritual (1962). The ✠ marks where the priest makes the sign of the cross.": "Ex Rituali Romano (1962). Signum ✠ notat ubi sacerdos signum crucis facit.",
- "Communion": "Communio"
+ "Communion": "Communio",
+ "Rite": "Ritus",
+ "Roman": "Romanus",
+ "Ambrosian": "Ambrosianus",
+ "Sarum": "Sarum",
+ "Edition": "Editio",
+ "Ambrosian rite": "Ritus Ambrosianus",
+ "Use of Sarum": "Usus Sarum",
+ "Only part of this rite is here so far.": "Adhuc pars tantum huius ritus hic est.",
+ "The texts of this rite are translated into English only.": "Textus huius ritus Anglice tantum redditi sunt."
 };
