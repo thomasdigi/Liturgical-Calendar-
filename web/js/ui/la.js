@@ -952,5 +952,8 @@ export default {
  "With a solemn octave.": "Cum octava sollemni.",
  "With an octave of a commemoration only.": "Cum octava solius memoriae.",
  "With a most solemn, privileged octave.": "Cum octava sollemnissima privilegiata.",
- "With an octave of three lessons.": "Cum octava trium lectionum."
+ "With an octave of three lessons.": "Cum octava trium lectionum.",
+ "Who says what": "Quis quid dicat",
+ "In the Mass, P. marks the priest and S. the server, who answers for the people; ℣. is a verse and ℟. its response. In the Office, one praying alone says “Dómine, exáudi oratiónem meam” where a priest or deacon says “Dóminus vobíscum”: Settings → Divine Office chooses which.": "In Missa, P. sacerdotem significat et S. ministrum, qui pro populo respondet; ℣. versus est et ℟. responsum. In Officio, qui solus orat dicit «Dómine, exáudi oratiónem meam» ubi sacerdos vel diaconus dicit «Dóminus vobíscum»: Optiones → Officium divinum eligit utrum.",
+ "Feasts, saints and texts, in Latin or in your language: here it looks for “Agnes”. On a computer, the / key opens it.": "Festa, sancti et textus, Latine vel lingua tua: hic «Agnes» quaeritur. In computatro, clavis / eam aperit."
 };

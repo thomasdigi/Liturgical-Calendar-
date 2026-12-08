@@ -952,5 +952,8 @@ export default {
  "With a solemn octave.": "Avec une octave solennelle.",
  "With an octave of a commemoration only.": "Avec une octave de simple commémoraison.",
  "With a most solemn, privileged octave.": "Avec une octave très solennelle et privilégiée.",
- "With an octave of three lessons.": "Avec une octave de trois leçons."
+ "With an octave of three lessons.": "Avec une octave de trois leçons.",
+ "Who says what": "Qui dit quoi",
+ "In the Mass, P. marks the priest and S. the server, who answers for the people; ℣. is a verse and ℟. its response. In the Office, one praying alone says “Dómine, exáudi oratiónem meam” where a priest or deacon says “Dóminus vobíscum”: Settings → Divine Office chooses which.": "À la messe, P. désigne le prêtre et S. le servant, qui répond pour le peuple ; ℣. est un verset et ℟. sa réponse. À l’office, celui qui prie seul dit « Dómine, exáudi oratiónem meam » là où un prêtre ou un diacre dit « Dóminus vobíscum » : Réglages → Office divin choisit lequel.",
+ "Feasts, saints and texts, in Latin or in your language: here it looks for “Agnes”. On a computer, the / key opens it.": "Fêtes, saints et textes, en latin ou dans votre langue : ici on cherche « Agnes ». Sur un ordinateur, la touche / l’ouvre."
 };
