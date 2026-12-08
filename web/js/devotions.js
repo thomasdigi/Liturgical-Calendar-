@@ -73,6 +73,7 @@ async function blocks(list, T) {
     if (b.html) return pairHtml(b.html, 'p', 'dv-prayer');
     if (b.rubric) return `<p class="dv-rubric">${esc(pick(b.rubric))}</p>`;
     if (b.prayer) return pair(b.prayer, 'p', 'dv-prayer');
+    if (b.kal) return `<table class="kal-op"><tbody>${kalRows(b.kal, b.month)}</tbody></table>`;
     if (b.reading) return reading(b.reading, R);
     if (b.prayers) return b.prayers.map((k) => { const [name, text] = T.COMMON[k]; return `<details class="dv-fold"><summary>${esc(pick(name))}</summary>${pair(text, 'p', 'dv-prayer')}</details>`; }).join('');
     if (b.sources) {
@@ -160,6 +161,12 @@ const OP_RANKS = [
   ['Memoria', 'Commemorated only, in the Office of another feast or day.'],
   ['Vigilia, Octava', 'A vigil, or the octave day of a feast.'],
 ];
+// The rows of one month (MM) of a calendar { MMDD: [[title, rank, note]] }; today's are marked.
+function kalRows(K, m) {
+  const today = isoToday().slice(5).replace('-', '');
+  return Object.keys(K).filter((d) => d.startsWith(m)).sort().map((d) => K[d].map(([title, rank, note], i) =>
+    `<tr${d === today ? ' class="kal-today"' : ''}><td class="kal-d">${i ? '' : +d.slice(2)}</td><td><span lang="la"${['Memoria', 'Commem.'].includes(rank) ? ' class="kal-mem"' : ''}>${esc(title)}</span>${note ? `<span class="kal-note">${esc(t(note))}</span>` : ''}</td><td class="kal-r" lang="la">${esc(rank)}</td></tr>`).join('')).join('');
+}
 async function kalendarPage() {
   $('dv-langs').hidden = true;
   const { KALENDAR_OP_1954: K } = await import('./devotions/kalendar-op.js');
@@ -167,8 +174,7 @@ async function kalendarPage() {
   const m = /^(0[1-9]|1[0-2])$/.test(state.appendix || '') ? state.appendix : today.slice(5, 7);
   const name = (mm) => fmtDate(`2001-${mm}`, 'month');
   const mm = (n) => String(((n + 11) % 12) + 1).padStart(2, '0');
-  const rows = Object.keys(K).filter((d) => d.startsWith(m)).sort().map((d) => K[d].map(([title, rank, note], i) =>
-    `<tr${d === today.slice(5).replace('-', '') ? ' class="kal-today"' : ''}><td class="kal-d">${i ? '' : +d.slice(2)}</td><td><span lang="la"${rank === 'Memoria' ? ' class="kal-mem"' : ''}>${esc(title)}</span>${note ? `<span class="kal-note">${esc(t(note))}</span>` : ''}</td><td class="kal-r" lang="la">${esc(rank)}</td></tr>`).join('')).join('');
+  const rows = kalRows(K, m);
   return `<p class="hint">${esc(t('The fixed feasts of the Dominican calendar before the changes of 1955: the Missale O.P. of 1939 with the feasts added up to 1954. Easter and the moveable feasts are not shown.'))}</p>
     <p class="rb-nav"><button type="button" data-kal="${mm(+m - 1)}">‹ ${esc(name(mm(+m - 1)))}</button><button type="button" data-kal="${mm(+m + 1)}">${esc(name(mm(+m + 1)))} ›</button></p>
     <h2 class="rb-doc">${esc(name(m))}</h2>
