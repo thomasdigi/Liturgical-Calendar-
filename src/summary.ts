@@ -58,7 +58,7 @@ export async function buildMonth(calendar: CalendarId, version: VersionId, month
       for (let job = queue.shift(); job; job = queue.shift()) {
         const [date, i] = job;
         const h = await headerFor(date, calendar, version);
-        const ember = EMBER.test(h.title) || h.commemorations.some((c) => EMBER.test(c));
+        const ember = EMBER.test(h.title) || EMBER.test(h.tempora ?? '') || h.commemorations.some((c) => EMBER.test(c));
         days[i] = { date, ...h, fasting: fasting(date, ember) };
       }
     }),

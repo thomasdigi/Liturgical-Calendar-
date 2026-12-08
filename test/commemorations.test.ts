@@ -23,4 +23,11 @@ describe('commemorations of the day', () => {
     expect(page.title).toBe('Ad Laudes');
     expect(page.header.commemorations).toEqual(['S. Albini Episcopi et Confessoris']);
   }, 60_000);
+  it('an ordinary weekday is not a commemoration ("Tempora:"); a privileged one is', async () => {
+    const angela = await header('2026-06-01', '1962'); // St Angela Merici on a weekday after Pentecost
+    expect(angela.commemorations).toEqual([]);
+    expect(angela.tempora).toBe('Feria Secunda infra Hebdomadam I post Octavam Pentecostes');
+    expect((await header('2027-01-25', '1962')).commemorations).toEqual(['S. Petri Apostoli']); // not the Septuagesima weekday
+    expect((await header('2026-12-04', '1962')).commemorations[0]).toMatch(/Adventus/); // Advent weekdays are commemorated
+  }, 60_000);
 });
