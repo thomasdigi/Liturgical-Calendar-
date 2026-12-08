@@ -34,6 +34,8 @@ import { initMassForm } from './massform.js';
 import { initAnalytics, trackEvent, trackPage } from './analytics.js';
 import { initPsalms } from './psalms.js';
 import { $, isoToday, monthOf, shift, store } from './util.js';
+import { initRuleLinks } from './rulelinks.js';
+import { initTour } from './tour.js';
 
 export async function init() {
   // Both settings files at once (index.html already asked for them while the page loaded).
@@ -249,6 +251,8 @@ export async function init() {
   $('next').onclick = () => go(shift(state.date, 1));
   $('date').onchange = (e) => e.target.value && go(e.target.value);
   $('alt-lang').onchange = (e) => { state.altLang = e.target.value; store.set('altLang', state.altLang); syncControls(); load(); };
+  initRuleLinks();
+  initTour();
   $('text').addEventListener('click', (e) => { if (e.target.closest('.info')) openInfo(e.target.closest('.info').dataset.kind); });
   $('fallback').addEventListener('click', (e) => { if (e.target.closest('.info')) openInfo('view'); });
   // Keyboard shortcuts (listed in Settings → Accessibility).

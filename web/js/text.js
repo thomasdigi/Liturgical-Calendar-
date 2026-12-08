@@ -16,6 +16,7 @@ import { showLives } from './lives.js';
 import { addMartyrologyButton, addRuleButton } from './martyrology.js';
 import { easter } from './easter.js';
 import { applyMassForm } from './massform.js';
+import { ruleFor } from './rulelinks.js';
 import { holyWeekChoiceHtml, holyWeekForm, holyWeekKey, loadOldHolyWeek, setHolyWeekForm } from './holyweek.js';
 
 /**
@@ -91,8 +92,11 @@ export function sectionsHtml(part, altPart, L, notes, prefix) {
     const info = notes && s.fallback
       ? `<button type="button" class="info" data-kind="section" aria-label="${esc(t('Not fully translated: choose a language for the missing text'))}" title="${esc(t('Not fully translated'))}">${INFO_ICON}</button>`
       : '';
+    // Tap the heading for the rule that governs this part (rulelinks.js), where there is one.
+    const rule = ruleFor(part.id, hl);
+    const words = `<span class="la">${hl}</span>${hv ? `<span class="vn"> · ${hv}</span>` : ''}`;
     const head = hl || hv || info
-      ? `<h3><span class="la">${hl}</span>${hv ? `<span class="vn"> · ${hv}</span>` : ''}${info}</h3>`
+      ? `<h3>${rule ? `<button type="button" class="rule-h" data-rule="${rule}" title="${esc(t('The rubric for this part'))}">${words}</button>` : words}${info}</h3>`
       : '';
     const jump = hl ? ` data-jump="${esc(hv ? `${hl} · ${hv}` : hl)}"` : '';
     const cls = [
