@@ -12,6 +12,9 @@ export interface DayHeader {
   rank: string; // e.g. "I. classis"
   color: LiturgicalColor;
   commemorations: string[];
+  /** The week of the season the day falls in, when DO names it apart ("Tempora: Feria II infra
+   *  Hebdomadam I post Epiphaniam"): not a commemoration, only where the day sits in the year. */
+  tempora?: string;
 }
 
 /** One part of the text: Latin plus the chosen second ("vernacular") language. */
@@ -61,18 +64,25 @@ export function parsePage(html: string): ParsedPage {
   const titleEl = headP.find('font').first();
   const doColor = (titleEl.attr('color') ?? 'black').toLowerCase();
   const rank = headP.find('span[style*="maroon"]').first().text().trim();
+  // DO labels each name under the title: "Commemoratio:" (also "Commemoratio ad Laudes tantum:")
+  // is a commemoration. "Tempora:" (the week of the season), "Scriptura:" (whose Scripture is
+  // read) and "Transfer:" (a feast impeded today and kept on another day) are not: an ordinary
+  // weekday is not commemorated on a feast (horas/horascommon.pl, webdia.pl html_dayhead).
   const commemorations: string[] = [];
+  let tempora: string | undefined;
   headP.find('i font[color]').each((_, el) => {
-    // "Transfer: In Annuntiatione…" (a feast impeded today and kept on another day) is not a commemoration.
-    if (/^\s*Transfer/i.test($(el).prev('span').text())) return;
+    const label = $(el).prev('span').text().trim();
     const t = $(el).text().trim();
-    if (t) commemorations.push(t);
+    if (!t) return;
+    if (/^Commemoratio\b/i.test(label)) commemorations.push(t);
+    else if (/^Tempora\b/i.test(label)) tempora = t;
   });
   const header: DayHeader = {
     title: titleEl.text().trim(),
     rank,
     color: COLOR_MAP[doColor] ?? 'white',
     commemorations,
+    ...(tempora ? { tempora } : {}),
   };
 
   // Office pages have <H2>Ad Laudes</H2>; the Mass page a "Sancta Missa" paragraph.
