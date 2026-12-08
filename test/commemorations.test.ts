@@ -30,4 +30,7 @@ describe('commemorations of the day', () => {
     expect((await header('2027-01-25', '1962')).commemorations).toEqual(['S. Petri Apostoli']); // not the Septuagesima weekday
     expect((await header('2026-12-04', '1962')).commemorations[0]).toMatch(/Adventus/); // Advent weekdays are commemorated
   }, 60_000);
+  it('a Rogation weekday is white (only the Rogation Mass is violet)', async () => {
+    expect((await header('2028-05-23', '1962')).color).toBe('white');
+  }, 60_000);
 });

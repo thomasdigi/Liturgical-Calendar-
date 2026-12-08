@@ -80,7 +80,9 @@ export function parsePage(html: string): ParsedPage {
   const header: DayHeader = {
     title: titleEl.text().trim(),
     rank,
-    color: COLOR_MAP[doColor] ?? 'white',
+    // The Rogation days are weekdays of Eastertide: the day is white; only the Rogation Mass, said
+    // after the procession, is violet (DO colours the day violet).
+    color: /in Rogationibus/i.test(titleEl.text()) ? 'white' : COLOR_MAP[doColor] ?? 'white',
     commemorations,
     ...(tempora ? { tempora } : {}),
   };
