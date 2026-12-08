@@ -1,5 +1,5 @@
 [Introitus]
-@Commune/C10:Introitus
+@Commune/C10Pasc:Introitus
 
 [Lectio]
 @Commune/C10:Lectio

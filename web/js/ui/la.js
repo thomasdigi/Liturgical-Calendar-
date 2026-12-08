@@ -572,7 +572,7 @@ export default {
  "The Common of each saint of the Martyrology is read from its entry (Martyr, Bishop, Virgin…); where it isn’t certain, none is given. A proper Mass “for certain places” may be used instead of the Common. Not in churches with only one Mass when a conventual or Rogation Mass is due (Rubrics of the Missal 304).": "Commune cuiusque Sancti Martyrologii ex eius elogio sumitur (Martyr, Episcopus, Virgo…); ubi certum non est, nullum datur. Loco Communis sumi potest Missa propria «pro aliquibus locis». Non in ecclesiis unius Missae, cum Missa conventualis vel Rogationum debetur (RGMR 304).",
  "Details": "Singula",
  "Print the Ordo": "Ordinem imprimere",
- "Prints the month, or the whole year, as an Ordo: for each day the feast, rank and colour, the Mass (Gloria, Credo, Preface), the Office (Matins, Vespers) and fasting. A year prints one month to a page. To keep it as a PDF, choose “Save as PDF” in the print window.": "Mensem, vel totum annum, ut Ordinem imprimit: pro singulis diebus festum, gradum et colorem, Missam (Gloria, Credo, Præfatio), Officium (Matutinum, Vesperæ) et ieiunium. Annus mense in singulis paginis imprimitur. Ut PDF serves, in fenestra imprimendi «Save as PDF» elige.",
+ "Prints the week, the month or the whole year as an Ordo: for each day the feast, rank and colour, the Mass (Gloria, Credo, Preface), the Office (Matins, Vespers) and fasting. A year prints one month to a page. To keep it as a PDF, choose “Save as PDF” in the print window.": "Hebdomadam, mensem vel totum annum ut Ordinem imprimit: pro singulis diebus festum, gradum et colorem, Missam (Gloria, Credo, Præfatio), Officium (Matutinum, Vesperæ) et ieiunium. Annus mense in singulis paginis imprimitur. Ut PDF serves, in fenestra imprimendi «Save as PDF» elige.",
  "Divinum Officium has no Dominican Order of Mass": "Divinum Officium Ordinem Missæ Prædicatorum non habet",
  "Divinum Officium has no Dominican Missal: this is the Mass of the Dominican calendar, with the proper texts of the Roman Missal and the collects of the Dominican Breviary.": "Divinum Officium Missale Ordinis Prædicatorum non habet: hæc est Missa secundum calendarium Ordinis, cum propriis Missalis Romani et orationibus Breviarii Ordinis.",
  "A4": "A4",
@@ -930,7 +930,7 @@ export default {
  "Open a rubric": "Rubricam aperire",
  "A red heading with a dotted line has its rule: tap it to read the rubric that governs that part, with the book and the numbers.": "Titulus ruber linea punctata notatus regulam suam habet: tange ut rubricam legas quae eam partem regit, cum libro et numeris.",
  "How it is shown": "Quomodo ostenditur",
- "Latin and the translation, or one of them; side by side or line under line; Reading mode hides the notes; “Jump to” goes straight to a part.": "Latina et versio, vel altera; iuxta vel linea sub linea; modus legendi notas celat; «Salire ad» recta ad partem ducit.",
+ "Latin and the translation, or one of them; side by side or line under line; Reading mode hides the notes; “Jump to” goes straight to a part. With Latin only, tap a line to see its translation.": "Latina et versio, vel altera; iuxta vel linea sub linea; modus legendi notas celat; «Salire ad» recta ad partem ducit. Latine tantum ostensa, tange versum ut eius interpretationem videas.",
  "From any page, back to today.": "Ex qualibet pagina, ad hodiernum redire.",
  "Feasts, saints and texts, in Latin or in your language. On a computer, the / key opens it.": "Festa, sancti et textus, Latine vel lingua tua. In computatro, clavis / eam aperit.",
  "The menu": "Index",
@@ -955,5 +955,7 @@ export default {
  "With an octave of three lessons.": "Cum octava trium lectionum.",
  "Who says what": "Quis quid dicat",
  "In the Mass, P. marks the priest and S. the server, who answers for the people; ℣. is a verse and ℟. its response. In the Office, one praying alone says “Dómine, exáudi oratiónem meam” where a priest or deacon says “Dóminus vobíscum”: Settings → Divine Office chooses which.": "In Missa, P. sacerdotem significat et S. ministrum, qui pro populo respondet; ℣. versus est et ℟. responsum. In Officio, qui solus orat dicit «Dómine, exáudi oratiónem meam» ubi sacerdos vel diaconus dicit «Dóminus vobíscum»: Optiones → Officium divinum eligit utrum.",
- "Feasts, saints and texts, in Latin or in your language: here it looks for “Agnes”. On a computer, the / key opens it.": "Festa, sancti et textus, Latine vel lingua tua: hic «Agnes» quaeritur. In computatro, clavis / eam aperit."
+ "Feasts, saints and texts, in Latin or in your language: here it looks for “Agnes”. On a computer, the / key opens it.": "Festa, sancti et textus, Latine vel lingua tua: hic «Agnes» quaeritur. In computatro, clavis / eam aperit.",
+ "Keep “Jump to…” at the top": "“Salire ad…” in summo retine",
+ "While you scroll, the “Jump to…” menu stays at the top of the screen and shows the part you are reading.": "Dum volvis, index “Salire ad…” in summo manet et partem quam legis ostendit."
 };

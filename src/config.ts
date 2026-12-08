@@ -201,11 +201,11 @@ export const VOTIVES = [
  */
 export const VOTIVE_MASSES = [
   // Of Our Lady: its five forms through the year
-  { id: 'bvm-advent', group: 'votive', label: 'Of Our Lady (Advent)', do: 'C11', date: '2026-12-10' },
-  { id: 'bvm-christmas', group: 'votive', label: 'Of Our Lady (Christmas to the Purification)', do: 'C11', date: '2026-01-08' },
-  { id: 'bvm-lent', group: 'votive', label: 'Of Our Lady (Purification to Easter)', do: 'C11', date: '2026-03-04' },
-  { id: 'bvm-easter', group: 'votive', label: 'Of Our Lady (Eastertide)', do: 'C11', date: '2026-04-29' },
-  { id: 'bvm-pentecost', group: 'votive', label: 'Of Our Lady (Pentecost to Advent)', do: 'C11', date: '2026-09-09' },
+  { id: 'bvm-advent', group: 'votive', label: 'Of Our Lady (Advent)', do: 'C10a', date: '2026-12-10' },
+  { id: 'bvm-christmas', group: 'votive', label: 'Of Our Lady (Christmas to the Purification)', do: 'C10b', date: '2026-01-08' },
+  { id: 'bvm-lent', group: 'votive', label: 'Of Our Lady (Purification to Easter)', do: 'C10c', date: '2026-03-04' },
+  { id: 'bvm-easter', group: 'votive', label: 'Of Our Lady (Eastertide)', do: 'C10Pasc', date: '2026-04-29' },
+  { id: 'bvm-pentecost', group: 'votive', label: 'Of Our Lady (Pentecost to Advent)', do: 'C10', date: '2026-09-09' },
   { id: 'joseph', group: 'votive', label: 'Of St Joseph', do: 'V4', date: '2026-09-09', day: 3 },
   { id: 'passion', group: 'votive', label: 'Of the Passion of Our Lord', do: 'V6', date: '2026-09-09', day: 5 },
   // The votive Masses of the week (1962 Missal, Missae votivae I; our own files in texts/missa/*/Commune):

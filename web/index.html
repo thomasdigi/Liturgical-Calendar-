@@ -512,6 +512,8 @@
           <button type="button" data-theme="auto" aria-pressed="false">Automatic</button>
         </div>
         <p class="hint">Automatic follows your phone or computer.</p>
+        <label class="check"><input type="checkbox" id="jump-pin"> Keep “Jump to…” at the top</label>
+        <p class="hint">While you scroll, the “Jump to…” menu stays at the top of the screen and shows the part you are reading.</p>
       </section>
 
       <section aria-labelledby="set-typography">
@@ -709,10 +711,10 @@
           <p class="hint">For more choices (the dates, the paper size, the layout) with a preview: <button type="button" class="linklike bkb-open">Booklet builder</button></p>
         </div>
         <div id="print-month" hidden>
-          <p class="hint">Prints the month, or the whole year, as an Ordo: for each day the feast, rank and colour, the Mass (Gloria, Credo, Preface), the Office (Matins, Vespers) and fasting. A year prints one month to a page. To keep it as a PDF, choose “Save as PDF” in the print window.</p>
+          <p class="hint">Prints the week, the month or the whole year as an Ordo: for each day the feast, rank and colour, the Mass (Gloria, Credo, Preface), the Office (Matins, Vespers) and fasting. A year prints one month to a page. To keep it as a PDF, choose “Save as PDF” in the print window.</p>
           <div class="epub-opts">
             <label class="select"><span>What</span><select id="print-range" data-t>
-              <option value="month">This month</option><option value="year">This year</option>
+              <option value="week">This week</option><option value="month" selected>This month</option><option value="year">This year</option>
             </select></label>
           </div>
           <p><button type="button" class="primary print-go">Print the Ordo</button></p>
@@ -725,7 +727,7 @@
         <p class="hint">Makes a book for an e-reader (Kindle, Kobo, Apple Books, Google Play Books…) in the languages, calendar and version you've chosen. Each day is a chapter.</p>
         <div class="epub-opts">
           <label class="select"><span>Days</span><select id="epub-range" data-t>
-            <option value="day">This day</option><option value="week" selected>7 days from this day</option><option value="month">This month</option><option value="year">This year</option>
+            <option value="day">This day</option><option value="week" selected>7 days from this day</option><option value="month" selected>This month</option><option value="year">This year</option>
           </select></label>
           <label class="select"><span>Texts</span><select id="epub-contents" data-t>
             <option value="both">Mass and Office</option><option value="mass">Mass only</option><option value="office">Office only</option>

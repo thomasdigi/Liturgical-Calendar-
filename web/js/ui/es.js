@@ -572,7 +572,7 @@ export default {
  "The Common of each saint of the Martyrology is read from its entry (Martyr, Bishop, Virgin…); where it isn’t certain, none is given. A proper Mass “for certain places” may be used instead of the Common. Not in churches with only one Mass when a conventual or Rogation Mass is due (Rubrics of the Missal 304).": "El común de cada santo del Martirologio se deduce de su elogio (mártir, obispo, virgen…); cuando no es seguro, no se indica. Puede usarse una misa propia «para ciertos lugares» en lugar del común. No en iglesias con una sola misa cuando se debe la misa conventual o de Rogativas (Rúbricas del Misal 304).",
  "Details": "Detalles",
  "Print the Ordo": "Imprimir el ordo",
- "Prints the month, or the whole year, as an Ordo: for each day the feast, rank and colour, the Mass (Gloria, Credo, Preface), the Office (Matins, Vespers) and fasting. A year prints one month to a page. To keep it as a PDF, choose “Save as PDF” in the print window.": "Imprime el mes, o todo el año, como ordo: para cada día la fiesta, el rango y el color, la misa (Gloria, Credo, prefacio), el oficio (maitines, vísperas) y el ayuno. Un año se imprime un mes por página. Para guardarlo como PDF, elija «Guardar como PDF» en la ventana de impresión.",
+ "Prints the week, the month or the whole year as an Ordo: for each day the feast, rank and colour, the Mass (Gloria, Credo, Preface), the Office (Matins, Vespers) and fasting. A year prints one month to a page. To keep it as a PDF, choose “Save as PDF” in the print window.": "Imprime la semana, el mes o todo el año como ordo: para cada día la fiesta, el rango y el color, la misa (Gloria, Credo, prefacio), el oficio (maitines, vísperas) y el ayuno. Un año se imprime un mes por página. Para guardarlo como PDF, elija «Guardar como PDF» en la ventana de impresión.",
  "Divinum Officium has no Dominican Order of Mass": "Divinum Officium no tiene el ordinario de la Misa dominicana",
  "Divinum Officium has no Dominican Missal: this is the Mass of the Dominican calendar, with the proper texts of the Roman Missal and the collects of the Dominican Breviary.": "Divinum Officium no tiene misal dominico: esta es la Misa del calendario dominico, con los propios del Misal Romano y las oraciones del Breviario dominico.",
  "A4": "A4",
@@ -930,7 +930,7 @@ export default {
  "Open a rubric": "Abrir una rúbrica",
  "A red heading with a dotted line has its rule: tap it to read the rubric that governs that part, with the book and the numbers.": "Un título rojo con línea de puntos tiene su regla: tóquelo para leer la rúbrica que rige esa parte, con el libro y los números.",
  "How it is shown": "Cómo se muestra",
- "Latin and the translation, or one of them; side by side or line under line; Reading mode hides the notes; “Jump to” goes straight to a part.": "El latín y la traducción, o uno de ellos; lado a lado o línea bajo línea; el modo lectura oculta las notas; «Ir a» lleva directamente a una parte.",
+ "Latin and the translation, or one of them; side by side or line under line; Reading mode hides the notes; “Jump to” goes straight to a part. With Latin only, tap a line to see its translation.": "El latín y la traducción, o uno de ellos; lado a lado o línea bajo línea; el modo lectura oculta las notas; «Ir a» lleva directamente a una parte. Con solo latín, toque una línea para ver su traducción.",
  "From any page, back to today.": "Desde cualquier página, de vuelta a hoy.",
  "Feasts, saints and texts, in Latin or in your language. On a computer, the / key opens it.": "Fiestas, santos y textos, en latín o en su idioma. En un ordenador, la tecla / la abre.",
  "The menu": "El menú",
@@ -955,5 +955,7 @@ export default {
  "With an octave of three lessons.": "Con una octava de tres lecciones.",
  "Who says what": "Quién dice qué",
  "In the Mass, P. marks the priest and S. the server, who answers for the people; ℣. is a verse and ℟. its response. In the Office, one praying alone says “Dómine, exáudi oratiónem meam” where a priest or deacon says “Dóminus vobíscum”: Settings → Divine Office chooses which.": "En la misa, P. indica al sacerdote y S. al acólito, que responde por el pueblo; ℣. es un verso y ℟. su respuesta. En el oficio, quien reza solo dice «Dómine, exáudi oratiónem meam» donde un sacerdote o diácono dice «Dóminus vobíscum»: Configuración → Oficio divino elige cuál.",
- "Feasts, saints and texts, in Latin or in your language: here it looks for “Agnes”. On a computer, the / key opens it.": "Fiestas, santos y textos, en latín o en su idioma: aquí busca «Agnes». En un ordenador, la tecla / la abre."
+ "Feasts, saints and texts, in Latin or in your language: here it looks for “Agnes”. On a computer, the / key opens it.": "Fiestas, santos y textos, en latín o en su idioma: aquí busca «Agnes». En un ordenador, la tecla / la abre.",
+ "Keep “Jump to…” at the top": "Mantener «Ir a…» arriba",
+ "While you scroll, the “Jump to…” menu stays at the top of the screen and shows the part you are reading.": "Al desplazarse, el menú «Ir a…» queda arriba de la pantalla y muestra la parte que está leyendo."
 };

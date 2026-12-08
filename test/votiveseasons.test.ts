@@ -129,4 +129,21 @@ describe('votive Masses through the year', () => {
     expect(sec('anniversary', 'Oratio')).toMatch(/indulgentiárum Dómine/);
     expect(sec('anniversary', 'Evangelium')).toMatch(/Omne, quod dat mihi Pater/);
   }, 120_000);
+
+  it("Our Lady: each of the five forms has its own Introit and Gospel", async () => {
+    const forms: [string, RegExp, RegExp][] = [
+      ['bvm-advent', /Roráte/, /Luc 1:26-38/],
+      ['bvm-christmas', /Vultum tuum/, /Luc 2:15-20/],
+      ['bvm-lent', /Salve, sancta parens/, /Luc 11:27-28/],
+      ['bvm-easter', /sæculórum, allelúia, allelúia/, /19:25-27/],
+      ['bvm-pentecost', /Salve, sancta parens/, /Luc 11:27-28/],
+    ];
+    for (const [id, introit, gospel] of forms) {
+      await buildVotiveMass(id as never, '1962', 'en', { refresh: true });
+      const d = read(id);
+      const part = (h: RegExp) => plain(d.sections.find((s: { heading: { latin: string } }) => h.test(s.heading.latin))!.latin);
+      expect(part(/Introitus/), id).toMatch(introit);
+      expect(part(/Evangelium/), id).toMatch(gospel);
+    }
+  }, 300_000);
 });
