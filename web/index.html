@@ -355,6 +355,12 @@
     <div class="info-actions"><button type="button" id="bm-close">Done</button></div>
   </dialog>
 
+  <dialog id="rubric-dlg" class="info-dialog rubric-dlg" aria-labelledby="rubric-title">
+    <h2 id="rubric-title"></h2>
+    <div id="rubric-text" class="rubrics-text" lang="en"></div>
+    <p id="rubric-src" class="hint"></p>
+    <p class="rule-row"><button type="button" id="rubric-chapter"></button><button type="button" id="rubric-close" class="primary">Done</button></p>
+  </dialog>
   <dialog id="info" class="info-dialog" aria-labelledby="info-title">
     <form method="dialog">
       <h2 id="info-title">Not fully translated</h2>
@@ -607,6 +613,12 @@
         <p class="church-row"><label>Its Mass <select id="church-mass"></select></label></p>
         <p class="church-row"><label>Dedication of the church <input type="date" id="church-ded"></label></p>
         <p class="hint">Only the day and the month are used. Kept on this device only.</p>
+      </section>
+
+      <section aria-labelledby="set-tour">
+        <h3 id="set-tour">Tour</h3>
+        <p><button type="button" id="tour-start" class="btn">Take the tour</button></p>
+        <p class="hint">A short walk through the app.</p>
       </section>
 
       <section aria-labelledby="set-a11y">

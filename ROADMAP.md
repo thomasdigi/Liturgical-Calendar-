@@ -129,7 +129,7 @@ Easy = a few hours; Medium = a day or two; Hard = several sessions or needs sour
 
 | # | Feature | What it is | We have | How easy |
 |---|---|---|---|---|
-| 43 | **Tour** | A hands-on tour on first visit (and again from Settings): a soft light moves to each part of the page with a line on what it is for; some steps ask you to try it (tap ›); search steps type a demo; stops for Today, the Mass, the Office, Booklets, the library; Back / Next / End tour; a word more for the reader's part (priest, choir, pews) | No | Medium: one small script, steps as a list; must stay quiet and skippable |
+| 43 | **Tour** | A hands-on tour on first visit (and again from Settings): a soft light moves to each part of the page with a line on what it is for; some steps ask you to try it (tap ›); search steps type a demo; stops for Today, the Mass, the Office, Booklets, the library; Back / Next / End tour; a word more for the reader's part (priest, choir, pews) | **Done** (8 Dec 2026) | — |
 | 44 | What's new | A small window once a week listing the changes, with "Take the tour" and "Got it" | No (the log is in this roadmap) | Easy |
 | 45 | Today page | The day's feast, colour and class in a card; four big buttons (Mass, Office, Daily Ordo, Booklets); "Now / Next / Mass" rows (the Hour for this time of day, the next one, today's Mass); a search box | Partly (the day page and Today button) | Easy–Medium |
 | 46 | Ask anything | Search that understands "next Sunday", "Vespers tonight", feasts, chants, saints, rubrics, in English or Latin, forgiving typos; Ctrl K / ⌘K from any page | Partly (search of days, feasts, saints) | Medium |
@@ -137,7 +137,7 @@ Easy = a few hours; Medium = a day or two; Hard = several sessions or needs sour
 | 48 | "I am" | Priest / Choir / In the pews / Friar / Study: the Mass page shows only what that person needs | Partly (the form-of-Mass chooser) | Medium |
 | 49 | Practice mode | Only the Mass, larger type, screen kept awake; "Exit practice" | Partly (Reading mode) | Easy: add screen-awake and larger type to Reading mode |
 | 50 | Tap for the English | With Latin only, tap a passage to show its English below, tap again to hide | No (Latin / both / interlinear) | Easy |
-| 51 | Open a rubric | Tap a red rubric to read the whole rule, with book and page | Partly (an "i" on some rubrics) | Medium: needs the rule numbers for each rubric |
+| 51 | Open a rubric | Tap a red rubric to read the whole rule, with book and page | **Done** for the Roman Mass and Office of 1962 (8 Dec 2026) | Other versions need their own rubrics |
 | 52 | Jump bar | The parts of the Mass in a bar that stays at the top and marks where you are | Partly (Jump to… menu) | Easy |
 | 53 | Singing from the pews | At a Sung or Solemn Mass, the people's chant and responses in notes, English beneath | No | Medium (the chant is there; choosing the people's parts is the work) |
 | 54 | Four booklets | Choir book, Priest's Missal, People's booklet, chanted Readings; page count with ✓ when every page fits; Print all four; preview with design, paper, rubrics, Canon; a picture on the cover | Partly (booklet builder with preview and paper size) = #15 | Medium–Hard |
@@ -253,6 +253,8 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
 - 8 Dec 2026 — **Dominican and Cistercian rites.** The Rite choice now has Roman, Dominican, Cistercian, Ambrosian and Sarum. Dominican 1962 and the two Cistercian versions moved out of the Roman Version menu: choosing Dominican or Cistercian shows the day's texts in that rite's version, and the Version menu then lists only that rite's versions. The app remembers the last version used in each rite. A Congregation setting is still to come (#22).
 
 - 8 Dec 2026 — Planned the **Dominican Office of 1954** (Step 9, #37–#42, with the documents to get) and listed the **features of dominicanrite.com's update** (#43–#60, with how easy each is), including a **tour** (#43).
+
+- 8 Dec 2026 — Done: **#51 Open a rubric.** In the 1962 Roman Mass and Office, the red heading of each part (Introitus, Gloria, Oratio, Hymnus, Psalmi, Lectio…) has a dotted line; tap it to read the numbers of the 1960 rubrics that govern that part, with "The whole chapter ›". Other versions show no link, because their rubrics are different. **#43 Tour.** On the first visit a short tour (14 steps) shows the day, the date arrows (you try ›), the week, the Mass and the Office, a rubric, the display buttons, Today, Search, the menu and Settings. Back, Next and End tour; Esc ends it. It can be taken again from Settings → Tour. It does not yet type a demo search or speak of the reader's part (priest, choir, pews).
 
 ## To check
 
