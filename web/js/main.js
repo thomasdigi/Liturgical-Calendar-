@@ -6,7 +6,7 @@ import { defaultComparison, fixComparison, openInfo, syncControls, syncMasses, s
 import { fetchDay, fetchPart, nearestBuiltDay, skeletonAfter } from './data.js';
 import { clearRecent, renderRecent, runFeastSearch, runSearch, syncSearchOptions } from './search.js';
 import { initA11y, reducedMotion } from './a11y.js';
-import { RANGE, avail, calendarHas, clampDate, comboBuilt, config, currentPartId, day, maxSizeIndex, params, setAvail, setConfig, setDay, setRANGE, shownLangId, sizeIndex, state, versionHasMass, rubricsFor } from './state.js';
+import { RANGE, avail, calendarHas, clampDate, comboBuilt, config, currentPartId, day, maxSizeIndex, params, setAvail, setConfig, setDay, setRANGE, shownLangId, sizeIndex, state, versionHasMass, rubricsFor, riteOf, DAY_RITES } from './state.js';
 import { render, setPendingScroll } from './text.js';
 import { renderSacristan } from './sacristan.js';
 import { renderWheel } from './wheel.js';
@@ -65,12 +65,11 @@ export async function init() {
   initAnalytics(config);
 
   $('calendar').onchange = (e) => { state.calendar = e.target.value; store.set('calendar', state.calendar); syncControls(); load(); };
-  $('version').onchange = (e) => { state.version = e.target.value; store.set('version', state.version); syncControls(); load(); };
-  // The rite: the Roman is the rest of the app; the Ambrosian and Sarum have their own page.
-  $('rite').onchange = (e) => {
-    const r = e.target.value; e.target.value = 'roman';
-    if (r !== 'roman') window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: `rite-${r}`, appendix: '' } }));
-  };
+  $('version').onchange = (e) => { state.version = e.target.value; store.set('version', state.version); store.set(`version:${riteOf(state.version)}`, state.version); syncControls(); load(); };
+  // The rite: Roman, Dominican and Cistercian show the day's texts (each with its own versions);
+  // the Ambrosian and Sarum have their own page.
+  $('rite').onchange = (e) => openRite(e.target.value);
+  window.addEventListener('open-rite', (e) => openRite(e.detail));
   $('lang').onchange = (e) => { state.lang = e.target.value; store.set('lang', state.lang); syncControls(); load(); };
   document.querySelectorAll('#display button').forEach((b) => (b.onclick = () => {
     if (b.disabled) return;
@@ -282,6 +281,32 @@ export async function init() {
 }
 
 /** From the Year page: open that day (its Mass or Hour as before). */
+/**
+ * Open a rite. Roman, Dominican, Cistercian: the day's texts in the version last used in that rite
+ * (or its first version on this site), in a calendar that has it. Ambrosian, Sarum: their page.
+ */
+function openRite(rite) {
+  if (!DAY_RITES.includes(rite)) {
+    $('rite').value = riteOf(state.version);
+    window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: `rite-${rite}`, appendix: '' } }));
+    return;
+  }
+  if (riteOf(state.version) !== rite || state.page === 'devotion') {
+    const mine = config.versions.map((v) => v.id).filter((v) => riteOf(v) === rite);
+    const saved = store.get(`version:${rite}`, '');
+    const order = mine.includes(saved) ? [saved, ...mine.filter((v) => v !== saved)] : mine;
+    const v = order.find((x) => comboBuilt(state.calendar, x));
+    if (v) state.version = v;
+    else {
+      const c = order.map((x) => config.calendars.find((cal) => comboBuilt(cal.id, x)) && [config.calendars.find((cal) => comboBuilt(cal.id, x)).id, x]).find(Boolean);
+      if (c) [state.calendar, state.version] = c;
+    }
+    store.set('version', state.version); store.set('calendar', state.calendar);
+  }
+  if (state.page === 'devotion') state.page = 'day';
+  syncControls(); load(); window.scrollTo(0, 0);
+}
+
 function openFromYear(date) { state.page = 'day'; syncControls(); go(date); window.scrollTo(0, 0); }
 
 export let loadSeq = 0;
