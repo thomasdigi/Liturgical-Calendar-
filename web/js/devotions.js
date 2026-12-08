@@ -3,7 +3,7 @@
 // switch at the top, remembered). Instructions are always in the language of the app.
 // Each devotion can add a reminder to the phone's calendar (web/js/angelus.js makes the file).
 import { $, esc, isoToday, store } from './util.js';
-import { t, uiLang, UI_LANGS } from './ui.js';
+import { fmtDate, t, uiLang, UI_LANGS } from './ui.js';
 import { adventStart, easter, seasonName } from './wheel.js';
 import { renderChant } from './chant.js';
 import { downloadIcs, weeklyIcs } from './angelus.js';
@@ -11,7 +11,7 @@ import { trackEvent } from './analytics.js';
 import { state } from './state.js';
 
 /** The devotions that have their page (the others are still to come). */
-export const BUILT = new Set(['via-petri', 'angelus', 'mercy', 'rosary', 'stations', 'appendix', 'ritual', 'rubrics-mass', 'rubrics-office', 'rubrics-op-mass', 'rubrics-monastic', 'rubrics-office-old', 'rite-ambrosian', 'rite-sarum']);
+export const BUILT = new Set(['via-petri', 'angelus', 'mercy', 'rosary', 'stations', 'appendix', 'ritual', 'rubrics-mass', 'rubrics-office', 'rubrics-op-mass', 'rubrics-monastic', 'rubrics-office-old', 'rite-ambrosian', 'rite-sarum', 'kalendar-op']);
 
 let mode = store.get('devotionLang', 'both'); // 'la' | 'native' | 'both'
 const native = () => uiLang(); // the app's language (en, de, fr, es, pt, or la)
@@ -144,6 +144,37 @@ async function ritePage(id, T) {
   if (!entry) return `${top}${partList(ed.parts)}`;
   return `<p class="feast-back"><button type="button" data-appendix="${m}:${ed.id}:">‹ ${esc(t(m === 'mass' ? 'Mass' : 'Office'))}</button></p>${englishOnly}
     ${pair(entry[1], 'h2', 'ap-title')}${await blocks(entry[2], T)}`;
+}
+
+/**
+ * The Dominican calendar before 1955 (menu → Rubrics, in the Dominican rite): the fixed feasts of
+ * each month with their ranks as printed (devotions/kalendar-op.js). One month at a time.
+ */
+const OP_RANKS = [
+  ['Totum Duplex I / II classis', 'The greatest feasts, of the first or second class.'],
+  ['Totum Duplex', 'A feast of the highest rank below the feasts of class.'],
+  ['Duplex', 'A double feast.'],
+  ['Semiduplex', 'A semidouble feast.'],
+  ['Simplex', 'A simple feast.'],
+  ['Novem Lectiones / Tres Lectiones', 'A feast with nine lessons at Matins, or with three.'],
+  ['Memoria', 'Commemorated only, in the Office of another feast or day.'],
+  ['Vigilia, Octava', 'A vigil, or the octave day of a feast.'],
+];
+async function kalendarPage() {
+  $('dv-langs').hidden = true;
+  const { KALENDAR_OP_1954: K } = await import('./devotions/kalendar-op.js');
+  const today = isoToday();
+  const m = /^(0[1-9]|1[0-2])$/.test(state.appendix || '') ? state.appendix : today.slice(5, 7);
+  const name = (mm) => fmtDate(`2001-${mm}`, 'month');
+  const mm = (n) => String(((n + 11) % 12) + 1).padStart(2, '0');
+  const rows = Object.keys(K).filter((d) => d.startsWith(m)).sort().map((d) => K[d].map(([title, rank, note], i) =>
+    `<tr${d === today.slice(5).replace('-', '') ? ' class="kal-today"' : ''}><td class="kal-d">${i ? '' : +d.slice(2)}</td><td><span lang="la"${rank === 'Memoria' ? ' class="kal-mem"' : ''}>${esc(title)}</span>${note ? `<span class="kal-note">${esc(t(note))}</span>` : ''}</td><td class="kal-r" lang="la">${esc(rank)}</td></tr>`).join('')).join('');
+  return `<p class="hint">${esc(t('The fixed feasts of the Dominican calendar before the changes of 1955: the Missale O.P. of 1939 with the feasts added up to 1954. Easter and the moveable feasts are not shown.'))}</p>
+    <p class="rb-nav"><button type="button" data-kal="${mm(+m - 1)}">‹ ${esc(name(mm(+m - 1)))}</button><button type="button" data-kal="${mm(+m + 1)}">${esc(name(mm(+m + 1)))} ›</button></p>
+    <h2 class="rb-doc">${esc(name(m))}</h2>
+    <table class="kal-op"><tbody>${rows}</tbody></table>
+    <details class="kal-key"><summary>${esc(t('The ranks'))}</summary><dl>${OP_RANKS.map(([r, d]) => `<dt lang="la">${esc(r)}</dt><dd>${esc(t(d))}</dd>`).join('')}</dl></details>
+    <p class="cnote-foot">${esc(t('List of feasts as transcribed by dominicanrite.com from the Missale O.P. (1939), pp. 14–22, and its supplements; still to be checked against the Missal.'))}</p>`;
 }
 
 /**
@@ -332,6 +363,8 @@ export function initDevotions() {
     if (ap) { window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: current === 'ritual' || current.startsWith('rite-') ? current : 'appendix', appendix: riteLink(ap.dataset.appendix) } })); return; }
     const rm = e.target.closest('[data-rite-mode]');
     if (rm) { window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: current, appendix: `${rm.dataset.riteMode}::` } })); return; }
+    const kal = e.target.closest('[data-kal]');
+    if (kal) { window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: current, appendix: kal.dataset.kal } })); return; }
     const rb = e.target.closest('[data-rubric]');
     if (rb) { window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: current, appendix: rb.dataset.rubric } })); window.scrollTo(0, 0); return; }
     const set = e.target.closest('[data-set]');
@@ -379,7 +412,7 @@ async function draw() {
   texts ??= await import('./devotions/texts.js');
   const T = texts;
   const html = id === 'via-petri' ? await blocks(T.VIA_PETRI, T) : id === 'angelus' ? await angelusPage(T)
-    : id === 'stations' ? await blocks(T.STATIONS_OF_THE_CROSS, T) : id === 'appendix' ? await appendixPage(T) : id === 'ritual' ? await ritualPage(T) : id.startsWith('rubrics') ? await rubricsPage(id) : id.startsWith('rite-') ? await ritePage(id, T) : guidePage(id, T, id === 'rosary' ? await import('./devotions/readings.js') : null);
+    : id === 'stations' ? await blocks(T.STATIONS_OF_THE_CROSS, T) : id === 'appendix' ? await appendixPage(T) : id === 'ritual' ? await ritualPage(T) : id.startsWith('rubrics') ? await rubricsPage(id) : id.startsWith('rite-') ? await ritePage(id, T) : id === 'kalendar-op' ? await kalendarPage() : guidePage(id, T, id === 'rosary' ? await import('./devotions/readings.js') : null);
   if (seq !== drawSeq) return;
   body.innerHTML = html;
   body.dataset.devotion = id;

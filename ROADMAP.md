@@ -102,7 +102,7 @@ otherwise mine.
 
 | # | Part | Plan | Status |
 |---|---|---|---|
-| 37 | Calendar | The perpetual calendar of the Missale O.P. 1939 with the feasts approved up to 1954 (each date: feast, rank as printed — Totum Duplex, Duplex, Semiduplex, Simplex, Tres Lectiones, Memoria). Typed from the Missal, checked against the list dominicanrite.com publishes. Easter and the moveable feasts: already in the app | Waiting (Missal or Breviary calendar pages) |
+| 37 | Calendar | The perpetual calendar of the Missale O.P. 1939 with the feasts approved up to 1954 (each date: feast, rank as printed — Totum Duplex, Duplex, Semiduplex, Simplex, Tres Lectiones, Memoria). Typed from the Missal, checked against the list dominicanrite.com publishes. Easter and the moveable feasts: already in the app | **Started** (8 Dec 2026): the fixed feasts are in the app (menu → Rubrics → Dominican calendar before 1955), from dominicanrite.com's list; to check against the Missal |
 | 38 | Rules | My own program for the Dominican rules before 1955: which feast wins (occurrence), whose Vespers (concurrence), transfers, commemorations, octaves, the Office of Our Lady on Saturday, the Little Office and Office of the Dead days, suffrages, preces. Written from the *Rubricæ generales* of the Dominican Breviary, not from anyone's code | Waiting (the rubrics) |
 | 39 | Texts | The psalter, ordinary, Proper of the Season, Proper of the Saints and Commons in Latin. From the 1924 Breviary (public domain); dominicanrite.com's Latin and Divinum Officium's Dominican texts used to fill and check. English: DO's where the text is the same, otherwise mine | Waiting (the Breviary) |
 | 40 | Test | Compare my calendar and texts with dominicanrite.com's Office for every day from 1 Nov 2026 to 31 Dec 2027; each difference checked in the book | To do (after 37–39) |
@@ -256,6 +256,8 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
 
 - 8 Dec 2026 — Done: **#51 Open a rubric.** In the 1962 Roman Mass and Office, the red heading of each part (Introitus, Gloria, Oratio, Hymnus, Psalmi, Lectio…) has a dotted line; tap it to read the numbers of the 1960 rubrics that govern that part, with "The whole chapter ›". Other versions show no link, because their rubrics are different. **#43 Tour.** On the first visit a short tour (14 steps) shows the day, the date arrows (you try ›), the week, the Mass and the Office, a rubric, the display buttons, Today, Search, the menu and Settings. Back, Next and End tour; Esc ends it. It can be taken again from Settings → Tour. It does not yet type a demo search or speak of the reader's part (priest, choir, pews).
 
+- 8 Dec 2026 — **Dominican Office of 1954, first part (#37).** The 1924 Breviary and its rubrics are not here yet, so the rules (#38) and the texts (#39) wait. What could be done now: the fixed feasts of the Dominican calendar before 1955 (391 feasts on 307 days, with their ranks and octaves), as a page in the Dominican rite: menu → Rubrics → Dominican calendar before 1955, one month at a time, with a short key to the ranks. The list is dominicanrite.com's transcription of the Missale O.P. 1939; it still needs checking against the Missal (To check 29–30).
+
 ## To check
 
 Points the app cannot settle yet. Each needs a look at the book named, or a decision. The app says "check" (or shows "?") where the reader could meet one of them.
@@ -301,6 +303,8 @@ Points the app cannot settle yet. Each needs a look at the book named, or a deci
 26. Sarum Compline: the Preces and the prayer are not printed on pp. 221–227; find them and add them.
 27. Sarum Compline: in which seasons "Laus tibi" replaces Alleluia (the book says only "according to the season"; set as Septuagesima to Easter).
 28. Sarum Mass: on which days the Gloria with the additions in honour of Our Lady is said.
+29. Dominican calendar before 1955: check every date and rank against the *Kalendarium* of the Missale O.P. 1939 (pp. 14–22) and its supplements; the list now comes from dominicanrite.com's transcription.
+30. Dominican calendar before 1955: St Pius X (3 September) — when the Order first kept his feast (canonized 29 May 1954), and at what rank.
 
 ## Ideas to consider
 
