@@ -348,7 +348,7 @@ function renderDevotion() {
   if (state.devotion.startsWith('rite-')) {
     const [m, ed, part] = (state.appendix || '').split(':');
     const rite = state.devotion.slice(5);
-    if (BOOK_RITES.includes(rite) && part) store.set(`book:${rite}`, JSON.stringify({ [m === 'office' ? 'office' : 'mass']: { ed, part } }));
+    if (BOOK_RITES.includes(rite) && part) store.set(`book:${rite}`, JSON.stringify({ [m === 'office' ? 'office' : 'mass']: { ed, part, date: state.date } }));
     state.view = m === 'office' ? 'office' : 'mass';
     openRite(rite);
     return;

@@ -76,3 +76,24 @@ describe('other rites', () => {
     expect(JSON.stringify(RITES.sarum.mass[0].parts)).toMatch(/In principio erat verbum/i);
   });
 });
+
+describe('the Ambrosian calendar (web/js/rites/ambrosian-day.js)', async () => {
+  // @ts-expect-error plain JavaScript module, no types
+  const { ambrosianMass } = await import('../web/js/rites/ambrosian-day.js');
+  const ids = new Set((RITES.ambrosian.mass[0].parts as Part[]).map(([id]) => id));
+  it('chooses the Mass of the season and of the saints', () => {
+    expect(ambrosianMass('2026-11-15').id).toBe('adventus-1'); // the Sunday after St Martin
+    expect(ambrosianMass('2026-12-20').id).toBe('adventus-6');
+    expect(ambrosianMass('2026-12-09').id).toBe('amb-127'); // St Syrus
+    expect(ambrosianMass('2027-03-19').id).toBe('amb-156'); // St Joseph, even on a Friday of Lent
+    expect(ambrosianMass('2027-03-12').id).toBeNull(); // no Mass on the Fridays of Lent
+    expect(ambrosianMass('2027-03-28').id).toBe('amb-63'); // Easter
+    expect(ambrosianMass('2027-10-31').id).toBe('amb-108'); // Christ the King
+  });
+  it('names only Masses that are on the site, every day of two years', () => {
+    for (let t = Date.UTC(2026, 0, 1); t < Date.UTC(2028, 0, 1); t += 864e5) {
+      const r = ambrosianMass(new Date(t).toISOString().slice(0, 10));
+      if (r.id) expect(ids.has(r.id), r.id).toBe(true);
+    }
+  });
+});

@@ -966,5 +966,9 @@ export default {
  "The Office in Slavonic is not on this site yet: it is shown in Latin.": "Officium Slavonice nondum hic adest: Latine ostenditur.",
  "No calendar yet": "Nullum adhuc calendarium",
  "There is no calendar for this rite here yet: choose the part.": "Huius ritus calendarium hic nondum est: partem elige.",
- "Part": "Pars"
+ "Part": "Pars",
+ "Ambrosian (1954)": "Ambrosianum (1954)",
+ "The Mass of the day is not here yet": "Missa diei nondum hic est",
+ "The Mass of this day is not on this site yet: choose another in the Part menu.": "Missa huius diei nondum in hoc situ est: aliam in indice Pars elige.",
+ "The date chooses the text; the Part menu chooses another for this date.": "Dies textum eligit; index Pars alium huic diei eligit."
 };
