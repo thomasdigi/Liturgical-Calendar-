@@ -895,6 +895,8 @@ export default {
  "Edition": "Edición",
  "Ambrosian rite": "Rito ambrosiano",
  "Use of Sarum": "Uso de Sarum",
+ "Slavonic": "Eslavo",
+ "Roman rite in Slavonic": "Rito romano en eslavo",
  "Only part of this rite is here so far.": "Por ahora solo hay aquí una parte de este rito.",
  "The texts of this rite are translated into English only.": "Los textos de este rito solo están traducidos al inglés.",
  "Dominican": "Dominico",

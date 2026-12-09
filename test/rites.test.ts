@@ -11,11 +11,21 @@ type Edition = { id: string; label: string; source: string; parts: Part[] };
 
 const editions = Object.entries(RITES as Record<string, Record<string, Edition[]>>)
   .flatMap(([rite, modes]) => Object.entries(modes).flatMap(([mode, eds]) => eds.map((ed) => ({ name: `${rite} ${mode} ${ed.id}`, ed }))));
-// A section heading in a list of parts is ['§', name]. A long book loads each part from web/ambrosian/<id>.json or web/sarum/<id>.json.
+// A section heading in a list of parts is ['§', name]. A long book loads each part from web/ambrosian/<id>.json web/sarum/<id>.json or web/slavonic/<id>.json.
 const parts = (ed: Edition) => ed.parts.filter(([id]) => id !== '§')
-  .map(([id, title, b]) => [id, title, typeof b === 'function' ? JSON.parse(readFileSync(`web/${id.startsWith('sar-') ? 'sarum' : 'ambrosian'}/${id}.json`, 'utf8')) : b] as [string, Text, Block[]]);
+  .map(([id, title, b]) => [id, title, typeof b === 'function' ? JSON.parse(readFileSync(`web/${id.startsWith('sar-') ? 'sarum' : id.startsWith('slv-') ? 'slavonic' : 'ambrosian'}/${id}.json`, 'utf8')) : b] as [string, Text, Block[]]);
 
 describe('other rites', () => {
+  it('the Slavonic Mass has its Latin beside every prayer, line for line', () => {
+    for (const [id, , blocks] of parts(RITES.slavonic.mass[0])) {
+      for (const b of blocks) {
+        const x = (b.prayer ?? b.h) as Text & { lat?: string } | undefined;
+        if (!x) continue;
+        expect(x.lat, `${id}: ${x.la!.slice(0, 40)}`).toBeTruthy();
+        expect(x.lat!.split('\n').length, `${id}: ${x.la!.slice(0, 40)}`).toBe(x.la!.split('\n').length);
+      }
+    }
+  });
   it('Ambrosian and Sarum each have a Mass and an Office', () => {
     for (const r of ['ambrosian', 'sarum']) {
       expect(RITES[r].mass.length, r).toBeGreaterThan(0);

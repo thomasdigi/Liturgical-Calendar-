@@ -3,6 +3,7 @@
 // A part is [id, { la, en }, blocks], like the blessings of the Ritual.
 import { AMBROSIAN_SOURCE, AMBROSIAN_MASS, AMBROSIAN_OFFICE_1830 } from './ambrosian.js';
 import { SARUM_SOURCE, SARUM_MASS, SARUM_OFFICE } from './sarum.js';
+import { SLAVONIC_SOURCE, slavonicParts } from './slavonic.js';
 
 export const RITES = {
   ambrosian: {
@@ -12,5 +13,13 @@ export const RITES = {
   sarum: {
     mass: [{ id: '1531', label: 'Missale ad usum Sarum', source: SARUM_SOURCE, parts: SARUM_MASS }],
     office: [{ id: '1531', label: 'Breviarium ad usum Sarum (1531)', source: 'Breviarium ad usum Sarum, fasc. II (1879, after the edition of 1531), pp. 221–227', parts: SARUM_OFFICE }],
+  },
+  // The Roman rite in Church Slavonic: the Mass only (the Office is not here).
+  slavonic: {
+    mass: [
+      { id: '1927', label: 'Rimski misal (1927): Slavonic and translation', source: SLAVONIC_SOURCE, parts: slavonicParts(false) },
+      { id: '1927-la', label: 'Rimski misal (1927): Slavonic and Latin', source: SLAVONIC_SOURCE, parts: slavonicParts(true) },
+    ],
+    office: [],
   },
 };
