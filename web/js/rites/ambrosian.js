@@ -1021,6 +1021,13 @@ const COMPLETORIUM = [
     'May almighty God have mercy on you, forgive you all your sins, and bring you to everlasting life.\n℟. Amen.\nMay the almighty and merciful Lord grant us pardon, absolution and remission of all our sins.\n℟. Amen.\n℣. Our help is in the name of the Lord:\n℟. Who made heaven and earth.\n℣. Blessed be the name of the Lord:\n℟. From henceforth now and for ever.'),
 ];
 
+// Ferial Vespers for each day of the week (Psalterium ad Vesperas, pp. 125–152), in web/ambrosian/vesp-N.json, made by
+// a script from the 1830 OCR. Psalms: Psalterium Ambrosianum (1957) with Douay English, matched half-verse by half-verse.
+const LV = (id) => () => fetch(`ambrosian/${id}.json`).then((r) => r.json());
+const VESP_DAYS = [['Dominica', 'Sunday'], ['Feria II', 'Monday'], ['Feria III', 'Tuesday'], ['Feria IV', 'Wednesday'],
+  ['Feria V', 'Thursday'], ['Feria VI', 'Friday'], ['Sabbato', 'Saturday']];
+
 export const AMBROSIAN_OFFICE_1830 = [
+  ...VESP_DAYS.map(([la, en], i) => [`vesp-${i}`, { la: `Ad Vesperas: ${la}`, en: `Vespers: ${en}` }, LV(`vesp-${i}`)]),
   ['completorium', { la: 'Completorium quotidianum', en: 'Daily Compline' }, COMPLETORIUM],
 ];
