@@ -6,11 +6,12 @@
 // Blocks as in web/js/devotions/ritual.js: { h }, { rubric }, { prayer: { la, en } }; the Latin and
 // English of a prayer have the same number of lines.
 
+import { SARUM_PROPER } from './sarum-proper.js';
 const R = (en) => ({ rubric: { en } });
 const P = (la, en) => ({ prayer: { la, en } });
 const H = (la, en) => ({ h: { la, en } });
 
-export const SARUM_SOURCE = 'Ordinary: Breviarium ad usum Sarum, fasc. II (1879, after the edition of 1531), pp. 481–500. Proper: Missale ad usum Sarum, ed. Dickinson (1861–83)';
+export const SARUM_SOURCE = 'Ordinary: Breviarium ad usum Sarum, fasc. II (1879, after the edition of 1531), pp. 481–500. Proper: Missale ad usum Sarum, ed. Dickinson (1861–83); English of the Proper: F. E. Warren, The Sarum Missal in English (1911–13), readings Douay-Rheims';
 
 // The Proper of the Season. Latin: Missale ad usum insignis et præclaræ ecclesiæ Sarum, ed. F. H. Dickinson
 // (Burntisland 1861–83), from the printed editions of 1494–1557, in its spelling; read from the archive.org scans
@@ -205,6 +206,14 @@ const ADVENT_4 = [
   P("Populum tuum, quæsumus, Domine, donorum tuorum largitate prosequere: ut a malis omnibus sacramentorum tuorum virtute protectus, ad ineffabile mysterium celebrandum et mente præparetur et corpore. Per Dominum.",
     "Attend Your people, we beseech You, O Lord, with the bounty of Your gifts: that, protected from all evils by the power of Your sacraments, they may be made ready in mind and body to celebrate the ineffable mystery. Through our Lord."),
   R('The Postcommunion of Saint Mary follows (Gratiam tuam). The Mass ends with Benedicamus Domino.'),
+];
+
+// The four Sundays of Advent were made and checked by hand; the rest of the Proper is generated (sarum-proper.js).
+const HAND = [
+  ['adventus-1', { la: 'Dominica prima Adventus Domini', en: 'The first Sunday of Advent' }, ADVENT_1],
+  ['adventus-2', { la: 'Dominica secunda Adventus', en: 'The second Sunday of Advent' }, ADVENT_2],
+  ['adventus-3', { la: 'Dominica tertia Adventus Domini', en: 'The third Sunday of Advent' }, ADVENT_3],
+  ['adventus-4', { la: 'Dominica quarta Adventus Domini', en: 'The fourth Sunday of Advent' }, ADVENT_4],
 ];
 
 export const SARUM_MASS = [
@@ -479,10 +488,7 @@ export const SARUM_MASS = [
       'In the beginning was the Word, and the Word was with God, and the Word was God. The same was in the beginning with God. All things were made by him: and without him was made nothing that was made. In him was life, and the life was the light of men. And the light shineth in darkness, and the darkness did not comprehend it. There was a man sent from God, whose name was John. This man came for a witness, to give testimony of the light, that all men might believe through him. He was not the light, but was to give testimony of the light. That was the true light, which enlighteneth every man that cometh into this world. He was in the world, and the world was made by him, and the world knew him not. He came unto his own, and his own received him not. But as many as received him, he gave them power to be made the sons of God, to them that believe in his name. Who are born, not of blood, nor of the will of the flesh, nor of the will of man, but of God. And the Word was made flesh, and dwelt among us, (and we saw his glory, the glory as it were of the only begotten of the Father,) full of grace and truth.'),
     R('When the priest has taken off the chasuble and the other priestly vestments, he says the antiphon Trium puerorum with the canticle Benedicite, Psalm 150 Laudate Dominum in sanctis ejus, and the Nunc dimittis, with prayers (printed in the book after the Ordinary).'),
   ]],
-  ['adventus-1', { la: 'Dominica prima Adventus Domini', en: 'The first Sunday of Advent' }, ADVENT_1],
-  ['adventus-2', { la: 'Dominica secunda Adventus', en: 'The second Sunday of Advent' }, ADVENT_2],
-  ['adventus-3', { la: 'Dominica tertia Adventus Domini', en: 'The third Sunday of Advent' }, ADVENT_3],
-  ['adventus-4', { la: 'Dominica quarta Adventus Domini', en: 'The fourth Sunday of Advent' }, ADVENT_4],
+  ...SARUM_PROPER.map((x) => (typeof x === 'string' ? HAND.find(([id]) => id === x) : x)),
 ];
 
 // The Office: Compline (Ad Completorium), from the Psalter of the same edition (fasc. II, pp. 221–227).

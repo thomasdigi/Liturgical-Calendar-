@@ -11,9 +11,9 @@ type Edition = { id: string; label: string; source: string; parts: Part[] };
 
 const editions = Object.entries(RITES as Record<string, Record<string, Edition[]>>)
   .flatMap(([rite, modes]) => Object.entries(modes).flatMap(([mode, eds]) => eds.map((ed) => ({ name: `${rite} ${mode} ${ed.id}`, ed }))));
-// A section heading in a list of parts is ['§', name]. A long book loads each part from web/ambrosian/<id>.json.
+// A section heading in a list of parts is ['§', name]. A long book loads each part from web/ambrosian/<id>.json or web/sarum/<id>.json.
 const parts = (ed: Edition) => ed.parts.filter(([id]) => id !== '§')
-  .map(([id, title, b]) => [id, title, typeof b === 'function' ? JSON.parse(readFileSync(`web/ambrosian/${id}.json`, 'utf8')) : b] as [string, Text, Block[]]);
+  .map(([id, title, b]) => [id, title, typeof b === 'function' ? JSON.parse(readFileSync(`web/${id.startsWith('sar-') ? 'sarum' : 'ambrosian'}/${id}.json`, 'utf8')) : b] as [string, Text, Block[]]);
 
 describe('other rites', () => {
   it('Ambrosian and Sarum each have a Mass and an Office', () => {
