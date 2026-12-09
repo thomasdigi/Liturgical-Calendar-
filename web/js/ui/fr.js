@@ -959,5 +959,12 @@ export default {
  "In the Mass, P. marks the priest and S. the server, who answers for the people; ℣. is a verse and ℟. its response. In the Office, one praying alone says “Dómine, exáudi oratiónem meam” where a priest or deacon says “Dóminus vobíscum”: Settings → Divine Office chooses which.": "À la messe, P. désigne le prêtre et S. le servant, qui répond pour le peuple ; ℣. est un verset et ℟. sa réponse. À l’office, celui qui prie seul dit « Dómine, exáudi oratiónem meam » là où un prêtre ou un diacre dit « Dóminus vobíscum » : Réglages → Office divin choisit lequel.",
  "Feasts, saints and texts, in Latin or in your language: here it looks for “Agnes”. On a computer, the / key opens it.": "Fêtes, saints et textes, en latin ou dans votre langue : ici on cherche « Agnes ». Sur un ordinateur, la touche / l’ouvre.",
  "Keep “Jump to…” at the top": "Garder « Aller à… » en haut",
- "While you scroll, the “Jump to…” menu stays at the top of the screen and shows the part you are reading.": "Pendant le défilement, le menu « Aller à… » reste en haut de l’écran et indique la partie que vous lisez."
+ "While you scroll, the “Jump to…” menu stays at the top of the screen and shows the part you are reading.": "Pendant le défilement, le menu « Aller à… » reste en haut de l’écran et indique la partie que vous lisez.",
+ "Slavonic and Latin": "Slavon et latin",
+ "Slavonic and {language}": "Slavon et {language}",
+ "The Slavonic of some parts of this Mass is not on this site yet: they are shown in Latin.": "Le slavon de certaines parties de cette messe n’est pas encore sur ce site : elles sont données en latin.",
+ "The Office in Slavonic is not on this site yet: it is shown in Latin.": "L’office en slavon n’est pas encore sur ce site : il est donné en latin.",
+ "No calendar yet": "Pas encore de calendrier",
+ "There is no calendar for this rite here yet: choose the part.": "Il n’y a pas encore ici de calendrier pour ce rite : choisissez la partie.",
+ "Part": "Partie"
 };

@@ -26,6 +26,20 @@ describe('other rites', () => {
       }
     }
   });
+  it('the Slavonic dictionary of the day view finds the Slavonic of a Latin prayer (web/slavonic/dict.json)', () => {
+    // The same key as web/js/slavonic-day.js: letters only, no accents, æ → ae, j → i; length, then the first 40.
+    const norm = (s: string) => s.replace(/<[^>]+>/g, '').replace(/\([^)]*\)/g, '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
+      .replace(/æ/g, 'ae').replace(/œ/g, 'oe').replace(/j/g, 'i').replace(/[^a-z]/g, '');
+    const key = (s: string) => { const n = norm(s); return `${n.length}:${n.slice(0, 40)}`; };
+    const D = JSON.parse(readFileSync('web/slavonic/dict.json', 'utf8')) as Record<string, string>;
+    expect(Object.keys(D).length).toBeGreaterThan(1000);
+    expect(D[key('Orémus.')]).toBe('Pomolim se.');
+    expect(D[key('Excita, quǽsumus, Dómine, poténtiam tuam, et veni: ut ab imminéntibus peccatórum nostrórum perículis, te mereámur protegénte éripi, te liberánte salvári:')]).toMatch(/^Vzbudi, prosim, Gospodi/);
+    // The end of a prayer, shortened as in the Missal.
+    expect(D['@perdominumnost']).toBe('Gospodem našim.');
+    // No Latin left where the Slavonic should be.
+    for (const [k, v] of Object.entries(D)) if ((k.split(':')[1] ?? '').length > 30) expect(norm(v), k).not.toBe(k.split(':')[1]);
+  });
   it('Ambrosian and Sarum each have a Mass and an Office', () => {
     for (const r of ['ambrosian', 'sarum']) {
       expect(RITES[r].mass.length, r).toBeGreaterThan(0);

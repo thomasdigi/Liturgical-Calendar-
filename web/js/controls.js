@@ -1,6 +1,7 @@
 // Keeping the controls in step with the state; the translation pop-up; the page address.
 import { renderMassForm } from './massform.js';
-import { riteOf, RANGE, SIZES, altLangId, maxSizeIndex, versionHasMass, versionHasOrdinary, built, calendarHas, chantAvailable, chanting, cistercianLatinOnly, shownDisplay, comboBuilt, config, day, fullAvailable, lang, offers, showFull, shownLangId, sizeIndex, state, viewKey, rubricsFor } from './state.js';
+import { bookOn, syncBookControls } from './bookrite.js';
+import { riteOf, slavonicOn, RANGE, SIZES, altLangId, maxSizeIndex, versionHasMass, versionHasOrdinary, built, calendarHas, chantAvailable, chanting, cistercianLatinOnly, shownDisplay, comboBuilt, config, day, fullAvailable, lang, offers, showFull, shownLangId, sizeIndex, state, viewKey, rubricsFor } from './state.js';
 import { $, INFO_ICON, esc } from './util.js';
 import { t } from './ui.js';
 import { easter } from './easter.js';
@@ -54,7 +55,7 @@ export function syncControls() {
     return `<option value="${c.id}"${ok ? '' : ' disabled'}>${esc(t(c.label) + note)}</option>`;
   }).join('');
   // The Version menu: only the versions of the rite chosen (Roman, Dominican or Cistercian).
-  $('rite').value = riteOf(state.version);
+  $('rite').value = bookOn() || (slavonicOn() ? 'slavonic' : riteOf(state.version));
   $('version').innerHTML = config.versions.filter((v) => riteOf(v.id) === riteOf(state.version)).map((v) => {
     const exists = calendarHas(state.calendar, v.id);
     const ok = exists && comboBuilt(state.calendar, v.id);
@@ -77,7 +78,18 @@ export function syncControls() {
   const display = shownDisplay();
   document.body.dataset.display = display;
   document.body.dataset.layout = state.layout;
+  // The Roman rite in Slavonic: Slavonic, Slavonic and Latin, Slavonic and the language chosen.
+  const slv = slavonicOn();
+  document.body.classList.toggle('slavonic', slv);
+  const SLV = { latin: 'slv', vernacular: 'latin', both: 'native' };
   document.querySelectorAll('#display button').forEach((b) => {
+    if (slv) {
+      b.textContent = { latin: t('Slavonic'), vernacular: t('Slavonic and Latin'), both: t('Slavonic and {language}', { language: shownLabel }) }[b.dataset.display];
+      b.setAttribute('aria-pressed', String(SLV[b.dataset.display] === state.slvMode));
+      b.disabled = false; b.title = '';
+      return;
+    }
+    b.textContent = { both: t('Both'), latin: t('Latin'), vernacular: shownLabel }[b.dataset.display];
     b.setAttribute('aria-pressed', String(b.dataset.display === display));
     b.disabled = (chanting() || cistercianLatinOnly()) && b.dataset.display !== 'latin';
     b.title = !b.disabled ? '' : chanting() ? t('Chant is shown with the Latin only')
@@ -89,7 +101,7 @@ export function syncControls() {
   });
   $('layout').title = display === 'both' ? '' : t('Layout applies when both languages are shown');
   // Compare is for the Office only.
-  $('compare').hidden = state.view === 'mass';
+  $('compare').hidden = state.view === 'mass' || slavonicOn();
   // Versions with the Office only (Dominican, Monastic): the Mass is greyed out.
   if (!versionHasMass() && state.view === 'mass') state.view = 'office';
   document.querySelectorAll('#view button').forEach((b) => {
@@ -148,6 +160,16 @@ export function syncControls() {
     ? `<button type="button" class="info" aria-label="${esc(t('About this translation'))}">${INFO_ICON}</button>
        <span><span>${t(state.view === 'mass' ? 'Divinum Officium has no {lang} translation of the Mass. Showing {shown} instead.' : 'Divinum Officium has no {lang} translation of the Divine Office. Showing {shown} instead.', names)}</span>${local}</span>`
     : `<span>${t("{lang} isn't on this site for this calendar and version. Showing {shown} instead.", names)}</span>`;
+  // The Ambrosian and Sarum books (bookrite.js): their editions, their parts; any language may be chosen.
+  const book = !!bookOn();
+  document.body.classList.toggle('book', book);
+  $('calendar').disabled = book;
+  if (book) {
+    $('fallback').hidden = true;
+    $('vernacular-btn').textContent = lang(state.lang).label;
+    $('lang').querySelectorAll('option').forEach((o) => { o.disabled = false; o.textContent = lang(o.value).label; });
+    syncBookControls();
+  }
   updateUrl();
 }
 
@@ -234,6 +256,7 @@ export function updateUrl() {
   const p = new URLSearchParams({ date: state.date, view: state.view, calendar: state.calendar, version: state.version, lang: state.lang });
   if (state.page !== 'day') p.set('page', state.page);
   if (state.page === 'devotion') p.set('d', state.devotion);
+  if (bookOn()) p.set('rite', state.bookRite);
   if (state.page === 'devotion' && (['appendix', 'ritual'].includes(state.devotion) || state.devotion.startsWith('rubrics') || state.devotion.startsWith('rite-') || state.devotion === 'kalendar-op') && state.appendix) p.set('a', state.appendix);
   if (state.page === 'feast' && state.feastDate) p.set('f', state.feastDate);
   if (state.page === 'votive' && state.votive) p.set('v', state.votive);

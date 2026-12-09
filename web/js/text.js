@@ -3,7 +3,7 @@ import { updateUrl } from './controls.js';
 import { fetchDay, fetchPart, prefetchNeighbours, skeletonAfter } from './data.js';
 import { renderChant } from './chant.js';
 import { beforeOfficeHtml, prayerBeforeOn } from './beforeoffice.js';
-import { RANGE, altLangId, built, chantAvailable, chanting, comboLabel, config, currentPartId, day, lang, offers, officeHours, shownLangId, state } from './state.js';
+import { RANGE, altLangId, built, chantAvailable, chanting, slavonicOn, comboLabel, config, currentPartId, day, lang, offers, officeHours, shownLangId, state } from './state.js';
 import { rememberPlace } from './lastread.js';
 import { offlineHint } from './offline.js';
 import { markStructure, renderOutline } from './outline.js';
@@ -17,6 +17,7 @@ import { addMartyrologyButton, addRuleButton } from './martyrology.js';
 import { easter } from './easter.js';
 import { applyMassForm } from './massform.js';
 import { ruleFor } from './rulelinks.js';
+import { toSlavonic } from './slavonic-day.js';
 import { holyWeekChoiceHtml, holyWeekForm, holyWeekKey, loadOldHolyWeek, setHolyWeekForm } from './holyweek.js';
 
 /**
@@ -184,6 +185,19 @@ export async function render() {
       }
     } catch { /* not built for this day: plain Latin */ }
   }
+  // The Roman rite in Slavonic: the Mass in Slavonic where this site has it (slavonic-day.js).
+  let slvNote = '';
+  if (slavonicOn()) {
+    const toSlv = async (x) => {
+      const r = await toSlavonic(x.part.sections, (s, i) => vernacularOf(s, i, x.altPart));
+      x.part = { ...x.part, sections: r.sections }; x.altPart = null;
+      return r.latinLeft;
+    };
+    if (state.view === 'mass') {
+      const left = await toSlv(main);
+      if (left) slvNote = t('The Slavonic of some parts of this Mass is not on this site yet: they are shown in Latin.');
+    } else slvNote = t('The Office in Slavonic is not on this site yet: it is shown in Latin.');
+  }
   if (seq !== renderSeq) return;
 
   const { part, altPart } = main;
@@ -265,13 +279,15 @@ export async function render() {
     const before = state.view !== 'mass' && !chanted && prayerBeforeOn() ? beforeOfficeHtml(L) : '';
     const body = allHours
       ? main.all.map((x, k) => `<h2 class="part-title"><span class="la">${x.part.title.latin}</span><span class="vn">${esc(t(x.part.title.label))}</span></h2>${k === 0 ? partActionsHtml() : ''}${sectionsHtml(x.part, x.altPart, L, notes, `a${k}-`)}`).join('')
-      : title + partActionsHtml() + before + sectionsHtml(part, altPart, L, notes, 's');
+      : title + partActionsHtml() + (slvNote ? `<p class="hint slv-note">${esc(slvNote)}</p>` : '') + before + sectionsHtml(part, altPart, L, notes, 's');
     $('text').innerHTML = (hwKey ? holyWeekChoiceHtml() : '') + body +
       (oldHw && state.version === 'op1962' ? `<p class="hint hw-source">${esc(t('The rite before 1955, as printed in the Dominican Missal of 1939 (Latin transcribed by dominicanrite.com). English: Divinum Officium, the Douay-Rheims Bible and this site.'))}</p>`
         : oldHw ? `<p class="hint hw-source">${esc(t('The rite before 1955, as in the Roman Missal under the rubrics of 1954 (Divinum Officium).'))}</p>` : '');
     wirePartActions();
     $('text').querySelectorAll('[data-hw-form]').forEach((b) => (b.onclick = () => { setHolyWeekForm(b.dataset.hwForm); render(); }));
   }
+  // Slavonic is not Latin: no Latin hyphenation in its column.
+  if (slavonicOn() && state.view === 'mass') $('text').querySelectorAll('.col.la').forEach((el) => el.setAttribute('lang', 'cu'));
   document.body.classList.toggle('comparing', state.compare);
   document.body.classList.toggle('chanting', chanted);
   if (chanted) renderChant($('text')).then((ok) => {

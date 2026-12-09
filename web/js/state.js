@@ -30,6 +30,9 @@ export const state = {
   votive: params.get('v') || '', // which votive Mass ('' = the list of them; menu → Votive Masses)
   feastDate: params.get('f') || null, // the feast page: the feast of this date
   saint: params.get('s') || '', // a saint's page: its place in web/lives ("12-06#0")
+  bookRite: params.get('rite') || store.get('bookRite', ''), // Ambrosian or Sarum, shown as a book (bookrite.js)
+  slavonic: store.get('slavonic', 'off') === 'on', // the Roman rite in Slavonic (Rite → Slavonic): see slavonic-day.js
+  slvMode: store.get('slvMode', 'native'), // 'slv' | 'latin' | 'native': Slavonic alone, with the Latin, or with the language chosen
   chant: store.get('chant', 'off') === 'on', // Gregorian notation in place of the Latin (Office)
   office: params.get('office') || 'day', // 'day' or a votive office id (dead, parvum, sabbato)
   compare: !!params.get('cmp'), // show another calendar/version beside this one
@@ -97,11 +100,11 @@ export const shownLangId = () => (offers(state.lang) ? state.lang : altLangId())
 export const chantAvailable = () => state.view === 'office' && state.office === 'day' && !!config.chant && built(config.chant);
 
 /** Chant shown now: chosen, available, and not comparing. Chanting shows the Latin only. */
-export const chanting = () => state.chant && chantAvailable() && !state.compare;
+export const chanting = () => state.chant && chantAvailable() && !state.compare && !slavonicOn();
 /** The Dominican and Cistercian texts of this app are in Latin and English only: in another language, the Latin alone. */
 export const cistercianLatinOnly = () =>
   shownLangId() !== 'en' && (state.version === 'op1962' || (state.view === 'mass' && ['c1951', 'cav'].includes(state.version)));
-export const shownDisplay = () => (chanting() || cistercianLatinOnly() ? 'latin' : state.display);
+export const shownDisplay = () => (slavonicOn() ? (state.slvMode === 'slv' ? 'latin' : 'both') : chanting() || cistercianLatinOnly() ? 'latin' : state.display);
 
 /**
  * The rubrics in the menu, for the version chosen: the Dominican version, the Dominican Missal's only;
@@ -133,6 +136,8 @@ export const viewName = () => (state.view === 'mass' ? 'the Mass' : 'the Divine 
 /** The rite of a version: the Dominican and Cistercian have their own; the others are Roman. */
 export const RITE_OF = { op1962: 'dominican', c1951: 'cistercian', cav: 'cistercian' };
 export const riteOf = (v) => RITE_OF[v] ?? 'roman';
+/** The Roman rite in Slavonic: chosen in the Rite menu, and a Roman version. */
+export const slavonicOn = () => state.slavonic && riteOf(state.version) === 'roman';
 /** The rites whose pages are the day's texts (the others, Ambrosian and Sarum, have their own page). */
 export const DAY_RITES = ['roman', 'dominican', 'cistercian'];
 
