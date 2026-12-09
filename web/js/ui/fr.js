@@ -966,5 +966,9 @@ export default {
  "The Office in Slavonic is not on this site yet: it is shown in Latin.": "L’office en slavon n’est pas encore sur ce site : il est donné en latin.",
  "No calendar yet": "Pas encore de calendrier",
  "There is no calendar for this rite here yet: choose the part.": "Il n’y a pas encore ici de calendrier pour ce rite : choisissez la partie.",
- "Part": "Partie"
+ "Part": "Partie",
+ "Ambrosian (1954)": "Ambrosien (1954)",
+ "The Mass of the day is not here yet": "La messe du jour n’est pas encore ici",
+ "The Mass of this day is not on this site yet: choose another in the Part menu.": "La messe de ce jour n’est pas encore sur ce site : choisissez-en une autre dans le menu Partie.",
+ "The date chooses the text; the Part menu chooses another for this date.": "La date choisit le texte ; le menu Partie en choisit un autre pour cette date."
 };
