@@ -959,5 +959,12 @@ export default {
  "In the Mass, P. marks the priest and S. the server, who answers for the people; ℣. is a verse and ℟. its response. In the Office, one praying alone says “Dómine, exáudi oratiónem meam” where a priest or deacon says “Dóminus vobíscum”: Settings → Divine Office chooses which.": "In der Messe bezeichnet P. den Priester und S. den Ministranten, der für das Volk antwortet; ℣. ist ein Vers und ℟. seine Antwort. Im Offizium sagt, wer allein betet, „Dómine, exáudi oratiónem meam“, wo ein Priester oder Diakon „Dóminus vobíscum“ sagt: Einstellungen → Stundengebet legt fest, welches.",
  "Feasts, saints and texts, in Latin or in your language: here it looks for “Agnes”. On a computer, the / key opens it.": "Feste, Heilige und Texte, auf Latein oder in Ihrer Sprache: hier wird nach „Agnes“ gesucht. Am Computer öffnet die Taste / die Suche.",
  "Keep “Jump to…” at the top": "„Springen zu…“ oben behalten",
- "While you scroll, the “Jump to…” menu stays at the top of the screen and shows the part you are reading.": "Beim Scrollen bleibt das Menü „Springen zu…“ oben am Bildschirm und zeigt den Teil, den Sie gerade lesen."
+ "While you scroll, the “Jump to…” menu stays at the top of the screen and shows the part you are reading.": "Beim Scrollen bleibt das Menü „Springen zu…“ oben am Bildschirm und zeigt den Teil, den Sie gerade lesen.",
+ "Slavonic and Latin": "Slawisch und Latein",
+ "Slavonic and {language}": "Slawisch und {language}",
+ "The Slavonic of some parts of this Mass is not on this site yet: they are shown in Latin.": "Das Slawische einiger Teile dieser Messe ist noch nicht auf dieser Seite: sie werden lateinisch gezeigt.",
+ "The Office in Slavonic is not on this site yet: it is shown in Latin.": "Das Offizium auf Slawisch ist noch nicht auf dieser Seite: es wird lateinisch gezeigt.",
+ "No calendar yet": "Noch kein Kalender",
+ "There is no calendar for this rite here yet: choose the part.": "Für diesen Ritus gibt es hier noch keinen Kalender: Wählen Sie den Teil.",
+ "Part": "Teil"
 };

@@ -77,6 +77,14 @@ button, input, select { font: inherit; color: inherit; }
 .select span { color: var(--muted); font-size: 13px; }
 
 .seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 9px; overflow: hidden; background: var(--paper); }
+/* The Ambrosian and Sarum books (bookrite.js): no calendar yet, so nothing that belongs to a date. */
+#book-part { max-width: min(520px, 72vw); }
+body:not(.book) #bookbar,
+body.book :is(#week, .weekmore, #massmode, #officebar, #hours, #compare, #comparebar, #outline, .meta .swatch) { display: none; }
+/* The Roman rite in Slavonic: Slavonic, Slavonic and Latin, Slavonic and the language chosen. */
+body.slavonic #display [data-display="latin"] { order: 1; }
+body.slavonic #display [data-display="vernacular"] { order: 2; }
+body.slavonic #display [data-display="both"] { order: 3; }
 .top .seg button { border: 0; border-radius: 0; min-height: 34px; }
 .seg button + button { border-left: 1px solid var(--rule); }
 .seg button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }

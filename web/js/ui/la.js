@@ -959,5 +959,12 @@ export default {
  "In the Mass, P. marks the priest and S. the server, who answers for the people; ℣. is a verse and ℟. its response. In the Office, one praying alone says “Dómine, exáudi oratiónem meam” where a priest or deacon says “Dóminus vobíscum”: Settings → Divine Office chooses which.": "In Missa, P. sacerdotem significat et S. ministrum, qui pro populo respondet; ℣. versus est et ℟. responsum. In Officio, qui solus orat dicit «Dómine, exáudi oratiónem meam» ubi sacerdos vel diaconus dicit «Dóminus vobíscum»: Optiones → Officium divinum eligit utrum.",
  "Feasts, saints and texts, in Latin or in your language: here it looks for “Agnes”. On a computer, the / key opens it.": "Festa, sancti et textus, Latine vel lingua tua: hic «Agnes» quaeritur. In computatro, clavis / eam aperit.",
  "Keep “Jump to…” at the top": "“Salire ad…” in summo retine",
- "While you scroll, the “Jump to…” menu stays at the top of the screen and shows the part you are reading.": "Dum volvis, index “Salire ad…” in summo manet et partem quam legis ostendit."
+ "While you scroll, the “Jump to…” menu stays at the top of the screen and shows the part you are reading.": "Dum volvis, index “Salire ad…” in summo manet et partem quam legis ostendit.",
+ "Slavonic and Latin": "Slavonice et Latine",
+ "Slavonic and {language}": "Slavonice et {language}",
+ "The Slavonic of some parts of this Mass is not on this site yet: they are shown in Latin.": "Quarundam huius Missae partium textus Slavonicus nondum hic adest: Latine ostenduntur.",
+ "The Office in Slavonic is not on this site yet: it is shown in Latin.": "Officium Slavonice nondum hic adest: Latine ostenditur.",
+ "No calendar yet": "Nullum adhuc calendarium",
+ "There is no calendar for this rite here yet: choose the part.": "Huius ritus calendarium hic nondum est: partem elige.",
+ "Part": "Pars"
 };

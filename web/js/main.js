@@ -6,8 +6,9 @@ import { defaultComparison, fixComparison, openInfo, syncControls, syncMasses, s
 import { fetchDay, fetchPart, nearestBuiltDay, skeletonAfter } from './data.js';
 import { clearRecent, renderRecent, runFeastSearch, runSearch, syncSearchOptions } from './search.js';
 import { initA11y, reducedMotion } from './a11y.js';
-import { RANGE, avail, calendarHas, clampDate, comboBuilt, config, currentPartId, day, maxSizeIndex, params, setAvail, setConfig, setDay, setRANGE, shownLangId, sizeIndex, state, versionHasMass, rubricsFor, riteOf, DAY_RITES } from './state.js';
+import { RANGE, avail, calendarHas, clampDate, comboBuilt, config, currentPartId, day, maxSizeIndex, params, setAvail, setConfig, setDay, setRANGE, shownLangId, sizeIndex, state, versionHasMass, rubricsFor, riteOf, slavonicOn, DAY_RITES } from './state.js';
 import { render, setPendingScroll } from './text.js';
+import { BOOK_RITES, bookOn, renderBook, setPlace } from './bookrite.js';
 import { renderSacristan } from './sacristan.js';
 import { renderWheel } from './wheel.js';
 import { initYear, renderYear } from './yearpage.js';
@@ -69,14 +70,21 @@ export async function init() {
   initAnalytics(config);
 
   $('calendar').onchange = (e) => { state.calendar = e.target.value; store.set('calendar', state.calendar); syncControls(); load(); };
-  $('version').onchange = (e) => { state.version = e.target.value; store.set('version', state.version); store.set(`version:${riteOf(state.version)}`, state.version); syncControls(); load(); };
+  $('version').onchange = (e) => {
+    if (bookOn()) { setPlace({ ed: e.target.value, part: '' }); load(); return; } // an edition of the Ambrosian or Sarum books
+    state.version = e.target.value; store.set('version', state.version); store.set(`version:${state.slavonic && riteOf(state.version) === 'roman' ? 'slavonic' : riteOf(state.version)}`, state.version); syncControls(); load();
+  };
   // The rite: Roman, Dominican and Cistercian show the day's texts (each with its own versions);
-  // the Ambrosian and Sarum have their own page.
+  // the Ambrosian and Sarum show their books on the same page; Slavonic is the Roman rite in Slavonic.
   $('rite').onchange = (e) => openRite(e.target.value);
   window.addEventListener('open-rite', (e) => openRite(e.detail));
   $('lang').onchange = (e) => { state.lang = e.target.value; store.set('lang', state.lang); syncControls(); load(); };
   document.querySelectorAll('#display button').forEach((b) => (b.onclick = () => {
     if (b.disabled) return;
+    if (slavonicOn()) { // Slavonic, Slavonic and Latin, Slavonic and the language chosen
+      state.slvMode = { latin: 'slv', vernacular: 'latin', both: 'native' }[b.dataset.display];
+      store.set('slvMode', state.slvMode); syncControls(); render(); return;
+    }
     state.display = b.dataset.display; store.set('display', state.display); syncControls();
   }));
   document.querySelectorAll('#layout button').forEach((b) => (b.onclick = () => {
@@ -242,6 +250,7 @@ export async function init() {
     if (!state.reading) trackEvent('feature/reading-mode');
     state.reading = !state.reading; store.set('reading', state.reading ? 'on' : 'off'); syncControls();
   };
+  $('book-part').onchange = (e) => { setPlace({ part: e.target.value }); load(); window.scrollTo(0, 0); };
   $('jump').onchange = (e) => {
     const el = document.getElementById(e.target.value);
     if (el) el.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth', block: 'start' });
@@ -293,15 +302,27 @@ export async function init() {
  * (or its first version on this site), in a calendar that has it. Ambrosian, Sarum: their page.
  */
 function openRite(rite) {
-  if (!DAY_RITES.includes(rite)) {
-    $('rite').value = riteOf(state.version);
-    window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: `rite-${rite}`, appendix: '' } }));
+  // Ambrosian, Sarum: on this page, as a book (bookrite.js).
+  state.bookRite = BOOK_RITES.includes(rite) ? rite : ''; store.set('bookRite', state.bookRite);
+  if (state.bookRite) {
+    if (state.slavonic) { state.slavonic = false; store.set('slavonic', 'off'); }
+    state.page = 'day'; syncControls(); load(); window.scrollTo(0, 0);
     return;
   }
-  if (riteOf(state.version) !== rite || state.page === 'devotion') {
+  // Slavonic: the Roman rite (its calendars and versions) with the Slavonic Missal's text.
+  const slv = rite === 'slavonic';
+  if (slv !== state.slavonic) { state.slavonic = slv; store.set('slavonic', slv ? 'on' : 'off'); }
+  if (slv) {
+    rite = 'roman';
+    if (state.view !== 'mass' && versionHasMass()) state.view = 'mass';
+  }
+  if (!DAY_RITES.includes(rite)) return;
+  if (riteOf(state.version) !== rite || state.page === 'devotion' || (slv && !store.get('version:slavonic', ''))) {
     const mine = config.versions.map((v) => v.id).filter((v) => riteOf(v) === rite);
-    const saved = store.get(`version:${rite}`, '');
-    const order = mine.includes(saved) ? [saved, ...mine.filter((v) => v !== saved)] : mine;
+    // The Slavonic Missal of 1927 is of the time before 1955: Divino Afflatu first.
+    const saved = store.get(`version:${slv ? 'slavonic' : rite}`, slv ? '1939' : '');
+    const first = slv ? [saved, '1954', '1939'] : [saved];
+    const order = [...first.filter((v) => mine.includes(v)), ...mine.filter((v) => !first.includes(v))];
     const v = order.find((x) => comboBuilt(state.calendar, x));
     if (v) state.version = v;
     else {
@@ -310,6 +331,7 @@ function openRite(rite) {
     }
     store.set('version', state.version); store.set('calendar', state.calendar);
   }
+  if (slv) store.set('version:slavonic', state.version);
   if (state.page === 'devotion') state.page = 'day';
   syncControls(); load(); window.scrollTo(0, 0);
 }
@@ -322,6 +344,15 @@ export let loadSeq = 0;
 export const DEVOTIONS = { rosary: 'Rosary', mercy: 'Divine Mercy', stations: 'Stations of the Cross', 'via-petri': 'Via Petri', angelus: 'Angelus', 'rubrics-mass': 'Mass rubrics', 'rubrics-office': 'Office rubrics', 'rubrics-op-mass': 'Dominican Mass rubrics', 'rubrics-monastic': 'Monastic Office rubrics', 'rubrics-office-old': 'Office rubrics (before 1955)', appendix: 'Breviary appendix', ritual: 'Blessings from the Ritual', 'rite-ambrosian': 'Ambrosian rite', 'rite-sarum': 'Use of Sarum', 'rite-slavonic': 'Roman rite in Slavonic', 'kalendar-op': 'Dominican calendar before 1955' };
 const LATIN_NAMES = new Set(['via-petri', 'angelus']);
 function renderDevotion() {
+  // The rites had their own page: now on the day page, like the others (an old link).
+  if (state.devotion.startsWith('rite-')) {
+    const [m, ed, part] = (state.appendix || '').split(':');
+    const rite = state.devotion.slice(5);
+    if (BOOK_RITES.includes(rite) && part) store.set(`book:${rite}`, JSON.stringify({ [m === 'office' ? 'office' : 'mass']: { ed, part } }));
+    state.view = m === 'office' ? 'office' : 'mass';
+    openRite(rite);
+    return;
+  }
   if (!(state.devotion in DEVOTIONS)) state.devotion = 'rosary';
   // Rubrics of another version (an old link): the version's own, or none.
   if (state.devotion.startsWith('rubrics') && !rubricsFor().includes(state.devotion)) {
@@ -361,6 +392,7 @@ export async function load() {
   if (state.page === 'search') { syncSearchOptions(); if (!$('q').value.trim()) runFeastSearch(); return; }
   if (state.page === 'sacristan') { renderWeek(); renderSacristan(); return; }
   if (state.page === 'devotion') { renderDevotion(); return; }
+  if (bookOn()) { renderBook(); return; } // the Ambrosian or Sarum rite: no calendar yet
   if (state.page === 'year') { renderYear(openFromYear); return; }
   if (state.page === 'feast') { renderFeast(); return; }
   if (state.page === 'votive') { renderVotive(); return; }
