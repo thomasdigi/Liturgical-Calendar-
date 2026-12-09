@@ -895,6 +895,8 @@ export default {
  "Edition": "Editio",
  "Ambrosian rite": "Ritus Ambrosianus",
  "Use of Sarum": "Usus Sarum",
+ "Slavonic": "Slavonicus",
+ "Roman rite in Slavonic": "Ritus Romanus lingua Slavonica",
  "Only part of this rite is here so far.": "Adhuc pars tantum huius ritus hic est.",
  "The texts of this rite are translated into English only.": "Textus huius ritus Anglice tantum redditi sunt.",
  "Dominican": "Dominicanus",

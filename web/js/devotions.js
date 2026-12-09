@@ -11,7 +11,7 @@ import { trackEvent } from './analytics.js';
 import { state } from './state.js';
 
 /** The devotions that have their page (the others are still to come). */
-export const BUILT = new Set(['via-petri', 'angelus', 'mercy', 'rosary', 'stations', 'appendix', 'ritual', 'rubrics-mass', 'rubrics-office', 'rubrics-op-mass', 'rubrics-monastic', 'rubrics-office-old', 'rite-ambrosian', 'rite-sarum', 'kalendar-op']);
+export const BUILT = new Set(['via-petri', 'angelus', 'mercy', 'rosary', 'stations', 'appendix', 'ritual', 'rubrics-mass', 'rubrics-office', 'rubrics-op-mass', 'rubrics-monastic', 'rubrics-office-old', 'rite-ambrosian', 'rite-sarum', 'rite-slavonic', 'kalendar-op']);
 
 let mode = store.get('devotionLang', 'both'); // 'la' | 'native' | 'both'
 const native = () => uiLang(); // the app's language (en, de, fr, es, pt, or la)
@@ -125,7 +125,7 @@ async function ritualPage(T) {
   const { RITUAL } = await import('./devotions/ritual.js');
   const entry = RITUAL.find(([id]) => id === state.appendix);
   $('dv-langs').hidden = !entry || uiLang() === 'la';
-  const englishOnly = !['en', 'la'].includes(uiLang()) ? `<p class="hint rb-lang">${esc(t('The blessings are translated into English only.'))}</p>` : '';
+  const englishOnly = id !== 'rite-slavonic' && !['en', 'la'].includes(uiLang()) ? `<p class="hint rb-lang">${esc(t('The blessings are translated into English only.'))}</p>` : '';
   if (!entry) return `<p class="hint">${esc(t('From the Roman Ritual (1962). The ✠ marks where the priest makes the sign of the cross.'))}</p>${englishOnly}${partList(RITUAL)}`;
   return `<p class="feast-back"><button type="button" data-appendix="">‹ ${esc(t('Blessings from the Ritual'))}</button></p>${englishOnly}
     ${pair(entry[1], 'h2', 'ap-title')}${await blocks(entry[2], T)}`;
@@ -140,16 +140,17 @@ const riteState = () => { const [m, e, p] = (state.appendix || '').split(':'); r
 async function ritePage(id, T) {
   const { RITES } = await import('./rites/index.js');
   const rite = RITES[id.slice(5)];
-  const { m, e, p } = riteState();
+  const { e, p } = riteState();
+  const m = rite[riteState().m].length ? riteState().m : 'mass'; // (the Slavonic rite has no Office here)
   const eds = rite[m];
   const ed = eds.find((x) => x.id === e) ?? eds[0];
   const entry = ed.parts.find(([pid]) => pid === p);
   $('dv-langs').hidden = !entry || uiLang() === 'la';
   const englishOnly = !['en', 'la'].includes(uiLang()) ? `<p class="hint rb-lang">${esc(t('The texts of this rite are translated into English only.'))}</p>` : '';
   const seg = (attr, list, on) => `<div class="seg rite-seg" role="group">${list.map(([v, label]) => `<button type="button" ${attr}="${v}" aria-pressed="${v === on}">${esc(label)}</button>`).join('')}</div>`;
-  const rites = [['roman', t('Roman')], ['dominican', t('Dominican')], ['cistercian', t('Cistercian')], ['ambrosian', t('Ambrosian')], ['sarum', 'Sarum']];
+  const rites = [['roman', t('Roman')], ['dominican', t('Dominican')], ['cistercian', t('Cistercian')], ['ambrosian', t('Ambrosian')], ['sarum', 'Sarum'], ['slavonic', t('Slavonic')]];
   const top = `<p class="rite-edition"><label class="select"><span>${esc(t('Rite'))}</span><select data-rite-select>${rites.map(([v, l]) => `<option value="${v}"${v === id.slice(5) ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select></label></p>
-    ${seg('data-rite-mode', [['mass', t('Mass')], ['office', t('Office')]], m)}
+    ${rite.office.length ? seg('data-rite-mode', [['mass', t('Mass')], ['office', t('Office')]], m) : ''}
     <p class="rite-edition"><label class="select"><span>${esc(t('Edition'))}</span><select data-edition>${eds.map((x) => `<option value="${x.id}"${x === ed ? ' selected' : ''}>${esc(x.label)}</option>`).join('')}</select></label></p>
     <p class="hint">${esc(ed.source)}. ${esc(t('Only part of this rite is here so far.'))}</p>${englishOnly}`;
   if (!entry) return `${top}${groupedList(ed.parts)}`;
@@ -391,7 +392,7 @@ export function initDevotions() {
   $('devotion-body').addEventListener('change', (e) => {
     if (e.target.matches('[data-rite-select]')) {
       const r = e.target.value;
-      if (!['ambrosian', 'sarum'].includes(r)) { window.dispatchEvent(new CustomEvent('open-rite', { detail: r })); return; }
+      if (!['ambrosian', 'sarum', 'slavonic'].includes(r)) { window.dispatchEvent(new CustomEvent('open-rite', { detail: r })); return; }
       window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: `rite-${r}`, appendix: `${riteState().m}::` } }));
       return;
     }
