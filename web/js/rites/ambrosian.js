@@ -1252,5 +1252,9 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-c-pont2', { la: 'In Natali Pontificis et Confessoris, ad Vesperas II', en: 'The Common of a Bishop and Confessor, Second Vespers' }, LV('vesp-c-pont2')],
   ['vesp-c-sac1', { la: 'In Natali Sacerdotis et Confessoris, ad Vesperas I', en: 'The Common of a Priest and Confessor, First Vespers' }, LV('vesp-c-sac1')],
   ['vesp-c-sac2', { la: 'In Natali Sacerdotis et Confessoris, ad Vesperas II', en: 'The Common of a Priest and Confessor, Second Vespers' }, LV('vesp-c-sac2')],
+  ['vesp-c-conf1', { la: 'In Natali unius Confessoris, ad Vesperas I', en: 'The Common of one Confessor, First Vespers' }, LV('vesp-c-conf1')],
+  ['vesp-c-conf2', { la: 'In Natali unius Confessoris, ad Vesperas II', en: 'The Common of one Confessor, Second Vespers' }, LV('vesp-c-conf2')],
+  ['vesp-c-virg1', { la: 'In Natali Virginis et Martyris, ad Vesperas I', en: 'The Common of a Virgin and Martyr, First Vespers' }, LV('vesp-c-virg1')],
+  ['vesp-c-virg2', { la: 'In Natali Virginis et Martyris, ad Vesperas II', en: 'The Common of a Virgin and Martyr, Second Vespers' }, LV('vesp-c-virg2')],
   // </vesp-year>
 ];

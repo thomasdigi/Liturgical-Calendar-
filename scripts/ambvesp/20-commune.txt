@@ -1103,3 +1103,305 @@ Intercessio nos, quæsumus, Domine, beati N. Sacerdotis et Confessoris tui comme
 ! The book gives Second Vespers as First Vespers (p. 484).
 @use SAC_BODY
 @tail
+
+// One Confessor, not a Bishop (pp. 484–488). The book gives no Common of Abbots: an Abbot takes this Common
+// unless his proper says otherwise (check). Second Vespers are as First, with the Responsory “Iste cognovit” (p. 488).
+@def CONF1_BODY
+! In solemn Vespers: the Lucernarium “Lux orta est justo” (p. 443) and the Responsory with the Boys “Ecce homo sine querela” (p. 485), given after the Responsory below. In Vespers that are not solemn, as below.
+@use LUC_EXORTUM
+@dv
+# Antiphona in choro | Antiphon in choir
+@use MART_LAET
+@dv
+@use CONF_HYMN
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Iste cognovit * justitiam, et vidit mirabilia magna, et exoravit Altissimum: * Et inventus est in numero Sanctorum.
+℣. Iste est, qui contempsit vitam mundi, et pervenit ad cælestia regna: * Et inventus est in numero Sanctorum.
+℟. Iste cognovit justitiam, et vidit mirabilia magna, et exoravit Altissimum: et inventus est in numero Sanctorum.
+--
+~
+! In solemn Vespers, in its place (Responsory with the Boys, First Vespers):
+℟. Ecce homo * sine querela, verus Dei cultor, * Abstinens se ab omni opere malo, et perseverans in innocentia.
+℟. Ecce homo sine querela, verus Dei cultor, abstinens se ab omni opere malo, et perseverans in innocentia.
+℣. Beatus vir, qui non abiit in consilio impiorum et in via peccatorum non stetit; * Abstinens se ab omni opere malo, et perseverans in innocentia.
+--
+℟. Behold a man * without blame, a true worshipper of God, * Keeping himself from every evil work, and abiding still in innocence.
+℟. Behold a man without blame, a true worshipper of God, keeping himself from every evil work, and abiding still in innocence.
+℣. Blessed is the man who has not walked in the counsel of the ungodly, nor stood in the way of sinners; * Keeping himself from every evil work, and abiding still in innocence.
+@dv
+# Psalmi | The Psalms
+A Laborabit * justus in finem; vivet in æternum, quoniam non videbit interitum. | The just * shall labour for ever, and shall live unto the end, for he shall not see destruction.
+@ps 48
+@ps 133
+@ps 116
+@gp
+A Laborabit justus in finem; vivet in æternum, quoniam non videbit interitum. | The just shall labour for ever, and shall live unto the end, for he shall not see destruction.
+@ky
+@dv
+# Oratio I | Prayer I
+Beatus Confessor tuus N., quæsumus, Domine, sua nos intercessione apud te commendet: ut tibi placito fulti suffragio, quam precamur, indulgentiam peccatorum consequi mereamur. Per Dominum.
+--
+~
+@dv
+# Antiphona et Psalmus 111 | Antiphon and Psalm 111
+A In memoria æterna * erit justus, ab auditu malo non timebit. | The just * shall be in everlasting remembrance: he shall not fear the evil hearing.
+@ps 111
+@gp
+A In memoria æterna erit justus, ab auditu malo non timebit. | The just shall be in everlasting remembrance: he shall not fear the evil hearing.
+@ky
+@dv
+# Oratio II | Prayer II
+Adesto, Domine, precibus nostris, quas in sancti Confessoris tui N. natalitio deferimus: ut, qui nostræ justitiæ fiduciam non habemus, ejus, qui tibi placuit, precibus adjuvemur. Per Dominum.
+--
+~
+@dv
+@maghead
+A Beatus ille servus, * quem, cum venerit Dominus ejus, invenerit vigilantem. | Blessed is that servant * whom his lord, when he comes, shall find watching.
+@mag
+@gp
+A Beatus ille servus, quem, cum venerit Dominus ejus, invenerit vigilantem. | Blessed is that servant whom his lord, when he comes, shall find watching.
+@ky
+@dv
+# Oratio III | Prayer III
+Concede, quæsumus, Domine, beati Confessoris tui N. nos deprecatione muniri: ut et temporaliter his patrociniis foveamur, et spiritualiter præparemur æternis. Per Dominum.
+--
+~
+@dv
+# Psallenda | Psallenda
+Erit justus * tamquam lignum fructiferum, quod plantatum est secus decursus aquarum.
+@use GPLA
+Erit justus tamquam lignum fructiferum, quod plantatum est secus decursus aquarum.
+--
+The just shall be * like a fruitful tree, which is planted near the running waters.
+@use GPEN
+The just shall be like a fruitful tree, which is planted near the running waters.
+
+@use SANCTI_TUI
+@dv
+# Oratio IV | Prayer IV
+Benedictionis tuæ, Domine, gratiam intercedente beato Confessore tuo N. jugiter capiamus: ut, cujus venerando gloriam celebramus, ejus supplicando sentiamus auxilium. Per Dominum.
+--
+~
+@dv
+@ky
+! When the Office meets the commemoration of another Confessor, this is said (pp. 487–488):
+# Psallenda | Psallenda
+Similabo eum * viro sapienti, qui ædificavit domum suam supra petram.
+@use GPLA
+Similabo eum viro sapienti, qui ædificavit domum suam supra petram.
+--
+I will liken him * to a wise man, who built his house upon a rock.
+@use GPEN
+I will liken him to a wise man, who built his house upon a rock.
+
+@use SANCTI_TUI
+@dv
+# Oratio | Prayer
+Deus, qui nos beati N. Confessoris tui annua celebritate lætificas: concede propitius: ut, cujus natalitia colimus, etiam actiones imitemur. Per Dominum.
+--
+O God, who gladden us with the yearly feast of blessed N., Your Confessor: mercifully grant that, as we keep his birthday, we may also imitate his deeds. Through our Lord.
+@dv
+@ky
+@enddef
+
+= vesp-c-conf1 | In Natali unius Confessoris, ad Vesperas I | The Common of one Confessor, First Vespers | pp. 484–488 | eve
+@open
+@use CONF1_BODY
+@tail
+
+= vesp-c-conf2 | In Natali unius Confessoris, ad Vesperas II | The Common of one Confessor, Second Vespers | pp. 484–488 | day
+@open
+! The book gives Second Vespers as First, with the Responsory in choir “Iste cognovit” (p. 488).
+@use CONF1_BODY
+@tail
+
+// A Virgin and Martyr (pp. 488–496). Also for a Virgin only, unless the proper says otherwise.
+@def VIRG_HYMN
+# Hymnus | The Hymn
+Jesu, corona Virginum,
+Quem Mater illa concipit,
+Quæ sola Virgo parturit,
+Hæc vota clemens accipe.
+Qui casta carpis lilia,
+Septus choreis virginum,
+Sponsus decorus gloria,
+Sponsisque reddens præmia.
+Quocumque pergis, virgines
+Sequuntur, atque laudibus
+Post te canentes cursitant,
+Hymnosque dulces personant.
+Te deprecamur cernui:
+Largire nostris sensibus
+Nescire prorsus omnia
+Corruptionis vulnera.
+@use HYMN_END_LA
+--
+Jesu, the virgins' crown, do thou
+Accept us as in prayer we bow;
+Born of that Virgin, whom alone
+The mother and the maid we own.
+The spotless lilies thou dost pick,
+By virgin choirs accompanied;
+With glory decked, the spouse who to
+Thy brides their bridal gifts provides.
+They, wheresoe'er thy footsteps bend,
+With hymns and praises still attend:
+In blessèd troops they follow thee,
+With dance, and song, and melody.
+We pray thee, bowing low, bestow
+Upon our senses here below
+Thy grace, that so we may endure
+From taint of all corruption pure.
+@use HYMN_END_EN
+@enddef
+
+@def VIRG_OR1
+# Oratio I | Prayer I
+! Of a Virgin and Martyr:
+Deus, qui nos per beatam Virginem et Martyrem tuam N. ad cognitionem tui nominis venire tribuisti: da nobis, per ejus gloriam passionis, sempiternam tuam gratiam amplecti, et proficiendo ejus solemnitatem celebrare. Per Dominum.
+--
+~
+! Of a Virgin:
+Deus, qui nos hodie beatæ Virginis tuæ N. annua solemnitate lætificas: concede propitius: ut ejus adjuvemur meritis, cujus castitatis irradiamur exemplis. Per Dominum.
+--
+~
+@dv
+@enddef
+
+@def VIRG_OR2
+# Oratio II | Prayer II
+! Of a Virgin and Martyr:
+Deus, qui inter cætera potentiæ tuæ miracula etiam in fragili sexu victoriam castitatis et martyrii contulisti: concede propitius: ut, qui beatæ Virginis et Martyris tuæ N. natalitia colimus, per ejus ad te exempla gradiamur. Per Dominum nostrum.
+--
+O God, who among the other wonders of Your power have given even to the weaker sex the victory of chastity and of martyrdom: mercifully grant that we who keep the birthday of blessed N., Your Virgin and Martyr, may come to You by her example. Through our Lord.
+! Of a Virgin:
+Sanctæ Virginis tuæ N., quæsumus, Domine, supplicationibus tribue nos foveri: ut, cujus venerabilem solemnitatem devoto celebramus obsequio, ejus intercessionibus commendemur et meritis. Per Dominum nostrum.
+--
+~
+@dv
+@enddef
+
+@def VIRG_TAIL
+# Oratio III | Prayer III
+Præsta, quæsumus, omnipotens Deus: ut beata Virgo N. nos orationibus suis apud te commendet, et incessabiliter contra adversarias potestates defendat. Per Dominum.
+--
+~
+! Of a Virgin and Martyr, “et Martyr” is added in this prayer and the fourth (p. 494).
+@dv
+# Psallenda | Psallenda
+Filiæ regum * in honore tuo: astitit regina a dextris tuis, Domine.
+@use GPLA
+Filiæ regum in honore tuo: astitit regina a dextris tuis, Domine.
+--
+The daughters of kings * are in Your honour: the queen stood at Your right hand, O Lord.
+@use GPEN
+The daughters of kings are in Your honour: the queen stood at Your right hand, O Lord.
+
+@use SANCTI_TUI
+@dv
+# Oratio IV | Prayer IV
+Foveat nos, quæsumus, Domine, beata Virgo N. in sua solemnitate: et pietati tuæ commendare non desinat. Per Dominum.
+--
+~
+@dv
+@ky
+! When the Office meets the commemoration of another Virgin, this is said (p. 495):
+# Psallenda | Psallenda
+Veniente Sponso, * prudens Virgo præparata introivit cum eo ad nuptias.
+@use GPLA
+Veniente Sponso, prudens Virgo præparata introivit cum eo ad nuptias.
+--
+When the Bridegroom came, * the wise Virgin, being ready, went in with Him to the marriage.
+@use GPEN
+When the Bridegroom came, the wise Virgin, being ready, went in with Him to the marriage.
+
+@use SANCTI_TUI
+@dv
+# Oratio | Prayer
+Deus, qui nos hodie beatæ Virginis tuæ N. annua solemnitate lætificas: concede propitius: ut ejus adjuvemur meritis, cujus castitatis irradiamur exemplis. Per Dominum.
+--
+~
+@dv
+@ky
+@enddef
+
+@def VIRG_OPEN
+@use LUC_EXORTUM
+@dv
+# Antiphona in choro | Antiphon in choir
+A Ornavit me * ornamento suo: posuit coronam capiti meo Rex meus et Deus meus. | ~
+@dv
+@use VIRG_HYMN
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Constans esto, * Filia, et in virginitate permane, et ego te faciam videre Sponsum tuum Christum, * Qui propter tuum amorem suum sanguinem fudit.
+℣. Quoniam concupivit Rex speciem tuam, quia ipse est Dominus Deus tuus. * Qui propter tuum amorem suum sanguinem fudit.
+℟. Constans esto, Filia, et in virginitate permane, et ego te faciam videre Sponsum tuum Christum, qui propter tuum amorem suum sanguinem fudit.
+--
+~
+@dv
+@enddef
+
+= vesp-c-virg1 | In Natali Virginis et Martyris, ad Vesperas I | The Common of a Virgin and Martyr, First Vespers | pp. 488–495 | eve
+@open
+! In solemn Vespers: the Lucernarium “Lucerna pedibus meis” (pp. 488–489) and the Responsory with the Boys “Clara Virgo et Martyr N.” (for a Virgin only, “Clara Virgo N.”; pp. 490–491). In Vespers that are not solemn, as below.
+@use VIRG_OPEN
+# Psalmi | The Psalms
+A Ego autem * sicut oliva fructifera in domo Dei. | But I, * as a fruitful olive tree in the house of God.
+@ps 51
+@ps 133
+@ps 116
+@gp
+A Ego autem sicut oliva fructifera in domo Dei. | But I, as a fruitful olive tree in the house of God.
+@ky
+@dv
+@use VIRG_OR1
+# Antiphona et Psalmus 44 | Antiphon and Psalm 44
+A Propter veritatem * et mansuetudinem dilexit te Dominus. | ~
+@ps 44
+@gp
+A Propter veritatem et mansuetudinem dilexit te Dominus. | ~
+@ky
+@dv
+@use VIRG_OR2
+@maghead
+A Quia respexit * humilitatem Dominus ancillæ suæ. | Because the Lord * has regarded the humility of His handmaid.
+@mag
+@gp
+A Quia respexit humilitatem Dominus ancillæ suæ. | Because the Lord has regarded the humility of His handmaid.
+@ky
+@dv
+@use VIRG_TAIL
+@tail
+
+= vesp-c-virg2 | In Natali Virginis et Martyris, ad Vesperas II | The Common of a Virgin and Martyr, Second Vespers | pp. 495–496 | day
+@open
+@use VIRG_OPEN
+# Psalmi | The Psalms
+A Ipsi sum desponsata, * cui Angeli serviunt, et ipsi servo fidem. | ~
+@ps 53
+@ps 133
+@ps 116
+@gp
+A Ipsi sum desponsata, cui Angeli serviunt, et ipsi servo fidem. | ~
+@ky
+@dv
+@use VIRG_OR1
+# Antiphona et Psalmus 86 | Antiphon and Psalm 86
+A Virgines prudentes * sumpserunt oleum cum lampadibus. | The wise virgins * took oil with their lamps.
+@ps 86
+@gp
+A Virgines prudentes sumpserunt oleum cum lampadibus. | The wise virgins took oil with their lamps.
+@ky
+@dv
+@use VIRG_OR2
+@maghead
+A Veni, Sponsa Christi, * accipe coronam, quam tibi Dominus præparavit in æternum. | Come, O spouse of Christ, * receive the crown which the Lord has prepared for you for ever.
+@mag
+@gp
+A Veni, Sponsa Christi, accipe coronam, quam tibi Dominus præparavit in æternum. | Come, O spouse of Christ, receive the crown which the Lord has prepared for you for ever.
+@ky
+@dv
+@use VIRG_TAIL
+@tail
