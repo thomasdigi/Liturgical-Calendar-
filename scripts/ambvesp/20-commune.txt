@@ -976,3 +976,130 @@ A Ego sum Pastor bonus: bonus Pastor animam suam ponit pro ovibus suis. | I am t
 @dv
 @use PONT_TAIL
 @tail
+
+// A Priest and Confessor (pp. 478–484). Also for a Priest and Doctor, unless the proper says otherwise.
+// Second Vespers are the same as First (p. 484).
+@def SAC_BODY
+! In solemn Vespers: the Lucernarium “Lux orta est justo” (p. 443) and the Responsory with the Boys “Iste est verus sacerdos” (pp. 478–479), given after the Responsory below. In Vespers that are not solemn, as below.
+@use LUC_EXORTUM
+@dv
+# Antiphona in choro | Antiphon in choir
+@use MART_LAET
+@dv
+@use CONF_HYMN
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Euge, * serve bone et fidelis; quia in pauca fuisti fidelis, supra multa te constituam: * Intra in gaudium Domini tui.
+℣. Domine, quinque talenta tradidisti mihi: ecce alia quinque superlucratus sum. * Intra in gaudium Domini tui.
+℟. Euge, serve bone et fidelis; quia in pauca fuisti fidelis, supra multa te constituam: intra in gaudium Domini tui.
+--
+℟. Well done, * good and faithful servant; because you have been faithful over a few things, I will place you over many things: * Enter into the joy of your Lord.
+℣. Lord, You delivered to me five talents: behold, I have gained other five over and above. * Enter into the joy of your Lord.
+℟. Well done, good and faithful servant; because you have been faithful over a few things, I will place you over many things: enter into the joy of your Lord.
+! In solemn Vespers, in its place (Responsory with the Boys):
+℟. Iste est * verus sacerdos, in quo dolus non fuit, neminem judicans, neminem damnans; * Nulli malum pro malo reddidit et amicus Dei factus est.
+℟. Iste est verus sacerdos, in quo dolus non fuit, neminem judicans, neminem damnans; nulli malum pro malo reddidit et amicus Dei factus est.
+℣. Beatus vir, qui non abiit in consilio impiorum, et in via peccatorum non stetit: * Nulli malum pro malo reddidit et amicus Dei factus est.
+--
+~
+@dv
+# Psalmi | The Psalms
+A Laborabit * justus in finem; vivet in æternum, quoniam non videbit interitum. | The just * shall labour for ever, and shall live unto the end, for he shall not see destruction.
+@ps 48
+@ps 133
+@ps 116
+@gp
+A Laborabit justus in finem; vivet in æternum, quoniam non videbit interitum. | The just shall labour for ever, and shall live unto the end, for he shall not see destruction.
+@ky
+@dv
+# Oratio I | Prayer I
+Da nobis, quæsumus, omnipotens Deus: ut, qui beati Sacerdotis et Confessoris tui N. solemnia colimus, ejus apud te intercessionibus adjuvemur. Per Dominum.
+--
+~
+! For a Priest and Doctor, Prayer I is in its own place (the Proper).
+@dv
+# Antiphona et Psalmus 111 | Antiphon and Psalm 111
+A In memoria æterna * erit justus, ab auditu malo non timebit. | The just * shall be in everlasting remembrance: he shall not fear the evil hearing.
+@ps 111
+@gp
+A In memoria æterna erit justus, ab auditu malo non timebit. | The just shall be in everlasting remembrance: he shall not fear the evil hearing.
+@ky
+@dv
+# Oratio II | Prayer II
+! Of a Priest and Confessor:
+Beati Confessoris et Sacerdotis N., Domine, veneranda gloria confessionis et fidei suæ nos documentis informet, et meritis tueatur: ut, cujus natalitia annua festivitate recolimus, perpetuum meruisse non diffidamus auxilium. Per Dominum.
+--
+~
+! Of a Priest and Doctor:
+Omnipotens sempiterne Deus, qui Ecclesiam Filii tui Sponsam, pretiosis beati N. Doctoris et Sacerdotis sacræ eruditionis ornamentis tibi gratissimam reddidisti: præsta, quæsumus: ut nos quoque famuli tui, salutaribus ejusdem instructi documentis, tibi jugiter placeamus. Per eumdem Dominum.
+--
+~
+@dv
+@maghead
+A Confessus * bonam confessionem coram multis testibus: apprehende vitam æternam, quam consecutus es, Sacerdos Dei sancte. | ~
+@mag
+@gp
+A Confessus bonam confessionem coram multis testibus: apprehende vitam æternam, quam consecutus es, Sacerdos Dei sancte. | ~
+@ky
+! For a Priest and Doctor, “Doctoris et Sacerdotis” is said in the next two prayers (p. 482).
+@dv
+# Oratio III | Prayer III
+Omnipotens sempiterne Deus, qui nos sancti N. Sacerdotis annua festivitate lætificas: præsta: ut, cujus celebritate gaudemus, ejus præsidio muniamur. Per Dominum.
+--
+~
+@dv
+# Psallenda | Psallenda
+Sacerdotes tui * induantur justitia; et sancti tui, Domine, lætentur.
+@use GPLA
+Sacerdotes tui induantur justitia; et sancti tui, Domine, lætentur.
+--
+Let Your priests * be clothed with justice; and let Your saints, O Lord, rejoice.
+@use GPEN
+Let Your priests be clothed with justice; and let Your saints, O Lord, rejoice.
+! Of a Priest and Doctor (p. 483):
+Os meum * loquetur sapientiam, et meditatio cordis mei prudentiam.
+@use GPLA
+Os meum loquetur sapientiam, et meditatio cordis mei prudentiam.
+--
+My mouth * shall speak wisdom, and the meditation of my heart understanding.
+@use GPEN
+My mouth shall speak wisdom, and the meditation of my heart understanding.
+
+@use SANCTI_TUI
+@dv
+# Oratio IV | Prayer IV
+Præsta, quæsumus, omnipotens Deus: ut, intercedente beato N. Confessore tuo atque Sacerdote, veniam consequamur et pacem. Per Dominum.
+--
+~
+@dv
+@ky
+! When the Office of one Priest and Confessor meets the commemoration of another, this is said (pp. 483–484):
+# Psallenda | Psallenda
+Confessio * et pulchritudo in conspectu Dei: sanctitas et magnificentia in sanctificatione ejus.
+@use GPLA
+Confessio et pulchritudo in conspectu Dei: sanctitas et magnificentia in sanctificatione ejus.
+--
+Praise * and beauty are before God: holiness and majesty in His sanctuary.
+@use GPEN
+Praise and beauty are before God: holiness and majesty in His sanctuary.
+
+@use SANCTI_TUI
+@dv
+# Oratio | Prayer
+Intercessio nos, quæsumus, Domine, beati N. Sacerdotis et Confessoris tui commendet: ut, quod nostris meritis non valemus, ejus patrocinio assequamur. Per Dominum.
+--
+~
+@dv
+@ky
+@enddef
+
+= vesp-c-sac1 | In Natali Sacerdotis et Confessoris, ad Vesperas I | The Common of a Priest and Confessor, First Vespers | pp. 478–484 | eve
+@open
+@use SAC_BODY
+@tail
+
+= vesp-c-sac2 | In Natali Sacerdotis et Confessoris, ad Vesperas II | The Common of a Priest and Confessor, Second Vespers | pp. 478–484 | day
+@open
+! The book gives Second Vespers as First Vespers (p. 484).
+@use SAC_BODY
+@tail
