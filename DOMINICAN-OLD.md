@@ -95,9 +95,25 @@ Nothing has to be translated by hand: the gaps are the same Dominican texts that
 2. **Rules.** Occurrence (which feast wins), concurrence (whose Vespers), transfers, octaves, commemorations, the
    Saturday Office of Our Lady, the Little Office and Office of the Dead days, preces, suffrages — written from the
    *Rubricæ generales* (my own code, not anyone else's).
+   **First draft done (15 Dec):** `src/op1909rules.ts` (`office1909(date)`: the day's Office, its rank, its
+   commemorations, and the date a moved feast came from). Tests: `scripts/op1909check.ts` agrees with the site on
+   368 of 381 days (97%; the 45 days the site marks "in præparatione" are not counted); the misses are moved feasts
+   whose home date is unsure. `scripts/op1909ordo.ts` reads the 1913 Ordo (the scan labelled 1912): its columns are
+   jumbled, so only the named Sundays can be dated; there the Ordo keeps the Sunday over feasts, which is the 1913
+   reform, not 1909, so the Ordo cannot test the 1909 Sunday rule. No Ordo of 1915 or earlier is in hand.
+   Not yet: concurrence (whose Vespers), preces, suffrages.
 3. **Texts.** The psalter, the Proper of the Season, the Proper of the Saints and the Commons, in Latin, taken from
    the stores already made (`sources/dominican-old/`), filled from the 1909 Breviary's text where a feast is not in
    the 14 months.
+   **Started (15 Dec):** list of what the rules need in 2027–2050 that the 14 months lack:
+   - the Sundays after the Octave of Epiphany. Each one is impeded by a feast in every year 2027–2050, and no free
+     weekday falls in those weeks, so only their commemoration is needed (Benedictus and Magnificat antiphons, prayer).
+     Done: `scripts/op1909extra.ts` → `sources/dominican-old/op1909/extra.json`. The Dominican count is one behind
+     the Roman (Dominican Sunday IV after the Octave = Roman Sunday V, 1909 Breviary p. 289 ff.); Latin and English
+     from Divinum Officium with its "praedicatorum" wording.
+   - still missing: Christmas week (St Stephen, St John, Holy Innocents, St Thomas Becket, St Silvester, the
+     octave days of Stephen and the Innocents — the site gives "Tempus Nativitatis" there), Bl. Zdislava (3 Jan),
+     Holy Name of Mary (12 Sept), SS. Protus and Hyacinth (11 Sept, 2042 and 2048 only).
 4. **The Hours put together** for any date from 1–3, as Divinum Officium does.
 5. **Test** against the Ordos of 1912 and 1915 and against the 14 months; then the app uses it for every year.
 

@@ -10,11 +10,6 @@
   ],
   "0102": [
    [
-    "B. Stephanæ de Quinzanis Virg. O. P.",
-    "Semiduplex",
-    "1939, check"
-   ],
-   [
     "Octava S. Stephani Protomartyris",
     "Memoria",
     "1939, check"
@@ -24,11 +19,6 @@
    [
     "B. Zedislavæ Berkianæ Matronæ O. P.",
     "Semiduplex",
-    "1939, check"
-   ],
-   [
-    "Octava S. Joannis Ap. et Ev.",
-    "Memoria",
     "1939, check"
    ]
   ],
@@ -137,9 +127,9 @@
     "site"
    ],
    [
-    "B. Margarítæ de Hungária Virg. O.P.",
-    "Duplex",
-    "site, moved; date from 1939, check"
+    "S. Margaritæ ab Hungaria Virg. O. P.",
+    "Totum Duplex II classis",
+    "1939, check"
    ]
   ],
   "0120": [
@@ -179,7 +169,7 @@
    [
     "B. Marcolíni Conf. O.P.",
     "Duplex",
-    "site, moved; date from 1939, check"
+    "site, moved; date from index 1909, check"
    ],
    [
     "S. Timothei Ep. et Mart.",
@@ -195,6 +185,11 @@
    ]
   ],
   "0126": [
+   [
+    "B. Margarítæ de Hungária Virg. O.P.",
+    "Duplex",
+    "site, moved; date from index 1909, check"
+   ],
    [
     "S. Polycarpi Ep. et Mart.",
     "Memoria",
@@ -220,14 +215,14 @@
     "site"
    ],
    [
-    "S. Agnetis secundo",
-    "Memoria",
+    "S. Petri Nolasco Conf.",
+    "Duplex",
     "1939, check"
    ],
    [
-    "S. Petri Nolásco Conf.",
-    "Duplex",
-    "site, moved; date from 1939, check"
+    "S. Agnetis secundo",
+    "Memoria",
+    "1939, check"
    ]
   ],
   "0129": [
@@ -250,6 +245,11 @@
    ]
   ],
   "0131": [
+   [
+    "S. Petri Nolásco Conf.",
+    "Duplex",
+    "site, moved; date from index 1909, check"
+   ],
    [
     "S. Joannis Bosco Conf.",
     "Duplex",
@@ -343,7 +343,7 @@
    [
     "S. Scholásticæ Virg.",
     "Duplex",
-    "site, moved; date from 1939, check"
+    "site, moved; date from index 1909, check"
    ]
   ],
   "0211": [
@@ -374,9 +374,9 @@
   ],
   "0214": [
    [
-    "B. Nicolai Palea Conf. O. P.",
-    "Semiduplex",
-    "1939, check"
+    "B. Nicolái Páleæ Conf. O.P.",
+    "Duplex",
+    "site, moved; date from known, check"
    ],
    [
     "S. Valentini Mart.",
@@ -525,7 +525,7 @@
    [
     "S. Thomæ Aquinátis Conf. et Eccl. Doct. O.P.",
     "Totum Duplex",
-    "site, moved; date from 1939, check"
+    "site, moved; date from known, check"
    ]
   ],
   "0308": [
@@ -551,9 +551,9 @@
   ],
   "0312": [
    [
-    "S. Gregorii Magni Papæ, Conf. et Eccl. Doct.",
-    "Duplex",
-    "1939, check"
+    "S. Gregórii Magni Papæ, Conf. et Eccl. Doct.",
+    "Totum Duplex",
+    "site, moved; date from known, check"
    ]
   ],
   "0317": [
@@ -593,7 +593,7 @@
    [
     "S. Benedícti Abbátis",
     "Duplex",
-    "site, moved; date from 1939, check"
+    "site, moved; date from index 1909, check"
    ]
   ],
   "0322": [
@@ -603,25 +603,18 @@
     "1939, check"
    ]
   ],
-  "0323": [
-   [
-    "B. Sibyllinæ de Biscossis Virg. O. P.",
-    "Semiduplex",
-    "1939, check"
-   ]
-  ],
   "0324": [
    [
     "S. Gabriélis Archángeli",
     "Totum Duplex",
-    "site, moved; date from 1939, check"
+    "site, moved; date from index 1909, check"
    ]
   ],
   "0325": [
    [
     "Annuntiátio B. M. Virg.",
     "Totum Duplex",
-    "site, moved; date from 1939, check"
+    "site, moved; date from known, check"
    ]
   ],
   "0327": [
@@ -635,14 +628,14 @@
    [
     "Impréssio sacrórum Stigmatum S. Catharínæ Senen. Virg. O.P.",
     "Duplex",
-    "site, moved; date from 1939, check"
+    "site, moved; date from known, check"
    ]
   ],
   "0402": [
    [
     "S. Francísci de Paula Conf.",
     "Duplex",
-    "site, moved; date from 1939, check"
+    "site, moved; date from index 1909, check"
    ]
   ],
   "0404": [
@@ -741,13 +734,6 @@
    [
     "S. Anselmi Ep., Conf. et Eccl. Doct.",
     "Duplex",
-    "1939, check"
-   ]
-  ],
-  "0422": [
-   [
-    "B. Bartholomæi Mart. O. P.",
-    "Semiduplex",
     "1939, check"
    ]
   ],
@@ -866,7 +852,7 @@
    [
     "S. Joánnis ante Portam Latínam",
     "Duplex",
-    "site, moved; date from 1939, check"
+    "site, moved; date from index 1909, check"
    ]
   ],
   "0507": [
@@ -966,7 +952,7 @@
    [
     "S. Joánnis Nepomucéni Mart.",
     "Duplex",
-    "site, moved; date from 1939, check"
+    "site, moved; date from index 1909, check"
    ]
   ],
   "0517": [
@@ -999,14 +985,21 @@
    [
     "B. Colúmbæ Virg. O.P.",
     "Duplex",
-    "site, moved; date from 1939, check"
+    "site, moved; date from index 1909, check"
    ]
   ],
   "0522": [
    [
     "S. Servátii Ep. et Conf.",
     "Totum Duplex",
-    "site, moved; date from 1939, check"
+    "site, moved; date from index 1909, check"
+   ]
+  ],
+  "0523": [
+   [
+    "B. Ludovíci Maríæ Grignon de Montfort Conf. O.P.",
+    "Duplex",
+    "site, moved; date from index 1909, check"
    ]
   ],
   "0524": [
@@ -1120,12 +1113,7 @@
    [
     "Translátio S. Petri Mart. O.P.",
     "Totum Duplex",
-    "site, moved; date from 1939, check"
-   ],
-   [
-    "S. Francisci Caracciolo Conf.",
-    "Duplex",
-    "1939, check"
+    "site, moved; date from known, check"
    ]
   ],
   "0605": [
@@ -1144,7 +1132,7 @@
    [
     "S. Norbérti Ep. et Conf.",
     "Duplex",
-    "site, moved; date from 1939, check"
+    "site, moved; date from index 1909, check"
    ]
   ],
   "0608": [
@@ -1294,11 +1282,6 @@
     "S. Irenæi Ep. et Mart.",
     "Duplex",
     "1939, check"
-   ],
-   [
-    "Vigilia SS. Petri et Pauli",
-    "Vigilia",
-    "1939, check"
    ]
   ],
   "0629": [
@@ -1438,13 +1421,6 @@
     "Commemorátio B. Maríæ Virg. de Monte Carmélo",
     "Totum Duplex",
     "site"
-   ]
-  ],
-  "0717": [
-   [
-    "B. Ceslai Conf. O. P.",
-    "Semiduplex",
-    "1939, check"
    ]
   ],
   "0718": [
@@ -2116,9 +2092,9 @@
     "site"
    ],
    [
-    "B. Joánnis Massías Conf. O.P.",
+    "B. Joannis Massias Conf. O. P.",
     "Duplex",
-    "site, moved; date from 1939, check"
+    "1939, check"
    ]
   ],
   "0919": [
@@ -2250,6 +2226,11 @@
    ]
   ],
   "1003": [
+   [
+    "B. Joánnis Massías Conf. O.P.",
+    "Duplex",
+    "site, moved; date from index 1909, check"
+   ],
    [
     "B. Dominici Spadafora Conf. O. P.",
     "Semiduplex",
@@ -2431,13 +2412,6 @@
     "site"
    ]
   ],
-  "1027": [
-   [
-    "Vigilia SS. Simonis et Judæ",
-    "Vigilia",
-    "1939, check"
-   ]
-  ],
   "1028": [
    [
     "SS. Simónis et Judæ Apostolórum",
@@ -2471,18 +2445,8 @@
   ],
   "1031": [
    [
-    "Commemoratio Sanctorum, quorum Reliquiæ in Ecclesiis nostris asservantur",
-    "Totum Duplex",
-    "1939, check"
-   ],
-   [
     "S. Quintini Mart.",
     "Memoria",
-    "1939, check"
-   ],
-   [
-    "Vigilia Omnium Sanctorum",
-    "Vigilia",
     "1939, check"
    ]
   ],
@@ -2718,9 +2682,9 @@
     "site"
    ],
    [
-    "B. Jacóbi de Benefáctis Ep. et Conf. O.P.",
-    "Duplex",
-    "site, moved; date from 1939, check"
+    "B. Jacobi de Benefactis Ep. et Conf. O. P.",
+    "Semiduplex",
+    "1939, check"
    ]
   ],
   "1127": [
@@ -2809,11 +2773,6 @@
     "S. Nicolái Ep. et Conf.",
     "Totum Duplex",
     "site"
-   ],
-   [
-    "S. Nicolái Ep. et Conf.",
-    "Totum Duplex",
-    "site, moved; date from 1939, check"
    ]
   ],
   "1207": [
@@ -2878,11 +2837,6 @@
     "S. Lúciæ Virg. et Mart.",
     "Totum Duplex",
     "site"
-   ],
-   [
-    "S. Lúciæ Virg. et Mart.",
-    "Totum Duplex",
-    "site, moved; date from 1939, check"
    ]
   ],
   "1214": [
@@ -2923,11 +2877,6 @@
     "Vigilia S. Thomæ",
     "Vigilia",
     "1939, check"
-   ],
-   [
-    "S. Domínici Sylénsis Abbátis",
-    "Duplex",
-    "site, moved; date from 1939, check"
    ]
   ],
   "1221": [
@@ -2942,13 +2891,6 @@
     "B. Maríæ Mancíni Víduæ O.P.",
     "Duplex",
     "site"
-   ]
-  ],
-  "1223": [
-   [
-    "B. Margaritæ de Sabaudia Vid. O. P.",
-    "Semiduplex",
-    "1939, check"
    ]
   ],
   "1224": [
@@ -3085,199 +3027,199 @@
    "B. Jacóbi de Benefáctis Ep. et Conf. O.P. (translatum)",
    "Duplex",
    "2026-12-01",
-   "1939 date: 1126"
+   "own date (site): 1129"
   ],
   [
    "S. Nicolái Ep. et Conf. (translatum)",
    "Totum Duplex",
    "2026-12-09",
-   "1939 date: 1206"
+   "own date (site): 1206"
   ],
   [
    "S. Lúciæ Virg. et Mart. (translatum)",
    "Totum Duplex",
    "2026-12-14",
-   "1939 date: 1213"
+   "own date (site): 1213"
   ],
   [
    "S. Domínici Sylénsis Abbátis (translatum)",
    "Duplex",
    "2026-12-23",
-   "1939 date: 1220"
+   "own date (site): 1220"
   ],
   [
    "B. Marcolíni Conf. O.P. (translatum)",
    "Duplex",
    "2027-02-27",
-   "1939 date: 0124"
+   "own date (index 1909): 0124"
   ],
   [
    "B. Margarítæ de Hungária Virg. O.P. (translatum)",
    "Duplex",
    "2027-03-03",
-   "1939 date: 0119"
+   "own date (index 1909): 0126"
   ],
   [
    "S. Thomæ Aquinátis Conf. et Eccl. Doct. O.P. (translatum)",
    "Totum Duplex",
    "2027-03-11",
-   "1939 date: 0307"
+   "own date (known): 0307"
   ],
   [
    "S. Gregórii Magni Papæ, Conf. et Eccl. Doct. (translatum)",
    "Totum Duplex",
    "2027-03-13",
-   "1939 date: 0312, 0411"
+   "own date (known): 0312"
   ],
   [
    "S. Petri Nolásco Conf. (translatum)",
    "Duplex",
    "2027-03-15",
-   "1939 date: 0128"
+   "own date (index 1909): 0131"
   ],
   [
    "S. Andréæ Corsíni Ep. et Conf. (translatum)",
    "Duplex",
    "2027-03-16",
-   "1939 date: 0204"
+   "own date (1939): 0204"
   ],
   [
    "Annuntiátio B. M. Virg. (translatum)",
    "Totum Duplex",
    "2027-04-06",
-   "1939 date: not found, check"
+   "own date (known): 0325"
   ],
   [
    "S. Gabriélis Archángeli (translatum)",
    "Totum Duplex",
    "2027-04-07",
-   "1939 date: 0324"
+   "own date (index 1909): 0324"
   ],
   [
    "S. Romuáldi Abbátis (translatum)",
    "Duplex",
    "2027-04-08",
-   "1939 date: 0207"
+   "own date (1939): 0207"
   ],
   [
    "S. Scholásticæ Virg. (translatum)",
    "Duplex",
    "2027-04-16",
-   "1939 date: 0210"
+   "own date (index 1909): 0210"
   ],
   [
    "B. Nicolái Páleæ Conf. O.P. (translatum)",
    "Duplex",
    "2027-04-19",
-   "1939 date: not found, check"
+   "own date (known): 0214"
   ],
   [
    "B. Álvari Cordubénsis Conf. O.P. (translatum)",
    "Duplex",
    "2027-04-22",
-   "1939 date: 0219"
+   "own date (1939): 0219"
   ],
   [
    "S. Servátii Ep. et Conf. (translatum)",
    "Totum Duplex",
    "2027-06-03",
-   "1939 date: 0522"
+   "own date (index 1909): 0522"
   ],
   [
    "Translátio S. Petri Mart. O.P. (translatum)",
    "Totum Duplex",
    "2027-06-07",
-   "1939 date: not found, check"
+   "own date (known): 0604"
   ],
   [
    "B. Aimónis Taparélli Conf. O.P. (translatum)",
    "Duplex",
    "2027-06-15",
-   "1939 date: 0818"
+   "own date (1939): 0818"
   ],
   [
    "B. Villánæ de Bottis Vid. O.P. (translatum)",
    "Duplex",
    "2027-06-16",
-   "1939 date: 0228"
+   "own date (1939): 0228"
   ],
   [
    "S. Benedícti Abbátis (translatum)",
    "Duplex",
    "2027-06-17",
-   "1939 date: 0321"
+   "own date (index 1909): 0321"
   ],
   [
    "B. Ambrósii Sansedónii Conf. O.P. (translatum)",
    "Duplex",
    "2027-06-21",
-   "1939 date: 0320"
+   "own date (1939): 0320"
   ],
   [
    "S. Francísci de Paula Conf. (translatum)",
    "Duplex",
    "2027-06-25",
-   "1939 date: 0402"
+   "own date (index 1909): 0402"
   ],
   [
    "Impréssio sacrórum Stigmatum S. Catharínæ Senen. Virg. O.P. (translatum)",
    "Duplex",
    "2027-06-28",
-   "1939 date: 0401, 0917"
+   "own date (known): 0401"
   ],
   [
    "S. Joánnis ante Portam Latínam (translatum)",
    "Duplex",
    "2027-07-08",
-   "1939 date: 0506"
+   "own date (index 1909): 0506"
   ],
   [
    "S. Joánnis Nepomucéni Mart. (translatum)",
    "Duplex",
    "2027-07-10",
-   "1939 date: 0516"
+   "own date (index 1909): 0516"
   ],
   [
    "B. Andréæ Abellónii Conf. O.P. (translatum)",
    "Duplex",
    "2027-07-17",
-   "1939 date: 0517"
+   "own date (1939): 0517"
   ],
   [
    "S. Petri Cælestíni Papæ et Conf. (translatum)",
    "Duplex",
    "2027-09-09",
-   "1939 date: 0519"
+   "own date (1939): 0519"
   ],
   [
    "B. Colúmbæ Virg. O.P. (translatum)",
    "Duplex",
    "2027-09-11",
-   "1939 date: 0520"
+   "own date (index 1909): 0520"
   ],
   [
    "B. Ludovíci Maríæ Grignon de Montfort Conf. O.P. (translatum)",
    "Duplex",
    "2027-09-13",
-   "1939 date: not found, check"
+   "own date (index 1909): 0523"
   ],
   [
    "BB. Petri Sanz Ep. et Sociórum MM. O.P. (translatum)",
    "Duplex",
    "2027-10-16",
-   "1939 date: 0603"
+   "own date (1939): 0603"
   ],
   [
    "S. Norbérti Ep. et Conf. (translatum)",
    "Duplex",
    "2027-10-20",
-   "1939 date: 0606"
+   "own date (index 1909): 0606"
   ],
   [
    "B. Joánnis Massías Conf. O.P. (translatum)",
    "Duplex",
    "2027-10-25",
-   "1939 date: 0918"
+   "own date (index 1909): 1003"
   ]
  ],
  "differ_1939": [
@@ -3654,11 +3596,6 @@
    "0712"
   ],
   [
-   "Joannis Massias C. O. P",
-   "1003",
-   "0918"
-  ],
-  [
    "Leodegarii E. M",
    "1011",
    "1002"
@@ -3674,19 +3611,9 @@
    "0825"
   ],
   [
-   "Margarite ab Hungaria V. O. P",
-   "0126",
-   "0119"
-  ],
-  [
    "Pauli C. primi Eremitz",
    "0129",
    "0115"
-  ],
-  [
-   "Petri Nolasco C",
-   "0131",
-   "0128"
   ],
   [
    "Sergii, Bacchi, Marcelli et Apulei E",
@@ -3749,10 +3676,6 @@
    "0616"
   ],
   [
-   "Ludovici Mariz Grignon de Montfort C. O. P",
-   "0523"
-  ],
-  [
    "Marci PP. C",
    "1020"
   ],
@@ -3786,6 +3709,7 @@
   "0314",
   "0315",
   "0316",
+  "0323",
   "0326",
   "0328",
   "0329",
@@ -3798,21 +3722,24 @@
   "0416",
   "0418",
   "0419",
+  "0422",
   "0521",
-  "0523",
   "0607",
   "0617",
   "0621",
   "0625",
   "0627",
   "0708",
+  "0717",
   "0913",
   "1016",
   "1017",
   "1020",
+  "1027",
   "1205",
   "1217",
   "1219",
+  "1223",
   "1230"
  ]
 }

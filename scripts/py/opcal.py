@@ -37,7 +37,9 @@ MOVABLE = [
 ]
 # The own date of a moved feast where the 1939 calendar does not give one date (check in the 1909 Breviary).
 OWN = {'Annuntiátio B. M. Virg.': ['0325'], 'Impréssio sacrórum Stigmatum S. Catharínæ Senen. Virg. O.P.': ['0401'],
-       'Translátio S. Petri Mart. O.P.': ['0604']}   # 0604: from the 1909 Breviary's index
+       'Translátio S. Petri Mart. O.P.': ['0604'],   # 0604: from the 1909 Breviary's index
+       'S. Thomæ Aquinátis Conf. et Eccl. Doct. O.P.': ['0307'], 'S. Gregórii Magni Papæ, Conf. et Eccl. Doct.': ['0312'],
+       'B. Nicolái Páleæ Conf. O.P.': ['0214']}   # 0604: from the 1909 Breviary's index
 SEASON = ('Dominica', 'Feria', 'Sabbato', 'Tempus', 'In Vigilia', 'Die infra Oct. Nativit', 'Prima die',
           'Secunda die', 'Tertia die', 'Per Octavam Epiph', 'In Octava Epiph', 'In Nativitate', 'In Circumcisione',
           'In Epiphania', 'In die sancto Paschæ', 'In Ascensione', 'In Festo SS. Trinitatis', 'In Festo Corporis',
@@ -125,21 +127,33 @@ def main():
                 if not alike(t, cal[md][0][0]):
                     cal[md].append([t, r, '1939, check'])
         elif old:
-            cal[md] = [[t, r, '1939, check'] for t, r, *_ in old]
+            # not a feast the site keeps on another date (the calendar changed between 1909 and 1939)
+            elsewhere_site = lambda t: any(f[2] == 'site' and alike(t, f[0], True) for fs in cal.values() for f in fs)
+            rows = [[t, r, '1939, check'] for t, r, *_ in old if not elsewhere_site(t)]
+            if rows:
+                cal[md] = rows
             filled += 1
         d += datetime.timedelta(days=1)
-    for m in moved:   # a feast moved by the site: its own date from 1939, if found there
-        home = sorted({md for md, fs in k39.items() for t, *_ in fs if alike(m[0].replace('(translatum)', ''), t, True)})
-        m.append('1939 date: ' + (', '.join(home) or 'not found, check'))
-        home = OWN.get(m[0].split(' (')[0], home)
-        if len(home) == 1:
+    INDEX = index1909(sys.argv[1]) if len(sys.argv) > 1 else []
+    for m in moved:   # a feast moved by the site: its own date
+        name = m[0].replace(' (translatum)', '')
+        # 1. the site keeps it on its own day in the other year: that date; 2. the 1909 Breviary's index;
+        # 3. the 1939 calendar
+        own = sorted({md for md, fs in cal.items() for t, r, src in fs if src == 'site' and alike(name, t, True)})
+        idx = sorted({md for n, md in INDEX if alike(name, n, True)})
+        k39d = sorted({md for md, fs in k39.items() for t, *_ in fs if alike(name, t, True)})
+        home, how = (own, 'site') if own else (idx, 'index 1909') if len(idx) == 1 else (k39d, '1939')
+        if m[0].split(' (')[0] in OWN:
+            home, how = OWN[m[0].split(' (')[0]], 'known'
+        m.append(f'own date ({how}): ' + (', '.join(home) or 'not found, check'))
+        if len(home) == 1 and how != 'site' and not any(f[2] == 'site' and alike(f[0], name, True) and not f[0].startswith('Transl') for f in cal.get(home[0], [])):
             cal[home[0]] = [f for f in cal.get(home[0], []) if not (f[2] == '1939, check' and alike(f[0], m[0]))]
             # the feast's own date, hidden in the 14 months by a Sunday or a greater feast: put it first there,
-            # unless the site kept another feast on that date (then 1909 and 1939 differ: last, to check)
-            fs, row = cal.setdefault(home[0], []), [m[0].replace(' (translatum)', ''), m[1], 'site, moved; date from 1939, check']
+            # unless the site kept another feast on that date (then the sources differ: last, to check)
+            fs, row = cal.setdefault(home[0], []), [name, m[1], f'site, moved; date from {how}, check']
             fs.insert(len(fs) if fs and fs[0][2] == 'site' else 0, row)
     found, missing, elsewhere = 0, [], []
-    for name, md in (index1909(sys.argv[1]) if len(sys.argv) > 1 else []):
+    for name, md in INDEX:
         if any(alike(name, t) for t, *_ in cal.get(md, [])):
             found += 1
             continue
