@@ -1075,7 +1075,11 @@ export const AMBROSIAN_OFFICE_1830 = [
   ...[1, 2, 3, 4, 5].flatMap((n) => {
     const N = ['', 'I', 'II', 'III', 'IV', 'V'][n];
     return [[`vesp-adv${n}-dom`, { la: `Dominica ${N} Adventus`, en: `Sunday ${n} of Advent` }, LV(`vesp-adv${n}-dom`)],
-      // The Saturday of week V has its own Office (not here yet).
-      ...VESP_DAYS.slice(1, n === 5 ? 6 : 7).map(([la, en], i) => [`vesp-adv${n}-f${i + 1}`, { la: `${la} hebd. ${N} Adventus`, en: `${en}, week ${n} of Advent` }, LV(`vesp-adv${n}-f${i + 1}`)])];
+      ...VESP_DAYS.slice(1).map(([la, en], i) => [`vesp-adv${n}-f${i + 1}`, { la: `${la} hebd. ${N} Adventus`, en: `${en}, week ${n} of Advent` }, LV(`vesp-adv${n}-f${i + 1}`)])];
   }),
+  ['vesp-adv6-dom', { la: 'Dominica VI Adventus', en: 'Sunday 6 of Advent' }, LV('vesp-adv6-dom')],
+  ['§', { la: 'Feriæ de Exceptato', en: 'The ferias “de Exceptato” (before Christmas)' }],
+  ...[['f1', 'Feria II', 'Monday'], ['f2', 'Feria III', 'Tuesday'], ['f3', 'Feria IV', 'Wednesday'], ['f4', 'Feria V', 'Thursday'],
+    ['f5', 'Feria VI', 'Friday'], ['sab', 'Sabbato', 'Saturday']].map(([k, la, en]) => [`vesp-exc-${k}`, { la: `${la} de Exceptato`, en: `${en} “de Exceptato”` }, LV(`vesp-exc-${k}`)]),
+  ['vesp-exc-f1b', { la: 'Feria II post Dominicam VI', en: 'Monday after Sunday 6 (Christmas on Wednesday)' }, LV('vesp-exc-f1b')],
 ];

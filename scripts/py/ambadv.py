@@ -4,7 +4,11 @@
 #   vesp-advN-dom   the Sunday (its whole Vespers, in the order of the book);
 #   vesp-advN-fD    the weekdays of week N (D = 1 Monday ... 6 Saturday): the weekday Vespers with the
 #                   Sunday's Hymn, Responsory in choir, prayers, Magnificat antiphon, Responsory at the
-#                   Baptistery and the four psalm verses with their antiphon and Prayer V (p. 56).
+#                   Baptistery and the four psalm verses with their antiphon and Prayer V (p. 56);
+#   vesp-adv5-f6    Saturday of week V, the solemn Office de Incarnatione (pp. 77-80);
+#   vesp-adv6-dom   Sunday VI, de Incarnatione (pp. 80-85);
+#   vesp-exc-*      the ferias de Exceptato, f1-f5 and sab (pp. 85-89), and f1b, the Monday after
+#                   Sunday VI when Christmas falls on the Wednesday (p. 89).
 # English: Douay-Rheims for Scripture (adjusted where the Latin differs), the rest my own.
 # Run: python3 -I scripts/py/ambadv.py .
 import copy, json, sys
@@ -374,8 +378,257 @@ def sabbato1():
     assert sum(1 for x in d if x in (i1, i2, m1, m2)) == 4
     return d
 
+# ---------- the Saturday of week V, Sunday VI, and the ferias "de Exceptato" (pp. 77-89) ----------
+def blk(d, la): return next(x for x in d if 'h' in x and x['h']['la'] == la)
+def after(d, la): i = d.index(blk(d, la)); return d[i + 1]
+PS113 = v0[35:38]  # Psalmus 113 with its Gloria (vesp-0)
+assert PS113[0]['h']['la'] == 'Psalmus 113.'
+V1 = V[1]; NAT1 = load('vesp-nat1')
+PS114 = [h('Psalmus 114.', 'Psalm 114'), after(V1, 'Psalmus 114.')]
+PS133 = [blk(NAT1, 'Psalmus 133.'), after(NAT1, 'Psalmus 133.')]
+PS116 = [blk(NAT1, 'Psalmus 116.'), after(NAT1, 'Psalmus 116.')]
+KY12 = p(' '.join(['Kyrie eleison.'] * 12), ' '.join(['Lord, have mercy.'] * 12))
+MYST = p("""Mysterium Ecclesiæ,
+Hymnum Christo referimus,
+Quem genuit Puerpera,
+Verbum Patris in Filio.
+Sola in sexu fœmina
+Electa es in sæculo,
+Quæ meruisti Dominum
+Sanctum portare in utero.
+Vates antiqui temporis
+Prædixerat quod factum est,
+Quia Virgo conciperet
+Et pareret Emmanuel.
+Mysterium hoc magnum est,
+Mariæ quod concessum est,
+Ut Deum, per quem omnia,
+Ex se videret progredi.
+Vere gratia plena es,
+Et gloriosa permanes;
+Quia ex te natus est Christus,
+Per quem facta sunt omnia.
+Pastores, qui audierant
+Cantari Deo gloriam,
+Cucurrerunt in Bethlehem,
+Natum videre Dominum.
+Sic Magi ab ortu solis,
+Per sideris indicium,
+Portantes typum gentium,
+Primi obtulerunt munera.
+Rogemus ergo, populi,
+Dei Matrem et Virginem,
+Ut ipsa nobis impetret
+Pacem et indulgentiam.
+Jesu, tibi sit gloria,
+Qui natus es de Virgine,
+Cum Patre et almo Spiritu
+In sempiterna sæcula.
+Amen.""", """The mystery of the Church:
+We sing a hymn to Christ,
+Whom the Virgin Mother bore,
+The Word of the Father in the Son.
+Alone of all women
+You were chosen in the world,
+Who were found worthy to carry
+The holy Lord in your womb.
+The prophet of olden time
+Foretold what has come to pass:
+That a Virgin should conceive
+And bring forth Emmanuel.
+Great is this mystery,
+Which was granted to Mary:
+That she should see God, by whom are all things,
+Come forth from herself.
+Truly you are full of grace,
+And you remain in glory;
+For of you was Christ born,
+By whom all things were made.
+The shepherds, who had heard
+Glory sung to God,
+Ran to Bethlehem
+To see the new-born Lord.
+So the Magi from the rising of the sun,
+Led by the sign of the star,
+Bearing the figure of the nations,
+Were the first to offer gifts.
+Let us then, O peoples, pray
+To the Mother of God and Virgin,
+That she may obtain for us
+Peace and pardon.
+Glory be to You, O Jesus,
+Who were born of the Virgin,
+With the Father and the loving Spirit,
+For everlasting ages.
+Amen.""")
+MYST_NOTE = r('The hymn of the Office “de Incarnatione” (p. 77).')
+def ant_in_choro(a): return [h('Antiphona in choro', 'Antiphon in choir'), p('Ant. ' + a[0].replace(' *', ''), 'Ant. ' + a[1].replace(' *', ''))]
+
+# Sunday VI (pp. 80-85), and the parts the ferias take from it.
+S6 = dict(
+  ant_choro=('Jerusalem, * surge, et sta in alto, et vide jucunditatem, quæ veniet tibi a Deo tuo.',
+             'Jerusalem, * arise, and stand on high, and behold the joy that shall come to you from your God.'),
+  resp_choro=resp('Per Gabrielis Angeli os nunciatum est Virgini Mariæ, et Verbum concepit e cælo:', 'By the mouth of the Angel Gabriel it was announced to the Virgin Mary, and she conceived the Word from heaven:',
+                  'Spiritus Sanctus in te ingreditur, et virtus Altissimi obumbrabit tibi.', 'The Holy Spirit comes upon you, and the power of the Most High shall overshadow you.',
+                  'Et illum suscepit modicus uterus, cui parvus fuerat mundus.', 'And a little womb received Him for whom the world had been too small.'),
+  ant_ps=('Ecce Dominus sedet * super nubem levem, et venit in Ægyptum.', 'Behold, the Lord sits * upon a swift cloud, and comes into Egypt.'),
+  or1=('Preces populi tui, quæsumus, Domine, clementer exaudi et concede propitius: ut gloriosum Unigeniti tui Adventum, per intercessionem beatæ et gloriosæ semper Virginis Mariæ, cum omni pace et gaudio celebremus.',
+       'Mercifully hear, we pray, O Lord, the prayers of Your people, and graciously grant that, by the intercession of the blessed and glorious ever-Virgin Mary, we may celebrate the glorious Coming of Your Only-begotten with all peace and joy.', 'pe'),
+  magn=('Beata es, Maria, * quæ credidisti; perficientur in te, quæ dicta sunt a Domino.', 'Blessed are you, Mary, * who have believed; those things shall be accomplished in you that were spoken by the Lord.'),
+  or2=('Deus, qui de beatæ Mariæ Virginis utero Verbum tuum, Angelo nunciante, carnem suscipere voluisti: præsta supplicibus tuis: ut, qui vere eam Dei Genitricem credimus, ejus apud te intercessionibus adjuvemur.',
+       'O God, who willed that Your Word, at the message of the Angel, should take flesh in the womb of the blessed Virgin Mary: grant to us Your suppliants that we who believe her to be truly the Mother of God may be helped by her intercession with You.', 'pe'),
+  ps1=('Veniet ex Sion * Salvator omnium, qui eripiat, et avertat impietatem ab Jacob.', 'There shall come out of Sion * the Saviour of all, to deliver, and to turn away ungodliness from Jacob.'),
+  bapt=resp('Ecce veniet Dominus, protector noster, sanctus Israel,', 'Behold, the Lord shall come, our protector, the Holy One of Israel,',
+            'Ex Sion species decoris ejus, Deus noster manifeste veniet.', 'Out of Sion the loveliness of His beauty: our God shall come manifestly.',
+            'Coronam regni habens in capite suo.', 'Having the crown of the kingdom on His head.'),
+  or3=SUN[4]['or5'],
+  ant4=('Universi, Domine, * qui te expectant, non confundentur.', 'None, O Lord, * that wait on You shall be confounded.'),
+  ps4=('24', 'Ad te, Domine, levavi animam meam: * Deus meus, in te confido, non erubescam.\nNeque irrideant me inimici mei: * etenim universi qui te exspectant, non confundentur.\nConfundantur iniqua gerentes supervacue; vias tuas, Domine, notas fac mihi, * et semitas tuas edoce me.\nDirige me in veritate tua, et doce me; * quia tu es Deus salutaris meus, et te sustinui tota die.',
+       'To You, O Lord, have I lifted up my soul: * in You, O my God, I put my trust; let me not be ashamed.\nNeither let my enemies laugh at me: * for none of them that wait on You shall be confounded.\nLet all them be confounded that act unjust things without cause; show, O Lord, Your ways to me, * and teach me Your paths.\nDirect me in Your truth, and teach me; * for You are God my Saviour, and on You have I waited all the day long.'),
+  or4=('Excita, Domine, quæsumus, corda nostra ad præparandas Unigeniti tui vias: ut per ejus Adventum purificatis tibi mentibus servire mereamur.',
+       'Stir up our hearts, we pray, O Lord, to prepare the ways of Your Only-begotten: that through His Coming we may be found worthy to serve You with purified minds.', 'qt'),
+  ps2=('Veni, Domine, * et noli tardare, miserere nobis positis in sæculi finem.', 'Come, O Lord, * and do not delay; have mercy on us who are set at the end of the ages.'),
+  or5=('Prope esto, Domine, omnibus expectantibus te in veritate: ut in Adventu Filii tui Domini nostri placitis tibi actibus præsentemur.',
+       'Be near, O Lord, to all who wait for You in truth: that at the Coming of Your Son our Lord we may be presented to You with deeds pleasing to You.', 'qt'),
+)
+EXC_RULE = ('The proper Office of Advent called “de Exceptato” is always said in this sixth week of Advent, unless Christmas falls on a Tuesday or a Wednesday: '
+            'then it is said in the fifth week (p. 85).')
+
+def sunday6():
+    s = S6
+    a1, a2 = ant(*s['ant_ps']); m1, m2 = ant(*s['magn'])
+    return OPEN + [r('Dominica VI Adventus: the solemn Office “de Incarnatione D. N. J. C.” (Liber Vesperalis, 1939, pp. 80–85).')] + LUC + ant_in_choro(s['ant_choro']) + [DV,
+        h('Hymnus', 'The Hymn'), MYST, MYST_NOTE, DV,
+        h('Responsorium in choro', 'Responsory in choir'), s['resp_choro'],
+        h('Psalmi', 'The Psalms'), a1] + PS113 + [a2, KY, DV,
+        h('Oratio I', 'Prayer I'), prayer(*s['or1']),
+        DV, MAGH, m1, MAG, GP, m2, KY,
+    ] + orat('II', s['or2']) + [
+        DV, h('Psallenda I', 'Psallenda I'), psallenda(*s['ps1']),
+        h('Responsorium in Baptisterio', 'Responsory at the Baptistery')] + by('a Not.') + [s['bapt'],
+    ] + orat('III', s['or3']) + ps4_blocks(s) + [COMPL_A] + orat('IV', s['or4']) + [
+        DV, h('Psallenda II', 'Psallenda II'), psallenda(*s['ps2']), COMPL_B,
+    ] + orat('V', s['or5']) + [DV, r(EXC_RULE), KY] + TAIL
+
+def sabbato5():
+    """Saturday of week V: the solemn Office de Incarnatione (pp. 77-80)."""
+    a1, a2 = ant('Ave, * Virgo Maria, gratia plena: Dominus tecum.', 'Hail, * Virgin Mary, full of grace: the Lord is with you.')
+    m1, m2 = ant('Ecce * ancilla Domini, fiat mihi secundum verbum tuum.', 'Behold * the handmaid of the Lord; be it done to me according to your word.')
+    return OPEN + [r('Sabbato hebdomadæ V Adventus: the solemn Office “de Incarnatione D. N. J. C.” (Liber Vesperalis, 1939, pp. 77–80). '
+                     'When the Office de Exceptato is said in the fifth week (Christmas on a Tuesday or Wednesday), this Saturday has instead the Saturday de Exceptato (p. 89).')] + LUC + ant_in_choro(
+        ('Ex Sion * species decoris ejus: Deus manifeste veniet, Deus noster, et non tardabit.', 'Out of Sion * the loveliness of His beauty: God shall come manifestly, our God, and shall not delay.')) + [DV,
+        h('Hymnus', 'The Hymn'), MYST, MYST_NOTE, DV,
+        h('Responsorium in choro', 'Responsory in choir')] + by('a subd.') + [
+        resp('Sicut cedrus exaltata sum in Libano, et sicut cypressus in monte Sion: quasi myrrha electa dedi', 'I was exalted like a cedar in Libanus, and as a cypress tree on mount Sion: like the choicest myrrh I yielded',
+             'Myrrha, gutta et casia a vestimentis tuis, a gradibus eburneis, ex quibus te delectaverunt:', 'Myrrh and stacte and cassia perfume your garments, from the ivory houses, out of which they have made you glad:',
+             'Suavitatis odorem.', 'A sweet odour.'),
+        h('Psalmi', 'The Psalms'), a1] + PS114 + PS133 + PS116 + [GP, a2,
+        r('The three psalms are said under one Gloria Patri (“cum unico Gloria”).'), KY, DV,
+        h('Oratio I', 'Prayer I'), prayer('Aspice de cælo, Deus, et veni et multiplica fidem populi tui: ut per te sequatur augmentum, per quem sumpsit initium.',
+                                          'Look down from heaven, O God, and come, and increase the faith of Your people: that it may grow through You, through whom it had its beginning.', 'qv'),
+        DV, MAGH, m1, MAG, GP, m2, KY,
+    ] + orat('II', ('Conscientias nostras, quæsumus, omnipotens Deus, quotidie visitando purifica: ut veniens Filius tuus Dominus noster paratam sibi in nobis inveniat mansionem.',
+                    'Cleanse our consciences, we pray, almighty God, by visiting them day by day: that Your Son our Lord, when He comes, may find in us a dwelling prepared for Himself.', 'qt')) + [
+        DV, h('Psallenda', 'Psallenda'), psallenda('Spiritus Sanctus * in te descendit, Maria; ne timeas: habes in utero Filium Dei.',
+                                                   'The Holy Spirit * has come down upon you, Mary; fear not: you have in your womb the Son of God.'), COMPL_B,
+    ] + orat('III', ('Protege, quæsumus, Domine, famulos tuos subsidiis pacis: et beatæ Mariæ patrociniis confidentes, a cunctis hostibus nos redde securos.',
+                     'Protect Your servants, we pray, O Lord, with the helps of peace: and make us, who trust in the patronage of blessed Mary, safe from all enemies.', 'pd')) + [DV, KY] + TAIL
+
+FERIA = {1: 'Feria II', 2: 'Feria III', 3: 'Feria IV', 4: 'Feria V', 5: 'Feria VI', 6: 'Sabbato'}
+def exceptato(wd, c):
+    """A feria de Exceptato: the weekday Vespers of the psalter with the parts the book names (pp. 85-89)."""
+    d = copy.deepcopy(V[wd])
+    d.insert(2, r(f'{c["name"]}: {c["rule"]} (Liber Vesperalis, 1939, {c["page"]}).'))
+    if 'ant_choro' in c:
+        at = heads(d)['Hymnus']
+        while 'prayer' in d[at - 1] and common(d[at - 1]): at -= 1
+        d[at:at] = ant_in_choro(c['ant_choro'])
+    set_main(d, 'Hymnus', [HYMN, HYMN_NOTE])
+    set_main(d, 'Responsorium in choro', [c['resp_choro']])
+    for k, (la, en) in c.get('psant', {}).items():  # proper antiphons of some psalms
+        q = heads(d)[f'Psalmus {k}.']
+        a1, a2 = ant(la, en)
+        assert d[q - 1]['prayer']['la'].startswith('Ant.') and d[q + 3]['prayer']['la'].startswith('Ant.'), k
+        d[q - 1], d[q + 3] = a1, a2
+    set_main(d, 'Oratio I', [prayer(*c['or1'])])
+    m1, m2 = ant(*c['magn'])
+    q = heads(d)['Canticum B. M. V. (Luc. 1)']
+    e = next(m for m in range(q + 1, len(d)) if 'h' in d[m])
+    a = [m for m in range(q + 1, e) if 'prayer' in d[m] and d[m]['prayer']['la'].startswith('Ant.')]
+    assert len(a) == 2, (wd, a)
+    d[a[0]], d[a[1]] = m1, m2
+    set_main(d, 'Oratio II', [prayer(*c['or2'])])
+    if 'bapt' not in c:  # the short form: after the second prayer, ℣. Dominus vobiscum, Kyrie and the end
+        q = heads(d)['Oratio II']
+        return d[:q + 2] + [DV, c.get('kyrie', KY)] + TAIL
+    set_main(d, 'Psallenda (Responsorium in Baptisterio)', [c['bapt']])
+    set_main(d, 'Oratio III', [prayer(*c['or3'])])
+    q = heads(d)['Psalmi versus quatuor']
+    e = next(m for m in range(q + 1, len(d)) if 'prayer' in d[m] and d[m]['prayer']['la'].startswith('Completorium'))
+    d[q:e] = ps4_blocks(c)
+    set_main(d, 'Oratio IV', [prayer(*c['or4'])])
+    return d
+
+EXC = {
+ 'f1': (1, dict(name='Feria II de Exceptato', page='p. 85', kyrie=KY12,
+   rule='Lucernarium of the weekday, Hymn Conditor alme, the Responsory in choir “Quoniam Rex” (p. 61), the antiphons and psalms of Monday, the prayers and Magnificat antiphon proper; after the second prayer, Kyrie twelve times and the end',
+   resp_choro=SUN[2]['sat']['resp_choro'],
+   or1=('Excita, quæsumus, Domine, potentiam tuam, et veni: ut ab imminentibus peccatorum nostrorum periculis, te mereamur protegente eripi, et te liberante salvari.',
+        'Stir up Your might, we pray, O Lord, and come: that under Your protection we may be found worthy to be rescued from the threatening dangers of our sins, and by Your deliverance to be saved.', 'qv'),
+   magn=SUN[2]['magn'], or2=SUN[2]['or5'])),
+ 'f2': (2, dict(name='Feria III de Exceptato', page='p. 85', kyrie=KY12,
+   rule='Lucernarium of the weekday, Hymn Conditor alme, the Responsory in choir “Exiet virga” (p. 62), the antiphons and psalms of Tuesday, the prayers and Magnificat antiphon proper; after the second prayer, Kyrie twelve times and the end',
+   resp_choro=SUN[3]['resp_choro'],
+   or1=('Concede, quæsumus, omnipotens Deus: ut, qui sub peccati jugo ex vetusta servitute deprimimur, expectata unigeniti Filii tui nova Nativitate liberemur.',
+        SUN[5]['or4'][1], 'qt'),
+   magn=SUN[3]['magn'], or2=SUN[4]['or3'])),
+ 'f3': (3, dict(name='Feria IV de Exceptato', page='p. 86',
+   rule='Lucernarium of the weekday, Hymn Conditor alme, the Responsory in choir “Non auferetur” (p. 67), the antiphons and psalms of Wednesday, the prayers and Magnificat antiphon proper; after the second prayer, Kyrie and the end',
+   resp_choro=SUN[4]['resp_choro'], or1=SUN[3]['or4'], magn=SUN[4]['magn'], or2=SUN[4]['or5'])),
+ 'f4': (4, dict(name='Feria V de Exceptato', page='pp. 86–88',
+   rule='the Vespers of Thursday, with Hymn Conditor alme, the Responsory in choir “Ecce apparebit” (p. 72), its own first and fifth antiphons, and the rest proper',
+   resp_choro=SUN[5]['resp_choro'],
+   psant={131: ('Non demus somnum oculis, * aut requiem temporibus, donec inveniamus locum Domino.', 'Let us not give sleep to our eyes, * nor rest to our temples, until we find a place for the Lord.'),
+          136: ('Quomodo * cantabimus canticum Domini in terra aliena?', 'How * shall we sing the song of the Lord in a strange land?')},
+   or1=('Preces populi tui, quæsumus, Domine, clementer exaudi: ut, qui pro peccatis nostris juste affligimur, pietatis tuæ visitatione consolemur.',
+        'Mercifully hear, we pray, O Lord, the prayers of Your people: that we who are justly afflicted for our sins may be comforted by the visitation of Your goodness.', 'qv'),
+   magn=SUN[5]['magn'], or2=(S6['or5'][0], S6['or5'][1], 'pe'), bapt=SUN[5]['bapt'], or3=SUN[5]['or5'],
+   ant4=SUN[5]['ant4'], ps4=SUN[5]['ps4'],
+   or4=('Præsta, quæsumus, omnipotens Deus: ut Filii tui ventura solemnitas et præsentis nobis vitæ remedia conferat, et præmia concedat æterna.',
+        'Grant, we pray, almighty God: that the coming feast of Your Son may bring us remedies for this present life, and bestow on us everlasting rewards.', 'pe'))),
+ 'f5': (5, dict(name='Feria VI de Exceptato', page='p. 88',
+   rule='the Vespers of Friday, with Hymn Conditor alme, the Responsory in choir “Per Gabrielis Angeli” (p. 81), and the rest proper',
+   resp_choro=S6['resp_choro'],
+   or1=('Concede, quæsumus, omnipotens Deus: ut magnæ festivitatis ventura solemnia prospero celebremus effectu, pariterque reddamur et intenti cælestibus disciplinis, et de nostris temporibus lætiores.',
+        'Grant, we pray, almighty God, that we may celebrate with happy outcome the coming solemnity of the great feast, and be made both attentive to heavenly teaching and more joyful in our own times.', 'pd'),
+   magn=S6['magn'],
+   or2=('Largire famulis tuis, quæsumus, Domine, fidei et securitatis augmentum: ut, qui de Nativitate Domini nostri gloriantur, et adversa mundi, te gubernante, non sentiant, et quæ temporaliter celebrare desiderant, sine fine percipiant.',
+        'Bestow, we pray, O Lord, on Your servants an increase of faith and of safety: that those who glory in the Nativity of our Lord may, under Your guidance, not feel the adversities of the world; and may receive without end what they long to celebrate in time.', 'pe'),
+   bapt=SUN[4]['bapt'], or3=SUN[3]['or5'], ant4=SUN[4]['ant4'], ps4=SUN[4]['ps4'],
+   or4=('Concede, quæsumus, omnipotens Deus: ut, qui sub peccati jugo ex vetusta servitute deprimimur, expectata Unigeniti tui nova Nativitate liberemur.',
+        'Grant, we pray, almighty God: that we who are weighed down by the old bondage under the yoke of sin may be set free by the awaited new Nativity of Your Only-begotten.', 'pe'))),
+ 'sab': (6, dict(name='Sabbato de Exceptato', page='p. 89',
+   rule='the Vespers of Saturday, with the antiphon in choir “Ex Sion” (p. 77), Hymn Conditor alme, the Responsory in choir “Per Gabrielis Angeli” (p. 81), and the rest from the Saturday of week V and from Sunday VI. '
+        'When the Office de Exceptato is said in the fifth week, this is the Office of the Saturday of that week',
+   ant_choro=('Ex Sion * species decoris ejus: Deus manifeste veniet, Deus noster, et non tardabit.', 'Out of Sion * the loveliness of His beauty: God shall come manifestly, our God, and shall not delay.'),
+   resp_choro=S6['resp_choro'],
+   or1=('Aspice de cælo, Deus, et veni et multiplica fidem populi tui: ut per te sequatur augmentum, per quem sumpsit initium.',
+        'Look down from heaven, O God, and come, and increase the faith of Your people: that it may grow through You, through whom it had its beginning.', 'qv'),
+   magn=S6['magn'], or2=S6['or4'], bapt=S6['bapt'],
+   or3=('Conscientias nostras, quæsumus, omnipotens Deus, quotidie visitando purifica: ut veniens Filius tuus Dominus noster paratam sibi in nobis inveniat mansionem.',
+        'Cleanse our consciences, we pray, almighty God, by visiting them day by day: that Your Son our Lord, when He comes, may find in us a dwelling prepared for Himself.', 'qt'),
+   ant4=S6['ant4'], ps4=S6['ps4'], or4=S6['or5'])),
+}
+# Monday after Sunday VI when Christmas falls on the Wednesday (p. 89).
+EXC['f1b'] = (1, dict(EXC['f1'][1], name='Feria II post Dominicam VI', page='p. 89', kyrie=None,
+   rule='when Christmas falls on the Wednesday after Sunday VI (the Office de Exceptato having been said in week V): as on Feria II de Exceptato as far as the second prayer, then the rest from Sunday VI',
+   bapt=S6['bapt'], or3=SUN[4]['or5'], ant4=S6['ant4'], ps4=S6['ps4'], or4=S6['or5']))
+
 save('vesp-adv1-sab', sabbato1())
 for n in SUN:
     save(f'vesp-adv{n}-dom', sunday(n))
     for wd in range(1, 7 if 'sat' in SUN[n] else 6): save(f'vesp-adv{n}-f{wd}', feria(n, wd))
+save('vesp-adv5-f6', sabbato5())
+save('vesp-adv6-dom', sunday6())
+for k, (wd, c) in EXC.items(): save(f'vesp-exc-{k}', exceptato(wd, c))
 print('built', 1 + 7 * len(SUN) - sum('sat' not in x for x in SUN.values()))

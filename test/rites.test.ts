@@ -90,8 +90,8 @@ describe('the Ambrosian calendar (web/js/rites/ambrosian-day.js)', async () => {
     expect(ambrosianMass('2027-03-28').id).toBe('amb-63'); // Easter
     expect(ambrosianMass('2027-10-31').id).toBe('amb-108'); // Christ the King
   });
-  it('names only Masses that are on the site, every day of two years', () => {
-    for (let t = Date.UTC(2026, 0, 1); t < Date.UTC(2028, 0, 1); t += 864e5) {
+  it('names only Masses that are on the site, every day of seven years', () => {
+    for (let t = Date.UTC(2024, 0, 1); t < Date.UTC(2031, 0, 1); t += 864e5) {
       const r = ambrosianMass(new Date(t).toISOString().slice(0, 10));
       if (r.id) expect(ids.has(r.id), r.id).toBe(true);
     }
@@ -114,10 +114,19 @@ describe('the Ambrosian Vespers of a date (web/js/rites/ambrosian-office.js)', a
     expect(ambrosianVespers('2026-12-15', has).id).toBe('vesp-adv5-f2');
     expect(ambrosianVespers('2026-12-24', has).id).toBe('vesp-nat1');
     expect(ambrosianVespers('2027-02-03', has)).toEqual({ id: 'vesp-3', note: [] });
-    expect(ambrosianVespers('2026-12-18', has).note[0]).toMatch(/de Exceptato/);
+    expect(ambrosianVespers('2026-12-18', has).id).toBe('vesp-adv5-f5'); // Christmas 2026 is a Friday: week V as usual
+    expect(ambrosianVespers('2026-12-19', has).id).toBe('vesp-adv5-f6'); // de Incarnatione
+    expect(ambrosianVespers('2026-12-20', has).id).toBe('vesp-adv6-dom');
+    expect(ambrosianVespers('2026-12-21', has).id).toBe('vesp-exc-f1');
+    expect(ambrosianVespers('2026-12-23', has).id).toBe('vesp-exc-f3');
+    // Christmas 2024 was a Wednesday: de Exceptato in week V, and a proper Monday after Sunday VI.
+    expect(ambrosianVespers('2024-12-16', has).id).toBe('vesp-exc-f1');
+    expect(ambrosianVespers('2024-12-21', has).id).toBe('vesp-exc-sab');
+    expect(ambrosianVespers('2024-12-22', has).id).toBe('vesp-adv6-dom');
+    expect(ambrosianVespers('2024-12-23', has).id).toBe('vesp-exc-f1b');
   });
-  it('names only Vespers that are on the site, every day of two years', () => {
-    for (let t = Date.UTC(2026, 0, 1); t < Date.UTC(2028, 0, 1); t += 864e5) {
+  it('names only Vespers that are on the site, every day of seven years', () => {
+    for (let t = Date.UTC(2024, 0, 1); t < Date.UTC(2031, 0, 1); t += 864e5) {
       const r = ambrosianVespers(new Date(t).toISOString().slice(0, 10), has);
       expect(ids.has(r.id), r.id).toBe(true);
     }
@@ -178,8 +187,8 @@ describe('the Sarum calendar (web/js/rites/sarum-day.js)', async () => {
     expect(sarumMass('2027-06-22').id).toBe('sar-224'); // St Alban
     expect(sarumMass('2027-05-30').id).toBe('sar-119'); // the first Sunday after Trinity
   });
-  it('names only Masses that are on the site, every day of two years', () => {
-    for (let t = Date.UTC(2026, 0, 1); t < Date.UTC(2028, 0, 1); t += 864e5) {
+  it('names only Masses that are on the site, every day of seven years', () => {
+    for (let t = Date.UTC(2024, 0, 1); t < Date.UTC(2031, 0, 1); t += 864e5) {
       const r = sarumMass(new Date(t).toISOString().slice(0, 10));
       expect(ids.has(r.id), `${new Date(t).toISOString().slice(0, 10)} ${r.id}`).toBe(true);
     }
