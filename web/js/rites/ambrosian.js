@@ -1160,5 +1160,13 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-hs-f3', { la: 'Feria IV in Hebdomada Authentica', en: 'Wednesday of Holy Week' }, LV('vesp-hs-f3')],
   ['vesp-hs-f4', { la: 'Feria V in Cœna Domini', en: 'Maundy Thursday' }, LV('vesp-hs-f4')],
   ['vesp-hs-f5', { la: 'Feria VI in Parasceve', en: 'Good Friday' }, LV('vesp-hs-f5')],
+  ['§', { la: 'Ad Vesperas in Paschate', en: 'Vespers of Easter' }],
+  ['vesp-pasch1', { la: 'In Die Sancto Paschæ, ad Vesperas I', en: 'Easter Day, First Vespers' }, LV('vesp-pasch1')],
+  ['vesp-pasch2', { la: 'In Die Sancto Paschæ, ad Vesperas II', en: 'Easter Day, Second Vespers' }, LV('vesp-pasch2')],
+  ['vesp-pasch-f1', { la: 'Feria II in Albis', en: 'Easter Monday' }, LV('vesp-pasch-f1')],
+  ['vesp-pasch-f2', { la: 'Feria III in Albis', en: 'Easter Tuesday' }, LV('vesp-pasch-f2')],
+  ['vesp-pasch-f3', { la: 'Feria IV in Albis', en: 'Easter Wednesday' }, LV('vesp-pasch-f3')],
+  ['vesp-pasch-f3amb', { la: 'Feria IV in Albis, ubi fit de S. Ambrosio', en: 'Easter Wednesday, where St Ambrose is kept' }, LV('vesp-pasch-f3amb')],
+  ['vesp-pasch-f4', { la: 'Feria V in Albis', en: 'Easter Thursday' }, LV('vesp-pasch-f4')],
   // </vesp-year>
 ];
