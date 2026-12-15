@@ -144,14 +144,7 @@ A Subjecit populos nobis, et gentes sub pedibus nostris. | He has subdued the pe
 
 = vesp-c-apost2 | In Natali unius Apostoli, ad Vesperas II | The Common of one Apostle, Second Vespers | pp. 448–451 | day
 @open
-# Lucernarium | Lucernarium
-℟. Exortum est * in tenebris * Lumen rectis corde.
-℣. Beatus vir qui timet Dominum: in mandatis ejus cupiet nimis. * Lumen rectis corde.
-℟. Exortum est in tenebris lumen rectis corde.
---
-℟. A light is risen up * in darkness * To the upright of heart.
-℣. Blessed is the man that feareth the Lord: he shall delight exceedingly in his commandments. * To the upright of heart.
-℟. A light is risen up in darkness to the upright of heart.
+@use LUC_EXORTUM
 @dv
 # Antiphona in choro | Antiphon in choir
 A Lætabitur justus * in Domino, et sperabit in eo, et laudabuntur omnes recti corde. | The just shall rejoice * in the Lord, and shall hope in him: and all the upright in heart shall be praised.
@@ -290,4 +283,301 @@ A In omnem terram exivit sonus Apostolorum, et in fines orbis terræ verba eorum
 ! From the Proper of the Saints.
 @dv
 @use APOSTN_TAIL
+@tail
+
+// One Martyr (pp. 455–463). Also for a Martyr and Bishop, unless a rubric says otherwise.
+@def MART_HYMNS
+# Hymnus | The Hymn
+! Of a Martyr (p. 455):
+Deus, tuorum militum
+Sors et corona, præmium,
+Laudes canentes Martyris
+Absolve nexu criminis.
+Hic nempe mundi gaudia,
+Et blanda vitæ commoda
+Caduca rite deputans,
+Pervenit ad cælestia.
+Pœnas cucurrit fortiter,
+Et sustulit viriliter:
+Fuso triumphans sanguine
+Æterna dona possidet.
+Hic nos precantes supplices
+Te poscimus, piissime,
+In hoc triumpho Martyris,
+Dimitte noxam servulis.
+Deo Patri sit gloria,
+Ejusque soli Filio
+Cum Spiritu Paraclito
+Nunc et per omne sæculum.
+Amen.
+--
+O God, of those that fought thy fight,
+Portion, and prize, and crown of light,
+Break every bond of sin and shame
+As now we praise thy martyr's name.
+He recked not of the world's allure,
+Its pleasant ease he did abjure:
+Knew all as fleeting, passed it by,
+And reached the throne prepared on high.
+Bravely the course of pain he ran,
+And bare his torments as a man:
+In triumph thus his blood outpoured,
+He now possesses the reward.
+With humble voice and suppliant word
+We pray thee therefore, holy Lord,
+While we thy martyr's feast-day keep,
+Forgive thy loved and erring sheep.
+Glory to God the Father be,
+And to His only Son,
+With the Spirit, the Paraclete,
+Now and through every age.
+Amen.
+! Of a Martyr and Bishop (p. 456), or at will for any Martyr:
+Æterna Christi munera
+Et Martyrum victorias,
+Laudes ferentes debitas,
+Lætis canamus mentibus.
+Terrore victo sæculi,
+Pœnisque spretis corporis,
+Mortis sacræ compendio
+Vitam beatam possident.
+Traduntur igni Martyres,
+Et bestiarum dentibus:
+Armata sævit ungulis
+Tortoris insani manus.
+Nudata pendent viscera,
+Sanguis sacratus funditur;
+Sed permanent immobiles
+Vitæ perennis gratia.
+Te nunc, Redemptor, quæsumus,
+Ut Martyrum consortio
+Jungas precantes servulos
+In sempiterna sæcula.
+Patri, simulque Filio,
+Tibique, Sancte Spiritus,
+Sicut fuit, sit jugiter
+Sæclum per omne gloria.
+Amen.
+--
+The eternal gifts of Christ the King,
+The martyrs' triumphs let us sing,
+And while due hymns of praise we pay,
+Our thankful hearts cast grief away.
+The world its terrors urged in vain;
+They recked not of the body's pain;
+One step, and holy death made sure
+The life that ever shall endure.
+To flames the martyr saints are haled;
+By teeth of savage beasts assailed;
+Against them, armed with ruthless brand
+And hooks of steel, their torturers stand.
+The mangled frame is tortured sore,
+The holy life-drops freshly pour;
+They stand unmoved amidst the strife,
+By grace of everlasting life.
+Redeemer, hear us of thy love,
+That, with the martyr host above,
+Hereafter, of thine endless grace,
+thy servants also may have place.
+To the Father, and the Son,
+And to You, O Holy Spirit,
+As it was, so may there be for ever
+Glory through all the ages.
+Amen.
+@enddef
+
+@def MART_LAET
+A Lætabitur justus * in Domino, et sperabit in eo, et laudabuntur omnes recti corde. | The just shall rejoice * in the Lord, and shall hope in him: and all the upright in heart shall be praised.
+@enddef
+
+@def MART_TAIL
+# Psallenda | Psallenda
+Lex Dei ejus * in corde ipsius, et non supplantabuntur gressus ejus.
+@use GPLA
+Lex Dei ejus in corde ipsius, et non supplantabuntur gressus ejus.
+--
+The law of his God * is in his heart, and his steps shall not be supplanted.
+@use GPEN
+The law of his God is in his heart, and his steps shall not be supplanted.
+! In Easter time, in First and Second Vespers, this Psallenda is said instead (p. 459):
+Lætabitur justus * in Domino, hallelujah, sperabit in eo, hallelujah; et laudabuntur omnes recti corde, hallelujah, hallelujah.
+@use GPLA
+Lætabitur justus in Domino, hallelujah, sperabit in eo, hallelujah; et laudabuntur omnes recti corde, hallelujah, hallelujah.
+--
+The just shall rejoice * in the Lord, alleluia, and shall hope in him, alleluia; and all the upright in heart shall be praised, alleluia, alleluia.
+@use GPEN
+The just shall rejoice in the Lord, alleluia, and shall hope in him, alleluia; and all the upright in heart shall be praised, alleluia, alleluia.
+
+@use SANCTI_TUI
+@dv
+# Oratio IV | Prayer IV
+Ut tibi, Domine, placere possimus, beati Martyris tui N. precibus adjuvemur. Per Dominum.
+--
+~
+@dv
+@ky
+! When the Office of one Martyr meets that of another Martyr, this is said (p. 460):
+# Psallenda | Psallenda
+Custodivit * anima mea testimonia tua, et dilexit illa nimis.
+@use GPLA
+Custodivit anima mea testimonia tua, et dilexit illa nimis.
+--
+My soul hath kept * Your testimonies, and hath loved them exceedingly.
+@use GPEN
+My soul hath kept Your testimonies, and hath loved them exceedingly.
+
+@use SANCTI_TUI
+@dv
+# Oratio | Prayer
+Præsta, quæsumus, omnipotens Deus: ut, qui beati Martyris tui N. natalitia colimus, ejus intercessione in tui nominis amore roboremur. Per Dominum.
+--
+Grant, we beseech You, almighty God, that we who celebrate the birthday of Your blessed Martyr N. may through his intercession be strengthened in the love of Your name. Through our Lord.
+@dv
+@ky
+@enddef
+
+@def MART_OR1
+# Oratio I | Prayer I
+! Of a Martyr:
+Propitiare, quæsumus, Domine, populo tuo: et quos in frequentatione beati Martyris tui N. tribuis interesse, protectione perpetua semper fac esse securos. Per Dominum.
+--
+~
+! Of a Martyr and Bishop:
+Deus, qui nos beati N. Martyris tui et Pontificis annua solemnitate lætificas: concede propitius: ut, cujus natalitia colimus, de ejusdem etiam protectione gaudeamus. Per Dominum.
+--
+O God, who year by year dost gladden us by the solemn feast day of thy Blessed Martyr and Bishop N., mercifully grant that we who keep his birthday, may ever feel the joyful effects of his protection. Through our Lord.
+@dv
+@enddef
+
+@def MART_OR2
+# Oratio II | Prayer II
+! Of a Martyr:
+Præsta, quæsumus, omnipotens Deus: ut, beati Martyris tui N. sine cessatione venerantes natalitia, et fidei muniamur auxilio, et charitatis proficiamus exemplo. Per Dominum.
+--
+~
+! Of a Martyr and Bishop:
+Beati Martyris et Pontificis N., nos, quæsumus, Domine, gloriosa merita prosequantur: qui fragilitatem nostram suis precibus tueatur. Per Dominum.
+--
+~
+@dv
+@enddef
+
+@def MART_OR3
+# Oratio III | Prayer III
+Beati Martyris tui N., nos, quæsumus, Domine, præclara comitetur oratio: et misericordiam tuam nobis indesinenter imploret. Per Dominum.
+--
+~
+! Of a Martyr and Bishop, or a Martyr and Priest: “Martyris et Pontificis”, or “Martyris et Sacerdotis” (p. 458).
+@dv
+@enddef
+
+= vesp-c-mart1 | In Natali unius Martyris, ad Vesperas I | The Common of one Martyr, First Vespers | pp. 455–460 | eve
+@open
+! In solemn Vespers: the Lucernarium “Lux orta est justo” (p. 443) and the Responsory with the Boys “Clarus Martyr N.” (as for an Apostle, p. 445). In Vespers that are not solemn: the Lucernarium “Exortum est”, the antiphon in choir “Lætabitur justus” and the Responsory in choir “Posuit coronam”, as below.
+@use LUC_EXORTUM
+@dv
+# Antiphona in choro | Antiphon in choir
+@use MART_LAET
+@dv
+@use MART_HYMNS
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Posuit coronam * capiti meo, et circumdedit me Dominus muro salutis, * Ad expugnandum hostes et omnes inimicos.
+℣. Benedictus Dominus Deus meus, qui docet manus meas ad prælium et digitos meos ad bellum: * Ad expugnandum hostes et omnes inimicos.
+℟. Posuit coronam capiti meo, et circumdedit me Dominus muro salutis, ad expugnandum hostes et omnes inimicos.
+--
+~
+@dv
+# Psalmi | The Psalms
+A Posuisti, * Domine, in capite ejus coronam de lapide pretioso. | You have set on his head, * O Lord, a crown of precious stones.
+@ps 20
+@ps 133
+@ps 116
+@gp
+A Posuisti, Domine, in capite ejus coronam de lapide pretioso. | You have set on his head, O Lord, a crown of precious stones.
+@ky
+@dv
+@use MART_OR1
+# Antiphona et Psalmus 63 | Antiphon and Psalm 63
+A Lætabitur * justus in Domino, sperabit in eo. | The just shall rejoice * in the Lord, and shall hope in him.
+! The book gives “Ps. Exaudi, Deus, 112”: read as Psalm 63, as on p. 112 (check).
+@ps 63
+@gp
+A Lætabitur justus in Domino, sperabit in eo. | The just shall rejoice in the Lord, and shall hope in him.
+@ky
+@dv
+@use MART_OR2
+@maghead
+A Fecit mihi magna * Dominus, qui potens est: et sanctum nomen ejus. | He that is mighty * hath done great things to me: and holy is His name.
+@mag
+@gp
+A Fecit mihi magna Dominus, qui potens est: et sanctum nomen ejus. | He that is mighty hath done great things to me: and holy is His name.
+@ky
+@dv
+@use MART_OR3
+@use MART_TAIL
+@tail
+
+= vesp-c-mart2 | In Natali unius Martyris, ad Vesperas II | The Common of one Martyr, Second Vespers | pp. 460–463 | day
+@open
+@use LUC_EXORTUM
+@dv
+# Antiphona in choro | Antiphon in choir
+@use MART_LAET
+@dv
+@use MART_HYMNS
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Posuisti, Domine, * in capite ejus coronam * De lapide pretioso.
+℣. Vitam petiit te, et tribuisti ei longitudinem dierum in sæculum sæculi. * De lapide pretioso.
+℟. Posuisti, Domine, in capite ejus coronam de lapide pretioso.
+--
+℟. You have set, O Lord, * on his head a crown * Of precious stones.
+℣. He asked life of You: and You have given him length of days for ever and ever. * Of precious stones.
+℟. You have set, O Lord, on his head a crown of precious stones.
+@dv
+# Psalmi | The Psalms
+A Scitote * quoniam mirificavit Dominus sanctum suum. | Know ye * that the Lord hath made His holy one wonderful.
+@ps 4
+@ps 133
+@ps 116
+@gp
+A Scitote quoniam mirificavit Dominus sanctum suum. | Know ye that the Lord hath made His holy one wonderful.
+@ky
+@dv
+@use MART_OR1
+# Antiphona et Psalmus 8 | Antiphon and Psalm 8
+A Gloria * et honore coronasti sanctum tuum, Domine. | With glory * and honour You have crowned Your holy one, O Lord.
+@ps 8
+@gp
+A Gloria et honore coronasti sanctum tuum, Domine. | With glory and honour You have crowned Your holy one, O Lord.
+@ky
+@dv
+@use MART_OR2
+@maghead
+A Qui vult post me venire, * dicit Dominus, abneget semetipsum; tollat crucem suam, et sequatur me: dicit Dominus. | If any man will come after Me, * says the Lord, let him deny himself, and take up his cross, and follow Me, says the Lord.
+@mag
+@gp
+A Qui vult post me venire, dicit Dominus, abneget semetipsum; tollat crucem suam, et sequatur me: dicit Dominus. | If any man will come after Me, says the Lord, let him deny himself, and take up his cross, and follow Me, says the Lord.
+@ky
+@dv
+@use MART_OR3
+# Psallenda | Psallenda
+Posuit Dominus * animam meam ad vitam, et non dedit commoveri pedes meos.
+@use GPLA
+Posuit Dominus animam meam ad vitam, et non dedit commoveri pedes meos.
+--
+The Lord hath set * my soul to live, and hath not suffered my feet to be moved.
+@use GPEN
+The Lord hath set my soul to live, and hath not suffered my feet to be moved.
+! In Easter time the Psallenda “Lætabitur justus” with Hallelujah is said instead (p. 459).
+
+@use SANCTI_TUI
+@dv
+# Oratio IV | Prayer IV
+Ut tibi, Domine, placere possimus, beati Martyris tui N. precibus adjuvemur. Per Dominum.
+--
+~
+@dv
+@ky
 @tail
