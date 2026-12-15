@@ -97,3 +97,22 @@ describe('the Ambrosian calendar (web/js/rites/ambrosian-day.js)', async () => {
     }
   });
 });
+
+describe('the Sarum calendar (web/js/rites/sarum-day.js)', async () => {
+  // @ts-expect-error plain JavaScript module, no types
+  const { sarumMass } = await import('../web/js/rites/sarum-day.js');
+  const ids = new Set((RITES.sarum.mass[0].parts as Part[]).map(([id]) => id));
+  it('chooses the Mass of the season and of the saints', () => {
+    expect(sarumMass('2026-11-29').id).toBe('adventus-1'); // the Sunday nearest St Andrew
+    expect(sarumMass('2026-12-16').id).toBe('sar-9'); // Ember Wednesday, after St Lucy
+    expect(sarumMass('2027-03-28').id).toBe('sar-88'); // Easter
+    expect(sarumMass('2027-06-22').id).toBe('sar-224'); // St Alban
+    expect(sarumMass('2027-05-30').id).toBe('sar-119'); // the first Sunday after Trinity
+  });
+  it('names only Masses that are on the site, every day of two years', () => {
+    for (let t = Date.UTC(2026, 0, 1); t < Date.UTC(2028, 0, 1); t += 864e5) {
+      const r = sarumMass(new Date(t).toISOString().slice(0, 10));
+      expect(ids.has(r.id), `${new Date(t).toISOString().slice(0, 10)} ${r.id}`).toBe(true);
+    }
+  });
+});

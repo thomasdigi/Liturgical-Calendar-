@@ -1,8 +1,8 @@
 // The Ambrosian rite and the Use of Sarum (Rite → Ambrosian, Sarum) on the same page as the other
 // rites, with the same controls: Mass or Office, the edition in the Version menu, the language,
 // Both / Latin / translation, the layout, the text size, reading mode and Jump to. For the Ambrosian
-// Mass the date chooses the Mass (rites/ambrosian-day.js); the Part menu chooses another for that date.
-// Sarum has no calendar on this site yet, so there the Part menu chooses the text.
+// and Sarum Mass the date chooses the Mass (rites/ambrosian-day.js, rites/sarum-day.js); the Part menu
+// chooses another for that date. The Sarum Office has no calendar here yet: the Part menu chooses it.
 // The texts are in web/js/rites/ (a part is [id, { la, en }, blocks]).
 import { $, esc, store } from './util.js';
 import { t } from './ui.js';
@@ -17,7 +17,7 @@ export const bookOn = () => (state.page === 'day' && BOOK_RITES.includes(state.b
 let RITES = null;
 export const loadRites = async () => {
   RITES ??= (await import('./rites/index.js')).RITES;
-  DAYMASS ??= (await import('./rites/ambrosian-day.js')).ambrosianMass;
+  DAYMASS ??= { ambrosian: (await import('./rites/ambrosian-day.js')).ambrosianMass, sarum: (await import('./rites/sarum-day.js')).sarumMass };
   return RITES;
 };
 
@@ -33,8 +33,9 @@ export function setPlace(patch) {
 const mode = () => (state.view === 'office' && RITES?.[state.bookRite]?.office.length ? 'office' : 'mass');
 
 let DAYMASS = null;
-/** Does the date choose the text here? (the Ambrosian rite: the Mass by its calendar, Vespers by the weekday) */
-const dated = () => state.bookRite === 'ambrosian';
+/** Does the date choose the text here? (the Ambrosian rite: the Mass by its calendar, Vespers by the weekday;
+ *  the Use of Sarum: the Mass by its calendar) */
+const dated = () => state.bookRite === 'ambrosian' || (state.bookRite === 'sarum' && mode() === 'mass');
 
 /** The edition and part shown now, and the day's plan when the date chose it. */
 function current() {
@@ -45,8 +46,11 @@ function current() {
   const parts = ed.parts.filter(([id]) => id !== '§');
   let plan = null, want = p.part;
   if (dated() && p.date !== state.date) {
-    if (m === 'mass' && DAYMASS) { plan = DAYMASS(state.date); want = plan.id ?? ''; }
-    if (m === 'office') want = `vesp-${new Date(`${state.date}T12:00:00Z`).getUTCDay()}`;
+    if (m === 'mass' && DAYMASS) { plan = DAYMASS[state.bookRite](state.date); want = plan.id ?? ''; }
+    if (m === 'office') {
+      const feast = { '12-24': 'vesp-nat1', '12-25': 'vesp-nat2' }[state.date.slice(5)];
+      want = parts.some(([id]) => id === feast) ? feast : `vesp-${new Date(`${state.date}T12:00:00Z`).getUTCDay()}`;
+    }
   }
   const part = parts.find(([id]) => id === want) ?? (plan ? null : parts.find(([id]) => id === p.part) ?? parts[0]);
   return { rite, m, ed, part, plan };
@@ -58,7 +62,7 @@ export function syncBookControls() {
   const { rite, m, ed, part } = current();
   $('version').innerHTML = rite[m].map((x) => `<option value="${x.id}">${esc(x.label)}</option>`).join('');
   $('version').value = ed.id;
-  $('calendar').innerHTML = `<option>${esc(dated() ? t('Ambrosian (1954)') : t('No calendar yet'))}</option>`;
+  $('calendar').innerHTML = `<option>${esc(!dated() ? t('No calendar yet') : state.bookRite === 'sarum' ? t('Use of Sarum') : t('Ambrosian (1954)'))}</option>`;
   const opts = [];
   let open = false;
   for (const [id, name] of ed.parts) {

@@ -4,6 +4,7 @@ Read this file first, then ROADMAP.md (progress log, "To check", what is left fo
 
 ## What the user asked for
 "Completely finish Slavonic and Ambrosian, and say how close each is to finished." Work in small steps and publish each one.
+Later (15 Dec): "continue the work on the Ambrosian rite, Slavonic and Sarum… Add as much to the office and the mass as you can. Then make a list of all the sources you would need to complete the project for those three rites." The list is in ROADMAP "Sources to give me" and in the 15 Dec chat reply.
 
 ## How to talk to the user
 - The user is a beginner: explain simply.
@@ -20,16 +21,16 @@ Read this file first, then ROADMAP.md (progress log, "To check", what is left fo
 - Do not work around blocked sites: SSPX bot protection, CPDL's Cloudflare check, gregobase (denied), HathiTrust (403), web.archive.org (blocked). Avoid the revised Butler and modern saint sites. Do not hammer the Wikisource API.
 - Be thorough with rubrics. Say "check" where unsure. No notes about checking translations with a native speaker.
 - UI strings go in `translations/app.tsv` (columns: en de fr es la pt), then run `npm run translations`. Never edit `web/js/ui/*.js` by hand. Do not write `t(cond ? 'x' : 'y')`: use an object map.
-- Bump `SHELL` in `web/sw.js` when JS or JSON changes (now `shell-v62`).
+- Bump `SHELL` in `web/sw.js` when JS or JSON changes (now `shell-v63`).
 - Use `python3 -I` for scripts. No subagents unless asked. Use `mv`, not `rm -r`.
 
 ## ROADMAP.md layout
-Order: "## Progress log" (just before "## To check"), "## To check" (points 1-51 now), "## Possible mistakes in Divinum Officium (for you to check)", "## Ideas to consider". When a point is checked: remove it, add a log line, renumber.
+Order: "## Progress log" (just before "## To check"), "## To check" (points 1-54 now), "## Possible mistakes in Divinum Officium (for you to check)", "## Ideas to consider". When a point is checked: remove it, add a log line, renumber.
 
 ## Checks before publishing
 - `npx tsc --noEmit`
-- `npx vitest run` (249 tests). Do not pipe it into `tail`: that hides failures. Save the output to a file and grep for "Tests".
-- Local test: `PORT=8765 npx tsx scripts/serve.ts`, then stop it with `pkill -f scripts/serve.ts`. In Playwright set `localStorage.tourSeen='1'`.
+- `npx vitest run` (251 tests). Do not pipe it into `tail`: that hides failures. Save the output to a file and grep for "Tests".
+- Local test: `PORT=8765 npx tsx scripts/serve.ts`, then stop it with `pkill -f scripts/serve.ts`. In Playwright set `localStorage.tourSeen='1'`. In a fresh container `data/` does not exist: make it and write `data/local-texts.json` (the sha1 of every `texts/**/*.txt`, as `scripts/localtexts.ts` does), or the server spends a very long time on its first start. Book rites in the URL: `?date=2026-12-24&view=office&rite=ambrosian`.
 - The user hates failed builds. Watch the build after each merge.
 
 ## Publishing (all via `gh api`; GraphQL does not work)
@@ -44,28 +45,33 @@ Order: "## Progress log" (just before "## To check"), "## To check" (points 1-51
 - The user's email is private.
 
 ## Where things are
-- Ambrosian: `web/js/rites/ambrosian*.js` (Mass, Vespers, Compline, Little Hours, calendar `ambrosian-day.js` and `ambrosian-days.js`). The book pages are in `web/js/bookrite.js`. Ambrosian and Sarum use the normal day page; the date chooses the Mass.
-- Slavonic: `web/js/rites/slavonic*.js`, Masses in `web/slavonic/slv-*.json`, the word list for the day page in `web/slavonic/dict.json` (2382 texts), matching in `web/js/slavonic-day.js`.
-- The scripts that built the Slavonic Masses lived in the old chat's scratch folder and are gone. To redo them: OCR of Vajs's 1927 Missal (archive.org scan), find each Mass by its date heading ("V dan 29 Sektebra") or by the Epistle and Gospel references, cut the sections (Introit, Collect, Epistle, Gradual, Gospel, Offertory, Secret, Communion, Postcommunion), and match each to the Divinum Officium Latin of the same part.
+- Ambrosian: `web/js/rites/ambrosian*.js` (Mass, Vespers, Compline, Little Hours, calendar `ambrosian-day.js` and `ambrosian-days.js`). Christmas Vespers in `web/ambrosian/vesp-nat1.json` and `vesp-nat2.json` (made by `scripts/py/ambnat.py`). The book pages are in `web/js/bookrite.js`. Ambrosian and Sarum use the normal day page; the date chooses the Mass.
+- Sarum: `web/js/rites/sarum*.js`; the calendar is `sarum-day.js` (date → Mass).
+- Liber Vesperalis 1939 on archive.org: `liber-vesperalis-ambrosiano_202603`; page images `https://archive.org/download/liber-vesperalis-ambrosiano_202603/page/nN.jpg`, book page P is image n(P+14). Its scan text is good for hymns and prayers, broken into syllables for chant: read chant from the images.
+- Slavonic: `web/js/rites/slavonic*.js`, Masses in `web/slavonic/slv-*.json`, the word list for the day page in `web/slavonic/dict.json` (3013 texts), matching in `web/js/slavonic-day.js`.
+- The scripts that built the Commons, votive and Dead Masses (15 Dec) are kept in `scripts/py/` (slvcut.py cuts the OCR, domatch.py matches to DO files, dotext.py reads DO, slvbuild.py builds the JSON, word list and menu, slvfix2.py fixes lost first letters; commap/votmap/defmap.json are the matches). The OCR is the djvu text of archive.org `rimski_misal_staroslavenski_1927` (Commons: lines 78594–82246; Our Lady and votive: 82246–86917; Dead: 88116–88905). The older scripts are gone. To redo them: OCR of Vajs's 1927 Missal (archive.org scan), find each Mass by its date heading ("V dan 29 Sektebra") or by the Epistle and Gospel references, cut the sections (Introit, Collect, Epistle, Gradual, Gospel, Offertory, Secret, Communion, Postcommunion), and match each to the Divinum Officium Latin of the same part.
 
-## State of the work (14 Dec 2026)
+## State of the work (15 Dec 2026)
 ### Ambrosian: about 65%
-Done: the whole Mass Proper (1954 Missal), the date picks the Mass on about 90% of days, Prime to None (Diurnum 1882), weekday Vespers, Compline.
+Done: the whole Mass Proper (1954 Missal), the date picks the Mass on about 90% of days, Prime to None (Diurnum 1882), weekday Vespers, Christmas Vespers (Liber Vesperalis 1939), Compline.
 Missing:
 - Matins and Lauds: no source.
-- The special Vespers of feasts and seasons: the Liber Vesperalis is in the user's Google Drive (file id 1Q-NZ7lMzr_RVooAXbeOS8nosReOmZvZW, 45 MB). Next step.
+- The Vespers of the other feasts and seasons: Liber Vesperalis on archive.org (see above), the same way as Christmas. Next step.
 - About 10 feast Masses with no text (1009, 1017, 1104 St Charles, 1121 Presentation, 1124, 0129, 0611 Barnabas, 0614 Basil, 0708, 0807, 0901), some Lent Sundays, and partial Masses (St Syrus has only its Preface).
-- The Office of the Dead (Drive file 1_l_mpaShcq0Qf10CiNuzacQHWtK1ApLY).
+- The Office of the Dead (Drive file 1_l_mpaShcq0Qf10CiNuzacQHWtK1ApLY, 67 MB: too big for the Drive tool; needs splitting under 10 MB).
 - The Calendarium ambrosianum 1950 in the Drive is images only (id 13KvhutThLwWSo7otVhWh8sJPZWEVK-oQ).
 
-### Slavonic: about 35%
-Done: the Ordinary, the Prefaces, 113 Masses (nearly all Sundays and main feasts, 54 saints added on 14 Dec), the day page shows Slavonic where it exists and Latin where it does not.
+### Slavonic: about 45%
+Done: the Ordinary, the Prefaces, 166 Masses (Sundays and main feasts, 54 saints, and since 15 Dec the Commons, the Masses of Our Lady, 21 votive Masses and the Masses for the dead). The day page shows Slavonic where it exists (saints of the Commons included) and Latin where it does not.
 Missing:
-- About 280 saints' Masses. Most use the Commons (martyrs, virgins, confessors and so on), which the script could not yet find in the scan. Do the Commons next.
-- Lent weekdays, votive Masses, Masses for the Dead.
-- The whole Office: no source. The user must supply a scan of a Glagolitic Breviary.
+- About 280 saints' own prayers (the day page now covers many of these days through the Commons).
+- Lent weekdays; the votive Masses of St Joseph and of the Passion.
+- The whole Office: no readable source (the 1683 Glagolitic Breviary on archive.org has no usable scan text).
 - Glagolitic and Cyrillic: the script switch exists but is not turned on.
-- Coverage against the Divinum Officium Latin: Sundays 86%, the whole season 55% by part; saints now about 28% of parts.
+
+### Sarum: about 45%
+Done: the Ordinary, the whole Proper of the Missal (OCR, not proofread), Compline, and since 15 Dec a calendar (the date chooses the Mass).
+Missing: proofreading against the page images; the Office beyond Compline (Procter and Wordsworth's Breviary, on archive.org).
 
 ## Open check items
-ROADMAP "To check" points 49 (Ambrosian Masses missing or partial), 50 (Ambrosian Little Hours "check" words) and 51 (the 54 new Slavonic saints: look for a wrong prayer, misread first words, and the titles I wrote where the scan was garbled).
+ROADMAP "To check" points 49 (Ambrosian Masses missing or partial), 50 (Ambrosian Little Hours "check" words), 51 (the 54 new Slavonic saints: look for a wrong prayer, misread first words, and the titles I wrote where the scan was garbled), 52 (Slavonic Commons, votive and Dead Masses), 53 (Ambrosian Christmas Vespers) and 54 (Sarum calendar).

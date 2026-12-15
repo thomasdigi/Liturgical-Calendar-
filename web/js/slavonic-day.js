@@ -56,11 +56,21 @@ function slavonicOf(X, text) {
 
 const RUBRIC = /<span class="rubric[^"]*"[^>]*>[^<]*<\/span>/g;
 /** A line: its leading red marks (℣. ℟. S. M., a reference), and its words without the red instructions inside it. */
+// The saint's name the day page adds after "N." in a prayer of the Common (src/day.ts, supplyNames).
+const SUPPLIED = /\s*<span class="supplied"[^>]*>[^<]*<\/span>/g;
 function split(html) {
   const [, lead, rest] = html.match(/^(\s*(?:<span class="rubric[^"]*"[^>]*>[^<]*<\/span>\s*)*)([\s\S]*)$/);
-  const text = rest.replace(/<span class="initial">([^<]*)<\/span>/g, '$1').replace(RUBRIC, ' ').replace(/<[^>]+>/g, '');
-  return { lead, rest, text, words: !!norm(text) };
+  const names = rest.match(SUPPLIED) ?? [];
+  const text = rest.replace(SUPPLIED, '').replace(/<span class="initial">([^<]*)<\/span>/g, '$1').replace(RUBRIC, ' ').replace(/<[^>]+>/g, '');
+  return { lead, rest, text, names, words: !!norm(text) };
 }
+// The Missal prints "I." (ime, name) where the Latin has "N.": the name goes after it, as in the Latin.
+const withNames = (v, names) => {
+  if (!names.length) return v;
+  let i = 0;
+  const out = v.replace(/\b(I\.(?:\s+i\s+I\.)?)/g, (m) => (i < names.length ? m + names[i++] : m));
+  return i ? out : `${v}${names.join('')}`;
+};
 // The Missal's own instructions inside a prayer, in brackets: in red, as the other instructions.
 const red = (v) => v.replace(/\([^)]*\)/g, (m) => `<span class="rubric">${m}</span>`);
 const withInitial = (rest, v) => red(/^\s*<span class="initial">/.test(rest) ? `<span class="initial">${v[0]}</span>${v.slice(1)}` : v);
@@ -78,14 +88,14 @@ function slavonicLines(X, lines) {
     if (!L[i].words) continue;
     words++;
     const v = slavonicOf(X, L[i].text);
-    if (v) { out[i] = L[i].lead + withInitial(L[i].rest, v); found++; continue; }
+    if (v) { out[i] = L[i].lead + withNames(withInitial(L[i].rest, v), L[i].names); found++; continue; }
     let text = L[i].text;
     for (let j = i + 1; j < Math.min(L.length, i + 10); j++) {
       if (!L[j].words) continue;
       text += ` ${L[j].text}`;
       const w = slavonicOf(X, text);
       if (!w) continue;
-      out[i] = L[i].lead + withInitial(L[i].rest, w);
+      out[i] = L[i].lead + withNames(withInitial(L[i].rest, w), L.slice(i, j + 1).flatMap((x) => x.names));
       for (let k = i + 1; k <= j; k++) if (L[k].words) { out[k] = L[k].lead; words++; found++; }
       found++; i = j;
       break;

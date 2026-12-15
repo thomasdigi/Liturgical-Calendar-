@@ -1054,4 +1054,7 @@ const VESP_DAYS = [['Dominica', 'Sunday'], ['Feria II', 'Monday'], ['Feria III',
 export const AMBROSIAN_OFFICE_1830 = [
   ...VESP_DAYS.map(([la, en], i) => [`vesp-${i}`, { la: `Ad Vesperas: ${la}`, en: `Vespers: ${en}` }, LV(`vesp-${i}`)]),
   ['completorium', { la: 'Completorium quotidianum', en: 'Daily Compline' }, COMPLETORIUM],
+  // Christmas Vespers from the Liber Vesperalis (1939), pp. 91–98, read from the page images; English is our own.
+  ['vesp-nat1', { la: 'In Nativitate Domini: Ad Vesperas I', en: 'Christmas: First Vespers' }, LV('vesp-nat1')],
+  ['vesp-nat2', { la: 'In Nativitate Domini: Ad Vesperas II', en: 'Christmas: Second Vespers' }, LV('vesp-nat2')],
 ];
