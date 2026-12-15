@@ -1185,5 +1185,9 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['§', { la: 'Ad Vesperas in Ascensione', en: 'Vespers of the Ascension' }],
   ['vesp-asc1', { la: 'In Ascensione Domini, ad Vesperas I', en: 'The Ascension, First Vespers' }, LV('vesp-asc1')],
   ['vesp-asc2', { la: 'In Ascensione Domini, ad Vesperas II', en: 'The Ascension, Second Vespers' }, LV('vesp-asc2')],
+  ['vesp-asc-dom', { la: 'Dominica post Ascensionem', en: 'Sunday after the Ascension' }, LV('vesp-asc-dom')],
+  ['vesp-lit1', { la: 'Feria II post Ascensionem, primo die Litaniarum', en: 'Monday after the Ascension, first day of the Litanies' }, LV('vesp-lit1')],
+  ['vesp-lit2', { la: 'Feria III post Ascensionem, secundo die Litaniarum', en: 'Tuesday after the Ascension, second day of the Litanies' }, LV('vesp-lit2')],
+  ['vesp-lit3', { la: 'Feria IV post Ascensionem, tertio die Litaniarum', en: 'Wednesday after the Ascension, third day of the Litanies' }, LV('vesp-lit3')],
   // </vesp-year>
 ];

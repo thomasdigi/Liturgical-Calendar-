@@ -186,3 +186,105 @@ Grant, we pray, almighty God, that the members of Your faithful may follow thith
 @ky
 @end
 ! On the weekdays that follow, until Pentecost (except the three Litany days and the feasts of Saints), the Office is as on the weekdays of the week after Low Sunday (p. 348).
+
+= vesp-asc-dom | Dominica post Ascensionem | Sunday after the Ascension | pp. 349–350 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Hallelujah. * Laudabo Dominum in vita mea, hallelujah: psallam Deo meo quamdiu ero. Hallelujah. | Hallelujah. * I will praise the Lord in my life, hallelujah: I will sing to my God as long as I shall be. Hallelujah.
+@use HIC_EST
+@dv
+@copy vesp-pa2-dom Responsorium_in_choro Psalmi
+@copy vesp-0 Psalmi Oratio
+@hall Psalmi Oratio_I
+# Oratio I | Prayer I
+[pd] Implorantes, Domine, misericordiam tuam populos fideles propitius intuere: ut, qui præter te alium non noverunt, tuis beneficiis glorientur.
+--
+Look kindly, O Lord, on the faithful peoples who implore Your mercy: that they who know no other but You may glory in Your benefits.
+@dv
+@maghead
+A Ego sum via, * veritas et vita: nemo venit ad Patrem nisi per me. Hallelujah, hallelujah, hallelujah, hallelujah, hallelujah. | I am the way, * the truth and the life: no man comes to the Father but by Me. Hallelujah, hallelujah, hallelujah, hallelujah, hallelujah.
+@mag
+@gp
+A Ego sum via, veritas et vita: nemo venit ad Patrem nisi per me. Hallelujah, hallelujah, hallelujah, hallelujah, hallelujah. | I am the way, the truth and the life: no man comes to the Father but by Me. Hallelujah, hallelujah, hallelujah, hallelujah, hallelujah.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Sancti nominis tui, Domine, timorem pariter et amorem fac nos habere perpetuum: quia numquam tua gubernatione destituis, quos in soliditate tuæ dilectionis instituis.
+--
+Make us, O Lord, to have at once a lasting fear and love of Your holy name: for You never leave without Your guidance those whom You establish in the firmness of Your love.
+@dv
+# Psallenda I | Psallenda I
+Clarifica me, Pater, * claritate quam habui, priusquam mundus fieret. Hallelujah.
+@use GPLA
+Clarifica me, Pater, claritate quam habui, priusquam mundus fieret. Hallelujah.
+--
+Glorify Me, O Father, * with the glory which I had before the world was. Hallelujah.
+@use GPEN
+Glorify Me, O Father, with the glory which I had before the world was. Hallelujah.
+@compl A
+@dv
+# Oratio III | Prayer III
+[pd] Tribue, quæsumus, omnipotens Deus: ut illuc redeat christianæ devotionis affectus, ubi tecum est nostra substantia.
+--
+Grant, we pray, almighty God, that the love of Christian devotion may return to where our nature is with You.
+@dv
+# Psallenda II | Psallenda II
+@use HALL_PSALL
+@compl B
+@dv
+@use PS_O4
+@dv
+@ky
+@tail
+! The three days that follow are the Litanies.
+
+= vesp-lit1 | Feria II post Ascensionem, primo die Litaniarum | Monday after the Ascension, first day of the Litanies | pp. 350–351 | day
+@base vesp-1
+! All of the common weekday (p. 13), except what follows. On the Litany days Hallelujah is not added.
+@replace Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Appropinquet oratio nostra * in conspectu tuo, Domine.
+℣. Intret postulatio nostra * in conspectu tuo, Domine.
+--
+℟. Let our prayer come near * in Your sight, O Lord.
+℣. Let our petition come in * in Your sight, O Lord.
+@end
+@replace Psallenda_(Responsorium_in_Baptisterio) Oratio_IV
+! After the prayer after the Magnificat, Vespers end with Kyrie eleison twelve times (p. 270), then “Benedicat”, etc.
+@ky12
+@tail
+@end
+@replace Oratio_IV
+@end
+
+= vesp-lit2 | Feria III post Ascensionem, secundo die Litaniarum | Tuesday after the Ascension, second day of the Litanies | p. 351 | day
+@base vesp-2
+! All of the common weekday (p. 18), except what follows. On the Litany days Hallelujah is not added.
+@replace Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Fiant aures tuæ intendentes * in orationem servi tui, Domine.
+℣. De profundis clamavi ad te, Domine: Domine, sint aures tuæ intendentes * in orationem servi tui, Domine.
+--
+℟. Let Your ears be attentive * to the prayer of Your servant, O Lord.
+℣. Out of the depths I have cried to You, O Lord: Lord, let Your ears be attentive * to the prayer of Your servant, O Lord.
+@end
+@replace Psallenda_(Responsorium_in_Baptisterio) Oratio_IV
+! After the prayer after the Magnificat, Vespers end with Kyrie eleison twelve times (p. 270), then “Benedicat”, etc.
+@ky12
+@tail
+@end
+@replace Oratio_IV
+@end
+
+= vesp-lit3 | Feria IV post Ascensionem, tertio die Litaniarum | Wednesday after the Ascension, third day of the Litanies | p. 352 | day
+@base vesp-3
+! All of the common weekday (p. 23). Today Vespers are said after the midday meal, at the usual hour, even when the Office is of the weekday. If the First Vespers of a Saint fall with these Vespers, the Vespers of the Saint are said.
+@replace Psallenda_(Responsorium_in_Baptisterio) Oratio_IV
+! After the prayer after the Magnificat, Vespers end with three Kyrie.
+@ky
+@tail
+@end
+@replace Oratio_IV
+@end
