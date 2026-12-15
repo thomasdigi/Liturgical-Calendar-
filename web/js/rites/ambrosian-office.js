@@ -29,6 +29,11 @@ export function ambrosianVespers(iso, has = () => true) {
   if (feast && has(feast)) return { id: feast, note: NOTES[feast] ?? [] };
   // The saints' own Vespers (Proper of the Saints): on the feast, even on a Sunday; First Vespers on the eve, unless
   // the eve is a Sunday (the Sunday keeps its Vespers: check).
+  // St Joseph (19 March): moved to the Monday after Low Sunday when it falls in Holy Week (p. 591); on a Sunday of
+  // Lent, to the Monday, like the Annunciation (check). First Vespers on the evening before, unless that is a Sunday.
+  const jos = josephDay(y);
+  if (t === jos && has('vesp-s0319')) return { id: 'vesp-s0319', note: [] };
+  if (t === jos - DAY && wd !== 0 && jos !== easter(y) + 9 * DAY && has('vesp-s0319a')) return { id: 'vesp-s0319a', note: [] };
   const own = SAINTS_OWN[md];
   if (own && has(own[0]) && !(own[1] === 'eve' && wd === 0)) return { id: own[0], note: NOTES[own[0]] ?? [] };
   const adv1 = sundayFrom(utc(y, 11, 12)), s6 = adv1 + 35 * DAY; // Sunday VI is 17-23 December
@@ -211,4 +216,15 @@ function saintCommon(t, has) {
   if (!pick) return null;
   const [s, n] = pick;
   return { id: `vesp-c-${s.common}${n}`, note: [`${n === 1 ? 'First' : 'Second'} Vespers of ${s.title}, from the Common of ${COMMON_NAMES[s.common]}: the proper parts the book gives for this saint are not here yet. (Which Vespers are said when two feasts meet is simplified here: check.)`] };
+}
+
+/** The day St Joseph is kept: 19 March, or the Monday after when it is a Sunday from Septuagesima on, or the
+ *  Monday after Low Sunday (the Tuesday, if the Annunciation is moved there too) when it falls in Holy Week. */
+function josephDay(y) {
+  const E = easter(y), t = utc(y, 3, 19), wd = new Date(t).getUTCDay();
+  if (t >= E - 7 * DAY && t <= E + 7 * DAY) {
+    const ann = utc(y, 3, 25);
+    return E + (ann >= E - 7 * DAY && ann <= E + 7 * DAY ? 9 : 8) * DAY;
+  }
+  return wd === 0 && t >= E - 63 * DAY ? t + DAY : t;
 }

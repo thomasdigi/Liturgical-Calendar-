@@ -1067,3 +1067,124 @@ A Virgin conceived the Word, * a Virgin she remained, a Virgin she bore the King
 A Virgin conceived the Word, a Virgin she remained, a Virgin she bore the King of all kings.
 @use NBVM_END
 @tail
+
+// St Joseph, 19 March (pp. 591–594).
+@def JOS_HYMN
+# Hymnus | Hymn
+Dignum canentes Angeli
+Carmen Josepho pangite,
+Qui dormienti Numinis
+Olim tulistis nuncia.
+Regina cæli jungitur
+Intacta Virgo Virgini,
+Dotata Solis lumine,
+Repleta Sancto Spiritu.
+Divinus Infans nascitur;
+Gestit Parens coercitum
+Vagire Verbum fasciis,
+Risumque flere Cælitum.
+Fuga jubetur præpeti
+Servare Numen, Angelo
+Paret monenti, Ægyptiis
+Lucem tenebris deferens.
+Regum creatus sanguine
+Pater Dei nutritius,
+Prolem Superni regiam
+In orbe Patris educat.
+Amissus inde quæritur
+Puer: repertus gaudium
+Reddit paternum: subditus
+Patris laborem sublevat.
+Astante demum Filio
+Sponsaque, lætus interit;
+Præsente Vita, funeris
+Vicem Josephus despicit.
+Te deprecamur, spiritus
+Defende nostros, corporum
+Ut liberati carcere
+Æterna vincla nesciant.
+Jesu, tibi sit gloria,
+Qui natus es de Virgine,
+Cum Patre et Almo Spiritu
+In sempiterna sæcula.
+Amen.
+--
+~
+@dv
+@enddef
+
+@def JOS_REST
+@copy vesp-c-conf1 Psalmi Oratio_I
+# Oratio I | Prayer I
+Sanctissimæ Genitricis tuæ Sponsi, quæsumus, Domine, meritis adjuvemur: ut, quod possibilitas nostra non obtinet, ejus nobis intercessione donetur. Qui vivis.
+--
+Help us, we beseech thee, O Lord, for the sake of the Husband of thy most holy Mother, that what we cannot for ourselves obtain, Thou mayest grant us at his petition. Who livest and reignest.
+@dv
+@copy vesp-c-conf1 Antiphona_et_Psalmus_111 Oratio_II
+# Oratio II | Prayer II
+Omnipotens, sempiterne Deus, qui beatissimum Confessorem tuum Joseph sacratissimæ Virginis Mariæ Sponsum mirabili providentia destinasti: præsta, quæsumus: ut nos quoque famuli tui, amborum meritis et intercessione suffulti, post divinæ gratiæ sponsalia in terris, beatissimo gloriæ connubio collocemur in cælis. Per Dominum.
+--
+~
+@dv
+@maghead
+A Joseph, fili David, * noli timere accipere Mariam conjugem tuam; quod enim in ea natum est, de Spiritu Sancto est. | Joseph, son of David, * fear not to take Mary your wife: for that which is conceived in her is of the Holy Ghost.
+@mag
+@gp
+A Joseph, fili David, noli timere accipere Mariam conjugem tuam; quod enim in ea natum est, de Spiritu Sancto est. | Joseph, son of David, fear not to take Mary your wife: for that which is conceived in her is of the Holy Ghost.
+@ky
+@dv
+# Oratio III | Prayer III
+Adesto nobis, quæsumus, misericors Deus: et intercedente beato Joseph Confessore, gratiæ tuæ circa nos propitiatus dona custodi. Per Dominum.
+--
+~
+@dv
+# Psallenda | Psallenda
+Joseph conturbatus est * de utero Virginis: Verbum caro factum est, et habitavit in nobis.
+@use GPLA
+Joseph conturbatus est de utero Virginis: Verbum caro factum est, et habitavit in nobis.
+--
+~
+
+! In Lent, “Te decet laus” is said in place of Hallelujah at the first Completorium (p. 594).
+@use SANCTI_TUI
+@dv
+# Oratio IV | Prayer IV
+Exaudi, Domine, famulos tuos toto tibi corde subjectos: ut eos, intercedente beato Joseph, Genitricis Filii tui Sponso, perpetuæ mortis casibus eripiens, gaudiis facias perfrui sempiternis. Per eumdem Dominum.
+--
+~
+@dv
+@ky
+@enddef
+
+= vesp-s0319a | In Festo S. Joseph Sponsi B. Mariæ V., ad Vesperas I | St Joseph, Spouse of the Blessed Virgin Mary, First Vespers | pp. 591–594 | eve
+@open
+! When the feast falls in Holy Week, it is moved to the Monday after Low Sunday, if that day is free of an Office of the same rank; the Office is then from the Common of a Confessor, except what is given here. In Paschaltide, Hallelujah is added at the end of the antiphons, the Psallenda and the Responsories (pp. 591–592).
+@copy vesp-c-apost1 Lucernarium Hymnus
+@use JOS_HYMN
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Misit Herodes rex ad perdendum Puerum. * Et non invenerunt eum: quia nuncius Domini apparuit Joseph, dicens: Vade in Ægyptum.
+℣. Ex Ægypto vocavi Filium meum; defuncti sunt enim qui quærebant animam pueri. * Et non invenerunt eum: quia nuncius Domini apparuit Joseph, dicens: Vade in Ægyptum.
+--
+℟. King Herod sent to destroy the Child. * And they found Him not: for the messenger of the Lord appeared to Joseph, saying: Go into Egypt.
+℣. Out of Egypt have I called my Son; for they are dead that sought the life of the child. * And they found Him not: for the messenger of the Lord appeared to Joseph, saying: Go into Egypt.
+@dv
+@use JOS_REST
+@tail
+
+= vesp-s0319 | In Festo S. Joseph Sponsi B. Mariæ V., ad Vesperas II | St Joseph, Spouse of the Blessed Virgin Mary, Second Vespers | p. 594 | day
+@open
+@use LUC_EXORTUM
+@dv
+# Antiphona in choro | Antiphon in choir
+A Lætabitur justus * in Domino, et sperabit in eo, et laudabuntur omnes recti corde. | The just shall rejoice * in the Lord, and shall hope in him: and all the upright in heart shall be praised.
+@dv
+@use JOS_HYMN
+# Responsorium post Hymnum | Responsory after the Hymn
+℟. Ex Ægypto vocavi Filium meum. * Defuncti sunt enim qui quærebant animam Pueri.
+℣. Angelus Domini apparuit Joseph, dicens: Surge, tolle Puerum et Matrem ejus, et vade in terram Israel. * Defuncti sunt enim qui quærebant animam Pueri.
+--
+℟. Out of Egypt have I called My Son. * For they are dead that sought the life of the Child.
+℣. The Angel of the Lord appeared to Joseph, saying: Arise, take the Child and His Mother, and go into the land of Israel. * For they are dead that sought the life of the Child.
+@dv
+@use JOS_REST
+@tail
