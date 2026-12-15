@@ -288,3 +288,173 @@ Grant, we pray, almighty God, that the love of Christian devotion may return to 
 @end
 @replace Oratio_IV
 @end
+
+@def VEXILLA_PASCH
+! Vexilla Regis (p. 261), with the verse “Paschale quæ fers gaudium”.
+# Hymnus | The Hymn
+Vexilla Regis prodeunt,
+Fulget Crucis mysterium,
+Qua Vita mortem pertulit,
+Et morte vitam reddidit.
+Figunt cruenti Numinis
+Clavi manus, vestigia:
+Redemptionis gratia
+Hic immolatur hostia.
+Post vulneratus impiæ
+Mucrone diro lanceæ:
+Ut nos lavaret crimine,
+Manavit unda et sanguine.
+Impleta sunt quæ concinit
+David fideli carmine,
+Dicendo nationibus:
+Regnavit a ligno Deus.
+Arbor decora et fulgida,
+Ornata Regis purpura:
+Electa digno stipite
+Tam sancta membra tangere.
+Beata, cujus brachiis
+Salus pependit sæculi:
+Statera facta est corporis,
+Tulitque prædam Tartari.
+O Crux, ave, spes unica,
+Paschale quæ fers gaudium:
+Piis adauge gratiam,
+Reisque dele crimina.
+Te, summa cæli Trinitas,
+Collaudet omnis spiritus;
+Quos per Crucis mysterium
+Salvas, tuere jugiter.
+Amen.
+--
+The banners of the King go forth,
+The mystery of the Cross shines out,
+On which Life suffered death,
+And by death gave back life.
+The nails of the bleeding God
+Pierce His hands and feet:
+For the grace of our redemption
+Here the Victim is offered.
+Then, wounded by the cruel
+And dreadful point of the lance,
+To wash us from our guilt
+He poured forth water and blood.
+Fulfilled is what David sang
+In his faithful song,
+Saying to the nations:
+God has reigned from the tree.
+O tree of beauty and of light,
+Adorned with the purple of the King,
+Chosen, a worthy trunk,
+To touch such holy limbs.
+Blessed tree, upon whose arms
+Hung the ransom of the world:
+It became the balance of His body,
+And took away the prey of hell.
+Hail, O Cross, our only hope,
+You who bring the joy of Easter:
+Increase grace in the devout,
+And blot out the sins of the guilty.
+Let every spirit praise You,
+O Trinity, most high in heaven;
+Those whom by the mystery of the Cross
+You save, guard for ever.
+Amen.
+@enddef
+
+@def CRUX_PSAL
+# Psallenda | Psallenda
+O Crux * benedicta, quæ sola fuisti digna portare Regem cælorum et Dominum. Hallelujah.
+@use GPLA
+O Crux benedicta, quæ sola fuisti digna portare Regem cælorum et Dominum. Hallelujah.
+--
+O blessed Cross, * which alone was worthy to bear the King and Lord of heaven. Hallelujah.
+@use GPEN
+O blessed Cross, which alone was worthy to bear the King and Lord of heaven. Hallelujah.
+@enddef
+
+= vesp-s0503 | In Festo Inventionis Sanctæ Crucis, ad Vesperas I | The Finding of the Holy Cross (3 May), First Vespers | pp. 353–357 | eve
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Ad vesperum * demoretur fletus, Domine, et ad matutinum lætitia. Hallelujah. | In the evening * weeping shall have place, O Lord, and in the morning gladness. Hallelujah.
+@use VEXILLA_PASCH
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Agnus Dei Christus immolatus est pro salute mundi. Nam de parentis protoplasti fraude facta condolens, quando pomi noxialis mortis morsu corruit, * Ipse lignum tunc notavit, damna ligni ut solveret. Hallelujah.
+℣. Christus factus est pro nobis obediens usque ad mortem, mortem autem crucis. * Ipse lignum tunc notavit, damna ligni ut solveret. Hallelujah.
+--
+℟. Christ the Lamb of God was sacrificed for the salvation of the world. For, grieving at the deceit done to our first parent, when by the bite of the deadly apple he fell into death, * He Himself then marked out the tree, to undo the harm of the tree. Hallelujah.
+℣. Christ became obedient for us unto death, even the death of the cross. * He Himself then marked out the tree, to undo the harm of the tree. Hallelujah.
+@dv
+# Psalmi | The Psalms
+A Crucem tuam * adoramus, Domine: et sanctam Resurrectionem tuam glorificamus. Hallelujah. | Your Cross * we adore, O Lord: and we glorify Your holy Resurrection. Hallelujah.
+@ps 66
+@ps 133
+@ps 116
+@gp
+A Crucem tuam adoramus, Domine: et sanctam Resurrectionem tuam glorificamus. Hallelujah. | Your Cross we adore, O Lord: and we glorify Your holy Resurrection. Hallelujah.
+@ky
+@dv
+# Oratio I | Prayer I
+[qv] Deus, qui in præclara salutiferæ Crucis Inventione passionis tuæ miracula suscitasti: concede: ut vitalis Ligni pretio æternæ vitæ suffragia consequamur.
+--
+O God, who in the glorious Finding of the saving Cross renewed the wonders of Your Passion: grant that by the price of the life-giving Wood we may obtain the help of eternal life.
+@dv
+# Antiphona et Psalmus 118 | Antiphon and Psalm 118
+A Adoramus * Crucem tuam, et signum de Cruce tua: et qui crucifixus es, virtutem. Hallelujah. | We adore * Your Cross, and the sign of Your Cross: and the power of You who were crucified. Hallelujah.
+@ps 118:25-32
+@gp
+A Adoramus Crucem tuam, et signum de Cruce tua: et qui crucifixus es, virtutem. Hallelujah. | We adore Your Cross, and the sign of Your Cross: and the power of You who were crucified. Hallelujah.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Adesto familiæ tuæ, clementissime Deus: ut in adversis et prosperis preces ejus exaudias, et nefarias adversariorum insidias per vexillum sanctæ Crucis digneris conterere; ut perennis gaudii salutem possit, te protegente, mereri.
+--
+Be present to Your household, most merciful God: hear its prayers in adversity and in prosperity, and deign to crush the wicked snares of its enemies by the standard of the holy Cross; that under Your protection it may deserve the salvation of everlasting joy.
+@dv
+@maghead
+A Chirographum decreti * quod erat contrarium nobis, affigens Cruci, et expolians Principatus et Potestates, traduxit confidenter, palam triumphans illos in semetipso. Hallelujah. | The handwriting of the decree * that was against us He fastened to the Cross, and, despoiling the Principalities and Powers, He made a show of them confidently, openly triumphing over them in Himself. Hallelujah.
+@mag
+@gp
+A Chirographum decreti quod erat contrarium nobis, affigens Cruci, et expolians Principatus et Potestates, traduxit confidenter, palam triumphans illos in semetipso. Hallelujah. | The handwriting of the decree that was against us He fastened to the Cross, and, despoiling the Principalities and Powers, He made a show of them confidently, openly triumphing over them in Himself. Hallelujah.
+@ky
+@dv
+# Oratio III | Prayer III
+[pee] Deus, qui Unigeniti tui Domini nostri Jesu Christi pretioso sanguine humanum genus redimere dignatus es, concede propitius: ut, qui ad adorandam vivificam ejus Crucem adveniunt, a peccatorum suorum nexibus liberentur.
+--
+O God, who deigned to redeem mankind by the precious blood of Your Only-begotten, our Lord Jesus Christ: mercifully grant that those who come to adore His life-giving Cross may be set free from the bonds of their sins.
+@dv
+@use CRUX_PSAL
+@compl B
+@dv
+# Oratio IV | Prayer IV
+[pd] Adesto nobis, Domine, Deus noster: et quos sanctæ Crucis lætari fecisti honore, ejus quoque perpetuis defende subsidiis.
+--
+Be present to us, O Lord our God: and those whom You have made to rejoice in the honour of the holy Cross, defend also by its unfailing help.
+@dv
+@ky
+! Commemoration of St Athanasius, Bishop, Confessor and Doctor, as on 2 May in the Proper of the Saints.
+@tail
+
+= vesp-s0503-2 | In Festo Inventionis Sanctæ Crucis, ad Vesperas II | The Finding of the Holy Cross (3 May), Second Vespers | p. 357 | day
+@base vesp-s0503
+! All as at First Vespers, except what follows.
+@replace Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Nos autem gloriari oportet in Cruce Domini nostri Jesu Christi, in quo est salus, vita et resurrectio nostra: * Per quem salvati et liberati sumus. Hallelujah.
+℣. Tuam Crucem adoramus, Domine, et recolimus tuam gloriosam passionem. * Per quem salvati et liberati sumus. Hallelujah.
+--
+℟. But it behoves us to glory in the Cross of our Lord Jesus Christ, in whom is our salvation, life and resurrection: * By whom we are saved and set free. Hallelujah.
+℣. We adore Your Cross, O Lord, and we recall Your glorious Passion. * By whom we are saved and set free. Hallelujah.
+@dv
+@end
+@replace Oratio_IV Conclusio
+# Oratio IV | Prayer IV
+[pd] Adesto nobis, Domine, Deus noster: et quos sanctæ Crucis lætari fecisti honore, ejus quoque perpetuis defende subsidiis.
+--
+Be present to us, O Lord our God: and those whom You have made to rejoice in the honour of the holy Cross, defend also by its unfailing help.
+@dv
+@ky
+! Commemorations of St Venerius, Bishop and Confessor, and of St Gothard, Bishop and Confessor, as on 4 May in the Proper of the Saints.
+@end
