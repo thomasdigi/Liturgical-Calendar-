@@ -1237,5 +1237,7 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-pded3', { la: 'Dominica III post Dedicationem', en: 'The Third Sunday after the Dedication' }, LV('vesp-pded3')],
   ['vesp-rex1', { la: 'In Festo D. N. Jesu Christi Regis, ad Vesperas I', en: 'Our Lord Jesus Christ the King (last Sunday of October), First Vespers' }, LV('vesp-rex1')],
   ['vesp-rex2', { la: 'In Festo D. N. Jesu Christi Regis, ad Vesperas II', en: 'Our Lord Jesus Christ the King (last Sunday of October), Second Vespers' }, LV('vesp-rex2')],
+  ['vesp-deda1', { la: 'In Anniversario Dedicationis propriæ Ecclesiæ, ad Vesperas I', en: 'The Anniversary of the Dedication of a Church, First Vespers' }, LV('vesp-deda1')],
+  ['vesp-deda2', { la: 'In Anniversario Dedicationis propriæ Ecclesiæ, ad Vesperas II', en: 'The Anniversary of the Dedication of a Church, Second Vespers' }, LV('vesp-deda2')],
   // </vesp-year>
 ];

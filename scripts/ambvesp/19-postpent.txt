@@ -2205,9 +2205,9 @@ Amen.
 
 @def DED_O
 # Oratio V | Prayer V
-[pd] Domum tuam, quæsumus, Domine, clementer ingredere: et in tuorum cordibus fidelium perpetuam tibi constitue mansionem.
+[pd] Domum tuam, quæsumus, Domine, clementer ingredere: et in tuorum cordibus fidelium perpetuam tibi construe mansionem.
 --
-Enter Your house mercifully, we beseech You, O Lord: and make for Yourself a lasting dwelling in the hearts of Your faithful.
+Enter Your house mercifully, we beseech You, O Lord: and build for Yourself a lasting dwelling in the hearts of Your faithful.
 @enddef
 
 = vesp-ded1 | In Dedicatione Ecclesiæ Majoris, ad Vesperas I | The Dedication of the Cathedral, First Vespers | pp. 415–421 | eve
@@ -2729,4 +2729,161 @@ We beseech You, O Lord, that we who glory under the standards of Christ the King
 @dv
 @ky
 ! Commemorations, if any, are made here.
+@tail
+
+// Anniversary of the Dedication of a church (pp. 433–439)
+@def DEDA_O1
+# Oratio I | Prayer I
+[pd] Deus, qui loca nomini tuo dicata sanctificas: effunde super hanc orationis domum gratiam tuam: ut ab omnibus hic te invocantibus auxilium tuæ misericordiæ sentiatur.
+--
+O God, who sanctify the places dedicated to Your name: pour out Your grace upon this house of prayer; that all who call upon You here may feel the help of Your mercy.
+@enddef
+@def DEDA_O2
+# Oratio II | Prayer II
+[pd] Populum tuum, Domine, propitius intuere: et in templo nomini tuo ædificato tuam pietatem invocantes, miserationis tuæ potiantur auxilio.
+--
+Look mercifully, O Lord, upon Your people: and grant that, calling upon Your kindness in the temple built to Your name, they may obtain the help of Your mercy.
+@enddef
+@def DEDA_O3
+# Oratio III | Prayer III
+[pd] Domum tuam, quæsumus, Domine, continuis auge subsidiis: eamque de lapidibus vivis ita semper ædifica, ut eam in perpetuum possidere digneris.
+--
+Increase Your house, we beseech You, O Lord, with constant help: and so build it up always of living stones, that You may deign to possess it for ever.
+@enddef
+@def DEDA_O4
+# Oratio IV | Prayer IV
+[pd] Deus, qui nobis per singulos annos hujus sancti templi tui consecrationis reparas diem, et sacris semper mysteriis repræsentas incolumes: exaudi preces populi tui, et præsta: ut quisquis hoc templum beneficia petiturus ingreditur, cuncta se impetrasse lætetur.
+--
+O God, who each year renew for us the day of the consecration of this Your holy temple, and bring us safe again to the sacred mysteries: hear the prayers of Your people, and grant that whoever enters this temple to ask for blessings may rejoice to have obtained them all.
+@enddef
+@def DEDA_TEMPLUM
+Templum Domini * sanctum, Dei cultura est, Dei ædificatio.
+℣. Gloria Patri, et Filio, et Spiritui Sancto.
+℟. Sicut erat in principio, et nunc, et semper, et in sæcula sæculorum. Amen.
+Templum Domini sanctum, Dei cultura est, Dei ædificatio.
+--
+The temple of the Lord * is holy; it is God's husbandry, God's building.
+℣. Glory be to the Father, and to the Son, and to the Holy Spirit.
+℟. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+The temple of the Lord is holy; it is God's husbandry, God's building.
+@enddef
+
+= vesp-deda1 | In Anniversario Dedicationis propriæ Ecclesiæ, ad Vesperas I | The Anniversary of the Dedication of a Church, First Vespers | pp. 433–435 | eve
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Fundamenta ejus * in montibus sanctis: diligit Dominus portas Sion super omnia tabernacula Jacob. | Her foundations * are in the holy mountains: the Lord loves the gates of Sion above all the tabernacles of Jacob.
+@dv
+@use DED_HYMN
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Super muros tuos, Jerusalem, posui custodes: * Tota die et nocte non cessabunt laudare nomen Domini Dei sui.
+℣. Lauda, Jerusalem, Dominum: lauda Deum tuum, Sion. * Tota die et nocte non cessabunt laudare nomen Domini Dei sui.
+--
+℟. Upon your walls, O Jerusalem, I have set watchmen: * All the day and all the night they shall not cease to praise the name of the Lord their God.
+℣. Praise the Lord, O Jerusalem: praise your God, O Sion. * All the day and all the night they shall not cease to praise the name of the Lord their God.
+@dv
+# Psalmi | The Psalms
+A Domum tuam * decet sancta, Domine, in longitudinem dierum. | Holiness * befits Your house, O Lord, unto length of days.
+@ps 92
+@ps 133
+@ps 116
+@gp
+A Domum tuam decet sancta, Domine, in longitudinem dierum. | Holiness befits Your house, O Lord, unto length of days.
+@ky
+@dv
+@use DEDA_O1
+@dv
+# Antiphona et Psalmus 121 | Antiphon and Psalm 121
+A Stantes erant * pedes nostri in atriis tuis, Jerusalem. | Our feet * were standing in your courts, O Jerusalem.
+@ps 121
+@gp
+A Stantes erant pedes nostri in atriis tuis, Jerusalem. | Our feet were standing in your courts, O Jerusalem.
+@ky
+@dv
+@use DEDA_O2
+@dv
+@maghead
+A Domus enim mea, * dicit Dominus, domus orationis vocabitur. | For My house, * says the Lord, shall be called a house of prayer.
+@mag
+@gp
+A Domus enim mea, dicit Dominus, domus orationis vocabitur. | For My house, says the Lord, shall be called a house of prayer.
+@ky
+@dv
+@use DEDA_O3
+@dv
+# Psallenda | Psallenda
+@use DEDA_TEMPLUM
+@compl B
+@dv
+@use DEDA_O4
+@dv
+@ky
+@tail
+
+= vesp-deda2 | In Anniversario Dedicationis propriæ Ecclesiæ, ad Vesperas II | The Anniversary of the Dedication of a Church, Second Vespers | pp. 435–439 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Sanctificavit * Dominus tabernaculum suum: Deus in medio ejus, non commovebitur. | The Lord * has sanctified His own tabernacle: God is in the midst of it, it shall not be moved.
+@dv
+@use DED_HYMN
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Unam petii a Domino, hanc requiram: * Ut inhabitem in domo Domini omnibus diebus vitæ meæ.
+℣. Si consistant adversum me castra, non timebit cor meum: et si insurgat in me prælium, in hoc ego sperabo. * Ut inhabitem in domo Domini omnibus diebus vitæ meæ.
+--
+℟. One thing I have asked of the Lord, this will I seek after: * That I may dwell in the house of the Lord all the days of my life.
+℣. If armies in camp should stand together against me, my heart shall not fear: if a battle should rise up against me, in this will I be confident. * That I may dwell in the house of the Lord all the days of my life.
+@dv
+# Psalmi | The Psalms
+A Replebimur * in bonis domus tuæ: quia sanctum est templum tuum, Domine. | We shall be filled * with the good things of Your house: for Your temple is holy, O Lord.
+@ps 64
+@ps 133
+@ps 116
+@gp
+A Replebimur in bonis domus tuæ: quia sanctum est templum tuum, Domine. | We shall be filled with the good things of Your house: for Your temple is holy, O Lord.
+@ky
+@dv
+@use DEDA_O1
+@dv
+# Antiphona et Psalmus 83 | Antiphon and Psalm 83
+A Beati * qui habitant in domo tua, Domine. | Blessed are they * that dwell in Your house, O Lord.
+@ps 83
+@gp
+A Beati qui habitant in domo tua, Domine. | Blessed are they that dwell in Your house, O Lord.
+@ky
+@dv
+@use DEDA_O2
+@dv
+@maghead
+A Zachæus * ascendit in arborem, ut transeuntem videret Dominum. Zachæe, festinans descende, quia hodie in domo tua oportet me manere. | Zacchæus * climbed up into a tree, to see the Lord as He passed by. Zacchæus, make haste and come down, for this day I must abide in your house.
+@mag
+@gp
+A Zachæus ascendit in arborem, ut transeuntem videret Dominum. Zachæe, festinans descende, quia hodie in domo tua oportet me manere. | Zacchæus climbed up into a tree, to see the Lord as He passed by. Zacchæus, make haste and come down, for this day I must abide in your house.
+@ky
+@dv
+@use DEDA_O3
+@dv
+# Psallenda I | Psallenda I
+@use DEDA_TEMPLUM
+@compl A
+@dv
+@use DEDA_O4
+@dv
+# Psallenda II | Psallenda II
+Domine, * Deus Israel, sint oculi tui aperti super domum istam, in qua ædificatum est altare nomini tuo.
+@use GPLA
+Domine, Deus Israel, sint oculi tui aperti super domum istam, in qua ædificatum est altare nomini tuo.
+--
+O Lord, * God of Israel, let Your eyes be open upon this house, in which an altar has been built to Your name.
+@use GPEN
+O Lord, God of Israel, let Your eyes be open upon this house, in which an altar has been built to Your name.
+@compl B
+@dv
+@use DED_O
+@dv
+@ky
 @tail
