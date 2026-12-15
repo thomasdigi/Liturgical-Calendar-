@@ -1924,3 +1924,177 @@ Brethren, let us have one heart in God, and one soul. Author of peace, eternal K
 @copy vesp-0 Psallenda_II Conclusio +4
 @ky
 @tail
+
+// The Exaltation of the Holy Cross, 14 September (pp. 411–412)
+@def VEXILLA_EXALT
+! Vexilla Regis (p. 261; check the verse), with the verse “In hac triumphi gloria”.
+# Hymnus | The Hymn
+Vexilla Regis prodeunt,
+Fulget Crucis mysterium,
+Qua Vita mortem pertulit,
+Et morte vitam reddidit.
+Figunt cruenti Numinis
+Clavi manus, vestigia:
+Redemptionis gratia
+Hic immolatur hostia.
+Post vulneratus impiæ
+Mucrone diro lanceæ:
+Ut nos lavaret crimine,
+Manavit unda et sanguine.
+Impleta sunt quæ concinit
+David fideli carmine,
+Dicendo nationibus:
+Regnavit a ligno Deus.
+Arbor decora et fulgida,
+Ornata Regis purpura:
+Electa digno stipite
+Tam sancta membra tangere.
+Beata, cujus brachiis
+Salus pependit sæculi:
+Statera facta est corporis,
+Tulitque prædam Tartari.
+O Crux, ave, spes unica,
+In hac triumphi gloria
+Piis adauge gratiam,
+Reisque dele crimina.
+Te, summa cæli Trinitas,
+Collaudet omnis spiritus;
+Quos per Crucis mysterium
+Salvas, tuere jugiter.
+Amen.
+--
+The banners of the King go forth,
+The mystery of the Cross shines out,
+On which Life suffered death,
+And by death gave back life.
+The nails of the bleeding God
+Pierce His hands and feet:
+For the grace of our redemption
+Here the Victim is offered.
+Then, wounded by the cruel
+And dreadful point of the lance,
+To wash us from our guilt
+He poured forth water and blood.
+Fulfilled is what David sang
+In his faithful song,
+Saying to the nations:
+God has reigned from the tree.
+O tree of beauty and of light,
+Adorned with the purple of the King,
+Chosen, a worthy trunk,
+To touch such holy limbs.
+Blessed tree, upon whose arms
+Hung the ransom of the world:
+It became the balance of His body,
+And took away the prey of hell.
+Hail, O Cross, our only hope,
+In this glory of triumph
+Increase grace in the devout,
+And blot out the sins of the guilty.
+Let every spirit praise You,
+O Trinity, most high in heaven;
+Those whom by the mystery of the Cross
+You save, guard for ever.
+Amen.
+@enddef
+
+@def CRUX_PSAL_W
+! The book gives “O Crux benedicta” (p. 356) with no change: the Hallelujah is left out outside Easter time (check).
+# Psallenda | Psallenda
+O Crux * benedicta, quæ sola fuisti digna portare Regem cælorum et Dominum.
+@use GPLA
+O Crux benedicta, quæ sola fuisti digna portare Regem cælorum et Dominum.
+--
+O blessed Cross, * which alone was worthy to bear the King and Lord of heaven.
+@use GPEN
+O blessed Cross, which alone was worthy to bear the King and Lord of heaven.
+@enddef
+
+= vesp-s0914 | In Festo Exaltationis Sanctæ Crucis, ad Vesperas I | The Exaltation of the Holy Cross (14 September), First Vespers | pp. 411–412 | eve
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Ad vesperum * demoretur fletus, Domine, et ad matutinum lætitia. | In the evening * weeping shall have place, O Lord, and in the morning gladness.
+@use VEXILLA_EXALT
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Agnus Dei Christus immolatus est pro salute mundi. Nam de parentis protoplasti fraude facta condolens, quando pomi noxialis mortis morsu corruit, * Ipse lignum tunc notavit, damna ligni ut solveret.
+℣. Christus factus est pro nobis obediens usque ad mortem, mortem autem crucis. * Ipse lignum tunc notavit, damna ligni ut solveret.
+--
+℟. Christ the Lamb of God was sacrificed for the salvation of the world. For, grieving at the deceit done to our first parent, when by the bite of the deadly apple he fell into death, * He Himself then marked out the tree, to undo the harm of the tree.
+℣. Christ became obedient for us unto death, even the death of the cross. * He Himself then marked out the tree, to undo the harm of the tree.
+@dv
+# Psalmi | The Psalms
+A Crucem tuam * adoramus, Domine: et sanctam Resurrectionem tuam glorificamus. | Your Cross * we adore, O Lord: and we glorify Your holy Resurrection.
+@ps 66
+@ps 133
+@ps 116
+@gp
+A Crucem tuam adoramus, Domine: et sanctam Resurrectionem tuam glorificamus. | Your Cross we adore, O Lord: and we glorify Your holy Resurrection.
+@ky
+@dv
+# Oratio I | Prayer I
+[pd] Deus, qui hodierna die nos Exaltatione sanctæ Crucis annua solemnitate lætificas: præsta, quæsumus: ut, cujus mysterium in terra cognovimus, ejus redemptionis præmia mereamur.
+--
+O God, who on this day gladden us by the yearly feast of the Exaltation of the holy Cross: grant, we beseech You, that we who have known its mystery on earth may deserve the rewards of its redemption.
+@dv
+# Antiphona et Psalmus 118 | Antiphon and Psalm 118
+A Adoramus * Crucem tuam, et signum de Cruce tua: et qui crucifixus es, virtutem. | We adore * Your Cross, and the sign of Your Cross: and the power of You who were crucified.
+@ps 118:25-32
+@gp
+A Adoramus Crucem tuam, et signum de Cruce tua: et qui crucifixus es, virtutem. | We adore Your Cross, and the sign of Your Cross: and the power of You who were crucified.
+@ky
+@dv
+# Oratio II | Prayer II
+[qv] Deus, qui in præclara salutiferæ Crucis Exaltatione passionis tuæ miracula suscitasti: concede: ut vitalis Ligni pretio æternæ vitæ suffragia consequamur.
+--
+O God, who in the glorious Exaltation of the saving Cross renewed the wonders of Your Passion: grant that by the price of the life-giving Wood we may obtain the help of eternal life.
+@dv
+@maghead
+A Nos autem * gloriari oportet in Cruce Domini nostri Jesu Christi. | But it behoves us * to glory in the Cross of our Lord Jesus Christ.
+@mag
+@gp
+A Nos autem gloriari oportet in Cruce Domini nostri Jesu Christi. | But it behoves us to glory in the Cross of our Lord Jesus Christ.
+@ky
+@dv
+# Oratio III | Prayer III
+[pe] Deus, qui Unigeniti tui Domini nostri Jesu Christi pretioso sanguine humanum genus redimere dignatus es, concede propitius: ut, qui ad adorandam vivificam ejus Crucem adveniunt, a peccatorum suorum nexibus liberentur.
+--
+O God, who deigned to redeem mankind by the precious blood of Your Only-begotten, our Lord Jesus Christ: mercifully grant that those who come to adore His life-giving Cross may be set free from the bonds of their sins.
+@dv
+@use CRUX_PSAL_W
+@compl B
+@dv
+# Oratio IV | Prayer IV
+[pd] Adesto nobis, Domine, Deus noster: et quos sanctæ Crucis lætari fecisti honore, ejus quoque perpetuis defende subsidiis.
+--
+Be present to us, O Lord our God: and those whom You have made to rejoice in the honour of the holy Cross, defend also by its unfailing help.
+@dv
+@ky
+@tail
+
+= vesp-s0914-2 | In Festo Exaltationis Sanctæ Crucis, ad Vesperas II | The Exaltation of the Holy Cross (14 September), Second Vespers | p. 412 | day
+@base vesp-s0914
+! All as at First Vespers, except what follows.
+@replace Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Nos autem gloriari oportet in Cruce Domini nostri Jesu Christi, in quo est salus, vita et resurrectio nostra: * Per quem salvati et liberati sumus.
+℣. Tuam Crucem adoramus, Domine, et recolimus tuam gloriosam passionem. * Per quem salvati et liberati sumus.
+--
+℟. But it behoves us to glory in the Cross of our Lord Jesus Christ, in whom is our salvation, life and resurrection: * By whom we are saved and set free.
+℣. We adore Your Cross, O Lord, and we recall Your glorious Passion. * By whom we are saved and set free.
+@dv
+@end
+@replace Conclusio
+! Commemoration of the Seven Sorrows of the Blessed Virgin Mary, as on 15 September (check which antiphon is said).
+@compl B
+@dv
+# Oratio | Prayer
+[pe] Æterne, omnipotens Pater, qui Unigeniti Filii tui passioni dilectissimam ejus Matrem adstare voluisti: preces populorum tuorum propitiatus exaudi: et quos ad ipsius beatæ Mariæ Virginis transfixionem devote recolendam evocasti, ejusdem gaudiorum tribuas esse consortes.
+--
+Eternal, almighty Father, who willed that the most beloved Mother of Your Only-begotten Son should stand by at His Passion: mercifully hear the prayers of Your peoples; and grant that those whom You have called to recall with devotion the piercing of the soul of the blessed Virgin Mary may share in her joys.
+@dv
+@ky
+@tail
+@end

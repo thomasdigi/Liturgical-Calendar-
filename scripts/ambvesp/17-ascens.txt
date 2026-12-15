@@ -421,7 +421,7 @@ A Chirographum decreti quod erat contrarium nobis, affigens Cruci, et expolians 
 @ky
 @dv
 # Oratio III | Prayer III
-[pee] Deus, qui Unigeniti tui Domini nostri Jesu Christi pretioso sanguine humanum genus redimere dignatus es, concede propitius: ut, qui ad adorandam vivificam ejus Crucem adveniunt, a peccatorum suorum nexibus liberentur.
+[pe] Deus, qui Unigeniti tui Domini nostri Jesu Christi pretioso sanguine humanum genus redimere dignatus es, concede propitius: ut, qui ad adorandam vivificam ejus Crucem adveniunt, a peccatorum suorum nexibus liberentur.
 --
 O God, who deigned to redeem mankind by the precious blood of Your Only-begotten, our Lord Jesus Christ: mercifully grant that those who come to adore His life-giving Cross may be set free from the bonds of their sins.
 @dv
