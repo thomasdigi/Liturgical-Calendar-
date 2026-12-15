@@ -77,7 +77,8 @@ describe('Mass propers', () => {
 
 describe('versions', () => {
   // DO silently uses its default version for a name it doesn't know, so check each one took.
-  it.each(VERSIONS.map((v) => [v.id, v.office, v.mass] as const))('%s renders as itself', async (id, office, mass) => {
+  // (op1954 and op1909 are not DO's: test/opold.test.ts)
+  it.each(VERSIONS.filter((v) => !['op1954', 'op1909'].includes(v.id)).map((v) => [v.id, v.office, v.mass] as const))('%s renders as itself', async (id, office, mass) => {
     expect((await page('2026-12-08', 'lauds', id)).versionShown).toBe(office);
     // The Office only (Monastic); Dominican: test/dominican.test.ts; Cistercian: test/cistercian.test.ts
     if (!mass || id === 'op1962' || id === 'c1951' || id === 'cav') return;

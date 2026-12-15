@@ -63,6 +63,21 @@ export const VERSIONS = [
     mass: 'Ordo Praedicatorum Dominican 1962',
   },
   {
+    id: 'op1954',
+    label: 'Dominican 1954',
+    // Not from DO: the Office of the Dominican Breviary before 1955, from dominicanrite.com's Latin with DO's
+    // translations matched line by line (src/opold.ts, scripts/py/opold.py). Office only, 1 Nov 2026 – 31 Dec 2027.
+    office: 'Ordo Praedicatorum - 1954 (dominicanrite.com)',
+    mass: null,
+  },
+  {
+    id: 'op1909',
+    label: 'Dominican 1909',
+    // As op1954, from the Breviary of 1909 (Cormier).
+    office: 'Ordo Praedicatorum - 1909 (dominicanrite.com)',
+    mass: null,
+  },
+  {
     id: 'm1963',
     label: 'Monastic 1963',
     office: 'Monastic - 1963',

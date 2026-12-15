@@ -39,6 +39,7 @@ import { buildIcs } from '../src/ical.ts';
 import { buildVotiveMass, VOTIVE_MASSES } from '../src/votivemass.ts';
 import { languageOffers } from '../src/config.ts';
 import { refreshForLocalTexts, useLocalTexts } from './localtexts.ts';
+import { isOldOP, oldOPHeader } from '../src/opold.ts';
 
 const args = process.argv.slice(2);
 const FLAGS = ['--calendar', '--version', '--lang', '--votive', '--combos', '--tolerate'];
@@ -114,6 +115,8 @@ async function runAll(jobs: Job[]) {
   await Promise.all(
     Array.from({ length: workers }, async () => {
       for (let job = queue.shift(); job; job = queue.shift()) {
+        // The Dominican Office of 1954 and 1909 exists only for the days stored (src/opold.ts): others are skipped.
+        if (isOldOP(job.version) && !oldOPHeader(job.date, job.version).title) { done++; continue; }
         try {
           if (!refresh && existsSync(indexPath(job.date, job.calendar, job.version, job.lang))) reused++;
           const day = await getDay(job.date, job.calendar, job.version, job.lang, { refresh });

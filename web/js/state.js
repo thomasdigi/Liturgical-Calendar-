@@ -103,7 +103,7 @@ export const chantAvailable = () => state.view === 'office' && state.office === 
 export const chanting = () => state.chant && chantAvailable() && !state.compare && !slavonicOn();
 /** The Dominican and Cistercian texts of this app are in Latin and English only: in another language, the Latin alone. */
 export const cistercianLatinOnly = () =>
-  shownLangId() !== 'en' && (state.version === 'op1962' || (state.view === 'mass' && ['c1951', 'cav'].includes(state.version)));
+  shownLangId() !== 'en' && (['op1962', 'op1954', 'op1909'].includes(state.version) || (state.view === 'mass' && ['c1951', 'cav'].includes(state.version)));
 export const shownDisplay = () => (slavonicOn() ? (state.slvMode === 'slv' ? 'latin' : 'both') : chanting() || cistercianLatinOnly() ? 'latin' : state.display);
 
 /**
@@ -114,6 +114,7 @@ export const shownDisplay = () => (slavonicOn() ? (state.slvMode === 'slv' ? 'la
  */
 export function rubricsFor(ver = state.version) {
   if (ver === 'op1962') return ['rubrics-op-mass', 'kalendar-op'];
+  if (ver === 'op1954' || ver === 'op1909') return ['kalendar-op'];
   if (ver === 'c1951' || ver === 'cav') return [];
   if (ver === 'm1963') return ['rubrics-mass', 'rubrics-monastic'];
   // Before 1955 the Mass followed the Rubricae generales Missalis (with the Additiones of 1920 from 1920 on),
@@ -134,7 +135,7 @@ export const showFull = () => state.massMode === 'full' && fullAvailable();
 export const viewName = () => (state.view === 'mass' ? 'the Mass' : 'the Divine Office');
 
 /** The rite of a version: the Dominican and Cistercian have their own; the others are Roman. */
-export const RITE_OF = { op1962: 'dominican', c1951: 'cistercian', cav: 'cistercian' };
+export const RITE_OF = { op1962: 'dominican', op1954: 'dominican', op1909: 'dominican', c1951: 'cistercian', cav: 'cistercian' };
 export const riteOf = (v) => RITE_OF[v] ?? 'roman';
 /** The Roman rite in Slavonic: chosen in the Rite menu, and a Roman version. */
 export const slavonicOn = () => state.slavonic && riteOf(state.version) === 'roman';

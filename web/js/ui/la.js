@@ -377,6 +377,8 @@ export default {
  "The Latin and the translation in two columns": "Textus Latinus et versio duabus columnis",
  "Tridentine 1570": "Tridentinum 1570",
  "Dominican 1962": "Ordo Praedicatorum 1962",
+ "Dominican 1954": "Ordo Praedicatorum 1954",
+ "Dominican 1909": "Ordo Praedicatorum 1909",
  "Monastic 1963": "Monasticum 1963",
  "Cistercian 1951": "Cisterciense 1951",
  "Cistercian (Mariawald)": "Cisterciense (Altovadense)",

@@ -1,0 +1,92 @@
+# The Dominican Office of 1954 and 1909
+
+Written 15 Dec 2026. Two new versions under Rite → Dominican: **Dominican 1954** and **Dominican 1909**, beside
+Dominican 1962. Office only (no Mass).
+
+## Step A — done (15 Dec)
+
+**What it is.** Every Hour (Matins to Compline) of every day from 1 November 2026 to 31 December 2027, in both
+versions, as dominicanrite.com gives it. Outside those dates the app says it has no texts for the day.
+
+**How it is made.**
+1. dominicanrite.com serves each day as a ready-made file (`data/office/YYYY/MM-DD.json` for 1954,
+   `data/office1909/...` for 1909) that points into a shared store of texts (`common.json`, `psalter/*.json`).
+   These were downloaded once, slowly (one file at a time).
+2. `scripts/py/opold.py` turns them into `sources/dominican-old/<op1954|op1909>/` (gzip JSON: `days`, `la`, `en`).
+   Their markup becomes the app's (rubrics, initials, verse numbers); the choice marks of the 1909 text become
+   short labels ("In choro:" / "Extra chorum:", "Sacerdos:" / "Non sacerdos:"); their notes in English are left out.
+3. **The English is not the site's.** `scripts/py/doindex.py` pairs every Latin text of Divinum Officium (all its
+   versions: Roman 1570–1960, Dominican, Monastic, Cistercian; Office and Mass) with its translation, and each
+   Latin line of the Dominican day gets the translation of the same Latin. Verses of Scripture with no match get the
+   Douay-Rheims verse (from the Vulgate verse with the same words). A line with no match keeps its Latin and is
+   marked as untranslated (the app shows it like DO's own untranslated lines).
+4. `src/opold.ts` gives the days to the app in the same form as DO's days (`src/day.ts` calls it for these two
+   versions); `scripts/build.ts` skips dates outside the range.
+
+**How much has a translation** (share of all the text said in the 14 months):
+
+| | 1954 | 1909 |
+|---|---|---|
+| English | 87% | 71% |
+
+What is missing is mostly the Dominican proper texts (hymns, lessons and responsories of Dominican saints): DO
+has those files in Latin only (its English files for them are empty).
+
+**A warning about "1954".** dominicanrite.com's 1954 Office calls most days by the ranks of 1960 (I.–IV. classis)
+and its texts are mostly Divinum Officium's Dominican 1962. It is close to our Dominican 1962, not a true Office
+of before 1955. The 1909 version is the real older Office (Duplex, Totum Duplex, Semiduplex …), but 45 of its days
+say "Sanctorale in præparatione" (the saint not done yet, the Office of the season given instead).
+
+## Report: other languages from Divinum Officium
+
+The same matching works for any language DO has. The table gives the share of the text said in the 14 months that
+would have a translation (lines that DO gives in English inside another language's files are not counted).
+
+| Language | 1954 | 1909 |
+|---|---|---|
+| Italian | 87% | 70% |
+| Polish | 87% | 70% |
+| French | 86% | 70% |
+| Spanish | 86% | 70% |
+| Portuguese | 85% | 69% |
+| Czech | 81% | 67% |
+| German | 80% | 67% |
+| Hungarian | 80% | 66% |
+| Vietnamese | 76% | 65% |
+| Dutch | 42% | 31% |
+
+**The five easiest:** Italian, Polish, French, Spanish, Portuguese — about as complete as the English. Each needs
+only `python3 -I scripts/py/opold.py <download dir> en it pl fr es pt` (a few minutes) and the language added to
+`op1954:` / `op1909:` in the publishing settings; about 3 MB more (compressed) per language and version. The
+Scripture fallback has Bibles for French, Spanish and Portuguese (and German); Italian and Polish would need one.
+Nothing has to be translated by hand: the gaps are the same Dominican texts that English lacks.
+
+## Step B — a calendar of our own, for any year
+
+**Goal.** The app works out the Office of any date itself, as Divinum Officium does, instead of reading
+14 months of ready-made days.
+
+**Sources found (all on archive.org, text readable):**
+- *Breviarium juxta ritum S. Ordinis Prædicatorum*, Cormier, 1909, two volumes, with the *Rubricæ generales*
+  (`BrevariumIuxtaRitumSacriOrdinisPraedicatorum`). The rules for 1909.
+- The same Breviary of 1894 (`BreviariumIuxtaRitum`), to compare.
+- Dominican *Ordo divini officii* for 1912, 1915 and 1944 (KUL Lublin scans), and older years: real years to test
+  the rules on.
+- dominicanrite.com's 14 months: a second test (every difference is checked in the book).
+
+**Still needed:** a Breviary of 1924 (Theissling) or any edition 1930–1954, with its *Rubricæ generales*, for a true
+1954 version.
+
+**The steps:**
+1. **Calendar.** The Calendarium of the 1909 Breviary (every fixed feast with its rank) read by script into a table;
+   the movable feasts from Easter (the app already computes them).
+2. **Rules.** Occurrence (which feast wins), concurrence (whose Vespers), transfers, octaves, commemorations, the
+   Saturday Office of Our Lady, the Little Office and Office of the Dead days, preces, suffrages — written from the
+   *Rubricæ generales* (my own code, not anyone else's).
+3. **Texts.** The psalter, the Proper of the Season, the Proper of the Saints and the Commons, in Latin, taken from
+   the stores already made (`sources/dominican-old/`), filled from the 1909 Breviary's text where a feast is not in
+   the 14 months.
+4. **The Hours put together** for any date from 1–3, as Divinum Officium does.
+5. **Test** against the Ordos of 1912 and 1915 and against the 14 months; then the app uses it for every year.
+
+Size: several sessions; the rules (2) are most of the work. Step 1 can start with the sources above.

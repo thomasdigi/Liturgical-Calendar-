@@ -377,6 +377,8 @@ export default {
  "The Latin and the translation in two columns": "Latein und Übersetzung in zwei Spalten",
  "Tridentine 1570": "Tridentinisch 1570",
  "Dominican 1962": "Dominikanisch 1962",
+ "Dominican 1954": "Dominikanisch 1954",
+ "Dominican 1909": "Dominikanisch 1909",
  "Monastic 1963": "Monastisch 1963",
  "Cistercian 1951": "Zisterziensisch 1951",
  "Cistercian (Mariawald)": "Zisterziensisch (Mariawald)",
