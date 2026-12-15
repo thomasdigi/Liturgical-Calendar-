@@ -6,7 +6,7 @@ import { defaultComparison, fixComparison, openInfo, syncControls, syncMasses, s
 import { fetchDay, fetchPart, nearestBuiltDay, skeletonAfter } from './data.js';
 import { clearRecent, renderRecent, runFeastSearch, runSearch, syncSearchOptions } from './search.js';
 import { initA11y, reducedMotion } from './a11y.js';
-import { RANGE, avail, calendarHas, clampDate, comboBuilt, config, currentPartId, day, maxSizeIndex, params, setAvail, setConfig, setDay, setRANGE, shownLangId, sizeIndex, state, versionHasMass, rubricsFor, riteOf, slavonicOn, DAY_RITES, ROMAN_PARVUM } from './state.js';
+import { RANGE, avail, calendarHas, clampDate, comboBuilt, config, currentPartId, day, maxSizeIndex, params, setAvail, setConfig, setDay, setRANGE, shownLangId, sizeIndex, state, versionHasMass, rubricsFor, riteOf, slavonicOn, DAY_RITES } from './state.js';
 import { render, setPendingScroll } from './text.js';
 import { BOOK_RITES, PARVUM_RITES, bookOn, parvumOn, renderBook, setPlace } from './bookrite.js';
 import { renderSacristan } from './sacristan.js';
@@ -75,7 +75,7 @@ export async function init() {
     // The Little Office of Our Lady (Version menu): Dominican, Cistercian as a book; Roman as the votive office.
     if (v === 'parvum' && PARVUM_RITES.includes(rite) && !bookOn()) { state.parvum = rite; store.set('parvum', rite); syncControls(); load(); return; }
     if (v === 'parvum' && rite === 'roman') {
-      state.version = ROMAN_PARVUM; state.office = 'parvum'; state.view = 'office';
+      state.office = 'parvum'; state.view = 'office'; // the version stays as chosen
       if (!['matins', 'lauds', 'prime', 'terce', 'sext', 'none', 'vespers', 'compline'].includes(state.hour)) state.hour = 'matins';
       syncControls(); load(); return;
     }

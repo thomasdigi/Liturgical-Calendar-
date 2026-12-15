@@ -1,7 +1,7 @@
 // Keeping the controls in step with the state; the translation pop-up; the page address.
 import { renderMassForm } from './massform.js';
 import { PARVUM_RITES, bookOn, parvumOn, syncBookControls } from './bookrite.js';
-import { riteOf, slavonicOn, ROMAN_PARVUM, RANGE, SIZES, altLangId, maxSizeIndex, versionHasMass, versionHasOrdinary, built, calendarHas, chantAvailable, chanting, cistercianLatinOnly, shownDisplay, comboBuilt, config, day, fullAvailable, lang, offers, showFull, shownLangId, sizeIndex, state, viewKey, rubricsFor } from './state.js';
+import { riteOf, slavonicOn, RANGE, SIZES, altLangId, maxSizeIndex, versionHasMass, versionHasOrdinary, built, calendarHas, chantAvailable, chanting, cistercianLatinOnly, shownDisplay, comboBuilt, config, day, fullAvailable, lang, offers, showFull, shownLangId, sizeIndex, state, viewKey, rubricsFor } from './state.js';
 import { $, INFO_ICON, esc } from './util.js';
 import { t } from './ui.js';
 import { easter } from './easter.js';
@@ -197,13 +197,13 @@ function votiveNotToday(id) {
   return '';
 }
 
-/** The Little Office of Our Lady in the Version menu: the Roman (Divinum Officium's, as in 1962), the Dominican and
- *  the Cistercian (bookrite.js). The Ambrosian and Sarum have theirs among their editions. */
+/** The Little Office of Our Lady in the Version menu: the Roman (Divinum Officium's, following the Roman version
+ *  chosen before it), the Dominican and the Cistercian (bookrite.js). The Ambrosian and Sarum have theirs among their editions. */
 const romanParvum = () => state.office === 'parvum' && state.view !== 'mass' && riteOf(state.version) === 'roman' && !slavonicOn();
 function parvumOption() {
   const rite = riteOf(state.version);
   if (slavonicOn() || (rite !== 'roman' && !PARVUM_RITES.includes(rite))) return '';
-  const year = rite === 'roman' ? ROMAN_PARVUM : rite === 'dominican' ? '1952' : '1771';
+  const year = rite === 'roman' ? (config.versions.find((v) => v.id === state.version)?.label.match(/\d{4}/)?.[0] ?? state.version) : rite === 'dominican' ? '1952' : '1771';
   return `<option value="parvum">${esc(`${t('Little Office of Our Lady')} (${year})`)}</option>`;
 }
 
