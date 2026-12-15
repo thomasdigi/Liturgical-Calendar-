@@ -1233,3 +1233,320 @@ Arise, O Lord, let not man prevail: to You the poor man is left.
 @copy vesp-0 Psallenda_II Conclusio +4
 @ky
 @tail
+
+// Feasts of the Lord kept in the Temporal (Liber Vesperalis, 1939, pp. 395–408).
+@def VIS_O3
+# Oratio III | Prayer III
+[pe] Porrige nobis, Deus, dexteram tuam: et intercessione beatæ Dei Genitricis Mariæ auxilium nobis supernæ virtutis impende.
+--
+Stretch out Your right hand to us, O God: and by the intercession of blessed Mary, Mother of God, grant us the help of power from on high.
+@enddef
+
+= vesp-s0702 | Visitatio B. M. V., ad Vesperas I | The Visitation of the Blessed Virgin Mary (2 July), First Vespers | pp. 395–398 | eve
+@open
+@luc 0
+@dv
+@copy vesp-adv5-f6 Hymnus Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+! Sung with the children (“cum Infantibus”). The book says “Iterum: Vidi…”: the responsory is begun again after the verse.
+℟. Vidi speciosam sicut columbam ascendentem desuper rivos aquarum, cujus inæstimabilis odor erat magnus in vestimentis ejus: * Et sicut dies verni circumdabant eam flores rosarum, et lilia convallium.
+℣. Ascendebat per desertum sicut virgula fumi ex aromatibus myrrhæ et thuris. * Et sicut dies verni circumdabant eam flores rosarum, et lilia convallium.
+--
+℟. I saw her fair as a dove rising above the streams of waters, whose priceless fragrance was great in her garments: * And as on a day of spring, flowers of roses and lilies of the valleys surrounded her.
+℣. She went up by the desert as a pillar of smoke of aromatical spices, of myrrh and frankincense. * And as on a day of spring, flowers of roses and lilies of the valleys surrounded her.
+@dv
+@copy vesp-adv5-f6 Psalmi Oratio_I
+# Oratio I | Prayer I
+[qv] Deus, qui virginalem aulam beatæ Mariæ, in qua habitares, eligere dignatus es, da, quæsumus: ut sua nos defensione munitos, jucundos facias suæ interesse Visitationi.
+--
+O God, who deigned to choose the virginal hall of blessed Mary as Your dwelling: grant, we pray, that, guarded by her protection, You may make us glad to be present at her Visitation.
+@dv
+# Antiphona et Psalmus 44 | Antiphon and Psalm 44
+A Benedicta tu * inter mulieres, et benedictus fructus ventris tui. | Blessed are you * among women, and blessed is the fruit of your womb.
+@ps 44
+@gp
+A Benedicta tu inter mulieres, et benedictus fructus ventris tui. | Blessed are you among women, and blessed is the fruit of your womb.
+@ky
+@dv
+# Oratio II | Prayer II
+[pe] Supplicationem servorum tuorum, Deus miserator, exaudi: ut, qui in Visitatione Dei Genitricis et Virginis Mariæ congregamur, ejus intercessionibus a te de instantibus periculis eruamur.
+--
+Hear, O merciful God, the prayer of Your servants: that we who are gathered together in the Visitation of the Virgin Mary, Mother of God, may by her intercession be delivered by You from the dangers that threaten us.
+@dv
+@maghead
+A Hodie * visitavit Elisabeth Beata Virgo Maria, ex progenie David; per quam Salus mundi credentibus apparuit. | Today * the Blessed Virgin Mary, of the line of David, visited Elizabeth; through her the Salvation of the world has appeared to those who believe.
+@mag
+@gp
+A Hodie visitavit Elisabeth Beata Virgo Maria, ex progenie David; per quam Salus mundi credentibus apparuit. | Today the Blessed Virgin Mary, of the line of David, visited Elizabeth; through her the Salvation of the world has appeared to those who believe.
+@ky
+@dv
+@use VIS_O3
+@dv
+# Psallenda | Psallenda
+Virgo Dei Genitrix, * quem totus non capit orbis, in tua se clausit viscera factus homo.
+@use GPLA
+Virgo Dei Genitrix, quem totus non capit orbis, in tua se clausit viscera factus homo.
+--
+Virgin Mother of God, * He whom the whole world cannot contain, being made man, enclosed Himself in your womb.
+@use GPEN
+Virgin Mother of God, He whom the whole world cannot contain, being made man, enclosed Himself in your womb.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+[pee] Omnipotens, sempiterne Deus, qui gloriosæ Virginis Matris Mariæ corpus et animam, ut dignum Filii tui habitaculum effici mereretur, Spiritu Sancto cooperante, præparasti: da, ut cujus Visitationis festivitate lætamur, ejus pia intercessione ab instantibus periculis et a morte perpetua liberemur.
+--
+Almighty, everlasting God, who by the working of the Holy Spirit prepared the body and soul of the glorious Virgin Mother Mary to be a worthy dwelling for Your Son: grant that we who rejoice in the feast of her Visitation may by her loving intercession be delivered from present dangers and from everlasting death.
+@dv
+@ky
+@tail
+
+= vesp-s0702-2 | Visitatio B. M. V., ad Vesperas II | The Visitation of the Blessed Virgin Mary (2 July), Second Vespers | pp. 399–400 | day
+@base vesp-s0702
+! The psalms and prayers as at First Vespers, except what follows.
+@replace Hymnus Responsorium_in_choro
+# Antiphona in choro | Antiphon in choir
+A Ut audivi * vocem Salutationis tuæ in auribus meis, exultavit infans in utero meo. | As soon as I heard * the voice of your greeting in my ears, the infant in my womb leaped for joy.
+@dv
+@copy vesp-adv5-f6 Hymnus Responsorium_in_choro
+@end
+@replace Responsorium_in_choro Psalmi
+# Responsorium in choro | Responsory in choir
+! Sung by the deacon.
+℟. Benedicta tu inter mulieres, et benedictus fructus ventris tui. * Qui est Christus Dominus.
+℣. Et beata quæ credidisti: perficientur in te, quæ dicta sunt tibi a Domino. * Qui est Christus Dominus.
+--
+℟. Blessed are you among women, and blessed is the fruit of your womb. * Who is Christ the Lord.
+℣. And blessed are you that have believed: those things shall be accomplished that were spoken to you by the Lord. * Who is Christ the Lord.
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@maghead
+A Beatam me dicent * omnes generationes, quia ancillam humilem respexit Deus. | All generations * shall call me blessed, for God has regarded His lowly handmaid.
+@mag
+@gp
+A Beatam me dicent omnes generationes, quia ancillam humilem respexit Deus. | All generations shall call me blessed, for God has regarded His lowly handmaid.
+@ky
+@dv
+@end
+
+@def TRANSF_HYMN
+# Hymnus | The Hymn
+Plaude, mater caritatis,
+In plagis deflentium,
+Pro ducatu dignitatis
+Regis almi siderum,
+Quo renides singularis
+Per cacumen montium.
+Hic Prophetæ perfruentes
+Thabor in fastigio,
+Ut nivis cernunt micantes
+Imbre vestes candido,
+Et stupentes alloquuntur
+Ore Verbum fulgido.
+Lingua Vatum percensere
+Dira Christi funera,
+Quando carnes immolare
+Numinis plebs impia
+Morte vellet: cum perire
+Vellet Agnus crimina.
+Ora Summæ clara Prolis
+Indicantur provide,
+Consonanti voce Patris
+De superno Germine;
+Et Spiritu veritatis
+Forma nubis lucidæ.
+Sempiterna sit beatæ
+Trinitati gloria:
+Æqua Patri, Filioque
+Æqua laudis munera:
+Spiritum pari decore
+Laus canat per sæcula.
+Amen.
+--
+Rejoice, mother of love,
+Among the shores of those who weep,
+For the leading of the dignity
+Of the loving King of the stars,
+By whom you shine, alone,
+Over the summit of the mountains.
+Here the Prophets, delighting
+On the height of Thabor,
+See His garments glittering
+As with a white shower of snow,
+And, amazed, they speak
+With the shining Word face to face.
+The tongue of the Prophets tells over
+The dreadful death of Christ,
+When the godless people would sacrifice
+The flesh of the Godhead
+By death: when the Lamb willed
+That sins should perish.
+The bright face of the most high Son
+Is shown with foresight,
+While the Father's voice agrees
+Concerning the Offspring from above;
+And the Spirit of truth
+Takes the form of a shining cloud.
+To the blessed Trinity
+Be everlasting glory:
+Equal gifts of praise
+To the Father and the Son:
+And let praise sing the Spirit
+Of equal glory through the ages.
+Amen.
+@enddef
+
+@def TRANSF_O1
+# Oratio I | Prayer I
+[pe] Deus, qui fidei sacramenta in Unigeniti tui gloriosa Transfiguratione patrum testimonio roborasti, et adoptionem filiorum perfectam voce delapsa in nube lucida mirabiliter præsignasti, concede propitius: ut ipsius Regis gloriæ nos cohæredes efficias, et ejusdem gloriæ tribuas esse consortes.
+--
+O God, who in the glorious Transfiguration of Your Only-begotten confirmed the mysteries of the faith by the witness of the fathers, and by the voice that came down from the bright cloud wonderfully foreshowed the perfect adoption of sons: mercifully grant that You make us co-heirs with the King of glory Himself, and give us a share in that same glory.
+@enddef
+
+@def TRANSF_O2
+# Oratio II | Prayer II
+[pe] Illumina, quæsumus, Domine, populum tuum, et splendore gratiæ tuæ cor eorum semper accende: ut Salvatoris mundi, æterni luminis gloria famulante, manifestata celebritas mentibus nostris reveletur semper et crescat.
+--
+Enlighten Your people, we pray, O Lord, and ever kindle their hearts with the splendour of Your grace: that, with the glory of the eternal light to serve it, the manifestation of the Saviour of the world may be ever more revealed to our minds and grow in them.
+@enddef
+
+@def TRANSF_O3
+# Oratio III | Prayer III
+[qv] Lumen tuum, Domine, magnum ac sempiternum est; ideoque misericordiam tuam petimus, quam opere non meremur: ut oratio captiva peccatis, quæ inimico impediente fuscatur, vultus tui candore purgetur.
+--
+Your light, O Lord, is great and everlasting; and so we ask Your mercy, which we do not deserve by our works: that our prayer, held captive by sins and darkened by the hindering enemy, may be cleansed by the brightness of Your face.
+@enddef
+
+@def TRANSF_O4
+# Oratio IV | Prayer IV
+[qv] Deus, auctor lucis et claritatis inventor, illumina, quæsumus, nostrarum tenebras animarum: nosque famulos tuos gratiæ tuæ claritate confirma.
+--
+O God, author of light and maker of brightness, enlighten, we pray, the darkness of our souls: and strengthen us Your servants with the brightness of Your grace.
+@enddef
+
+= vesp-s0806 | In Festo Transfigurationis D. N. J. C., ad Vesperas I | The Transfiguration of our Lord (6 August), First Vespers | pp. 400–405 | eve
+@open
+# Lucernarium | Lucernarium
+℟. Apud te, Domine, fons est vitæ, in lumine tuo videbimus lumen: * Prætende claritatem tuam scientibus te.
+℣. Confessionem et speciem induisti: circumamictus es lumine, sicut vestimento: * Prætende claritatem tuam scientibus te.
+℟. Apud te, Domine, fons est vitæ, in lumine tuo videbimus lumen: * Prætende claritatem tuam scientibus te.
+--
+℟. With You, O Lord, is the fountain of life, and in Your light we shall see light: * Extend Your brightness to them that know You.
+℣. You have put on praise and beauty: You are clothed with light as with a garment: * Extend Your brightness to them that know You.
+℟. With You, O Lord, is the fountain of life, and in Your light we shall see light: * Extend Your brightness to them that know You.
+@dv
+# Antiphona in choro | Antiphon in choir
+A Sunt * de hic stantibus, qui non gustabunt mortem, donec videant Filium hominis venientem in regno suo. | There are * some of them that stand here, that shall not taste death, till they see the Son of man coming in His kingdom.
+@use TRANSF_HYMN
+@dv
+# Responsorium in choro | Responsory in choir
+! Sung by the subdeacon.
+℟. Dum oraret, facta est species ejus altera, et vestitus ejus albus refulgens: et duo viri loquebantur cum illo, * Moyses et Elias visi in majestate.
+℣. Dicebant autem excessum ejus, quem completurus erat in Jerusalem. * Moyses et Elias visi in majestate.
+--
+℟. As He prayed, the shape of His countenance was altered, and His raiment became white and glittering: and two men talked with Him, * Moses and Elias, appearing in majesty.
+℣. And they spoke of His decease that He should accomplish in Jerusalem. * Moses and Elias, appearing in majesty.
+@dv
+# Psalmi | The Psalms
+A Lux * orta est justo, et rectis corde lætitia. | Light * is risen to the just, and joy to the right of heart.
+@ps 92
+@ps 133
+@ps 116
+@gp
+A Lux orta est justo, et rectis corde lætitia. | Light is risen to the just, and joy to the right of heart.
+@ky
+@dv
+@use TRANSF_O1
+@dv
+# Antiphona et Psalmus 28 | Antiphon and Psalm 28
+A Revelavit * Dominus condensa, et in Templo ejus omnes dicent gloriam. | The Lord * has laid bare the thick woods, and in His Temple all shall speak His glory.
+@ps 28
+@gp
+A Revelavit Dominus condensa, et in Templo ejus omnes dicent gloriam. | The Lord has laid bare the thick woods, and in His Temple all shall speak His glory.
+@ky
+@dv
+@use TRANSF_O2
+@dv
+@maghead
+A Christus Jesus, * splendor Patris, et figura substantiæ ejus, portans omnia verbo virtutis suæ, purgationem peccatorum faciens, in monte excelso gloriosus apparere hodie dignatus est. | Christ Jesus, * the brightness of the Father and the figure of His substance, upholding all things by the word of His power, making purgation of sins, deigned this day to appear in glory on a high mountain.
+@mag
+@gp
+A Christus Jesus, splendor Patris, et figura substantiæ ejus, portans omnia verbo virtutis suæ, purgationem peccatorum faciens, in monte excelso gloriosus apparere hodie dignatus est. | Christ Jesus, the brightness of the Father and the figure of His substance, upholding all things by the word of His power, making purgation of sins, deigned this day to appear in glory on a high mountain.
+@ky
+@dv
+@use TRANSF_O3
+@dv
+# Psallenda | Psallenda
+! As on the First Sunday after the Epiphany (p. 160).
+Splendor tuus * illuminavit nos: quia venisti, Domine, in salutem populi tui.
+@use GPLA
+Splendor tuus illuminavit nos: quia venisti, Domine, in salutem populi tui.
+--
+Your brightness * has enlightened us: for You came, O Lord, for the salvation of Your people.
+@use GPEN
+Your brightness has enlightened us: for You came, O Lord, for the salvation of Your people.
+@compl B
+@dv
+@use TRANSF_O4
+@dv
+@ky
+@tail
+
+= vesp-s0806-2 | In Festo Transfigurationis D. N. J. C., ad Vesperas II | The Transfiguration of our Lord (6 August), Second Vespers | pp. 405–408 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Oriens * Splendor lucis æternæ, Sol justitiæ et creator omnium, deduc nos ad contemplandam gloriam tuam. | O Dawn, * Splendour of eternal light, Sun of justice and Creator of all, lead us to the contemplation of Your glory.
+@use TRANSF_HYMN
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Inebriati sunt ab ubertate domus tuæ, * Et torrente voluptatis tuæ potasti eos.
+℣. Quoniam apud te est fons vitæ, et in lumine tuo videbimus lumen, * Et torrente voluptatis tuæ potasti eos.
+--
+℟. They shall be inebriated with the plenty of Your house, * And You shall make them drink of the torrent of Your pleasure.
+℣. For with You is the fountain of life, and in Your light we shall see light, * And You shall make them drink of the torrent of Your pleasure.
+@dv
+# Psalmi | The Psalms
+A Speciosus forma * præ filiis hominum; diffusa est gratia in labiis tuis. | You are beautiful * above the sons of men; grace is poured abroad in Your lips.
+@ps 44
+@ps 133
+@ps 116
+@gp
+A Speciosus forma præ filiis hominum; diffusa est gratia in labiis tuis. | You are beautiful above the sons of men; grace is poured abroad in Your lips.
+@ky
+@dv
+@use TRANSF_O1
+@dv
+# Antiphona et Psalmus 86 | Antiphon and Psalm 86
+A Gloriosa * dicta sunt de te, Civitas Dei. | Glorious things * are said of you, O City of God.
+@ps 86
+@gp
+A Gloriosa dicta sunt de te, Civitas Dei. | Glorious things are said of you, O City of God.
+@ky
+@dv
+@use TRANSF_O2
+@dv
+@maghead
+A Et audientes discipuli * ceciderunt in faciem suam, et timuerunt valde. Et accessit Jesus, et tetigit eos, dixitque eis: Surgite, nolite timere. Hallelujah. | And the disciples hearing it * fell upon their face, and were very much afraid. And Jesus came and touched them, and said to them: Arise, and fear not. Hallelujah.
+@mag
+@gp
+A Et audientes discipuli ceciderunt in faciem suam, et timuerunt valde. Et accessit Jesus, et tetigit eos, dixitque eis: Surgite, nolite timere. Hallelujah. | And the disciples hearing it fell upon their face, and were very much afraid. And Jesus came and touched them, and said to them: Arise, and fear not. Hallelujah.
+@ky
+@dv
+@use TRANSF_O3
+@dv
+# Psallenda | Psallenda
+Oriens ex alto, * illuminare eos qui in tenebris et in umbra mortis sedent.
+@use GPLA
+Oriens ex alto, illuminare eos qui in tenebris et in umbra mortis sedent.
+--
+O Dawn from on high, * enlighten them that sit in darkness and in the shadow of death.
+@use GPEN
+O Dawn from on high, enlighten them that sit in darkness and in the shadow of death.
+@compl A
+@dv
+@use TRANSF_O4
+@dv
+@ky
+@tail

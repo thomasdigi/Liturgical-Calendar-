@@ -1217,5 +1217,9 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-pp13', { la: 'Dominica XIII post Pentecosten', en: 'The Thirteenth Sunday after Pentecost' }, LV('vesp-pp13')],
   ['vesp-pp14', { la: 'Dominica XIV post Pentecosten', en: 'The Fourteenth Sunday after Pentecost' }, LV('vesp-pp14')],
   ['vesp-pp15', { la: 'Dominica XV post Pentecosten', en: 'The Fifteenth Sunday after Pentecost' }, LV('vesp-pp15')],
+  ['vesp-s0702', { la: 'Visitatio B. M. V., ad Vesperas I', en: 'The Visitation of the Blessed Virgin Mary (2 July), First Vespers' }, LV('vesp-s0702')],
+  ['vesp-s0702-2', { la: 'Visitatio B. M. V., ad Vesperas II', en: 'The Visitation of the Blessed Virgin Mary (2 July), Second Vespers' }, LV('vesp-s0702-2')],
+  ['vesp-s0806', { la: 'In Festo Transfigurationis D. N. J. C., ad Vesperas I', en: 'The Transfiguration of our Lord (6 August), First Vespers' }, LV('vesp-s0806')],
+  ['vesp-s0806-2', { la: 'In Festo Transfigurationis D. N. J. C., ad Vesperas II', en: 'The Transfiguration of our Lord (6 August), Second Vespers' }, LV('vesp-s0806-2')],
   // </vesp-year>
 ];
