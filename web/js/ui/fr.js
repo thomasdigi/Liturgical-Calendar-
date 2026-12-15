@@ -980,5 +980,6 @@ export default {
  "Every day": "Chaque jour",
  "Matins and Lauds only": "Matines et laudes seulement",
  "15th century": "XVe siècle",
- "The Little Office is the same every day: the Part menu chooses the Hour. Where no translation was found, the Latin is repeated.": "Le petit office est le même chaque jour : le menu Partie choisit l’heure. Là où aucune traduction n’a été trouvée, le latin est répété."
+ "The Little Office is the same every day: the Part menu chooses the Hour. Where no translation was found, the Latin is repeated.": "Le petit office est le même chaque jour : le menu Partie choisit l’heure. Là où aucune traduction n’a été trouvée, le latin est répété.",
+ "Lines in grey have no translation yet: the Latin is repeated.": "Les lignes en gris ne sont pas encore traduites : le latin est répété."
 };

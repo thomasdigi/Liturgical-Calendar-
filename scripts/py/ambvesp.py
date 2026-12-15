@@ -19,6 +19,8 @@
 #   @hall FROM TO                                  (with @base) add Hallelujah to the repeated antiphons between two headings
 #   @copy FILE FROM [TO]                           blocks of web/ambrosian/FILE.json from heading FROM up to heading TO (-N: leave out the last N; +N: only the last N)
 #   @def NAME ... @enddef, @use NAME               a named group of lines, used anywhere (in any source file)
+#   ~ as the English (of a prayer, after "--", or of an antiphon, after "|"): no English yet (the middle way,
+#     AMBROSIAN-PLAN.md): English only where Divinum Officium or Douay-Rheims give it; else the Latin, marked
 # English: Douay-Rheims for Scripture (adjusted where the Latin differs), the rest my own.
 # Run: python3 -I scripts/py/ambvesp.py .
 import glob, json, re, sys, unicodedata
@@ -29,7 +31,7 @@ DO = f'{root}/vendor/divinum-officium/web/www/horas'
 def load(n): return json.load(open(f'{AMB}/{n}.json'))
 V = {i: load(f'vesp-{i}') for i in range(7)}
 v0 = V[0]
-def p(la, en): return {'prayer': {'la': la, 'en': en}}
+def p(la, en): return {'prayer': {'la': la, 'en': en}} if en is not None else {'prayer': {'la': la, 'nt': True}}  # nt: no English yet
 def h(la, en): return {'h': {'la': la, 'en': en}}
 def r(en): return {'rubric': {'en': en}}
 def first(lst, pred):
@@ -136,7 +138,7 @@ def build(lines, where):
         if s.startswith('! '): d.append(r(s[2:].strip())); continue
         if s.startswith('A ') and ' | ' in s:
             la, en = [x.strip().replace(' *', '') for x in s[2:].split('|')]
-            d.append(p('Ant. ' + la, 'Ant. ' + en)); continue
+            d.append(p('Ant. ' + la, None if en == '~' else 'Ant. ' + en)); continue
         if s.startswith('@'):
             w = s[1:].split()
             k = w[0]
@@ -177,6 +179,9 @@ def build(lines, where):
         end = None
         m = re.match(r'\[(pe|pd|qv|qt|pde|pee|qdt|qve|qte)\] ', la[0])
         if m: end = m.group(1); la[0] = la[0][m.end():]
+        if en == ['~']:  # the middle way: no English yet, the Latin is shown again, marked
+            if end: la.append(END[end][0])
+            d.append(p('\n'.join(la), None)); continue
         assert len(la) == len(en), f'{where}: {len(la)} Latin lines, {len(en)} English: {la[0][:50]}'
         if end: la.append(END[end][0]); en.append(END[end][1])
         d.append(p('\n'.join(la), '\n'.join(en)))

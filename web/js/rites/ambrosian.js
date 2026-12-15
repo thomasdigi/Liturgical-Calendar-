@@ -1241,5 +1241,8 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-deda2', { la: 'In Anniversario Dedicationis propriæ Ecclesiæ, ad Vesperas II', en: 'The Anniversary of the Dedication of a Church, Second Vespers' }, LV('vesp-deda2')],
   ['§', { la: 'Commune Sanctorum', en: 'The Common of the Saints' }],
   ['vesp-c-apost1', { la: 'In Natali unius Apostoli, ad Vesperas I', en: 'The Common of one Apostle, First Vespers' }, LV('vesp-c-apost1')],
+  ['vesp-c-apost2', { la: 'In Natali unius Apostoli, ad Vesperas II', en: 'The Common of one Apostle, Second Vespers' }, LV('vesp-c-apost2')],
+  ['vesp-c-apostn1', { la: 'In Natali plurimorum Apostolorum, ad Vesperas I', en: 'The Common of several Apostles, First Vespers' }, LV('vesp-c-apostn1')],
+  ['vesp-c-apostn2', { la: 'In Natali plurimorum Apostolorum, ad Vesperas II', en: 'The Common of several Apostles, Second Vespers' }, LV('vesp-c-apostn2')],
   // </vesp-year>
 ];

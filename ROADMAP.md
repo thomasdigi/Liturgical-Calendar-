@@ -368,6 +368,7 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
 - 15 Dec 2026 — **Orationes diversae** (1962 Missal, pp. [104]–[115]): 35 sets, 111 prayers, as one page at the end of Votive Masses → for various needs. Latin read from archive.org's text of the Missal and corrected by hand, with DO's accents (about 60 words accented by hand); English: 9 prayers from DO, the rest mine (sources/orationes-diversae/, scripts/py/orationes.py). New to-check point 67.
 - 15 Dec 2026 — **Dominican 1954: the Office for any year.** Rules inferred from the site's 14 months (all 426 days agree), and each day built from a day of the 14 months with the same Office: 93.8% of the days of 2028–2032 (DOMINICAN-OLD.md). New to-check point 68.
 - 15 Dec 2026 — **Dominican Office of 1954 and 1909 in more languages**: Italian, Polish, French, Spanish and Portuguese for both; Czech, German and Hungarian for 1954 only. Matched line by line from Divinum Officium's texts in each language, as the English was (1954: 64–78% of distinct lines; 1909: 69–74%); nothing translated anew; unmatched lines show the Latin, marked (DOMINICAN-OLD.md).
+- 15 Dec 2026 — **Ambrosian: the middle way, and the Common of Apostles.** New Ambrosian texts get English only where Divinum Officium or Douay-Rheims gives it; otherwise the Latin is repeated in grey, with a note (AMBROSIAN-PLAN.md). Added the Common of one Apostle, Second Vespers, and of several Apostles, First and Second Vespers (Liber Vesperalis pp. 448–454), in the Part menu.
 
 ## To check
 
@@ -454,6 +455,7 @@ Points the app cannot settle yet. Each needs a look at the book named, or a deci
 66. Dominican 1909 Office for any year: a day is built from a day of the 14 months with the same Office; concurrence at Vespers and seasonal parts other than the end of the Incipit are not adjusted, and 63 commemorations in 2028 show their name only.
 67. Orationes diversae: the Latin was read from an OCR text (check against the printed Missal, especially the drop capitals and sets 32–34, whose page order in the text was mixed); about 60 accents were put on by hand; the Missal's prayers for the dead (Orationes diversae pro defunctis) are not included.
 68. Dominican 1954 for any year: the rules (src/op1954rules.ts) were inferred from the 14 months, not read in a book; a weekday built from another week has that week's Matins readings; Lent and Advent weekdays missing from the 14 months are not shown.
+69. Ambrosian Common of Apostles (15 Dec): (1) the Lucernarium of several Apostles, Vespers I, is “Signatum est” from p. 114 (the Innocents), whose verse is printed only as “Dedisti læ…”: read as Ps 4:7 “Dedisti lætitiam in corde meo”; (2) “Nimis honorandi” and “Domine probasti me” are given with the whole Psalm 138; (3) the prayer “Deus, qui nos per beatos Apostolos tuos N. et N.” takes DO's English of St Simon and St Jude with the names left as N.; (4) the antiphon “In omnem terram exivit sonus Apostolorum”: Douay-Rheims's English, changed to “The sound of the Apostles”; (5) the second melody of “fulget ecclesia” (at will) is noted, not given.
 
 ## Possible mistakes in Divinum Officium (for you to check)
 

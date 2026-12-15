@@ -108,6 +108,11 @@ draft, and I fix only what a script marks.
   need a person to put the pieces in order, so writing it would save little.
 - Estimate: about half the reading cost of before for each Office; the English is still most of the remaining
   work (about two thirds of the texts).
+- **The middle way (decided 15 Dec 2026).** No new hand English for texts found only in the Ambrosian books. English
+  is given only where Divinum Officium or Douay-Rheims has it (found by `amben.py`, adjusted where the Latin
+  differs); otherwise the source has `~` as the English, and the app repeats the Latin in grey, with the note “Lines
+  in grey have no translation yet: the Latin is repeated.” A responsory with any line not found is left whole in
+  Latin. The texts translated earlier keep their English.
 
 ### Order of work
 1. Week 1, day 1: write `ambtext.py` and `amben.py`; test them on pages already done (Christ the King, pp. 425–433),

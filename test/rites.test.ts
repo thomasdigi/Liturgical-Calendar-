@@ -64,6 +64,7 @@ describe('other rites', () => {
           if (b.rubric) expect(b.rubric.en, `${name} ${id}`).toBeTruthy();
           const x = b.prayer ?? b.h;
           if (!x) continue;
+          if ((x as { nt?: boolean }).nt) { expect(x.la && !x.en, `${name} ${id}`).toBeTruthy(); continue; } // no English yet (Ambrosian middle way)
           expect(x.la && x.en, `${name} ${id}`).toBeTruthy();
           expect(x.la!.split('\n').length, `${name} ${id}: ${x.la!.slice(0, 40)}`).toBe(x.en!.split('\n').length);
           expect(`${x.la} ${x.en}`, `${name} ${id}`).not.toMatch(/undefined|ă/);

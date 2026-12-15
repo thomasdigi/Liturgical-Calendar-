@@ -980,5 +980,6 @@ export default {
  "Every day": "Omni die",
  "Matins and Lauds only": "Matutinum et Laudes tantum",
  "15th century": "saeculi XV",
- "The Little Office is the same every day: the Part menu chooses the Hour. Where no translation was found, the Latin is repeated.": "Officium parvum idem est omni die: index Partium Horam eligit. Ubi nulla versio inventa est, Latina iterantur."
+ "The Little Office is the same every day: the Part menu chooses the Hour. Where no translation was found, the Latin is repeated.": "Officium parvum idem est omni die: index Partium Horam eligit. Ubi nulla versio inventa est, Latina iterantur.",
+ "Lines in grey have no translation yet: the Latin is repeated.": "Versus colore cinereo nondum translati sunt: textus Latinus iteratur."
 };

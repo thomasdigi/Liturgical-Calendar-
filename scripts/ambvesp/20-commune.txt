@@ -60,41 +60,7 @@ Glory through all the ages.
 Amen.
 @enddef
 
-= vesp-c-apost1 | In Natali unius Apostoli, ad Vesperas I | The Common of one Apostle, First Vespers | pp. 443–448 | eve
-@open
-# Lucernarium | Lucernarium
-℟. Lux orta est justo, et rectis corde * Lætitia.
-℣. Dominus regnavit, exsultet terra: lætentur insulæ multæ. * Lætitia.
-℟. Lux orta est justo, et rectis corde lætitia.
---
-℟. Light is risen for the just, and for the upright of heart * Joy.
-℣. The Lord has reigned, let the earth rejoice: let the many islands be glad. * Joy.
-℟. Light is risen for the just, and for the upright of heart joy.
-@dv
-@use APOST_HYMN
-@dv
-# Responsorium in choro | Responsory in choir
-℟. Clarus Apostolus N. virtutum gratia pollens, * Ad cultum fidei divina prædicatione multos perduxit.
-℣. Beatus vir qui non abiit in consilio impiorum, et in via peccatorum non stetit. * Ad cultum fidei divina prædicatione multos perduxit.
-℟. Clarus Apostolus N. virtutum gratia pollens, ad cultum fidei divina prædicatione multos perduxit.
---
-℟. The renowned Apostle N., strong in the grace of virtues, * Led many by divine preaching to the worship of the faith.
-℣. Blessed is the man who has not walked in the counsel of the ungodly, nor stood in the way of sinners. * Led many by divine preaching to the worship of the faith.
-℟. The renowned Apostle N., strong in the grace of virtues, led many by divine preaching to the worship of the faith.
-! For an Evangelist: “Clarus Evangelista N.”; for one who was both: “Clarus Apostolus et Evangelista N.”. After the verse the book gives “Sed ad cultum…” (check: whether the repeat begins “Sed”).
-@dv
-# Psalmi | The Psalms
-A Subjecit * populos nobis, et gentes sub pedibus nostris. | He has subdued * the peoples under us, and the nations under our feet.
-@ps 46
-@ps 133
-@ps 116
-@gp
-A Subjecit populos nobis, et gentes sub pedibus nostris. | He has subdued the peoples under us, and the nations under our feet.
-@ky
-@dv
-# Oratio I | Prayer I
-! From the Proper of the Saint.
-@dv
+@def APOST1_TAIL
 # Antiphona et Psalmus 138 | Antiphon and Psalm 138
 A Nimis honorandi sunt * amici tui, Deus: nimis confortatus est principatus eorum. | Your friends, O God, * are exceedingly to be honoured: their rule is made exceedingly strong.
 ! The book gives “Ps. Domine, probasti me”: the whole Psalm 138 is given here (check).
@@ -136,4 +102,192 @@ Protege, quæsumus, Domine, populum tuum: et Apostoli tui N. patrocinio confiden
 Protect Your people, we beseech You, O Lord: and, as they trust in the patronage of Your Apostle N., keep them in Your defence for ever. Through our Lord.
 @dv
 @ky
+@enddef
+
+= vesp-c-apost1 | In Natali unius Apostoli, ad Vesperas I | The Common of one Apostle, First Vespers | pp. 443–448 | eve
+@open
+# Lucernarium | Lucernarium
+℟. Lux orta est justo, et rectis corde * Lætitia.
+℣. Dominus regnavit, exsultet terra: lætentur insulæ multæ. * Lætitia.
+℟. Lux orta est justo, et rectis corde lætitia.
+--
+℟. Light is risen for the just, and for the upright of heart * Joy.
+℣. The Lord has reigned, let the earth rejoice: let the many islands be glad. * Joy.
+℟. Light is risen for the just, and for the upright of heart joy.
+@dv
+@use APOST_HYMN
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Clarus Apostolus N. virtutum gratia pollens, * Ad cultum fidei divina prædicatione multos perduxit.
+℣. Beatus vir qui non abiit in consilio impiorum, et in via peccatorum non stetit. * Ad cultum fidei divina prædicatione multos perduxit.
+℟. Clarus Apostolus N. virtutum gratia pollens, ad cultum fidei divina prædicatione multos perduxit.
+--
+℟. The renowned Apostle N., strong in the grace of virtues, * Led many by divine preaching to the worship of the faith.
+℣. Blessed is the man who has not walked in the counsel of the ungodly, nor stood in the way of sinners. * Led many by divine preaching to the worship of the faith.
+℟. The renowned Apostle N., strong in the grace of virtues, led many by divine preaching to the worship of the faith.
+! For an Evangelist: “Clarus Evangelista N.”; for one who was both: “Clarus Apostolus et Evangelista N.”. After the verse the book gives “Sed ad cultum…” (check: whether the repeat begins “Sed”).
+@dv
+# Psalmi | The Psalms
+A Subjecit * populos nobis, et gentes sub pedibus nostris. | He has subdued * the peoples under us, and the nations under our feet.
+@ps 46
+@ps 133
+@ps 116
+@gp
+A Subjecit populos nobis, et gentes sub pedibus nostris. | He has subdued the peoples under us, and the nations under our feet.
+@ky
+@dv
+# Oratio I | Prayer I
+! From the Proper of the Saint.
+@dv
+@use APOST1_TAIL
+@tail
+
+= vesp-c-apost2 | In Natali unius Apostoli, ad Vesperas II | The Common of one Apostle, Second Vespers | pp. 448–451 | day
+@open
+# Lucernarium | Lucernarium
+℟. Exortum est * in tenebris * Lumen rectis corde.
+℣. Beatus vir qui timet Dominum: in mandatis ejus cupiet nimis. * Lumen rectis corde.
+℟. Exortum est in tenebris lumen rectis corde.
+--
+℟. A light is risen up * in darkness * To the upright of heart.
+℣. Blessed is the man that feareth the Lord: he shall delight exceedingly in his commandments. * To the upright of heart.
+℟. A light is risen up in darkness to the upright of heart.
+@dv
+# Antiphona in choro | Antiphon in choir
+A Lætabitur justus * in Domino, et sperabit in eo, et laudabuntur omnes recti corde. | The just shall rejoice * in the Lord, and shall hope in him: and all the upright in heart shall be praised.
+@dv
+@use APOST_HYMN
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Coronam gloriæ * dedit illi Deus, * Ut expugnaret adversarios suos.
+℣. Induit sanctum suum Dominus loricam justitiæ, et armavit illum armis fidei. * Ut expugnaret adversarios suos.
+℟. Coronam gloriæ dedit illi Deus, ut expugnaret adversarios suos.
+--
+~
+@dv
+# Psalmi | The Psalms
+A In omnem terram * exivit sonus Apostolorum, et in fines orbis terræ verba eorum. | The sound of the Apostles * hath gone forth into all the earth: and their words unto the ends of the world.
+@ps 18
+@ps 133
+@ps 116
+@gp
+A In omnem terram exivit sonus Apostolorum, et in fines orbis terræ verba eorum. | The sound of the Apostles hath gone forth into all the earth: and their words unto the ends of the world.
+@ky
+@dv
+# Oratio I | Prayer I
+! From the Proper of the Saint.
+@dv
+@use APOST1_TAIL
+@tail
+
+// Several Apostles (pp. 451–454).
+@def APOSTN_TAIL
+# Antiphona et Psalmus 138 | Antiphon and Psalm 138
+A Nimis honorandi sunt * amici tui, Deus: nimis confortatus est principatus eorum. | Your friends, O God, * are exceedingly to be honoured: their rule is made exceedingly strong.
+! The book gives “Ps. Domine, probasti me”: the whole Psalm 138 is given here (check).
+@ps 138
+@gp
+A Nimis honorandi sunt amici tui, Deus: nimis confortatus est principatus eorum. | Your friends, O God, are exceedingly to be honoured: their rule is made exceedingly strong.
+@ky
+@dv
+# Oratio II | Prayer II
+! From the Proper of the Saints.
+@dv
+@maghead
+A In hoc cognoscent omnes, * quia mei estis discipuli, si dilectionem habueritis ad invicem. | By this shall all men know * that you are My disciples, if you have love one for another.
+@mag
+@gp
+A In hoc cognoscent omnes, quia mei estis discipuli, si dilectionem habueritis ad invicem. | By this shall all men know that you are My disciples, if you have love one for another.
+@ky
+@dv
+# Oratio III | Prayer III
+Deus, qui nos per beatos Apostolos tuos N. et N. ad cognitionem tui nominis venire tribuisti: da nobis, eorum gloriam sempiternam et proficiendo celebrare, et celebrando proficere. Per Dominum.
+--
+O God, Who didst use thine holy Apostles N. and N. to make known unto us thy Name, grant unto us so to profit by their doctrine as to do honour to their everlasting glory, and so to honour that glory as to gain profit to ourselves. Through our Lord.
+@dv
+# Psallenda | Psallenda
+Vos qui secuti estis me, * sedebitis super sedes, judicantes duodecim tribus Israel.
+@use GPLA
+Vos qui secuti estis me, sedebitis super sedes, judicantes duodecim tribus Israel.
+--
+You who have followed Me * shall sit on thrones judging the twelve tribes of Israel.
+@use GPEN
+You who have followed Me shall sit on thrones judging the twelve tribes of Israel.
+
+@use SANCTI_TUI
+@dv
+# Oratio IV | Prayer IV
+Exaudi nos, Deus salutaris noster: et Apostolorum tuorum N. et N. tuere præsidiis, quorum donasti fideles esse doctrinis. Per Dominum.
+--
+~
+@dv
+@ky
+@enddef
+
+= vesp-c-apostn1 | In Natali plurimorum Apostolorum, ad Vesperas I | The Common of several Apostles, First Vespers | pp. 451–454 | eve
+@open
+# Lucernarium | Lucernarium
+℟. Signatum est * super nos * Lumen vultus tui, Domine.
+℣. Dedisti lætitiam in corde meo. * Lumen vultus tui, Domine.
+℟. Signatum est super nos lumen vultus tui, Domine.
+--
+℟. The light of Your countenance, O Lord, * is signed * upon us.
+℣. You have given gladness in my heart. * The light of Your countenance, O Lord.
+℟. The light of Your countenance, O Lord, is signed upon us.
+! Text from p. 114; the verse is read from the opening words “Dedisti læ…” (check).
+@dv
+@use APOST_HYMN
+@dv
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Isti sunt * viri sancti, quos elegit Dominus in charitate non ficta, et dedit illis gratiam sempiternam: * Quorum doctrina sancta fulget ecclesia.
+℟. Isti sunt viri sancti, quos elegit Dominus in charitate non ficta, et dedit illis gratiam sempiternam: quorum doctrina sancta fulget ecclesia.
+℣. Ecce quam bonum et quam jucundum habitare fratres in unum. * Quorum doctrina sancta fulget ecclesia.
+--
+~
+! The book gives a second melody for “fulget ecclesia”, at will.
+@dv
+# Psalmi | The Psalms
+A Subjecit * populos nobis, et gentes sub pedibus nostris. | He has subdued * the peoples under us, and the nations under our feet.
+@ps 46
+@ps 133
+@ps 116
+@gp
+A Subjecit populos nobis, et gentes sub pedibus nostris. | He has subdued the peoples under us, and the nations under our feet.
+@ky
+@dv
+# Oratio I | Prayer I
+! From the Proper of the Saints.
+@dv
+@use APOSTN_TAIL
+@tail
+
+= vesp-c-apostn2 | In Natali plurimorum Apostolorum, ad Vesperas II | The Common of several Apostles, Second Vespers | p. 454 | day
+@open
+@copy vesp-s1228 Lucernarium Antiphona_in_choro
+@dv
+# Antiphona in choro | Antiphon in choir
+A Justi epulentur, * exultent in conspectu Dei, delectentur in lætitia tua, Domine. | Let the just feast, * and rejoice before God: and be delighted with gladness, O Lord.
+@dv
+@use APOST_HYMN
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Coronam gloriæ * dedit illi Deus, * Ut expugnaret adversarios suos.
+℣. Induit sanctum suum Dominus loricam justitiæ, et armavit illum armis fidei. * Ut expugnaret adversarios suos.
+℟. Coronam gloriæ dedit illi Deus, ut expugnaret adversarios suos.
+--
+~
+@dv
+# Psalmi | The Psalms
+A In omnem terram * exivit sonus Apostolorum, et in fines orbis terræ verba eorum. | The sound of the Apostles * hath gone forth into all the earth: and their words unto the ends of the world.
+@ps 18
+@ps 133
+@ps 116
+@gp
+A In omnem terram exivit sonus Apostolorum, et in fines orbis terræ verba eorum. | The sound of the Apostles hath gone forth into all the earth: and their words unto the ends of the world.
+@ky
+@dv
+# Oratio I | Prayer I
+! From the Proper of the Saints.
+@dv
+@use APOSTN_TAIL
 @tail

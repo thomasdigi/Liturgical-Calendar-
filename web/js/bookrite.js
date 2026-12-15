@@ -121,6 +121,8 @@ function sections(list, L) {
     if (b.prayer) {
       let a = lines(b.prayer.la ?? ''), v = lines(vnOf(b.prayer) ?? '');
       if (a.length !== v.length) { a = [a.join(' ')]; v = [v.join(' ')]; }
+      // no translation yet: the Latin again, in grey
+      if (b.prayer.nt && !b.prayer[L.id] && L.id !== 'la') v = v.map((x) => `<span class="untr">${x}</span>`);
       s.la.push(...a); s.vn.push(...v);
     } else if (b.rubric) {
       // The instructions are in the translation only: in red in both columns, so they show whichever is chosen.
@@ -164,12 +166,13 @@ export async function renderBook() {
   if (!bookOn()) return;
   const langNote = !['en', 'la'].includes(state.lang) && !body.some((b) => (b.prayer ?? b.rubric)?.[state.lang])
     ? `<p class="hint">${esc(t('The texts of this rite are translated into English only.'))}</p>` : '';
+  const ntNote = body.some((b) => b.prayer?.nt) ? `<p class="hint">${esc(t('Lines in grey have no translation yet: the Latin is repeated.'))}</p>` : '';
   const kal = body.some((b) => b.kal) ? await import('./devotions.js') : null;
   const html = body.some((b) => b.kal)
     ? body.map((b) => (b.kal ? kal.kalTable(b.kal, b.month) : b.h ? `<h3>${esc(b.h.la)}</h3>` : b.rubric ? `<p class="hint">${esc(b.rubric[state.lang] ?? b.rubric.en)}</p>` : '')).join('')
     : sections(body, L);
   $('text').innerHTML = `<h2 class="part-title"><span class="la">${m === 'mass' ? 'Missa' : 'Officium'}</span><span class="vn">${esc(t(m === 'mass' ? 'Mass' : 'Office'))}</span></h2>
-    <p class="hint">${esc(ed.source)}. ${esc(ed.undated ? t('The Little Office is the same every day: the Part menu chooses the Hour. Where no translation was found, the Latin is repeated.') : `${t('Only part of this rite is here so far.')} ${dated(ed) ? t('The date chooses the text; the Part menu chooses another for this date.') : t('There is no calendar for this rite here yet: choose the part.')}`)}</p>${notes}${langNote}${html}`;
+    <p class="hint">${esc(ed.source)}. ${esc(ed.undated ? t('The Little Office is the same every day: the Part menu chooses the Hour. Where no translation was found, the Latin is repeated.') : `${t('Only part of this rite is here so far.')} ${dated(ed) ? t('The date chooses the text; the Part menu chooses another for this date.') : t('There is no calendar for this rite here yet: choose the part.')}`)}</p>${notes}${langNote}${ntNote}${html}`;
   $('text').querySelectorAll('.rubric').forEach((el) => { if (el.textContent.trim().length > 14) el.classList.add('instr'); });
   const jumps = [...$('text').querySelectorAll('section[data-jump]')].map((el) => [el.id, el.dataset.jump]);
   $('jump').innerHTML = `<option value="">${t('Jump to…')}</option>${jumps.map(([id, l]) => `<option value="${id}">${esc(l)}</option>`).join('')}`;
