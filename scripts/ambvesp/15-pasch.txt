@@ -647,3 +647,235 @@ A Lauda, Jerusalem, Dominum: lauda Deum tuum, Sion: hallelujah, hallelujah. | Pr
 @dv
 @ky
 @tail
+
+= vesp-pasch-f5 | Feria VI in Albis | Easter Friday | pp. 312–316 | day
+@use PASCH_OPEN
+# Antiphona in choro | Antiphon in choir
+A Hallelujah. * Laudabo Dominum in vita mea, hallelujah: psallam Deo meo quamdiu ero. Hallelujah. | Hallelujah. * I will praise the Lord in my life, hallelujah: I will sing to my God as long as I shall be. Hallelujah.
+@use HIC_EST
+@dv
+# Responsorium in choro | Responsory in choir
+! Sung by the subdeacon.
+℟. Congratulamini mihi, omnes qui timetis Dominum; quia quem quærebam, apparuit mihi; et, dum flerem ad monumentum, vidi Dominum meum. * Hallelujah, hallelujah.
+℣. Dixit ei Angelus: Mulier, quid ploras? quem quæris? surrexit enim, sicut dixit. * Hallelujah, hallelujah.
+--
+℟. Rejoice with me, all you that fear the Lord; for He whom I sought has appeared to me; and while I wept at the tomb, I saw my Lord. * Hallelujah, hallelujah.
+℣. The Angel said to her: Woman, why do you weep? whom do you seek? for He is risen, as He said. * Hallelujah, hallelujah.
+@dv
+# Psalmi | The Psalms
+! The antiphon is sung to “Domine Deus meus”, the first words of the psalm after its title (check).
+A Hallelujah, * hallelujah, hallelujah, hallelujah. | Hallelujah, * hallelujah, hallelujah, hallelujah.
+@ps 103
+@ps 133
+@ps 116
+@gp
+A Hallelujah, hallelujah, hallelujah, hallelujah. | Hallelujah, hallelujah, hallelujah, hallelujah.
+@ky
+@dv
+# Oratio I | Prayer I
+[pd] Omnipotens sempiterne Deus, qui paschale sacramentum in reconciliationis humanæ fœdere contulisti: da mentibus nostris: ut, quod professione celebramus, imitemur effectu.
+--
+Almighty, everlasting God, who have given the paschal mystery as the covenant of man's reconciliation: grant to our minds that what we celebrate in profession we may follow in deed.
+@dv
+@maghead
+A Gavisi sunt * discipuli, viso Domino. Hallelujah. | The disciples were glad * when they saw the Lord. Hallelujah.
+@mag
+@gp
+A Gavisi sunt discipuli, viso Domino. Hallelujah. | The disciples were glad when they saw the Lord. Hallelujah.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Da nobis, Domine, quæsumus: ut paschalia gaudia, quæ lætanter exequimur, perpetua virtute nos tueantur et salvent.
+--
+Grant us, O Lord, we pray, that the paschal joys which we gladly keep may guard and save us by their lasting power.
+@dv
+# Psallenda I | Psallenda I
+Hallelujah. * Agnitus est Dominus, hallelujah, in fractione panis. Hallelujah, hallelujah.
+@use GPLA
+Hallelujah. Agnitus est Dominus, hallelujah, in fractione panis. Hallelujah, hallelujah.
+--
+Hallelujah. * The Lord was known, hallelujah, in the breaking of bread. Hallelujah, hallelujah.
+@use GPEN
+Hallelujah. The Lord was known, hallelujah, in the breaking of bread. Hallelujah, hallelujah.
+@dv
+@use PASCH_RESP_INF
+℟. Hallelujah.
+℣. Venite, exultemus Domino, jubilemus Deo salutari nostro. * Hallelujah.
+--
+℟. Hallelujah.
+℣. Come, let us praise the Lord with joy; let us joyfully sing to God our Saviour. * Hallelujah.
+@use CREDENTES
+
+# Psalmi versus quatuor | Four verses of a psalm
+A Laudate Dominum, * quoniam bonus est psalmus: Deo nostro jucunda sit laudatio. Hallelujah, hallelujah. | Praise the Lord, * because a psalm is good: to our God let praise be pleasant. Hallelujah, hallelujah.
+@ps 146:4
+@gp
+A Laudate Dominum, quoniam bonus est psalmus: Deo nostro jucunda sit laudatio. Hallelujah, hallelujah. | Praise the Lord, because a psalm is good: to our God let praise be pleasant. Hallelujah, hallelujah.
+@compl A
+@dv
+@use CONCEDE_RES
+@dv
+# Psallenda II | Psallenda II
+@use HALL_PSALL
+@compl B
+@dv
+@use PASCHALIA
+@dv
+@ky
+@tail
+
+= vesp-pasch-sab | Sabbato in Albis | Easter Saturday | pp. 317–320 | day
+@use PASCH_OPEN
+# Antiphona in choro | Antiphon in choir
+A Hallelujah. * Ecce hæreditas Domini, filii: merces fructus ventris. Hallelujah. | Hallelujah. * Behold, the inheritance of the Lord are children: the reward, the fruit of the womb. Hallelujah.
+@use HIC_EST
+@dv
+# Responsorium in choro | Responsory in choir
+! Sung by the subdeacon.
+℟. Suxerunt mel de petra, hallelujah, et oleum de firma petra, hallelujah: * Perduxit eos Dominus in virtute terræ. Hallelujah, hallelujah, hallelujah.
+℣. Dominus solus ducebat eos, et non erat cum eis deus alienus: * Perduxit eos Dominus in virtute terræ. Hallelujah, hallelujah, hallelujah.
+--
+℟. They sucked honey out of the rock, hallelujah, and oil out of the hardest stone, hallelujah: * The Lord led them on in the strength of the land. Hallelujah, hallelujah, hallelujah.
+℣. The Lord alone was their leader, and there was no strange god with them: * The Lord led them on in the strength of the land. Hallelujah, hallelujah, hallelujah.
+@dv
+# Psalmi | The Psalms
+! The book sends to the antiphon “In exitu” on p. 193 (check); it is given here as on Easter Day.
+A In exitu Israel de Ægypto, * domus Jacob de populo barbaro; hallelujah, hallelujah, hallelujah. | When Israel went out of Egypt, * the house of Jacob from a barbarous people; hallelujah, hallelujah, hallelujah.
+@ps 113
+@ps 133
+@ps 116
+@gp
+A In exitu Israel de Ægypto, domus Jacob de populo barbaro; hallelujah, hallelujah, hallelujah. | When Israel went out of Egypt, the house of Jacob from a barbarous people; hallelujah, hallelujah, hallelujah.
+@ky
+@dv
+# Oratio I | Prayer I
+[pd] Concede, quæsumus, omnipotens Deus: ut, qui paschalia festa venerando egimus, per hæc pertingere ad gaudia æterna mereamur.
+--
+Grant, we pray, almighty God, that we who have kept the paschal feast with reverence may through it come to eternal joys.
+@dv
+@maghead
+A Scio * quod Jesum quæritis crucifixum; surrexit. Hallelujah. | I know * that you seek Jesus who was crucified; He is risen. Hallelujah.
+@mag
+@gp
+A Scio quod Jesum quæritis crucifixum; surrexit. Hallelujah. | I know that you seek Jesus who was crucified; He is risen. Hallelujah.
+@ky
+@dv
+# Oratio II | Prayer II
+[pde] Omnipotens sempiterne Deus, quem, docente Spiritu Sancto, paterno nomine invocare præsumimus: effice in nobis filiorum corda fidelium: ut hæreditatem promissam mereamur ingredi per debitam servitutem.
+--
+Almighty, everlasting God, whom, taught by the Holy Spirit, we dare to call upon by the name of Father: make in us the hearts of faithful children: that by the service we owe we may deserve to enter the promised inheritance.
+@dv
+# Psallenda I | Psallenda I
+Ecce hæreditas Domini, * hallelujah, filii: merces fructus ventris. Hallelujah, hallelujah.
+@use GPLA
+Ecce hæreditas Domini, hallelujah, filii: merces fructus ventris. Hallelujah, hallelujah.
+--
+Behold, the inheritance of the Lord, * hallelujah, are children: the reward, the fruit of the womb. Hallelujah, hallelujah.
+@use GPEN
+Behold, the inheritance of the Lord, hallelujah, are children: the reward, the fruit of the womb. Hallelujah, hallelujah.
+@dv
+@use PASCH_RESP_INF
+! Sung in the baptistery.
+℟. Hallelujah.
+℣. Præveniamus faciem ejus in confessione, et in psalmis jubilemus ei. * Hallelujah.
+--
+℟. Hallelujah.
+℣. Let us come before His presence with thanksgiving, and make a joyful noise to Him with psalms. * Hallelujah.
+@use CREDENTES
+
+# Psalmi versus quatuor | Four verses of a psalm
+A Exaudiat te Dominus * in die tribulationis: protegat te nomen Dei Jacob. Hallelujah, hallelujah, hallelujah. | May the Lord hear you * in the day of tribulation: may the name of the God of Jacob protect you. Hallelujah, hallelujah, hallelujah.
+@ps 19:4
+@gp
+A Exaudiat te Dominus in die tribulationis: protegat te nomen Dei Jacob. Hallelujah, hallelujah, hallelujah. | May the Lord hear you in the day of tribulation: may the name of the God of Jacob protect you. Hallelujah, hallelujah, hallelujah.
+@compl A
+@dv
+@use CONCEDE_RES
+@dv
+# Psallenda II | Psallenda II
+Dominus regit me, * et nihil mihi deerit. Hallelujah, hallelujah.
+Kyrie, eleison. Kyrie, eleison. Kyrie, eleison.
+℣. Gloria in excelsis Deo, et in terra pax: hallelujah, hallelujah, hallelujah.
+℟. Sicut erat in principio, et nunc et semper, et in sæcula sæculorum. Amen.
+Dominus regit me, et nihil mihi deerit. Hallelujah, hallelujah.
+--
+The Lord rules me, * and I shall want nothing. Hallelujah, hallelujah.
+Lord, have mercy. Lord, have mercy. Lord, have mercy.
+℣. Glory to God in the highest, and on earth peace: hallelujah, hallelujah, hallelujah.
+℟. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+The Lord rules me, and I shall want nothing. Hallelujah, hallelujah.
+@compl B
+@dv
+@use PASCHALIA
+@dv
+@ky
+@tail
+
+= vesp-albis | Dominica I post Pascha (in Albis) | First Sunday after Easter (Low Sunday) | pp. 320–323 | both
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Laudate Dominum, * quoniam bonus est psalmus. Hallelujah, hallelujah. | Praise ye the Lord, * because psalm is good. Alleluia, alleluia.
+@use HIC_EST
+@dv
+# Responsorium in choro | Responsory in choir
+! Sung by the subdeacon.
+℟. Adduxi vos per desertum quadraginta annis ego Dominus: non sunt attrita vestimenta vestra: * Manna de cælo plui vobis, et obliti estis me. Hallelujah.
+℣. Popule meus, quid feci tibi, aut quid molestus fui? Responde mihi: * Manna de cælo plui vobis, et obliti estis me. Hallelujah.
+--
+℟. I the Lord led you forty years through the desert: your garments were not worn out: * I rained manna on you from heaven, and you have forgotten Me. Hallelujah.
+℣. O My people, what have I done to you, or in what have I grieved you? Answer Me: * I rained manna on you from heaven, and you have forgotten Me. Hallelujah.
+@dv
+! The Sunday psalms are sung “ritu paschali”: Hallelujah is added to the antiphons (check the exact form).
+@copy vesp-0 Psalmi Oratio
+# Oratio I | Prayer I
+[pd] Præsta, quæsumus, omnipotens Deus: ut, qui festa paschalia peregimus, hæc, te largiente, moribus et vita teneamus.
+--
+Grant, we pray, almighty God, that we who have finished the paschal feast may, by Your gift, keep it in our life and conduct.
+@dv
+@maghead
+A Quia vidisti me, * Thoma, credidisti: beati qui non viderunt et crediderunt. Hallelujah. | Because you have seen Me, * Thomas, you have believed: blessed are they that have not seen and have believed. Hallelujah.
+@mag
+@gp
+A Quia vidisti me, Thoma, credidisti: beati qui non viderunt et crediderunt. Hallelujah. | Because you have seen Me, Thomas, you have believed: blessed are they that have not seen and have believed. Hallelujah.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Deus, innocentiæ restitutor et amator: dirige ad te tuorum corda famulorum: ut, quos de infidelitatis tenebris liberasti, numquam a tuæ veritatis luce discedant.
+--
+O God, restorer and lover of innocence: direct to You the hearts of Your servants: that those whom You have freed from the darkness of unbelief may never depart from the light of Your truth.
+@dv
+# Psallenda I | Psallenda I
+Misi digitum meum * in fixuram clavorum, et manus meas in latus ejus. Dixi: Dominus meus et Deus meus. Hallelujah.
+@use GPLA
+Misi digitum meum in fixuram clavorum, et manus meas in latus ejus. Dixi: Dominus meus et Deus meus. Hallelujah.
+--
+I put my finger * into the print of the nails, and my hands into His side. I said: My Lord and my God. Hallelujah.
+@use GPEN
+I put my finger into the print of the nails, and my hands into His side. I said: My Lord and my God. Hallelujah.
+@compl A
+@dv
+# Oratio III | Prayer III
+[pee] Præsta, quæsumus, omnipotens Deus: ut qui gratiam dominicæ resurrectionis agnovimus, ipsi per amorem spiritus a morte animæ resurgamus.
+--
+Grant, we pray, almighty God, that we who have known the grace of the Lord's resurrection may ourselves, through the love of the Spirit, rise from the death of the soul.
+@dv
+# Psallenda II | Psallenda II
+Stetit Dominus * in medio discipulorum suorum, et dixit eis: Hallelujah. Pax vobis; videte quia ego sum. Hallelujah, hallelujah.
+@use GPLA
+Stetit Dominus in medio discipulorum suorum, et dixit eis: Hallelujah. Pax vobis; videte quia ego sum. Hallelujah, hallelujah.
+--
+The Lord stood * in the midst of His disciples, and said to them: Hallelujah. Peace be to you; see that it is I. Hallelujah, hallelujah.
+@use GPEN
+The Lord stood in the midst of His disciples, and said to them: Hallelujah. Peace be to you; see that it is I. Hallelujah, hallelujah.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+[pd] Deus, qui nos fecisti paschalia festa celebrare: fac nos, quæsumus, in cælesti regno gaudere.
+--
+O God, who have made us keep the paschal feast, make us, we pray, rejoice in the kingdom of heaven.
+@dv
+@ky
+@tail
+! From now until Pentecost, Hallelujah is added at the end of all responsories, antiphons and Psallendae, except on the three Litany days.

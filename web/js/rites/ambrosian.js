@@ -1168,5 +1168,8 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-pasch-f3', { la: 'Feria IV in Albis', en: 'Easter Wednesday' }, LV('vesp-pasch-f3')],
   ['vesp-pasch-f3amb', { la: 'Feria IV in Albis, ubi fit de S. Ambrosio', en: 'Easter Wednesday, where St Ambrose is kept' }, LV('vesp-pasch-f3amb')],
   ['vesp-pasch-f4', { la: 'Feria V in Albis', en: 'Easter Thursday' }, LV('vesp-pasch-f4')],
+  ['vesp-pasch-f5', { la: 'Feria VI in Albis', en: 'Easter Friday' }, LV('vesp-pasch-f5')],
+  ['vesp-pasch-sab', { la: 'Sabbato in Albis', en: 'Easter Saturday' }, LV('vesp-pasch-sab')],
+  ['vesp-albis', { la: 'Dominica I post Pascha (in Albis)', en: 'First Sunday after Easter (Low Sunday)' }, LV('vesp-albis')],
   // </vesp-year>
 ];
