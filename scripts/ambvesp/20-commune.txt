@@ -1,0 +1,139 @@
+// The Common of the Saints (Liber Vesperalis, pp. 443 on). Made by the scripted method (AMBROSIAN-PLAN.md):
+// text from scripts/py/ambtext.py, English partly from scripts/py/amben.py, page images only for unclear words.
+
+§ Commune Sanctorum | The Common of the Saints
+
+// One Apostle (pp. 443–448). Also for the Evangelists, unless a proper is given; "Apostolus" is then read
+// "Evangelista", and for one who was both, "Apostolus et Evangelista".
+@def APOST_HYMN
+# Hymnus | The Hymn
+Æterna Christi munera,
+Apostolorum gloriam,
+Laudes ferentes debitas,
+Lætis canamus mentibus.
+Ecclesiarum principes,
+Belli triumphales duces,
+Cælestis aulæ milites,
+Et vera mundi lumina.
+Devota sanctorum fides,
+Invicta spes credentium,
+Perfecta Christi caritas
+Mundi tyrannum conterit.
+In his Paterna gloria,
+In his voluntas Spiritus,
+In his triumphat Filius,
+Cælum repletur gaudio.
+Te nunc, Redemptor, quæsumus,
+Apostolis lætantibus
+Adjunge servos supplices
+In sempiterna sæcula.
+Patri, simulque Filio,
+Tibique, Sancte Spiritus,
+Sicut fuit, sit jugiter
+Sæclum per omne gloria.
+Amen.
+--
+The eternal gifts of Christ,
+The glory of the Apostles,
+With the praise that is their due,
+Let us sing with joyful minds.
+Princes of the Churches,
+Triumphant leaders in the war,
+Soldiers of the heavenly court,
+And true lights of the world.
+The devout faith of the saints,
+The unconquered hope of believers,
+The perfect love of Christ
+Tramples the tyrant of the world.
+In them the Father's glory,
+In them the will of the Spirit,
+In them the Son triumphs,
+And heaven is filled with joy.
+Now, O Redeemer, we pray You,
+To the rejoicing Apostles
+Join Your servants who beseech You
+For everlasting ages.
+To the Father, and the Son,
+And to You, O Holy Spirit,
+As it was, so may there be for ever
+Glory through all the ages.
+Amen.
+@enddef
+
+= vesp-c-apost1 | In Natali unius Apostoli, ad Vesperas I | The Common of one Apostle, First Vespers | pp. 443–448 | eve
+@open
+# Lucernarium | Lucernarium
+℟. Lux orta est justo, et rectis corde * Lætitia.
+℣. Dominus regnavit, exsultet terra: lætentur insulæ multæ. * Lætitia.
+℟. Lux orta est justo, et rectis corde lætitia.
+--
+℟. Light is risen for the just, and for the upright of heart * Joy.
+℣. The Lord has reigned, let the earth rejoice: let the many islands be glad. * Joy.
+℟. Light is risen for the just, and for the upright of heart joy.
+@dv
+@use APOST_HYMN
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Clarus Apostolus N. virtutum gratia pollens, * Ad cultum fidei divina prædicatione multos perduxit.
+℣. Beatus vir qui non abiit in consilio impiorum, et in via peccatorum non stetit. * Ad cultum fidei divina prædicatione multos perduxit.
+℟. Clarus Apostolus N. virtutum gratia pollens, ad cultum fidei divina prædicatione multos perduxit.
+--
+℟. The renowned Apostle N., strong in the grace of virtues, * Led many by divine preaching to the worship of the faith.
+℣. Blessed is the man who has not walked in the counsel of the ungodly, nor stood in the way of sinners. * Led many by divine preaching to the worship of the faith.
+℟. The renowned Apostle N., strong in the grace of virtues, led many by divine preaching to the worship of the faith.
+! For an Evangelist: “Clarus Evangelista N.”; for one who was both: “Clarus Apostolus et Evangelista N.”. After the verse the book gives “Sed ad cultum…” (check: whether the repeat begins “Sed”).
+@dv
+# Psalmi | The Psalms
+A Subjecit * populos nobis, et gentes sub pedibus nostris. | He has subdued * the peoples under us, and the nations under our feet.
+@ps 46
+@ps 133
+@ps 116
+@gp
+A Subjecit populos nobis, et gentes sub pedibus nostris. | He has subdued the peoples under us, and the nations under our feet.
+@ky
+@dv
+# Oratio I | Prayer I
+! From the Proper of the Saint.
+@dv
+# Antiphona et Psalmus 138 | Antiphon and Psalm 138
+A Nimis honorandi sunt * amici tui, Deus: nimis confortatus est principatus eorum. | Your friends, O God, * are exceedingly to be honoured: their rule is made exceedingly strong.
+! The book gives “Ps. Domine, probasti me”: the whole Psalm 138 is given here (check).
+@ps 138
+@gp
+A Nimis honorandi sunt amici tui, Deus: nimis confortatus est principatus eorum. | Your friends, O God, are exceedingly to be honoured: their rule is made exceedingly strong.
+@ky
+@dv
+# Oratio II | Prayer II
+! From the Proper of the Saint.
+@dv
+@maghead
+A Per os * Apostoli sui Dominus locutus est. | Through the mouth * of His Apostle the Lord has spoken.
+! For the Evangelists the book gives the antiphon “Quam speciosi pedes evangelizantium…” (p. 447).
+@mag
+@gp
+A Per os Apostoli sui Dominus locutus est. | Through the mouth of His Apostle the Lord has spoken.
+@ky
+@dv
+# Oratio III | Prayer III
+Ecclesiam tuam, Domine, suppliciter exoramus: ut, sicut Ecclesiæ tuæ sanctus Apostolus tuus N. extitit prædicator et rector, ita sit pro nobis perpetuus suffragator. Per Dominum.
+--
+We humbly beseech You, O Lord, for Your Church: that, as Your holy Apostle N. was her preacher and ruler, so he may be for us an advocate for ever. Through our Lord.
+@dv
+# Psallenda | Psallenda
+Bene annuntiavi * justitiam tuam, Domine, in ecclesia magna.
+@use GPLA
+Bene annuntiavi justitiam tuam, Domine, in ecclesia magna.
+--
+I have well declared * Your justice, O Lord, in the great church.
+@use GPEN
+I have well declared Your justice, O Lord, in the great church.
+
+@use SANCTI_TUI
+@dv
+# Oratio IV | Prayer IV
+Protege, quæsumus, Domine, populum tuum: et Apostoli tui N. patrocinio confidentem perpetua defensione conserva. Per Dominum.
+--
+Protect Your people, we beseech You, O Lord: and, as they trust in the patronage of Your Apostle N., keep them in Your defence for ever. Through our Lord.
+@dv
+@ky
+@tail

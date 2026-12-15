@@ -338,4 +338,5 @@ def main():
               f'unknown labels {len(UNKNOWN)}: {UNKNOWN[:12]}')
 
 
-main()
+if __name__ == '__main__':
+    main()

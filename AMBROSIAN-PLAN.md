@@ -93,6 +93,22 @@ draft, and I fix only what a script marks.
    it and marks differences, instead of me reading the image.
 6. **Short reports.** Status in a line or two per batch; no checking output printed in full.
 
+### Test of the method (15 Dec)
+- `scripts/py/ambtext.py` (written): reads archive.org's page text of the Vesperal (hOCR search text and page index,
+  not the old `lv.txt`, which has no page breaks) and joins the chant syllables. On Christ the King (pp. 425–433,
+  already done by hand): 88% of the words of the chant texts come out right, 6 of 14 texts whole. Prayers, rubrics
+  and psalms printed in plain type come out almost clean; the large first letter of each piece is always lost (easy
+  to restore); hymns in two columns come out with their lines mixed (the order must be put right by hand, or the
+  hymn taken from DO when it is the same).
+- `scripts/py/amben.py` (written): of the 792 texts already translated by hand, DO or Douay-Rheims would have given
+  271 (34%); of 173 antiphons it found, 161 agree with the hand English, 12 are wrong matches (the near-match search),
+  so its English must be read over.
+- Sample: the Common of one Apostle, First Vespers (pp. 443–448), made this way: 2 page images opened (for two
+  unclear lines) instead of 6; 5 of 11 texts got English by script. `ambdraft.py` was not written: the drafts still
+  need a person to put the pieces in order, so writing it would save little.
+- Estimate: about half the reading cost of before for each Office; the English is still most of the remaining
+  work (about two thirds of the texts).
+
 ### Order of work
 1. Week 1, day 1: write `ambtext.py` and `amben.py`; test them on pages already done (Christ the King, pp. 425–433),
    where the right text is known, to see how often they are wrong.
