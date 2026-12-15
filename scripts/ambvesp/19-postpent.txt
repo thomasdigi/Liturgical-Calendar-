@@ -324,3 +324,191 @@ With the food of Angels You fed Your people, and gave them Bread from heaven. Ha
 @ky
 @tail
 ! On each weekday of the octave, unless a feast of the first or second class falls, Vespers are as here (p. 380).
+
+@def COR_HYMN
+# Hymnus | The Hymn
+Summi Parentis Filio,
+Patri futuri sæculi,
+Pacis beatæ Principi
+Promamus ore canticum.
+Qui, caritatis victima,
+Verbum Dei factum caro,
+Mortale periturum genus
+Fuso redemit sanguine.
+Volens ferali ab arbore
+En pendet Agnus innocens:
+Animamque magnam devovet,
+Peccata multorum ferens.
+Manus pedesque vulnere
+Grandi cruentum lanceæ
+Late terebrat sæviens
+Immane in exanguem furor.
+Mortale jam chirographum,
+Christo litante, scinditur;
+Sanctoque pacis fœdere
+Beata jam sedes patet.
+Heu quantus ardor, quantaque
+Vis Jesum amoris impulit,
+Ut dira passus sanguine
+Pœnas nocentum solveret.
+Iramque Patris vindicem,
+Nostri misertus flecteret,
+Una expiandis omnium
+Oblata noxis hostia!
+O Jesu, id unus potes,
+Largitor alme, desuper
+Immitte tu tepentibus
+Amoris ignem cordibus.
+Deo Patri sit gloria,
+Ejusque soli Filio,
+Cum Spiritu Paraclito
+Nunc et per omne sæculum.
+Amen.
+--
+To the Son of the most high Father,
+The Father of the world to come,
+The Prince of blessed peace,
+Let us raise our song.
+He, the victim of love,
+The Word of God made flesh,
+Redeemed the mortal race, which was perishing,
+By the shedding of His blood.
+Behold, of His own will, from the deadly tree
+The innocent Lamb hangs:
+He offers up His great soul,
+Bearing the sins of many.
+The hands and feet already wounded,
+With a great wound of the lance
+Monstrous fury, raging,
+Pierces wide the bloodless body.
+Now the deadly bond is torn,
+As Christ offers sacrifice;
+And by the holy covenant of peace
+The blessed home lies open.
+Alas, how great the ardour, how great
+The force of love that drove Jesus
+To pay with His blood, suffering dreadful things,
+The penalty of the guilty;
+That, in pity for us, He might turn aside
+The avenging anger of the Father,
+Offered as the one Victim
+To make amends for the sins of all!
+O Jesus, You alone can do this,
+Loving Giver: from above
+Send down the fire of love
+Into our lukewarm hearts.
+To God the Father be glory,
+And to His only Son,
+With the Spirit Paraclete,
+Now and for every age.
+Amen.
+@enddef
+
+@def COR_VIDETE
+# Psallenda II | Psallenda II
+Videte * qualem caritatem dedit nobis Deus Pater, ut filii Dei nominemur et simus.
+@use GPLA
+Videte qualem caritatem dedit nobis Deus Pater, ut filii Dei nominemur et simus.
+--
+Behold * what manner of charity God the Father has given us, that we should be called and should be the sons of God.
+@use GPEN
+Behold what manner of charity God the Father has given us, that we should be called and should be the sons of God.
+@compl B
+@dv
+@enddef
+
+@def COR_CONCEDE
+[pee] Concede nobis corde contrito petentibus, misericordissime Deus: ut per Sacratissimi Cordis Filii tui mœrores, quos nostri causa pertulit, veniam peccatorum consequamur, ac tanto Christi amore incendamur: ut, voluntati tuæ in omnibus obsequentes, secundum Cor tuum inveniri mereamur.
+--
+Grant to us who ask with contrite heart, most merciful God, that through the sorrows of the most Sacred Heart of Your Son, which He bore for our sake, we may obtain pardon of our sins, and be set on fire with so great a love of Christ that, obeying Your will in all things, we may be found worthy to be after Your own Heart.
+@enddef
+
+= vesp-cor1 | In Festo SS. Cordis Jesu, ad Vesperas I | The Sacred Heart of Jesus, First Vespers | pp. 384–388 | eve
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Sicut dilexit me Pater, * et ego dilexi vos: manete in dilectione mea. | As the Father has loved Me, * I also have loved you: abide in My love.
+@use COR_HYMN
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Propter nimiam caritatem suam, qua dilexit nos Deus, * Ostendit abundantes divitias gratiæ suæ.
+℣. Ipse enim est pax nostra, per quem habemus accessum ad Patrem; * Ostendit abundantes divitias gratiæ suæ.
+--
+℟. For His exceeding charity, wherewith God loved us, * He has shown the abundant riches of His grace.
+℣. For He is our peace, through whom we have access to the Father; * He has shown the abundant riches of His grace.
+@dv
+# Psalmi | The Psalms
+A Suavis Dominus * in omnibus, et miserationes ejus super omnia opera ejus. | The Lord is sweet * to all, and His tender mercies are over all His works.
+@ps 144
+@ps 133
+@ps 116
+@gp
+A Suavis Dominus in omnibus, et miserationes ejus super omnia opera ejus. | The Lord is sweet to all, and His tender mercies are over all His works.
+@ky
+@dv
+# Oratio I | Prayer I
+[qv] Fac nos, Domine Jesu, Sanctissimi Cordis tui virtutibus indui et affectibus inflammari: ut et imagini bonitatis tuæ conformes, et tuæ redemptionis mereamur esse participes.
+--
+Make us, Lord Jesus, to be clothed with the virtues of Your most Sacred Heart and inflamed with its affections: that we may be conformed to the image of Your goodness and be found worthy to share in Your redemption.
+@dv
+# Antiphona et Psalmus 84 | Antiphon and Psalm 84
+A Cor meum * et caro mea exultaverunt in Deum vivum. | My heart * and my flesh have rejoiced in the living God.
+@ps 84
+@gp
+A Cor meum et caro mea exultaverunt in Deum vivum. | My heart and my flesh have rejoiced in the living God.
+@ky
+@dv
+# Oratio II | Prayer II
+[qv] Domine Jesu, qui ineffabiles Cordis tui divitias Ecclesiæ sponsæ tuæ singularis dilectionis beneficio aperire dignatus es, concede propitius: ut gratiis cælestibus ex hoc dulcissimo fonte manantibus corda nostra ditari ac recreari mereamur.
+--
+Lord Jesus, who by a gift of singular love deigned to open to the Church, Your bride, the unspeakable riches of Your Heart: mercifully grant that our hearts may be enriched and refreshed by the heavenly graces flowing from this most sweet fountain.
+@dv
+@maghead
+A Discite a me, * quia mitis sum et humilis corde. Hallelujah. | Learn of Me, * because I am meek and humble of heart. Hallelujah.
+@mag
+@gp
+A Discite a me, quia mitis sum et humilis corde. Hallelujah. | Learn of Me, because I am meek and humble of heart. Hallelujah.
+@ky
+@dv
+# Oratio III | Prayer III
+[qte] Illo nos igne, quæsumus, Domine, Spiritus Sanctus inflammet: quem Dominus noster Jesus Christus e penetralibus Cordis sui misit in terram, et voluit vehementer accendi.
+--
+May the Holy Spirit, we pray, O Lord, kindle in us that fire which our Lord Jesus Christ sent upon the earth from the depths of His Heart, and greatly willed to be kindled.
+@dv
+@use COR_VIDETE
+# Oratio IV | Prayer IV
+@use COR_CONCEDE
+@dv
+@ky
+@tail
+
+= vesp-cor2 | In Festo SS. Cordis Jesu, ad Vesperas II | The Sacred Heart of Jesus, Second Vespers | pp. 388–389 | day
+@base vesp-cor1
+! The hymn and the rest as at First Vespers, except what follows.
+@replace Antiphona_in_choro
+# Antiphona in choro | Antiphon in choir
+A Laudate Dominum Jesum, * quoniam bonus est psalmus. Hallelujah, hallelujah. | Praise the Lord Jesus, * for a psalm is good. Hallelujah, hallelujah.
+@end
+@replace Psallenda_II Conclusio
+# Psallenda I | Psallenda I
+Christus * pro nobis animam suam posuit et lavit nos a peccatis in sanguine suo.
+@use GPLA
+Christus pro nobis animam suam posuit et lavit nos a peccatis in sanguine suo.
+--
+Christ * laid down His life for us, and washed us from our sins in His own blood.
+@use GPEN
+Christ laid down His life for us, and washed us from our sins in His own blood.
+@compl A
+@dv
+# Oratio IV | Prayer IV
+@use COR_CONCEDE
+@dv
+@use COR_VIDETE
+# Oratio V | Prayer V
+[pee] Concede, quæsumus, omnipotens Deus: ut qui, in Sanctissimo dilecti Filii tui corde gloriantes præcipua in nos caritatis ejus beneficia recolimus, eorum pariter et actu delectemur et fructu.
+--
+Grant, we pray, almighty God, that we who glory in the most Sacred Heart of Your beloved Son and recall the chief benefits of His love towards us, may delight both in their working and in their fruit.
+@dv
+@ky
+@end

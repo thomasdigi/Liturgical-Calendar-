@@ -1201,5 +1201,7 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-trin', { la: 'Festum SS. Trinitatis (Dominica I post Pentecosten)', en: 'Trinity Sunday' }, LV('vesp-trin')],
   ['vesp-corp1', { la: 'In Solemnitate Sacratissimi Corporis Christi, ad Vesperas I', en: 'Corpus Christi, First Vespers' }, LV('vesp-corp1')],
   ['vesp-corp2', { la: 'In Solemnitate Sacratissimi Corporis Christi, ad Vesperas II', en: 'Corpus Christi, Second Vespers (and the days of the octave)' }, LV('vesp-corp2')],
+  ['vesp-cor1', { la: 'In Festo SS. Cordis Jesu, ad Vesperas I', en: 'The Sacred Heart of Jesus, First Vespers' }, LV('vesp-cor1')],
+  ['vesp-cor2', { la: 'In Festo SS. Cordis Jesu, ad Vesperas II', en: 'The Sacred Heart of Jesus, Second Vespers' }, LV('vesp-cor2')],
   // </vesp-year>
 ];
