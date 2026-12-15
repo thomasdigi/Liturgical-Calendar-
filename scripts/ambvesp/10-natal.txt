@@ -782,9 +782,9 @@ We beseech You, almighty God, that we may be kept in heaven by the mercy of Him 
 @ky
 @tail
 
-= vesp-natdom | Dominica post Nativitatem | The Sunday after Christmas | pp. 128–131 | eve
+= vesp-natdom | Dominica post Nativitatem | The Sunday after Christmas | pp. 128–131 | day
 @open
-! Said on the Saturday evening when the Sunday falls after the octave of Christmas, unless it is the feast of St Eugene or St Silvester. If the Vigil of the Epiphany falls then, the Vespers of the Vigil are said, without a commemoration of the Sunday.
+! The book says: the Office of this Sunday is said after the octave, unless it falls on the feast of St Eugene or of St Silvester, as above (check: how this is meant). If the Vigil of the Epiphany falls then, the Vespers of the Vigil are said, without a commemoration of the Sunday.
 @luc 0
 @dv
 # Antiphona in choro | Antiphon in choir

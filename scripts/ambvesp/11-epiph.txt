@@ -718,3 +718,703 @@ Be present, O Lord, to our prayers: and show the light of Your truth to Your peo
 @dv
 @ky
 @tail
+
+= vesp-epi6 | Die sexto infra Octavam Epiphaniæ | The sixth day within the octave of the Epiphany | p. 158 | day
+@open
+! Said on 12 January: as at the First Vespers of the Epiphany, but the Magnificat antiphon is not doubled, and Psallenda, Completorium and Prayer IV are added at the end. If these Vespers fall on a Saturday, they are left out and the Vespers within the octave are said (p. 157). On 13 January, the seventh day, the Vespers within the octave are said, with a commemoration of the following saint unless it is transferred.
+@copy vesp-s0106a Lucernarium Antiphona_in_choro
+@use ILLUMINANS
+@dv
+@use INTERROGABAT
+@copy vesp-s0106a Psalmi Canticum_B._M._V._(Luc._1)
+@maghead
+A Orietur * stella ex Jacob, et exurget homo ex Israel. | A star * shall rise out of Jacob, and a man shall spring up from Israel.
+@mag
+@gp
+A Orietur stella ex Jacob, et exurget homo ex Israel. | A star shall rise out of Jacob, and a man shall spring up from Israel.
+@ky
+@dv
+# Oratio III | Prayer III
+@use EPI_PRAESTA
+
+@dv
+# Psallenda | Psallenda
+Virgo Verbum concepit, * Virgo permansit, Virgo genuit Regem omnium regum.
+@use GPLA
+Virgo Verbum concepit, Virgo permansit, Virgo genuit Regem omnium regum.
+--
+A Virgin conceived the Word, * a Virgin she remained, a Virgin she bore the King of all kings.
+@use GPEN
+A Virgin conceived the Word, a Virgin she remained, a Virgin she bore the King of all kings.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+@use DEUS_SALUTIS
+
+@dv
+@ky
+@tail
+
+@def EPI_COMM
+# Commemoratio Octavæ Epiphaniæ | Commemoration of the octave of the Epiphany
+@copy vesp-s0106 Psallenda_II Oratio_V
+# Oratio | Prayer
+[pd] Adesto, Domine, supplicationibus nostris: et populo tuo, quem tibi ex omnibus gentibus elegisti, veritatis tuæ lumen ostende.
+--
+Be present, O Lord, to our prayers: and show the light of Your truth to Your people, whom You have chosen for Yourself out of all nations.
+@enddef
+
+= vesp-epi1 | Dominica I post Epiphaniam | The First Sunday after the Epiphany | pp. 158–162 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Laudans * invocabo Dominum, et ab inimicis meis salvus ero. | Praising * I will call upon the Lord, and I shall be saved from my enemies.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Domine Deus, miserator et misericors, * Patiens et multum misericors et verax, respice in nos, et miserere nobis.
+℣. Quoniam magnus es tu, et faciens mirabilia. Tu es Deus solus. * Patiens et multum misericors et verax, respice in nos, et miserere nobis.
+--
+℟. O Lord God, compassionate and merciful, * Patient and of much mercy and true, look upon us and have mercy on us.
+℣. For You are great and do wonderful things. You alone are God. * Patient and of much mercy and true, look upon us and have mercy on us.
+! The antiphons and psalms are those of Sunday (p. 3).
+@use SUN_PSALMI
+
+@dv
+# Oratio I | Prayer I
+[pd] Benedictio, quæsumus, Domine, in tuos fideles copiosa descendat: et quam subjectis cordibus expetunt, largiter consequantur; quoniam sicut superbis resistis, sic humilibus tuis gratiam benignus impendis.
+--
+May Your blessing, we pray, O Lord, come down in plenty upon Your faithful: and may they receive abundantly what they seek with humble hearts; for as You resist the proud, so in Your kindness You give grace to Your humble ones.
+@dv
+@maghead
+A Rubum, * quem viderat Moyses incombustum, conservatam agnovimus tuam laudabilem virginitatem: Dei Genitrix, intercede pro nobis. | In the bush * which Moses saw unburnt, we know your praiseworthy virginity preserved: Mother of God, intercede for us.
+@mag
+@gp
+A Rubum, quem viderat Moyses incombustum, conservatam agnovimus tuam laudabilem virginitatem: Dei Genitrix, intercede pro nobis. | In the bush which Moses saw unburnt, we know your praiseworthy virginity preserved: Mother of God, intercede for us.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Vota, quæsumus, Domine, supplicantis populi cælesti pietate prosequere: ut, et quæ agenda sunt, videant, et ad implenda, quæ viderint, convalescant.
+--
+Attend, we pray, O Lord, with heavenly kindness to the prayers of Your suppliant people: that they may both see what they ought to do, and have strength to fulfil what they have seen.
+@dv
+# Psallenda I | Psallenda I
+Splendor tuus * illuminavit nos: quia venisti, Domine, in salutem populi tui.
+@use GPLA
+Splendor tuus illuminavit nos: quia venisti, Domine, in salutem populi tui.
+--
+Your brightness * has enlightened us: for You came, O Lord, for the salvation of Your people.
+@use GPEN
+Your brightness has enlightened us: for You came, O Lord, for the salvation of Your people.
+# Responsorium in Baptisterio | Responsory at the Baptistery
+℟. Custodite vos a murmuratione, et a detractione parcite linguæ: * Quia os, quod mentitur, occidit animam.
+℣. Cohibe linguam tuam a malo, et labia tua ne loquantur dolum. * Quia os, quod mentitur, occidit animam.
+--
+℟. Keep yourselves from murmuring, and refrain your tongue from detraction: * For the mouth that lies kills the soul.
+℣. Keep your tongue from evil, and your lips that they speak no guile. * For the mouth that lies kills the soul.
+@dv
+# Oratio III | Prayer III
+@use FORTITUDO
+
+# Psalmi versus quatuor | Four verses of a psalm
+A Ad te de luce * vigilo, Deus, ut videam virtutem tuam. | To You, O God, * I watch at break of day, to see Your power.
+# Ex Psalmo 62 | From Psalm 62
+Sitivit in te * anima mea.
+Quam multipliciter tibi et caro mea * in terra deserta, in invio et inaquoso;
+Sic in sancto apparui tibi, * ut viderem virtutem tuam et gloriam tuam.
+Quia melior est misericordia tua super vitas; * labia mea laudabunt te.
+--
+For You my soul * has thirsted.
+For You my flesh, O how many ways, * in a desert land, where there is no way and no water;
+So in the sanctuary have I come before You, * to see Your power and Your glory.
+For Your mercy is better than lives; * my lips shall praise You.
+@gp
+A Ad te de luce vigilo, Deus, ut videam virtutem tuam. | To You, O God, I watch at break of day, to see Your power.
+@compl A
+@dv
+# Oratio IV | Prayer IV
+@use EXAUDI
+
+@dv
+# Psallenda II | Psallenda II
+Oportet solem * prævenire ad benedictionem tuam, et ab oriente lucis adorare te ibi.
+@use GPLA
+Oportet solem prævenire ad benedictionem tuam, et ab oriente lucis adorare te ibi.
+--
+We must prevent the sun * to bless You, and adore You at the dawning of the light.
+@use GPEN
+We must prevent the sun to bless You, and adore You at the dawning of the light.
+@compl B
+@dv
+# Oratio V | Prayer V
+@use OS_NOSTRUM
+
+@dv
+@use EPI_COMM
+
+@dv
+@ky
+@tail
+
+= vesp-epi2 | Dominica II post Epiphaniam | The Second Sunday after the Epiphany | pp. 162–164 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Ad vesperum * demoretur fletus, Domine, et ad matutinum lætitia. | In the evening * weeping shall have place, O Lord, and in the morning gladness.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Ostende in me, Domine, bonitatem tuam, quoniam indignum me salvabis. * Et laudabo te per omnes dies vitæ meæ.
+℣. Quoniam te laudat omnis virtus cælorum, et tua est gloria in sæcula sæculorum. * Et laudabo te per omnes dies vitæ meæ.
+--
+℟. Show in me, O Lord, Your goodness, for You will save me, unworthy as I am. * And I will praise You all the days of my life.
+℣. For all the power of the heavens praises You, and Yours is the glory for ever and ever. * And I will praise You all the days of my life.
+! The antiphons and psalms are those of Sunday (p. 3).
+@use SUN_PSALMI
+
+@dv
+# Oratio I | Prayer I
+! The book prints "terrestria"; the same prayer elsewhere reads "cælestia" (check).
+[pd] Omnipotens sempiterne Deus, qui terrestria simul et terrena moderaris, supplicationes populi tui clementer exaudi: et pacem tuam nostris concede temporibus.
+--
+Almighty, everlasting God, who govern all things in heaven and on earth, mercifully hear the prayers of Your people, and grant Your peace in our times.
+@dv
+@maghead
+A Humilitatem meam * respexit Dominus: anima mea magnifica Deum. | The Lord * has regarded my lowliness: my soul, magnify God.
+@mag
+@gp
+A Humilitatem meam respexit Dominus: anima mea magnifica Deum. | The Lord has regarded my lowliness: my soul, magnify God.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Adesto, quæsumus, Domine, supplicationibus nostris: et in tua misericordia confidentes, ab omni nos adversitate custodi.
+--
+Be present, we pray, O Lord, to our prayers: and keep from all adversity us who trust in Your mercy.
+@dv
+# Psallenda I | Psallenda I
+Salva nos, Domine, * Deus noster: salva nos, et congrega nos de nationibus.
+@use GPLA
+Salva nos, Domine, Deus noster: salva nos, et congrega nos de nationibus.
+--
+Save us, O Lord, * our God: save us, and gather us from among the nations.
+@use GPEN
+Save us, O Lord our God: save us, and gather us from among the nations.
+@compl A
+@dv
+# Oratio III | Prayer III
+! The book gives no prayer here; the Sunday prayer (p. 11) is put in (check).
+@use FORTITUDO
+
+@dv
+# Psallenda II | Psallenda II
+Nec observavimus, * nec fecimus quæ præcepisti nobis, ut bene nobis esset; peccavimus, Domine, miserere nobis.
+@use GPLA
+Nec observavimus, nec fecimus quæ præcepisti nobis, ut bene nobis esset; peccavimus, Domine, miserere nobis.
+--
+We have not observed * nor done what You commanded us, that it might go well with us; we have sinned, O Lord, have mercy on us.
+@use GPEN
+We have not observed nor done what You commanded us, that it might go well with us; we have sinned, O Lord, have mercy on us.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+! The book gives no prayer here; the Sunday prayer (p. 12) is put in (check).
+@use OS_NOSTRUM
+
+@dv
+@ky
+@tail
+
+= vesp-epi3 | Dominica III post Epiphaniam | The Third Sunday after the Epiphany | pp. 165–167 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Ego * ad Dominum clamavi, et exaudivit me vespere, mane et meridie. | I * have cried to the Lord, and He heard me evening, morning and noon.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Erat quidam regulus, cujus filius infirmabatur: hic venit ad Jesum dicens: Domine, veni, salva filium meum. Cui Jesus dixit: Vade, filius tuus vivit. * Et salvus factus est ex illa hora.
+℣. Occurrerunt ei pueri ejus, dicentes, quia heri hora septima reliquit eum febris. * Et salvus factus est ex illa hora.
+--
+℟. There was a certain ruler, whose son was sick: he came to Jesus, saying: Lord, come, save my son. Jesus said to him: Go, your son lives. * And he was healed from that hour.
+℣. His servants met him, saying that yesterday at the seventh hour the fever left him. * And he was healed from that hour.
+! The antiphons and psalms are those of Sunday (p. 3).
+@use SUN_PSALMI
+
+@dv
+# Oratio I | Prayer I
+[pd] Omnipotens sempiterne Deus, infirmitates nostras propitius respice: atque ad protegendum nos dexteram tuæ majestatis extende.
+--
+Almighty, everlasting God, look mercifully upon our weakness, and stretch forth the right hand of Your majesty to protect us.
+@dv
+@maghead
+A Magnificemus, * honoremus Regem cæli, quia omnes ambulantes in superbia potens est humiliare. | Let us magnify * and honour the King of heaven, for He is able to humble all who walk in pride.
+@mag
+@gp
+A Magnificemus, honoremus Regem cæli, quia omnes ambulantes in superbia potens est humiliare. | Let us magnify and honour the King of heaven, for He is able to humble all who walk in pride.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Vox clamantis Ecclesiæ, quæsumus, Domine, ad aures tuæ majestatis ascendat: ut, percepta venia peccatorum, te fiat operante devota, et te protegente secura.
+--
+May the voice of Your crying Church, we pray, O Lord, rise to the ears of Your majesty: that, having received pardon of her sins, she may by Your working be devout, and by Your protection be safe.
+@dv
+# Psallenda I | Psallenda I
+Hoc secundum signum * fecit Jesus in Cana Galilææ: credidit Regulus et domus ejus tota.
+@use GPLA
+Hoc secundum signum fecit Jesus in Cana Galilææ: credidit Regulus et domus ejus tota.
+--
+This second sign * Jesus did in Cana of Galilee: the ruler believed, and his whole house.
+@use GPEN
+This second sign Jesus did in Cana of Galilee: the ruler believed, and his whole house.
+@compl A
+@dv
+# Oratio III | Prayer III
+! The book gives no prayer here; the Sunday prayer (p. 11) is put in (check).
+@use FORTITUDO
+
+@dv
+# Psallenda II | Psallenda II
+Exurge, * Domine, non prævaleat homo: tibi derelictus est egenus et pauper.
+@use GPLA
+Exurge, Domine, non prævaleat homo: tibi derelictus est egenus et pauper.
+--
+Arise, * O Lord, let not man prevail: to You the poor man is left.
+@use GPEN
+Arise, O Lord, let not man prevail: to You the poor man is left.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+! The book gives no prayer here; the Sunday prayer (p. 12) is put in (check).
+@use OS_NOSTRUM
+
+@dv
+@ky
+@tail
+
+= vesp-epi4 | Dominica IV post Epiphaniam | The Fourth Sunday after the Epiphany | pp. 171–173 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Laudans * invocabo Dominum, et ab inimicis meis salvus ero. | Praising * I will call upon the Lord, and I shall be saved from my enemies.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Domine Deus, miserator et misericors, * Patiens et multum misericors et verax, respice in nos, et miserere nobis.
+℣. Quoniam magnus es tu, et faciens mirabilia. Tu es Deus solus. * Patiens et multum misericors et verax, respice in nos, et miserere nobis.
+--
+℟. O Lord God, compassionate and merciful, * Patient and of much mercy and true, look upon us and have mercy on us.
+℣. For You are great and do wonderful things. You alone are God. * Patient and of much mercy and true, look upon us and have mercy on us.
+! The antiphons and psalms are those of Sunday (p. 3).
+@use SUN_PSALMI
+
+@dv
+# Oratio I | Prayer I
+[pd] Conserva, quæsumus, Domine, familiam tuam: et benedictionum tuarum propitius ubertate purifica; ut eruditionibus tuis semper multiplicetur et donis.
+--
+Keep, we pray, O Lord, Your household: and mercifully cleanse it with the abundance of Your blessings; that it may ever be increased by Your teachings and Your gifts.
+@dv
+@maghead
+A Magnificemus * Christum, Regem, Dominum: qui superbos humiliat, et exaltat humiles. | Let us magnify * Christ, the King, the Lord: who humbles the proud and exalts the humble.
+@mag
+@gp
+A Magnificemus Christum, Regem, Dominum: qui superbos humiliat, et exaltat humiles. | Let us magnify Christ, the King, the Lord: who humbles the proud and exalts the humble.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Familiam tuam, quæsumus, Domine, dextera tua perpetuo circumdet auxilio: ut ab omni pravitate defensa bonis cælestibus augeatur.
+--
+May Your right hand, we pray, O Lord, surround Your household with unfailing help: that, defended from all wickedness, it may be increased with heavenly goods.
+@dv
+# Psallenda I | Psallenda I
+Tibi, Domine, * derelictus est pauper, pupillo tu eris adjutor.
+@use GPLA
+Tibi, Domine, derelictus est pauper, pupillo tu eris adjutor.
+--
+To You, O Lord, * the poor man is left: You will be a helper to the orphan.
+@use GPEN
+To You, O Lord, the poor man is left: You will be a helper to the orphan.
+@compl A
+@dv
+# Oratio III | Prayer III
+! The book gives no prayer here; the Sunday prayer (p. 11) is put in (check).
+@use FORTITUDO
+
+@dv
+# Psallenda II | Psallenda II
+Peccata mea, Domine, * sicut sagittæ infixa sunt in me: antequam vulnera generent in me, sana me medicamento pœnitentiæ.
+@use GPLA
+Peccata mea, Domine, sicut sagittæ infixa sunt in me: antequam vulnera generent in me, sana me medicamento pœnitentiæ.
+--
+My sins, O Lord, * are fixed in me like arrows: before they make wounds in me, heal me with the medicine of penance.
+@use GPEN
+My sins, O Lord, are fixed in me like arrows: before they make wounds in me, heal me with the medicine of penance.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+! The book gives no prayer here; the Sunday prayer (p. 12) is put in (check).
+@use OS_NOSTRUM
+
+@dv
+@ky
+@tail
+
+= vesp-epi5 | Dominica V post Epiphaniam | The Fifth Sunday after the Epiphany | pp. 173–174 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A In multitudine * magnitudinis ejus laudate Dominum: in sono tubæ laudate eum. | According to the multitude * of His greatness praise the Lord: praise Him with sound of trumpet.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Mira opera tua, Domine: * Et anima mea cognoscit valde.
+℣. Tu formasti me, et posuisti super me manum tuam: mirificata est scientia tua. * Et anima mea cognoscit valde.
+--
+℟. Wonderful are Your works, O Lord: * And my soul knows it right well.
+℣. You have formed me, and have laid Your hand upon me: Your knowledge is become wonderful. * And my soul knows it right well.
+! The antiphons and psalms are those of Sunday (p. 3).
+@use SUN_PSALMI
+
+@dv
+# Oratio I | Prayer I
+[pd] Familiam tuam, quæsumus, Domine, continua pietate custodi: ut, quæ in sola spe gratiæ cælestis innititur, tua semper protectione muniatur.
+--
+Keep Your household, we pray, O Lord, with continual goodness: that, leaning only on the hope of heavenly grace, it may ever be defended by Your protection.
+@dv
+@maghead
+A Magnificemus, * honoremus Regem cæli, quia omnes ambulantes in superbia potens est humiliare. | Let us magnify * and honour the King of heaven, for He is able to humble all who walk in pride.
+@mag
+@gp
+A Magnificemus, honoremus Regem cæli, quia omnes ambulantes in superbia potens est humiliare. | Let us magnify and honour the King of heaven, for He is able to humble all who walk in pride.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Conserva populum tuum, Domine, et tuo nomini fac devotum: ut divinis subjectus officiis, et temporalia utiliter et æterna dona percipiat.
+--
+Keep Your people, O Lord, and make them devoted to Your Name: that, subject to divine services, they may receive both temporal gifts to their profit and eternal ones.
+@dv
+# Psallenda I | Psallenda I
+Salva nos, Domine, * Deus noster: salva nos, et congrega nos de nationibus.
+@use GPLA
+Salva nos, Domine, Deus noster: salva nos, et congrega nos de nationibus.
+--
+Save us, O Lord, * our God: save us, and gather us from among the nations.
+@use GPEN
+Save us, O Lord, our God: save us, and gather us from among the nations.
+@compl A
+@dv
+# Oratio III | Prayer III
+! The book gives no prayer here; the Sunday prayer (p. 11) is put in (check).
+@use FORTITUDO
+
+@dv
+# Psallenda II | Psallenda II
+Pax in cælo, * pax in terra, pax in omni populo, pax sacerdotibus Ecclesiarum Dei.
+@use GPLA
+Pax in cælo, pax in terra, pax in omni populo, pax sacerdotibus Ecclesiarum Dei.
+--
+Peace in heaven, * peace on earth, peace in all the people, peace to the priests of the Churches of God.
+@use GPEN
+Peace in heaven, peace on earth, peace in all the people, peace to the priests of the Churches of God.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+! The book gives no prayer here; the Sunday prayer (p. 12) is put in (check).
+@use OS_NOSTRUM
+
+@dv
+@ky
+@tail
+
+= vesp-epi6s | Dominica VI post Epiphaniam | The Sixth Sunday after the Epiphany | pp. 175–177 | day
+@open
+! The Office of this Sunday is never left out, but is always said on the Sunday next before Septuagesima.
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Deus misereatur nobis, * et benedicat nos: illuminet vultum suum super nos. | May God have mercy on us, * and bless us: may He cause the light of His countenance to shine upon us.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Veniant mihi, Domine, miserationes tuæ, ut vivam: * Quia lex tua meditatio mea est.
+℣. Manus tuæ, Domine, fecerunt me, et plasmaverunt me: da mihi intellectum. * Quia lex tua meditatio mea est.
+--
+℟. Let Your mercies come to me, O Lord, and I shall live: * For Your law is my meditation.
+℣. Your hands, O Lord, have made me and formed me: give me understanding. * For Your law is my meditation.
+! The antiphons and psalms are those of Sunday (p. 3).
+@use SUN_PSALMI
+
+@dv
+# Oratio I | Prayer I
+[pe] Omnipotens sempiterne Deus, dirige actus nostros in beneplacito tuo: ut in nomine dilecti Filii tui mereamur bonis operibus abundare.
+--
+Almighty, everlasting God, direct our actions according to Your good pleasure: that in the name of Your beloved Son we may be found worthy to abound in good works.
+@dv
+@maghead
+A Sicut locutus es * ad patres nostros, Domine, recordare misericordiæ tuæ. | As You spoke * to our fathers, O Lord, remember Your mercy.
+@mag
+@gp
+A Sicut locutus es ad patres nostros, Domine, recordare misericordiæ tuæ. | As You spoke to our fathers, O Lord, remember Your mercy.
+@ky
+@dv
+# Oratio II | Prayer II
+[pe] Propitiare, misericors Deus, supplicationibus nostris, et populum tuum tua protectione custodi: ut, qui Unigenitum tuum in carne nostri corporis Deum natum esse fatentur, nulla possint diaboli falsitate corrumpi.
+--
+Be favourable, merciful God, to our prayers, and keep Your people by Your protection: that those who confess that Your Only-begotten, being God, was born in the flesh of our body, may not be corrupted by any falsehood of the devil.
+@dv
+# Psallenda I | Psallenda I
+Populum humilem * salvum facies, Domine, et oculos superborum humiliabis.
+@use GPLA
+Populum humilem salvum facies, Domine, et oculos superborum humiliabis.
+--
+You will save * the humble people, O Lord, and will bring down the eyes of the proud.
+@use GPEN
+You will save the humble people, O Lord, and will bring down the eyes of the proud.
+@compl A
+@dv
+# Oratio III | Prayer III
+! The book gives no prayer here; the Sunday prayer (p. 11) is put in (check).
+@use FORTITUDO
+
+@dv
+# Psallenda II | Psallenda II
+Fratres, * sit nobis cor unum in Deo, et anima una. Auctor pacis, Rex æterne, ab omni malo tu nos defende.
+@use GPLA
+Fratres, sit nobis cor unum in Deo, et anima una. Auctor pacis, Rex æterne, ab omni malo tu nos defende.
+--
+Brethren, * let us have one heart in God, and one soul. Author of peace, eternal King, defend us from all evil.
+@use GPEN
+Brethren, let us have one heart in God, and one soul. Author of peace, eternal King, defend us from all evil.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+! The book gives no prayer here; the Sunday prayer (p. 12) is put in (check).
+@use OS_NOSTRUM
+
+@dv
+@ky
+@tail
+
+= vesp-sfam | In Festo S. Familiæ Jesu, Mariæ et Joseph | The Holy Family of Jesus, Mary and Joseph | pp. 168–171 | both
+@open
+! A solemnity of the Lord, kept on the Monday after the Third Sunday after the Epiphany. These are the First Vespers; the book says that the Second Vespers are all as here.
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Jacob autem * genuit Joseph virum Mariæ, de qua natus est Jesus, qui vocatur Christus. | And Jacob * begot Joseph the husband of Mary, of whom was born Jesus, who is called Christ.
+@dv
+# Hymnus | The Hymn
+O gente felix hospita,
+Augusta sedes Nazaræ,
+Quæ fovit alma Ecclesiæ
+Et protulit primordia.
+Sol, qui pererrat aureo
+Terras jacentes lumine,
+Nil gratius per sæcula
+Hac vidit æde, aut sanctius.
+Ad hanc frequentes convolant
+Cælestis aulæ nuntii,
+Virtutis hoc sacrarium
+Visunt, revisunt, excolunt.
+Qua mente Jesus, qua manu,
+Optata patris perficit!
+Quo Virgo gestit gaudio
+Materna obire munera!
+Adest amoris particeps
+Curæque Joseph conjugi,
+Quos mille jungit nexibus
+Virtutis auctor gratia.
+Hi diligentes invicem
+In Jesu amorem confluunt,
+Utrique Jesus mutuæ
+Dat caritatis præmia.
+Sic fiat, ut nos caritas
+Jungat perenni fœdere,
+Pacemque alens domesticam,
+Amara vitæ temperet.
+Jesu, tibi sit gloria,
+Qui natus es de Virgine,
+Cum Patre et almo Spiritu
+In sempiterna sæcula.
+Amen.
+--
+O house happy in your guests,
+Noble dwelling of Nazareth,
+Which nursed the holy beginnings
+Of the Church and brought them forth.
+The sun, which travels over
+The lands below with golden light,
+Has seen through the ages nothing more pleasing
+Or more holy than this house.
+To it in throngs there fly
+The messengers of the heavenly court;
+This sanctuary of virtue
+They visit, visit again, and honour.
+With what mind, with what hand
+Does Jesus do His father's wishes!
+With what joy does the Virgin
+Delight to fulfil a mother's tasks!
+Joseph is there, sharing
+The love and the care of his spouse,
+Whom grace, the author of virtue,
+Joins with a thousand bonds.
+These, loving one another,
+Flow together in love of Jesus,
+And to both Jesus gives
+The rewards of mutual charity.
+So may charity join us
+In an everlasting bond,
+And, nourishing peace at home,
+Sweeten the bitter things of life.
+Glory be to You, O Jesus,
+Who were born of the Virgin,
+With the Father and the loving Spirit,
+For everlasting ages.
+Amen.
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Beati qui habitant * In domo tua, Domine.
+℣. In sæcula sæculorum laudabunt te. * In domo tua, Domine.
+--
+℟. Blessed are they that dwell * In Your house, O Lord.
+℣. They shall praise You for ever and ever. * In Your house, O Lord.
+# Psalmi | The Psalms
+A Angelus Domini * apparuit in somnis Joseph, dicens: Joseph, fili David, noli timere accipere Mariam conjugem tuam; quod enim in ea natum est de Spiritu Sancto est. | The Angel of the Lord * appeared to Joseph in his sleep, saying: Joseph, son of David, fear not to take unto you Mary your wife; for that which is conceived in her is of the Holy Spirit.
+@ps 121
+@ps 133
+@ps 116
+@gp
+A Angelus Domini apparuit in somnis Joseph, dicens: Joseph, fili David, noli timere accipere Mariam conjugem tuam; quod enim in ea natum est de Spiritu Sancto est. | The Angel of the Lord appeared to Joseph in his sleep, saying: Joseph, son of David, fear not to take unto you Mary your wife; for that which is conceived in her is of the Holy Spirit.
+@ky
+@dv
+# Oratio I | Prayer I
+[qv] Domine Jesu Christe, qui Mariæ et Joseph subditus, domesticam vitam ineffabilibus virtutibus consecrasti: fac nos utriusque auxilio, Familiæ sanctæ tuæ exemplis instrui, et consortium consequi sempiternum.
+--
+Lord Jesus Christ, who, being subject to Mary and Joseph, hallowed home life with unspeakable virtues: grant that, with the help of both, we may be taught by the example of Your holy Family and gain its everlasting fellowship.
+A Erat pater ejus * et Maria mirantes super his, quæ dicebantur de illo. | His father * and Mary were wondering at those things which were spoken concerning Him.
+@ps 147
+@gp
+A Erat pater ejus et Maria mirantes super his, quæ dicebantur de illo. | His father and Mary were wondering at those things which were spoken concerning Him.
+@ky
+@dv
+# Oratio II | Prayer II
+[pe] Benedictio tua, clementissime Deus, in nostras familias copiosa descendat: ut Jesu, Mariæ et Joseph præsidio suffultæ, domestica pace et omnium virtutum incremento, merita æternæ gloriæ consequantur.
+--
+May Your blessing, most merciful God, come down in plenty upon our families: that, upheld by the protection of Jesus, Mary and Joseph, they may by peace at home and growth in every virtue gain the merits of eternal glory.
+@dv
+@maghead
+A Maria autem * conservabat omnia verba hæc, conferens in corde suo. | But Mary * kept all these words, pondering them in her heart.
+@mag
+@gp
+A Maria autem conservabat omnia verba hæc, conferens in corde suo. | But Mary kept all these words, pondering them in her heart.
+@ky
+@dv
+# Oratio III | Prayer III
+[pe] Concede, Domine, familiis nostris fidei et pietatis augmentum: ut auxilio et exemplo Familiæ Jesu, Mariæ et Joseph, illecebris et mundana cupiditate contemptis, ad cæleste desiderium jugiter transferantur.
+--
+Grant, O Lord, to our families an increase of faith and piety: that, by the help and example of the Family of Jesus, Mary and Joseph, despising allurements and worldly desire, they may ever be carried over to the longing for heaven.
+@dv
+# Psallenda | Psallenda
+Descendit Jesus * cum Maria et Joseph, et venit Nazareth, et erat subditus illis.
+@use GPLA
+Descendit Jesus cum Maria et Joseph, et venit Nazareth, et erat subditus illis.
+--
+Jesus went down * with Mary and Joseph, and came to Nazareth, and was subject to them.
+@use GPEN
+Jesus went down with Mary and Joseph, and came to Nazareth, and was subject to them.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+[pe] Deus, qui nobis præclara sanctæ Familiæ exempla ad imitandum proponere voluisti: concede: ut Jesu, Mariæ et Joseph vestigia sectantes, domestica virtute et charitate conjuncti, in sempiterna gloria nunquam separemur.
+--
+O God, who willed to set before us for imitation the shining example of the holy Family: grant that, following in the footsteps of Jesus, Mary and Joseph, and joined by virtue and charity at home, we may never be parted in everlasting glory.
+@dv
+@ky
+@tail
+
+@def SENEX
+# Psallenda | Psallenda
+Senex * Puerum portabat, Puer autem senem regebat: quem Virgo concepit, et post partum virgo permansit: ipsum, quem genuit adoravit.
+@use GPLA
+Senex Puerum portabat, Puer autem senem regebat: quem Virgo concepit, et post partum virgo permansit: ipsum, quem genuit adoravit.
+--
+The old man * carried the Child, but the Child ruled the old man: whom a Virgin conceived, and after childbirth remained a virgin: Him whom she bore she adored.
+@use GPEN
+The old man carried the Child, but the Child ruled the old man: whom a Virgin conceived, and after childbirth remained a virgin: Him whom she bore she adored.
+@enddef
+
+= vesp-s0202a | In Festo Purificationis B. M. V., ad Vesperas I | The Purification of the Blessed Virgin Mary, First Vespers | pp. 177–179 | eve
+@open
+! 2 February, a solemnity of the Lord. If it falls on Septuagesima, Sexagesima or Quinquagesima Sunday, its Office is moved to the next day. If it falls on another Sunday, that Sunday is commemorated at the Second Vespers.
+@luc 0
+@dv
+@use LAETAMINI
+@dv
+@copy vesp-adv6-dom Hymnus Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Suscipiens Jesum in ulnis suis Simeon exclamavit et dixit: Tu es vere lumen ad revelationem gentium, * Et gloriam plebis tuæ Israel.
+℣. Nunc dimittis, Domine, servum tuum secundum verbum tuum in pace; quia viderunt oculi mei salutare tuum. * Et gloriam plebis tuæ Israel.
+--
+℟. Taking Jesus in his arms, Simeon cried out and said: You are truly a light for the revelation of the Gentiles, * And the glory of Your people Israel.
+℣. Now You dismiss Your servant, O Lord, according to Your word in peace; because my eyes have seen Your salvation. * And the glory of Your people Israel.
+@copy vesp-adv5-f6 Psalmi Oratio_I
+# Oratio I | Prayer I
+[pe] Omnipotens, sempiterne Deus, Majestatem tuam supplices exoramus: ut, sicut unigenitus Filius tuus hodierna die cum nostræ carnis substantia in templo est præsentatus, ita nos facias purificatis tibi mentibus præsentari.
+--
+Almighty, everlasting God, we humbly entreat Your majesty, that as Your only-begotten Son was this day presented in the temple in the substance of our flesh, so You may make us to be presented to You with purified minds.
+@dv
+@maghead
+A Responsum * accepit Simeon a Spiritu Sancto, non visurum mortem, nisi prius videret Christum Domini. | Simeon * received an answer from the Holy Spirit, that he should not see death before he had seen the Christ of the Lord.
+@mag
+@gp
+A Responsum accepit Simeon a Spiritu Sancto, non visurum mortem, nisi prius videret Christum Domini. | Simeon received an answer from the Holy Spirit, that he should not see death before he had seen the Christ of the Lord.
+@ky
+@dv
+# Oratio II | Prayer II
+[pe] Perfice in nobis, quæsumus, Domine, gratiam tuam, qui justi Simeonis expectationem implesti: ut, sicut ille mortem non vidit, priusquam Christum Dominum videre mereretur: ita et nos vitam obtineamus æternam.
+--
+Perfect in us, we pray, O Lord, Your grace, You who fulfilled the expectation of just Simeon: that, as he did not see death before he was found worthy to see Christ the Lord, so we too may obtain eternal life.
+@dv
+@use SENEX
+@compl B
+@dv
+# Oratio III | Prayer III
+[pd] Erudi, quæsumus, Domine, plebem tuam: et quæ extrinsecus annua tribuis devotione venerari, interius assequi gratiæ tuæ luce concede.
+--
+Instruct Your people, we pray, O Lord: and grant that what You give them to venerate outwardly with yearly devotion, they may attain inwardly by the light of Your grace.
+@dv
+@ky
+@tail
+
+= vesp-s0202 | In Festo Purificationis B. M. V., ad Vesperas II | The Purification of the Blessed Virgin Mary, Second Vespers | pp. 179–180 | day
+@open
+! The book gives the antiphon in choir and the responsory in choir; everything else is as at the First Vespers. If the feast falls on a Sunday other than Septuagesima, Sexagesima or Quinquagesima, that Sunday is commemorated (check: the book gives no texts for this).
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A O Virgo Virginum, * quomodo fiet istud? Quia nec primam te similem visa es, nec habere sequentem. Filiæ Jerusalem, quid me admiramini? Divinum est mysterium, hoc, quod cernitis. | O Virgin of virgins, * how shall this be? For neither before you was any like you, nor shall there be after. Daughters of Jerusalem, why do you wonder at me? What you behold is a divine mystery.
+@dv
+@copy vesp-adv6-dom Hymnus Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+! The book gives the Psallenda "Senex Puerum portabat" as the responsory in choir.
+Senex * Puerum portabat, Puer autem senem regebat: quem Virgo concepit, et post partum virgo permansit: ipsum, quem genuit adoravit.
+--
+The old man * carried the Child, but the Child ruled the old man: whom a Virgin conceived, and after childbirth remained a virgin: Him whom she bore she adored.
+@copy vesp-s0202a Psalmi Conclusio
+@tail
