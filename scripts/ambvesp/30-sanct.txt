@@ -482,3 +482,204 @@ O God, the Creator and Redeemer of all the faithful, grant to the souls of your 
 ℟. And let perpetual light shine upon them.
 ℣. May the souls of all the faithful departed, through the mercy of God, rest in peace.
 ℟. Amen.
+
+// Sts Peter and Paul, 29 June (pp. 653–659), with the commemoration of all the Apostles.
+@def PP_HYMN
+# Hymnus | Hymn
+Apostolorum passio
+Diem sacravit sæculis,
+Petri triumphum nobilem,
+Pauli coronam præferens.
+Conjunxit æquales viros
+Cruor triumphalis necis:
+Deum secutos Præsulem
+Christi coronavit fides.
+Apostolus primus Petrus,
+Nec Paulus impar gratia,
+Electionis vas sacræ
+Petri coæquavit fidem.
+Verso crucis vestigio,
+Simon honorem dans Deo,
+Suspensus ascendit, dati
+Oraculi non immemor.
+Præcinctus, ut dictum, senex,
+Et elevatus ab altero,
+Quo nollet, ivit; sed volens
+Mortem subivit asperam.
+Hinc Roma celsum verticem
+Devotionis extulit,
+Fundata tali sanguine,
+Et Vate tanti nominis.
+Tantæ per Urbis ambitum
+Stipata tendunt agmina:
+Trinis celebratur viis
+Festum sacrorum Martyrum.
+Nunc ergo, Doctor Gentium,
+Tu, Paule, mores instrue;
+Ast Petre, Pastor omnium,
+Oves ad astra dirige.
+Patri simulque Filio,
+Tibique, Sancte Spiritus,
+Sicut fuit, sit jugiter
+Sæclum per omne gloria.
+Amen.
+--
+~
+@dv
+@enddef
+
+@def PP_MAG
+@maghead
+A Simon Joannis, * diligis me plus his? Tu scis, Domine, quia amo te. | Simon, son of John, * do you love me more than these? You know, Lord, that I love you.
+@mag
+@gp
+A Simon Joannis, diligis me plus his? Tu scis, Domine, quia amo te. | Simon, son of John, do you love me more than these? You know, Lord, that I love you.
+@ky
+@dv
+# Oratio III | Prayer III
+Deus, cujus dextera beatum Petrum ambulantem in fluctibus, ne mergeretur, erexit, et Coapostolum ejus Paulum tertio naufragantem de profundo pelagi liberavit: exaudi propitius supplicationem nostram, et concede: ut, amborum meritis, æternitatis gloriam consequamur. Qui vivis.
+--
+O God, whose right hand caught the Blessed Peter when he walked upon the water, and began to sink, and thrice delivered his fellow-Apostle Paul from the deep of the sea, when he suffered shipwreck: graciously hear us, and grant, for the sake of them both, that we also may attain everlasting glory. Who live and reign.
+@dv
+@enddef
+
+@def PP_OR4
+# Oratio IV | Prayer IV
+Deus, qui Ecclesiam tuam beati Apostoli tui Petri fide et nomine consecrasti, quique beatum illi Paulum ad prædicandam gentibus gloriam tuam sociare dignatus es: concede: ut omnes, qui ad eorum solemnitatem convenerunt, spirituali remuneratione ditentur. Qui vivis.
+--
+~
+@dv
+@ky
+@enddef
+
+@def NON_VOS
+# Psallenda | Psallenda
+Non vos * me elegistis; sed ego elegi vos, ut eatis, et fructum afferatis, et fructus vester maneat.
+@use GPLA
+Non vos me elegistis; sed ego elegi vos, ut eatis, et fructum afferatis, et fructus vester maneat.
+--
+You have not chosen me, * but I have chosen you, that you should go, and should bring forth fruit, and your fruit should remain.
+@use GPEN
+You have not chosen me, but I have chosen you, that you should go, and should bring forth fruit, and your fruit should remain.
+
+@use SANCTI_TUI
+@dv
+@enddef
+
+= vesp-s0629a | In Festo SS. Petri et Pauli Apost., ad Vesperas I | Sts Peter and Paul, First Vespers | pp. 653–657 | eve
+@open
+@copy vesp-c-apostn1 Lucernarium Hymnus
+@use PP_HYMN
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Isti sunt * duæ olivæ, candelabra lucentia ante Dominum, * Habent potestatem claudere cælum nubibus, et aperire portas ejus; quia linguæ eorum claves cæli factæ sunt.
+℣. In omnem terram exivit sonus Apostolorum, et in fines orbis terræ verba eorum. * Habent potestatem claudere cælum nubibus, et aperire portas ejus; quia linguæ eorum claves cæli factæ sunt.
+℟. Isti sunt duæ olivæ, candelabra lucentia ante Dominum, habent potestatem claudere cælum nubibus, et aperire portas ejus; quia linguæ eorum claves cæli factæ sunt.
+--
+~
+@dv
+# Psalmi | The Psalms
+A Vos estis * lux mundi, et lucerna lucens his qui in domo sunt. | You are * the light of the world, and a lamp shining to them that are in the house.
+@ps 32:1-11
+@ps 133
+@ps 116
+@gp
+A Vos estis lux mundi, et lucerna lucens his qui in domo sunt. | You are the light of the world, and a lamp shining to them that are in the house.
+@ky
+@dv
+# Oratio I | Prayer I
+Familiam tuam, Domine, propitius intuere, et Apostolicis fove præsidiis: ut eorum precibus gubernetur, quibus nititur, te constituente, Principibus. Per Dominum.
+--
+~
+@dv
+# Antiphona et Psalmus 127 | Antiphon and Psalm 127
+A Petrus et Paulus * duo sunt luminaria, per quos omnis mundus illuminabitur. | ~
+@ps 127
+@gp
+A Petrus et Paulus duo sunt luminaria, per quos omnis mundus illuminabitur. | ~
+@ky
+@dv
+# Oratio II | Prayer II
+Exaudi nos, Deus, salutaris noster: et Apostolorum tuorum Petri et Pauli tuere præsidiis, quorum donasti fideles esse doctrinis. Qui vivis.
+--
+~
+@dv
+@use PP_MAG
+# Psallenda | Psallenda
+Vos qui secuti estis me, * sedebitis super sedes, judicantes duodecim tribus Israel.
+@use GPLA
+Vos qui secuti estis me, sedebitis super sedes, judicantes duodecim tribus Israel.
+--
+You who have followed Me * shall sit on thrones judging the twelve tribes of Israel.
+@use GPEN
+You who have followed Me shall sit on thrones judging the twelve tribes of Israel.
+
+@use SANCTI_TUI
+@dv
+@use PP_OR4
+! The commemoration of all the holy Apostles, the same day (p. 657):
+@use NON_VOS
+# Oratio | Prayer
+Omnipotens, sempiterne Deus, qui fragilitati nostræ consulens, assidua nos Omnium Apostolorum celebritate solaris: da nobis, sub Patronis talibus constitutis, et continua securitate muniri, et salutari gaudere profectu. Per Dominum.
+--
+~
+@dv
+@ky
+@tail
+
+= vesp-s0629 | In Festo SS. Petri et Pauli Apost., ad Vesperas II | Sts Peter and Paul, Second Vespers | pp. 658–659 | day
+@open
+@copy vesp-c-apostn2 Lucernarium Hymnus
+@use PP_HYMN
+# Responsorium in choro | Responsory in choir
+℟. Qui operatus est Petro * in Apostolatu, operatus est et mihi inter gentes: * Et cognoverunt gratiam Dei, quæ data est mihi.
+℣. Missus sum Apostolus a Domino prædicare Evangelium Dei inter gentes. * Et cognoverunt gratiam Dei, quæ data est mihi.
+℟. Qui operatus est Petro in Apostolatu, operatus est et mihi inter gentes: et cognoverunt gratiam Dei, quæ data est mihi.
+--
+~
+@dv
+# Psalmi | The Psalms
+A In omnem terram * exivit sonus Apostolorum, et in fines orbis terræ verba eorum. | The sound of the Apostles * hath gone forth into all the earth: and their words unto the ends of the world.
+@ps 18
+@ps 133
+@ps 116
+@gp
+A In omnem terram exivit sonus Apostolorum, et in fines orbis terræ verba eorum. | The sound of the Apostles hath gone forth into all the earth: and their words unto the ends of the world.
+@ky
+@dv
+# Oratio I | Prayer I
+Omnipotens, sempiterne Deus, da populis tuis Apostolorum tuorum Petri et Pauli natalem plena devotione venerari: ut, quorum doctrinis et confessione Trinitatis unius institutus est mundus, eorum suffragantibus meritis Divinæ serviat Unitati. Per Dominum.
+--
+~
+@dv
+# Antiphona et Psalmus 138 | Antiphon and Psalm 138
+A Petrus et Paulus * duo sunt luminaria, per quos omnis mundus illuminabitur. | ~
+@ps 138
+@gp
+A Petrus et Paulus duo sunt luminaria, per quos omnis mundus illuminabitur. | ~
+@ky
+@dv
+# Oratio II | Prayer II
+Deus, qui confitentium tibi redemptor es animarum, quarum piscator beatus Petrus Apostolus atque omnium Pastor tua præceptione cognoscitur: annue misericors precibus nostris, et populo tuo pietatis tuæ dona concede. Qui vivis.
+--
+~
+@dv
+@use PP_MAG
+# Psallenda | Psallenda
+Isti sunt * duo testamenta, quæ fulgent in universa terra: qui sicut agni exultaverunt ante faciem Domini Dei sui.
+@use GPLA
+Isti sunt duo testamenta, quæ fulgent in universa terra: qui sicut agni exultaverunt ante faciem Domini Dei sui.
+--
+~
+
+@use SANCTI_TUI
+@dv
+@use PP_OR4
+! The commemoration of all the holy Apostles, the same day (p. 659):
+@use NON_VOS
+# Oratio | Prayer
+Deus, qui nos repetita omnium Apostolorum solemnitate lætificas: præsta, quæsumus: ut, quorum gaudemus meritis, instruamur exemplis. Per Dominum.
+--
+~
+@dv
+@ky
+@tail

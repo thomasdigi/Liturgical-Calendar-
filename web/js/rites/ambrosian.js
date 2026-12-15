@@ -1265,5 +1265,7 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-s1101a', { la: 'In Festo Omnium Sanctorum, ad Vesperas I', en: 'All Saints, First Vespers' }, LV('vesp-s1101a')],
   ['vesp-s1101', { la: 'In Festo Omnium Sanctorum, ad Vesperas II', en: 'All Saints, Second Vespers' }, LV('vesp-s1101')],
   ['vesp-defunct', { la: 'Vesperæ Defunctorum', en: 'The Vespers of the Dead' }, LV('vesp-defunct')],
+  ['vesp-s0629a', { la: 'In Festo SS. Petri et Pauli Apost., ad Vesperas I', en: 'Sts Peter and Paul, First Vespers' }, LV('vesp-s0629a')],
+  ['vesp-s0629', { la: 'In Festo SS. Petri et Pauli Apost., ad Vesperas II', en: 'Sts Peter and Paul, Second Vespers' }, LV('vesp-s0629')],
   // </vesp-year>
 ];
