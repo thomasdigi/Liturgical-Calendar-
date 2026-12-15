@@ -16,6 +16,7 @@
 #   @compl A / @compl B / @compl ben               Completorium I. Regnum (II. Benedictus) / I. Quoniam (II. Benedictus) / Benedictus es
 #   § Latin | English                             a section heading in the Part menu (before the Offices it heads)
 #   @base FILE, @replace HEADING [TO] … @end   an Office made from another, with some sections replaced
+#   @hall FROM TO                                  (with @base) add Hallelujah to the repeated antiphons between two headings
 #   @copy FILE FROM [TO]                           blocks of web/ambrosian/FILE.json from heading FROM up to heading TO (-N: leave out the last N; +N: only the last N)
 #   @def NAME ... @enddef, @use NAME               a named group of lines, used anywhere (in any source file)
 # English: Douay-Rheims for Scripture (adjusted where the Latin differs), the rest my own.
@@ -182,7 +183,7 @@ def build_based(lines, where):
     that section (from the heading up to the next heading, or up to heading TO). Lines outside the blocks
     (rubrics) come first, after the opening."""
     lines = expand(lines)
-    base, pre, reps, i = None, [], [], 0
+    base, pre, reps, hall, i = None, [], [], [], 0
     while i < len(lines):
         s = lines[i].rstrip(); i += 1
         if s.startswith('@base '): base = [b for k, b in enumerate(load(s.split()[1])) if not (k < 4 and 'rubric' in b and 'Liber Vesperalis' in b['rubric']['en'])]
@@ -190,8 +191,15 @@ def build_based(lines, where):
             w = s.split()[1:]; body = []
             while lines[i].strip() != '@end': body.append(lines[i]); i += 1
             i += 1; reps.append((w, build(body, where)))
+        elif s.startswith('@hall '): hall.append(s.split()[1:])
         else: pre.append(s)
     assert base, where
+    for w in hall:   # Easter time: Hallelujah at the end of each repeated (full) antiphon between two headings
+        a, b = head(base, w[0].replace('_', ' ')), head(base, w[1].replace('_', ' '))
+        for j in range(a + 1, b):
+            p = base[j].get('prayer')
+            if p and p['la'].startswith('Ant.') and 'Gloria Patri' in base[j - 1].get('prayer', {}).get('la', ''):
+                base[j] = {'prayer': {'la': p['la'] + ' Hallelujah.', 'en': p['en'] + ' Hallelujah.'}}
     for w, blocks in reps:
         a = head(base, w[0].replace('_', ' '))
         if len(w) > 1: b = head(base, w[1].replace('_', ' '))

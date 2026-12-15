@@ -1171,5 +1171,11 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-pasch-f5', { la: 'Feria VI in Albis', en: 'Easter Friday' }, LV('vesp-pasch-f5')],
   ['vesp-pasch-sab', { la: 'Sabbato in Albis', en: 'Easter Saturday' }, LV('vesp-pasch-sab')],
   ['vesp-albis', { la: 'Dominica I post Pascha (in Albis)', en: 'First Sunday after Easter (Low Sunday)' }, LV('vesp-albis')],
+  ['§', { la: 'Ad Vesperas tempore Paschali', en: 'Vespers of Easter time' }],
+  ['vesp-pa1-f1', { la: 'Feria II hebd. I post Albas', en: 'Monday after Low Sunday' }, LV('vesp-pa1-f1')],
+  ['vesp-pa1-f2', { la: 'Feria III hebd. I post Albas', en: 'Tuesday after Low Sunday' }, LV('vesp-pa1-f2')],
+  ['vesp-pa1-f3', { la: 'Feria IV hebd. I post Albas', en: 'Wednesday after Low Sunday' }, LV('vesp-pa1-f3')],
+  ['vesp-pa1-f4', { la: 'Feria V hebd. I post Albas', en: 'Thursday after Low Sunday' }, LV('vesp-pa1-f4')],
+  ['vesp-pa1-f5', { la: 'Feria VI hebd. I post Albas', en: 'Friday after Low Sunday' }, LV('vesp-pa1-f5')],
   // </vesp-year>
 ];
