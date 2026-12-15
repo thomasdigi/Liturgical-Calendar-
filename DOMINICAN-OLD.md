@@ -78,8 +78,12 @@ Nothing has to be translated by hand: the gaps are the same Dominican texts that
 1954 version.
 
 **The steps:**
-1. **Calendar.** The Calendarium of the 1909 Breviary (every fixed feast with its rank) read by script into a table;
-   the movable feasts from Easter (the app already computes them).
+1. **Calendar.** Every fixed feast with its rank. Tried 15 Dec: the Calendarium of the 1909 Breviary is printed in
+   narrow columns and its scan text is too jumbled to read by script. Quicker: the 14 months already stored pass
+   over every date of the year, so the feast and rank of each date can be read from them by script (and, for 1954,
+   compared with the Missal calendar of 1939 already in the app, `web/js/devotions/kalendar-op.js`); only the
+   dates where a Sunday or a movable feast hid the saint need the Breviary's page. The movable feasts come from
+   Easter (the app already computes them).
 2. **Rules.** Occurrence (which feast wins), concurrence (whose Vespers), transfers, octaves, commemorations, the
    Saturday Office of Our Lady, the Little Office and Office of the Dead days, preces, suffrages — written from the
    *Rubricæ generales* (my own code, not anyone else's).
