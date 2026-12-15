@@ -85,6 +85,13 @@ export const VERSIONS = [
     mass: null,
   },
   {
+    id: 'm1963b',
+    label: 'Monastic 1963 (Le Barroux)',
+    // The Monastic Office of 1963 as kept at the Abbey of Le Barroux (Divinum Officium's own version).
+    office: 'Monastic - 1963 - Barroux',
+    mass: null,
+  },
+  {
     id: 'm1930',
     label: 'Monastic 1930',
     office: 'Monastic - 1930',

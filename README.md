@@ -7,7 +7,7 @@ For any date:
 
 Versions: **1962 (Rubrics 1960)**, **Divino Afflatu 1954**, **Tridentine 1906**, **Tridentine 1570**,
 and, for the Office only (DO has no Missal for them), **Dominican 1962** (Ordo Praedicatorum) and
-**Monastic 1963** (its Matins outline adds the canticles of the third Nocturn).
+**Monastic 1963** (its Matins outline adds the canticles of the third Nocturn) and its Le Barroux form.
 Calendars: **General Roman**, **USA** (DO's "Rubrics 1960 - 2020 USA"; 1962 only) and
 **Brazil**.
 Texts are in Latin beside the Bea psalter or any of DO's translations, interlinear or

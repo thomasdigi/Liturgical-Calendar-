@@ -8,15 +8,17 @@ import { $, esc, store } from './util.js';
 import { t } from './ui.js';
 import { config, lang, riteOf, state } from './state.js';
 
-export const BOOK_RITES = ['ambrosian', 'sarum'];
-const NAMES = { ambrosian: 'Ambrosian rite', sarum: 'Use of Sarum' };
+export const BOOK_RITES = ['ambrosian', 'sarum', 'carmelite', 'carthusian', 'lyon', 'premonstratensian'];
+const NAMES = { ambrosian: 'Ambrosian rite', sarum: 'Use of Sarum', carmelite: 'Carmelite rite', carthusian: 'Carthusian rite', lyon: 'Rite of Lyon', premonstratensian: 'Premonstratensian rite' };
 
 /** The rite shown as a book now ('' for the day view). */
 export const bookOn = () => (state.page !== 'day' ? '' : BOOK_RITES.includes(state.bookRite) ? state.bookRite : parvumOn());
 
-/** The Dominican and Cistercian rites show their Little Office of Our Lady as a book too (Version menu). */
+/** The Dominican and Cistercian rites show their Little Office of Our Lady as a book too (Version menu);
+ *  so does the Roman rite its Monastic one ('monastic'). PARVUM_OF: the rite each is under. */
 export const PARVUM_RITES = ['dominican', 'cistercian'];
-export const parvumOn = () => (!state.bookRite && !state.slavonic && PARVUM_RITES.includes(state.parvum) && riteOf(state.version) === state.parvum ? state.parvum : '');
+export const PARVUM_OF = { dominican: 'dominican', cistercian: 'cistercian', monastic: 'roman' };
+export const parvumOn = () => (!state.bookRite && !state.slavonic && PARVUM_OF[state.parvum] && riteOf(state.version) === PARVUM_OF[state.parvum] ? state.parvum : '');
 /** An edition's name in the Version menu: the Little Offices with their year (and note). */
 export const editionLabel = (x) => (x.year ? `${t(x.label)} (${t(x.year)})${x.note ? ` – ${t(x.note)}` : ''}` : x.label);
 
@@ -37,7 +39,7 @@ export function setPlace(patch) {
   store.set(`book:${rite}`, JSON.stringify(p));
 }
 /** Mass or Office: the Office only where the rite has it here. */
-const mode = () => (parvumOn() || (state.view === 'office' && RITES?.[state.bookRite]?.office.length) ? 'office' : 'mass');
+const mode = () => (parvumOn() || (RITES?.[state.bookRite] && !RITES[state.bookRite].mass.length) || (state.view === 'office' && RITES?.[state.bookRite]?.office.length) ? 'office' : 'mass');
 
 let DAYMASS = null, VESPERS = null;
 /** Does the date choose the text here? (the Ambrosian rite: the Mass by its calendar, Vespers by the weekday;
@@ -72,7 +74,7 @@ export function syncBookControls() {
   if (!bookOn() || !RITES) return;
   const { rite, m, ed, part } = current();
   // The Dominican and Cistercian Little Office: the rite's versions are in the menu beside it.
-  const others = parvumOn() ? config.versions.filter((v) => riteOf(v.id) === parvumOn()).map((v) => `<option value="${v.id}">${esc(t(v.label))}</option>`).join('') : '';
+  const others = parvumOn() ? config.versions.filter((v) => riteOf(v.id) === PARVUM_OF[parvumOn()]).map((v) => `<option value="${v.id}">${esc(t(v.label))}</option>`).join('') : '';
   $('version').innerHTML = others + rite[m].map((x) => `<option value="${x.id}">${esc(editionLabel(x))}</option>`).join('');
   $('version').value = ed.id;
   $('calendar').innerHTML = `<option>${esc(ed.undated ? t('Every day') : !dated(ed) ? t('No calendar yet') : state.bookRite === 'sarum' ? t('Use of Sarum') : t('Ambrosian (1954)'))}</option>`;

@@ -372,7 +372,7 @@ export function setPendingScroll(value) { pendingScroll = value; }
  * by the decree of 1955 (Maxima Redemptionis, AAS 47 (1955) 838, n. 5), which binds the other Latin
  * rites too as to the time.
  */
-const AFTER_1955 = ['1962', '1955', 'op1962', 'm1963'];
+const AFTER_1955 = ['1962', '1955', 'op1962', 'm1963', 'm1963b'];
 function tenebraeNote() {
   const el = $('tenebrae-note');
   const e = Date.parse(`${easter(+state.date.slice(0, 4))}T12:00:00Z`);

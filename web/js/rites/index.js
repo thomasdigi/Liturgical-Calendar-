@@ -9,6 +9,11 @@ import { PARVUM as PARVUM_OP } from './parvum-op.js';
 import { PARVUM as PARVUM_AMB } from './parvum-amb.js';
 import { PARVUM as PARVUM_CIST } from './parvum-cist.js';
 import { PARVUM as PARVUM_SARUM } from './parvum-sarum.js';
+import { PARVUM as PARVUM_CARM } from './parvum-carm.js';
+import { PARVUM as PARVUM_CART } from './parvum-cart.js';
+import { PARVUM as PARVUM_LYON } from './parvum-lyon.js';
+import { PARVUM as PARVUM_PRAEM } from './parvum-praem.js';
+import { PARVUM as PARVUM_MON } from './parvum-mon.js';
 
 // The Little Offices of Our Lady (Version → Little Office of Our Lady): the Latin from "A Big Book of Little
 // Offices" (lobvm.com), each from the book named; scripts/py/lobvm.py. `year` is shown after the name; `undated`:
@@ -39,4 +44,11 @@ export const RITES = {
   // The Dominican and Cistercian rites show the day's texts (Divinum Officium); their Little Office is here.
   dominican: { mass: [], office: [parvum('1952', 'Libellus Precum O.P. (1952)', PARVUM_OP)] },
   cistercian: { mass: [], office: [parvum('1771', 'Breviarium Cisterciense (1771)', PARVUM_CIST)] },
+  // The Monastic Little Office, under the Roman rite (Version menu, beside Divinum Officium's Roman one).
+  monastic: { mass: [], office: [parvum('1930', 'Breviarium Monasticum (1930)', PARVUM_MON, 'Monastic')] },
+  // Rites with only their Little Office here so far (Rite menu).
+  carmelite: { mass: [], office: [parvum('1939', 'Officium parvum B. M. V. iuxta ritum Ordinis Carmelitarum (1939)', PARVUM_CARM)] },
+  carthusian: { mass: [], office: [parvum('Carthusian', 'The Carthusian private Office of Our Lady (book not named)', PARVUM_CART)] },
+  lyon: { mass: [], office: [parvum('1775', 'Breviarium Sanctae Lugdunensis Ecclesiae (1775)', PARVUM_LYON)] },
+  premonstratensian: { mass: [], office: [parvum('1710', 'Breviarium ad usum Ordinis Praemonstratensis (1710)', PARVUM_PRAEM)] },
 };

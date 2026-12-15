@@ -1,6 +1,6 @@
 // Keeping the controls in step with the state; the translation pop-up; the page address.
 import { renderMassForm } from './massform.js';
-import { PARVUM_RITES, bookOn, parvumOn, syncBookControls } from './bookrite.js';
+import { PARVUM_OF, PARVUM_RITES, bookOn, parvumOn, syncBookControls } from './bookrite.js';
 import { riteOf, slavonicOn, RANGE, SIZES, altLangId, maxSizeIndex, versionHasMass, versionHasOrdinary, built, calendarHas, chantAvailable, chanting, cistercianLatinOnly, shownDisplay, comboBuilt, config, day, fullAvailable, lang, offers, showFull, shownLangId, sizeIndex, state, viewKey, rubricsFor } from './state.js';
 import { $, INFO_ICON, esc } from './util.js';
 import { t } from './ui.js';
@@ -55,7 +55,7 @@ export function syncControls() {
     return `<option value="${c.id}"${ok ? '' : ' disabled'}>${esc(t(c.label) + note)}</option>`;
   }).join('');
   // The Version menu: only the versions of the rite chosen (Roman, Dominican or Cistercian).
-  $('rite').value = bookOn() || (slavonicOn() ? 'slavonic' : riteOf(state.version));
+  $('rite').value = PARVUM_OF[bookOn()] || bookOn() || (slavonicOn() ? 'slavonic' : riteOf(state.version));
   $('version').innerHTML = config.versions.filter((v) => riteOf(v.id) === riteOf(state.version)).map((v) => {
     const exists = calendarHas(state.calendar, v.id);
     const ok = exists && comboBuilt(state.calendar, v.id);
@@ -204,7 +204,8 @@ function parvumOption() {
   const rite = riteOf(state.version);
   if (slavonicOn() || (rite !== 'roman' && !PARVUM_RITES.includes(rite))) return '';
   const year = rite === 'roman' ? (config.versions.find((v) => v.id === state.version)?.label.match(/\d{4}/)?.[0] ?? state.version) : rite === 'dominican' ? '1952' : '1771';
-  return `<option value="parvum">${esc(`${t('Little Office of Our Lady')} (${year})`)}</option>`;
+  return `<option value="parvum">${esc(`${t('Little Office of Our Lady')} (${year})`)}</option>`
+    + (rite === 'roman' ? `<option value="parvum-monastic">${esc(`${t('Little Office of Our Lady')} (1930) – ${t('Monastic')}`)}</option>` : '');
 }
 
 /** The office selector: the Office of the day, or a votive office built for this day. */

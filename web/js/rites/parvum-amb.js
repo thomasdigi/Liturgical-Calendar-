@@ -17,7 +17,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Deus ✠ in adjutorium meum intende.\n℟. Domine, ad adjuvandum me festina.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. Alleluia. (vel:) Laus tibi, Domine, Rex aeternae gloriae.",
-"en": "℣. D O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. As it was in the beginning, is now, * and ever shall be, world without end. Amen, alleluia. (vel:) Laus tibi, Domine, Rex aeternae gloriae."
+"en": "℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. As it was in the beginning, is now, * and ever shall be, world without end. Amen, alleluia. (vel:) Laus tibi, Domine, Rex aeternae gloriae."
 }
 },
 {
@@ -704,7 +704,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Deus ✠ in adjutorium meum intende.\n℟. Domine, ad adjuvandum me festina.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. Alleluia. (vel:) Laus tibi, Domine, Rex aeternae gloriae.",
-"en": "℣. D O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. As it was in the beginning, is now, * and ever shall be, world without end. Amen, alleluia. (vel:) Laus tibi, Domine, Rex aeternae gloriae."
+"en": "℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. As it was in the beginning, is now, * and ever shall be, world without end. Amen, alleluia. (vel:) Laus tibi, Domine, Rex aeternae gloriae."
 }
 },
 {
@@ -1025,7 +1025,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Deus ✠ in adjutorium meum intende.\n℟. Domine, ad adjuvandum me festina.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. Alleluia. (vel:) Laus tibi, Domine, Rex aeternae gloriae.",
-"en": "℣. D O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. As it was in the beginning, is now, * and ever shall be, world without end. Amen, alleluia. (vel:) Laus tibi, Domine, Rex aeternae gloriae."
+"en": "℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. As it was in the beginning, is now, * and ever shall be, world without end. Amen, alleluia. (vel:) Laus tibi, Domine, Rex aeternae gloriae."
 }
 },
 {
@@ -1166,7 +1166,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Deus ✠ in adjutorium meum intende.\n℟. Domine, ad adjuvandum me festina.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. Alleluia. (vel:) Laus tibi, Domine, Rex aeternae gloriae.",
-"en": "℣. D O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. As it was in the beginning, is now, * and ever shall be, world without end. Amen, alleluia. (vel:) Laus tibi, Domine, Rex aeternae gloriae."
+"en": "℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. As it was in the beginning, is now, * and ever shall be, world without end. Amen, alleluia. (vel:) Laus tibi, Domine, Rex aeternae gloriae."
 }
 },
 {
@@ -1307,7 +1307,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Deus ✠ in adjutorium meum intende.\n℟. Domine, ad adjuvandum me festina.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. Alleluia. (vel:) Laus tibi, Domine, Rex aeternae gloriae.",
-"en": "℣. D O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. As it was in the beginning, is now, * and ever shall be, world without end. Amen, alleluia. (vel:) Laus tibi, Domine, Rex aeternae gloriae."
+"en": "℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. As it was in the beginning, is now, * and ever shall be, world without end. Amen, alleluia. (vel:) Laus tibi, Domine, Rex aeternae gloriae."
 }
 },
 {
@@ -1436,7 +1436,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Deus ✠ in adjutorium meum intende.\n℟. Domine, ad adjuvandum me festina.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. Alleluia. (vel:) Laus tibi, Domine, Rex aeternae gloriae.",
-"en": "℣. D O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. As it was in the beginning, is now, * and ever shall be, world without end. Amen, alleluia. (vel:) Laus tibi, Domine, Rex aeternae gloriae."
+"en": "℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. As it was in the beginning, is now, * and ever shall be, world without end. Amen, alleluia. (vel:) Laus tibi, Domine, Rex aeternae gloriae."
 }
 },
 {
@@ -1832,7 +1832,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Converte nos, Deus salutaris noster.\n℟. Et averte iram tuam a nobis.\n℣. Deus ✠ in adjutorium meum intende.\n℟. Domine, ad adjuvandum me festina.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. Alleluia. (vel:) Laus tibi, Domine, Rex aeternae gloriae.",
-"en": "℣. Convert us, O God our saviour:\n℟. and turn off thy anger from us.\n℣. D O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. As it was in the beginning, is now, * and ever shall be, world without end. Amen, alleluia. (vel:) Laus tibi, Domine, Rex aeternae gloriae."
+"en": "℣. Convert us, O God our saviour:\n℟. and turn off thy anger from us.\n℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. As it was in the beginning, is now, * and ever shall be, world without end. Amen, alleluia. (vel:) Laus tibi, Domine, Rex aeternae gloriae."
 }
 },
 {

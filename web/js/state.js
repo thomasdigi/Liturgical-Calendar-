@@ -120,7 +120,7 @@ export function rubricsFor(ver = state.version) {
   if (ver === 'op1962') return ['rubrics-op-mass', 'kalendar-op'];
   if (ver === 'op1954' || ver === 'op1909') return ['kalendar-op'];
   if (ver === 'c1951' || ver === 'cav') return [];
-  if (ver === 'm1963') return ['rubrics-mass', 'rubrics-monastic'];
+  if (ver === 'm1963' || ver === 'm1963b') return ['rubrics-mass', 'rubrics-monastic'];
   // Before 1955 the Mass followed the Rubricae generales Missalis (with the Additiones of 1920 from 1920 on),
   // not the 1960 Code of Rubrics (in force from 1 Jan 1961), so the 1960 Mass rubrics are not offered; the old
   // Missal rubrics are not on the site yet.

@@ -91,6 +91,13 @@ describe('versions', () => {
     expect(day.parts.some((p) => p.id.startsWith('mass'))).toBe(false);
     expect(day.parts.some((p) => p.id === 'lauds')).toBe(true);
   });
+  it('Monastic 1963 (Le Barroux): its own version in Divinum Officium, Office only', async () => {
+    const { buildDay } = await import('../src/day.ts');
+    const day = await buildDay('2026-11-14', 'general', 'm1963b', 'en');
+    expect(day.parts.some((p) => p.id.startsWith('mass'))).toBe(false);
+    expect(day.parts.some((p) => p.id === 'lauds')).toBe(true);
+    expect((await page('2026-11-15', 'lauds', 'm1963b')).versionShown).toBe('Monastic - 1963 - Barroux');
+  });
   it('Monastic Matins on a Sunday: three Nocturns, twelve lessons, canticles in the third', async () => {
     const o = await page('2026-11-15', 'matins', 'm1963');
     const rubrics = o.sections.flatMap((s) => [...s.latin.matchAll(/<span class="rubric[^"]*">([^<]*)<\/span>/g)].map((m) => m[1].trim()));

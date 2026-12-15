@@ -20,9 +20,14 @@ OFFICES = [
     ('amb', 'Ambrosian (Breviarium Ambrosianum, 1957)', 9408, 10661),
     ('cist', 'Cistercian (Breviarium Cisterciense, 1771)', 13937, 14996),
     ('sarum', 'Sarum (15th century)', 19515, 20376),
+    ('carm', 'Carmelite (1939)', 10667, 12186),
+    ('cart', 'Carthusian', 12187, 13927),
+    ('lyon', 'Lyon (Breviarium Lugdunense, 1775)', 15000, 15829),
+    ('mon', 'Monastic (Breviarium Monasticum, 1930)', 18007, 19514),
+    ('praem', 'Premonstratensian (Breviarium Praemonstratense, 1710)', 20377, 21537),
 ]
 HOURS = [
-    ('matins', 'Ad Matutinum', 'Matins', ('Ad Matutinum', 'Ad Vigilias', 'Matins', 'At Matins')),
+    ('matins', 'Ad Matutinum', 'Matins', ('Ad Matutinum', 'Ad Vigilias', 'Matins', 'At Matins', 'Ad Officium Noc.', 'Ad Nocturnum')),
     ('lauds', 'Ad Laudes', 'Lauds', ('Ad Laudes', 'Lauds')),
     ('prime', 'Ad Primam', 'Prime', ('Ad Primam', 'Prime')),
     ('terce', 'Ad Tertiam', 'Terce', ('Ad Tertiam', 'Terce', 'Ad Teriam')),
@@ -145,6 +150,14 @@ LABELS = [
     (r'De Sancto Spiritu', None, 'Of the Holy Ghost'),
     (r'De Omnibus (\w+)', None, 'Of all \\1'),
 ]
+# The seasons of the Carmelite Little Office: heading -> (prefix of the Hours' ids, Latin, English, rule when the season has no Hours).
+SEASONS = {
+    'I - Per Annum': ('', 'Per Annum', 'Through the year', None),
+    'II - In Adventu': ('adv-', 'In Adventu', 'In Advent', None),
+    'III - Post Nativitatem': ('nat-', 'Post Nativitatem', 'After Christmas', None),
+    'IV - Temporare Paschali': ('pasc-', 'Tempore Paschali', 'In Eastertide',
+        ('Omnia dicuntur ut supra Per Annum, et quae pro Tempore Paschali notantur.', 'All is said as through the year, with what is marked for Eastertide.')),
+}
 WORDS = {'Apostolis': 'Apostles', 'Virginibus': 'Virgins', 'Confessoribus': 'Confessors', 'II': 'Tuesday', 'III': 'Tuesday',
          'IV': 'Wednesday', 'V': 'Thursday', 'Sabbato': 'Saturday'}
 UNKNOWN = []
@@ -170,6 +183,19 @@ def label(t):
         return la2, en2
     UNKNOWN.append(t)
     return t, t
+
+
+# The labels of the Offices added later, from scripts/py/lobvm-labels.tsv (exact text).
+EXTRA = {}
+for _l in open(os.path.join(os.path.dirname(__file__), 'lobvm-labels.tsv'), encoding='utf-8'):
+    if _l.startswith('#') or not _l.strip():
+        continue
+    _t, _la, _en = _l.rstrip('\n').split('\t')
+    EXTRA[_t] = (_la or _t, _en)
+_label = label
+def label(t):
+    t = t.strip()
+    return EXTRA[t] if t in EXTRA else _label(t)
 
 
 def tex(s):
@@ -232,8 +258,9 @@ def find(txt):
 
 def english(la):
     """A Latin line's English: Divinum Officium, then Douay-Rheims; None when nothing matches."""
-    body = re.sub(r'^(℣\.|℟\.|℟\. br\.|Ant\.)\s*', '', la).replace('✠', '').strip()
-    lead = la[:len(la) - len(body)].strip() if la.startswith(('℣', '℟', 'Ant.')) else ''
+    mlead = re.match(r'(℣\.|℟\. br\.|℟\.|Ant\.)\s*', la)
+    lead = mlead.group(1) if mlead else ''   # (taken before the ✠ is removed, so its length does not cut a letter)
+    body = re.sub(r'\s+', ' ', la[mlead.end() if mlead else 0:].replace('✠', '')).strip()
     tail = ''
     m = re.match(r'(.*?)\s*(\((?:vel|extra|a Septuag|Outside|Tempore)[^)]*\).*)$', body)
     if m:   # "... Amen. (vel:) Laus tibi ...": the first part only, the choice after it in Latin
@@ -254,6 +281,7 @@ def english(la):
 
 def convert(lines):
     parts, cur, para, stats = [], None, [], [0, 0, []]
+    prefix = ''
 
     def flush():
         nonlocal para
@@ -286,12 +314,21 @@ def convert(lines):
         m = re.fullmatch(r'\\textbf\{([^}\\]*)\}(\\\\)?', s)
         if m:   # an Hour begins
             name = m.group(1).strip()
+            season = SEASONS.get(name)
+            if season:   # the Carmelite book gives the Office for each season: a group in the Part menu
+                flush()
+                prefix = season[0]
+                parts.append(['§', {'la': season[1], 'en': season[2]}])
+                if season[3]:   # a season with no Hours of its own: only its rule
+                    cur = None
+                    parts.append([prefix + 'rule', {'la': season[1], 'en': season[2]}, [{'rubric': {'la': season[3][0], 'en': season[3][1]}}]])
+                continue
             hour = next((h for h in HOURS if name in h[3]), None)
             if hour:
                 flush()
-                if parts and parts[-1][0] == hour[0]:   # the Ambrosian book heads None "Ad Sextam" a second time
+                if parts and parts[-1][0] == prefix + hour[0]:   # the Ambrosian book heads None "Ad Sextam" a second time
                     hour = HOURS[[h[0] for h in HOURS].index(hour[0]) + 1]
-                cur = [hour[0], {'la': hour[1], 'en': hour[2]}, []]
+                cur = [prefix + hour[0], {'la': hour[1], 'en': hour[2]}, []]
                 parts.append(cur)
             continue
         if cur is None:

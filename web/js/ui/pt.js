@@ -981,5 +981,15 @@ export default {
  "Matins and Lauds only": "Só matinas e laudes",
  "15th century": "século XV",
  "The Little Office is the same every day: the Part menu chooses the Hour. Where no translation was found, the Latin is repeated.": "O ofício parvo é o mesmo todos os dias: o menu Parte escolhe a hora. Onde não se achou tradução, repete-se o latim.",
- "Lines in grey have no translation yet: the Latin is repeated.": "As linhas em cinza ainda não estão traduzidas: repete-se o latim."
+ "Lines in grey have no translation yet: the Latin is repeated.": "As linhas em cinza ainda não estão traduzidas: repete-se o latim.",
+ "Monastic 1963 (Le Barroux)": "Monástico 1963 (Le Barroux)",
+ "Monastic": "Monástico",
+ "Carmelite": "Carmelita",
+ "Carthusian": "Cartuxo",
+ "Lyon": "Lyon",
+ "Premonstratensian": "Premonstratense",
+ "Carmelite rite": "Rito carmelita",
+ "Carthusian rite": "Rito cartuxo",
+ "Rite of Lyon": "Rito de Lyon",
+ "Premonstratensian rite": "Rito premonstratense"
 };
