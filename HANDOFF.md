@@ -53,7 +53,7 @@ Order: "## Progress log" (just before "## To check"), "## To check" (points 1-54
 
 ## State of the work (15 Dec 2026)
 ### Ambrosian: about 65%
-The full plan, step by step, is in AMBROSIAN-PLAN.md (follow its order).
+The full plan, step by step, is in AMBROSIAN-PLAN.md (follow its order). From 21 Dec use its section "A cheaper way of working": scripts read and draft, images only for marked words, English matched from Divinum Officium first. Do not merge into main until the Ambrosian rite is finished.
 Done: the whole Mass Proper (1954 Missal), Full Mass (the Ordinary with the day's parts, `web/js/rites/ambrosian-full.js`), the date picks the Mass on about 90% of days, Prime to None (Diurnum 1882), weekday Vespers, Christmas Vespers (Liber Vesperalis 1939), Compline.
 Missing:
 - Matins and Lauds: no source.

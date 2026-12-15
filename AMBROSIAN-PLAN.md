@@ -17,12 +17,12 @@ a line in the ROADMAP progress log. Places where the books are unclear say "chec
 | Mass: calendar | Done (`ambrosian-day.js`): the date chooses the Mass on about 9 days in 10 |
 | Mass: Ordinary and Proper together ("Full Mass") | Not yet: the Ordinary and the Proper are separate parts |
 | Office: Prime, Terce, Sext, None | The ordinary weekday form only (Diurnal 1882, pp. 1–27); no proper of the day |
-| Office: Vespers | The seven weekdays (1830) and Christmas (Vesperal 1939); no other feasts |
+| Office: Vespers | The seven weekdays, and the whole Proper of the Season from the Vesperal 1939 (Advent to Christ the King, 145 Offices), chosen by the date; the Saints and Commons not yet |
 | Office: Compline | Done, with its seasonal forms |
 | Office: Matins and Lauds | Nothing: no source yet |
 | Office: calendar (which Office, first and second Vespers, commemorations) | Not yet |
 
-Rough measure: the Mass is about 80% done, the Office about 25%, the whole rite about 50%.
+Rough measure (15 Dec, evening): the Mass is about 85% done, the Office about 60%, the whole rite about 70%.
 
 ## The sources
 
@@ -62,7 +62,70 @@ Rough measure: the Mass is about 80% done, the Office about 25%, the whole rite 
 - No new buttons. The Ambrosian Office uses the same Hour choice as the Roman Office if it fits; otherwise the Part menu as now.
 - Each Hour shows in its title which day's Office it is, and a red note for commemorations and anything marked "check".
 
-## Order for this week
+## A cheaper way of working (from 21 Dec 2026)
+
+Written 15 Dec, after Vespers of the Proper of the Season. That work cost too much: each Office was read from page
+images and written by hand, with my own English for every text. From now on, scripts do the reading and the first
+draft, and I fix only what a script marks.
+
+### Where the cost went
+1. Reading chant pages as images (the scan text breaks sung words into syllables).
+2. Writing each Office by hand, with new English for each antiphon, responsory and prayer.
+3. Building, checking and committing one Office at a time.
+
+### The new method
+1. **Rejoin the syllables by script.** `scripts/py/ambtext.py` (to write): takes the Vesperal's scan text
+   (`lv.txt`, made from the archive.org text) and rejoins the chant syllables ("Ne- mo * te con-dem-ná-vit" → "Nemo *
+   te condemnávit"), drops the music garbage, and writes one clean text file per page. Words that are in no word list
+   are marked. Images are opened only for marked words, never for a whole page.
+2. **Drafts by script.** `scripts/py/ambdraft.py` (to write): reads the clean pages of a feast and writes the
+   source file for `ambvesp.py` (the format in `scripts/py/ambvesp.py`). Most saints are lists of references
+   ("ANT. Subjécit pópulos, 446", "ORATIO I. Deus qui, 428"): these become `@copy` / `@use` of texts already
+   built. Prayers printed in full are taken from the clean text. Anything it cannot place it writes as `! check:` with the page.
+3. **English by script first.** `scripts/py/amben.py` (to write): matches each Latin text (prayers, antiphons,
+   responsories, hymns) against the Latin of Divinum Officium (in `vendor/divinum-officium`, allowed for English)
+   and the texts already translated in `scripts/ambvesp/`; takes the English when the Latin is the same or nearly the
+   same. Psalms and Bible antiphons from Douay-Rheims. Only what is left is translated by me, in one batch per month,
+   in short plain English.
+4. **Bigger batches.** One build, one check (`tsc`, `vitest`, a test of the dates) and one commit per batch, not
+   per Office. Batches: the Commons first (the saints refer to them), then the saints by month.
+5. **The 1830 Breviary as a second reading.** If its text comes (see below), a script compares each prayer with
+   it and marks differences, instead of me reading the image.
+6. **Short reports.** Status in a line or two per batch; no checking output printed in full.
+
+### Order of work
+1. Week 1, day 1: write `ambtext.py` and `amben.py`; test them on pages already done (Christ the King, pp. 425–433),
+   where the right text is known, to see how often they are wrong.
+2. Day 1–2: the Commons (Vesperal pp. 443 on): Apostles, Martyrs, Confessors, Virgins, Holy Women, Dedication, Our
+   Lady. These hold most of the texts the saints use.
+3. Days 2–4: `ambdraft.py`, then the saints month by month (Vesperal pp. 441–~800), and the date chooses them
+   (`ambrosian-office.js`: saints over the psalter weekday; Sundays and great days as the calendar of the Mass says
+   in `ambrosian-day.js`, which already ranks the saints).
+4. Day 5: commemorations (a saint on a Sunday: antiphon and prayer after the Sunday's), and the to-check list.
+5. Then, as sources come: B3 (Prime to None proper parts, from the Diurnal 1882 scan text by the same scripts), B6
+   (Matins and Lauds), B7 (Office of the Dead), and A2–A5 for the Mass.
+
+### Resources to get for me
+In order of use. Put files in your Google Drive (I can read Drive) and tell me their names.
+
+1. **Breviarium Ambrosianum, 1830 (Google Books, EPUB):** Pars Hyemalis (id EMUHAAAAQAAJ), Vernalis
+   (hM8HAAAAQAAJ), Aestiva (388HAAAAQAAJ), Autumnalis (N9AHAAAAQAAJ). Google asks for a CAPTCHA, so only you can
+   download them: open each link, choose "Download EPUB" (if there is no EPUB, choose PDF), and upload to Drive. Use: a
+   second reading of every saint's prayer and antiphon, and the first text of **Matins and Lauds** (B6), for which
+   there is no other source yet. It is older than 1939 (no Christ the King, Sacred Heart, etc.), so it checks; it
+   does not replace the Vesperal.
+2. **Any Breviarium Ambrosianum of 1896–1960**, if you find one with a text layer or EPUB (Google Books, archive.org,
+   Biblioteca Ambrosiana, Internet Culturale, e-rara, BSB/MDZ). Search words: "Breviarium Ambrosianum" with
+   1896, 1902, 1914, 1924, 1932, 1957. This would be the right edition for Matins and Lauds.
+3. **The Office of the Dead** already in your Drive (67 MB): split into PDFs under 10 MB each (any free PDF splitter).
+4. **A 1950s Ambrosian Ordo (Calendarium or Ordo divini officii) of any year**, if found: it shows which Office and
+   which commemorations each day, and would replace guessing in B4.
+5. Not useful (checked 15 Dec): the 1539 Breviary on archive.org (Gothic type, the OCR is unreadable, and too
+   old); churchofambrose.com (blocked); the Little Office page at ember.dpgu.me (not needed for Vespers).
+
+The Vesperal 1939, Diurnal 1882, Missal 1954 and Psalter 1957 are already on archive.org and need nothing from you.
+
+## Order for this week (15 Dec, done)
 1. A1 Full Mass (today). Done.
 2. B1 the Office engine, with B2 Vespers of the Proper of the Season (Advent and Christmas first).
 3. B2 continued (the rest of the year), then B3 and B4.
