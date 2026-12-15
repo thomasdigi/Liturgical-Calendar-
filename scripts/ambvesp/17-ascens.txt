@@ -127,7 +127,7 @@ A Ascendit Deus in jubilatione. Hallelujah, hallelujah. | God is ascended with j
 @ky
 @dv
 # Oratio II | Prayer II
-[qv] Deus, qui ad cælos ascendens, discipulis tuis Spiritum Sanctum collaturum te dignatus es polliceri, præsta, quæsumus: ut, sicut Apostoli tui multifaria doctrinæ cælestis munera perceperunt, ita nobis quoque spiritualia dona concedas.
+[qve] Deus, qui ad cælos ascendens, discipulis tuis Spiritum Sanctum collaturum te dignatus es polliceri, præsta, quæsumus: ut, sicut Apostoli tui multifaria doctrinæ cælestis munera perceperunt, ita nobis quoque spiritualia dona concedas.
 --
 O God, who, ascending into heaven, deigned to promise Your disciples that You would send the Holy Spirit: grant, we pray, that as Your Apostles received the manifold gifts of heavenly teaching, so You may give spiritual gifts to us also.
 @dv

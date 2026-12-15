@@ -1191,5 +1191,10 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-lit3', { la: 'Feria IV post Ascensionem, tertio die Litaniarum', en: 'Wednesday after the Ascension, third day of the Litanies' }, LV('vesp-lit3')],
   ['vesp-s0503', { la: 'In Festo Inventionis Sanctæ Crucis, ad Vesperas I', en: 'The Finding of the Holy Cross (3 May), First Vespers' }, LV('vesp-s0503')],
   ['vesp-s0503-2', { la: 'In Festo Inventionis Sanctæ Crucis, ad Vesperas II', en: 'The Finding of the Holy Cross (3 May), Second Vespers' }, LV('vesp-s0503-2')],
+  ['§', { la: 'Ad Vesperas in Pentecoste', en: 'Vespers of Pentecost' }],
+  ['vesp-pent1', { la: 'In Die Sancto Pentecostes, ad Vesperas I', en: 'Pentecost, First Vespers' }, LV('vesp-pent1')],
+  ['vesp-pent2', { la: 'In Die Sancto Pentecostes, ad Vesperas II', en: 'Pentecost, Second Vespers' }, LV('vesp-pent2')],
+  ['vesp-pent-f1', { la: 'Feria II infra Octavam Pentecostes (et Feria IV et VI)', en: 'Monday in the octave of Pentecost (also Wednesday and Friday)' }, LV('vesp-pent-f1')],
+  ['vesp-pent-f2', { la: 'Feria III infra Octavam Pentecostes (et Feria V)', en: 'Tuesday in the octave of Pentecost (also Thursday)' }, LV('vesp-pent-f2')],
   // </vesp-year>
 ];

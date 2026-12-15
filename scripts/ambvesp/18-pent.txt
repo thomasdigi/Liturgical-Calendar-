@@ -1,0 +1,236 @@
+// Pentecost and its octave (Liber Vesperalis, 1939, pp. 359–368).
+§ Ad Vesperas in Pentecoste | Vespers of Pentecost
+
+@def PENT_HYMN
+# Hymnus | The Hymn
+Jam Christus astra ascenderat,
+Regressus unde venerat,
+Patris fruendum munere,
+Sanctum daturus Spiritum.
+Solemnis urgebat dies,
+Quo mystico septemplici
+Orbis volutus septies
+Signat beata tempora:
+Cum lucis hora tertia
+Repente mundus intonat:
+Apostolis orantibus,
+Deum venire nuntiat.
+De Patris ergo lumine
+Decorus ignis advenit,
+Qui fida Christi pectora
+Calore verbi compleat.
+Impleta gaudent viscera
+Afflata Sancto Spiritu:
+Vocesque diversas sonant,
+Fantur Dei magnalia.
+Ex omni gente cogitur
+Græcus, Latinus, Barbarus:
+Simulque demirantibus,
+Linguis loquuntur omnium.
+Judæa tunc incredula,
+Vesana torvo spiritu,
+Madere musto sobrios
+Christi fideles increpat.
+Sed, editis miraculis,
+Occurrit et docet Petrus,
+Falsum profari perfidos,
+Joele teste, comprobans.
+Deo Patri sit gloria,
+Et Filio qui a mortuis
+Surrexit, ac Paraclito
+In sæculorum sæcula.
+Amen.
+--
+Now Christ had gone up to the stars,
+Returning whence He came,
+To give the Holy Spirit,
+The Father's gift to be enjoyed.
+The solemn day was drawing on
+On which the world, seven times turned
+In the mystic sevenfold round,
+Marks out the blessed season:
+When at the third hour of the day
+Suddenly the world thunders,
+And tells the praying Apostles
+That God is coming.
+So from the Father's light
+Comes the beautiful fire,
+To fill the faithful hearts of Christ
+With the warmth of the Word.
+Their inmost souls rejoice, filled,
+Breathed upon by the Holy Spirit:
+They sound forth in diverse tongues,
+They speak the wonderful works of God.
+From every nation are gathered
+Greek, Latin and Barbarian:
+And while all wonder together,
+They speak in the tongues of all.
+Then unbelieving Judæa,
+Raving with a fierce spirit,
+Mocks the sober faithful of Christ
+As drunk with new wine.
+But, when the wonders had been shown,
+Peter meets them and teaches,
+Proving the faithless speak falsely,
+With Joel as his witness.
+To God the Father be glory,
+And to the Son, who rose
+From the dead, and to the Paraclete,
+For ages of ages.
+Amen.
+@enddef
+
+@def PENT_RESP
+# Responsorium in choro | Responsory in choir
+! Sung by the deacon.
+℟. Apparuerunt apostolis dispertitæ linguæ, tamquam ignis, hallelujah: * Seditque supra singulos eorum Spiritus Sanctus, hallelujah. Hallelujah, hallelujah.
+℣. Et cœperunt loqui variis linguis, prout Spiritus Sanctus dabat eloqui illis: * Seditque supra singulos eorum Spiritus Sanctus, hallelujah. Hallelujah, hallelujah.
+--
+℟. There appeared to the apostles parted tongues, as it were of fire, hallelujah: * And the Holy Spirit sat upon every one of them, hallelujah. Hallelujah, hallelujah.
+℣. And they began to speak with divers tongues, according as the Holy Spirit gave them to speak: * And the Holy Spirit sat upon every one of them, hallelujah. Hallelujah, hallelujah.
+@enddef
+
+@def DUM_COMPL
+A Dum complerentur * dies Pentecostes erant omnes pariter dicentes: Hallelujah. | When the days of Pentecost * were accomplished, they were all together, saying: Hallelujah.
+@enddef
+
+@def REPLETI
+A Repleti sunt omnes * Spiritu Sancto: et cœperunt loqui variis linguis. Hallelujah, hallelujah, hallelujah, hallelujah, hallelujah. | They were all filled * with the Holy Spirit: and they began to speak with divers tongues. Hallelujah, hallelujah, hallelujah, hallelujah, hallelujah.
+@enddef
+
+= vesp-pent1 | In Die Sancto Pentecostes, ad Vesperas I | Pentecost, First Vespers | pp. 359–360 | eve
+@open
+@luc 0
+@dv
+@use PENT_HYMN
+@dv
+@copy vesp-pasch1 Responsorium_in_choro Canticum_B._M._V._(Luc._1)
+! Here the four Lessons are read in choir with their Psalmelli, as in the Antiphonale Missarum (p. 248), and the prayers as in the Missal; then the Mass of the Vigil is sung. Vespers go on as follows.
+@dv
+@maghead
+A Spiritu principali * confirma nos, Domine, hallelujah, hallelujah. | With a perfect spirit * strengthen us, O Lord, hallelujah, hallelujah.
+@mag
+@gp
+A Spiritu principali confirma nos, Domine, hallelujah, hallelujah. | With a perfect spirit strengthen us, O Lord, hallelujah, hallelujah.
+@ky
+@dv
+# Oratio | Prayer
+[pde] Deus, qui credentium in te primitias tui Spiritus adventu mirifico decorasti: da nobis de tua Majestate præsumere, non de nostris meritis superbire.
+--
+O God, who adorned the first-fruits of those who believe in You with the wonderful coming of Your Spirit: grant us to trust in Your Majesty, and not to pride ourselves on our own merits.
+@dv
+@ky
+@tail
+
+= vesp-pent2 | In Die Sancto Pentecostes, ad Vesperas II | Pentecost, Second Vespers | pp. 361–365 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Laudate Dominum, * quoniam bonus est psalmus. Hallelujah, hallelujah. | Praise the Lord, * for a psalm is good. Hallelujah, hallelujah.
+@use PENT_HYMN
+@dv
+@use PENT_RESP
+@dv
+! The Sunday psalms “ritu paschali” (p. 3), with the proper antiphons of the last three psalms.
+@copy vesp-0 Psalmi Psalmus_111. -1
+@hall Psalmi Psalmus_111.
+@use DUM_COMPL
+@copy vesp-0 Psalmus_111. Psalmus_112. -2
+@use DUM_COMPL
+@use REPLETI
+@copy vesp-0 Psalmus_112. Psalmus_113. -3
+@use REPLETI
+A Loquebantur * variis linguis Apostoli magnalia Dei. Hallelujah, hallelujah, hallelujah. | The Apostles spoke * with divers tongues the wonderful works of God. Hallelujah, hallelujah, hallelujah.
+@copy vesp-0 Psalmus_113. Oratio -3
+A Loquebantur variis linguis Apostoli magnalia Dei. Hallelujah, hallelujah, hallelujah. | The Apostles spoke with divers tongues the wonderful works of God. Hallelujah, hallelujah, hallelujah.
+@ky
+@dv
+# Oratio I | Prayer I
+[pde] Deus, qui sacramento festivitatis hodiernæ universam Ecclesiam tuam in omni gente et natione sanctificas, in totam mundi latitudinem Spiritus tui dona multiplica: ut, quod inter ipsa evangelicæ prædicationis exordia operata est divina dignatio, nunc quoque per credentium corda diffundat.
+--
+O God, who by the mystery of this day's feast sanctify Your whole Church in every people and nation, pour out the gifts of Your Spirit over all the breadth of the world: that what the divine goodness wrought at the very beginning of the preaching of the Gospel, it may now also spread through the hearts of believers.
+@dv
+@maghead
+A Spiritus Sanctus * docebit vos, hallelujah, quæ oporteat dicere. Hallelujah. | The Holy Spirit * will teach you, hallelujah, what you must say. Hallelujah.
+@mag
+@gp
+A Spiritus Sanctus docebit vos, hallelujah, quæ oporteat dicere. Hallelujah. | The Holy Spirit will teach you, hallelujah, what you must say. Hallelujah.
+@ky
+@dv
+# Oratio II | Prayer II
+[pee] Præsta, quæsumus, omnipotens Deus: ut, qui tuæ Majestatis effectu per Filii tui mirabile sacramentum, cooperante Sancto Spiritu, sunt renati, cælestis vitæ fiant conversatione perpetui.
+--
+Grant, we pray, almighty God, that those who by the working of Your Majesty, through the wonderful mystery of Your Son, with the Holy Spirit working with it, have been born again, may be made lasting in the life of heaven.
+@dv
+# Psallenda I | Psallenda I
+Pacem meam * do vobis, hallelujah: pacem meam relinquo vobis. Hallelujah.
+@use GPLA
+Pacem meam do vobis, hallelujah: pacem meam relinquo vobis. Hallelujah.
+--
+My peace * I give you, hallelujah: My peace I leave you. Hallelujah.
+@use GPEN
+My peace I give you, hallelujah: My peace I leave you. Hallelujah.
+@compl A
+@dv
+# Oratio III | Prayer III
+[qte] Illo nos igne, quæsumus, Domine, Spiritus Sanctus inflammet: quem Dominus noster Jesus Christus misit in terram, et voluit vehementer accendi.
+--
+May the Holy Spirit, we pray, O Lord, kindle in us that fire which our Lord Jesus Christ sent upon the earth, and greatly willed to be kindled.
+@dv
+# Psallenda II | Psallenda II
+Jesus * præcepit eis dicens, ab Jerosolymis ne discederent; sed expectarent promissionem Patris. Hallelujah.
+@use GPLA
+Jesus præcepit eis dicens, ab Jerosolymis ne discederent; sed expectarent promissionem Patris. Hallelujah.
+--
+Jesus * commanded them, saying that they should not depart from Jerusalem, but should wait for the promise of the Father. Hallelujah.
+@use GPEN
+Jesus commanded them, saying that they should not depart from Jerusalem, but should wait for the promise of the Father. Hallelujah.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+[pde] Deus, qui hodierna die corda fidelium Sancti Spiritus illustratione docuisti: da nobis in eodem Spiritu recta sapere, et de ejus semper consolatione gaudere.
+--
+O God, who on this day taught the hearts of the faithful by the light of the Holy Spirit: grant us by the same Spirit to relish what is right, and ever to rejoice in His comfort.
+@dv
+@ky
+@tail
+
+= vesp-pent-f1 | Feria II infra Octavam Pentecostes (et Feria IV et VI) | Monday in the octave of Pentecost (also Wednesday and Friday) | pp. 365–367 | day
+@base vesp-pent2
+! On each day of the octave the Office is as on Pentecost Day, except what follows. The Wednesday and the Friday (Ember days) are the same as the Monday.
+@replace Responsorium_in_choro Psalmi
+# Responsorium in choro | Responsory in choir
+℟. Repleti sunt omnes Spiritu Sancto: et cœperunt loqui prout Spiritus Sanctus dabat eloqui illis. * Et convenit multitudo dicentium: Hallelujah.
+℣. Loquebantur variis linguis Apostoli magnalia Dei. * Et convenit multitudo dicentium: Hallelujah.
+--
+℟. They were all filled with the Holy Spirit: and they began to speak as the Holy Spirit gave them to speak. * And the multitude came together, saying: Hallelujah.
+℣. The Apostles spoke with divers tongues the wonderful works of God. * And the multitude came together, saying: Hallelujah.
+@dv
+@end
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+@use DUM_COMPL
+@ps 32
+@ps 133
+@ps 116
+@gp
+@use DUM_COMPL
+@ky
+@dv
+@end
+
+= vesp-pent-f2 | Feria III infra Octavam Pentecostes (et Feria V) | Tuesday in the octave of Pentecost (also Thursday) | p. 367 | day
+@base vesp-pent2
+! All as at Second Vespers of Pentecost, except what follows. The Thursday is the same as the Tuesday.
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+@use REPLETI
+@ps 103
+@ps 133
+@ps 116
+@gp
+@use REPLETI
+@ky
+@dv
+@end
