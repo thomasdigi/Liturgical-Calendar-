@@ -1111,5 +1111,18 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-sfam', { la: 'In Festo S. Familiæ Jesu, Mariæ et Joseph', en: 'The Holy Family of Jesus, Mary and Joseph' }, LV('vesp-sfam')],
   ['vesp-s0202a', { la: 'In Festo Purificationis B. M. V., ad Vesperas I', en: 'The Purification of the Blessed Virgin Mary, First Vespers' }, LV('vesp-s0202a')],
   ['vesp-s0202', { la: 'In Festo Purificationis B. M. V., ad Vesperas II', en: 'The Purification of the Blessed Virgin Mary, Second Vespers' }, LV('vesp-s0202')],
+  ['§', { la: 'Ad Vesperas a Septuagesima', en: 'Vespers from Septuagesima to Lent' }],
+  ['vesp-sept', { la: 'Dominica in Septuagesima', en: 'Septuagesima Sunday' }, LV('vesp-sept')],
+  ['vesp-sexag', { la: 'Dominica in Sexagesima', en: 'Sexagesima Sunday' }, LV('vesp-sexag')],
+  ['vesp-quinq', { la: 'Dominica in Quinquagesima', en: 'Quinquagesima Sunday' }, LV('vesp-quinq')],
+  ['vesp-sab-quadr', { la: 'Sabbato ante Quadragesimam', en: 'The Saturday before Lent' }, LV('vesp-sab-quadr')],
+  ['§', { la: 'Ad Vesperas in Quadragesima', en: 'Vespers of Lent' }],
+  ['vesp-q1-dom', { la: 'Dominica in Capite Quadragesimæ', en: 'The First Sunday of Lent' }, LV('vesp-q1-dom')],
+  ['vesp-q1-f1', { la: 'Feria II hebd. I in Quadragesima', en: 'Monday, week 1 of Lent' }, LV('vesp-q1-f1')],
+  ['vesp-q1-f2', { la: 'Feria III hebd. I in Quadragesima', en: 'Tuesday, week 1 of Lent' }, LV('vesp-q1-f2')],
+  ['vesp-q1-f3', { la: 'Feria IV hebd. I in Quadragesima', en: 'Wednesday, week 1 of Lent' }, LV('vesp-q1-f3')],
+  ['vesp-q1-f4', { la: 'Feria V hebd. I in Quadragesima', en: 'Thursday, week 1 of Lent' }, LV('vesp-q1-f4')],
+  ['vesp-q1-f5', { la: 'Feria VI hebd. I in Quadragesima', en: 'Friday, week 1 of Lent' }, LV('vesp-q1-f5')],
+  ['vesp-q1-sab', { la: 'Sabbato hebd. I in Quadragesima', en: 'Saturday, week 1 of Lent' }, LV('vesp-q1-sab')],
   // </vesp-year>
 ];

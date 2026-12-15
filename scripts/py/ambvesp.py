@@ -15,7 +15,7 @@
 #   @ps N  /  @ps N:4  /  @ps N:153-160            Psalm N (Vulgate, with Douay-Rheims): whole, its first 4 verses, or verses 153-160
 #   @compl A / @compl B / @compl ben               Completorium I. Regnum (II. Benedictus) / I. Quoniam (II. Benedictus) / Benedictus es
 #   § Latin | English                             a section heading in the Part menu (before the Offices it heads)
-#   @copy FILE FROM [TO]                           blocks of web/ambrosian/FILE.json from heading FROM up to heading TO
+#   @copy FILE FROM [TO]                           blocks of web/ambrosian/FILE.json from heading FROM up to heading TO (-N: leave out the last N)
 #   @def NAME ... @enddef, @use NAME               a named group of lines, used anywhere (in any source file)
 # English: Douay-Rheims for Scripture (adjusted where the Latin differs), the rest my own.
 # Run: python3 -I scripts/py/ambvesp.py .
@@ -151,8 +151,9 @@ def build(lines, where):
                 else: d += psalm(int(n), int(c) if c else None)
             elif k == 'compl': d.append(COMPL[w[1]])
             elif k == 'copy':
+                drop = int(w.pop()[1:]) if w[-1].startswith('-') else 0
                 src = load(w[1]); a = head(src, w[2].replace('_', ' ')); b = head(src, w[3].replace('_', ' ')) if len(w) > 3 else len(src)
-                d += src[a:b]
+                d += src[a:b - drop]
             else: raise SystemExit(f'{where}: unknown @{k}')
             continue
         # a prayer block
