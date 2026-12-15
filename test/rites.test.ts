@@ -108,6 +108,10 @@ describe('the Ambrosian Vespers of a date (web/js/rites/ambrosian-office.js)', a
     expect(ambrosianVespers('2026-11-15', has).id).toBe('vesp-adv1-dom');
     expect(ambrosianVespers('2026-11-18', has).id).toBe('vesp-adv1-f3');
     expect(ambrosianVespers('2026-11-21', has).id).toBe('vesp-adv1-f6');
+    expect(ambrosianVespers('2026-11-22', has).id).toBe('vesp-adv2-dom');
+    expect(ambrosianVespers('2026-12-05', has).id).toBe('vesp-adv3-f6');
+    expect(ambrosianVespers('2026-12-10', has).id).toBe('vesp-adv4-f4');
+    expect(ambrosianVespers('2026-12-15', has).id).toBe('vesp-adv5-f2');
     expect(ambrosianVespers('2026-12-24', has).id).toBe('vesp-nat1');
     expect(ambrosianVespers('2027-02-03', has)).toEqual({ id: 'vesp-3', note: [] });
     expect(ambrosianVespers('2026-12-18', has).note[0]).toMatch(/de Exceptato/);

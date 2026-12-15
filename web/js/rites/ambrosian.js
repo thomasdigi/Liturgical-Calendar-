@@ -1072,9 +1072,10 @@ export const AMBROSIAN_OFFICE_1830 = [
   // Advent from the Liber Vesperalis (1939), pp. 49 ff., built by scripts/py/ambadv.py.
   ['§', { la: 'Ad Vesperas in Adventu', en: 'Vespers in Advent' }],
   ['vesp-adv1-sab', { la: 'Sabbato I Adventus', en: 'Saturday before the first Sunday of Advent' }, LV('vesp-adv1-sab')],
-  ...[1].flatMap((n) => {
+  ...[1, 2, 3, 4, 5].flatMap((n) => {
     const N = ['', 'I', 'II', 'III', 'IV', 'V'][n];
     return [[`vesp-adv${n}-dom`, { la: `Dominica ${N} Adventus`, en: `Sunday ${n} of Advent` }, LV(`vesp-adv${n}-dom`)],
-      ...VESP_DAYS.slice(1).map(([la, en], i) => [`vesp-adv${n}-f${i + 1}`, { la: `${la} hebd. ${N} Adventus`, en: `${en}, week ${n} of Advent` }, LV(`vesp-adv${n}-f${i + 1}`)])];
+      // The Saturday of week V has its own Office (not here yet).
+      ...VESP_DAYS.slice(1, n === 5 ? 6 : 7).map(([la, en], i) => [`vesp-adv${n}-f${i + 1}`, { la: `${la} hebd. ${N} Adventus`, en: `${en}, week ${n} of Advent` }, LV(`vesp-adv${n}-f${i + 1}`)])];
   }),
 ];
