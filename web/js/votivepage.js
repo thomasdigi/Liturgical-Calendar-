@@ -31,10 +31,13 @@ async function getJson(url) {
 }
 
 let seq = 0;
+// The prayers for various needs of the 1962 Missal (Orationes diversae): one page, web/votive/orationes-diversae.json
+// (scripts/py/orationes.py).
+const ORATIONES = 'Prayers for various needs (Orationes diversae)';
 /** The list of votive Masses (the page the menu opens). */
 const LIST = [
   ['Votive Masses of the week', ['trinity', 'angels', 'joseph', 'peter-paul', 'apostles', 'apostle', 'holy-ghost', 'eucharist', 'high-priest', 'cross', 'passion', 'sacred-heart', 'bvm', 'immaculate-heart']],
-  ['Votive Masses for various needs', ['eligendo', 'pope', 'bishop', 'sponsis', 'wedding-anniversary', 'profession', 'profession-sisters', 'vocations', 'vocations-keep', 'vocations-religious', 'propaganda', 'defence', 'unity', 'war', 'peace', 'pestilence', 'forgiveness', 'pilgrims', 'sick', 'good-death', 'necessity', 'thanksgiving']],
+  ['Votive Masses for various needs', ['eligendo', 'pope', 'bishop', 'sponsis', 'wedding-anniversary', 'profession', 'profession-sisters', 'vocations', 'vocations-keep', 'vocations-religious', 'propaganda', 'defence', 'unity', 'war', 'peace', 'pestilence', 'forgiveness', 'pilgrims', 'sick', 'good-death', 'necessity', 'thanksgiving', 'orationes']],
   ['Masses of the Saints (the Commons)', ['c2', 'c2-1', 'c2a', 'c2a-1', 'c2b', 'c2p', 'c3', 'c3a', 'c3a-1', 'c3b', 'c3p', 'c4', 'c4-1', 'c4a', 'c4b', 'c5', 'c5-1', 'c5a', 'c5b', 'c6', 'c6-1', 'c6a', 'c6a-1', 'c6b', 'c7', 'c7a', 'c7b', 'c8']],
   ['Masses for the Dead', ['obitus', 'anniversary', 'requiem', 'souls-1', 'souls-2', 'souls-3']],
 ];
@@ -66,7 +69,7 @@ function renderList() {
   $('votive-text').innerHTML = '';
   $('vt-langs').hidden = true;
   $('votive-back-p').hidden = true;
-  const label = (id) => (id === 'bvm' ? t('Of Our Lady') : t(config.votiveMasses?.find((m) => m.id === id)?.label ?? id));
+  const label = (id) => (id === 'bvm' ? t('Of Our Lady') : id === 'orationes' ? t(ORATIONES) : t(config.votiveMasses?.find((m) => m.id === id)?.label ?? id));
   // The day of the week the Missal gives each votive Mass of the week (Our Lady: Saturday).
   const day = (id) => { const d = id === 'bvm' ? 6 : config.votiveMasses?.find((m) => m.id === id)?.day; return d ? t(DAYS[d]) : ''; };
   const name = (id) => (day(id) ? `<span class="vt-name">${esc(label(id))}<small>${esc(day(id))}</small></span>` : esc(label(id)));
@@ -79,6 +82,7 @@ export async function renderVotive() {
   if (!state.votive) return renderList();
   $('votive-list').innerHTML = '';
   $('vt-langs').hidden = false;
+  if (state.votive === 'orationes') return renderOrationes(mine);
   const id = state.votive === 'bvm' ? bvmForm() : state.votive;
   const entry = config.votiveMasses?.find((m) => m.id === id) ?? config.votiveMasses?.[0];
   $('votive-back-p').hidden = id.startsWith('first-');
@@ -108,6 +112,24 @@ export async function renderVotive() {
   for (const b of document.querySelectorAll('#vt-langs button')) b.setAttribute('aria-pressed', String(b.dataset.vtlang === display));
   const form = data.season ? ` · ${esc(t('Form for {season} ({date})', { season: t(SEASON_LABEL[data.season]), date: state.date }))}` : '';
   $('votive-meta').innerHTML = `<span lang="la">${esc(data.header.title)}</span> · ${esc(config.versions.find((v) => v.id === version)?.label ?? version)}${form}`;
+  out.innerHTML = sectionsHtml({ sections: data.sections }, null, L, false, 'v');
+  out.className = `text votive-text ${display === 'both' ? 'both' : `only-${display}`}`;
+}
+
+async function renderOrationes(mine) {
+  $('votive-back-p').hidden = false;
+  $('votive-title').textContent = t(ORATIONES);
+  $('votive-meta').textContent = '';
+  const out = $('votive-text');
+  out.innerHTML = `<p class="msg">${t('Loading…')}</p>`;
+  let data;
+  try { data = await getJson('votive/orationes-diversae.json'); } catch { /* below */ }
+  if (mine !== seq) return;
+  if (!data) { out.innerHTML = `<p class="msg">${t('No texts for this day on this site.')}</p>`; return; }
+  const L = lang('en');
+  $('vt-native').textContent = L.label;
+  for (const b of document.querySelectorAll('#vt-langs button')) b.setAttribute('aria-pressed', String(b.dataset.vtlang === display));
+  $('votive-meta').innerHTML = `<span lang="la">${esc(data.header.title)}</span> · ${esc(t('Roman Missal, 1962'))}`;
   out.innerHTML = sectionsHtml({ sections: data.sections }, null, L, false, 'v');
   out.className = `text votive-text ${display === 'both' ? 'both' : `only-${display}`}`;
 }

@@ -43,7 +43,7 @@ or Herder. Latin from any source.
 
 | # | Feature | Status |
 |---|---|---|
-| 8 | Votive Masses for various needs: the rest — the Masses said by a bishop (anniversary of his election or consecration), the wedding anniversary, and the *Orationes diversæ* | **Partly done** (15 Dec): the Bishop's anniversary and the 25th/50th wedding anniversary are in. *Orationes diversæ* (34 sets, 108 prayers; 9 in DO): to do, needs my English for about 99 prayers |
+| 8 | Votive Masses for various needs: the rest — the Masses said by a bishop (anniversary of his election or consecration), the wedding anniversary, and the *Orationes diversæ* | **Done** (15 Dec): the Bishop's anniversary, the 25th/50th wedding anniversary, and the *Orationes diversæ* (35 sets, 111 prayers; one page at the end of the Votive Masses for various needs) |
 | 14 | Chant choices: Kyriale by season, Credo, Asperges / Vidi aquam | **Waiting**: the *Graduale* 1961 and *Liber Usualis* 1913 are in the Drive, so the choice of Mass by season can be done; but the notes in a scan are pictures, and copying them into notation by hand would risk errors. Needs the Kyriale as chant files (GABC), e.g. downloaded from GregoBase — **you send** |
 | 15 | Print: Choir book, Priest's Missal, Congregation booklet | To do |
 | 16 | Edit the chant (advanced) | To do |
@@ -365,6 +365,7 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
 - 15 Dec 2026 — Dominican 1909: Christmas week (St Stephen to St Silvester, the octave of the Innocents) and the Holy Name of Mary filled from Divinum Officium; the 14 months no longer show "Tempus Nativitatis" on those days.
 - 15 Dec 2026 — Votive Masses: for the Bishop on the anniversary of his election or consecration, and on the 25th or 50th anniversary of marriage (1962 Missal, pp. [72] and [77], read from archive.org's text of the same edition as the Drive copy; texts/missa/*/Commune/AnnivEpiscopi.txt and AnnivMatrimonii.txt). English: Douay-Rheims for Scripture, DO's prayers for the Pope's anniversary adapted, the rest mine.
 - 15 Dec 2026 — **Dominican 1909: the Office for any year.** Each day is built from a day of the 14 months with the same Office, with the commemorations the rules name (DOMINICAN-OLD.md, step B 4): 97.9% of the days of 2028–2032. New to-check point 66.
+- 15 Dec 2026 — **Orationes diversae** (1962 Missal, pp. [104]–[115]): 35 sets, 111 prayers, as one page at the end of Votive Masses → for various needs. Latin read from archive.org's text of the Missal and corrected by hand, with DO's accents (about 60 words accented by hand); English: 9 prayers from DO, the rest mine (sources/orationes-diversae/, scripts/py/orationes.py). New to-check point 67.
 
 ## To check
 
@@ -449,6 +450,7 @@ Points the app cannot settle yet. Each needs a look at the book named, or a deci
 64. Dominican 1909 rules (src/op1909rules.ts): (1) a Sunday gives way to any feast of nine lessons (Simplex or more), as the site shows on Low Sunday 2027 (St Ambrose); (2) St Thomas Aquinas is not kept on a Sunday of Lent, to match the site; (3) the order in which moved feasts are placed (rank, then dignity, then date); (4) the feasts of the 1939 list placed on dates the site leaves empty; (5) the Sundays after the Octave of Epiphany are numbered one behind the Roman, from the 1909 Breviary; (6) St Thomas Becket, St Silvester and the octave days of Christmas week use DO's Roman texts of 1906 (Roman Pater noster at the start of Vespers, Roman Common): compare with the 1909 Breviary, vol. 1 pp. 771–797; (7) the Holy Name of Mary uses DO's Dominican Office of 1962, with one nocturn at Matins; (8) a Christmas-week saint on a Sunday takes the Sunday (the Sunday Office is not moved).
 65. Votive Masses of 15 Dec: (1) the Bishop's anniversary Mass has no Creed (votive of the 2nd class, 1960 n. 476) and the common Preface (the Missal names none: check); (2) the wedding anniversary is given as the Mass of the Holy Trinity with the thanksgiving prayers (the Missal allows Our Lady's Mass instead), and the prayers over the couple from the Roman Ritual are not given; (3) Latin accents put on from DO's other texts (a few words, e.g. "índuant", by hand).
 66. Dominican 1909 Office for any year: a day is built from a day of the 14 months with the same Office; concurrence at Vespers and seasonal parts other than the end of the Incipit are not adjusted, and 63 commemorations in 2028 show their name only.
+67. Orationes diversae: the Latin was read from an OCR text (check against the printed Missal, especially the drop capitals and sets 32–34, whose page order in the text was mixed); about 60 accents were put on by hand; the Missal's prayers for the dead (Orationes diversae pro defunctis) are not included.
 
 ## Possible mistakes in Divinum Officium (for you to check)
 

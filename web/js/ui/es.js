@@ -832,6 +832,8 @@ export default {
  "e.g. St Michael": "p. ej. San Miguel",
  "Votive Masses of the week": "Misas votivas de la semana",
  "Votive Masses for various needs": "Misas votivas por diversas necesidades",
+ "Prayers for various needs (Orationes diversae)": "Oraciones por diversas necesidades (Orationes diversae)",
+ "Roman Missal, 1962": "Misal Romano, 1962",
  "Monday": "Lunes",
  "Tuesday": "Martes",
  "Wednesday": "Miércoles",
