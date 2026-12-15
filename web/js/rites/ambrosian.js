@@ -1131,5 +1131,12 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-q2-f4', { la: 'Feria V hebd. II in Quadragesima', en: 'Thursday, week 2 of Lent' }, LV('vesp-q2-f4')],
   ['vesp-q2-f5', { la: 'Feria VI hebd. II in Quadragesima', en: 'Friday, week 2 of Lent' }, LV('vesp-q2-f5')],
   ['vesp-q2-sab', { la: 'Sabbato hebd. II in Quadragesima', en: 'Saturday, week 2 of Lent' }, LV('vesp-q2-sab')],
+  ['vesp-q3-dom', { la: 'Dominica III in Quadragesima', en: 'The Third Sunday of Lent' }, LV('vesp-q3-dom')],
+  ['vesp-q3-f1', { la: 'Feria II hebd. III in Quadragesima', en: 'Monday, week 3 of Lent' }, LV('vesp-q3-f1')],
+  ['vesp-q3-f2', { la: 'Feria III hebd. III in Quadragesima', en: 'Tuesday, week 3 of Lent' }, LV('vesp-q3-f2')],
+  ['vesp-q3-f3', { la: 'Feria IV hebd. III in Quadragesima', en: 'Wednesday, week 3 of Lent' }, LV('vesp-q3-f3')],
+  ['vesp-q3-f4', { la: 'Feria V hebd. III in Quadragesima', en: 'Thursday, week 3 of Lent' }, LV('vesp-q3-f4')],
+  ['vesp-q3-f5', { la: 'Feria VI hebd. III in Quadragesima', en: 'Friday, week 3 of Lent' }, LV('vesp-q3-f5')],
+  ['vesp-q3-sab', { la: 'Sabbato hebd. III in Quadragesima', en: 'Saturday, week 3 of Lent' }, LV('vesp-q3-sab')],
   // </vesp-year>
 ];
