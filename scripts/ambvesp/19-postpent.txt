@@ -2098,3 +2098,396 @@ Eternal, almighty Father, who willed that the most beloved Mother of Your Only-b
 @ky
 @tail
 @end
+
+// The Dedication of the Cathedral (Ecclesia Major), third Sunday of October (pp. 415–422)
+@def DED_HYMN
+# Hymnus | The Hymn
+Christe, cunctorum dominator alme,
+Mente supremi generate Patris,
+Supplicum voces pariterque carmen
+Cerne benignus.
+Cerne, quod templi, Deus, ad decorem
+Plebs tua supplex resonet per ædem,
+Annuo cujus redeunt colenda
+Tempore festa.
+Hæc domus surgit tibi dedicata
+Rite, ubi sumit populus sacratum
+Corpus ex aris, bibit et beati
+Sanguinis haustum.
+Hic sacrosancti latices nocentum
+Diluunt culpas, perimuntque noxas;
+Chrismate invictum genus et creatur
+Christicolarum.
+Hic salus ægris, medicina fessis,
+Lumen et cæcis datur: hic reatu,
+Christe, nos solvis; timor atque mœror
+Pellitur omnis.
+Dæmonis sævi perit hic rapina;
+Pervicax monstrum pavet et retentos
+Deserens artus, fugit in remotas
+Ocyus auras.
+Hic locus Regis vocitatur aula
+Nempe cælestis, rutilansque cæli
+Porta, quæ vitæ patriam petentes
+Accipit omnes.
+Turbo quem nullus quatit, aut vagantes
+Diruunt venti, penetrantque nimbi;
+Hanc domum tetris piceus tenebris
+Tartarus horret.
+Ergo te votis petimus, sereno
+Annuas vultu, famulos gubernes,
+Qui tui summo celebrant amore
+Gaudia templi.
+Nulla nos vitæ cruciet procella,
+Sint dies læti placidæque noctes;
+Nullus ex nobis, pereunte mundo,
+Sentiat ignem.
+Hic dies, in quo tibi consecratum
+Conspicis templum, tribuat perenne
+Gaudium nobis, vigeatque longo
+Temporis usu.
+Laus poli summum resonet Parentem,
+Laus Patris Natum, pariterque Sanctum
+Spiritum dulci moduletur hymno
+Omne per ævum.
+Amen.
+--
+O Christ, kind Lord of all things,
+Begotten of the mind of the most high Father,
+Look kindly on the voices of Your suppliants
+And on their song.
+See how, for the beauty of the temple, O God,
+Your people pray and sing through the house,
+Whose feast comes round to be kept
+Each year at its time.
+This house rises, dedicated to You
+With due rite, where the people take
+The sacred Body from the altar, and drink
+The draught of the blessed Blood.
+Here the most holy waters wash away
+The faults of the guilty and destroy their sins;
+And by the chrism is made
+An unconquered race of Christians.
+Here health is given to the sick, healing to the weary,
+And light to the blind: here, O Christ,
+You free us from guilt; all fear and sorrow
+Are driven away.
+Here the cruel demon loses his plunder;
+The stubborn monster trembles, and leaving
+The limbs he held, flees swiftly
+Into the far-off air.
+This place is called the hall of the King,
+The heavenly King, and the shining gate of heaven,
+Which receives all who seek
+The homeland of life.
+No whirlwind shakes it, no roving winds
+Throw it down, no storms break in;
+Black Tartarus, in its dark night,
+Shudders at this house.
+Therefore we pray You with our vows: with a calm face
+Be gracious, and rule Your servants
+Who with highest love celebrate
+The joys of Your temple.
+Let no storm of life torment us,
+Let our days be glad and our nights peaceful;
+Let none of us, when the world perishes,
+Feel the fire.
+May this day, on which You see the temple
+Consecrated to You, give us lasting
+Joy, and may it flourish through
+Long use of time.
+Let the praise of heaven sound to the highest Father,
+Praise to the Son of the Father, and likewise
+Let it sing in sweet hymn to the Holy Spirit
+For all ages.
+Amen.
+@enddef
+
+@def DED_O
+# Oratio V | Prayer V
+[pd] Domum tuam, quæsumus, Domine, clementer ingredere: et in tuorum cordibus fidelium perpetuam tibi constitue mansionem.
+--
+Enter Your house mercifully, we beseech You, O Lord: and make for Yourself a lasting dwelling in the hearts of Your faithful.
+@enddef
+
+= vesp-ded1 | In Dedicatione Ecclesiæ Majoris, ad Vesperas I | The Dedication of the Cathedral, First Vespers | pp. 415–421 | eve
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Benigne fac, * Domine, in bona voluntate tua Sion, ut ædificentur muri Jerusalem. | Deal favourably, * O Lord, in Your good will with Sion, that the walls of Jerusalem may be built up.
+@dv
+@use DED_HYMN
+@dv
+# Responsorium in choro | Responsory in choir
+! Begun by the master of the choir.
+℟. Audiam, Domine, vocem laudis tuæ: * Ut enarrem universa mirabilia tua.
+℣. Domine, dilexi decorem domus tuæ, et locum tabernaculi gloriæ tuæ: * Ut enarrem universa mirabilia tua.
+--
+℟. Let me hear, O Lord, the voice of Your praise: * That I may tell of all Your wonderful works.
+℣. O Lord, I have loved the beauty of Your house, and the place where Your glory dwells: * That I may tell of all Your wonderful works.
+@dv
+# Psalmi | The Psalms
+A Omnes gentes, * quascumque fecisti, venient et adorabunt coram te, Domine. | All the nations * You have made shall come and adore before You, O Lord.
+@ps 85
+@ps 133
+@ps 116
+@gp
+A Omnes gentes, quascumque fecisti, venient et adorabunt coram te, Domine. | All the nations You have made shall come and adore before You, O Lord.
+@ky
+@dv
+# Oratio I | Prayer I
+[pd] Deus, qui de vivis et electis lapidibus æternum nomini tuo condis habitaculum: da ædificationi huic incrementa justitiæ: ut ab omnibus hic invocantibus nomen tuum protectionis tuæ auxilium sentiatur.
+--
+O God, who from living and chosen stones build an eternal dwelling for Your name: give to this building increase of justice; that all who call upon Your name here may feel the help of Your protection.
+@dv
+@maghead
+A Domus enim mea, * dicit Dominus, domus orationis vocabitur. | For My house, * says the Lord, shall be called a house of prayer.
+@mag
+@gp
+A Domus enim mea, dicit Dominus, domus orationis vocabitur. | For My house, says the Lord, shall be called a house of prayer.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Deus, qui ad honorem nominis tui templi fabricam construere voluisti: præsta, quæsumus: ut in hoc orationis domicilio congregatos, pietatem tuam precantes, cunctos exaudias, vota suscipias, et præmia largiaris.
+--
+O God, who willed that a temple be built to the honour of Your name: grant, we beseech You, that You may hear all who are gathered in this house of prayer begging Your mercy, receive their vows, and bestow rewards.
+@dv
+# Psallenda I | Psallenda I
+Protector noster, * aspice Deus, et respice in faciem Ecclesiæ tuæ.
+@use GPLA
+Protector noster, aspice Deus, et respice in faciem Ecclesiæ tuæ.
+--
+Behold, O God our protector, * and look upon the face of Your Church.
+@use GPEN
+Behold, O God our protector, and look upon the face of Your Church.
+# Responsorium in Baptisterio | Responsory at the Baptistery
+℟. Benigne fac, Domine, * In bona voluntate tua Sion.
+℣. Averte faciem tuam a peccatis meis, et omnes iniquitates meas dele: * In bona voluntate tua Sion.
+--
+℟. Deal favourably, O Lord, * In Your good will with Sion.
+℣. Turn away Your face from my sins, and blot out all my iniquities: * In Your good will with Sion.
+@dv
+# Oratio III | Prayer III
+[pd] Domum tuam, quæsumus, Domine, continuis auge subsidiis: eamque de lapidibus vivis ita semper ædifica, ut eam in perpetuum possidere digneris.
+--
+Increase Your house, we beseech You, O Lord, with constant help: and so build it up always of living stones, that You may deign to possess it for ever.
+# Psalmi versus quatuor | Four verses of a psalm
+A In domum Domini * lætantes introibimus. | Into the house of the Lord * we shall go rejoicing.
+@ps 121:1-4
+@gp
+A In domum Domini lætantes introibimus. | Into the house of the Lord we shall go rejoicing.
+@compl A
+@dv
+# Oratio IV | Prayer IV
+[pd] Deus, qui nobis per singulos annos hujus sancti templi tui consecrationis reparas diem, et sacris semper mysteriis repræsentas incolumes: exaudi preces populi tui, et præsta: ut quisquis hoc templum beneficia petiturus ingreditur, cuncta se impetrasse lætetur.
+--
+O God, who each year renew for us the day of the consecration of this Your holy temple, and bring us safe again to the sacred mysteries: hear the prayers of Your people, and grant that whoever enters this temple to ask for blessings may rejoice to have obtained them all.
+@dv
+# Psallenda II | Psallenda II
+Templum Domini * sanctum, Dei cultura est, Dei ædificatio. Kyrie eleison. Kyrie eleison. Kyrie eleison.
+Templum Domini sanctum, Dei cultura est, Dei ædificatio.
+--
+The temple of the Lord * is holy; it is God's husbandry, God's building. Lord, have mercy. Lord, have mercy. Lord, have mercy.
+The temple of the Lord is holy; it is God's husbandry, God's building.
+! The antiphon is said again without Kyrie; then:
+℣. Introite portas ejus in confessione: date gloriam Deo Patri, et Filio, et Spiritui Sancto.
+℟. Sicut erat in principio, et nunc, et semper, et in sæcula sæculorum. Amen.
+Templum Domini sanctum, Dei cultura est, Dei ædificatio.
+--
+℣. Go into His gates with praise: give glory to God the Father, and to the Son, and to the Holy Spirit.
+℟. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+The temple of the Lord is holy; it is God's husbandry, God's building.
+@compl B
+@dv
+@use DED_O
+@dv
+@ky
+@tail
+
+= vesp-ded2 | In Dedicatione Ecclesiæ Majoris, ad Vesperas II | The Dedication of the Cathedral, Second Vespers | p. 422 | day
+@base vesp-ded1
+! All as at First Vespers, except that the Responsory at the Baptistery and the four verses of Psalm 121 are left out; Psallenda II is said with the Gloria Patri.
+@replace Antiphona_in_choro
+# Antiphona in choro | Antiphon in choir
+A Fundamenta ejus * in montibus sanctis: diligit Dominus portas Sion super omnia tabernacula Jacob. | Her foundations * are in the holy mountains: the Lord loves the gates of Sion above all the tabernacles of Jacob.
+@dv
+@end
+@replace Responsorium_in_Baptisterio Oratio_IV
+! Oratio III is kept here (check: the book says only that the Responsory at the Baptistery and the four verses are left out).
+# Oratio III | Prayer III
+[pd] Domum tuam, quæsumus, Domine, continuis auge subsidiis: eamque de lapidibus vivis ita semper ædifica, ut eam in perpetuum possidere digneris.
+--
+Increase Your house, we beseech You, O Lord, with constant help: and so build it up always of living stones, that You may deign to possess it for ever.
+@compl A
+@dv
+@end
+@replace Psallenda_II
+# Psallenda II | Psallenda II
+Templum Domini * sanctum, Dei cultura est, Dei ædificatio.
+℣. Gloria Patri, et Filio, et Spiritui Sancto.
+℟. Sicut erat in principio, et nunc, et semper, et in sæcula sæculorum. Amen.
+Templum Domini sanctum, Dei cultura est, Dei ædificatio.
+--
+The temple of the Lord * is holy; it is God's husbandry, God's building.
+℣. Glory be to the Father, and to the Son, and to the Holy Spirit.
+℟. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+The temple of the Lord is holy; it is God's husbandry, God's building.
+@compl B
+@dv
+@end
+
+// Sundays after the Dedication (generated by pp.py ded)
+
+= vesp-pded1 | Dominica I post Dedicationem | The First Sunday after the Dedication | p. 422 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A In multitudine * magnitudinis ejus laudate Dominum: in sono tubæ laudate eum. | According to the multitude * of His greatness praise the Lord: praise Him with sound of trumpet.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Ostende in me, Domine, bonitatem tuam, quoniam indignum me salvabis. * Et laudabo te per omnes dies vitæ meæ.
+℣. Quoniam te laudat omnis virtus cælorum, et tua est gloria in sæcula sæculorum. * Et laudabo te per omnes dies vitæ meæ.
+--
+℟. Show in me, O Lord, Your goodness, for You will save me, unworthy as I am. * And I will praise You all the days of my life.
+℣. For all the power of the heavens praises You, and Yours is the glory for ever and ever. * And I will praise You all the days of my life.
+! The antiphons, psalms and prayers are those of the Sunday psalter (p. 3), except what is given here.
+@copy vesp-0 Psalmi Canticum_B._M._V._(Luc._1)
+@maghead
+A Magnificemus, * honoremus Regem cæli, quia omnes ambulantes in superbia potens est humiliare. | Let us magnify * and honour the King of heaven, for He is able to humble all who walk in pride.
+@mag
+@gp
+A Magnificemus, honoremus Regem cæli, quia omnes ambulantes in superbia potens est humiliare. | Let us magnify and honour the King of heaven, for He is able to humble all who walk in pride.
+@ky
+@dv
+@copy vesp-0 Canticum_B._M._V._(Luc._1) Psallenda_(Responsorium_in_Baptisterio) +4
+# Psallenda I | Psallenda I
+Salva nos, Domine, * Deus noster: salva nos, et congrega nos de nationibus.
+@use GPLA
+Salva nos, Domine, Deus noster: salva nos, et congrega nos de nationibus.
+--
+Save us, O Lord, * our God: save us, and gather us from among the nations.
+@use GPEN
+Save us, O Lord, our God: save us, and gather us from among the nations.
+@compl A
+@dv
+@copy vesp-0 Psallenda_(Responsorium_in_Baptisterio) Psallenda_II +7
+# Psallenda II | Psallenda II
+Pax in cælo, * pax in terra, pax in omni populo, pax sacerdotibus Ecclesiarum Dei.
+@use GPLA
+Pax in cælo, pax in terra, pax in omni populo, pax sacerdotibus Ecclesiarum Dei.
+--
+Peace in heaven, * peace on earth, peace in all the people, peace to the priests of the Churches of God.
+@use GPEN
+Peace in heaven, peace on earth, peace in all the people, peace to the priests of the Churches of God.
+@compl B
+@dv
+@copy vesp-0 Psallenda_II Conclusio +4
+@ky
+@tail
+
+= vesp-pded2 | Dominica II post Dedicationem | The Second Sunday after the Dedication | p. 423 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Ego * ad Dominum clamavi, et exaudivit me vespere, mane et meridie. | I * have cried to the Lord, and He heard me evening, morning and noon.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Veniant mihi, Domine, miserationes tuæ, ut vivam: * Quia lex tua meditatio mea est.
+℣. Manus tuæ, Domine, fecerunt me, et plasmaverunt me: da mihi intellectum. * Quia lex tua meditatio mea est.
+--
+℟. Let Your mercies come to me, O Lord, and I shall live: * For Your law is my meditation.
+℣. Your hands, O Lord, have made me and formed me: give me understanding. * For Your law is my meditation.
+! The antiphons, psalms and prayers are those of the Sunday psalter (p. 3), except what is given here.
+@copy vesp-0 Psalmi Canticum_B._M._V._(Luc._1)
+@maghead
+A Sicut locutus es * ad patres nostros, Domine, recordare misericordiæ tuæ. | As You spoke * to our fathers, O Lord, remember Your mercy.
+@mag
+@gp
+A Sicut locutus es ad patres nostros, Domine, recordare misericordiæ tuæ. | As You spoke to our fathers, O Lord, remember Your mercy.
+@ky
+@dv
+@copy vesp-0 Canticum_B._M._V._(Luc._1) Psallenda_(Responsorium_in_Baptisterio) +4
+# Psallenda I | Psallenda I
+Oculi mei * semper ad Dominum; quia ipse evellet de laqueo pedes meos.
+@use GPLA
+Oculi mei semper ad Dominum; quia ipse evellet de laqueo pedes meos.
+--
+My eyes * are ever towards the Lord; for He shall pluck my feet out of the snare.
+@use GPEN
+My eyes are ever towards the Lord; for He shall pluck my feet out of the snare.
+@compl A
+@dv
+@copy vesp-0 Psallenda_(Responsorium_in_Baptisterio) Psallenda_II +7
+# Psallenda II | Psallenda II
+Exurge, * Domine, non prævaleat homo: tibi derelictus est egenus et pauper.
+@use GPLA
+Exurge, Domine, non prævaleat homo: tibi derelictus est egenus et pauper.
+--
+Arise, * O Lord, let not man prevail: to You the poor man is left.
+@use GPEN
+Arise, O Lord, let not man prevail: to You the poor man is left.
+@compl B
+@dv
+@copy vesp-0 Psallenda_II Conclusio +4
+@ky
+@tail
+
+= vesp-pded3 | Dominica III post Dedicationem | The Third Sunday after the Dedication | p. 423 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Laudans * invocabo Dominum, et ab inimicis meis salvus ero. | Praising * I will call upon the Lord, and I shall be saved from my enemies.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Erravi sicut ovis, quæ perierat: * Require servum tuum, Domine.
+℣. Declinate a me, maligni, et scrutabor mandata Dei mei. * Require servum tuum, Domine.
+--
+℟. I have gone astray like a sheep that was lost: * Seek Your servant, O Lord.
+℣. Depart from me, you malignant, and I will search the commandments of my God. * Seek Your servant, O Lord.
+! The antiphons, psalms and prayers are those of the Sunday psalter (p. 3), except what is given here.
+@copy vesp-0 Psalmi Canticum_B._M._V._(Luc._1)
+@maghead
+A Abraham * et semen ejus, usque in sæculum magnifica Dominum. | Abraham * and his seed, magnify the Lord for ever.
+@mag
+@gp
+A Abraham et semen ejus, usque in sæculum magnifica Dominum. | Abraham and his seed, magnify the Lord for ever.
+@ky
+@dv
+@copy vesp-0 Canticum_B._M._V._(Luc._1) Psallenda_(Responsorium_in_Baptisterio) +4
+# Psallenda I | Psallenda I
+Fac nobiscum, Domine, * signum in bonum: ut videant qui oderunt nos, et confundantur.
+@use GPLA
+Fac nobiscum, Domine, signum in bonum: ut videant qui oderunt nos, et confundantur.
+--
+Show us, O Lord, * a token for good: that they who hate us may see, and be confounded.
+@use GPEN
+Show us, O Lord, a token for good: that they who hate us may see, and be confounded.
+@compl A
+@dv
+@copy vesp-0 Psallenda_(Responsorium_in_Baptisterio) Psallenda_II +7
+# Psallenda II | Psallenda II
+Fratres, * sit nobis cor unum in Deo, et anima una. Auctor pacis, Rex æterne, ab omni malo tu nos defende.
+@use GPLA
+Fratres, sit nobis cor unum in Deo, et anima una. Auctor pacis, Rex æterne, ab omni malo tu nos defende.
+--
+Brethren, * let us have one heart in God, and one soul. Author of peace, eternal King, defend us from all evil.
+@use GPEN
+Brethren, let us have one heart in God, and one soul. Author of peace, eternal King, defend us from all evil.
+@compl B
+@dv
+@copy vesp-0 Psallenda_II Conclusio +4
+@ky
+@tail
