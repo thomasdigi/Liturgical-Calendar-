@@ -5,6 +5,8 @@
 // From Christmas to the Purification the season's own Vespers (pp. 99–180): the saints of the octave, the
 // Circumcision, the Holy Name, the Epiphany and its octave, the Sundays after the Epiphany, the Holy Family and
 // the Purification. A feast's First Vespers are said on the evening before it.
+// From Septuagesima to Good Friday (pp. 180–284): the Sundays before Lent, the Sundays and weekdays of the
+// five weeks of Lent, Holy Week, and the Annunciation (25 March) with its moves.
 // The Office of the other saints is not here yet: on a saint's day the note says so.
 import { easter } from './ambrosian-day.js';
 
@@ -32,8 +34,10 @@ export function ambrosianVespers(iso, has = () => true) {
     else if (wk === 6) { id = 'vesp-exc-f1b'; name = 'Feria II post Dominicam VI'; } // Christmas on the Wednesday
     else { id = `vesp-adv${wk}-f${wd}`; name = `week ${ROMAN[wk]} of Advent`; }
   }
+  let extra = [];
   if (!id) [id, name] = christmasTide(t, md, wd, y);
-  if (id && has(id)) return { id, note: NOTES[id] ?? [] };
+  if (!id) [id, name, extra = []] = lentTide(t, wd, y);
+  if (id && has(id)) return { id, note: [...extra, ...(NOTES[id] ?? [])] };
   return { id: weekday, note: name ? [`The proper Vespers of ${name} are not here yet: these are the weekday Vespers of the psalter.`] : [] };
 }
 
@@ -74,3 +78,30 @@ function christmasTide(t, md, wd, y) {
   if (t === sept - 7 * DAY) return ['vesp-epi6s', 'Dominica VI post Epiphaniam'];
   return n <= 5 ? [`vesp-epi${n}`, `Dominica ${ROMAN[n]} post Epiphaniam`] : [null, ''];
 }
+
+/** The Vespers of an evening from Septuagesima to Holy Saturday: [id, Latin name, extra notes] or [null, ''].
+ *  Lent begins on its first Sunday (there is no Ash Wednesday); the weekdays before it take the psalter. */
+function lentTide(t, wd, y) {
+  const E = easter(y), sept = E - 63 * DAY, q1 = E - 42 * DAY, palm = E - 7 * DAY;
+  if (t < sept || t >= E) return [null, ''];
+  // The Annunciation: moved to the Monday when it falls on a Sunday of Lent, and to the Monday after Low Sunday
+  // when it falls in Holy Week or Easter week (p. 259). On a Sunday evening its First Vespers give way to the Sunday.
+  let ann = utc(y, 3, 25);
+  if (ann >= palm && ann <= E + 7 * DAY) ann = E + 8 * DAY;
+  else if (new Date(ann).getUTCDay() === 0) ann += DAY;
+  if (t === ann) return ['vesp-s0325', ''];
+  if (t === ann - DAY && wd !== 0) return ['vesp-s0325', ''];
+  const extra = t === ann - DAY ? [COMMEM_ANN] : [];
+  if (t < q1) {
+    const pre = { [sept]: ['vesp-sept', 'Dominica in Septuagesima'], [sept + 7 * DAY]: ['vesp-sexag', 'Dominica in Sexagesima'],
+      [sept + 14 * DAY]: ['vesp-quinq', 'Dominica in Quinquagesima'], [q1 - DAY]: ['vesp-sab-quadr', 'Sabbato ante Quadragesimam'] }[t];
+    return pre ? [...pre, extra] : [null, ''];
+  }
+  if (t === E - DAY) return [null, 'Sabbato Sancto'];
+  if (t >= palm) return [wd === 0 ? 'vesp-hs-dom' : `vesp-hs-f${wd}`, 'Hebdomada Authentica'];
+  const wk = Math.floor((t - wd * DAY - q1) / (7 * DAY)) + 1;
+  const id = `vesp-q${wk}-${wd === 0 ? 'dom' : wd === 6 ? 'sab' : `f${wd}`}`;
+  return [id, `week ${ROMAN[wk]} of Lent`, extra];
+}
+
+const COMMEM_ANN = 'The Annunciation falls tomorrow: these Vespers are of the Sunday, with a commemoration of the feast (the book gives no texts for it).';

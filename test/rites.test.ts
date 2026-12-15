@@ -142,7 +142,7 @@ describe('the Ambrosian Vespers of a date (web/js/rites/ambrosian-office.js)', a
     expect(v('2027-01-12')).toBe('vesp-epi6');
     expect(v('2027-01-13')).toBe('vesp-epioct');
     expect(v('2027-01-17')).toBe('vesp-epi6s'); // Septuagesima 2027 is 24 January: the sixth Sunday comes first
-    expect(v('2027-01-24')).toBe('vesp-0');
+    expect(v('2027-01-24')).toBe('vesp-sept');
     expect(v('2027-02-01')).toBe('vesp-s0202a');
     expect(v('2027-02-02')).toBe('vesp-s0202');
     // 2030: Easter 21 April, Septuagesima 17 February.
@@ -153,6 +153,32 @@ describe('the Ambrosian Vespers of a date (web/js/rites/ambrosian-office.js)', a
     expect(v('2030-02-10')).toBe('vesp-epi6s');
     // 2025: 2 February is Sunday before Septuagesima (16 February): kept on the day.
     expect(v('2025-02-01')).toBe('vesp-s0202a');
+  });
+  it('chooses the Vespers from Septuagesima to Good Friday', () => {
+    const v = (iso: string) => ambrosianVespers(iso, has);
+    // 2027: Easter 28 March, Septuagesima 24 January, Lent I 14 February, Palm Sunday 21 March.
+    expect(v('2027-01-26').id).toBe('vesp-2'); // a weekday before Lent: the psalter
+    expect(v('2027-01-31').id).toBe('vesp-sexag');
+    expect(v('2027-02-07').id).toBe('vesp-quinq');
+    expect(v('2027-02-13').id).toBe('vesp-sab-quadr');
+    expect(v('2027-02-14').id).toBe('vesp-q1-dom');
+    expect(v('2027-02-17').id).toBe('vesp-q1-f3');
+    expect(v('2027-02-27').id).toBe('vesp-q2-sab');
+    expect(v('2027-03-12').id).toBe('vesp-q4-f5');
+    expect(v('2027-03-20').id).toBe('vesp-q5-sab');
+    expect(v('2027-03-21').id).toBe('vesp-hs-dom');
+    expect(v('2027-03-25').id).toBe('vesp-hs-f4'); // the Annunciation is moved after Easter
+    expect(v('2027-03-26').id).toBe('vesp-hs-f5');
+    expect(v('2027-03-27').note[0]).toMatch(/Sabbato Sancto/);
+    // 2026: Easter 5 April; 25 March is a Wednesday, with First Vespers on Tuesday.
+    expect(v('2026-03-23').id).toBe('vesp-q5-f1');
+    expect(v('2026-03-24').id).toBe('vesp-s0325');
+    expect(v('2026-03-25').id).toBe('vesp-s0325');
+    expect(v('2026-03-26').id).toBe('vesp-q5-f4');
+    // 2012: 25 March is the fifth Sunday of Lent: the feast is on Monday, and Sunday keeps its Vespers.
+    expect(v('2012-03-25').id).toBe('vesp-q5-dom');
+    expect(v('2012-03-25').note[0]).toMatch(/Annunciation/);
+    expect(v('2012-03-26').id).toBe('vesp-s0325');
   });
   it('names only Vespers that are on the site, every day of seven years', () => {
     for (let t = Date.UTC(2024, 0, 1); t < Date.UTC(2031, 0, 1); t += 864e5) {
