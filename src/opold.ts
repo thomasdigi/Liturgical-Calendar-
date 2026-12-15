@@ -5,7 +5,8 @@
  * sources/dominican-old/<version>/ by scripts/py/opold.py. The second language is not the site's: each Latin line
  * was matched to Divinum Officium's Latin (any version) and given DO's translation (MIT licence), or, for verses of
  * Scripture, the Bible of that language. A line with no match keeps its Latin and is marked as not translated.
- * Days outside the stored range have no text (the viewer says so).
+ * Days outside the stored range have no text (the viewer says so). Days the site gives only "in præparatione"
+ * take the feast's Office from fill.json.gz (scripts/op1909fill.ts) where the 1909 rules call for it.
  */
 import { readFileSync, existsSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
@@ -27,7 +28,11 @@ function load<T>(version: string, name: string): T | null {
   const key = `${version}/${name}`;
   if (!cache.has(key)) {
     const p = resolve(DIR, version, `${name}.json.gz`);
-    cache.set(key, existsSync(p) ? JSON.parse(gunzipSync(readFileSync(p)).toString('utf8')) : null);
+    let v = existsSync(p) ? JSON.parse(gunzipSync(readFileSync(p)).toString('utf8')) : null;
+    // Offices the site lacks, built by scripts/op1909fill.ts, are laid over its days (and their texts added).
+    const fill = resolve(DIR, version, 'fill.json.gz');
+    if (v && existsSync(fill) && ['days', 'la', 'en'].includes(name)) v = { ...v, ...JSON.parse(gunzipSync(readFileSync(fill)).toString('utf8'))[name] };
+    cache.set(key, v);
   }
   return cache.get(key) as T | null;
 }

@@ -87,6 +87,8 @@ const OCTAVES: [string, 'solemn' | 'simple', string][] = [
 ];
 
 /** The Office of the season for a date, and how strongly it holds against feasts. */
+/** Feasts of the 1939 list whose full Office was found in the 1909 Breviary (vol. 1, pp. 749–783). */
+const SCAN = new Set(['S. Stephani Protomartyris', 'S. Joannis Ap. et Evang.', 'SS. Innocentium MM.', 'S. Thomæ Ep. et Mart.', 'S. Silvestri I Papæ et Conf.']);
 type Temp = { title: string; rank: string; cls: 'excl' | 'strong' | 'sunday' | 'major' | 'feria'; season: string; noTransfer?: boolean };
 function temporal(d: string): Temp {
   const y = +d.slice(0, 4), md = d.slice(5);
@@ -194,9 +196,10 @@ function year(y: number): Map<string, Office> {
         // A feast taken from the 1939 calendar is not sure for 1909: beside the site's feast only a commemoration,
         // alone at most a Simplex if a Totum Duplex, else of three lessons (it neither moves nor blocks a moved feast). All Souls holds its day.
         let lv = level(rank);
-        if (src === '1939, check') lv = site ? 10 : Math.min(lv, lv >= 50 ? 30 : 20);
+        const sure = SCAN.has(title); // its full Office is in the 1909 Breviary (vol. 1 scan): keep its rank
+        if (src === '1939, check' && !sure) lv = site ? 10 : Math.min(lv, lv >= 50 ? 30 : 20);
         if (/Defunctorum/.test(plain(title))) lv = 55;
-        add(d, { title, rank, level: lv, home: d, kind: 'feast', octaveDay: /^Octava|^In Octava/.test(title) || lv === 55, unsure: src === '1939, check' });
+        add(d, { title, rank, level: lv, home: d, kind: 'feast', octaveDay: /^Octava|^In Octava/.test(title) || lv === 55, unsure: src === '1939, check' && !sure });
       }
     }
     for (const [d, title, rank] of movable(yy)) add(d, { title, rank, level: level(rank), home: d, kind: 'feast' });
