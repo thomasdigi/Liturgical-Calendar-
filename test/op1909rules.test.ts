@@ -30,3 +30,21 @@ describe('1909 Dominican rules', () => {
     for (const k of Object.keys(extra)) for (const l of ['la', 'en']) for (const p of ['benedictus', 'magnificat', 'oratio']) expect(extra[k][l][p].length).toBeGreaterThan(20);
   });
 });
+
+describe('Dominican 1909 Office for any year', () => {
+  it('builds at least 95% of the days of 2028-2032 from the 14 months', async () => {
+    const { oldOPHeader } = await import('../src/opold.ts');
+    const { addDays } = await import('../src/op1909rules.ts');
+    let ok = 0, n = 0;
+    for (let d = '2028-01-01'; d < '2033-01-01'; d = addDays(d, 1)) { n++; if (oldOPHeader(d, 'op1909').title) ok++; }
+    expect(ok / n).toBeGreaterThan(0.95);
+  });
+  it('gives the Sunday commemoration its text and the Lent Incipit in Lent', async () => {
+    const { buildOldOPDay } = await import('../src/opold.ts');
+    const a = buildOldOPDay('2028-01-23', 'general' as never, 'op1909' as never, 'en' as never, 'x');
+    const lauds = a.parts.find((p) => p.id === 'lauds')!;
+    expect(lauds.sections.find((s) => /Commem/.test(s.heading.latin))!.latin).toMatch(/descendísset/);
+    const b = buildOldOPDay('2031-03-20', 'general' as never, 'op1909' as never, 'en' as never, 'x');
+    expect(b.parts.find((p) => p.id === 'vespers')!.sections[0].latin).toMatch(/aus tibi Dómine/);
+  });
+});

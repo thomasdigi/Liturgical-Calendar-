@@ -121,6 +121,13 @@ Nothing has to be translated by hand: the gaps are the same Dominican texts that
    - still missing: Bl. Zdislava (3 Jan): DO has no Office of hers; the 1909 index sends her to the "Nova Pars"
      p. 98, not in the scan. SS. Protus and Hyacinth (11 Sept, 2042 and 2048 only).
 4. **The Hours put together** for any date from 1–3, as Divinum Officium does.
+   - **Done (15 Dec), first form.** `src/opold.ts` builds a day of any year from a "model" day of the 14 months
+     with the same Office (same title, or same Sunday or feria and weekday). Lauds and Vespers get the
+     commemorations the rules name: the Sundays after Epiphany from `extra.json`, others from a site day that
+     commemorates the same Sunday or saint, else the antiphon and prayer of the saint's own day. The end of the
+     Incipit (Allelúia or Laus tibi Dómine) follows the season. 2028–2032: 1789 of 1827 days (97.9%) are built;
+     in 2028, 63 of 1165 commemorations show their name only. Missing: Lent and Advent ferias the 14 months do not
+     have, Bl. Zdislava, some Sundays. Not yet adjusted: concurrence at Vespers and other seasonal parts (check).
 5. **Test** against the Ordos of 1912 and 1915 and against the 14 months; then the app uses it for every year.
 
 Size: several sessions; the rules (2) are most of the work. Step 1 can start with the sources above.
