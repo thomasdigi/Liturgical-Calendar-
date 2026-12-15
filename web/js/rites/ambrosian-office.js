@@ -11,8 +11,10 @@
 // the Litanies, Pentecost and its octave, Trinity, Corpus Christi, the Sacred Heart, the Sundays after Pentecost,
 // after the Beheading of St John and in October, the Dedication of the Cathedral, Christ the King, and the feasts
 // of the Lord in this part of the book (Holy Cross, Visitation, Transfiguration, Exaltation of the Cross).
-// The Office of the other saints is not here yet: on a saint's day the note says so.
+// The other saints (Kalendarium Ambrosianum, ambrosian-kal.js) take their Common (pp. 443–500) on a weekday with no
+// Vespers of its own: the Common is chosen from the saint's title, and their proper parts are not here yet.
 import { easter } from './ambrosian-day.js';
+import { KALENDAR_AMB_1954 } from './ambrosian-kal.js';
 
 const DAY = 864e5;
 const utc = (y, m, d) => Date.UTC(y, m - 1, d);
@@ -43,6 +45,7 @@ export function ambrosianVespers(iso, has = () => true) {
   if (!id) [id, name, extra = []] = lentTide(t, wd, y);
   if (!id && t < adv1 - DAY) [id, name, extra = []] = summerTide(t, md, wd, y);
   if (id && has(id)) return { id, note: [...extra, ...(NOTES[id] ?? [])] };
+  if (!id) { const c = saintCommon(t, has); if (c) return c; }
   return { id: weekday, note: name ? [`The proper Vespers of ${name} are not here yet: these are the weekday Vespers of the psalter.`] : [] };
 }
 
@@ -162,4 +165,35 @@ function summerTide(t, md, wd, y) {
   if (t >= dec1) { const k = (t - dec1) / (7 * DAY) + 1; return [`vesp-dec${k}`, `Dominica ${ROMAN[k]} post Decollationem`]; }
   const k = (n - 49) / 7; // Trinity Sunday is the first
   return [`vesp-pp${k}`, `Dominica ${ROMAN[k]} post Pentecosten`];
+}
+
+/** The Common a saint's title points to ('apost', 'mart', …), or null: Our Lord, Our Lady, the Angels, vigils,
+ *  octaves and the saints the Commons do not fit (St Mary Magdalene, St Joseph…) have none here. */
+function commonOf(title) {
+  if (/Vigilia|Octav|Commem|B\. M\. V|Archang|Angel|Joannis Bapt|JOSEPH|Magdal|Ambrosii, Protasii/.test(title)) return null;
+  if (/\bAp\.|Apost|\bEv\.|Evang/.test(title)) return /^Ss\./i.test(title) ? 'apostn' : 'apost';
+  if (/Matron|Vid\.|Vidu|Reg\./.test(title)) return 'matr';
+  if (/Virg/.test(title)) return 'virg';
+  if (/Mm\.|Martyrum/.test(title) || (/^Ss\./.test(title) && /Mart/.test(title))) return 'martn';
+  if (/Mart\.|Protom/.test(title)) return 'mart';
+  if (/Conf|Doct|Abb/.test(title)) return /Episc|Papa|Pont/.test(title) ? 'pont' : /Sac\./.test(title) ? 'sac' : 'conf';
+  return null;
+}
+const COMMON_NAMES = { apost: 'one Apostle', apostn: 'several Apostles', mart: 'one Martyr', martn: 'several Martyrs',
+  pont: 'a Bishop and Confessor', sac: 'a Priest and Confessor', conf: 'one Confessor', virg: 'a Virgin and Martyr', matr: 'a holy woman' };
+const saintOf = (t) => {
+  const d = new Date(t), key = `${String(d.getUTCMonth() + 1).padStart(2, '0')}${String(d.getUTCDate()).padStart(2, '0')}`;
+  const f = (KALENDAR_AMB_1954[key] ?? []).find(([, rank]) => !/Commem/.test(rank));
+  return f ? { title: f[0], rank: f[1], common: commonOf(f[0]) } : null;
+};
+
+/** A weekday with no Vespers of its own: the First Vespers of tomorrow's saint, if kept with some solemnity, or else
+ *  the Second Vespers of today's, from the Common (the rules of concurrence are simplified here: check). */
+function saintCommon(t, has) {
+  const today = saintOf(t), next = saintOf(t + DAY);
+  const pick = next?.common && next.rank && has(`vesp-c-${next.common}1`) ? [next, 1]
+    : today?.common && has(`vesp-c-${today.common}2`) ? [today, 2] : null;
+  if (!pick) return null;
+  const [s, n] = pick;
+  return { id: `vesp-c-${s.common}${n}`, note: [`${n === 1 ? 'First' : 'Second'} Vespers of ${s.title}, from the Common of ${COMMON_NAMES[s.common]}: the proper parts the book gives for this saint are not here yet. (Which Vespers are said when two feasts meet is simplified here: check.)`] };
 }

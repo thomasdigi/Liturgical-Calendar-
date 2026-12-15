@@ -114,7 +114,8 @@ describe('the Ambrosian Vespers of a date (web/js/rites/ambrosian-office.js)', a
     expect(ambrosianVespers('2026-12-10', has).id).toBe('vesp-adv4-f4');
     expect(ambrosianVespers('2026-12-15', has).id).toBe('vesp-adv5-f2');
     expect(ambrosianVespers('2026-12-24', has).id).toBe('vesp-nat1');
-    expect(ambrosianVespers('2027-02-03', has)).toEqual({ id: 'vesp-3', note: [] });
+    expect(ambrosianVespers('2027-02-03', has).id).toBe('vesp-c-mart2'); // St Blaise: the Common of one Martyr
+    expect(ambrosianVespers('2027-10-13', has)).toEqual({ id: 'vesp-3', note: [] }); // no saint: the psalter
     expect(ambrosianVespers('2026-12-18', has).id).toBe('vesp-adv5-f5'); // Christmas 2026 is a Friday: week V as usual
     expect(ambrosianVespers('2026-12-19', has).id).toBe('vesp-adv5-f6'); // de Incarnatione
     expect(ambrosianVespers('2026-12-20', has).id).toBe('vesp-adv6-dom');
@@ -158,7 +159,7 @@ describe('the Ambrosian Vespers of a date (web/js/rites/ambrosian-office.js)', a
   it('chooses the Vespers from Septuagesima to Good Friday', () => {
     const v = (iso: string) => ambrosianVespers(iso, has);
     // 2027: Easter 28 March, Septuagesima 24 January, Lent I 14 February, Palm Sunday 21 March.
-    expect(v('2027-01-26').id).toBe('vesp-2'); // a weekday before Lent: the psalter
+    expect(v('2027-01-26').id).toBe('vesp-c-pont1'); // a weekday before Lent: the First Vespers of St John Chrysostom, from the Common
     expect(v('2027-01-31').id).toBe('vesp-sexag');
     expect(v('2027-02-07').id).toBe('vesp-quinq');
     expect(v('2027-02-13').id).toBe('vesp-sab-quadr');

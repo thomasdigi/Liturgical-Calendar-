@@ -1405,3 +1405,111 @@ A Veni, Sponsa Christi, accipe coronam, quam tibi Dominus præparavit in æternu
 @dv
 @use VIRG_TAIL
 @tail
+
+// The Common of a Matron, that is, of a holy woman neither virgin nor martyr (pp. 497–500).
+@def MATR_HYMN
+# Hymnus | Hymn
+Ancilla Christi nobilis,
+Culpæque pura noxiæ,
+Despexit orbis commoda,
+Stellantis ardens patriæ.
+Fide flagrabat, igneo
+Succensa amore Numinis:
+Signis refulgens plurimis,
+Cæli potitur præmiis.
+Ex valle tristi flentium,
+Vinclis soluta corporis,
+Ad astra pergens, gaudia
+Nunc possidet cælestia.
+Uni Deo sit gloria,
+Hujus rogatu, qui pius,
+Vitæ peracto termino,
+Nos jungat axis civibus.
+Amen.
+--
+~
+@dv
+@enddef
+
+@def MATR_BODY
+@use LUC_EXORTUM
+@dv
+# Antiphona in choro | Antiphon in choir
+A Ornavit me * ornamento suo: posuit coronam capiti meo Rex meus et Deus meus. | ~
+@dv
+@use MATR_HYMN
+# Responsorium in choro | Responsory in choir
+℟. Fallax gratia * et vana est pulchritudo: * Mulier timens Deum, ipsa laudabitur.
+℣. Date ei de fructu manuum suarum, et laudent eam in portis opera ejus. * Mulier timens Deum, ipsa laudabitur.
+--
+℟. Favour is deceitful, * and beauty is vain: * the woman that fears the Lord, she shall be praised.
+℣. Give her of the fruit of her hands: and let her works praise her in the gates. * The woman that fears the Lord, she shall be praised.
+@dv
+# Psalmi | The Psalms
+A Ego autem * sicut oliva fructifera in domo Dei. | But I, * as a fruitful olive tree in the house of God.
+@ps 53
+@ps 133
+@ps 116
+@gp
+A Ego autem sicut oliva fructifera in domo Dei. | But I, as a fruitful olive tree in the house of God.
+@ky
+@dv
+# Oratio I | Prayer I
+Concede, quæsumus, omnipotens Deus: ut beata N. suis pro nobis apud tuam misericordiam meritis obtineat, quo ejus gloriosum excessum dignis apud tuam Majestatem laudibus honoremus. Per Dominum.
+--
+~
+@dv
+# Antiphona et Psalmus 44 | Antiphon and Psalm 44
+A Propter veritatem * et mansuetudinem dilexit te Dominus. | ~
+@ps 44
+@gp
+A Propter veritatem et mansuetudinem dilexit te Dominus. | ~
+@ky
+@dv
+# Oratio II | Prayer II
+Da, quæsumus, sancte Pater: ut beata N., quæ in conspectu Majestatis tuæ extitit gratiosa, suis orationibus per fidem integram et sanctæ vitæ munditiam gratos tibi nos reddat pariter et devotos. Per Dominum.
+--
+~
+@dv
+@maghead
+A Quia respexit * humilitatem Dominus ancillæ suæ. | Because the Lord * has regarded the humility of His handmaid.
+@mag
+@gp
+A Quia respexit humilitatem Dominus ancillæ suæ. | Because the Lord has regarded the humility of His handmaid.
+@ky
+@dv
+# Oratio III | Prayer III
+Exaudi nos, Deus, salutaris noster: ut, sicut de beatæ N. festivitate gaudemus, ita piæ devotionis erudiamur affectu. Per Dominum.
+--
+~
+@dv
+# Psallenda | Psallenda
+Dilexisti * justitiam et odisti iniquitatem: propterea unxit te Deus, Deus tuus, oleo lætitiæ præ consortibus tuis.
+@use GPLA
+Dilexisti justitiam et odisti iniquitatem: propterea unxit te Deus, Deus tuus, oleo lætitiæ præ consortibus tuis.
+--
+You have loved * justice and hated iniquity: therefore God, your God, has anointed you with the oil of gladness above your fellows.
+@use GPEN
+You have loved justice and hated iniquity: therefore God, your God, has anointed you with the oil of gladness above your fellows.
+
+@use SANCTI_TUI
+@dv
+# Oratio IV | Prayer IV
+Præsta, quæsumus, omnipotens Deus: ut, beatæ N. meritis adjuti, sincera fide et sanctis operibus fœcundemur, et perpetuam in cælis gloriam consequamur. Per Dominum.
+--
+~
+@dv
+@ky
+@enddef
+
+= vesp-c-matr1 | In Natali unius Matronæ, ad Vesperas I | The Common of a Holy Woman, First Vespers | pp. 497–500 | eve
+@open
+! In solemn Vespers: the Lucernarium “Lucerna pedibus meis” (p. 488) and the Responsory with the Boys “Regnum mundi” (pp. 497–498). In Vespers that are not solemn, as below.
+@use MATR_BODY
+@tail
+
+= vesp-c-matr2 | In Natali unius Matronæ, ad Vesperas II | The Common of a Holy Woman, Second Vespers | p. 500 | day
+@open
+! The book gives Second Vespers as these, “and the rest from First Vespers” (p. 500).
+@use MATR_BODY
+@tail
