@@ -14,6 +14,7 @@
 #   @luc N                                         the Lucernarium of vesp-N (heading and text)
 #   @ps N  /  @ps N:4  /  @ps N:153-160            Psalm N (Vulgate, with Douay-Rheims): whole, its first 4 verses, or verses 153-160
 #   @compl A / @compl B / @compl ben               Completorium I. Regnum (II. Benedictus) / I. Quoniam (II. Benedictus) / Benedictus es
+#   § Latin | English                             a section heading in the Part menu (before the Offices it heads)
 #   @copy FILE FROM [TO]                           blocks of web/ambrosian/FILE.json from heading FROM up to heading TO
 #   @def NAME ... @enddef, @use NAME               a named group of lines, used anywhere (in any source file)
 # English: Douay-Rheims for Scripture (adjusted where the Latin differs), the rest my own.
@@ -84,6 +85,8 @@ def psalm(n, count=None, rng=None):
 
 # ---------- the sources ----------
 DEFS, OFFICES = {}, {}
+ORDER = []  # the Part menu: ('§', la, en) section headings and (id,) Offices, in source order
+
 def read_sources():
     for f in sorted(glob.glob(f'{root}/scripts/ambvesp/*.txt')):
         lines = open(f, encoding='utf-8').read().split('\n')
@@ -95,8 +98,10 @@ def read_sources():
                 i += 1
                 while lines[i].strip() != '@enddef': body.append(lines[i]); i += 1
                 DEFS[name] = body
+            elif s.startswith('§ '):
+                ORDER.append(('§',) + tuple(x.strip() for x in s[2:].split('|'))); cur = None
             elif s.startswith('= '):
-                cur = [s]; OFFICES[s[2:].split('|')[0].strip()] = (cur, f)
+                cur = [s]; OFFICES[s[2:].split('|')[0].strip()] = (cur, f); ORDER.append((s[2:].split('|')[0].strip(),))
             elif cur is not None:
                 cur.append(lines[i])
             i += 1
@@ -179,4 +184,16 @@ if __name__ == '__main__':
         f = [x.strip() for x in v[0][0][2:].split('|')] + ['day']
         return [f[1], f[2], f[4]]
     json.dump({k: meta(v) for k, v in OFFICES.items()}, open(f'{AMB}/vesp-index.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    # The Part menu entries, written into web/js/rites/ambrosian.js between the two marker lines.
+    js = f'{root}/web/js/rites/ambrosian.js'; src = open(js, encoding='utf-8').read()
+    a, b = '  // <vesp-year> (written by scripts/py/ambvesp.py)\n', '  // </vesp-year>\n'
+    q = lambda t: "'" + t.replace('\\', '\\\\').replace("'", "\\'") + "'"
+    rows = []
+    for o in ORDER:
+        if o[0] == '§': rows.append(f"  ['§', {{ la: {q(o[1])}, en: {q(o[2])} }}],\n")
+        else:
+            la, en, _ = meta(OFFICES[o[0]])
+            rows.append(f"  [{q(o[0])}, {{ la: {q(la)}, en: {q(en)} }}, LV({q(o[0])})],\n")
+    i, j = src.index(a) + len(a), src.index(b)
+    open(js, 'w', encoding='utf-8').write(src[:i] + ''.join(rows) + src[j:])
     print('built', len(OFFICES))

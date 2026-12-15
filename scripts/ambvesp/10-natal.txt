@@ -1,4 +1,5 @@
 // The Christmas season: the saints of the octave (Liber Vesperalis, 1939, pp. 99 ff.).
+§ Ad Vesperas tempore Nativitatis | Vespers of the Christmas season
 
 @def STEPH_PSALL
 # Psallenda | Psallenda

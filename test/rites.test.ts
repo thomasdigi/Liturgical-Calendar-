@@ -125,6 +125,35 @@ describe('the Ambrosian Vespers of a date (web/js/rites/ambrosian-office.js)', a
     expect(ambrosianVespers('2024-12-22', has).id).toBe('vesp-adv6-dom');
     expect(ambrosianVespers('2024-12-23', has).id).toBe('vesp-exc-f1b');
   });
+  it('chooses the Vespers of the Christmas season up to the Purification', () => {
+    const v = (iso: string) => ambrosianVespers(iso, has).id;
+    expect(v('2026-12-25')).toBe('vesp-nat2');
+    expect(v('2026-12-26')).toBe('vesp-s1227'); // the eve of St John
+    expect(v('2026-12-31')).toBe('vesp-s0101'); // First Vespers of the Circumcision
+    expect(v('2027-01-01')).toBe('vesp-s0102a');
+    expect(v('2027-01-02')).toBe('vesp-s0102');
+    expect(v('2027-01-03')).toBe('vesp-natdom'); // a Sunday
+    expect(v('2027-01-04')).toBe('vesp-natfer');
+    expect(v('2027-01-05')).toBe('vesp-s0106a');
+    expect(v('2027-01-06')).toBe('vesp-s0106');
+    expect(v('2027-01-07')).toBe('vesp-s0107');
+    expect(v('2027-01-08')).toBe('vesp-epioct');
+    expect(v('2027-01-10')).toBe('vesp-epi1'); // Sunday within the octave
+    expect(v('2027-01-12')).toBe('vesp-epi6');
+    expect(v('2027-01-13')).toBe('vesp-epioct');
+    expect(v('2027-01-17')).toBe('vesp-epi6s'); // Septuagesima 2027 is 24 January: the sixth Sunday comes first
+    expect(v('2027-01-24')).toBe('vesp-0');
+    expect(v('2027-02-01')).toBe('vesp-s0202a');
+    expect(v('2027-02-02')).toBe('vesp-s0202');
+    // 2030: Easter 21 April, Septuagesima 17 February.
+    expect(v('2030-01-20')).toBe('vesp-epi2');
+    expect(v('2030-01-27')).toBe('vesp-sfam'); // First Vespers of the Holy Family on the evening of Sunday III
+    expect(v('2030-01-28')).toBe('vesp-sfam');
+    expect(v('2030-02-03')).toBe('vesp-epi4');
+    expect(v('2030-02-10')).toBe('vesp-epi6s');
+    // 2025: 2 February is Sunday before Septuagesima (16 February): kept on the day.
+    expect(v('2025-02-01')).toBe('vesp-s0202a');
+  });
   it('names only Vespers that are on the site, every day of seven years', () => {
     for (let t = Date.UTC(2024, 0, 1); t < Date.UTC(2031, 0, 1); t += 864e5) {
       const r = ambrosianVespers(new Date(t).toISOString().slice(0, 10), has);
