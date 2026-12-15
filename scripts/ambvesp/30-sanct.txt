@@ -834,3 +834,137 @@ A Joannes est nomen ejus: et multi in nativitate ejus gaudebunt. | John is his n
 @ps 114
 @use JB_TAIL
 @tail
+
+// The Assumption, 15 August (pp. 713–716).
+@def ASS_HYMN
+# Hymnus | Hymn
+Subacta cedunt Tartara,
+Crucis triumphus emicat:
+O Virgo consors prælii,
+Succede consors gloriæ.
+Audi: beatis æthera
+Tibi resultant canticis;
+Festiva cæli Regia,
+Ducente Christo, en obvia.
+Assumpta ave cælestium
+Sublimis inter Ordines;
+Innixa Jesu debitum,
+Regina, scande solium.
+Agone functam strenuo
+Plaudens coronat Trinitas:
+O quanta confert Trinitas
+Sponsæ, Parenti, Filiæ!
+Jam Passionis æmula
+Ab ortu ad aram Golgothæ
+Agno Salutis asside
+Redemptionis arbitra.
+Et terra et astra et inferi
+Te venerentur subditi;
+Sub te catenas vindice
+Calcatus Anguis mordeat.
+O Virgo, in aula gloriæ
+Soli secunda Numini,
+Dum vultus astra recreat,
+Ne desit orbi dextera.
+Extrema Nati oracula,
+Mater, adimple; et creditos
+Ex ore Verbi filios
+Regnis paternis assere.
+Jesu, tibi, cui propior
+Dilecta regnat Genitrix,
+Cum Patre et almo Spiritu
+Sit sempiterna gloria.
+Amen.
+--
+~
+@dv
+@enddef
+
+@def ASS_REST
+# Psalmi | The Psalms
+A Ego autem * sicut oliva fructifera in domo Dei. | But I, * as a fruitful olive tree in the house of God.
+@ps 53
+@ps 133
+@ps 116
+@gp
+A Ego autem sicut oliva fructifera in domo Dei. | But I, as a fruitful olive tree in the house of God.
+@ky
+@dv
+# Oratio I | Prayer I
+Concede nobis, quæsumus, omnipotens Deus ad Beatæ Mariæ semper Virginis gaudia æterna pertingere: de cujus nos veneranda Assumptione tribuis annua solemnitate gaudere. Per Dominum.
+--
+~
+@dv
+# Antiphona et Psalmus 44 | Antiphon and Psalm 44
+A Propter veritatem * et mansuetudinem dilexit te Dominus. | ~
+@ps 44
+@gp
+A Propter veritatem et mansuetudinem dilexit te Dominus. | ~
+@ky
+@dv
+# Oratio II | Prayer II
+Subveniat, Domine, plebi tuæ Dei Genitricis oratio: quam, etsi pro conditione carnis migrasse cognoscimus, in cælesti tamen gloria apud te pro nobis intercedere sentiamus. Per Dominum.
+--
+May the prayer of the Mother of God aid Thy people, O Lord: and although we know her to have passed out of this life, fulfilling the lot of the flesh, may we experience her intercession for us with Thee in Heavenly glory. Through our Lord.
+@dv
+@maghead
+A Exaltata est * Sancta Dei Genitrix super choros Angelorum ad cælestia regna. | The holy Mother of God is exalted * over choirs of Angels into the heavenly kingdom.
+@mag
+@gp
+A Exaltata est Sancta Dei Genitrix super choros Angelorum ad cælestia regna. | The holy Mother of God is exalted over choirs of Angels into the heavenly kingdom.
+@ky
+@dv
+# Oratio III | Prayer III
+Deus, qui virginalem aulam Beatæ Mariæ, in qua habitares, eligere dignatus es: da, quæsumus: ut sua nos defensione munitos, jucundos facias suæ interesse festivitati. Qui vivis.
+--
+O God, who deigned to choose the virginal hall of blessed Mary as Your dwelling: grant, we pray, that, guarded by her protection, You may make us glad to be present at her feast. Who live and reign.
+@dv
+# Psallenda | Psallenda
+Hodie * Maria Virgo cælos ascendit: gaudete, quia cum Christo regnat in æternum.
+@use GPLA
+Hodie Maria Virgo cælos ascendit: gaudete, quia cum Christo regnat in æternum.
+--
+Today the Virgin Mary * ascended to heaven: rejoice, for she reigns with Christ for ever.
+@use GPEN
+Today the Virgin Mary ascended to heaven: rejoice, for she reigns with Christ for ever.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+Famulorum tuorum, quæsumus, Domine, delictis ignosce: ut, qui tibi placere de actibus nostris non valemus, Genitricis Filii tui Domini nostri intercessione salvemur. Per eumdem.
+--
+O Lord, we beseech thee, forgive the transgressions of thy servants, and, forasmuch as by our own deeds we cannot please thee, may we find safety through the prayers of the Mother of thy Son and our Lord. Through the same.
+@dv
+@ky
+@enddef
+
+= vesp-s0815a | In Festo Assumptionis B. Mariæ V., ad Vesperas I | The Assumption of the Blessed Virgin Mary, First Vespers | pp. 713–715 | eve
+@open
+@luc 0
+@dv
+@use ASS_HYMN
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Sicut cedrus exaltata sum in Libano, et sicut cypressus in monte Sion: quasi myrrha electa dedi * Suavitatis odorem.
+℣. Myrrha, gutta et casia a vestimentis tuis, a gradibus eburneis, ex quibus te delectaverunt: * Suavitatis odorem.
+--
+℟. I was exalted like a cedar in Libanus, and as a cypress tree on mount Sion: like the choicest myrrh I yielded * A sweet odour.
+℣. Myrrh and stacte and cassia perfume your garments, from the ivory houses, out of which they have made you glad: * A sweet odour.
+@dv
+@use ASS_REST
+@tail
+
+= vesp-s0815 | In Festo Assumptionis B. Mariæ V., ad Vesperas II | The Assumption of the Blessed Virgin Mary, Second Vespers | p. 716 | day
+@open
+@luc 0
+@dv
+@use LAETAMINI
+@dv
+@use ASS_HYMN
+# Responsorium in choro | Responsory in choir
+℟. Vidi speciosam sicut columbam ascendentem desuper rivos aquarum, cujus inæstimabilis odor erat magnus in vestimentis ejus: * Et sicut dies verni circumdabant eam flores rosarum, et lilia convallium.
+℣. Ascendebat per desertum sicut virgula fumi ex aromatibus myrrhæ et thuris. * Et sicut dies verni circumdabant eam flores rosarum, et lilia convallium.
+--
+℟. I saw her fair as a dove rising above the streams of waters, whose priceless fragrance was great in her garments: * And as on a day of spring, flowers of roses and lilies of the valleys surrounded her.
+℣. She went up by the desert as a pillar of smoke of aromatical spices, of myrrh and frankincense. * And as on a day of spring, flowers of roses and lilies of the valleys surrounded her.
+@dv
+@use ASS_REST
+@tail

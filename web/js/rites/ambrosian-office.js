@@ -57,6 +57,7 @@ export function ambrosianVespers(iso, has = () => true) {
 const SAINTS_OWN = {
   '06-23': ['vesp-s0624a', 'eve'], '06-24': ['vesp-s0624', 'day'],
   '06-28': ['vesp-s0629a', 'eve'], '06-29': ['vesp-s0629', 'day'],
+  '08-14': ['vesp-s0815a', 'eve'], '08-15': ['vesp-s0815', 'day'],
   '10-31': ['vesp-s1101a', 'eve'], '11-01': ['vesp-s1101', 'day'],
   '12-06': ['vesp-s1207a', 'eve'], '12-07': ['vesp-s1207', 'day'], '12-08': ['vesp-s1208', 'day'],
 };
