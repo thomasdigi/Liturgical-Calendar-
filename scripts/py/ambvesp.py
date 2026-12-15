@@ -1,0 +1,182 @@
+# Ambrosian Vespers of the year, from the Liber Vesperalis (Milan, 1939), read from the page images.
+# Builds web/ambrosian/vesp-*.json from the hand-made sources in scripts/ambvesp/*.txt.
+#
+# The source format, one line at a time:
+#   = id | Latin title | English title | pages | when   starts an Office (the file web/ambrosian/<id>.json);
+#                                                  when = eve (said the evening before the day) or day (the default)
+#   # Latin heading | English heading              a heading
+#   ! text                                         a rubric (English)
+#   A Latin antiphon | English antiphon            an antiphon ("Ant." is put before; the * is dropped)
+#   a prayer: Latin lines, a line "--", English lines (as many), ended by a blank line (or a line that
+#     starts with @ # ! or an antiphon line). A block given by @use needs a blank line before it. A first Latin line
+#     that starts "[pe] ", "[pd] ", "[qv] ", "[qt] " or "[pde] " gets that ending after the last line.
+#   @open @dv @ky @ky12 @gp @mag @tail             common pieces (from the weekday Vespers)
+#   @luc N                                         the Lucernarium of vesp-N (heading and text)
+#   @ps N  /  @ps N:4  /  @ps N:153-160            Psalm N (Vulgate, with Douay-Rheims): whole, its first 4 verses, or verses 153-160
+#   @compl A / @compl B / @compl ben               Completorium I. Regnum (II. Benedictus) / I. Quoniam (II. Benedictus) / Benedictus es
+#   @copy FILE FROM [TO]                           blocks of web/ambrosian/FILE.json from heading FROM up to heading TO
+#   @def NAME ... @enddef, @use NAME               a named group of lines, used anywhere (in any source file)
+# English: Douay-Rheims for Scripture (adjusted where the Latin differs), the rest my own.
+# Run: python3 -I scripts/py/ambvesp.py .
+import glob, json, re, sys, unicodedata
+
+root = sys.argv[1]
+AMB = f'{root}/web/ambrosian'
+DO = f'{root}/vendor/divinum-officium/web/www/horas'
+def load(n): return json.load(open(f'{AMB}/{n}.json'))
+V = {i: load(f'vesp-{i}') for i in range(7)}
+v0 = V[0]
+def p(la, en): return {'prayer': {'la': la, 'en': en}}
+def h(la, en): return {'h': {'la': la, 'en': en}}
+def r(en): return {'rubric': {'en': en}}
+def first(lst, pred):
+    for x in lst:
+        if pred(x): return x
+    raise SystemExit('missing')
+def starts(s): return lambda x: 'prayer' in x and x['prayer']['la'].startswith(s)
+def head(d, la): return next(i for i, x in enumerate(d) if 'h' in x and x['h']['la'] == la)
+
+DV = first(v0, starts('℣. Dominus vobiscum'))
+KY = first(v0, starts('Kyrie eleison'))
+GP = first(v0, starts('Gloria Patri'))
+MAG = first(v0, starts('Magnificat anima'))
+MAGH = first(v0, lambda x: 'h' in x and x['h']['la'].startswith('Canticum'))
+COMPL = {'A': first(v0, starts('Completorium I. Regnum')), 'B': first(v0, starts('Completorium I. Quoniam')),
+         'ben': first(V[1], starts('Completorium. Benedictus'))}
+KY12 = p(' '.join(['Kyrie eleison.'] * 12), ' '.join(['Lord, have mercy.'] * 12))
+TAIL = v0[head(v0, 'Conclusio'):]
+END = {
+  'pe': ('Per eumdem Dominum nostrum Jesum Christum Filium tuum, qui tecum vivit et regnat in unitate Spiritus sancti Deus, per omnia sæcula sæculorum.\n℟. Amen.',
+         'Through the same Jesus Christ, Your Son, our Lord, who lives and reigns with You in the unity of the Holy Ghost, God, for ever and ever.\n℟. Amen.'),
+  'pd': ('Per Dominum nostrum Jesum Christum Filium tuum, qui tecum vivit et regnat in unitate Spiritus sancti Deus, per omnia sæcula sæculorum.\n℟. Amen.',
+         'Through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Ghost, God, for ever and ever.\n℟. Amen.'),
+  'qv': ('Qui vivis et regnas cum Deo Patre in unitate Spiritus sancti Deus, per omnia sæcula sæculorum.\n℟. Amen.',
+         'Who live and reign with God the Father in the unity of the Holy Ghost, God, for ever and ever.\n℟. Amen.'),
+  'qt': ('Qui tecum vivit et regnat in unitate Spiritus sancti Deus, per omnia sæcula sæculorum.\n℟. Amen.',
+         'Who lives and reigns with You in the unity of the Holy Ghost, God, for ever and ever.\n℟. Amen.'),
+  'qdt': ('Quod tecum vivit et regnat in unitate Spiritus sancti Deus, per omnia sæcula sæculorum.\n℟. Amen.',
+          'Which lives and reigns with You in the unity of the Holy Ghost, God, for ever and ever.\n℟. Amen.'),
+  'pde': ('Per Dominum nostrum Jesum Christum Filium tuum, qui tecum vivit et regnat in unitate ejusdem Spiritus sancti Deus, per omnia sæcula sæculorum.\n℟. Amen.',
+          'Through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the same Holy Ghost, God, for ever and ever.\n℟. Amen.'),
+}
+
+# ---------- the psalms (Divinum Officium's Vulgate and Douay-Rheims) ----------
+def plain(s):
+    s = unicodedata.normalize('NFD', s)
+    s = ''.join(c for c in s if unicodedata.category(c) != 'Mn')
+    return unicodedata.normalize('NFC', s)
+def psalm_lines(lang, n, rng=None):
+    out = []
+    for line in open(f'{DO}/{lang}/Psalterium/Psalmorum/Psalm{n}.txt', encoding='utf-8'):
+        m = re.match(r'\s*\d+:(\d+)[a-z]?\s+(.*)', line)
+        if not m: continue
+        if rng and not rng[0] <= int(m.group(1)) <= rng[1]: continue
+        m = re.match(r'\s*\d+:\d+[a-z]?\s+(.*)', line)
+        t = re.sub(r'^\([A-Za-z]+\)\s*', '', re.sub(r'\(\d+[a-z]?\)\s*', '', m.group(1))).replace('‡', '*').strip()
+        out.append(plain(t) if lang == 'Latin' else t)
+    return out
+def psalm(n, count=None, rng=None):
+    la, en = psalm_lines('Latin', n, rng), psalm_lines('English', n, rng)
+    assert len(la) == len(en) and la, n
+    if count: la, en = la[:count], en[:count]
+    title = (f'Psalmus {n}.', f'Psalm {n}' + (f' (first {count} verses)' if count else f' (verses {rng[0]}–{rng[1]})' if rng else ''))
+    return [h(*title), p('\n'.join(la), '\n'.join(en))]
+
+# ---------- the sources ----------
+DEFS, OFFICES = {}, {}
+def read_sources():
+    for f in sorted(glob.glob(f'{root}/scripts/ambvesp/*.txt')):
+        lines = open(f, encoding='utf-8').read().split('\n')
+        cur, i = None, 0
+        while i < len(lines):
+            s = lines[i].rstrip()
+            if s.startswith('@def '):
+                name, body = s[5:].strip(), []
+                i += 1
+                while lines[i].strip() != '@enddef': body.append(lines[i]); i += 1
+                DEFS[name] = body
+            elif s.startswith('= '):
+                cur = [s]; OFFICES[s[2:].split('|')[0].strip()] = (cur, f)
+            elif cur is not None:
+                cur.append(lines[i])
+            i += 1
+
+def expand(lines, depth=0):
+    out = []
+    for s in lines:
+        if s.strip().startswith('@use '):
+            assert depth < 9
+            out += expand(DEFS[s.strip()[5:].strip()], depth + 1)
+        else: out.append(s)
+    return out
+
+def build(lines, where):
+    d, i = [], 0
+    lines = expand(lines) + ['']
+    while i < len(lines):
+        s = lines[i].rstrip()
+        i += 1
+        if not s.strip() or s.startswith('//'): continue
+        if s.startswith('= '): continue
+        if s.startswith('# '):
+            la, en = [x.strip() for x in s[2:].split('|')]; d.append(h(la, en)); continue
+        if s.startswith('! '): d.append(r(s[2:].strip())); continue
+        if s.startswith('A '):
+            la, en = [x.strip().replace(' *', '') for x in s[2:].split('|')]
+            d.append(p('Ant. ' + la, 'Ant. ' + en)); continue
+        if s.startswith('@'):
+            w = s[1:].split()
+            k = w[0]
+            if k == 'open': d += v0[:2]
+            elif k == 'dv': d.append(DV)
+            elif k == 'ky': d.append(KY)
+            elif k == 'ky12': d.append(KY12)
+            elif k == 'gp': d.append(GP)
+            elif k == 'mag': d.append(MAG)
+            elif k == 'maghead': d.append(MAGH)
+            elif k == 'tail': d += TAIL
+            elif k == 'luc':
+                src = V[int(w[1])]; a = head(src, 'Lucernarium'); b = head(src, 'Hymnus')
+                blk = src[a:b]
+                while blk and blk[-1] == DV: blk = blk[:-1]
+                d += blk
+            elif k == 'ps':
+                n, _, c = w[1].partition(':')
+                if '-' in c: a, b = map(int, c.split('-')); d += psalm(int(n), rng=(a, b))
+                else: d += psalm(int(n), int(c) if c else None)
+            elif k == 'compl': d.append(COMPL[w[1]])
+            elif k == 'copy':
+                src = load(w[1]); a = head(src, w[2].replace('_', ' ')); b = head(src, w[3].replace('_', ' ')) if len(w) > 3 else len(src)
+                d += src[a:b]
+            else: raise SystemExit(f'{where}: unknown @{k}')
+            continue
+        # a prayer block
+        la = [s]
+        while lines[i].strip() != '--':
+            assert lines[i].strip(), f'{where}: no "--" after {la[0][:40]}'
+            la.append(lines[i].rstrip()); i += 1
+        i += 1
+        en = []
+        def stop(t): return not t.strip() or t[:1] in '@#!' or t.startswith('= ') or t.startswith('//') or (t.startswith('A ') and ' | ' in t)
+        while i < len(lines) and not stop(lines[i]): en.append(lines[i].rstrip()); i += 1
+        end = None
+        m = re.match(r'\[(pe|pd|qv|qt|pde|qdt)\] ', la[0])
+        if m: end = m.group(1); la[0] = la[0][m.end():]
+        assert len(la) == len(en), f'{where}: {len(la)} Latin lines, {len(en)} English: {la[0][:50]}'
+        if end: la.append(END[end][0]); en.append(END[end][1])
+        d.append(p('\n'.join(la), '\n'.join(en)))
+    return d
+
+if __name__ == '__main__':
+    read_sources()
+    for oid, (lines, f) in OFFICES.items():
+        f5 = [x.strip() for x in lines[0][2:].split('|')] + ['day']
+        _, la, en, pages, when = f5[:5]
+        d = build(lines[1:], f'{f}: {oid}')
+        d.insert(2 if d[:2] == v0[:2] else 0, r(f'{la}: Liber Vesperalis (Milan, 1939), {pages}.'))
+        open(f'{AMB}/{oid}.json', 'w').write(json.dumps(d, ensure_ascii=False, separators=(',', ':')))
+    def meta(v):
+        f = [x.strip() for x in v[0][0][2:].split('|')] + ['day']
+        return [f[1], f[2], f[4]]
+    json.dump({k: meta(v) for k, v in OFFICES.items()}, open(f'{AMB}/vesp-index.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    print('built', len(OFFICES))

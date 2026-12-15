@@ -1,0 +1,31 @@
+// Pieces of the Christmas Vespers (p. 97 f.) used again in the octave; taken from vesp-nat2.json.
+
+@def LAETAMINI
+# Antiphona in choro | Antiphon in choir
+A Lætamini, cæli, * simul cum eo; et adorent eum omnes Angeli Dei. | Rejoice, O heavens, * together with Him; and let all the Angels of God adore Him.
+@enddef
+@def HODIE
+# Responsorium in choro | Responsory in choir
+℟. Hodie nobis Dominus advenit: * Venite, populi, collaudemus Filium Dei.
+℣. Illuxit nobis lux veritatis, parens in mundo Unigeniti. * Venite, populi, collaudemus Filium Dei.
+--
+℟. Today the Lord has come to us: * Come, you peoples, let us praise together the Son of God.
+℣. The light of truth has shone upon us, the Only-begotten appearing in the world. * Come, you peoples, let us praise together the Son of God.
+@enddef
+@def BEATA
+@maghead
+A Beata es, * quæ credidisti. | Blessed are you, * who believed.
+@mag
+@gp
+A Beata es, * quæ credidisti. | Blessed are you, * who believed.
+@enddef
+@def JOSEPH
+# Psallenda | Psallenda
+Joseph conturbatus est * de utero Virginis: Verbum caro factum est, et habitavit in nobis.
+Gloria Patri. Sicut erat.
+Joseph conturbatus est de utero Virginis: Verbum caro factum est, et habitavit in nobis.
+--
+Joseph was troubled * about the Virgin's womb: the Word was made flesh, and dwelt among us.
+Glory be to the Father. As it was.
+Joseph was troubled about the Virgin's womb: the Word was made flesh, and dwelt among us.
+@enddef
