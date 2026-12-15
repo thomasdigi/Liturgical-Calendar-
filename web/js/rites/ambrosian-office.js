@@ -7,13 +7,17 @@
 // the Purification. A feast's First Vespers are said on the evening before it.
 // From Septuagesima to Good Friday (pp. 180–284): the Sundays before Lent, the Sundays and weekdays of the
 // five weeks of Lent, Holy Week, and the Annunciation (25 March) with its moves.
+// From Holy Saturday to Advent (pp. 287–439): Easter and its octave, the weeks after Easter, the Ascension and
+// the Litanies, Pentecost and its octave, Trinity, Corpus Christi, the Sacred Heart, the Sundays after Pentecost,
+// after the Beheading of St John and in October, the Dedication of the Cathedral, Christ the King, and the feasts
+// of the Lord in this part of the book (Holy Cross, Visitation, Transfiguration, Exaltation of the Cross).
 // The Office of the other saints is not here yet: on a saint's day the note says so.
 import { easter } from './ambrosian-day.js';
 
 const DAY = 864e5;
 const utc = (y, m, d) => Date.UTC(y, m - 1, d);
 const sundayFrom = (t) => t + ((7 - new Date(t).getUTCDay()) % 7) * DAY;
-const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI'];
+const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV'];
 
 /** Vespers of an ISO date: { id, note: [English lines] }. has(id) says whether a part is on the site. */
 export function ambrosianVespers(iso, has = () => true) {
@@ -37,6 +41,7 @@ export function ambrosianVespers(iso, has = () => true) {
   let extra = [];
   if (!id) [id, name] = christmasTide(t, md, wd, y);
   if (!id) [id, name, extra = []] = lentTide(t, wd, y);
+  if (!id && t < adv1 - DAY) [id, name, extra = []] = summerTide(t, md, wd, y);
   if (id && has(id)) return { id, note: [...extra, ...(NOTES[id] ?? [])] };
   return { id: weekday, note: name ? [`The proper Vespers of ${name} are not here yet: these are the weekday Vespers of the psalter.`] : [] };
 }
@@ -97,7 +102,7 @@ function lentTide(t, wd, y) {
       [sept + 14 * DAY]: ['vesp-quinq', 'Dominica in Quinquagesima'], [q1 - DAY]: ['vesp-sab-quadr', 'Sabbato ante Quadragesimam'] }[t];
     return pre ? [...pre, extra] : [null, ''];
   }
-  if (t === E - DAY) return [null, 'Sabbato Sancto'];
+  if (t === E - DAY) return ['vesp-pasch1', ''];
   if (t >= palm) return [wd === 0 ? 'vesp-hs-dom' : `vesp-hs-f${wd}`, 'Hebdomada Authentica'];
   const wk = Math.floor((t - wd * DAY - q1) / (7 * DAY)) + 1;
   const id = `vesp-q${wk}-${wd === 0 ? 'dom' : wd === 6 ? 'sab' : `f${wd}`}`;
@@ -105,3 +110,56 @@ function lentTide(t, wd, y) {
 }
 
 const COMMEM_ANN = 'The Annunciation falls tomorrow: these Vespers are of the Sunday, with a commemoration of the feast (the book gives no texts for it).';
+
+/** The Vespers of an evening from Easter Day to the Friday before Advent: [id, Latin name, extra notes] or [null, ''].
+ *  A weekday with no Office of its own takes the weekday Vespers of the psalter (null). */
+function summerTide(t, md, wd, y) {
+  const E = easter(y), n = Math.round((t - E) / DAY);
+  if (n < 0) return [null, ''];
+  const pa = () => [wd === 6 ? 'vesp-pa1-sab' : `vesp-pa1-f${wd}`, ''];
+  // Easter week, Low Sunday and the week after it.
+  if (n === 0) return ['vesp-pasch2', ''];
+  if (n <= 5) return [`vesp-pasch-f${n}`, ''];
+  if (n === 6) return ['vesp-pasch-sab', ''];
+  if (n === 7) return ['vesp-albis', ''];
+  // The Annunciation, when moved to the Monday after Low Sunday (p. 259).
+  const ann = utc(y, 3, 25);
+  if (n === 8 && ann >= E - 7 * DAY) return ['vesp-s0325', ''];
+  // The Ascension (Thursday, 39 days after Easter), the Litanies on the three days after the following Sunday,
+  // Pentecost and its octave, and Trinity Sunday.
+  const fixed = {
+    38: 'vesp-asc1', 39: 'vesp-asc2', 42: 'vesp-asc-dom', 43: 'vesp-lit1', 44: 'vesp-lit2', 45: 'vesp-lit3',
+    48: 'vesp-pent1', 49: 'vesp-pent2', 50: 'vesp-pent-f1', 51: 'vesp-pent-f2', 52: 'vesp-pent-f1', 53: 'vesp-pent-f2',
+    54: 'vesp-pent-f1', 55: 'vesp-pent-sab', 56: 'vesp-trin',
+    // Corpus Christi (Thursday after Trinity) and its octave; the Sacred Heart on the Friday after the octave.
+    59: 'vesp-corp1', 60: 'vesp-corp2', 61: 'vesp-corp2', 62: 'vesp-corp2', 64: 'vesp-corp2', 65: 'vesp-corp2',
+    66: 'vesp-corp2', 67: 'vesp-cor1', 68: 'vesp-cor2' }[n];
+  if (fixed) return [fixed, ''];
+  // The feasts of the Lord with a fixed date: First Vespers on the evening before, unless that evening is a Sunday.
+  const FEASTS = { '05-03': 'vesp-s0503-2', '07-02': 'vesp-s0702-2', '08-06': 'vesp-s0806-2', '09-14': 'vesp-s0914-2' };
+  const next = new Date(t + DAY).toISOString().slice(5, 10);
+  if (FEASTS[md]) return [FEASTS[md], ''];
+  if (FEASTS[next] && wd !== 0) return [FEASTS[next].slice(0, -2), ''];
+  if (n < 49) {
+    // The Sundays after Easter; the weekdays repeat those of the week after Low Sunday (check).
+    if (wd === 0) return n <= 35 ? [`vesp-pa${n / 7}-dom`, `Dominica ${ROMAN[n / 7]} post Pascha`] : [null, ''];
+    return pa();
+  }
+  // The last Sundays of the year: October I and II, the Dedication of the Cathedral (third Sunday of October),
+  // Christ the King (last Sunday of October), and the Sundays after the Dedication. A feast's First Vespers are
+  // said on the Saturday evening.
+  const oct1 = sundayFrom(utc(y, 10, 1)), ded = oct1 + 14 * DAY, rex = sundayFrom(utc(y, 10, 25));
+  if (t === ded - DAY) return ['vesp-ded1', ''];
+  if (t === ded) return ['vesp-ded2', ''];
+  if (t === rex - DAY) return ['vesp-rex1', ''];
+  if (t === rex) return ['vesp-rex2', ''];
+  if (wd !== 0) return [null, ''];
+  if (t > ded) { const k = (t - ded) / (7 * DAY); return [`vesp-pded${k}`, `Dominica ${ROMAN[k]} post Dedicationem`]; }
+  if (t === oct1) return ['vesp-oct1', ''];
+  if (t === oct1 + 7 * DAY) return ['vesp-oct2', ''];
+  // The Sundays after the Beheading of St John (29 August), and before it the Sundays after Pentecost.
+  const dec1 = sundayFrom(utc(y, 8, 30));
+  if (t >= dec1) { const k = (t - dec1) / (7 * DAY) + 1; return [`vesp-dec${k}`, `Dominica ${ROMAN[k]} post Decollationem`]; }
+  const k = (n - 49) / 7; // Trinity Sunday is the first
+  return [`vesp-pp${k}`, `Dominica ${ROMAN[k]} post Pentecosten`];
+}

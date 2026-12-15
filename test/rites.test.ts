@@ -169,7 +169,7 @@ describe('the Ambrosian Vespers of a date (web/js/rites/ambrosian-office.js)', a
     expect(v('2027-03-21').id).toBe('vesp-hs-dom');
     expect(v('2027-03-25').id).toBe('vesp-hs-f4'); // the Annunciation is moved after Easter
     expect(v('2027-03-26').id).toBe('vesp-hs-f5');
-    expect(v('2027-03-27').note[0]).toMatch(/Sabbato Sancto/);
+    expect(v('2027-03-27').id).toBe('vesp-pasch1'); // Holy Saturday: First Vespers of Easter
     // 2026: Easter 5 April; 25 March is a Wednesday, with First Vespers on Tuesday.
     expect(v('2026-03-23').id).toBe('vesp-q5-f1');
     expect(v('2026-03-24').id).toBe('vesp-s0325');
@@ -179,6 +179,48 @@ describe('the Ambrosian Vespers of a date (web/js/rites/ambrosian-office.js)', a
     expect(v('2012-03-25').id).toBe('vesp-q5-dom');
     expect(v('2012-03-25').note[0]).toMatch(/Annunciation/);
     expect(v('2012-03-26').id).toBe('vesp-s0325');
+  });
+  it('chooses the Vespers from Easter to Advent', () => {
+    const v = (iso: string) => ambrosianVespers(iso, has).id;
+    // 2027: Easter 28 March, Ascension 6 May, Pentecost 16 May, Corpus Christi 27 May.
+    expect(v('2027-03-28')).toBe('vesp-pasch2');
+    expect(v('2027-03-31')).toBe('vesp-pasch-f3');
+    expect(v('2027-04-03')).toBe('vesp-pasch-sab');
+    expect(v('2027-04-04')).toBe('vesp-albis');
+    expect(v('2027-04-05')).toBe('vesp-s0325'); // the Annunciation, moved after Low Sunday
+    expect(v('2027-04-07')).toBe('vesp-pa1-f3');
+    expect(v('2027-04-11')).toBe('vesp-pa2-dom');
+    expect(v('2027-04-21')).toBe('vesp-pa1-f3'); // the weekdays repeat the first week
+    expect(v('2027-05-02')).toBe('vesp-pa5-dom'); // a Sunday evening keeps its Vespers before the Holy Cross
+    expect(v('2027-05-03')).toBe('vesp-s0503-2');
+    expect(v('2027-05-05')).toBe('vesp-asc1');
+    expect(v('2027-05-06')).toBe('vesp-asc2');
+    expect(v('2027-05-09')).toBe('vesp-asc-dom');
+    expect(v('2027-05-10')).toBe('vesp-lit1');
+    expect(v('2027-05-12')).toBe('vesp-lit3');
+    expect(v('2027-05-15')).toBe('vesp-pent1');
+    expect(v('2027-05-16')).toBe('vesp-pent2');
+    expect(v('2027-05-19')).toBe('vesp-pent-f1');
+    expect(v('2027-05-20')).toBe('vesp-pent-f2');
+    expect(v('2027-05-22')).toBe('vesp-pent-sab');
+    expect(v('2027-05-23')).toBe('vesp-trin');
+    expect(v('2027-05-26')).toBe('vesp-corp1');
+    expect(v('2027-05-28')).toBe('vesp-corp2');
+    expect(v('2027-05-30')).toBe('vesp-pp2');
+    expect(v('2027-06-03')).toBe('vesp-cor1');
+    expect(v('2027-06-04')).toBe('vesp-cor2');
+    expect(v('2027-06-08')).toBe('vesp-2'); // a weekday after Pentecost: the psalter
+    expect(v('2027-08-29')).toBe('vesp-pp15');
+    expect(v('2027-09-05')).toBe('vesp-dec1');
+    expect(v('2027-09-13')).toBe('vesp-s0914');
+    expect(v('2027-10-03')).toBe('vesp-oct1');
+    expect(v('2027-10-16')).toBe('vesp-ded1');
+    expect(v('2027-10-17')).toBe('vesp-ded2');
+    expect(v('2027-10-24')).toBe('vesp-pded1');
+    expect(v('2027-10-30')).toBe('vesp-rex1');
+    expect(v('2027-10-31')).toBe('vesp-rex2');
+    expect(v('2027-11-07')).toBe('vesp-pded3');
+    expect(v('2027-11-13')).toBe('vesp-adv1-sab');
   });
   it('names only Vespers that are on the site, every day of seven years', () => {
     for (let t = Date.UTC(2024, 0, 1); t < Date.UTC(2031, 0, 1); t += 864e5) {
