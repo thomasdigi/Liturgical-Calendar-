@@ -827,8 +827,9 @@ A Laudate Dominum, * quoniam bonus est psalmus. Hallelujah, hallelujah. | Praise
 ℟. I the Lord led you forty years through the desert: your garments were not worn out: * I rained manna on you from heaven, and you have forgotten Me. Hallelujah.
 ℣. O My people, what have I done to you, or in what have I grieved you? Answer Me: * I rained manna on you from heaven, and you have forgotten Me. Hallelujah.
 @dv
-! The Sunday psalms are sung “ritu paschali”: Hallelujah is added to the antiphons (check the exact form).
+! The Sunday psalms are sung “ritu paschali” (p. 3): the antiphon of Psalm 109 is Hallelujah four times, and Hallelujah is added to the others (check).
 @copy vesp-0 Psalmi Oratio
+@hall Psalmi Oratio_I
 # Oratio I | Prayer I
 [pd] Præsta, quæsumus, omnipotens Deus: ut, qui festa paschalia peregimus, hæc, te largiente, moribus et vita teneamus.
 --

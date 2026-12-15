@@ -183,7 +183,7 @@ def build_based(lines, where):
     that section (from the heading up to the next heading, or up to heading TO). Lines outside the blocks
     (rubrics) come first, after the opening."""
     lines = expand(lines)
-    base, pre, reps, hall, i = None, [], [], [], 0
+    base, pre, reps, i = None, [], [], 0
     while i < len(lines):
         s = lines[i].rstrip(); i += 1
         if s.startswith('@base '): base = [b for k, b in enumerate(load(s.split()[1])) if not (k < 4 and 'rubric' in b and 'Liber Vesperalis' in b['rubric']['en'])]
@@ -191,15 +191,9 @@ def build_based(lines, where):
             w = s.split()[1:]; body = []
             while lines[i].strip() != '@end': body.append(lines[i]); i += 1
             i += 1; reps.append((w, build(body, where)))
-        elif s.startswith('@hall '): hall.append(s.split()[1:])
+        elif s.startswith('@hall '): pass   # applied after the build, see hall()
         else: pre.append(s)
     assert base, where
-    for w in hall:   # Easter time: Hallelujah at the end of each repeated (full) antiphon between two headings
-        a, b = head(base, w[0].replace('_', ' ')), head(base, w[1].replace('_', ' '))
-        for j in range(a + 1, b):
-            p = base[j].get('prayer')
-            if p and p['la'].startswith('Ant.') and 'Gloria Patri' in base[j - 1].get('prayer', {}).get('la', ''):
-                base[j] = {'prayer': {'la': p['la'] + ' Hallelujah.', 'en': p['en'] + ' Hallelujah.'}}
     for w, blocks in reps:
         a = head(base, w[0].replace('_', ' '))
         if len(w) > 1: b = head(base, w[1].replace('_', ' '))
@@ -207,13 +201,27 @@ def build_based(lines, where):
         base = base[:a] + blocks + base[b:]
     return base[:2] + build(pre, where) + base[2:]
 
+def hall(d, lines):
+    """@hall FROM TO: Easter time. Hallelujah is added at the end of each repeated (full) antiphon between the two
+    headings; the Sunday antiphon of Psalm 109 (Dixit Dominus) becomes Hallelujah four times (p. 3)."""
+    H4 = 'Ant. Hallelujah, hallelujah, hallelujah, hallelujah.'
+    for w in [x.split()[1:] for x in lines if x.startswith('@hall ')]:
+        a = head(d, w[0].replace('_', ' ')); b = next(j for j in range(a + 1, len(d)) if d[j].get('h', {}).get('la') == w[1].replace('_', ' '))
+        for j in range(a + 1, b):
+            p = d[j].get('prayer')
+            if not p or not p['la'].startswith('Ant.'): continue
+            if p['la'].startswith('Ant. Dixit Dominus'): d[j] = {'prayer': {'la': H4, 'en': H4}}
+            elif 'Gloria Patri' in d[j - 1].get('prayer', {}).get('la', ''):
+                d[j] = {'prayer': {'la': p['la'] + ' Hallelujah.', 'en': p['en'] + ' Hallelujah.'}}
+    return d
+
 if __name__ == '__main__':
     read_sources()
     for oid, (lines, f) in OFFICES.items():
         f5 = [x.strip() for x in lines[0][2:].split('|')] + ['day']
         _, la, en, pages, when = f5[:5]
         based = any(x.strip().startswith('@base ') for x in lines)
-        d = (build_based if based else build)(lines[1:], f'{f}: {oid}')
+        d = hall((build_based if based else build)([x for x in lines[1:] if not x.startswith('@hall ')], f'{f}: {oid}'), lines)
         d.insert(2 if d[:2] == v0[:2] else 0, r(f'{la}: Liber Vesperalis (Milan, 1939), {pages}.'))
         open(f'{AMB}/{oid}.json', 'w').write(json.dumps(d, ensure_ascii=False, separators=(',', ':')))
     def meta(v):
