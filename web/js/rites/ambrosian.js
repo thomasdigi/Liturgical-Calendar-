@@ -1262,5 +1262,8 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-s1207a', { la: 'Ordinationis S. Ambrosii, ad Vesperas I', en: 'The Ordination of St Ambrose, First Vespers' }, LV('vesp-s1207a')],
   ['vesp-s1207', { la: 'Ordinationis S. Ambrosii, ad Vesperas II', en: 'The Ordination of St Ambrose, Second Vespers' }, LV('vesp-s1207')],
   ['vesp-s1208', { la: 'In Festo Immaculatæ Conceptionis B. M. V., ad Vesperas II', en: 'The Immaculate Conception, Second Vespers' }, LV('vesp-s1208')],
+  ['vesp-s1101a', { la: 'In Festo Omnium Sanctorum, ad Vesperas I', en: 'All Saints, First Vespers' }, LV('vesp-s1101a')],
+  ['vesp-s1101', { la: 'In Festo Omnium Sanctorum, ad Vesperas II', en: 'All Saints, Second Vespers' }, LV('vesp-s1101')],
+  ['vesp-defunct', { la: 'Vesperæ Defunctorum', en: 'The Vespers of the Dead' }, LV('vesp-defunct')],
   // </vesp-year>
 ];

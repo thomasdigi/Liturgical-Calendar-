@@ -55,11 +55,13 @@ export function ambrosianVespers(iso, has = () => true) {
 
 /** The evenings with Vespers from the Proper of the Saints: MM-DD → [id, 'eve' (First Vespers) or 'day']. */
 const SAINTS_OWN = {
+  '10-31': ['vesp-s1101a', 'eve'], '11-01': ['vesp-s1101', 'day'],
   '12-06': ['vesp-s1207a', 'eve'], '12-07': ['vesp-s1207', 'day'], '12-08': ['vesp-s1208', 'day'],
 };
 
 // Notes shown above some Offices when the date chooses them.
 const NOTES = {
+  'vesp-s1101': ['After these Vespers the Vespers of the Dead follow (in the Part menu).'],
   'vesp-nat2': ['After these Vespers the Vespers of St Stephen follow (in the Part menu).'],
   'vesp-natfer': ['Only the proper parts are given; the rest is from the weekday Vespers of the psalter.'],
 };

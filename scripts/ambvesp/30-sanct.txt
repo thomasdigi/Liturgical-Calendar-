@@ -265,3 +265,220 @@ Bonorum omnium largitor Deus, qui Beatam Virginem Mariam, ut Mater esset Filii t
 @dv
 @ky
 @tail
+
+// All Saints, 1 November (pp. 781–784), and the Vespers of the Dead said after Second Vespers (pp. 784–787).
+@def OMN_HYMN
+# Hymnus | Hymn
+Deo fruentes, fulgidæ,
+Salvete, Cives Patriæ,
+Regni micantis aulici,
+Portus beantis Incolæ.
+Solis nitore perpetis
+Regina gaudet siderum:
+Urbis volantes muniunt
+Cælestis arcem Milites.
+Vallatur urbs iaspide,
+Fundant lapilli mœnia;
+Illic Prophetis assident
+Legis duces Apostoli.
+Hic candidatus Martyrum
+Trophæa fert exercitus,
+Qui dimicantes plurimo
+Vicere mortem sanguine.
+Hic infulati Præsules,
+Et literarum lumina:
+Illic Sacerdotes sacra
+Agni fruuntur victima.
+Jejunia eremus convenis
+Apponit æternas dapes:
+Hic Virgines castissima
+Sponso maritant lilia.
+Et vos avete, Cælites,
+Quos nostra tellus æthere
+Donavit, astris civium
+Beata mittens agmina.
+O Turba magna, respice
+Pulchræ Sionis exules;
+Fac nos serentes lacrymis
+Referre messem gaudii.
+Deo Patri sit gloria,
+Ejusque soli Filio,
+Cum Spiritu Paraclito
+Nunc et per omne sæculum.
+Amen.
+--
+~
+@dv
+@enddef
+
+@def OMN_PS1
+# Psalmi | The Psalms
+A Vos estis * amici mei, qui perseverastis mecum usque ad finem. | ~
+@ps 32:1-11
+@ps 133
+@ps 116
+@gp
+A Vos estis amici mei, qui perseverastis mecum usque ad finem. | ~
+@ky
+@dv
+# Oratio I | Prayer I
+Omnipotens sempiterne Deus, qui nos omnium Sanctorum merita sub una tribuisti celebritate venerari: quæsumus; ut desideratam nobis tuæ propitiationis abundantiam, multiplicatis intercessoribus, largiaris. Per Dominum.
+--
+Almighty, eternal God, Who granted us to honor the merits of all Thy Saints in a single solemn festival, bestow on us, we beseech Thee, through their manifold intercession, that abundance of Thy mercy for which we yearn. Through our Lord.
+@dv
+@enddef
+
+@def OMN_REST
+@maghead
+A Congregamini * omnes, et videbitis virtutem, qualem dedit Dominus Sanctis suis. | ~
+@mag
+@gp
+A Congregamini omnes, et videbitis virtutem, qualem dedit Dominus Sanctis suis. | ~
+@ky
+@dv
+# Oratio III | Prayer III
+Domine, Deus noster, multiplica super nos gratiam tuam: et, quorum celebramus gloriosa solemnia, tribue subsequi in sancta professione lætitiam. Per Dominum.
+--
+~
+@dv
+# Psallenda | Psallenda
+Celebremus * diem Sanctorum, quasi agni incontaminati et immaculati Christi Domini nostri.
+@use GPLA
+Celebremus diem Sanctorum, quasi agni incontaminati et immaculati Christi Domini nostri.
+--
+~
+
+@use SANCTI_TUI
+@dv
+# Oratio IV | Prayer IV
+Erudi, quæsumus, Domine, populum tuum spiritalibus instrumentis: et quorum præstas solemnia celebrare, fac eorum et consideratione devotum et defensione securum. Per Dominum.
+--
+~
+@dv
+@ky
+@enddef
+
+@def OMN_OR2
+# Oratio II | Prayer II
+Da, quæsumus, Domine, fidelibus populis omnium Sanctorum tuorum semper veneratione lætari: et eorum perpetua supplicatione muniri. Per Dominum.
+--
+~
+@dv
+@enddef
+
+= vesp-s1101a | In Festo Omnium Sanctorum, ad Vesperas I | All Saints, First Vespers | pp. 781–783 | eve
+@open
+@copy vesp-c-apostn1 Lucernarium Hymnus
+@use OMN_HYMN
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Interrogavi Angelum, * dicens: Quis est iste, qui Sanctis dedit coronam? Et dixit mihi: * Filius Dei est, quem confessi sunt in sæcula.
+℣. In conspectu Agni steterunt ante Thronum, et palmæ in manibus eorum. Clamabant voce magna, dicentes: * Filius Dei est, quem confessi sunt in sæcula.
+℟. Interrogavi Angelum, dicens: Quis est iste, qui Sanctis dedit coronam? Et dixit mihi: Filius Dei est, quem confessi sunt in sæcula.
+--
+~
+@dv
+@use OMN_PS1
+# Antiphona et Psalmus 32 | Antiphon and Psalm 32
+A Fratres mei * et amici mei, venite ad regnum Patris mei: dicit Dominus. | ~
+@ps 32:12-22
+@gp
+A Fratres mei et amici mei, venite ad regnum Patris mei: dicit Dominus. | ~
+@ky
+@dv
+@use OMN_OR2
+@use OMN_REST
+@tail
+
+= vesp-s1101 | In Festo Omnium Sanctorum, ad Vesperas II | All Saints, Second Vespers | pp. 783–784 | day
+@open
+! After these Vespers the Vespers of the Dead are said (in the Part menu).
+@copy vesp-s1228 Lucernarium Hymnus
+@use OMN_HYMN
+@copy vesp-c-martn1 Responsorium_in_choro Psalmi
+@use OMN_PS1
+# Antiphona et Psalmus 127 | Antiphon and Psalm 127
+A Fratres mei * et amici mei, venite ad regnum Patris mei: dicit Dominus. | ~
+@ps 127
+@gp
+A Fratres mei et amici mei, venite ad regnum Patris mei: dicit Dominus. | ~
+@ky
+@dv
+@use OMN_OR2
+@use OMN_REST
+@tail
+
+= vesp-defunct | Vesperæ Defunctorum | The Vespers of the Dead | pp. 784–787 | day
+! Said after the Second Vespers of All Saints (1 November). When 2 November is a Sunday, the commemoration of the Dead is moved to the Monday, and these Vespers are said after the Vespers of the Sunday (p. 787). The psalms are said without Gloria Patri.
+# Psalmi | The Psalms
+A Complacebo Domino * in regione vivorum. | I will please the Lord * in the land of the living.
+@ps 114
+A Complacebo Domino in regione vivorum. | I will please the Lord in the land of the living.
+A Heu me! * quod incolatus meus prolongatus est, habitare cum habitantibus Cedar. | Woe is me, * that my sojourning is prolonged: I have dwelt with the inhabitants of Cedar.
+@ps 119
+A Heu me! quod incolatus meus prolongatus est, habitare cum habitantibus Cedar. | Woe is me, that my sojourning is prolonged: I have dwelt with the inhabitants of Cedar.
+A Dominus * custodiat te ab omni malo: custodiat animam tuam Dominus. | The Lord * keep you from all evil: may the Lord keep your soul.
+@ps 120
+A Dominus custodiat te ab omni malo: custodiat animam tuam Dominus. | The Lord keep you from all evil: may the Lord keep your soul.
+A Si iniquitates * observaveris, Domine; Domine, quis sustinebit? | If you, O Lord, * will mark iniquities: Lord, who shall stand it?
+@ps 129
+A Si iniquitates observaveris, Domine; Domine, quis sustinebit? | If you, O Lord, will mark iniquities: Lord, who shall stand it?
+A Opera manuum * tuarum ne despicias, Domine. | Despise not * the work of your hands, O Lord.
+@ps 137
+A Opera manuum tuarum ne despicias, Domine. | Despise not the work of your hands, O Lord.
+@maghead
+A Audivi vocem * de cælo dicentem: Beati mortui, qui in Domino moriuntur. | I heard a voice * from heaven, saying: Blessed are the dead, who die in the Lord.
+@mag
+A Audivi vocem de cælo dicentem: Beati mortui, qui in Domino moriuntur. | I heard a voice from heaven, saying: Blessed are the dead, who die in the Lord.
+# Preces | The Prayers
+! Kneeling. Pater noster secretly.
+℣. Et ne nos inducas in tentationem.
+℟. Sed libera nos a malo.
+℣. Requiem æternam dona eis, Domine:
+℟. Et lux perpetua luceat eis.
+℣. Non intres in judicium.
+℟. Cum servis tuis, Domine.
+℣. Ne tradas bestiis animas confitentium tibi:
+℟. Animas pauperum tuorum ne obliviscaris in finem.
+℣. Domine, exaudi orationem nostram:
+℟. Et clamor noster ad te perveniat.
+℣. Exurge, Christe, adjuva nos:
+℟. Et libera nos propter nomen tuum.
+--
+℣. And lead us not into temptation.
+℟. But deliver us from evil.
+℣. Eternal rest give to them, O Lord:
+℟. And let perpetual light shine upon them.
+℣. Enter not into judgment.
+℟. With your servants, O Lord.
+℣. Deliver not up to beasts the souls that confess to you:
+℟. Forget not to the end the souls of your poor.
+℣. O Lord, hear our prayer:
+℟. And let our cry come to you.
+℣. Arise, O Christ, help us:
+℟. And deliver us for your name's sake.
+# Psalmus 50 | Psalm 50
+! Said on one note.
+@ps 50
+℣. Domine, averte faciem tuam a peccatis nostris:
+℟. Et omnes iniquitates nostras dele.
+℣. Dominus vobiscum.
+℟. Et cum spiritu tuo.
+--
+℣. O Lord, turn away your face from our sins:
+℟. And blot out all our iniquities.
+℣. The Lord be with you.
+℟. And with your spirit.
+# Oratio | Prayer
+Fidelium, Deus, omnium conditor et redemptor, animabus famulorum famularumque tuarum remissionem cunctorum tribue peccatorum: ut indulgentiam, quam semper optaverunt, piis supplicationibus consequantur. Qui vivis et regnas cum Deo Patre…
+--
+O God, the Creator and Redeemer of all the faithful, grant to the souls of your servants and handmaids the remission of all their sins: that through pious supplications they may obtain the pardon which they have always desired. Who live and reign with God the Father…
+
+℣. Requiem æternam dona eis, Domine:
+℟. Et lux perpetua luceat eis.
+℣. Animæ omnium fidelium defunctorum per Dei misericordiam requiescant in pace.
+℟. Amen.
+--
+℣. Eternal rest give to them, O Lord:
+℟. And let perpetual light shine upon them.
+℣. May the souls of all the faithful departed, through the mercy of God, rest in peace.
+℟. Amen.
