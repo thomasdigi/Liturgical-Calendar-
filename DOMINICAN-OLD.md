@@ -78,12 +78,20 @@ Nothing has to be translated by hand: the gaps are the same Dominican texts that
 1954 version.
 
 **The steps:**
-1. **Calendar.** Every fixed feast with its rank. Tried 15 Dec: the Calendarium of the 1909 Breviary is printed in
-   narrow columns and its scan text is too jumbled to read by script. Quicker: the 14 months already stored pass
-   over every date of the year, so the feast and rank of each date can be read from them by script (and, for 1954,
-   compared with the Missal calendar of 1939 already in the app, `web/js/devotions/kalendar-op.js`); only the
-   dates where a Sunday or a movable feast hid the saint need the Breviary's page. The movable feasts come from
-   Easter (the app already computes them).
+1. **Calendar — first draft done (15 Dec).** `scripts/py/opcal.py` writes `sources/dominican-old/calendar-op1909.json`:
+   - `fixed`: every date with its feasts `[title, rank, source]`. 322 dates have a feast: 263 read from the site's
+     1909 Office, 59 filled from the 1939 Missal calendar (`web/js/devotions/kalendar-op.js`) where the site had a
+     Sunday or a season day. 44 dates have none (mostly days in the octaves of Epiphany and Easter, and Lent).
+     Source "site" is reliable; "1939, check" needs the 1909 rank and date checked in the Breviary.
+   - `moved`: 33 feasts the site moved to another day ("translatum"); each is put back on its own date.
+   - `movable`: 11 feasts reckoned from Easter or a weekday, with their rule (e.g. Patronage of St Joseph:
+     3rd Sunday after Easter). The rules match the site's dates; three are marked "check".
+   - Checked against the 1909 Breviary's own alphabetical index of feasts (scan text): 224 feasts agree on the
+     date; 17 are on another date and 13 were not found (`index_elsewhere`, `index_added`). Some of these are
+     reading errors of the scan, some real; each is to be looked up on the Breviary's page.
+   - `differ_1939`: 69 dates where the 1909 and 1939 calendars have a different main feast (normal: the
+     calendar changed between them). Useful for a true 1954 calendar later.
+   The 1954 calendar already exists in the app (`kalendar-op.js`, from the 1939 Missal with later feasts).
 2. **Rules.** Occurrence (which feast wins), concurrence (whose Vespers), transfers, octaves, commemorations, the
    Saturday Office of Our Lady, the Little Office and Office of the Dead days, preces, suffrages — written from the
    *Rubricæ generales* (my own code, not anyone else's).

@@ -32,3 +32,15 @@ describe('the Dominican Office of 1954 and 1909 (src/opold.ts)', () => {
     expect(colourOf('B. Sebastiani Maggi Conf. O. P.', '')).toBe('white');
   });
 });
+
+describe('the fixed calendar of 1909 (scripts/py/opcal.py)', () => {
+  it('has the great Dominican feasts on their dates', async () => {
+    const { readFileSync } = await import('node:fs');
+    const cal = JSON.parse(readFileSync('sources/dominican-old/calendar-op1909.json', 'utf8')).fixed;
+    expect(cal['0804'][0][0]).toMatch(/Domínici/);
+    expect(cal['0307'][0][0]).toMatch(/Thomæ Aquinátis/);
+    expect(cal['0429'][0][0]).toMatch(/Petri Mártyris/);
+    expect(cal['0325'][0][0]).toMatch(/Annuntiátio/);
+    for (const feasts of Object.values(cal) as string[][][]) for (const f of feasts) expect(f).toHaveLength(3);
+  });
+});

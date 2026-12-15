@@ -1,0 +1,3818 @@
+{
+ "about": "Step B, 1: the fixed calendar of the Dominican Office of 1909, read from the 14 months of dominicanrite.com\n(sources/dominican-old/op1909/days.json.gz) and filled from the 1939 Missal calendar already in the app\n(web/js/devotions/kalendar-op.js) where the site's day is of the season.",
+ "fixed": {
+  "0101": [
+   [
+    "Circumcisio Domini",
+    "Totum Duplex II classis",
+    "1939, check"
+   ]
+  ],
+  "0102": [
+   [
+    "B. Stephanæ de Quinzanis Virg. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ],
+   [
+    "Octava S. Stephani Protomartyris",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0103": [
+   [
+    "B. Zedislavæ Berkianæ Matronæ O. P.",
+    "Semiduplex",
+    "1939, check"
+   ],
+   [
+    "Octava S. Joannis Ap. et Ev.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0104": [
+   [
+    "Octava SS. Innocentium MM.",
+    "Tres Lectiones",
+    "1939, check"
+   ]
+  ],
+  "0105": [
+   [
+    "Vigilia Epiphaniæ",
+    "Vigilia",
+    "1939, check"
+   ]
+  ],
+  "0106": [
+   [
+    "Epiphania Domini",
+    "Totum Duplex I classis",
+    "1939, check"
+   ]
+  ],
+  "0113": [
+   [
+    "Octava Epiphaniæ",
+    "Octava solemnissima",
+    "1939, check"
+   ]
+  ],
+  "0114": [
+   [
+    "S. Hilárii Ep., Conf. et Eccl. Doct.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Felicis Presb. et Mart.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0115": [
+   [
+    "SS. Nóminis Jesu",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "B. Francisci de Capillas Mart. O. P.",
+    "Duplex",
+    "1939, check"
+   ],
+   [
+    "S. Mauri Abbatis",
+    "Memoria",
+    "1939, check"
+   ],
+   [
+    "S. Pauli primi Eremitæ Conf.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0116": [
+   [
+    "B. Stéphanæ de Quinzánis V. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "B. Gundisalvi Conf. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ],
+   [
+    "S. Marcelli I Papæ et Mart.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0117": [
+   [
+    "S. Antónii Abbátis",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0118": [
+   [
+    "Cáthedra Romána S. Petri",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Priscæ Virg. et Mart.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0119": [
+   [
+    "B. Andréæ a Peschiéra Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "B. Margarítæ de Hungária Virg. O.P.",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0120": [
+   [
+    "SS. Fabiáni Papæ et Sebastiáni MM.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0121": [
+   [
+    "S. Agnétis Virg. et Mart.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0122": [
+   [
+    "S. Vincéntii Mart.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0123": [
+   [
+    "S. Raymúndi Conf. O.P.",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "S. Emerentianæ Virg. et Mart.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0124": [
+   [
+    "B. Marcolíni Conf. O.P.",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ],
+   [
+    "S. Timothei Ep. et Mart.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0125": [
+   [
+    "Convérsio S. Pauli Apóst.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0126": [
+   [
+    "S. Polycarpi Ep. et Mart.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0127": [
+   [
+    "S. Joánnis Chrysóstomi Ep. Conf. et Eccl. Doct.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Juliani Ep. et Conf.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0128": [
+   [
+    "Translátio S. Thomæ Aquinátis Conf. et Eccl. Doct. O.P.",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "S. Agnetis secundo",
+    "Memoria",
+    "1939, check"
+   ],
+   [
+    "S. Petri Nolásco Conf.",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0129": [
+   [
+    "S. Francísci Salésii Ep. Conf. et Eccl. Doct.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0130": [
+   [
+    "S. Martínæ Virg. et Mart.",
+    "Simplex",
+    "site"
+   ],
+   [
+    "B. Mariæ Mancini Vid. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ]
+  ],
+  "0131": [
+   [
+    "S. Joannis Bosco Conf.",
+    "Duplex",
+    "1939, check"
+   ]
+  ],
+  "0201": [
+   [
+    "S. Ignátii Ep. et Mart.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0202": [
+   [
+    "Purificátio B. Maríæ Virg.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0203": [
+   [
+    "S. Blásii Ep. et Mart.",
+    "Simplex",
+    "site"
+   ]
+  ],
+  "0204": [
+   [
+    "Translatio S. Catharinæ Senensis V. O. P.",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "Anniversarium Patrum et Matrum",
+    "Novem Lectiones",
+    "1939, check"
+   ],
+   [
+    "S. Andréæ Corsíni Ep. et Conf.",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0205": [
+   [
+    "S. Ágathæ Virg. et Mart.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0206": [
+   [
+    "S. Dorothéæ Virg. et Mart.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "SS. Vedasti et Amandi Epp. et Confessorum",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0207": [
+   [
+    "S. Romuáldi Abbátis",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0208": [
+   [
+    "S. Joánnis de Matha Conf.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0209": [
+   [
+    "B. Bernárdi Scammácca Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Cyrilli Ep. Alexandrini, Conf. et Eccl. Doct.",
+    "Duplex",
+    "1939, check"
+   ]
+  ],
+  "0210": [
+   [
+    "S. Scholásticæ Virg.",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0211": [
+   [
+    "Desponsátio B. Maríæ Virg.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0212": [
+   [
+    "B. Reginaldi Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "SS. Septem Fundatorum Ordinis Servorum B. M. V.",
+    "Duplex",
+    "1939, check"
+   ]
+  ],
+  "0213": [
+   [
+    "S. Catharínæ de Ríciis V. O.P.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0214": [
+   [
+    "B. Nicolai Palea Conf. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ],
+   [
+    "S. Valentini Mart.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0215": [
+   [
+    "B. Jordáni Saxónis Conf. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0216": [
+   [
+    "B. Gregórii Papæ X Conf.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "B. Bernardi Scammacca Conf. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ]
+  ],
+  "0217": [
+   [
+    "Septem Confessórum Ordinis Servórum B. Maríæ Fundatórum",
+    "Duplex",
+    "site"
+   ],
+   [
+    "B. Reginaldi Conf. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ]
+  ],
+  "0218": [
+   [
+    "B. Lauréntii a Ripafrácta Conf. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0219": [
+   [
+    "SS. Lanceæ et Clavorum D. N. J. C.",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "B. Álvari Cordubénsis Conf. O.P.",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0222": [
+   [
+    "Cáthedra Antiochéna S. Petri",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0223": [
+   [
+    "S. Petri Damiáni Ep. Conf. et Eccl. Doct.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "Vigilia S. Matthiæ",
+    "Vigilia",
+    "1939, check"
+   ]
+  ],
+  "0224": [
+   [
+    "S. Matthíæ Apóstoli",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0225": [
+   [
+    "B. Constántii a Fabriáno Conf. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0226": [
+   [
+    "SS. Sindonis D. N. J. C.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0228": [
+   [
+    "B. Villánæ de Bottis Vid. O.P.",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0301": [
+   [
+    "B. Christóphori a Mediolano Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Albini Ep. et Conf.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0302": [
+   [
+    "B. Henríci Susónis Conf. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0304": [
+   [
+    "S. Casimíri Conf.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0305": [
+   [
+    "SS. Quinque Vulnerum D. N. J. C.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0306": [
+   [
+    "B. Jordáni a Pisis Conf. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0307": [
+   [
+    "S. Thomæ Aquinátis Conf. et Eccl. Doct. O.P.",
+    "Totum Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0308": [
+   [
+    "S. Joánnis de Deo Conf.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0309": [
+   [
+    "S. Francíscæ Románæ Vid.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0310": [
+   [
+    "B. Petri de Jeremía Conf. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0312": [
+   [
+    "S. Gregorii Magni Papæ, Conf. et Eccl. Doct.",
+    "Duplex",
+    "1939, check"
+   ]
+  ],
+  "0317": [
+   [
+    "S. Patrítii Ep. Conf.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0318": [
+   [
+    "B. Sibyllínæ de Biscóssis Virg. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Cyrilli Ep. Hierosolymitani Conf. et Eccl. Doct.",
+    "Duplex",
+    "1939, check"
+   ]
+  ],
+  "0319": [
+   [
+    "S. Joseph Conf. Sponsi B. Maríæ Virg.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0320": [
+   [
+    "B. Ambrósii Sansedónii Conf. O.P.",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0321": [
+   [
+    "S. Benedícti Abbátis",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0322": [
+   [
+    "B. Isnardi de Chiampo Conf. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ]
+  ],
+  "0323": [
+   [
+    "B. Sibyllinæ de Biscossis Virg. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ]
+  ],
+  "0324": [
+   [
+    "S. Gabriélis Archángeli",
+    "Totum Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0325": [
+   [
+    "Annuntiátio B. M. Virg.",
+    "Totum Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0327": [
+   [
+    "S. Joannis Damasceni Conf. et Eccl. Doct.",
+    "Duplex",
+    "1939, check"
+   ]
+  ],
+  "0401": [
+   [
+    "Impréssio sacrórum Stigmatum S. Catharínæ Senen. Virg. O.P.",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0402": [
+   [
+    "S. Francísci de Paula Conf.",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0404": [
+   [
+    "S. Ambrósii Ep. Conf. et Eccl. Doct.",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "S. Isidori Ep., Conf. et Eccl. Doct.",
+    "Duplex",
+    "1939, check"
+   ]
+  ],
+  "0405": [
+   [
+    "S. Vincéntii Ferrérii Conf. O.P.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0409": [
+   [
+    "B. Antónii Pavónii Mart. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0410": [
+   [
+    "B. Antónii Neyrot Mart. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0411": [
+   [
+    "S. Leónis Magni Papæ, Conf. et Eccl. Doct.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0412": [
+   [
+    "Octava S. Vincéntii O.P.",
+    "Simplex",
+    "site"
+   ]
+  ],
+  "0413": [
+   [
+    "B. Margarítæ de Castéllo Virg. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0414": [
+   [
+    "B. Petri Gonzalez Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "SS. Tiburtii, Valeriani et Maximi MM.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0415": [
+   [
+    "S. Hermenegíldi Mart.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0417": [
+   [
+    "B. Claræ Gambacúrtæ Vid. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0420": [
+   [
+    "S. Agnétis de Monte Politiáno Virg. O.P.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0421": [
+   [
+    "B. Bartholomǽi Mart. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Anselmi Ep., Conf. et Eccl. Doct.",
+    "Duplex",
+    "1939, check"
+   ]
+  ],
+  "0422": [
+   [
+    "B. Bartholomæi Mart. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ]
+  ],
+  "0423": [
+   [
+    "S. Geórgii Mart.",
+    "Simplex",
+    "site"
+   ]
+  ],
+  "0424": [
+   [
+    "SS. Corónæ spíneæ Dómini",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0425": [
+   [
+    "S. Marci Evangelístæ",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0426": [
+   [
+    "BB. Domínici et Gregórii Confessórum O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0427": [
+   [
+    "Octava S. Agnétis Virg. O.P.",
+    "Simplex",
+    "site"
+   ],
+   [
+    "B. Hosannæ de Catharo V. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ]
+  ],
+  "0428": [
+   [
+    "S. Pauli a Cruce Conf.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "B. Ludovici M. Grignion de Montfort Conf. O. P.",
+    "Duplex",
+    "1939, check"
+   ],
+   [
+    "S. Vitalis Mart.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0429": [
+   [
+    "S. Petri Mártyris O.P.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0430": [
+   [
+    "S. Catharínæ Senénsis Virg. O.P.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0501": [
+   [
+    "SS. Philíppi et Jacóbi Apostolórum",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0502": [
+   [
+    "S. Athanásii Ep. Conf. et Eccl. Doct.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0503": [
+   [
+    "Invéntio sanctæ Crucis",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "SS. Alexandri, Eventii et Theoduli MM.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0504": [
+   [
+    "S. Mónicæ Vid.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0505": [
+   [
+    "S. Pii Quinti Papæ et Conf. O.P.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0506": [
+   [
+    "S. Joánnis ante Portam Latínam",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0507": [
+   [
+    "Octava S. Catharínæ Senénsis O.P.",
+    "Solemnis",
+    "site"
+   ],
+   [
+    "S. Stanislai Ep. et Mart.",
+    "Duplex",
+    "1939, check"
+   ]
+  ],
+  "0508": [
+   [
+    "Apparítio S. Michaélis Archángeli",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0509": [
+   [
+    "S. Gregórii Nazianzéni Ep. Conf. et Eccl. Doct.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0510": [
+   [
+    "S. Antoníni Ep. Conf. O.P.",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "SS. Gordiani et Epimachi MM.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0511": [
+   [
+    "S. Stanislái Ep. Mart.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "B. Alberti a Bergomo Conf. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ]
+  ],
+  "0512": [
+   [
+    "B. Joánnæ de Lusitánia Virg. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "SS. Nerei, Achillei et Pancratii MM.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0513": [
+   [
+    "B. Alberti a Bérgomo Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "B. Imeldæ Virg. O. P.",
+    "Duplex",
+    "1939, check"
+   ]
+  ],
+  "0514": [
+   [
+    "B. Ægídii Conf. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0515": [
+   [
+    "Convérsio S. Augustíni Ep. Conf. et Eccl. Doct.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Joannis Baptistæ de la Salle Conf.",
+    "Duplex",
+    "1939, check"
+   ]
+  ],
+  "0516": [
+   [
+    "S. Joánnis Nepomucéni Mart.",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0517": [
+   [
+    "B. Andréæ Abellónii Conf. O.P.",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0518": [
+   [
+    "S. Venantii Mart.",
+    "Duplex",
+    "1939, check"
+   ]
+  ],
+  "0519": [
+   [
+    "S. Petri Cælestíni Papæ et Conf.",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ],
+   [
+    "S. Pudentianæ Virg.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0520": [
+   [
+    "B. Colúmbæ Virg. O.P.",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0522": [
+   [
+    "S. Servátii Ep. et Conf.",
+    "Totum Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0524": [
+   [
+    "B. Maríæ Virg., título Auxílium Christianórum",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "Translatio S. P. N. Dominici Conf.",
+    "Totum Duplex",
+    "1939, check"
+   ]
+  ],
+  "0525": [
+   [
+    "Translátio S. P. N. Domínici Conf.",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "S. Urbani I Papæ et Mart.",
+    "Tres Lectiones",
+    "1939, check"
+   ]
+  ],
+  "0526": [
+   [
+    "S. Philíppi Néri Conf.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0527": [
+   [
+    "S. Bedæ Venerabilis Conf. et Eccl. Doct.",
+    "Duplex",
+    "1939, check"
+   ]
+  ],
+  "0528": [
+   [
+    "B. Maríæ Bartholomǽæ Virg. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0529": [
+   [
+    "BB. Guillélmi O.P. et Sociórum MM.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0530": [
+   [
+    "B. Andreæ Franchi Ep. et Conf. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ]
+  ],
+  "0531": [
+   [
+    "B. Jacóbi Salomónii Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "B. M. V. omnium Gratiarum Mediatricis",
+    "Duplex",
+    "1939, check"
+   ],
+   [
+    "S. Angelæ Mericiæ Virg.",
+    "Memoria",
+    "1939, check"
+   ],
+   [
+    "S. Petronillæ Virg.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0601": [
+   [
+    "BB. Alphónsi Navarréte O.P. et Sociórum MM.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0602": [
+   [
+    "BB. Sadoc et Sociórum MM. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "SS. Marcellini Presb. et Petri Exorcistæ MM.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0603": [
+   [
+    "BB. Petri Sanz Ep. et Sociórum MM. O.P.",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0604": [
+   [
+    "Translátio S. Petri Mart. O.P.",
+    "Totum Duplex",
+    "site, moved; date from 1939, check"
+   ],
+   [
+    "S. Francisci Caracciolo Conf.",
+    "Duplex",
+    "1939, check"
+   ]
+  ],
+  "0605": [
+   [
+    "S. Francísci Caracciolo Conf.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "B. Jacobi Salomonii Conf. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ]
+  ],
+  "0606": [
+   [
+    "S. Norbérti Ep. et Conf.",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0608": [
+   [
+    "S. Angelæ Meríciæ Virg.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Medardi Ep. et Conf.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0609": [
+   [
+    "BB. Dianæ, Cæcíliæ et Amátæ Vírginum O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "SS. Primi et Feliciani MM.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0610": [
+   [
+    "B. Joánnis Domínici Ep. et Conf. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0611": [
+   [
+    "S. Bárnabæ Apóstoli",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0612": [
+   [
+    "B. Stéphani Bandélli Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "SS. Basilidis, Cyrini, Naboris et Nazarii MM.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0613": [
+   [
+    "S. Antónii de Pádua Conf.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0614": [
+   [
+    "S. Basílii Ep. et Conf. et Eccl. Doct.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0615": [
+   [
+    "SS. Viti, Modesti et Crescentiæ MM.",
+    "Tres Lectiones",
+    "1939, check"
+   ]
+  ],
+  "0616": [
+   [
+    "SS. Quirici et Julittæ MM.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0618": [
+   [
+    "B. Osánnæ Mantuánæ Virg. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Ephræm Syri Diaconi Conf. et Eccl. Doct.",
+    "Duplex",
+    "1939, check"
+   ],
+   [
+    "SS. Marci et Marcelliani MM.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0619": [
+   [
+    "SS. Gervásii et Protásii MM.",
+    "Simplex",
+    "site"
+   ]
+  ],
+  "0620": [
+   [
+    "B. Hosannæ Mantuanæ Virg. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ]
+  ],
+  "0622": [
+   [
+    "B. Innocéntii Quinti Papæ et Conf. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0623": [
+   [
+    "Decem míllium Mártyrum",
+    "Duplex",
+    "site"
+   ],
+   [
+    "Vigilia S. Joannis Baptistæ",
+    "Vigilia",
+    "1939, check"
+   ]
+  ],
+  "0624": [
+   [
+    "Natívitas S. Joánnis Baptístæ",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0626": [
+   [
+    "SS. Joánnis et Pauli MM.",
+    "Simplex",
+    "site"
+   ]
+  ],
+  "0628": [
+   [
+    "S. Irenæi Ep. et Mart.",
+    "Duplex",
+    "1939, check"
+   ],
+   [
+    "Vigilia SS. Petri et Pauli",
+    "Vigilia",
+    "1939, check"
+   ]
+  ],
+  "0629": [
+   [
+    "SS. Petri et Pauli Apostolórum",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0630": [
+   [
+    "Commemorátio S. Pauli Apóstoli",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0701": [
+   [
+    "Octava S. Joánnis Baptístæ",
+    "Simplex",
+    "site"
+   ],
+   [
+    "Pretiosissimi Sanguinis D. N. J. C.",
+    "Totum Duplex I classis",
+    "1939, check"
+   ]
+  ],
+  "0702": [
+   [
+    "Visitátio B. Maríæ V.",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "SS. Processi et Martiniani MM.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0703": [
+   [
+    "B. Marci Mutinénsis Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Leonis II Papæ et Conf.",
+    "Simplex",
+    "1939, check"
+   ]
+  ],
+  "0704": [
+   [
+    "Dies infra Octavam SS. Petri et Pauli Apostolórum",
+    "Infra Octavam Solemnem",
+    "site"
+   ]
+  ],
+  "0705": [
+   [
+    "S. Antónii Maríæ Zaccaría Conf.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0706": [
+   [
+    "Octava SS. Petri et Pauli Apostolórum",
+    "Solemnis",
+    "site"
+   ]
+  ],
+  "0707": [
+   [
+    "B. Benedícti Undécimi Papæ et Conf. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0709": [
+   [
+    "SS. Joánnis O.P. et Sociórum MM.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0710": [
+   [
+    "Septem Fratrum MM.",
+    "Simplex",
+    "1939, check"
+   ]
+  ],
+  "0711": [
+   [
+    "BB. Ignátii Delgado, Domínici Henares O.P. et Sociórum MM.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0712": [
+   [
+    "S. Joánnis Gualbérti Abbátis",
+    "Duplex",
+    "site"
+   ],
+   [
+    "Anniversarium sepultorum in Cœmeteriis nostris",
+    "Novem Lectiones",
+    "1939, check"
+   ]
+  ],
+  "0713": [
+   [
+    "B. Jacóbi a Varágine Ep. et Conf. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0714": [
+   [
+    "S. Bonaventúræ Ep. Conf. et Eccl. Doct.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0715": [
+   [
+    "S. Henríci Imperatóris Conf.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0716": [
+   [
+    "Commemorátio B. Maríæ Virg. de Monte Carmélo",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0717": [
+   [
+    "B. Ceslai Conf. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ]
+  ],
+  "0718": [
+   [
+    "B. Ceslái Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Camilli de Lellis Conf.",
+    "Duplex",
+    "1939, check"
+   ]
+  ],
+  "0719": [
+   [
+    "S. Vincéntii a Paulo Conf.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0720": [
+   [
+    "S. Margarítæ Virg. et Mart.",
+    "Simplex",
+    "site"
+   ],
+   [
+    "S. Hieronymi Æmiliani Conf.",
+    "Duplex",
+    "1939, check"
+   ]
+  ],
+  "0721": [
+   [
+    "S. Hierónymi Æmiliáni Conf.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Praxedis Virg.",
+    "Tres Lectiones",
+    "1939, check"
+   ]
+  ],
+  "0722": [
+   [
+    "S. Maríæ Magdalénæ",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0723": [
+   [
+    "B. Joánnæ Urbevetánæ Virg. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Apollinaris Ep. et Mart.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0724": [
+   [
+    "S. Camílli de Lellis Conf.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "B. Augustini de Bugella Conf. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ],
+   [
+    "S. Christinæ Virg. et Mart.",
+    "Memoria",
+    "1939, check"
+   ],
+   [
+    "Vigilia S. Jacobi",
+    "Vigilia",
+    "1939, check"
+   ]
+  ],
+  "0725": [
+   [
+    "S. Jacóbi Apóstoli",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "SS. Christophori et Cucuphatis MM.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0726": [
+   [
+    "S. Annæ Matris B. Maríæ Virg.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0727": [
+   [
+    "B. Augustíni de Bugélla Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "BB. Josephi, Melchioris Episcoporum O. P. et Sociorum MM.",
+    "Duplex",
+    "1939, check"
+   ]
+  ],
+  "0728": [
+   [
+    "B. Antónii ab Ecclésia Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "SS. Nazarii, Celsi et Pantaleonis MM.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0729": [
+   [
+    "S. Marthæ Virg.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "SS. Felicis, Simplicii, Faustini et Beatricis MM.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0730": [
+   [
+    "B. Mannis Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "SS. Abdon et Sennen MM.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0731": [
+   [
+    "S. Ignátii Conf.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Germani Ep. et Conf.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0801": [
+   [
+    "S. Petri Apóstoli ad Víncula",
+    "Duplex",
+    "site"
+   ],
+   [
+    "SS. Machabæorum MM.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0802": [
+   [
+    "B. Joánnæ de Aza Matris S. P. N. Domínici",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Alphonsi Mariæ de Ligorio Ep., Conf. et Eccl. Doct.",
+    "Duplex",
+    "1939, check"
+   ],
+   [
+    "S. Stephani I Papæ et Mart.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0803": [
+   [
+    "Invéntio Córporis S. Stéphani Protomártyris",
+    "Simplex",
+    "site"
+   ],
+   [
+    "B. Augustini Lucerini Ep. et Conf. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ]
+  ],
+  "0804": [
+   [
+    "S. P. N. Domínici Conf.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0805": [
+   [
+    "S. Maríæ ad Nives",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0806": [
+   [
+    "Transfigurátio Dómini",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "SS. Xysti II Papæ, Felicissimi et Agapiti MM.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0807": [
+   [
+    "S. Cajetáni Conf.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Donati Ep. et Mart.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0808": [
+   [
+    "B. Augustíni Luceríni Ep. et Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "B. Joannæ de Aza, Matris S. P. N. Dominici",
+    "Duplex",
+    "1939, check"
+   ],
+   [
+    "SS. Cyriaci, Largi et Smaragdi MM.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0809": [
+   [
+    "B. Joánnis de Salérno Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "Vigilia S. Laurentii",
+    "Vigilia",
+    "1939, check"
+   ]
+  ],
+  "0810": [
+   [
+    "S. Lauréntii Mart.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0811": [
+   [
+    "Octava S. P. N. Domínici",
+    "Solemnis",
+    "site"
+   ],
+   [
+    "S. Tiburtii Mart.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0812": [
+   [
+    "S. Claræ Virg.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0813": [
+   [
+    "SS. Hippólyti et Sociórum MM.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0814": [
+   [
+    "S. Emýgdii Ep. et Mart.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Eusebii Presb. et Conf.",
+    "Memoria",
+    "1939, check"
+   ],
+   [
+    "Vigilia Assumptionis",
+    "Vigilia",
+    "1939, check"
+   ]
+  ],
+  "0815": [
+   [
+    "Assúmptio B. Maríæ Virg.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0816": [
+   [
+    "S. Hyacínthi Conf. O.P.",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "S. Joachim Conf. Patris B. Mariæ V.",
+    "Totum Duplex II classis",
+    "1939, check"
+   ]
+  ],
+  "0817": [
+   [
+    "B. Æmíliæ Bicchiéri Virg. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Hyacinthi Conf. O. P.",
+    "Totum Duplex II classis",
+    "1939, check"
+   ],
+   [
+    "Octava S. Laurentii",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0818": [
+   [
+    "S. Rochi Conf.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Agapiti Mart.",
+    "Memoria",
+    "1939, check"
+   ],
+   [
+    "B. Aimónis Taparélli Conf. O.P.",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0819": [
+   [
+    "S. Alphónsi Maríæ de Ligório Ep. Conf. et Eccl. Doct.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "B. Æmiliæ Bicchieri Virg. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ]
+  ],
+  "0820": [
+   [
+    "S. Bernárdi Abbátis et Eccl. Doct.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0821": [
+   [
+    "S. Joánnæ Francíscæ Frémiot de Chantal Vid.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0822": [
+   [
+    "Octava Assumptiónis B. Maríæ Virg.",
+    "Solemnis",
+    "site"
+   ],
+   [
+    "SS. Timothei et Symphoriani MM.",
+    "Memoria",
+    "1939, check"
+   ],
+   [
+    "Immaculati Cordis B. Mariæ V.",
+    "Totum Duplex II classis",
+    "1939, check"
+   ]
+  ],
+  "0823": [
+   [
+    "B. Jacóbi a Mevánia Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "Vigilia S. Bartholomæi",
+    "Vigilia",
+    "1939, check"
+   ]
+  ],
+  "0824": [
+   [
+    "S. Bartholomǽi Apóstoli",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0825": [
+   [
+    "S. Ludovíci Gálliæ Regis Conf.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0826": [
+   [
+    "S. Philíppi Benítii Conf.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0827": [
+   [
+    "S. Joséphi Calasánctii Conf.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Rufi Ep. et Mart.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0828": [
+   [
+    "S. Augustíni Ep. Conf. et Eccl. Doct.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0829": [
+   [
+    "Decollátio S. Joánnis Baptístæ",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Sabinæ Mart.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0830": [
+   [
+    "S. Rosæ a Lima Virg. O.P.",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "SS. Felicis et Adaucti MM.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0831": [
+   [
+    "S. Raymúndi Nonnáti Conf.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0901": [
+   [
+    "S. Philuménæ Virg. et Mart.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Ægidii Abbatis",
+    "Tres Lectiones",
+    "1939, check"
+   ]
+  ],
+  "0902": [
+   [
+    "S. Stéphani Hungáriæ Regis Conf.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0903": [
+   [
+    "B. Gualæ Ep. et Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Pii X Papæ et Conf.",
+    "Totum Duplex II classis",
+    "1939, check"
+   ]
+  ],
+  "0904": [
+   [
+    "Octava S. Augustíni",
+    "Solemnis",
+    "site"
+   ],
+   [
+    "B. Catharinæ a Raconixio Virg. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ],
+   [
+    "S. Marcelli Mart.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0905": [
+   [
+    "B. Catharínæ a Raconísio Virg. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "Anniversarium Familiarum et Benefactorum O. N.",
+    "Novem Lectiones",
+    "1939, check"
+   ]
+  ],
+  "0906": [
+   [
+    "B. Bertrándi a Garrígua Conf. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0907": [
+   [
+    "S. Rosæ a Vitérbio Virg.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0908": [
+   [
+    "Natívitas B. Maríæ Virg.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0909": [
+   [
+    "S. Gorgonii Mart.",
+    "Tres Lectiones",
+    "1939, check"
+   ]
+  ],
+  "0910": [
+   [
+    "S. Nicolái a Tolentíno Conf.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0911": [
+   [
+    "SS. Proti et Hyacinthi MM.",
+    "Tres Lectiones",
+    "1939, check"
+   ]
+  ],
+  "0912": [
+   [
+    "SS. Nominis B. Mariæ V.",
+    "Totum Duplex",
+    "1939, check"
+   ]
+  ],
+  "0914": [
+   [
+    "Exaltátio sanctæ Crucis",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0915": [
+   [
+    "Commemorátio S. P. N. Domínici Conf. in Suriáno",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "Septem Dolorum B. Mariæ V.",
+    "Totum Duplex II classis",
+    "1939, check"
+   ],
+   [
+    "S. Nicomedis Mart.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0916": [
+   [
+    "B. Imeldæ Virg. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "SS. Cornelii Papæ et Cypriani Ep. MM.",
+    "Simplex",
+    "1939, check"
+   ],
+   [
+    "S. Euphemiæ Virg. et Mart.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0917": [
+   [
+    "Impréssio Stigmatum S. Francísci",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Lamberti Ep. et Mart.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "0918": [
+   [
+    "SS. Cornélii Papæ et Cypriáni Ep. MM.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "B. Joánnis Massías Conf. O.P.",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "0919": [
+   [
+    "SS. Januárii Ep. et Sociórum MM.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0920": [
+   [
+    "B. Francísci de Possádas Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "Vigilia S. Matthæi",
+    "Vigilia",
+    "1939, check"
+   ]
+  ],
+  "0921": [
+   [
+    "S. Matthǽi Apóstoli et Evangelístæ",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0922": [
+   [
+    "SS. Mauritii et Sociórum MM.",
+    "Simplex",
+    "site"
+   ]
+  ],
+  "0923": [
+   [
+    "S. Theclæ Virg. feminárum Protomártyris",
+    "Duplex",
+    "site"
+   ],
+   [
+    "B. Marci Mutinensis Conf. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ]
+  ],
+  "0924": [
+   [
+    "B. Maríæ Virg. de Mercéde",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0925": [
+   [
+    "S. Thomæ de Villanova Ep. et Conf.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "Commemoratio S. P. N. Dominici in Suriano",
+    "Totum Duplex",
+    "1939, check"
+   ]
+  ],
+  "0926": [
+   [
+    "B. Dalmátii Monérii Conf. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "0927": [
+   [
+    "SS. Cosmæ et Damiáni MM.",
+    "Simplex",
+    "site"
+   ]
+  ],
+  "0928": [
+   [
+    "S. Joséphi a Cupertíno Conf.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "B. Laurentii a Ripafracta Conf. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ]
+  ],
+  "0929": [
+   [
+    "S. Michaélis Archángeli",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "0930": [
+   [
+    "S. Hierónymi Presbyteri, Conf. et Eccl. Doct.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "1001": [
+   [
+    "SS. Eustáchii et Sociórum MM.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Remigii Ep. et Conf.",
+    "Tres Lectiones",
+    "1939, check"
+   ]
+  ],
+  "1002": [
+   [
+    "SS. Angelórum Custódum",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "S. Leodegarii Ep. et Mart.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "1003": [
+   [
+    "B. Dominici Spadafora Conf. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ]
+  ],
+  "1004": [
+   [
+    "S. P. N. Francísci Conf.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "1005": [
+   [
+    "B. Raymúndi a Cápua Conf. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "1006": [
+   [
+    "S. Brunónis Conf.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "1007": [
+   [
+    "B. Matthǽi Carrérii Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Marci Papæ et Conf.",
+    "Memoria",
+    "1939, check"
+   ],
+   [
+    "SS. Sergii, Bacchi, Marcelli et Apuleji MM.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "1008": [
+   [
+    "S. Birgíttæ Víduæ",
+    "Simplex",
+    "site"
+   ]
+  ],
+  "1009": [
+   [
+    "SS. Dionýsii Ep. et Sociórum MM.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "1010": [
+   [
+    "S. Ludovíci Bertrándi Conf. O.P.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "1011": [
+   [
+    "Octava S. P. N. Francísci",
+    "Solemnis",
+    "site"
+   ],
+   [
+    "B. Jacobi ab Ulma Conf. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ]
+  ],
+  "1012": [
+   [
+    "B. Jacóbi ab Ulma Conf. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "1013": [
+   [
+    "S. Eduárdi Regis et Conf.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "B. Magdalenæ de Panateriis Virg. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ]
+  ],
+  "1014": [
+   [
+    "B. Magdalénæ de Panatériis Virg. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Callisti Papæ et Mart.",
+    "Duplex",
+    "1939, check"
+   ]
+  ],
+  "1015": [
+   [
+    "S. Terésiæ Virg.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "1018": [
+   [
+    "S. Lucæ Evangelístæ",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "1019": [
+   [
+    "S. Petri ab Alcántara Conf.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "1021": [
+   [
+    "SS. Ursulæ et Sociárum VV. et MM.",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "B. Petri a Tiferno Conf. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ]
+  ],
+  "1022": [
+   [
+    "B. Petri a Tiferno Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "In Ecclesiis consecratis: Dedicatio propriæ Ecclesiæ",
+    "Totum Duplex I classis",
+    "1939, check"
+   ]
+  ],
+  "1023": [
+   [
+    "B. Bartholomǽi de Bregántia Ep. et Conf. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "1024": [
+   [
+    "S. Raphaélis Archángeli",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "1025": [
+   [
+    "SS. Crispini et Crispiniani MM.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "1026": [
+   [
+    "B. Damiáni a Finário Conf. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "1027": [
+   [
+    "Vigilia SS. Simonis et Judæ",
+    "Vigilia",
+    "1939, check"
+   ]
+  ],
+  "1028": [
+   [
+    "SS. Simónis et Judæ Apostolórum",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "1029": [
+   [
+    "B. Benvenútæ Bojáni Virg. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "Octava Dedicationis propriæ Ecclesiæ",
+    "Simplex",
+    "1939, check"
+   ]
+  ],
+  "1030": [
+   [
+    "Commemorátio Sanctórum, quorum Relíquiæ in Ecclésiis nostris asservántur",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "B. Benvenutæ Bojani Virg. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ]
+  ],
+  "1031": [
+   [
+    "Commemoratio Sanctorum, quorum Reliquiæ in Ecclesiis nostris asservantur",
+    "Totum Duplex",
+    "1939, check"
+   ],
+   [
+    "S. Quintini Mart.",
+    "Memoria",
+    "1939, check"
+   ],
+   [
+    "Vigilia Omnium Sanctorum",
+    "Vigilia",
+    "1939, check"
+   ]
+  ],
+  "1101": [
+   [
+    "Festívitas Ómnium Sanctórum",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "1102": [
+   [
+    "Commemorátio Ómnium Fidélium Defunctórum",
+    "Novem Lectiones",
+    "site"
+   ]
+  ],
+  "1103": [
+   [
+    "B. Simónis Ballácchii Conf. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "1104": [
+   [
+    "S. Cároli Ep. et Conf.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "SS. Vitalis et Agricolæ MM.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "1105": [
+   [
+    "B. Martíni de Porres Conf. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "1106": [
+   [
+    "BB. Hierónymi, Valentíni, Francísci, Hyacínthi et Sociórum MM. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "1107": [
+   [
+    "B. Petri de Rúffia Mart. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "1108": [
+   [
+    "Octava Ómnium Sanctórum",
+    "Solemnis",
+    "site"
+   ],
+   [
+    "SS. Quatuor Coronatorum MM.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "1109": [
+   [
+    "Festívitas Ómnium Sanctórum Ordinis Prædicatórum",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "Dedicatio Basilicæ SS. Salvatoris",
+    "Totum Duplex II classis",
+    "1939, check"
+   ],
+   [
+    "S. Theodori Mart.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "1110": [
+   [
+    "SS. Quátuor Coronatórum MM.",
+    "Tres Lectiones",
+    "site"
+   ],
+   [
+    "Anniversarium Omnium Fratrum et Sororum defunctorum O. N.",
+    "Novem Lectiones",
+    "1939, check"
+   ]
+  ],
+  "1111": [
+   [
+    "S. Martíni Ep. et Conf.",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "S. Mennæ Mart.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "1112": [
+   [
+    "Dedicátio Basílicæ SS. Salvatóris",
+    "Duplex",
+    "site"
+   ],
+   [
+    "Festivitas Omnium Sanctorum O. P.",
+    "Totum Duplex II classis",
+    "1939, check"
+   ]
+  ],
+  "1113": [
+   [
+    "S. Dídaci Conf.",
+    "Simplex",
+    "site"
+   ],
+   [
+    "Patrocinium S. Thomæ Aq. in Scholas catholicas",
+    "Totum Duplex I classis",
+    "1939, check"
+   ]
+  ],
+  "1114": [
+   [
+    "B. Joánnis Lícii Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Britii Ep. et Conf.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "1115": [
+   [
+    "B. Alberti Magni Ep. et Conf. O.P.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "1116": [
+   [
+    "B. Lúciæ a Nárnia Virg. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "1117": [
+   [
+    "S. Gregórii Thaumatúrgi Ep. et Conf.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "1118": [
+   [
+    "Dedicátio Basilicárum SS. Petri et Pauli Apostolórum",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "1119": [
+   [
+    "S. Elísabeth Víduæ",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "1120": [
+   [
+    "S. Felícis de Valois Conf.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "1121": [
+   [
+    "Præsentátio B. Maríæ Virg.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "1122": [
+   [
+    "S. Cæcíliæ Virg. et Mart.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "1123": [
+   [
+    "S. Cleméntis Papæ et Mart.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "1124": [
+   [
+    "S. Joánnis a Cruce Conf.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Chrysogoni Mart.",
+    "Memoria",
+    "1939, check"
+   ]
+  ],
+  "1125": [
+   [
+    "S. Catharínæ Virg. et Mart.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "1126": [
+   [
+    "S. Andréæ Avellíni Conf.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "B. Jacóbi de Benefáctis Ep. et Conf. O.P.",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "1127": [
+   [
+    "B. Margarítæ de Sabáudia Vid. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "1128": [
+   [
+    "Dies infra Octavam S. Catharínæ Virg. et Mart.",
+    "Infra Octavam Simplicem",
+    "site"
+   ]
+  ],
+  "1129": [
+   [
+    "B. Jacóbi de Benefáctis Ep. et Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Saturnini Ep. et Mart.",
+    "Memoria",
+    "1939, check"
+   ],
+   [
+    "Vigilia S. Andreæ",
+    "Vigilia",
+    "1939, check"
+   ]
+  ],
+  "1130": [
+   [
+    "S. Andréæ Apóstoli",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "1201": [
+   [
+    "Dies infra Octavam S. Catharínæ Virg. et Mart.",
+    "Infra Octavam Simplicem",
+    "site"
+   ],
+   [
+    "B. Joannis a Vercellis Conf. O. P.",
+    "Duplex",
+    "1939, check"
+   ]
+  ],
+  "1202": [
+   [
+    "B. Joánnis a Vercéllis Conf. O.P.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Bibianæ Virg. et Mart.",
+    "Simplex",
+    "1939, check"
+   ]
+  ],
+  "1203": [
+   [
+    "S. Francísci Xavérii Conf.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "1204": [
+   [
+    "S. Bárbaræ Virg. et Mart.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "S. Petri Chrysologi Ep., Conf. et Eccl. Doct.",
+    "Duplex",
+    "1939, check"
+   ]
+  ],
+  "1206": [
+   [
+    "S. Nicolái Ep. et Conf.",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "S. Nicolái Ep. et Conf.",
+    "Totum Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "1207": [
+   [
+    "Ordinátio S. Ambrósii Ep. Conf. et Eccl. Doct.",
+    "Duplex",
+    "site"
+   ],
+   [
+    "Octava S. Andreæ Apost.",
+    "Memoria",
+    "1939, check"
+   ],
+   [
+    "Vigilia Conceptionis",
+    "Vigilia",
+    "1939, check"
+   ]
+  ],
+  "1208": [
+   [
+    "Concéptio immaculáta B. Maríæ Virg.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "1209": [
+   [
+    "Dies infra Octavam Conceptiónis immaculátæ B. Maríæ Virg.",
+    "Infra Octavam Solemnem",
+    "site"
+   ]
+  ],
+  "1210": [
+   [
+    "Translátio almæ Domus Lauretánæ",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "1211": [
+   [
+    "Dies infra Octavam Conceptiónis immaculátæ B. Maríæ Virg.",
+    "Infra Octavam Solemnem",
+    "site"
+   ],
+   [
+    "S. Damasi I Papæ et Conf.",
+    "Simplex",
+    "1939, check"
+   ]
+  ],
+  "1212": [
+   [
+    "Dies infra Octavam Conceptiónis immaculátæ B. Maríæ Virg.",
+    "Infra Octavam Solemnem",
+    "site"
+   ]
+  ],
+  "1213": [
+   [
+    "S. Lúciæ Virg. et Mart.",
+    "Totum Duplex",
+    "site"
+   ],
+   [
+    "S. Lúciæ Virg. et Mart.",
+    "Totum Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "1214": [
+   [
+    "Dies infra Octavam Conceptiónis immaculátæ B. Maríæ Virg.",
+    "Infra Octavam Solemnem",
+    "site"
+   ]
+  ],
+  "1215": [
+   [
+    "Octava Conceptiónis immaculátæ B. Maríæ Virg.",
+    "Solemnis",
+    "site"
+   ]
+  ],
+  "1216": [
+   [
+    "B. Sebastiáni Maggi Conf. O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "1218": [
+   [
+    "Exspectátio partus B. Maríæ Virg.",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "1220": [
+   [
+    "S. Domínici Sylénsis Abbátis",
+    "Duplex",
+    "site"
+   ],
+   [
+    "Vigilia S. Thomæ",
+    "Vigilia",
+    "1939, check"
+   ],
+   [
+    "S. Domínici Sylénsis Abbátis",
+    "Duplex",
+    "site, moved; date from 1939, check"
+   ]
+  ],
+  "1221": [
+   [
+    "S. Thomæ Apóstoli",
+    "Totum Duplex",
+    "site"
+   ]
+  ],
+  "1222": [
+   [
+    "B. Maríæ Mancíni Víduæ O.P.",
+    "Duplex",
+    "site"
+   ]
+  ],
+  "1223": [
+   [
+    "B. Margaritæ de Sabaudia Vid. O. P.",
+    "Semiduplex",
+    "1939, check"
+   ]
+  ],
+  "1224": [
+   [
+    "Vigilia Nativitatis",
+    "Vigilia",
+    "1939, check"
+   ]
+  ],
+  "1225": [
+   [
+    "Nativitas D. N. J. C.",
+    "Totum Duplex I classis",
+    "1939, check"
+   ]
+  ],
+  "1226": [
+   [
+    "S. Stephani Protomartyris",
+    "Totum Duplex II classis",
+    "1939, check"
+   ]
+  ],
+  "1227": [
+   [
+    "S. Joannis Ap. et Evang.",
+    "Totum Duplex II classis",
+    "1939, check"
+   ]
+  ],
+  "1228": [
+   [
+    "SS. Innocentium MM.",
+    "Totum Duplex II classis",
+    "1939, check"
+   ]
+  ],
+  "1229": [
+   [
+    "S. Thomæ Ep. et Mart.",
+    "Duplex",
+    "1939, check"
+   ]
+  ],
+  "1231": [
+   [
+    "S. Silvestri I Papæ et Conf.",
+    "Duplex",
+    "1939, check"
+   ]
+  ]
+ },
+ "movable": {
+  "Officium B. Mariæ Virginis in Sabbato": {
+   "rule": "free Saturdays",
+   "rank": "Tres Lectiones",
+   "dates": [
+    "2026-12-05"
+   ]
+  },
+  "Officium de Córpore Christi (in Feriis quintis)": {
+   "rule": "free Thursdays",
+   "rank": "Tres Lectiones",
+   "dates": [
+    "2026-12-17"
+   ]
+  },
+  "Dominica infra Octavam Epiphaniæ. In Inventione D. N. Jesu Christi in medio Doctorum": {
+   "rule": "Sunday within the octave of the Epiphany",
+   "rank": "Totum duplex",
+   "dates": [
+    "2027-01-10"
+   ]
+  },
+  "Oratio D. N. J. C. in Monte Oliveti": {
+   "rule": "Tuesday after Septuagesima (check)",
+   "rank": "Totum Duplex",
+   "dates": [
+    "2027-01-26"
+   ]
+  },
+  "Commemoratio Passionis D. N. J. C. (translatum)": {
+   "rule": "Tuesday after Sexagesima (check)",
+   "rank": "Totum Duplex",
+   "dates": [
+    "2027-02-20"
+   ]
+  },
+  "Pretiosissimi Sanguinis D. N. J. C.": {
+   "rule": "Friday after the 4th Sunday of Lent (check)",
+   "rank": "Totum Duplex",
+   "dates": [
+    "2027-03-12"
+   ]
+  },
+  "Compassio B. Mariæ": {
+   "rule": "Friday after Passion Sunday",
+   "rank": "Totum Duplex",
+   "dates": [
+    "2027-03-20"
+   ]
+  },
+  "Patrocinium S. Joseph Confessoris Sponsi B. Mariæ Virginis": {
+   "rule": "3rd Sunday after Easter",
+   "rank": "Totum Duplex",
+   "dates": [
+    "2027-04-18"
+   ]
+  },
+  "Festum SS. Cordis Jesu": {
+   "rule": "Friday after the octave of Corpus Christi",
+   "rank": "Totum Duplex",
+   "dates": [
+    "2027-06-04"
+   ]
+  },
+  "Purissimi Cordis B. Mariæ V.": {
+   "rule": "Sunday after the octave of Corpus Christi (check)",
+   "rank": "Totum Duplex",
+   "dates": [
+    "2027-06-06"
+   ]
+  },
+  "Festivitas SS. Rosarii B. Mariæ Virg.": {
+   "rule": "1st Sunday of October",
+   "rank": "Totum Duplex",
+   "dates": [
+    "2027-10-03"
+   ]
+  }
+ },
+ "moved": [
+  [
+   "B. Jacóbi de Benefáctis Ep. et Conf. O.P. (translatum)",
+   "Duplex",
+   "2026-12-01",
+   "1939 date: 1126"
+  ],
+  [
+   "S. Nicolái Ep. et Conf. (translatum)",
+   "Totum Duplex",
+   "2026-12-09",
+   "1939 date: 1206"
+  ],
+  [
+   "S. Lúciæ Virg. et Mart. (translatum)",
+   "Totum Duplex",
+   "2026-12-14",
+   "1939 date: 1213"
+  ],
+  [
+   "S. Domínici Sylénsis Abbátis (translatum)",
+   "Duplex",
+   "2026-12-23",
+   "1939 date: 1220"
+  ],
+  [
+   "B. Marcolíni Conf. O.P. (translatum)",
+   "Duplex",
+   "2027-02-27",
+   "1939 date: 0124"
+  ],
+  [
+   "B. Margarítæ de Hungária Virg. O.P. (translatum)",
+   "Duplex",
+   "2027-03-03",
+   "1939 date: 0119"
+  ],
+  [
+   "S. Thomæ Aquinátis Conf. et Eccl. Doct. O.P. (translatum)",
+   "Totum Duplex",
+   "2027-03-11",
+   "1939 date: 0307"
+  ],
+  [
+   "S. Gregórii Magni Papæ, Conf. et Eccl. Doct. (translatum)",
+   "Totum Duplex",
+   "2027-03-13",
+   "1939 date: 0312, 0411"
+  ],
+  [
+   "S. Petri Nolásco Conf. (translatum)",
+   "Duplex",
+   "2027-03-15",
+   "1939 date: 0128"
+  ],
+  [
+   "S. Andréæ Corsíni Ep. et Conf. (translatum)",
+   "Duplex",
+   "2027-03-16",
+   "1939 date: 0204"
+  ],
+  [
+   "Annuntiátio B. M. Virg. (translatum)",
+   "Totum Duplex",
+   "2027-04-06",
+   "1939 date: not found, check"
+  ],
+  [
+   "S. Gabriélis Archángeli (translatum)",
+   "Totum Duplex",
+   "2027-04-07",
+   "1939 date: 0324"
+  ],
+  [
+   "S. Romuáldi Abbátis (translatum)",
+   "Duplex",
+   "2027-04-08",
+   "1939 date: 0207"
+  ],
+  [
+   "S. Scholásticæ Virg. (translatum)",
+   "Duplex",
+   "2027-04-16",
+   "1939 date: 0210"
+  ],
+  [
+   "B. Nicolái Páleæ Conf. O.P. (translatum)",
+   "Duplex",
+   "2027-04-19",
+   "1939 date: not found, check"
+  ],
+  [
+   "B. Álvari Cordubénsis Conf. O.P. (translatum)",
+   "Duplex",
+   "2027-04-22",
+   "1939 date: 0219"
+  ],
+  [
+   "S. Servátii Ep. et Conf. (translatum)",
+   "Totum Duplex",
+   "2027-06-03",
+   "1939 date: 0522"
+  ],
+  [
+   "Translátio S. Petri Mart. O.P. (translatum)",
+   "Totum Duplex",
+   "2027-06-07",
+   "1939 date: not found, check"
+  ],
+  [
+   "B. Aimónis Taparélli Conf. O.P. (translatum)",
+   "Duplex",
+   "2027-06-15",
+   "1939 date: 0818"
+  ],
+  [
+   "B. Villánæ de Bottis Vid. O.P. (translatum)",
+   "Duplex",
+   "2027-06-16",
+   "1939 date: 0228"
+  ],
+  [
+   "S. Benedícti Abbátis (translatum)",
+   "Duplex",
+   "2027-06-17",
+   "1939 date: 0321"
+  ],
+  [
+   "B. Ambrósii Sansedónii Conf. O.P. (translatum)",
+   "Duplex",
+   "2027-06-21",
+   "1939 date: 0320"
+  ],
+  [
+   "S. Francísci de Paula Conf. (translatum)",
+   "Duplex",
+   "2027-06-25",
+   "1939 date: 0402"
+  ],
+  [
+   "Impréssio sacrórum Stigmatum S. Catharínæ Senen. Virg. O.P. (translatum)",
+   "Duplex",
+   "2027-06-28",
+   "1939 date: 0401, 0917"
+  ],
+  [
+   "S. Joánnis ante Portam Latínam (translatum)",
+   "Duplex",
+   "2027-07-08",
+   "1939 date: 0506"
+  ],
+  [
+   "S. Joánnis Nepomucéni Mart. (translatum)",
+   "Duplex",
+   "2027-07-10",
+   "1939 date: 0516"
+  ],
+  [
+   "B. Andréæ Abellónii Conf. O.P. (translatum)",
+   "Duplex",
+   "2027-07-17",
+   "1939 date: 0517"
+  ],
+  [
+   "S. Petri Cælestíni Papæ et Conf. (translatum)",
+   "Duplex",
+   "2027-09-09",
+   "1939 date: 0519"
+  ],
+  [
+   "B. Colúmbæ Virg. O.P. (translatum)",
+   "Duplex",
+   "2027-09-11",
+   "1939 date: 0520"
+  ],
+  [
+   "B. Ludovíci Maríæ Grignon de Montfort Conf. O.P. (translatum)",
+   "Duplex",
+   "2027-09-13",
+   "1939 date: not found, check"
+  ],
+  [
+   "BB. Petri Sanz Ep. et Sociórum MM. O.P. (translatum)",
+   "Duplex",
+   "2027-10-16",
+   "1939 date: 0603"
+  ],
+  [
+   "S. Norbérti Ep. et Conf. (translatum)",
+   "Duplex",
+   "2027-10-20",
+   "1939 date: 0606"
+  ],
+  [
+   "B. Joánnis Massías Conf. O.P. (translatum)",
+   "Duplex",
+   "2027-10-25",
+   "1939 date: 0918"
+  ]
+ ],
+ "differ_1939": [
+  [
+   "0115",
+   "SS. Nóminis Jesu",
+   "B. Francisci de Capillas Mart. O. P."
+  ],
+  [
+   "0116",
+   "B. Stéphanæ de Quinzánis V. O.P.",
+   "B. Gundisalvi Conf. O. P."
+  ],
+  [
+   "0128",
+   "Translátio S. Thomæ Aquinátis Conf. et Eccl. Doct. O.P.",
+   "S. Petri Nolasco Conf."
+  ],
+  [
+   "0130",
+   "S. Martínæ Virg. et Mart.",
+   "B. Mariæ Mancini Vid. O. P."
+  ],
+  [
+   "0204",
+   "Translatio S. Catharinæ Senensis V. O. P.",
+   "S. Andreæ Corsini Ep. et Conf."
+  ],
+  [
+   "0206",
+   "S. Dorothéæ Virg. et Mart.",
+   "SS. Vedasti et Amandi Epp. et Confessorum"
+  ],
+  [
+   "0209",
+   "B. Bernárdi Scammácca Conf. O.P.",
+   "S. Cyrilli Ep. Alexandrini, Conf. et Eccl. Doct."
+  ],
+  [
+   "0212",
+   "B. Reginaldi Conf. O.P.",
+   "SS. Septem Fundatorum Ordinis Servorum B. M. V."
+  ],
+  [
+   "0216",
+   "B. Gregórii Papæ X Conf.",
+   "B. Bernardi Scammacca Conf. O. P."
+  ],
+  [
+   "0217",
+   "Septem Confessórum Ordinis Servórum B. Maríæ Fundatórum",
+   "B. Reginaldi Conf. O. P."
+  ],
+  [
+   "0219",
+   "SS. Lanceæ et Clavorum D. N. J. C.",
+   "B. Alvari Cordubensis Conf. O. P."
+  ],
+  [
+   "0318",
+   "B. Sibyllínæ de Biscóssis Virg. O.P.",
+   "S. Cyrilli Ep. Hierosolymitani Conf. et Eccl. Doct."
+  ],
+  [
+   "0404",
+   "S. Ambrósii Ep. Conf. et Eccl. Doct.",
+   "S. Isidori Ep., Conf. et Eccl. Doct."
+  ],
+  [
+   "0421",
+   "B. Bartholomǽi Mart. O.P.",
+   "S. Anselmi Ep., Conf. et Eccl. Doct."
+  ],
+  [
+   "0427",
+   "Octava S. Agnétis Virg. O.P.",
+   "B. Hosannæ de Catharo V. O. P."
+  ],
+  [
+   "0428",
+   "S. Pauli a Cruce Conf.",
+   "B. Ludovici M. Grignion de Montfort Conf. O. P."
+  ],
+  [
+   "0507",
+   "Octava S. Catharínæ Senénsis O.P.",
+   "S. Stanislai Ep. et Mart."
+  ],
+  [
+   "0511",
+   "S. Stanislái Ep. Mart.",
+   "B. Alberti a Bergomo Conf. O. P."
+  ],
+  [
+   "0513",
+   "B. Alberti a Bérgomo Conf. O.P.",
+   "B. Imeldæ Virg. O. P."
+  ],
+  [
+   "0515",
+   "Convérsio S. Augustíni Ep. Conf. et Eccl. Doct.",
+   "S. Joannis Baptistæ de la Salle Conf."
+  ],
+  [
+   "0524",
+   "B. Maríæ Virg., título Auxílium Christianórum",
+   "Translatio S. P. N. Dominici Conf."
+  ],
+  [
+   "0525",
+   "Translátio S. P. N. Domínici Conf.",
+   "S. Urbani I Papæ et Mart."
+  ],
+  [
+   "0531",
+   "B. Jacóbi Salomónii Conf. O.P.",
+   "B. M. V. omnium Gratiarum Mediatricis"
+  ],
+  [
+   "0605",
+   "S. Francísci Caracciolo Conf.",
+   "B. Jacobi Salomonii Conf. O. P."
+  ],
+  [
+   "0608",
+   "S. Angelæ Meríciæ Virg.",
+   "S. Medardi Ep. et Conf."
+  ],
+  [
+   "0618",
+   "B. Osánnæ Mantuánæ Virg. O.P.",
+   "S. Ephræm Syri Diaconi Conf. et Eccl. Doct."
+  ],
+  [
+   "0623",
+   "Decem míllium Mártyrum",
+   "Vigilia S. Joannis Baptistæ"
+  ],
+  [
+   "0701",
+   "Octava S. Joánnis Baptístæ",
+   "Pretiosissimi Sanguinis D. N. J. C."
+  ],
+  [
+   "0703",
+   "B. Marci Mutinénsis Conf. O.P.",
+   "S. Leonis II Papæ et Conf."
+  ],
+  [
+   "0718",
+   "B. Ceslái Conf. O.P.",
+   "S. Camilli de Lellis Conf."
+  ],
+  [
+   "0720",
+   "S. Margarítæ Virg. et Mart.",
+   "S. Hieronymi Æmiliani Conf."
+  ],
+  [
+   "0721",
+   "S. Hierónymi Æmiliáni Conf.",
+   "S. Praxedis Virg."
+  ],
+  [
+   "0724",
+   "S. Camílli de Lellis Conf.",
+   "B. Augustini de Bugella Conf. O. P."
+  ],
+  [
+   "0727",
+   "B. Augustíni de Bugélla Conf. O.P.",
+   "BB. Josephi, Melchioris Episcoporum O. P. et Sociorum MM."
+  ],
+  [
+   "0802",
+   "B. Joánnæ de Aza Matris S. P. N. Domínici",
+   "S. Alphonsi Mariæ de Ligorio Ep., Conf. et Eccl. Doct."
+  ],
+  [
+   "0803",
+   "Invéntio Córporis S. Stéphani Protomártyris",
+   "B. Augustini Lucerini Ep. et Conf. O. P."
+  ],
+  [
+   "0808",
+   "B. Augustíni Luceríni Ep. et Conf. O.P.",
+   "B. Joannæ de Aza, Matris S. P. N. Dominici"
+  ],
+  [
+   "0814",
+   "S. Emýgdii Ep. et Mart.",
+   "S. Eusebii Presb. et Conf."
+  ],
+  [
+   "0816",
+   "S. Hyacínthi Conf. O.P.",
+   "S. Joachim Conf. Patris B. Mariæ V."
+  ],
+  [
+   "0817",
+   "B. Æmíliæ Bicchiéri Virg. O.P.",
+   "S. Hyacinthi Conf. O. P."
+  ],
+  [
+   "0818",
+   "S. Rochi Conf.",
+   "B. Aimonis Taparelli Conf. O. P."
+  ],
+  [
+   "0819",
+   "S. Alphónsi Maríæ de Ligório Ep. Conf. et Eccl. Doct.",
+   "B. Æmiliæ Bicchieri Virg. O. P."
+  ],
+  [
+   "0901",
+   "S. Philuménæ Virg. et Mart.",
+   "S. Ægidii Abbatis"
+  ],
+  [
+   "0904",
+   "Octava S. Augustíni",
+   "B. Catharinæ a Raconixio Virg. O. P."
+  ],
+  [
+   "0905",
+   "B. Catharínæ a Raconísio Virg. O.P.",
+   "Anniversarium Familiarum et Benefactorum O. N."
+  ],
+  [
+   "0915",
+   "Commemorátio S. P. N. Domínici Conf. in Suriáno",
+   "Septem Dolorum B. Mariæ V."
+  ],
+  [
+   "0916",
+   "B. Imeldæ Virg. O.P.",
+   "SS. Cornelii Papæ et Cypriani Ep. MM."
+  ],
+  [
+   "0918",
+   "SS. Cornélii Papæ et Cypriáni Ep. MM.",
+   "B. Joannis Massias Conf. O. P."
+  ],
+  [
+   "0923",
+   "S. Theclæ Virg. feminárum Protomártyris",
+   "B. Marci Mutinensis Conf. O. P."
+  ],
+  [
+   "0925",
+   "S. Thomæ de Villanova Ep. et Conf.",
+   "Commemoratio S. P. N. Dominici in Suriano"
+  ],
+  [
+   "0928",
+   "S. Joséphi a Cupertíno Conf.",
+   "B. Laurentii a Ripafracta Conf. O. P."
+  ],
+  [
+   "1001",
+   "SS. Eustáchii et Sociórum MM.",
+   "S. Remigii Ep. et Conf."
+  ],
+  [
+   "1011",
+   "Octava S. P. N. Francísci",
+   "B. Jacobi ab Ulma Conf. O. P."
+  ],
+  [
+   "1013",
+   "S. Eduárdi Regis et Conf.",
+   "B. Magdalenæ de Panateriis Virg. O. P."
+  ],
+  [
+   "1014",
+   "B. Magdalénæ de Panatériis Virg. O.P.",
+   "S. Callisti Papæ et Mart."
+  ],
+  [
+   "1021",
+   "SS. Ursulæ et Sociárum VV. et MM.",
+   "B. Petri a Tiferno Conf. O. P."
+  ],
+  [
+   "1022",
+   "B. Petri a Tiferno Conf. O.P.",
+   "In Ecclesiis consecratis: Dedicatio propriæ Ecclesiæ"
+  ],
+  [
+   "1029",
+   "B. Benvenútæ Bojáni Virg. O.P.",
+   "Octava Dedicationis propriæ Ecclesiæ"
+  ],
+  [
+   "1030",
+   "Commemorátio Sanctórum, quorum Relíquiæ in Ecclésiis nostris asservántur",
+   "B. Benvenutæ Bojani Virg. O. P."
+  ],
+  [
+   "1109",
+   "Festívitas Ómnium Sanctórum Ordinis Prædicatórum",
+   "Dedicatio Basilicæ SS. Salvatoris"
+  ],
+  [
+   "1110",
+   "SS. Quátuor Coronatórum MM.",
+   "Anniversarium Omnium Fratrum et Sororum defunctorum O. N."
+  ],
+  [
+   "1112",
+   "Dedicátio Basílicæ SS. Salvatóris",
+   "Festivitas Omnium Sanctorum O. P."
+  ],
+  [
+   "1113",
+   "S. Dídaci Conf.",
+   "Patrocinium S. Thomæ Aq. in Scholas catholicas"
+  ],
+  [
+   "1126",
+   "S. Andréæ Avellíni Conf.",
+   "B. Jacobi de Benefactis Ep. et Conf. O. P."
+  ],
+  [
+   "1129",
+   "B. Jacóbi de Benefáctis Ep. et Conf. O.P.",
+   "S. Saturnini Ep. et Mart."
+  ],
+  [
+   "1201",
+   "Dies infra Octavam S. Catharínæ Virg. et Mart.",
+   "B. Joannis a Vercellis Conf. O. P."
+  ],
+  [
+   "1202",
+   "B. Joánnis a Vercéllis Conf. O.P.",
+   "S. Bibianæ Virg. et Mart."
+  ],
+  [
+   "1204",
+   "S. Bárbaræ Virg. et Mart.",
+   "S. Petri Chrysologi Ep., Conf. et Eccl. Doct."
+  ],
+  [
+   "1211",
+   "Dies infra Octavam Conceptiónis immaculátæ B. Maríæ Virg.",
+   "S. Damasi I Papæ et Conf."
+  ]
+ ],
+ "index_elsewhere": [
+  [
+   "Britii E. C",
+   "1113",
+   "1114"
+  ],
+  [
+   "Desponsatio B. Marie V",
+   "0220",
+   "0211"
+  ],
+  [
+   "Francisci Xaverii C",
+   "1202",
+   "1203"
+  ],
+  [
+   "Gundisalvi C. O. P",
+   "0110",
+   "0116"
+  ],
+  [
+   "Joannis Gualberti Abbatis",
+   "0719",
+   "0712"
+  ],
+  [
+   "Joannis Massias C. O. P",
+   "1003",
+   "0918"
+  ],
+  [
+   "Leodegarii E. M",
+   "1011",
+   "1002"
+  ],
+  [
+   "Marie Magdalene de Pazzis",
+   "0525",
+   "0722"
+  ],
+  [
+   "Ludovici Regis C. 25 vel",
+   "0826",
+   "0825"
+  ],
+  [
+   "Margarite ab Hungaria V. O. P",
+   "0126",
+   "0119"
+  ],
+  [
+   "Pauli C. primi Eremitz",
+   "0129",
+   "0115"
+  ],
+  [
+   "Petri Nolasco C",
+   "0131",
+   "0128"
+  ],
+  [
+   "Sergii, Bacchi, Marcelli et Apulei E",
+   "1020",
+   "1007"
+  ],
+  [
+   "Stanislai E. M",
+   "0501",
+   "0507",
+   "0511"
+  ],
+  [
+   "Tiburtii, Valeriani et Maximi ML",
+   "0416",
+   "0414"
+  ],
+  [
+   "Valentini M",
+   "0221",
+   "0214"
+  ],
+  [
+   "Visitatio B. Mariz V",
+   "0709",
+   "0702"
+  ]
+ ],
+ "index_added": [
+  [
+   "Apollonie V. M",
+   "0209"
+  ],
+  [
+   "Bernardini Senensis C",
+   "0521"
+  ],
+  [
+   "Clementis PP. M",
+   "1128"
+  ],
+  [
+   "Felicis Presbyteri M",
+   "0119"
+  ],
+  [
+   "Hilarionis Abbatis",
+   "1022"
+  ],
+  [
+   "Ignatii a Loyola C",
+   "0703"
+  ],
+  [
+   "Liborii E. C",
+   "0723"
+  ],
+  [
+   "Martialis E. C",
+   "0616"
+  ],
+  [
+   "Ludovici Mariz Grignon de Montfort C. O. P",
+   "0523"
+  ],
+  [
+   "Marci PP. C",
+   "1020"
+  ],
+  [
+   "Procopii Abbatis",
+   "0711"
+  ],
+  [
+   "LIhomze Cantuariensis E. M",
+   "1229"
+  ],
+  [
+   "Villanze Vid. O. P. x n anno bissext",
+   "0229"
+  ]
+ ],
+ "empty": [
+  "0107",
+  "0108",
+  "0109",
+  "0110",
+  "0111",
+  "0112",
+  "0220",
+  "0221",
+  "0227",
+  "0229",
+  "0303",
+  "0311",
+  "0313",
+  "0314",
+  "0315",
+  "0316",
+  "0326",
+  "0328",
+  "0329",
+  "0330",
+  "0331",
+  "0403",
+  "0406",
+  "0407",
+  "0408",
+  "0416",
+  "0418",
+  "0419",
+  "0521",
+  "0523",
+  "0607",
+  "0617",
+  "0621",
+  "0625",
+  "0627",
+  "0708",
+  "0913",
+  "1016",
+  "1017",
+  "1020",
+  "1205",
+  "1217",
+  "1219",
+  "1230"
+ ]
+}
