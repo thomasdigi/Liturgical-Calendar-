@@ -1271,5 +1271,7 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-s0624', { la: 'In Nativitate S. Joannis Baptistæ, ad Vesperas II', en: 'The Birth of St John the Baptist, Second Vespers' }, LV('vesp-s0624')],
   ['vesp-s0815a', { la: 'In Festo Assumptionis B. Mariæ V., ad Vesperas I', en: 'The Assumption of the Blessed Virgin Mary, First Vespers' }, LV('vesp-s0815a')],
   ['vesp-s0815', { la: 'In Festo Assumptionis B. Mariæ V., ad Vesperas II', en: 'The Assumption of the Blessed Virgin Mary, Second Vespers' }, LV('vesp-s0815')],
+  ['vesp-s0908a', { la: 'In Nativitate B. Virginis Mariæ, ad Vesperas I', en: 'The Birth of the Blessed Virgin Mary, First Vespers' }, LV('vesp-s0908a')],
+  ['vesp-s0908', { la: 'In Nativitate B. Virginis Mariæ, ad Vesperas II', en: 'The Birth of the Blessed Virgin Mary, Second Vespers' }, LV('vesp-s0908')],
   // </vesp-year>
 ];

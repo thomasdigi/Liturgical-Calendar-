@@ -968,3 +968,102 @@ O Lord, we beseech thee, forgive the transgressions of thy servants, and, forasm
 @dv
 @use ASS_REST
 @tail
+
+// The Birth of Our Lady, 8 September (pp. 731–732).
+@def NBVM_REST
+# Psalmi | The Psalms
+A De radice Jesse * exiet virga, et regni ejus non erit finis. | There shall come forth * a rod out of the root of Jesse, and of his kingdom there shall be no end.
+@enddef
+
+@def NBVM_TAIL
+@ps 133
+@ps 116
+@gp
+A De radice Jesse exiet virga, et regni ejus non erit finis. | There shall come forth a rod out of the root of Jesse, and of his kingdom there shall be no end.
+@ky
+@dv
+# Oratio I | Prayer I
+Supplicationem servorum tuorum, Deus miserator, exaudi: ut, qui in Nativitate Dei Genitricis et Virginis Mariæ congregamur, ejus intercessionibus a te de instantibus periculis eruamur. Per eumdem Dominum.
+--
+~
+@dv
+# Antiphona et Psalmus 44 | Antiphon and Psalm 44
+A Beata progenies, * unde Christus natus est: quam gloriosa est Virgo, quæ cæli Regem genuit. | ~
+@ps 44
+@gp
+A Beata progenies, unde Christus natus est: quam gloriosa est Virgo, quæ cæli Regem genuit. | ~
+@ky
+@dv
+# Oratio II | Prayer II
+Suscipe preces populi tui, quæsumus, Domine, quibus in Beatæ Mariæ hodierna solemnitate tuam clementiam deprecamur: quia ad tua præconia redit et laudem, quod talis est orta. Per Dominum.
+--
+~
+@dv
+@maghead
+A Rubum, * quem viderat Moyses incombustum, conservatam agnovimus tuam laudabilem virginitatem: Dei Genitrix, intercede pro nobis. | In the bush * which Moses saw unburnt, we know your praiseworthy virginity preserved: Mother of God, intercede for us.
+@mag
+@gp
+A Rubum, quem viderat Moyses incombustum, conservatam agnovimus tuam laudabilem virginitatem: Dei Genitrix, intercede pro nobis. | In the bush which Moses saw unburnt, we know your praiseworthy virginity preserved: Mother of God, intercede for us.
+@ky
+@dv
+# Oratio III | Prayer III
+Famulis tuis, quæsumus, Domine, cælestis gratiæ munus impartire: ut, quibus Beatæ Virginis Mariæ Partus extitit salutis exordium, Nativitatis ejus votiva solemnitas pacis tribuat incrementum. Per Dominum.
+--
+Grant unto thy servants, we beseech thee, O Lord, the gift of thy heavenly grace: that, as the Child-bearing of the Blessed Virgin Mary was for them the beginning of salvation, so the votive solemnity of her Nativity may give them an increase of peace. Through our Lord.
+@dv
+@enddef
+
+@def NBVM_END
+@compl B
+@dv
+# Oratio IV | Prayer IV
+Adjuvet nos, quæsumus, Domine, Sanctæ Mariæ intercessio veneranda: cujus etiam diem, quo mundo exorta est, annua festivitate celebramus. Per Dominum.
+--
+~
+@dv
+@ky
+@enddef
+
+= vesp-s0908a | In Nativitate B. Virginis Mariæ, ad Vesperas I | The Birth of the Blessed Virgin Mary, First Vespers | pp. 731–732 | eve
+@open
+@luc 0
+@dv
+@copy vesp-s0325 Hymnus Responsorium_in_choro
+! The Responsory “Exiet virga” (p. 62) is sung with the Boys.
+@copy vesp-adv3-dom Responsorium_in_choro Psalmi
+@use NBVM_REST
+! The book prints “Deus, in nomine, 295” here, struck through by hand in this copy; on the other evening it gives “Dilexi”, Psalm 114 (check).
+@ps 53
+@use NBVM_TAIL
+# Psallenda | Psallenda
+Erit radix Jesse: * et qui exurget regere gentes, in eo gentes sperabunt.
+@use GPLA
+Erit radix Jesse: et qui exurget regere gentes, in eo gentes sperabunt.
+--
+There shall be a root of Jesse: * and he that shall rise up to rule the Gentiles, in him the Gentiles shall hope.
+@use GPEN
+There shall be a root of Jesse: and he that shall rise up to rule the Gentiles, in him the Gentiles shall hope.
+@use NBVM_END
+@tail
+
+= vesp-s0908 | In Nativitate B. Virginis Mariæ, ad Vesperas II | The Birth of the Blessed Virgin Mary, Second Vespers | p. 732 | day
+@open
+@luc 0
+@dv
+@use LAETAMINI
+@dv
+@copy vesp-s0325 Hymnus Responsorium_in_choro
+@copy vesp-adv3-dom Responsorium_in_choro Psalmi
+@use NBVM_REST
+@ps 114
+@use NBVM_TAIL
+# Psallenda | Psallenda
+Virgo Verbum concepit, * Virgo permansit, Virgo genuit Regem omnium regum.
+@use GPLA
+Virgo Verbum concepit, Virgo permansit, Virgo genuit Regem omnium regum.
+--
+A Virgin conceived the Word, * a Virgin she remained, a Virgin she bore the King of all kings.
+@use GPEN
+A Virgin conceived the Word, a Virgin she remained, a Virgin she bore the King of all kings.
+@use NBVM_END
+@tail
