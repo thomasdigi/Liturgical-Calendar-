@@ -683,3 +683,154 @@ Deus, qui nos repetita omnium Apostolorum solemnitate lætificas: præsta, quæs
 @dv
 @ky
 @tail
+
+// The Birth of St John the Baptist, 24 June (pp. 644–649).
+@def JB_HYMN
+# Hymnus | Hymn
+Nostræ salutis Nuncio
+Lætis canamus vocibus,
+Clamore cujus excita
+Judæa somnum depulit.
+Jussu Dei præmittitur
+Solis recentis lucifer:
+Verumque monstrat gentibus
+Cælestis ortum Luminis.
+Censor futurus criminum
+Rupes magistras quæsiit,
+Ut pectus ex his disceret
+Terrore nullo concuti.
+Humor fluenti simplicis
+Præbebat ultro pocula,
+Silvestre mel convivium,
+Pelles ferarum purpuram.
+Mox inde genti redditus
+Culpas Herodis increpat,
+Regem nefandis clamitans
+Contaminatum nuptiis.
+Instemus ipsi semitis,
+Quas iste rectas præstitit:
+Nec callis asper terreat
+Vitam beatam consequi.
+Salve, Puer ter maxime,
+Nostræ salutis signifer:
+Signa vias errantibus,
+Verumque Numen prædica.
+Deo Patri sit gloria,
+Ejusque soli Filio,
+Cum Spiritu Paraclito
+Nunc et per omne sæculum.
+Amen.
+--
+~
+@dv
+@enddef
+
+@def JB_OR1
+# Oratio I | Prayer I
+Deus, qui præsentem diem nobis honorabilem in beati Joannis Nativitate fecisti: da populis tuis spiritualium gratiam gaudiorum; et omnium fidelium mentes dirige in viam salutis et pacis. Per Dominum.
+--
+O God, Who hast made this day to be honourable in our eyes because of the Birth of the blessed John, grant thy people the grace of spiritual joy, and order the minds of all the faithful in the way of salvation and peace. Through our Lord.
+@dv
+@enddef
+
+@def JB_REST
+# Antiphona et Psalmus | Antiphon and Psalm
+A De ventre * matris meæ vocavit me Dominus nomine meo. | From my mother's womb * the Lord has called me by my name.
+@enddef
+
+@def JB_TAIL
+@gp
+A De ventre matris meæ vocavit me Dominus nomine meo. | From my mother's womb the Lord has called me by my name.
+@ky
+@dv
+# Oratio II | Prayer II
+Beati Joannis Baptistæ nos, quæsumus, Domine, præclara comitetur oratio: et quem venturum esse prædixit, poscat nobis habere placatum. Qui tecum.
+--
+~
+@dv
+@maghead
+A Ut audivi * vocem salutationis tuæ in auribus meis, exultavit infans in utero meo. | As soon as * the voice of your salutation sounded in my ears, the infant in my womb leaped for joy.
+@mag
+@gp
+A Ut audivi vocem salutationis tuæ in auribus meis, exultavit infans in utero meo. | As soon as the voice of your salutation sounded in my ears, the infant in my womb leaped for joy.
+@ky
+@dv
+# Oratio III | Prayer III
+Deus, qui beatum Joannem Baptistam tua providentia destinasti, ut perfectam plebem Christo Domino præpararet: da, quæsumus: ut familia tua hujus intercessione Præconis et a peccatis omnibus exuatur, et Eum, quem prophetavit, inveniat. Qui tecum.
+--
+~
+@dv
+# Psallenda | Psallenda
+Major Prophetis * et minor Angelis, qui præparavit corda fidelium.
+@use GPLA
+Major Prophetis et minor Angelis, qui præparavit corda fidelium.
+--
+~
+
+@use SANCTI_TUI
+@dv
+# Oratio IV | Prayer IV
+Omnipotens sempiterne Deus: da cordibus nostris illam sequi tuarum rectitudinem semitarum, quam beati Joannis Baptistæ vox clamantis edocuit. Qui vivis.
+--
+~
+@dv
+@ky
+@enddef
+
+= vesp-s0624a | In Nativitate S. Joannis Baptistæ, ad Vesperas I | The Birth of St John the Baptist, First Vespers | pp. 644–648 | eve
+@open
+@copy vesp-nat1 Lucernarium Hymnus
+@use JB_HYMN
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Priusquam * te formarem in utero, novi te: et antequam exires de ventre, sanctificavi te: * Et Prophetam in gentibus posui te.
+℣. Misit Dominus manum suam, et tetigit os meum, et dixit mihi: * Prophetam in gentibus posui te.
+℟. Priusquam te formarem in utero, novi te: et antequam exires de ventre, sanctificavi te: et Prophetam in gentibus posui te.
+--
+℟. Before I formed you * in the womb, I knew you: and before you came forth out of the womb, I sanctified you: * And made you a prophet unto the nations.
+℣. The Lord put forth his hand, and touched my mouth, and said to me: * I have made you a prophet unto the nations.
+℟. Before I formed you in the womb, I knew you: and before you came forth out of the womb, I sanctified you: and made you a prophet unto the nations.
+@dv
+# Psalmi | The Psalms
+A Erant justi * ambo ante Dominum, incedentes in omnibus mandatis ejus. | They were both just * before the Lord, walking in all his commandments.
+@ps 127
+@ps 133
+@ps 116
+@gp
+A Erant justi ambo ante Dominum, incedentes in omnibus mandatis ejus. | They were both just before the Lord, walking in all his commandments.
+@ky
+@dv
+@use JB_OR1
+@use JB_REST
+@ps 115
+@use JB_TAIL
+@tail
+
+= vesp-s0624 | In Nativitate S. Joannis Baptistæ, ad Vesperas II | The Birth of St John the Baptist, Second Vespers | pp. 648–649 | day
+@open
+@use LUC_EXORTUM
+@dv
+# Antiphona in choro | Antiphon in choir
+A Tu, puer, * Propheta Altissimi vocaberis; præibis enim ante faciem Domini parare vias ejus. | And you, child, * shall be called the prophet of the Highest: for you shall go before the face of the Lord to prepare his ways.
+@dv
+@use JB_HYMN
+# Responsorium in choro | Responsory in choir
+℟. Præcursor Domini venit, * de quo ipse testatur: Nullus major inter natos mulierum * Joanne Baptista.
+℣. De ventre matris meæ vocavit me Dominus nomine meo. * Joanne Baptista.
+℟. Præcursor Domini venit, de quo ipse testatur: Nullus major inter natos mulierum Joanne Baptista.
+--
+~
+@dv
+# Psalmi | The Psalms
+A Joannes * est nomen ejus: et multi in nativitate ejus gaudebunt. | John * is his name: and many shall rejoice in his nativity.
+@ps 111
+@ps 133
+@ps 116
+@gp
+A Joannes est nomen ejus: et multi in nativitate ejus gaudebunt. | John is his name: and many shall rejoice in his nativity.
+@ky
+@dv
+@use JB_OR1
+@use JB_REST
+@ps 114
+@use JB_TAIL
+@tail
