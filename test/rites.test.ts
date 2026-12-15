@@ -98,6 +98,28 @@ describe('the Ambrosian calendar (web/js/rites/ambrosian-day.js)', async () => {
   });
 });
 
+describe('the Ambrosian Vespers of a date (web/js/rites/ambrosian-office.js)', async () => {
+  // @ts-expect-error plain JavaScript module, no types
+  const { ambrosianVespers } = await import('../web/js/rites/ambrosian-office.js');
+  const ids = new Set((RITES.ambrosian.office[0].parts as Part[]).map(([id]) => id));
+  const has = (id: string) => ids.has(id);
+  it('chooses the Vespers of Advent and Christmas, and the weekday Vespers on other days', () => {
+    expect(ambrosianVespers('2026-11-14', has).id).toBe('vesp-adv1-sab'); // the Saturday before the first Sunday
+    expect(ambrosianVespers('2026-11-15', has).id).toBe('vesp-adv1-dom');
+    expect(ambrosianVespers('2026-11-18', has).id).toBe('vesp-adv1-f3');
+    expect(ambrosianVespers('2026-11-21', has).id).toBe('vesp-adv1-f6');
+    expect(ambrosianVespers('2026-12-24', has).id).toBe('vesp-nat1');
+    expect(ambrosianVespers('2027-02-03', has)).toEqual({ id: 'vesp-3', note: [] });
+    expect(ambrosianVespers('2026-12-18', has).note[0]).toMatch(/de Exceptato/);
+  });
+  it('names only Vespers that are on the site, every day of two years', () => {
+    for (let t = Date.UTC(2026, 0, 1); t < Date.UTC(2028, 0, 1); t += 864e5) {
+      const r = ambrosianVespers(new Date(t).toISOString().slice(0, 10), has);
+      expect(ids.has(r.id), r.id).toBe(true);
+    }
+  });
+});
+
 describe('the Ambrosian Full Mass (web/js/rites/ambrosian-full.js)', async () => {
   // @ts-expect-error plain JavaScript module, no types
   const { fullMass, kindOf } = await import('../web/js/rites/ambrosian-full.js');

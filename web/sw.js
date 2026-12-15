@@ -90,6 +90,7 @@ const SHELL_FILES = [
   'js/rites/sarum.js',
   'js/rites/sarum-day.js',
   'js/rites/ambrosian-full.js',
+  'js/rites/ambrosian-office.js',
   'js/rulelinks.js',
   'js/tour.js',
   'js/peek.js',

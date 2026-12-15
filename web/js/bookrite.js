@@ -18,6 +18,7 @@ let RITES = null;
 export const loadRites = async () => {
   RITES ??= (await import('./rites/index.js')).RITES;
   DAYMASS ??= { ambrosian: (await import('./rites/ambrosian-day.js')).ambrosianMass, sarum: (await import('./rites/sarum-day.js')).sarumMass };
+  VESPERS ??= (await import('./rites/ambrosian-office.js')).ambrosianVespers;
   return RITES;
 };
 
@@ -32,7 +33,7 @@ export function setPlace(patch) {
 /** Mass or Office: the Office only where the rite has it here. */
 const mode = () => (state.view === 'office' && RITES?.[state.bookRite]?.office.length ? 'office' : 'mass');
 
-let DAYMASS = null;
+let DAYMASS = null, VESPERS = null;
 /** Does the date choose the text here? (the Ambrosian rite: the Mass by its calendar, Vespers by the weekday;
  *  the Use of Sarum: the Mass by its calendar) */
 const dated = () => state.bookRite === 'ambrosian' || (state.bookRite === 'sarum' && mode() === 'mass');
@@ -50,9 +51,10 @@ function current() {
   let plan = null, want = p.part;
   if (dated() && p.date !== state.date) {
     if (m === 'mass' && DAYMASS) { plan = DAYMASS[state.bookRite](state.date); want = plan.id ?? ''; }
-    if (m === 'office') {
-      const feast = { '12-24': 'vesp-nat1', '12-25': 'vesp-nat2' }[state.date.slice(5)];
-      want = parts.some(([id]) => id === feast) ? feast : `vesp-${new Date(`${state.date}T12:00:00Z`).getUTCDay()}`;
+    if (m === 'office' && VESPERS) {
+      const v = VESPERS(state.date, (x) => parts.some(([id]) => id === x));
+      want = v.id;
+      if (v.note.length) plan = { id: v.id, note: v.note };
     }
   }
   const part = parts.find(([id]) => id === want) ?? (plan ? null : parts.find(([id]) => id === p.part) ?? parts[0]);
