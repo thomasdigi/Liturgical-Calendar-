@@ -15,7 +15,8 @@
 #   @ps N  /  @ps N:4  /  @ps N:153-160            Psalm N (Vulgate, with Douay-Rheims): whole, its first 4 verses, or verses 153-160
 #   @compl A / @compl B / @compl ben               Completorium I. Regnum (II. Benedictus) / I. Quoniam (II. Benedictus) / Benedictus es
 #   § Latin | English                             a section heading in the Part menu (before the Offices it heads)
-#   @copy FILE FROM [TO]                           blocks of web/ambrosian/FILE.json from heading FROM up to heading TO (-N: leave out the last N)
+#   @base FILE, @replace HEADING [TO] … @end   an Office made from another, with some sections replaced
+#   @copy FILE FROM [TO]                           blocks of web/ambrosian/FILE.json from heading FROM up to heading TO (-N: leave out the last N; +N: only the last N)
 #   @def NAME ... @enddef, @use NAME               a named group of lines, used anywhere (in any source file)
 # English: Douay-Rheims for Scripture (adjusted where the Latin differs), the rest my own.
 # Run: python3 -I scripts/py/ambvesp.py .
@@ -152,8 +153,9 @@ def build(lines, where):
             elif k == 'compl': d.append(COMPL[w[1]])
             elif k == 'copy':
                 drop = int(w.pop()[1:]) if w[-1].startswith('-') else 0
+                keep = int(w.pop()[1:]) if w[-1].startswith('+') else 0
                 src = load(w[1]); a = head(src, w[2].replace('_', ' ')); b = head(src, w[3].replace('_', ' ')) if len(w) > 3 else len(src)
-                d += src[a:b - drop]
+                d += src[a:b - drop][-keep:] if keep else src[a:b - drop]
             else: raise SystemExit(f'{where}: unknown @{k}')
             continue
         # a prayer block
@@ -173,12 +175,35 @@ def build(lines, where):
         d.append(p('\n'.join(la), '\n'.join(en)))
     return d
 
+def build_based(lines, where):
+    """An Office made from another: @base FILE, then @replace HEADING [TO] … @end blocks that take the place of
+    that section (from the heading up to the next heading, or up to heading TO). Lines outside the blocks
+    (rubrics) come first, after the opening."""
+    lines = expand(lines)
+    base, pre, reps, i = None, [], [], 0
+    while i < len(lines):
+        s = lines[i].rstrip(); i += 1
+        if s.startswith('@base '): base = [b for b in load(s.split()[1]) if not ('rubric' in b and 'Liber Vesperalis (Milan, 1939)' in b['rubric']['en'])]
+        elif s.startswith('@replace '):
+            w = s.split()[1:]; body = []
+            while lines[i].strip() != '@end': body.append(lines[i]); i += 1
+            i += 1; reps.append((w, build(body, where)))
+        else: pre.append(s)
+    assert base, where
+    for w, blocks in reps:
+        a = head(base, w[0].replace('_', ' '))
+        if len(w) > 1: b = head(base, w[1].replace('_', ' '))
+        else: b = next((j for j in range(a + 1, len(base)) if 'h' in base[j]), len(base))
+        base = base[:a] + blocks + base[b:]
+    return base[:2] + build(pre, where) + base[2:]
+
 if __name__ == '__main__':
     read_sources()
     for oid, (lines, f) in OFFICES.items():
         f5 = [x.strip() for x in lines[0][2:].split('|')] + ['day']
         _, la, en, pages, when = f5[:5]
-        d = build(lines[1:], f'{f}: {oid}')
+        based = any(x.strip().startswith('@base ') for x in lines)
+        d = (build_based if based else build)(lines[1:], f'{f}: {oid}')
         d.insert(2 if d[:2] == v0[:2] else 0, r(f'{la}: Liber Vesperalis (Milan, 1939), {pages}.'))
         open(f'{AMB}/{oid}.json', 'w').write(json.dumps(d, ensure_ascii=False, separators=(',', ':')))
     def meta(v):
