@@ -740,3 +740,239 @@ A Dico autem vobis amicis meis: Ne timeatis ab iis, qui occidunt corpus. | And I
 @use MARTN_OR3
 @use MARTN_TAIL
 @tail
+
+// A Bishop and Confessor (pp. 470–478). Also for a Bishop and Doctor, unless the proper says otherwise.
+@def CONF_HYMN
+# Hymnus | The Hymn
+Jesu, corona celsior,
+Et veritas sublimior,
+Qui confitenti servulo
+Reddis perenne præmium.
+Da supplicanti cœtui,
+Hujus rogatu, tristium
+Remissionem criminum,
+Rumpendo nexum vinculi.
+Anni reverso tempore,
+Dies refulxit lumine,
+Quo Sanctus hic de corpore,
+Sedes adivit Cælitum.
+Hic, vana terræ gaudia
+Et læta cultu prædia
+Polluta sorde deputans,
+Ovans tenet cælestia.
+Te, Christe, Rex piissime,
+Hic confitendo jugiter
+Calcavit imi fortiter
+Regem superbum Tartari.
+Virtute firmus et fide,
+Amore Christi fervidus,
+Jejuna membra deferens
+Dapes supernas obtinet.
+Proinde te, Piissime,
+Precamur omnes supplices:
+Nobis ut, hujus gratia,
+Noxæ remittas debita.
+Deo Patri sit gloria,
+Ejusque soli Filio,
+Cum Spiritu Paraclito
+Nunc et per omne sæculum.
+Amen.
+--
+Jesu, eternal truth sublime,
+Through endless years the same!
+Thou crown of those who through all time
+Confess thy holy name:
+Thy suppliant people, through the prayer
+Of thy blest saint, forgive;
+For his dear sake, thy wrath forbear,
+And bid our spirits live.
+Again returns the sacred day,
+With heavenly glory bright,
+Which saw him go upon his way
+Into the realms of light.
+All objects of our vain desire,
+All earthly joys and gains,
+To him were but as filthy mire;
+And now with thee he reigns.
+Thee, Jesu, his all-gracious Lord,
+Confessing to the last,
+He trod beneath him Satan's fraud,
+And stood forever fast.
+In holy deeds of faith and love,
+In fastings and in prayers,
+His days were spent; and now above
+Thy heavenly feast he shares.
+Then, for his sake thy wrath lay by,
+And hear us while we pray;
+And pardon us, O thou most high,
+On this his festal day.
+Glory to God the Father be,
+And to His only Son,
+With the Spirit, the Paraclete,
+Now and through every age.
+Amen.
+@enddef
+
+@def PONT_OR1
+# Oratio I | Prayer I
+Deus, qui nos beati Pontificis et Confessoris N. annua solemnitate lætificas: concede propitius: ut, cujus natalitia colimus, per ejus ad te exempla gradiamur. Per Dominum.
+--
+~
+! For a Bishop and Doctor, Prayer I is in its own place (the Proper).
+@dv
+@enddef
+
+@def PONT_OR2
+# Oratio II | Prayer II
+! Of a Bishop and Confessor:
+Beatus Confessor atque Pontifex tuus N., quæsumus, Domine, sua nos intercessione lætificet: et pie faciat in sua solemnitate gaudere. Per Dominum.
+--
+~
+! Of a Bishop and Doctor:
+Omnipotens æterne Deus, qui Ecclesiam Filii tui Sponsam, pretiosis beati N. Doctoris et Pontificis sacræ eruditionis ornamentis, tibi gratissimam reddidisti: præsta, quæsumus: ut nos quoque famuli tui, salutaribus ejusdem instructi documentis, tibi jugiter placeamus. Per eumdem Dominum.
+--
+~
+@dv
+@enddef
+
+@def PONT_TAIL
+# Oratio III | Prayer III
+Libera, quæsumus, Domine, a peccatis et hostibus tibi populum supplicantem: et in beati Confessoris ac Pontificis tui N. exemplis viventes nullis affligantur adversis. Per Dominum.
+--
+~
+! For a Bishop and Doctor: “Pontificis et Doctoris” (p. 474).
+@dv
+# Psallenda | Psallenda
+Ecce sacerdos magnus, * qui in diebus suis placuit Deo, et inventus est justus.
+@use GPLA
+Ecce sacerdos magnus, qui in diebus suis placuit Deo, et inventus est justus.
+--
+Behold a great priest, * who in his days pleased God, and was found just.
+@use GPEN
+Behold a great priest, who in his days pleased God, and was found just.
+! Of a Bishop and Doctor (p. 475):
+Os justi * meditabitur sapientiam, et lingua ejus loquetur judicium.
+@use GPLA
+Os justi meditabitur sapientiam, et lingua ejus loquetur judicium.
+--
+The mouth of the just * shall meditate wisdom, and his tongue shall speak judgment.
+@use GPEN
+The mouth of the just shall meditate wisdom, and his tongue shall speak judgment.
+
+@use SANCTI_TUI
+@dv
+# Oratio IV | Prayer IV
+Da, quæsumus, omnipotens Deus: ut beati N. Confessoris tui atque Pontificis veneranda solemnitas et devotionem nobis augeat et salutem. Per Dominum.
+--
+Grant, we beseech You, almighty God, that the venerable feast of N., Your blessed Confessor and Bishop, may increase our devotion and our salvation. Through our Lord.
+@dv
+@ky
+! When the Office of one Bishop meets the commemoration of another Bishop, this is said (pp. 475–476):
+# Psallenda | Psallenda
+Sacerdos et Pontifex, * et virtutum artifex, Pastor bonus in populo, qui placuisti Domino.
+@use GPLA
+Sacerdos et Pontifex, et virtutum artifex, Pastor bonus in populo, qui placuisti Domino.
+--
+~
+
+@use SANCTI_TUI
+@dv
+# Oratio | Prayer
+Exaudi, Domine, preces nostras: et intercessione beati Confessoris atque Pontificis tui N., nos tuere ubique præsidiis. Per Dominum.
+--
+~
+! When one Doctor and Bishop meets another, the Psallenda “Os meum” (from the Common of a Priest and Confessor) is said, with the proper prayer.
+@dv
+@ky
+@enddef
+
+= vesp-c-pont1 | In Natali Pontificis et Confessoris, ad Vesperas I | The Common of a Bishop and Confessor, First Vespers | pp. 470–476 | eve
+@open
+! In solemn Vespers: the Lucernarium “Lux orta est justo” (p. 443) and the Responsory with the Boys “Pastor bonus N.” (as “Clarus Apostolus N.”, p. 445, with the verse “Beatus vir”). In Vespers that are not solemn, as below.
+@use LUC_EXORTUM
+@dv
+# Antiphona in choro | Antiphon in choir
+@use MART_LAET
+@dv
+@use CONF_HYMN
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Sapientia * justum deduxit in viam rectam, * Et a pereuntibus impiis liberavit eum Dominus.
+℣. Justus autem, si morte aliqua præoccupatus fuerit, in refrigerio erit. * Et a pereuntibus impiis liberavit eum Dominus.
+℟. Sapientia justum deduxit in viam rectam, et a pereuntibus impiis liberavit eum Dominus.
+--
+~
+@dv
+# Psalmi | The Psalms
+A Pastor magne, * N., sancte, te deprecamur: ora pro nobis. | ~
+@ps 114
+@ps 133
+@ps 116
+@gp
+A Pastor magne, N., sancte, te deprecamur: ora pro nobis. | ~
+@ky
+@dv
+@use PONT_OR1
+# Antiphona et Psalmus 115 | Antiphon and Psalm 115
+A Summe Sacerdos, * N., Pastor egregie, ora pro nobis Deum. | ~
+@ps 115
+@gp
+A Summe Sacerdos, N., Pastor egregie, ora pro nobis Deum. | ~
+@ky
+@dv
+@use PONT_OR2
+@maghead
+A Euge, * serve bone et fidelis, intra in gaudium Domini Dei tui. | Well done, * good and faithful servant, enter into the joy of the Lord your God.
+@mag
+@gp
+A Euge, serve bone et fidelis, intra in gaudium Domini Dei tui. | Well done, good and faithful servant, enter into the joy of the Lord your God.
+@ky
+@dv
+@use PONT_TAIL
+@tail
+
+= vesp-c-pont2 | In Natali Pontificis et Confessoris, ad Vesperas II | The Common of a Bishop and Confessor, Second Vespers | pp. 476–478 | day
+@open
+@use LUC_EXORTUM
+@dv
+# Antiphona in choro | Antiphon in choir
+@use MART_LAET
+@dv
+@use CONF_HYMN
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Lex veritatis * fuit in ore ejus, et iniquitas non est inventa in labiis ejus; * In pace et in æquitate ambulavit mecum: dicit Dominus.
+℣. Manus enim mea auxiliabitur ei, et brachium sanctum meum confortabit eum. * In pace et in æquitate ambulavit mecum: dicit Dominus.
+℟. Lex veritatis fuit in ore ejus, et iniquitas non est inventa in labiis ejus; in pace et in æquitate ambulavit mecum: dicit Dominus.
+--
+℟. The law of truth * was in his mouth, and iniquity was not found in his lips; * He walked with Me in peace and in equity, says the Lord.
+℣. For My hand shall help him, and My holy arm shall strengthen him. * He walked with Me in peace and in equity, says the Lord.
+℟. The law of truth was in his mouth, and iniquity was not found in his lips; he walked with Me in peace and in equity, says the Lord.
+@dv
+# Psalmi | The Psalms
+A Tu es sacerdos * in æternum secundum ordinem Melchisedech. | Thou art a priest * for ever according to the order of Melchisedech.
+@ps 109
+@ps 133
+@ps 116
+@gp
+A Tu es sacerdos in æternum secundum ordinem Melchisedech. | Thou art a priest for ever according to the order of Melchisedech.
+@ky
+@dv
+@use PONT_OR1
+# Antiphona et Psalmus 111 | Antiphon and Psalm 111
+A Sacerdotes Domini, * benedicite Domino; servi Domini, hymnum dicite Deo nostro. | ~
+@ps 111
+@gp
+A Sacerdotes Domini, benedicite Domino; servi Domini, hymnum dicite Deo nostro. | ~
+@ky
+@dv
+@use PONT_OR2
+@maghead
+A Ego sum Pastor bonus: * bonus Pastor animam suam ponit pro ovibus suis. | I am the good Shepherd: * the good Shepherd gives his life for his sheep.
+@mag
+@gp
+A Ego sum Pastor bonus: bonus Pastor animam suam ponit pro ovibus suis. | I am the good Shepherd: the good Shepherd gives his life for his sheep.
+@ky
+@dv
+@use PONT_TAIL
+@tail
