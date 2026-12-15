@@ -1221,5 +1221,12 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-s0702-2', { la: 'Visitatio B. M. V., ad Vesperas II', en: 'The Visitation of the Blessed Virgin Mary (2 July), Second Vespers' }, LV('vesp-s0702-2')],
   ['vesp-s0806', { la: 'In Festo Transfigurationis D. N. J. C., ad Vesperas I', en: 'The Transfiguration of our Lord (6 August), First Vespers' }, LV('vesp-s0806')],
   ['vesp-s0806-2', { la: 'In Festo Transfigurationis D. N. J. C., ad Vesperas II', en: 'The Transfiguration of our Lord (6 August), Second Vespers' }, LV('vesp-s0806-2')],
+  ['vesp-dec1', { la: 'Dominica I post Decollationem S. Joannis', en: 'The First Sunday after the Beheading of St John' }, LV('vesp-dec1')],
+  ['vesp-dec2', { la: 'Dominica II post Decollationem S. Joannis', en: 'The Second Sunday after the Beheading of St John' }, LV('vesp-dec2')],
+  ['vesp-dec3', { la: 'Dominica III post Decollationem S. Joannis', en: 'The Third Sunday after the Beheading of St John' }, LV('vesp-dec3')],
+  ['vesp-dec4', { la: 'Dominica IV post Decollationem S. Joannis', en: 'The Fourth Sunday after the Beheading of St John' }, LV('vesp-dec4')],
+  ['vesp-dec5', { la: 'Dominica V post Decollationem S. Joannis', en: 'The Fifth Sunday after the Beheading of St John' }, LV('vesp-dec5')],
+  ['vesp-oct1', { la: 'Dominica I Octobris', en: 'The First Sunday of October' }, LV('vesp-oct1')],
+  ['vesp-oct2', { la: 'Dominica II Octobris, quæ dicitur ante Dedicationem', en: 'The Second Sunday of October, before the Dedication' }, LV('vesp-oct2')],
   // </vesp-year>
 ];
