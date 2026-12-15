@@ -1275,5 +1275,7 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-s0908', { la: 'In Nativitate B. Virginis Mariæ, ad Vesperas II', en: 'The Birth of the Blessed Virgin Mary, Second Vespers' }, LV('vesp-s0908')],
   ['vesp-s0319a', { la: 'In Festo S. Joseph Sponsi B. Mariæ V., ad Vesperas I', en: 'St Joseph, Spouse of the Blessed Virgin Mary, First Vespers' }, LV('vesp-s0319a')],
   ['vesp-s0319', { la: 'In Festo S. Joseph Sponsi B. Mariæ V., ad Vesperas II', en: 'St Joseph, Spouse of the Blessed Virgin Mary, Second Vespers' }, LV('vesp-s0319')],
+  ['vesp-s1104a', { la: 'In Festo S. Caroli Pont. et Conf., ad Vesperas I', en: 'St Charles Borromeo, Bishop and Confessor, First Vespers' }, LV('vesp-s1104a')],
+  ['vesp-s1104', { la: 'In Festo S. Caroli Pont. et Conf., ad Vesperas II', en: 'St Charles Borromeo, Bishop and Confessor, Second Vespers' }, LV('vesp-s1104')],
   // </vesp-year>
 ];

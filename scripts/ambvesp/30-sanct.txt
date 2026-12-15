@@ -1188,3 +1188,175 @@ A Lætabitur justus * in Domino, et sperabit in eo, et laudabuntur omnes recti c
 @dv
 @use JOS_REST
 @tail
+
+// St Charles Borromeo, 4 November (pp. 789–795).
+@def CAR_HYMN
+# Hymnus | Hymn
+Urbis parentem Carolum
+Nati colamus supplices,
+Qui sol recens Antistitum
+Noctem fugavit mentium.
+Nascentis omen dexterum
+Presaga lux ostenderat;
+Primis ab annis innocens
+Aris struendis luserat.
+Mox lumen auxit Purpuræ
+Candore morum lacteo;
+Et mole pressus Infulæ
+Fulsit labantem Patriam.
+Tum criminosi sæculi
+Culpas removit impiger;
+Adversa vicit omnia
+Invicta virtus pectoris.
+Immotus ictum plumbeum,
+Ut alta rupes, excipit;
+Sed vana ferri vis cadit,
+Confessa vires Numinis.
+Dum sævit annus lethifer,
+Ut mater, ægris assidet,
+Pericla, luxus, inferos
+Vincit triumphator sui.
+Sic norma Cleri, spes gregis,
+Lux orbis, ara pauperum,
+Cæloque mens gratissima
+Ad regna transit cælica.
+Tendamus illi dexteras,
+Noxas ut omnes dissipet,
+Adsitque præsens civibus,
+Et spem salutis impleat.
+Patri, simulque Filio,
+Tibique, Sancte Spiritus,
+Sicut fuit, sit jugiter
+Sæclum per omne gloria.
+Amen.
+--
+~
+@dv
+@enddef
+
+@def CAR_OR1
+# Oratio I | Prayer I
+Deus, qui ecclesiam tuam sancti Caroli, Confessoris tui atque Pontificis, salutaribus instruis disciplinis: concede propitius: ut, cujus in terris admiramur exempla, ejus in cælis patrocinia sentiamus. Per Dominum.
+--
+~
+@dv
+@enddef
+
+@def CAR_OR2
+# Oratio II | Prayer II
+Deus, qui beatum Carolum Sanctorum tuorum numero sociasti: exaudi propitius supplicum preces, et concede: ut, quem vitæ magistrum habuimus in terris, eumdem in cælis mereamur habere Patronum. Per Dominum nostrum.
+--
+~
+@dv
+@enddef
+
+@def CAR_TAIL
+# Oratio III | Prayer III
+Foveat nos, quæsumus, Domine, sancti Caroli, Confessoris atque Pontificis, intercessio gloriosa: ut, quem Ecclesia Mediolanensis gloriatur habuisse Pastorem, eumdem apud tuam clementiam perpetuum sentiat esse Patronum. Per Dominum.
+--
+~
+@dv
+# Psallenda | Psallenda
+Respicite, * quoniam non mihi soli laboravi, sed omnibus exquirentibus disciplinam.
+@use GPLA
+Respicite, quoniam non mihi soli laboravi, sed omnibus exquirentibus disciplinam.
+--
+See * that I have not laboured for myself only, but for all that seek out discipline.
+@use GPEN
+See that I have not laboured for myself only, but for all that seek out discipline.
+
+@use SANCTI_TUI
+@dv
+# Oratio IV | Prayer IV
+Sancti Caroli, Confessoris tui atque Pontificis, nobis, Domine, gloriosa merita suffragentur: qui cælestem in terris vitam et verbo docuit, et exemplo firmavit. Per Dominum.
+--
+~
+@dv
+@ky
+@enddef
+
+= vesp-s1104a | In Festo S. Caroli Pont. et Conf., ad Vesperas I | St Charles Borromeo, Bishop and Confessor, First Vespers | pp. 789–793 | eve
+@open
+@copy vesp-c-apost1 Lucernarium Hymnus
+@use CAR_HYMN
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Ego * in innocentia mea ingressus sum, * Et in Domino sperans non infirmabor.
+℣. Domine, dilexi decorem domus tuæ et locum habitationis gloriæ tuæ. * Et in Domino sperans non infirmabor.
+℟. Ego in innocentia mea ingressus sum, et in Domino sperans non infirmabor.
+--
+℟. As for me, * I have walked in my innocence: * And having hoped in the Lord, I shall not be weakened.
+℣. I have loved, O Lord, the beauty of your house, and the place where your glory dwells. * And having hoped in the Lord, I shall not be weakened.
+℟. As for me, I have walked in my innocence: and having hoped in the Lord, I shall not be weakened.
+@dv
+# Psalmi | The Psalms
+A Qui ingreditur * sine macula, habitabit in tabernaculo tuo. | He that walks * without blemish shall dwell in your tabernacle.
+@ps 14
+@ps 133
+@ps 116
+@gp
+A Qui ingreditur sine macula, habitabit in tabernaculo tuo. | He that walks without blemish shall dwell in your tabernacle.
+@ky
+@dv
+@use CAR_OR1
+# Antiphona et Psalmus 29 | Antiphon and Psalm 29
+A Domine, * tu suscepisti me: non movebor in æternum. | O Lord, * you have upheld me: I shall never be moved.
+@ps 29
+@gp
+A Domine, tu suscepisti me: non movebor in æternum. | O Lord, you have upheld me: I shall never be moved.
+@ky
+@dv
+@use CAR_OR2
+@maghead
+A Dilectus Deo * et hominibus, cujus memoria in benedictione est. | Beloved of God * and men, whose memory is in benediction.
+@mag
+@gp
+A Dilectus Deo et hominibus, cujus memoria in benedictione est. | Beloved of God and men, whose memory is in benediction.
+@ky
+@dv
+@use CAR_TAIL
+@tail
+
+= vesp-s1104 | In Festo S. Caroli Pont. et Conf., ad Vesperas II | St Charles Borromeo, Bishop and Confessor, Second Vespers | pp. 793–795 | day
+@open
+@use LUC_EXORTUM
+@dv
+# Antiphona in choro | Antiphon in choir
+A Omnibus * omnia factus sum, ut omnes facerem salvos. | I became * all things to all men, that I might save all.
+@dv
+@use CAR_HYMN
+# Responsorium in choro | Responsory in choir
+℟. Dispersit, * dedit pauperibus; * Justitia ejus manet in sæculum sæculi.
+℣. In tempore iracundiæ factus est reconciliatio. * Justitia ejus manet in sæculum sæculi.
+℟. Dispersit, dedit pauperibus; justitia ejus manet in sæculum sæculi.
+--
+℟. He has distributed, * he has given to the poor: * His justice remains for ever and ever.
+℣. In the time of wrath he was made a reconciliation. * His justice remains for ever and ever.
+℟. He has distributed, he has given to the poor: his justice remains for ever and ever.
+@dv
+# Psalmi | The Psalms
+A Deduxit me Dominus * super semitas justitiæ propter nomen suum. | The Lord has led me * on the paths of justice, for his own name's sake.
+@ps 22
+@ps 133
+@ps 116
+@gp
+A Deduxit me Dominus super semitas justitiæ propter nomen suum. | The Lord has led me on the paths of justice, for his own name's sake.
+@ky
+@dv
+@use CAR_OR1
+# Antiphona et Psalmus 15 | Antiphon and Psalm 15
+A Dominus * a dextris meis est, ut non commovear. | The Lord * is at my right hand, that I be not moved.
+@ps 15
+@gp
+A Dominus a dextris meis est, ut non commovear. | The Lord is at my right hand, that I be not moved.
+@ky
+@dv
+@use CAR_OR2
+@maghead
+A Non recedet * memoria ejus; et nomen ejus requiretur a generatione in generationem. | His memory * shall not depart away, and his name shall be in request from generation to generation.
+@mag
+@gp
+A Non recedet memoria ejus; et nomen ejus requiretur a generatione in generationem. | His memory shall not depart away, and his name shall be in request from generation to generation.
+@ky
+@dv
+@use CAR_TAIL
+@tail
