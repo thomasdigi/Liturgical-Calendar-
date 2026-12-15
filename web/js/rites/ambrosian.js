@@ -1182,5 +1182,8 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-pa3-dom', { la: 'Dominica III post Pascha', en: 'Third Sunday after Easter' }, LV('vesp-pa3-dom')],
   ['vesp-pa4-dom', { la: 'Dominica IV post Pascha', en: 'Fourth Sunday after Easter' }, LV('vesp-pa4-dom')],
   ['vesp-pa5-dom', { la: 'Dominica V post Pascha', en: 'Fifth Sunday after Easter' }, LV('vesp-pa5-dom')],
+  ['§', { la: 'Ad Vesperas in Ascensione', en: 'Vespers of the Ascension' }],
+  ['vesp-asc1', { la: 'In Ascensione Domini, ad Vesperas I', en: 'The Ascension, First Vespers' }, LV('vesp-asc1')],
+  ['vesp-asc2', { la: 'In Ascensione Domini, ad Vesperas II', en: 'The Ascension, Second Vespers' }, LV('vesp-asc2')],
   // </vesp-year>
 ];

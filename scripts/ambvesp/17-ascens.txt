@@ -1,0 +1,188 @@
+// The Ascension (Liber Vesperalis, 1939, pp. 343–348).
+§ Ad Vesperas in Ascensione | Vespers of the Ascension
+
+@def ASC_HYMN
+# Hymnus | The Hymn
+Optatus orbis gaudio
+Sacratus illuxit dies,
+Quo nostra Christus spes Deus
+Ovans adivit æthera.
+Ad astra Christus dum redit,
+Sedem revisit propriam;
+Cæli triumphant cardines,
+Quod victor intrat sidera.
+Magni triumphum prælii!
+Mundi perempto principe,
+Offert cruentæ nobilem
+Carnis Parenti gloriam.
+Ad Patris inde dexteram
+Sedet Redemptor omnium,
+Portas recludens cælicas,
+Quas Protoplastus clauserat.
+O grande cunctis gaudium!
+Cum Natus almæ Virginis,
+Post sputa, flagra, post crucem,
+Sedem paternam possidet.
+Agamus ergo gratias
+Deo salutis vindici,
+Nostrum poli micantibus
+Corpus quod astris intulit.
+Sit Cælitum lætantibus
+Commune terris gaudium:
+Ut astra vultu recreat
+Jesus, nec orbem deserit.
+Nunc provocatis actibus
+Christum opperiri nos decet,
+Vitaque tali vivere,
+Quæ possit axem scandere.
+Jesu, tibi sit gloria,
+Qui victor in cælum redis,
+Cum Patre et almo Spiritu
+In sempiterna sæcula.
+Amen.
+--
+The longed-for day has dawned,
+Made holy by the gladness of the world,
+On which Christ, our hope and God,
+Went up in triumph to the heavens.
+While Christ returns to the stars,
+He sees again His own throne;
+The hinges of heaven rejoice
+That the victor enters the skies.
+The triumph of a great battle!
+The prince of the world being slain,
+He offers to the Father the noble glory
+Of the flesh that bled.
+Then at the Father's right hand
+Sits the Redeemer of all,
+Opening the gates of heaven
+Which the first-formed man had shut.
+O great joy to all!
+That the Son of the loving Virgin,
+After the spitting, the scourges, after the cross,
+Takes possession of His Father's throne.
+Let us then give thanks
+To God, the avenger who saves us,
+Who has brought our body
+Among the shining stars of heaven.
+Let there be to the rejoicing heavenly ones
+And to the earth one common joy:
+For Jesus gladdens the stars with His face,
+And does not forsake the world.
+Now, our deeds being roused,
+It befits us to wait for Christ,
+And to live such a life
+As may climb to the height of heaven.
+Jesus, glory be to You,
+Who return as victor to heaven,
+With the Father and the loving Spirit,
+For everlasting ages.
+Amen.
+@enddef
+
+@def ASCENDISTI
+Ascendisti in altum, * cepisti captivitatem, Dominus Deus benedictus. Hallelujah.
+@use GPLA
+Ascendisti in altum, cepisti captivitatem, Dominus Deus benedictus. Hallelujah.
+--
+You have ascended on high, * You have led captivity captive, the Lord God is blessed. Hallelujah.
+@use GPEN
+You have ascended on high, You have led captivity captive, the Lord God is blessed. Hallelujah.
+@enddef
+
+= vesp-asc1 | In Ascensione Domini, ad Vesperas I | The Ascension, First Vespers | pp. 343–348 | eve
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Ascendens in altum, * captivam duxit captivitatem; dedit dona hominibus. Hallelujah, hallelujah. | Ascending on high, * He led captivity captive; He gave gifts to men. Hallelujah, hallelujah.
+@use ASC_HYMN
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Ascendens in altum captivam duxit captivitatem: dedit dona hominibus. Hallelujah. Dominus Deus benedictus * Prosperum iter facit. Hallelujah, hallelujah.
+℣. Regna terræ, cantate Domino; cantate Deo, qui ascendit super cælos cælorum ad Orientem. * Prosperum iter facit. Hallelujah, hallelujah.
+--
+℟. Ascending on high He led captivity captive: He gave gifts to men. Hallelujah. The Lord God is blessed: * He makes our journey prosperous. Hallelujah, hallelujah.
+℣. Sing to the Lord, O kingdoms of the earth; sing to God, who mounts above the heaven of heavens to the east. * He makes our journey prosperous. Hallelujah, hallelujah.
+@dv
+# Psalmi | The Psalms
+A Parata * sedes tua, Deus. Hallelujah, hallelujah, hallelujah. | Your throne, O God, * is prepared. Hallelujah, hallelujah, hallelujah.
+@ps 92
+@ps 133
+@ps 116
+@gp
+A Parata sedes tua, Deus. Hallelujah, hallelujah, hallelujah. | Your throne, O God, is prepared. Hallelujah, hallelujah, hallelujah.
+@ky
+@dv
+# Oratio I | Prayer I
+[qv] Deus, qui ad declaranda tuæ miracula Majestatis post resurrectionem a mortuis hodie in cælos, Apostolis adstantibus, ascendisti, concede nobis tuæ pietatis auxilium: ut, secundum promissionem tuam, et tu nobiscum semper in terris, et nos tecum in cælo vivere mereamur.
+--
+O God, who, to show forth the wonders of Your Majesty, after Your resurrection from the dead ascended this day into heaven in the sight of the Apostles: grant us the help of Your loving kindness: that, according to Your promise, You may be ever with us on earth, and we may be found worthy to live with You in heaven.
+@dv
+# Antiphona et Psalmus 46 | Antiphon and Psalm 46
+A Ascendit Deus * in jubilatione. Hallelujah, hallelujah. | God is ascended * with jubilee. Hallelujah, hallelujah.
+@ps 46
+@gp
+A Ascendit Deus in jubilatione. Hallelujah, hallelujah. | God is ascended with jubilee. Hallelujah, hallelujah.
+@ky
+@dv
+# Oratio II | Prayer II
+[qv] Deus, qui ad cælos ascendens, discipulis tuis Spiritum Sanctum collaturum te dignatus es polliceri, præsta, quæsumus: ut, sicut Apostoli tui multifaria doctrinæ cælestis munera perceperunt, ita nobis quoque spiritualia dona concedas.
+--
+O God, who, ascending into heaven, deigned to promise Your disciples that You would send the Holy Spirit: grant, we pray, that as Your Apostles received the manifold gifts of heavenly teaching, so You may give spiritual gifts to us also.
+@dv
+@maghead
+A Sedes tua, Deus, * in sæculum sæculi. Hallelujah, hallelujah. | Your throne, O God, * is for ever and ever. Hallelujah, hallelujah.
+@mag
+@gp
+A Sedes tua, Deus, in sæculum sæculi. Hallelujah, hallelujah. | Your throne, O God, is for ever and ever. Hallelujah, hallelujah.
+@ky
+@dv
+# Oratio III | Prayer III
+[qt] Adesto, Domine, supplicationibus nostris: ut, sicut humani generis Salvatorem consedere tecum in tua Majestate confidimus, ita usque ad consummationem sæculi manere nobiscum, quemadmodum est pollicitus, sentiamus.
+--
+Hear our prayers, O Lord: that as we trust that the Saviour of mankind sits with You in Your Majesty, so we may feel Him abide with us, as He promised, to the end of the world.
+@dv
+# Psallenda | Psallenda
+@use ASCENDISTI
+@compl B
+@dv
+# Oratio IV | Prayer IV
+[pee] Concede, quæsumus, omnipotens Deus: ut qui hodierna die Unigenitum tuum Redemptorem nostrum ad cælos ascendisse credimus, ipsi quoque mente in cælestibus habitemus.
+--
+Grant, we pray, almighty God, that we who believe that Your Only-begotten, our Redeemer, ascended this day into heaven, may ourselves also dwell in mind in heavenly things.
+@dv
+@ky
+@tail
+
+= vesp-asc2 | In Ascensione Domini, ad Vesperas II | The Ascension, Second Vespers | p. 348 | day
+@base vesp-asc1
+! All as at First Vespers, except what follows.
+@replace Psallenda Conclusio
+# Psallenda I | Psallenda I
+Ascendo * ad Patrem meum et Patrem vestrum, Deum meum et Deum vestrum. Hallelujah.
+@use GPLA
+Ascendo ad Patrem meum et Patrem vestrum, Deum meum et Deum vestrum. Hallelujah.
+--
+I ascend * to My Father and to your Father, to My God and to your God. Hallelujah.
+@use GPEN
+I ascend to My Father and to your Father, to My God and to your God. Hallelujah.
+@compl A
+@dv
+# Oratio | Prayer
+[pee] Concede, quæsumus, omnipotens Deus: ut qui hodierna die Unigenitum tuum Redemptorem nostrum ad cælos ascendisse credimus, ipsi quoque mente in cælestibus habitemus.
+--
+Grant, we pray, almighty God, that we who believe that Your Only-begotten, our Redeemer, ascended this day into heaven, may ourselves also dwell in mind in heavenly things.
+@dv
+# Psallenda II | Psallenda II
+@use ASCENDISTI
+@compl B
+@dv
+# Oratio | Prayer
+[qt] Da, quæsumus, omnipotens Deus: illuc tuorum subsequi membra fidelium, quo Caput nostrum Principiumque processit.
+--
+Grant, we pray, almighty God, that the members of Your faithful may follow thither where our Head and Beginning has gone before.
+@dv
+@ky
+@end
+! On the weekdays that follow, until Pentecost (except the three Litany days and the feasts of Saints), the Office is as on the weekdays of the week after Low Sunday (p. 348).
