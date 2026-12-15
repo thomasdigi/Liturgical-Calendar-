@@ -19,11 +19,11 @@ describe('the Dominican Office of 1954 and 1909 (src/opold.ts)', () => {
       expect(s.latin + s.vernacular).not.toMatch(/⟦|<n>|<r>|<c>/);
     }
   });
-  it('marks lines with no translation, and has no text outside the range', () => {
+  it('marks lines with no translation, and has no text where no day of the 14 months fits', () => {
     const day = buildOldOPDay('2026-12-16', 'general', 'op1909', 'en', 'x');
     expect(day.parts.some((p) => p.sections.some((s) => s.fallback?.length))).toBe(true);
-    expect(() => buildOldOPDay('2028-01-01', 'general', 'op1954', 'en', 'x')).toThrow(/No op1954 Office/);
-    expect(oldOPHeader('2028-01-01', 'op1954').title).toBe('');
+    expect(() => buildOldOPDay('2028-02-21', 'general', 'op1954', 'en', 'x')).toThrow(/No op1954 Office/);
+    expect(oldOPHeader('2028-02-21', 'op1954').title).toBe('');
   });
   it('gives a colour from the title', () => {
     expect(colourOf('Feria III infra Hebdomadam III Adventus', '')).toBe('violet');

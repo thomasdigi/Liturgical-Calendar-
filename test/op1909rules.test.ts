@@ -62,3 +62,26 @@ describe('Dominican 1954 and 1909 in other languages', () => {
     expect(existsSync('sources/dominican-old/op1909/cs.json.gz')).toBe(false);
   });
 });
+
+describe('Dominican 1954 rules and any year', () => {
+  it('agree with the 14 months', async () => {
+    const { office1954, plain1954, TEMPORAL } = await import('../src/op1954rules.ts');
+    const days = JSON.parse(gunzipSync(readFileSync('sources/dominican-old/op1954/days.json.gz')).toString()) as Record<string, { t: string[][] }>;
+    let ok = 0;
+    for (const d of Object.keys(days)) {
+      const s = days[d].t[0][0], o = office1954(d);
+      if (TEMPORAL.test(s) && !/Sanctæ Mariæ Sabbato/.test(s) ? o.kind === 'temporal' : plain1954(s).slice(0, 10) === plain1954(o.title).slice(0, 10)) ok++;
+    }
+    expect(ok / Object.keys(days).length).toBeGreaterThan(0.97);
+  });
+  it('builds at least 90% of 2028-2032, a weekday with its own week\'s collect', async () => {
+    const { oldOPHeader, buildOldOPDay } = await import('../src/opold.ts');
+    const { addDays } = await import('../src/op1909rules.ts');
+    let ok = 0, n = 0;
+    for (let d = '2028-01-01'; d < '2033-01-01'; d = addDays(d, 1)) { n++; if (oldOPHeader(d, 'op1954').title) ok++; }
+    expect(ok / n).toBeGreaterThan(0.9);
+    const day = buildOldOPDay('2029-10-17', 'general' as never, 'op1954' as never, 'en' as never, 'x');
+    expect(day.header.title).toMatch(/XXI post/);
+    expect(day.parts.find((p) => p.id === 'lauds')!.sections.find((s) => /^Oratio/.test(s.heading.latin))!.latin).toMatch(/contínua pietáte/);
+  });
+});

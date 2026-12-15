@@ -15,6 +15,9 @@ import { HOURS, type CalendarId, type HourId, type LanguageId, type VersionId } 
 import type { DayHeader, LiturgicalColor, Section } from './parse.ts';
 import type { DayData, PartData } from './day.ts';
 import { office1909, addDays, type Office } from './op1909rules.ts';
+import { office1954, type Office1954 } from './op1954rules.ts';
+/** The versions whose days of other years are built from the 14 months, and their rules. */
+const RULES: Record<string, (d: string) => Office | Office1954> = { op1909: office1909, op1954: office1954 };
 import { easter } from './fasting.ts';
 
 export const OLD_OP = ['op1954', 'op1909'] as const;
@@ -91,55 +94,67 @@ const plainKey = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '
 /** The model a day of another year is built from (1909 only): the Office as the rules name it, and, for a day of
  *  the season, its weekday (the psalter follows the weekday). */
 const modelKey = (o: Office, date: string) => plainKey(o.title) + '|' + (o.kind === 'feast' ? '' : new Date(date).getUTCDay());
-let models: Map<string, string> | null = null;
-function modelOf(date: string): { o: Office; from: string } | null {
-  const days = load<Record<string, StoredDay>>('op1909', 'days');
+const models = new Map<string, Map<string, string>>();
+function modelOf(date: string, v: string): { o: Office; from: string; sunday?: string; own?: boolean } | null {
+  const days = load<Record<string, StoredDay>>(v, 'days');
   if (!days) return null;
-  if (!models) {
-    models = new Map();
+  const rules = RULES[v];
+  const keysOf = (o: Office, d: string) => ('keys' in o ? (o as Office1954).keys : [modelKey(o, d)]);
+  if (!models.has(v)) {
+    const m = new Map<string, string>();
     for (const d of Object.keys(days).sort()) {
       const prep = /pr(ae|æ)paratione/.test(days[d].t[0]?.[1] ?? '');
-      const o = office1909(d);
+      const o = rules(d);
       // a day the site gives only "in præparatione" holds the Office of the season, not the feast the rules name
       if (prep && o.kind === 'feast' && !FILLED.has(d)) continue;
-      const k = modelKey(o, d);
-      if (!models.has(k)) models.set(k, d);
+      for (const k of keysOf(o, d)) if (!m.has(k)) m.set(k, d);
     }
+    models.set(v, m);
   }
-  const o = office1909(date);
-  let from = models.get(modelKey(o, date));
+  const o = rules(date), m = models.get(v)!;
+  let from = keysOf(o, date).map((k) => m.get(k)).find(Boolean);
   // Christmas to the Octave of the Epiphany: the days are named alike by date, so the same date of the 14 months
   if (!from && (date.slice(5) >= '12-24' || date.slice(5) <= '01-13')) from = ['2026', '2027'].map((y) => `${y}${date.slice(4)}`).find((d) => days[d]);
-  return from ? { o, from } : null;
+  return from ? { o, from, sunday: 'collectFrom' in o && o.collectFrom ? m.get(o.collectFrom) ?? m.get(o.collectFrom.replace('epi|', 'epiN|')) : undefined, own: !!m.get(keysOf(o, date)[0]) } : null;
 }
 const FILLED = new Set<string>();
 
 /** A day of another year (1909): the model's Hours, under the day's own title and commemorations. Where the
  *  commemorations differ from the model's, the model's are left out and the day's are named in a rubric (their
  *  texts are not all in yet); a Sunday after the Octave of the Epiphany is commemorated from extra.json. */
-function builtDay(date: string): StoredDay | null {
-  const m = modelOf(date);
-  const feast = m ? null : load<{ feasts: Record<string, { h: StoredDay['h'] }> }>('op1909', 'fill')?.feasts[office1909(date).title];
+function builtDay(date: string, v: string): StoredDay | null {
+  const m = modelOf(date, v);
+  const feast = m ? null : load<{ feasts: Record<string, { h: StoredDay['h'] }> }>(v, 'fill')?.feasts[RULES[v](date).title];
   if (!m && !feast) return null;
-  const days = load<Record<string, StoredDay>>('op1909', 'days')!;
-  if (!m) { const o = office1909(date); const t = [[o.title, o.rank], ...o.commemorations.map((c) => [`Commemoratio: ${c}`])]; return { t, tv: t, h: feast!.h }; }
+  const days = load<Record<string, StoredDay>>(v, 'days')!;
+  if (!m) { const o = RULES[v](date); const t = [[o.title, o.rank], ...o.commemorations.map((c) => [`Commemoratio: ${c}`])]; return { t, tv: t, h: feast!.h }; }
   const model = days[m.from];
-  const t = [[m.o.title, m.o.rank], ...m.o.commemorations.map((c) => [`Commemoratio: ${c}`])];
-  const same = JSON.stringify(office1909(m.from).commemorations) === JSON.stringify(m.o.commemorations);
+  // the title: for 1954, a day of the season keeps the site's own wording (the rules' titles are only near it)
+  const head = v === 'op1954' && m.o.kind !== 'feast' && m.own ? model.t[0] : [m.o.title, m.o.rank];
+  const t = [head, ...m.o.commemorations.map((c) => [`Commemoratio: ${c}`])];
+  const same = JSON.stringify(RULES[v](m.from).commemorations) === JSON.stringify(m.o.commemorations);
   const h: StoredDay['h'] = {};
   for (const [hour, ids] of Object.entries(model.h) as [HourId, string[]][]) {
     if (same || (hour !== 'lauds' && hour !== 'vespers')) { h[hour] = ids; continue; }
-    const la = load<Store>('op1909', 'la')!;
+    const la = load<Store>(v, 'la')!;
     const keep = ids.filter((id) => !/^Commemorati/.test(la[id]?.[0]?.[0] ?? ''));
     const at = keep.findIndex((id) => /^Conclusio/.test(la[id]?.[0]?.[0] ?? ''));
-    const add = m.o.commemorations.map((c) => commemoration(c, hour)).filter(Boolean) as string[];
+    const add = m.o.commemorations.map((c) => commemoration(c, hour, v)).filter(Boolean) as string[];
     keep.splice(at < 0 ? keep.length : at, 0, ...add);
     h[hour] = keep;
+  }
+  // a weekday built from another week's: this week's collect, from its Sunday (1954)
+  if (m.sunday && !m.own) {
+    const la = load<Store>(v, 'la')!, sun = days[m.sunday];
+    for (const hour of Object.keys(h) as HourId[]) {
+      const sOr = (sun.h[hour] ?? []).find((id) => /^Oratio/.test(la[id]?.[0]?.[0] ?? ''));
+      if (sOr && hour !== 'prime' && hour !== 'compline') h[hour] = h[hour]!.map((id) => (/^Oratio/.test(la[id]?.[0]?.[0] ?? '') ? sOr : id));
+    }
   }
   // a model from another season brings that season's end of the Incipit: Allelúia, or (Septuagesima to Holy Saturday) Laus tibi Dómine
   const e = easter(+date.slice(0, 4)), sept = addDays(e, -63), lent = date >= sept && date < e;
   if (lent !== (m.from >= addDays(easter(+m.from.slice(0, 4)), -63) && m.from < easter(+m.from.slice(0, 4)))) {
-    const la = load<Store>('op1909', 'la')!, en = load<Store>('op1909', 'en')!;
+    const la = load<Store>(v, 'la')!, en = load<Store>(v, 'en')!;
     const ends: [string, string][] = lent
       ? [['<span class="initial">L</span>aus tibi Dómine, Rex ætérnæ glóriæ.', '<span class="initial">P</span>raise be to thee, O Lord, King of eternal glory.']]
       : [['<span class="initial">A</span>llelúia.', '<span class="initial">A</span>lleluia.']];
@@ -158,18 +173,18 @@ function builtDay(date: string): StoredDay | null {
 }
 
 /** A commemoration block (made into the stores): the Sunday's texts from extra.json, else a rubric naming it. */
-function commemoration(title: string, hour: HourId): string {
-  const la = load<Store>('op1909', 'la')!, en = load<Store>('op1909', 'en')!;
-  const id = `x-${plainKey(title)}-${hour}`;
+function commemoration(title: string, hour: HourId, v: string): string {
+  const la = load<Store>(v, 'la')!, en = load<Store>(v, 'en')!;
+  const id = `x-${plainKey(title)}-${hour}`; // one store per version: no clash
   if (la[id]) return id;
-  const extra = (load<{ sundaysAfterEpiphany: Record<string, { la: Record<string, string>; en: Record<string, string> }> }>('op1909', 'extra'))?.sundaysAfterEpiphany?.[title];
+  const extra = (load<{ sundaysAfterEpiphany: Record<string, { la: Record<string, string>; en: Record<string, string> }> }>(v, 'extra'))?.sundaysAfterEpiphany?.[title];
   const rub = (s: string) => `<span class="rubric">${s}</span>`;
   if (extra) {
     const part = (x: Record<string, string>, head: string, pray: string) => [[head, ['', `${rub('Ant.')} ${hour === 'lauds' ? x.benedictus : x.magnificat}`, `${rub('℣.')} ${hour === 'lauds' ? 'Dominus regnavit.' : 'Dirigatur Domine oratio mea.'}`, pray, x.oratio, `${rub('℟.')} Amen.`]]] as Segs;
     la[id] = part(extra.la, 'Commemoratio', 'Orémus.');
     en[id] = part(extra.en, 'Commemoration', 'Let us pray.');
-  } else if (commemFound(title, hour)) {
-    const [a, b] = commemFound(title, hour)!;
+  } else if (commemFound(title, hour, v)) {
+    const [a, b] = commemFound(title, hour, v)!;
     la[id] = a; en[id] = b;
   } else {
     la[id] = [['Commemoratio', [rub(`Commemoratio: ${title}`)]]];
@@ -182,38 +197,39 @@ const COMMON_WORDS = new Set(['sancti', 'sanct', 'beati', 'virgi', 'martyr', 'co
 /** The distinctive names in a title (first 5 letters of each long word): "SS. Quirici et Julittæ MM." → quiri, julit. */
 const names = (title: string) => (title.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/æ/g, 'ae').match(/[a-z]{5,}/g) ?? [])
   .map((w) => w.slice(0, 5)).filter((w) => !COMMON_WORDS.has(w));
-let commIndex: { hour: string; id: string; text: string }[] | null = null;
+const commIndexes = new Map<string, { hour: string; id: string; text: string }[]>();
 /** A saint's commemoration at Lauds or Vespers, from the 14 months: a "Commemoratio" block whose prayer names the
  *  saint; else the antiphon of the Benedictus or Magnificat and the prayer of the saint's own feast day. */
-function commemFound(title: string, hour: HourId): [Segs, Segs] | null {
-  const days = load<Record<string, StoredDay>>('op1909', 'days')!, la = load<Store>('op1909', 'la')!, en = load<Store>('op1909', 'en')!;
-  if (/^Dominica/.test(title)) {
-    // a Sunday: the first commemoration on a day of the 14 months that commemorates the same Sunday
+function commemFound(title: string, hour: HourId, v: string): [Segs, Segs] | null {
+  const days = load<Record<string, StoredDay>>(v, 'days')!, la = load<Store>(v, 'la')!, en = load<Store>(v, 'en')!;
+  if (/^(Dominica|Feria|Sabbato|In Vigilia)/.test(title)) {
+    // a day of the season: the commemoration on a day of the 14 months that commemorates the same day
     for (const d of Object.keys(days)) {
-      if (office1909(d).commemorations[0] !== title) continue;
+      if (RULES[v](d).commemorations[0] !== title) continue;
       const id = (days[d].h[hour] ?? []).find((x) => /^Commemorati/.test(la[x]?.[0]?.[0] ?? ''));
       if (id) return [la[id], en[id] ?? la[id]];
     }
-    return ownDay(title, hour);
+    return ownDay(title, hour, v);
   }
   const ns = names(title);
   if (!ns.length) return null;
+  let commIndex = commIndexes.get(v)!;
   if (!commIndex) {
-    commIndex = [];
+    commIndex = []; commIndexes.set(v, commIndex);
     for (const d of Object.keys(days)) for (const hr of ['lauds', 'vespers'] as const) for (const id of days[d].h[hr] ?? [])
       if (/^Commemorati/.test(la[id]?.[0]?.[0] ?? '')) commIndex.push({ hour: hr, id, text: plainKey(la[id][0][1].join(' ')).replace(/ae/g, 'e') });
   }
   const hit = (text: string) => ns.every((n) => text.includes(n.replace(/ae/g, 'e')));
   const c = commIndex.find((x) => x.hour === hour && hit(x.text)) ?? commIndex.find((x) => hit(x.text));
   if (c) return [la[c.id], en[c.id] ?? la[c.id]];
-  return ownDay(title, hour);
+  return ownDay(title, hour, v);
 }
 
 /** A commemoration made from the day's own Office in the 14 months: the antiphon of the Benedictus (Lauds) or of
  *  the Magnificat (Vespers), and the prayer. */
-function ownDay(title: string, hour: HourId): [Segs, Segs] | null {
-  const days = load<Record<string, StoredDay>>('op1909', 'days')!, la = load<Store>('op1909', 'la')!, en = load<Store>('op1909', 'en')!;
-  const own = Object.keys(days).find((d) => !FILLED.has(d) && plainKey(office1909(d).title) === plainKey(title));
+function ownDay(title: string, hour: HourId, v: string): [Segs, Segs] | null {
+  const days = load<Record<string, StoredDay>>(v, 'days')!, la = load<Store>(v, 'la')!, en = load<Store>(v, 'en')!;
+  const own = Object.keys(days).find((d) => !FILLED.has(d) && plainKey(RULES[v](d).title) === plainKey(title));
   if (!own) return null;
   const ids = days[own].h[hour] ?? [];
   const canticle = ids.find((id) => /Benedictus|Magnificat/.test(la[id]?.[0]?.[0] ?? ''));
@@ -230,7 +246,7 @@ function ownDay(title: string, hour: HourId): [Segs, Segs] | null {
 
 /** The day's header for the month view; a day outside the stored range has an empty title. */
 export function oldOPHeader(date: string, version: string): DayHeader {
-  const day = load<Record<string, StoredDay>>(version, 'days')?.[date] ?? (version === 'op1909' ? builtDay(date) : null);
+  const day = load<Record<string, StoredDay>>(version, 'days')?.[date] ?? (RULES[version] ? builtDay(date, version) : null);
   return day ? header(day.t) : { title: '', rank: '', color: 'white', commemorations: [] };
 }
 
@@ -244,7 +260,7 @@ export function oldOPRange(version: string): { first: string; last: string } | n
 
 export function buildOldOPDay(date: string, calendar: CalendarId, version: VersionId, lang: LanguageId, office: string): DayData {
   const days = load<Record<string, StoredDay>>(version, 'days');
-  const day = days?.[date] ?? (version === 'op1909' ? builtDay(date) : undefined);
+  const day = days?.[date] ?? (RULES[version] ? builtDay(date, version) : undefined);
   if (!day) throw Object.assign(new Error(`No ${version} Office for ${date}`), { code: 'ENOENT' });
   const la = load<Store>(version, 'la')!;
   const ve = (lang === 'en' ? load<Store>(version, 'en') : load<Store>(version, lang)) ?? load<Store>(version, 'en')!;

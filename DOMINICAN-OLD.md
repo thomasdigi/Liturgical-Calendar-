@@ -138,3 +138,21 @@ the same languages from DO; the commemorations put together for other years (ste
 5. **Test** against the Ordos of 1912 and 1915 and against the 14 months; then the app uses it for every year.
 
 Size: several sessions; the rules (2) are most of the work. Step 1 can start with the sources above.
+
+## 1954 for any year (15 Dec)
+
+The site's "1954" uses the classes of the 1960 rubrics (I–IV), but keeps the Order's older feasts (Duplex,
+Semiduplex, Simplex) even on the ferias of Lent and the Ember days. `src/op1954rules.ts` reads its calendar from the 14
+months themselves (a feast seen only as a commemoration gets the class the site's wording implies, or the 1909
+calendar's) and applies 1960-style precedence; `scripts/op1954check.ts` compares: 426 of 426 days agree on the Office
+and on the commemorations. The rules were inferred from those same days, so other years are the real test (check).
+DO's own Dominican 1962 calendar was tried first and agreed on only 307 of 426 days.
+
+A day of another year is built as for 1909, from a day of the 14 months with the same Office (`src/opold.ts`). A
+weekday with no texts of its own (after the Epiphany, Septuagesima, Eastertide, after Pentecost) that the 14 months
+lack is taken from another week's same weekday, with the collect of its own week's Sunday; the readings of Matins are
+then another week's (check). Sundays after the Epiphany left over in November use the January ones and back.
+2028–2032: 1713 of 1827 days (93.8%). Missing: Lent and Advent weekdays the 14 months do not have (each has its own
+texts), and a few II-class feasts the 14 months show only as commemorations (St Thomas Aquinas, St Mark, St James,
+the Immaculate Heart, the Seven Founders, St Peter Damian) when they fall on a weekday.
+
