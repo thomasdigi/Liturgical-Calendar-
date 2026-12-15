@@ -27,6 +27,10 @@ export function ambrosianVespers(iso, has = () => true) {
   const md = iso.slice(5), weekday = `vesp-${wd}`;
   const feast = { '12-24': 'vesp-nat1', '12-25': 'vesp-nat2' }[md];
   if (feast && has(feast)) return { id: feast, note: NOTES[feast] ?? [] };
+  // The saints' own Vespers (Proper of the Saints): on the feast, even on a Sunday; First Vespers on the eve, unless
+  // the eve is a Sunday (the Sunday keeps its Vespers: check).
+  const own = SAINTS_OWN[md];
+  if (own && has(own[0]) && !(own[1] === 'eve' && wd === 0)) return { id: own[0], note: NOTES[own[0]] ?? [] };
   const adv1 = sundayFrom(utc(y, 11, 12)), s6 = adv1 + 35 * DAY; // Sunday VI is 17-23 December
   // The ferias "de Exceptato" are said in week VI, or in week V when Christmas falls on a Tuesday or Wednesday (p. 85).
   const xmas = new Date(utc(y, 12, 25)).getUTCDay(), excWeek = xmas === 2 || xmas === 3 ? 5 : 6;
@@ -48,6 +52,11 @@ export function ambrosianVespers(iso, has = () => true) {
   if (!id) { const c = saintCommon(t, has); if (c) return c; }
   return { id: weekday, note: name ? [`The proper Vespers of ${name} are not here yet: these are the weekday Vespers of the psalter.`] : [] };
 }
+
+/** The evenings with Vespers from the Proper of the Saints: MM-DD → [id, 'eve' (First Vespers) or 'day']. */
+const SAINTS_OWN = {
+  '12-06': ['vesp-s1207a', 'eve'], '12-07': ['vesp-s1207', 'day'], '12-08': ['vesp-s1208', 'day'],
+};
 
 // Notes shown above some Offices when the date chooses them.
 const NOTES = {

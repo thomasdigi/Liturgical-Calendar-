@@ -1,0 +1,267 @@
+// The Proper of the Saints (Liber Vesperalis, pp. 506 on): the great feasts first. Made by the scripted method
+// (AMBROSIAN-PLAN.md): text from scripts/py/ambtext.py and the page images, English partly from scripts/py/amben.py.
+§ Proprium Sanctorum | The Proper of the Saints
+
+// The Ordination of St Ambrose, 7 December (pp. 541–547).
+@def AMB1207_HYMN
+# Hymnus | Hymn
+Nostrum parentem maximum
+Canamus omnes, turbidas
+Qui fluctuantis sæculi
+Terris procellas expulit.
+Puer quiescit; floreis
+Apes labellis insident;
+Mellis magistræ melleum
+Signant ducem facundiæ.
+Parvam, futuri præscius,
+Dextram coli vult osculis;
+Vix dum solutus fasciis
+Quærit tiaræ tænias.
+Infans locutus, Insubrum
+Ambrosio fert infulam;
+Hanc fugit: at semper fugam
+Honos fefellit obvius.
+Velat sacrata denique
+Doctum tiara verticem;
+Ceu tectus ora casside,
+Bellum minatur Ario.
+Non sceptra concussus timet,
+Non imperantem fœminam:
+Temploque, clausis postibus,
+Arcet cruentum Cæsarem.
+Sordes fluentis abluit
+Aurelii cælestibus;
+Fide coæquans Martyres,
+Invenit artus Martyrum.
+Jam nunc furentem Tartari
+Lupum flagello submove;
+Quem Pastor olim rexeris,
+Gregem tuere jugiter.
+Deo Patri sit gloria,
+Ejusque soli Filio,
+Cum Spiritu Paraclito
+Nunc et per omne sæculum.
+Amen.
+--
+~
+@dv
+@enddef
+
+@def AMB1207_REST
+# Psalmi | The Psalms
+A Tu es Sacerdos * in æternum secundum ordinem Melchisedech. | You are a priest * for ever according to the order of Melchisedech.
+@ps 109
+@ps 133
+@ps 116
+@gp
+A Tu es Sacerdos in æternum secundum ordinem Melchisedech. | You are a priest for ever according to the order of Melchisedech.
+@ky
+@dv
+# Oratio I | Prayer I
+Deus, mundi auctor et conditor, qui hodiernæ festivitatis diem beati Ambrosii Sacerdotis electione consecrasti, præsta populo tuo: ut, cujus annua celebritate devotis exsultat obsequiis, ejus patrocinio tuæ pietatis consequatur auxilium. Per Dominum.
+--
+~
+@dv
+# Antiphona et Psalmus 118 | Antiphon and Psalm 118
+A Ordinatione tua, * Domine, permanet dies: quia omnia serviunt tibi. | By your ordinance, * O Lord, the day goes on: for all things serve you.
+@ps 118:89-96
+@gp
+A Ordinatione tua, Domine, permanet dies: quia omnia serviunt tibi. | By your ordinance, O Lord, the day goes on: for all things serve you.
+@ky
+@dv
+# Oratio II | Prayer II
+Omnipotens sempiterne Deus, qui Ecclesiam tuam beati Sacerdotis tui Ambrosii, et Pontificatus officio et fidei munere sublimasti, tribue supplicibus tuis: ut, quidquid contagione peccati contractum est, ipso pro nobis intercedente, solvatur. Per Dominum.
+--
+~
+@dv
+@maghead
+A Posui * adjutorium super potentem, et exaltavi eum: dicit Dominus. | I have laid help * upon one that is mighty, and have exalted him, says the Lord.
+@mag
+@gp
+A Posui adjutorium super potentem, et exaltavi eum: dicit Dominus. | I have laid help upon one that is mighty, and have exalted him, says the Lord.
+@ky
+@dv
+# Oratio III | Prayer III
+Æterne, omnipotens Deus, qui beatum Ambrosium, tui nominis Confessorem, non solum huic Ecclesiæ, sed omnibus per mundum diffusis Ecclesiis Doctorem dedisti, præsta: ut, quod ille Divino afflatus Spiritu docuit, nostris jugiter stabiliatur in cordibus; et, quem Patronum, te donante, amplectimur, eum apud tuam misericordiam defensorem habeamus. Per Dominum… in unitate ejusdem…
+--
+~
+@dv
+# Psallenda | Psallenda
+Exaltent eum * in ecclesia plebis, et in cathedra seniorum laudent eum.
+@use GPLA
+Exaltent eum in ecclesia plebis, et in cathedra seniorum laudent eum.
+--
+Let them exalt him * in the church of the people, and praise him in the chair of the ancients.
+@use GPEN
+Let them exalt him in the church of the people, and praise him in the chair of the ancients.
+
+@use SANCTI_TUI
+@dv
+# Oratio IV | Prayer IV
+Deus, qui beatum Ambrosium Pontificem Sanctorum meritis coæquasti: concede propitius: ut, qui Ordinationis ejus festa percolimus, vitæ quoque imitemur exempla. Per Dominum.
+--
+~
+@dv
+@ky
+@enddef
+
+= vesp-s1207a | Ordinationis S. Ambrosii, ad Vesperas I | The Ordination of St Ambrose, First Vespers | pp. 541–545 | eve
+@open
+@copy vesp-c-apost1 Lucernarium Hymnus
+@use AMB1207_HYMN
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Disposui * testamentum electis meis, juravi David servo meo: * Præparabo et ædificabo in sæculum sæculi sedem tuam.
+℣. Pronuntiabo veritatem tuam in ore meo, quoniam dixisti. * Præparabo et ædificabo in sæculum sæculi sedem tuam.
+℟. Disposui testamentum electis meis, juravi David servo meo: præparabo et ædificabo in sæculum sæculi sedem tuam.
+--
+℟. I have made a covenant * with my elect, I have sworn to David my servant: * I will prepare and build up your throne for ever and ever.
+℣. I will show forth your truth with my mouth, for you have said it. * I will prepare and build up your throne for ever and ever.
+℟. I have made a covenant with my elect, I have sworn to David my servant: I will prepare and build up your throne for ever and ever.
+@dv
+@use AMB1207_REST
+@tail
+
+= vesp-s1207 | Ordinationis S. Ambrosii, ad Vesperas II | The Ordination of St Ambrose, Second Vespers | pp. 545–547 | day
+@open
+@use LUC_EXORTUM
+@dv
+# Antiphona in choro | Antiphon in choir
+A Sicut fui * cum Moyse, ita ero tecum, dicit Dominus: confortare populum meum, ne timeas: ecce Dominus, Deus tuus, ante te est, et non te derelinquet. | ~
+@dv
+@use AMB1207_HYMN
+# Responsorium in choro | Responsory in choir
+℟. Dignum * te Sacerdotem sibi omnipotens Deus elegit æterno pro nomine: et merito dignam * In te contulit gloriam Christus Dominus.
+℣. Bonitatem fecisti cum servo tuo, Domine: bonitatem et disciplinam et scientiam. * In te contulit gloriam Christus Dominus.
+℟. Dignum te Sacerdotem sibi omnipotens Deus elegit æterno pro nomine: et merito dignam in te contulit gloriam Christus Dominus.
+--
+~
+@dv
+@use AMB1207_REST
+! The commemoration of the Immaculate Conception (p. 547):
+# Psallenda | Psallenda
+Hodie * egressa est Virgo de radice Jesse: hodie, sine ulla peccati labe, concepta est Maria: hodie contritum est ab ea caput serpentis antiqui. Hallelujah.
+@use GPLA
+Hodie egressa est Virgo de radice Jesse: hodie, sine ulla peccati labe, concepta est Maria: hodie contritum est ab ea caput serpentis antiqui. Hallelujah.
+--
+~
+@compl B
+@dv
+# Oratio | Prayer
+Deus, qui per immaculatam Virginis Conceptionem dignum Filio tuo habitaculum præparasti: quæsumus; ut, qui ex morte ejusdem Filii tui prævisa, eam ab omni labe præservasti, nos quoque mundos ejus intercessione ad te pervenire concedas. Per eumdem.
+--
+O God, Who by the Immaculate Conception of the Virgin, prepared a worthy dwelling for Your Son, and Who, by Your Son’s death, foreseen by You, preserved her from all taint, grant, we beseech You, through her intercession, that we too may come to You unstained by sin. Through the same.
+@dv
+@ky
+@tail
+
+// The Immaculate Conception, 8 December (pp. 549–553).
+= vesp-s1208 | In Festo Immaculatæ Conceptionis B. M. V., ad Vesperas II | The Immaculate Conception, Second Vespers | pp. 549–553 | day
+@open
+! If First Vespers are to be said, all is taken from Second Vespers, leaving out the antiphon in choir and repeating the Responsory in choir in the manner of the Responsory with the Boys (p. 549). On 7 December the Second Vespers of St Ambrose are said, with a commemoration of this feast (p. 547).
+@copy vesp-0 Lucernarium Hymnus
+# Antiphona in choro | Antiphon in choir
+A Ego * ex ore Altissimi prodivi, primogenita ante omnem creaturam. Deus enim creavit me in justitia, et apprehendit manum meam, et servavit me. | I came out * of the mouth of the most High, the firstborn before all creatures. For God created me in justice, and took me by the hand, and preserved me.
+@dv
+# Hymnus | Hymn
+O Virgo sole purior
+Conceptu in ipso prodiens:
+Sic te salutat credita
+Petro docenti Ecclesia.
+Te ne cruentus læserit
+Serpens veneno originis
+Trino dicatum Numini
+Sponsam, Parentem, Filiam?
+Non hoc sonant Altissimi
+Coæva culpæ oracula:
+Invicta surget Fœmina
+Hostile quæ terat caput.
+Recepta ab ævo in Virginem
+Non hoc docent præsagia:
+Arca salutis naufrago
+Mundo superstes unica,
+Rorans adusta in area
+Vellus, ligustrum promicans
+Inter rubeta, in montibus
+Fundata sanctis civitas.
+Sic labis omnis integram
+Te sæcla tradunt conscia;
+Sic Præsulum, sic gentium
+Vota triumphant dogmate.
+Qua sol refulget, obsequens
+Se flectit orbis Judici:
+Assueta, Virgo, laureis
+Hoc junge sertum pristinis.
+Ab angue vinci nescia,
+Defende ab angue filios;
+Quacumque luctans ingruit,
+Victrice planta contere.
+Jesu, tibi, qui Virginis
+Immaculatæ es Filius,
+Cum Patre et Almo Spiritu,
+Sit sempiterna gloria.
+Amen.
+--
+~
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Hortus conclusus * soror mea sponsa, hortus conclusus, fons signatus. * Emissiones tuæ Paradisus, o Maria.
+℣. Aperi mihi, soror mea, amica mea, columba mea, Immaculata mea. * Emissiones tuæ Paradisus, o Maria.
+℟. Hortus conclusus soror mea sponsa, hortus conclusus, fons signatus. Emissiones tuæ Paradisus, o Maria.
+--
+℟. A garden enclosed * is my sister, my spouse, a garden enclosed, a fountain sealed up. * Your plants are a paradise, O Mary.
+℣. Open to me, my sister, my love, my dove, my undefiled. * Your plants are a paradise, O Mary.
+℟. A garden enclosed is my sister, my spouse, a garden enclosed, a fountain sealed up. Your plants are a paradise, O Mary.
+@dv
+# Psalmi | The Psalms
+A Gloriosa * dicta sunt de te, Civitas Dei: fundavit te Dominus in montibus sanctis. | Glorious things * are said of you, O city of God: the Lord has founded you on the holy mountains.
+@ps 86
+@ps 133
+@ps 116
+@gp
+A Gloriosa dicta sunt de te, Civitas Dei: fundavit te Dominus in montibus sanctis. | Glorious things are said of you, O city of God: the Lord has founded you on the holy mountains.
+@ky
+@dv
+# Oratio I | Prayer I
+Deus, qui per immaculatam Virginis Conceptionem dignum Filio tuo habitaculum præparasti: quæsumus; ut, qui ex morte ejusdem Filii tui prævisa, eam ab omni labe præservasti, nos quoque mundos ejus intercessione ad te pervenire concedas. Per eumdem.
+--
+O God, Who by the Immaculate Conception of the Virgin, prepared a worthy dwelling for Your Son, and Who, by Your Son’s death, foreseen by You, preserved her from all taint, grant, we beseech You, through her intercession, that we too may come to You unstained by sin. Through the same.
+@dv
+# Antiphona et Psalmus 44 | Antiphon and Psalm 44
+A Diffusa est gratia * in Conceptione ejus; et speciosa apparuit inter filias hominum. | ~
+@ps 44
+@gp
+A Diffusa est gratia in Conceptione ejus; et speciosa apparuit inter filias hominum. | ~
+@ky
+@dv
+# Oratio II | Prayer II
+Omnipotens sempiterne Deus, qui tantam Mariæ gratiam contulisti ad vincendum ex omni parte peccatum, ut ex ipso etiam Adam, in quo omnes peccaverunt, sola sine labe gigneretur, nostrorum, quæsumus, ablue maculas peccatorum, et præsta: ut in posterum sancti et immaculati, in conspectu tuo, in charitate inveniri mereamur. Per Dominum.
+--
+~
+@dv
+@maghead
+A Tota pulchra es, * Maria: et macula originalis non est in te. Hallelujah. | ~
+@mag
+@gp
+A Tota pulchra es, Maria: et macula originalis non est in te. Hallelujah. | ~
+@ky
+@dv
+# Oratio III | Prayer III
+Totius misericordiæ Deus, qui redempturus mundum, operationem tuam a Maria inchoasti, ut per quam salus omnibus parabatur, eadem prima, ac modo prorsus singulari, fructum salutis hauriret ex pignore, concede propitius: ut, Immaculatam Genitricis tuæ Conceptionem venerantes, et ab omnium peccatorum maculis mereamur emundari, et, per viam semper tibi placitam, ad æternam valeamus salutem pervenire. Qui vivis.
+--
+~
+@dv
+# Psallenda | Psallenda
+Hodie * egressa est Virgo de radice Jesse: hodie, sine ulla peccati labe, concepta est Maria: hodie contritum est ab ea caput serpentis antiqui. Hallelujah.
+@use GPLA
+Hodie egressa est Virgo de radice Jesse: hodie, sine ulla peccati labe, concepta est Maria: hodie contritum est ab ea caput serpentis antiqui. Hallelujah.
+--
+~
+@compl B
+@dv
+# Oratio IV | Prayer IV
+Bonorum omnium largitor Deus, qui Beatam Virginem Mariam, ut Mater esset Filii tui, in ipsa sua Conceptione, et serpentis caput conterere, et gratia plenam esse dedisti, piissima ejus nobis intercessione concede: ut, de antiquo hoste semper triumphantes, in via immaculata jugiter ambulemus. Per eumdem Dominum.
+--
+~
+@dv
+@ky
+@tail
