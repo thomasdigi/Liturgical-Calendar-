@@ -58,7 +58,7 @@ function dropCommemorations(html: string): string {
  * (3rd). DO's files for them carry "Credo" from its older rubrics. Only the Creed of a votive Mass of the
  * 1st class (n. 475 b), such as the Mass at the consecration of a church, is kept. Other versions are DO's.
  */
-const NO_CREDO_1960 = new Set(['bvm-advent', 'bvm-christmas', 'bvm-lent', 'bvm-easter', 'bvm-pentecost', 'pope', 'first-friday', 'first-saturday']);
+const NO_CREDO_1960 = new Set(['bvm-advent', 'bvm-christmas', 'bvm-lent', 'bvm-easter', 'bvm-pentecost', 'pope', 'bishop', 'wedding-anniversary', 'first-friday', 'first-saturday']);
 
 /**
  * The Gloria in votive Masses (1962): votive Masses of the 4th class have none, except those of the

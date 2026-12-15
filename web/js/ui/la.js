@@ -480,6 +480,8 @@ export default {
  "Feria of the IV class.": "Feria IV classis.",
  "For programs: every calendar and text is also published as plain data.": "Pro programmatibus: omne calendarium et omnis textus etiam ut data simplicia eduntur.",
  "For the Pope: the anniversary of his election": "Pro Papa: in anniversario electionis eius",
+ "For the Bishop: the anniversary of his election or consecration": "In anniversario electionis aut consecrationis Episcopi",
+ "On the 25th or 50th anniversary of marriage": "In 25° et 50° anniversario a celebratione matrimonii",
  "For the Propagation of the Faith": "Pro propagatione fidei",
  "Funeral Mass": "Missa exsequialis",
  "Golden number": "Numerus aureus",

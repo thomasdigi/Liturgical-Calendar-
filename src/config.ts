@@ -258,6 +258,8 @@ export const VOTIVE_MASSES = [
   { id: 'thanksgiving', group: 'needs', label: 'Of thanksgiving', do: 'Gratiae', date: '2026-09-09' },
   { id: 'propaganda', group: 'votive', label: 'For the Propagation of the Faith', do: 'Propaganda', date: '2026-09-09' },
   { id: 'pope', group: 'votive', label: 'For the Pope: the anniversary of his election', do: 'Coronatio', date: '2026-09-09' },
+  { id: 'bishop', group: 'votive', label: 'For the Bishop: the anniversary of his election or consecration', do: 'AnnivEpiscopi', date: '2026-09-09' },
+  { id: 'wedding-anniversary', group: 'votive', label: 'On the 25th or 50th anniversary of marriage', do: 'AnnivMatrimonii', date: '2026-09-09' },
   // First Friday and First Saturday (the Mass of the feast, 1962 Missal; page opened from the calendar)
   { id: 'first-friday', group: 'first', label: 'First Friday: the Sacred Heart of Jesus', date: '2026-06-12' },
   { id: 'first-saturday', group: 'first', label: 'First Saturday: the Immaculate Heart of Mary', date: '2026-08-22' },

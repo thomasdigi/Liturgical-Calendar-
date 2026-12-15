@@ -480,6 +480,8 @@ export default {
  "Feria of the IV class.": "Féria de IV classe.",
  "For programs: every calendar and text is also published as plain data.": "Para programas: cada calendário e cada texto também é publicado como dados simples.",
  "For the Pope: the anniversary of his election": "Pelo Papa: aniversário da sua eleição",
+ "For the Bishop: the anniversary of his election or consecration": "Pelo Bispo: aniversário da sua eleição ou sagração",
+ "On the 25th or 50th anniversary of marriage": "No 25.º ou 50.º aniversário de matrimónio",
  "For the Propagation of the Faith": "Pela propagação da fé",
  "Funeral Mass": "Missa exequial",
  "Golden number": "Número áureo",
