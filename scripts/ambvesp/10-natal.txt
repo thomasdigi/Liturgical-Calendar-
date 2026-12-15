@@ -693,3 +693,163 @@ May the glorious confession of Your blessed Bishop Silvester protect us, we pray
 @dv
 @ky
 @tail
+
+@def DEUS_SALUTIS
+[qt] Deus, qui salutis æternæ, Beatæ Mariæ virginitate fœcunda, humano generi præmia præstitisti: tribue, quæsumus: ut ipsam pro nobis intercedere sentiamus, per quam meruimus Auctorem vitæ suscipere Dominum nostrum Jesum Christum Filium tuum.
+--
+O God, who by the fruitful virginity of blessed Mary bestowed on mankind the rewards of eternal salvation: grant, we pray, that we may feel her intercession for us, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, Your Son.
+@enddef
+
+= vesp-s0101 | In Circumcisione Domini | The Circumcision of the Lord | pp. 124–128 | both
+@open
+! First Vespers are said on 31 December; the book says that Second Vespers, on 1 January, are all as here.
+@luc 0
+@dv
+@use LAETAMINI
+@dv
+@copy vesp-nat1 Hymnus Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Domine, libera nos in manu tua; et adjuva non habentes auxilium * Præter te, Deus Israel.
+℣. Quoniam non adoravimus Deum alienum. * Præter te, Deus Israel.
+--
+℟. O Lord, deliver us by Your hand; and help us who have no helper * But You, O God of Israel.
+℣. For we have not worshipped a strange god. * But You, O God of Israel.
+# Psalmi | The Psalms
+A Omnes dii gentium * dæmonia: Deus autem noster cælos fecit. | All the gods of the Gentiles * are devils: but our God made the heavens.
+@ps 95
+@ps 133
+@ps 116
+@gp
+A Omnes dii gentium dæmonia: Deus autem noster cælos fecit. | All the gods of the Gentiles are devils: but our God made the heavens.
+@ky
+@dv
+# Oratio I | Prayer I
+[pd] Omnipotens sempiterne Deus, qui mensæ tuæ participes a diabolico jubes abstinere convivio: da, quæsumus, plebi tuæ: ut, gustu mortiferæ profanitatis abjecto, puris mentibus ad epulas æternæ salutis accedat.
+--
+Almighty, everlasting God, who bid those who share Your table to keep away from the banquet of the devil: grant, we pray, to Your people, that, casting off the taste of deadly profaneness, they may come with pure minds to the feast of eternal salvation.
+A Confundantur omnes * qui adorant idola, qui gloriantur in simulacris suis. | Let them all be confounded * who adore idols, who glory in their images.
+@ps 96
+@gp
+A Confundantur omnes qui adorant idola, qui gloriantur in simulacris suis. | Let them all be confounded who adore idols, who glory in their images.
+@ky
+@dv
+# Oratio II | Prayer II
+[qt] Deus, qui nobis nati Salvatoris diem celebrare concedis octavum: fac nos, quæsumus, ejus perpetua divinitate muniri, cujus carnali sumus commercio reparati.
+--
+O God, who grant us to keep the eighth day of the birth of our Saviour: make us, we pray, to be defended by His everlasting Godhead, by whose sharing of our flesh we have been restored.
+@dv
+@maghead
+A Domine, * in civitate tua imagines ipsorum ad nihilum rediges. | O Lord, * in Your city You shall bring their images to nothing.
+@mag
+@gp
+A Domine, in civitate tua imagines ipsorum ad nihilum rediges. | O Lord, in Your city You shall bring their images to nothing.
+@ky
+@dv
+# Oratio III | Prayer III
+[qt] Omnipotens sempiterne Deus, qui in tuo Unigenito novam creaturam nos tibi esse fecisti: custodi opera misericordiæ tuæ, et ab omnibus nos maculis vetustatis emunda: ut per auxilium gratiæ tuæ, in illius inveniamur forma in quo tecum est nostra substantia.
+--
+Almighty, everlasting God, who in Your Only-begotten made us a new creature for Yourself: keep the works of Your mercy, and cleanse us from every stain of the old life: that by the help of Your grace we may be found in the form of Him in whom our nature is with You.
+@dv
+# Psallenda I | Psallenda I
+Tua est potentia, * tuum regnum, Domine; tu es super omnes deos: libera nos in manu tua.
+@use GPLA
+Tua est potentia, tuum regnum, Domine; tu es super omnes deos: libera nos in manu tua.
+--
+Yours is the power, * Yours the kingdom, O Lord; You are above all gods: deliver us by Your hand.
+@use GPEN
+Yours is the power, Yours the kingdom, O Lord; You are above all gods: deliver us by Your hand.
+@compl A
+@dv
+# Oratio IV | Prayer IV
+@use DEUS_SALUTIS
+
+@dv
+# Psallenda II | Psallenda II
+Virgo hodie fidelis, * etsi Verbum genuit incarnatum, Virgo mansit et post partum. Quem laudantes omnes dicimus: Benedicta tu in mulieribus.
+@use GPLA
+Virgo hodie fidelis, etsi Verbum genuit incarnatum, Virgo mansit et post partum. Quem laudantes omnes dicimus: Benedicta tu in mulieribus.
+--
+Today the faithful Virgin, * though she bore the Word made flesh, remained a virgin even after childbirth. Praising Him, let us all say: Blessed are you among women.
+@use GPEN
+Today the faithful Virgin, though she bore the Word made flesh, remained a virgin even after childbirth. Praising Him, let us all say: Blessed are you among women.
+@compl B
+@dv
+# Oratio V | Prayer V
+[qt] Te deprecamur, omnipotens Deus: ut, cujus Nativitatem hodie celebramus in terris, ipsius misericordia conservemur in cælis.
+--
+We beseech You, almighty God, that we may be kept in heaven by the mercy of Him whose Nativity we celebrate today on earth.
+@dv
+@ky
+@tail
+
+= vesp-natdom | Dominica post Nativitatem | The Sunday after Christmas | pp. 128–131 | eve
+@open
+! Said on the Saturday evening when the Sunday falls after the octave of Christmas, unless it is the feast of St Eugene or St Silvester. If the Vigil of the Epiphany falls then, the Vespers of the Vigil are said, without a commemoration of the Sunday.
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Deus misereatur nobis, * et benedicat nos: illuminet vultum suum super nos. | May God have mercy on us, * and bless us: may He cause the light of His countenance to shine upon us.
+@dv
+@copy vesp-nat1 Hymnus Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Domine Deus noster, pacem tuam da nobis: omnia enim reddidisti nobis. * Quia præter te alium nescimus.
+℣. Pacem tuam da nobis, et posside nos, Domine: * Quia præter te alium nescimus.
+--
+℟. O Lord our God, give us Your peace: for You have rendered all things to us. * For we know no other but You.
+℣. Give us Your peace, and possess us, O Lord: * For we know no other but You.
+# Psalmi | The Psalms
+A Facta est Judæa * sanctificatio ejus, Israel potestas ejus. | Judea was made * His sanctuary, Israel His dominion.
+@ps 113
+@ps 133
+@ps 116
+@gp
+A Facta est Judæa sanctificatio ejus, Israel potestas ejus. | Judea was made His sanctuary, Israel His dominion.
+@ky
+@dv
+# Oratio I | Prayer I
+[pd] Respice, quæsumus, Domine, populum supplicantem misericordiam tuam, ac dispone præsidiis: ut te in omnibus rectore gratuletur, quia non habet nisi in tua tantum pietate fiduciam.
+--
+Look, we pray, O Lord, on Your people who beg Your mercy, and order them with Your protection: that they may rejoice in You as their ruler in all things, for they have no trust save in Your goodness alone.
+@dv
+@maghead
+A Beatam me dicent * omnes generationes, quia ancillam humilem respexit Deus. | All generations * shall call me blessed, for God has regarded His lowly handmaid.
+@mag
+@gp
+A Beatam me dicent omnes generationes, quia ancillam humilem respexit Deus. | All generations shall call me blessed, for God has regarded His lowly handmaid.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Pateant aures misericordiæ tuæ, Domine, precibus supplicantium: et, ut petentibus desiderata concedas, fac eos, quæ tibi sunt placita, postulare.
+--
+Let the ears of Your mercy be open, O Lord, to the prayers of Your suppliants: and, that You may grant their desires to those who ask, make them ask what is pleasing to You.
+@dv
+# Psallenda I | Psallenda I
+Deus autem * Rex noster operatus est salutem in medio terræ.
+@use GPLA
+Deus autem Rex noster operatus est salutem in medio terræ.
+--
+But God * our King has wrought salvation in the midst of the earth.
+@use GPEN
+But God our King has wrought salvation in the midst of the earth.
+@compl A
+@dv
+# Oratio III | Prayer III
+@use OMNIP_NAT_OR
+
+@dv
+# Psallenda II | Psallenda II
+Virgo Verbum concepit, * Virgo permansit, Virgo genuit Regem omnium regum.
+@use GPLA
+Virgo Verbum concepit, Virgo permansit, Virgo genuit Regem omnium regum.
+--
+A Virgin conceived the Word, * a Virgin she remained, a Virgin she bore the King of all kings.
+@use GPEN
+A Virgin conceived the Word, a Virgin she remained, a Virgin she bore the King of all kings.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+@use DEUS_SALUTIS
+
+@dv
+@ky
+@tail

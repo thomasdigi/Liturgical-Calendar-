@@ -1,0 +1,254 @@
+// The Christmas season after the octave: the Holy Name, the ferias, the Epiphany and its season (Liber Vesperalis, 1939, pp. 131 ff.).
+
+@def NOMEN_HYMN
+# Hymnus | The Hymn
+Supplex sacramus canticum
+Divino Jesu Nomini,
+Quod astra, terræ et inferi
+Laudant, adorant et tremunt.
+Nomen salutis nuncium,
+Supra omne nomen prominens,
+Fons vitæ, origo gratiæ,
+Cælestis arrha gloriæ.
+O melle Nomen dulcius,
+Quod corde et ore personans,
+Curas, dolores, dæmones,
+Mulcet, retundit, dissipat.
+Hoc Nomen invocantibus
+Sit juge nobis gaudium,
+Vitæ laborem temperans,
+Mortis timorem diluens.
+Jesu, tuo sit Nomini,
+Cum Patre et Almo Spiritu,
+Regnans piis in cordibus,
+Æterna laus et gloria.
+Amen.
+--
+In prayer we offer a song
+To the divine Name of Jesus,
+Which the stars, the earth and the deep
+Praise, adore and tremble at.
+The Name that tells of salvation,
+Standing out above every name,
+Fount of life, source of grace,
+Pledge of heavenly glory.
+O Name sweeter than honey,
+Which, sounding in heart and mouth,
+Soothes cares, blunts sorrows,
+And scatters the demons.
+To us who call upon this Name
+May it be an unending joy,
+Easing the toil of life,
+Washing away the fear of death.
+Jesus, to Your Name,
+With the Father and the loving Spirit,
+Reigning in faithful hearts,
+Be eternal praise and glory.
+Amen.
+@enddef
+@def NOMEN_OR1
+[pe] Deus, qui unigenitum Filium tuum constituisti humani generis Salvatorem et Jesum vocari jussisti: concede propitius: ut cujus sanctum Nomen veneramur in terris, ejus quoque aspectu perfruamur in cælis.
+--
+O God, who appointed Your only-begotten Son the Saviour of mankind and bade that He be called Jesus: mercifully grant that we who venerate His holy Name on earth may also enjoy the sight of Him in heaven.
+@enddef
+@def NOMEN_OR2
+[pe] Deus, qui famulo tuo Moysi dignatus es dicere: In omni loco, in quo fuerit memoria Nominis mei, veniam ad te, et benedicam tibi: da nobis ita Nominis Jesu memoriam celebrare, ut ab eo visitati benedictionem tuam mereamur obtinere.
+--
+O God, who deigned to say to Your servant Moses: In every place where the remembrance of my Name shall be, I will come to you and bless you: grant us so to keep the remembrance of the Name of Jesus, that, visited by Him, we may be found worthy to obtain Your blessing.
+@enddef
+@def NOMEN_OR3
+[pe] Benedictio tua, clementissime Deus, qua omnis viget creatura, sanctificet, quæsumus, obsequium nostrum, quod ad gloriam Nominis Filii tui Domini nostri Jesu Christi persolvimus tibi: ut majestati tuæ placere possit ad laudem, et nobis proficere ad salutem.
+--
+May Your blessing, most merciful God, by which every creature thrives, sanctify, we pray, the service we pay You for the glory of the Name of Your Son our Lord Jesus Christ: that it may please Your majesty to Your praise, and profit us to salvation.
+@enddef
+@def EXCELSUM
+[qv] Excelsum Nomen tuum venerantibus nobis indulge, Domine Jesu: ut ejus dulcedine in hac via perfruentes, sempiterno gaudio in patria repleamur.
+--
+Be gracious, Lord Jesus, to us who venerate Your exalted Name: that, enjoying its sweetness on this way, we may be filled with everlasting joy in our homeland.
+@enddef
+
+= vesp-s0102a | In Festo SS. Nominis Jesu, ad Vesperas I | The Holy Name of Jesus, First Vespers | pp. 131–134 | eve
+@open
+! A solemnity of the Lord, kept on 2 January. These First Vespers are said on the evening of 1 January (check: the book gives no rule here for the Second Vespers of the Circumcision on that evening).
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Orietur vobis * timentibus Nomen meum sol justitiæ. | Unto you that fear my Name * the sun of justice shall arise.
+@dv
+@use NOMEN_HYMN
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Deprecamini vultum Dei, ut misereatur vestri, dicit Dominus exercituum; ab ortu enim solis usque ad occasum * Magnum est Nomen meum in gentibus.
+℣. In omni loco sacrificatur et offertur Nomini meo oblatio munda; quia * Magnum est Nomen meum in gentibus.
+--
+℟. Entreat the face of God, that He may have mercy on you, says the Lord of hosts; for from the rising of the sun even to the going down * My Name is great among the Gentiles.
+℣. In every place there is sacrifice, and there is offered to my Name a clean oblation; for * My Name is great among the Gentiles.
+# Psalmi | The Psalms
+A Sit Nomen Domini * benedictum ex hoc nunc et usque in sæculum. | Blessed be the Name of the Lord * from henceforth now and for ever.
+@ps 112
+@ps 133
+@ps 116
+@gp
+A Sit Nomen Domini benedictum ex hoc nunc et usque in sæculum. | Blessed be the Name of the Lord from henceforth now and for ever.
+@ky
+@dv
+# Oratio I | Prayer I
+@use NOMEN_OR1
+
+A Lætabimur * in Salutari tuo, et in Nomine Dei nostri magnificabimur. | We will rejoice * in Your salvation, and in the Name of our God we shall be exalted.
+@ps 19
+@gp
+A Lætabimur in Salutari tuo, et in Nomine Dei nostri magnificabimur. | We will rejoice in Your salvation, and in the Name of our God we shall be exalted.
+@ky
+@dv
+# Oratio II | Prayer II
+@use NOMEN_OR2
+
+@dv
+@maghead
+A Magnificate * Dominum mecum, et exaltemus Nomen ejus in idipsum. | O magnify * the Lord with me, and let us extol His Name together.
+@mag
+@gp
+A Magnificate Dominum mecum, et exaltemus Nomen ejus in idipsum. | O magnify the Lord with me, and let us extol His Name together.
+@ky
+@dv
+# Oratio III | Prayer III
+@use NOMEN_OR3
+
+@dv
+# Psallenda | Psallenda
+Adjuva nos, Deus * salutaris noster, et propter gloriam Nominis tui, Domine, libera nos, et propitius esto peccatis nostris propter Nomen tuum.
+@use GPLA
+Adjuva nos, Deus salutaris noster, et propter gloriam Nominis tui, Domine, libera nos, et propitius esto peccatis nostris propter Nomen tuum.
+--
+Help us, O God, * our Saviour, and for the glory of Your Name, O Lord, deliver us, and forgive us our sins for Your Name's sake.
+@use GPEN
+Help us, O God our Saviour, and for the glory of Your Name, O Lord, deliver us, and forgive us our sins for Your Name's sake.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+@use EXCELSUM
+
+@dv
+@ky
+@tail
+
+= vesp-s0102 | In Festo SS. Nominis Jesu, ad Vesperas II | The Holy Name of Jesus, Second Vespers | pp. 134–138 | day
+@open
+! Said on the evening of 2 January.
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Laudate * Nomen ejus, quoniam suavis est Dominus: in æternum misericordia ejus. | Praise * His Name, for the Lord is sweet: His mercy endures for ever.
+@dv
+@use NOMEN_HYMN
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Confitemini Domino, et invocate Nomen ejus: * Notas facite in populis adinventiones ejus.
+℣. Laudate nomen sanctum ejus: lætetur cor quærentium Dominum: * Notas facite in populis adinventiones ejus.
+--
+℟. Give glory to the Lord, and call upon His Name: * Make known His doings among the nations.
+℣. Praise His holy Name: let the heart of them rejoice that seek the Lord: * Make known His doings among the nations.
+# Psalmi | The Psalms
+! The book names the psalm "Confitebor" of p. 5, which is Psalm 110 in the Sunday Vespers; the antiphon's words are from Psalm 137 (check).
+A Adorabo * ad templum sanctum tuum, et confitebor Nomini tuo. | I will worship * towards Your holy temple, and I will give glory to Your Name.
+@ps 110
+@ps 133
+@ps 116
+@gp
+A Adorabo ad templum sanctum tuum, et confitebor Nomini tuo. | I will worship towards Your holy temple, and I will give glory to Your Name.
+@ky
+@dv
+# Oratio I | Prayer I
+@use NOMEN_OR1
+
+A In Israel * magnum Nomen ejus, factus est in pace locus ejus. | In Israel * His Name is great, and His place is in peace.
+@ps 75
+@gp
+A In Israel magnum Nomen ejus, factus est in pace locus ejus. | In Israel His Name is great, and His place is in peace.
+@ky
+@dv
+# Oratio II | Prayer II
+@use NOMEN_OR2
+
+@dv
+@maghead
+A Domine, Domine, * fac mecum misericordiam propter Nomen tuum: quia suavis est misericordia tua. | O Lord, O Lord, * deal mercifully with me for Your Name's sake: for Your mercy is sweet.
+@mag
+@gp
+A Domine, Domine, fac mecum misericordiam propter Nomen tuum: quia suavis est misericordia tua. | O Lord, O Lord, deal mercifully with me for Your Name's sake: for Your mercy is sweet.
+@ky
+@dv
+# Oratio III | Prayer III
+@use NOMEN_OR3
+
+@dv
+# Psallenda I | Psallenda I
+Per Jesum Nave * stetit sol contra Gabaon; quia in Jesu futuri typum agnoscebat et nomen.
+@use GPLA
+Per Jesum Nave stetit sol contra Gabaon; quia in Jesu futuri typum agnoscebat et nomen.
+--
+At the word of Josue, son of Nun, * the sun stood still over Gabaon; for in Josue it knew the figure and the name of the One to come.
+@use GPEN
+At the word of Josue, son of Nun, the sun stood still over Gabaon; for in Josue it knew the figure and the name of the One to come.
+@compl A
+@dv
+# Oratio IV | Prayer IV
+[pe] Deus, qui Filii tui Nomen in figura Jesu Nave glorificans, qua solem sisteret, virtutem tribuisti: concede nobis: ut in Nomine Jesu lucem tuæ gratiæ consequentes, ab ea numquam per culpam decidamus.
+--
+O God, who, glorifying the Name of Your Son in the figure of Josue, son of Nun, gave him the power to stop the sun: grant us that, gaining the light of Your grace in the Name of Jesus, we may never fall from it through sin.
+@dv
+# Psallenda II | Psallenda II
+Credamus * in Nomine Filii ejus Jesu Christi: et in hoc scimus quoniam manet in nobis de Spiritu, quem dedit nobis.
+@use GPLA
+Credamus in Nomine Filii ejus Jesu Christi: et in hoc scimus quoniam manet in nobis de Spiritu, quem dedit nobis.
+--
+Let us believe * in the Name of His Son Jesus Christ: and by this we know that He abides in us, by the Spirit which He has given us.
+@use GPEN
+Let us believe in the Name of His Son Jesus Christ: and by this we know that He abides in us, by the Spirit which He has given us.
+@compl B
+@dv
+# Oratio V | Prayer V
+@use EXCELSUM
+
+@dv
+@ky
+@tail
+
+= vesp-natfer | Feria temporis Nativitatis | A weekday of the Christmas season | p. 139 | day
+@open
+! The book gives this on 4 January ("Eodem die"), after St Faustinus and Jovita: everything is from the ordinary weekday Vespers, except what follows. The parts not given here (the Lucernarium, the psalms, the Responsory at the Baptistery, the four verses of a psalm and the Completorium) are from the weekday Vespers of the day (check: in which order to join them).
+@copy vesp-nat1 Hymnus Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Domine, libera nos in manu tua; et adjuva non habentes auxilium * Præter te, Deus Israel.
+℣. Quoniam non adoravimus Deum alienum. * Præter te, Deus Israel.
+--
+℟. O Lord, deliver us by Your hand; and help us who have no helper * But You, O God of Israel.
+℣. For we have not worshipped a strange god. * But You, O God of Israel.
+! The psalms of the weekday follow.
+# Oratio I | Prayer I
+@use OMNIP_NAT_OR
+
+@maghead
+A Domine, * in civitate tua imagines ipsorum ad nihilum rediges. | O Lord, * in Your city You shall bring their images to nothing.
+@mag
+@gp
+A Domine, in civitate tua imagines ipsorum ad nihilum rediges. | O Lord, in Your city You shall bring their images to nothing.
+@ky
+@dv
+# Oratio II | Prayer II
+[qt] Omnipotens sempiterne Deus, qui in tuo Unigenito novam creaturam nos tibi esse fecisti: custodi opera misericordiæ tuæ, et ab omnibus nos maculis vetustatis emunda: ut per auxilium gratiæ tuæ, in illius inveniamur forma in quo tecum est nostra substantia.
+--
+Almighty, everlasting God, who in Your Only-begotten made us a new creature for Yourself: keep the works of Your mercy, and cleanse us from every stain of the old life: that by the help of Your grace we may be found in the form of Him in whom our nature is with You.
+! The Responsory at the Baptistery of the weekday follows.
+# Oratio III | Prayer III
+@use DEUS_SALUTIS
+
+! The four verses of a psalm and the Completorium of the weekday follow.
+# Oratio IV | Prayer IV
+[qt] Te deprecamur, omnipotens Deus: ut, cujus Nativitatem hodie celebramus in terris, ipsius misericordia conservemur in cælis.
+--
+We beseech You, almighty God, that we may be kept in heaven by the mercy of Him whose Nativity we celebrate today on earth.
+@dv
+@ky
+@tail
