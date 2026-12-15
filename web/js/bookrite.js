@@ -6,13 +6,19 @@
 // The texts are in web/js/rites/ (a part is [id, { la, en }, blocks]).
 import { $, esc, store } from './util.js';
 import { t } from './ui.js';
-import { lang, state } from './state.js';
+import { config, lang, riteOf, state } from './state.js';
 
 export const BOOK_RITES = ['ambrosian', 'sarum'];
 const NAMES = { ambrosian: 'Ambrosian rite', sarum: 'Use of Sarum' };
 
 /** The rite shown as a book now ('' for the day view). */
-export const bookOn = () => (state.page === 'day' && BOOK_RITES.includes(state.bookRite) ? state.bookRite : '');
+export const bookOn = () => (state.page !== 'day' ? '' : BOOK_RITES.includes(state.bookRite) ? state.bookRite : parvumOn());
+
+/** The Dominican and Cistercian rites show their Little Office of Our Lady as a book too (Version menu). */
+export const PARVUM_RITES = ['dominican', 'cistercian'];
+export const parvumOn = () => (!state.bookRite && !state.slavonic && PARVUM_RITES.includes(state.parvum) && riteOf(state.version) === state.parvum ? state.parvum : '');
+/** An edition's name in the Version menu: the Little Offices with their year (and note). */
+export const editionLabel = (x) => (x.year ? `${t(x.label)} (${t(x.year)})${x.note ? ` – ${t(x.note)}` : ''}` : x.label);
 
 let RITES = null;
 export const loadRites = async () => {
@@ -26,30 +32,30 @@ export const loadRites = async () => {
  *  date: the date on which the part was chosen by hand; on other dates the calendar chooses (Ambrosian). */
 const placeOf = (rite) => { try { return JSON.parse(store.get(`book:${rite}`, '{}')) || {}; } catch { return {}; } };
 export function setPlace(patch) {
-  const rite = state.bookRite, p = placeOf(rite);
+  const rite = bookOn(), p = placeOf(rite);
   p[mode()] = { ...p[mode()], date: state.date, ...patch };
   store.set(`book:${rite}`, JSON.stringify(p));
 }
 /** Mass or Office: the Office only where the rite has it here. */
-const mode = () => (state.view === 'office' && RITES?.[state.bookRite]?.office.length ? 'office' : 'mass');
+const mode = () => (parvumOn() || (state.view === 'office' && RITES?.[state.bookRite]?.office.length) ? 'office' : 'mass');
 
 let DAYMASS = null, VESPERS = null;
 /** Does the date choose the text here? (the Ambrosian rite: the Mass by its calendar, Vespers by the weekday;
  *  the Use of Sarum: the Mass by its calendar) */
-const dated = () => state.bookRite === 'ambrosian' || (state.bookRite === 'sarum' && mode() === 'mass');
+const dated = (ed) => !ed?.undated && (state.bookRite === 'ambrosian' || (state.bookRite === 'sarum' && mode() === 'mass'));
 
 /** The Full Mass (the Ordinary with the day's parts in it): the Ambrosian Mass, when chosen. */
 export const fullBook = () => state.bookRite === 'ambrosian' && mode() === 'mass' && state.massMode === 'full';
 
 /** The edition and part shown now, and the day's plan when the date chose it. */
 function current() {
-  const rite = RITES[state.bookRite];
+  const rite = RITES[bookOn()];
   const m = mode();
-  const p = placeOf(state.bookRite)[m] ?? {};
+  const p = placeOf(bookOn())[m] ?? {};
   const ed = rite[m].find((x) => x.id === p.ed) ?? rite[m][0];
   const parts = ed.parts.filter(([id]) => id !== '§');
   let plan = null, want = p.part;
-  if (dated() && p.date !== state.date) {
+  if (dated(ed) && p.date !== state.date) {
     if (m === 'mass' && DAYMASS) { plan = DAYMASS[state.bookRite](state.date); want = plan.id ?? ''; }
     if (m === 'office' && VESPERS) {
       const v = VESPERS(state.date, (x) => parts.some(([id]) => id === x));
@@ -65,9 +71,11 @@ function current() {
 export function syncBookControls() {
   if (!bookOn() || !RITES) return;
   const { rite, m, ed, part } = current();
-  $('version').innerHTML = rite[m].map((x) => `<option value="${x.id}">${esc(x.label)}</option>`).join('');
+  // The Dominican and Cistercian Little Office: the rite's versions are in the menu beside it.
+  const others = parvumOn() ? config.versions.filter((v) => riteOf(v.id) === parvumOn()).map((v) => `<option value="${v.id}">${esc(t(v.label))}</option>`).join('') : '';
+  $('version').innerHTML = others + rite[m].map((x) => `<option value="${x.id}">${esc(editionLabel(x))}</option>`).join('');
   $('version').value = ed.id;
-  $('calendar').innerHTML = `<option>${esc(!dated() ? t('No calendar yet') : state.bookRite === 'sarum' ? t('Use of Sarum') : t('Ambrosian (1954)'))}</option>`;
+  $('calendar').innerHTML = `<option>${esc(ed.undated ? t('Every day') : !dated(ed) ? t('No calendar yet') : state.bookRite === 'sarum' ? t('Use of Sarum') : t('Ambrosian (1954)'))}</option>`;
   const opts = [];
   let open = false;
   for (const [id, name] of ed.parts) {
@@ -80,6 +88,7 @@ export function syncBookControls() {
   $('book-part').value = part?.[0] ?? '';
   document.querySelectorAll('#view button').forEach((b) => {
     if (b.dataset.view === 'office') b.disabled = !rite.office.length;
+    if (b.dataset.view === 'mass') b.disabled = !rite.mass.length;
     b.setAttribute('aria-pressed', String(b.dataset.view === m));
   });
 }
@@ -116,7 +125,7 @@ function sections(list, L) {
     } else if (b.rubric) {
       // The instructions are in the translation only: in red in both columns, so they show whichever is chosen.
       const r = `<span class="rubric small">${esc(vnOf(b.rubric))}</span>`;
-      s.la.push(r); s.vn.push(r);
+      s.la.push(b.rubric.la ? `<span class="rubric small">${esc(b.rubric.la)}</span>` : r); s.vn.push(r);
     } else if (b.html) {
       s.la.push(b.html.la ?? ''); s.vn.push(vnOf(b.html) ?? '');
     }
@@ -131,7 +140,7 @@ export async function renderBook() {
   syncBookControls();
   const { m, ed, part, plan } = current();
   const L = lang(state.lang) ?? lang('en');
-  $('weekday').textContent = t(NAMES[state.bookRite]);
+  $('weekday').textContent = parvumOn() ? t(ed.label) : t(NAMES[state.bookRite]);
   $('title').textContent = part?.[1].la ?? plan?.missing ?? (plan?.note.length ? '' : t('The Mass of the day is not here yet'));
   $('rank').textContent = part ? part[1][state.lang] ?? part[1].en ?? '' : '';
   $('swatch').style.background = 'transparent';
@@ -160,7 +169,7 @@ export async function renderBook() {
     ? body.map((b) => (b.kal ? kal.kalTable(b.kal, b.month) : b.h ? `<h3>${esc(b.h.la)}</h3>` : b.rubric ? `<p class="hint">${esc(b.rubric[state.lang] ?? b.rubric.en)}</p>` : '')).join('')
     : sections(body, L);
   $('text').innerHTML = `<h2 class="part-title"><span class="la">${m === 'mass' ? 'Missa' : 'Officium'}</span><span class="vn">${esc(t(m === 'mass' ? 'Mass' : 'Office'))}</span></h2>
-    <p class="hint">${esc(ed.source)}. ${esc(t('Only part of this rite is here so far.'))} ${esc(dated() ? t('The date chooses the text; the Part menu chooses another for this date.') : t('There is no calendar for this rite here yet: choose the part.'))}</p>${notes}${langNote}${html}`;
+    <p class="hint">${esc(ed.source)}. ${esc(ed.undated ? t('The Little Office is the same every day: the Part menu chooses the Hour. Where no translation was found, the Latin is repeated.') : `${t('Only part of this rite is here so far.')} ${dated(ed) ? t('The date chooses the text; the Part menu chooses another for this date.') : t('There is no calendar for this rite here yet: choose the part.')}`)}</p>${notes}${langNote}${html}`;
   $('text').querySelectorAll('.rubric').forEach((el) => { if (el.textContent.trim().length > 14) el.classList.add('instr'); });
   const jumps = [...$('text').querySelectorAll('section[data-jump]')].map((el) => [el.id, el.dataset.jump]);
   $('jump').innerHTML = `<option value="">${t('Jump to…')}</option>${jumps.map(([id, l]) => `<option value="${id}">${esc(l)}</option>`).join('')}`;

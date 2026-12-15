@@ -972,5 +972,9 @@ export default {
  "Ambrosian (1954)": "Ambrosianum (1954)",
  "The Mass of the day is not here yet": "Missa diei nondum hic est",
  "The Mass of this day is not on this site yet: choose another in the Part menu.": "Missa huius diei nondum in hoc situ est: aliam in indice Pars elige.",
- "The date chooses the text; the Part menu chooses another for this date.": "Dies textum eligit; index Pars alium huic diei eligit."
+ "The date chooses the text; the Part menu chooses another for this date.": "Dies textum eligit; index Pars alium huic diei eligit.",
+ "Every day": "Omni die",
+ "Matins and Lauds only": "Matutinum et Laudes tantum",
+ "15th century": "saeculi XV",
+ "The Little Office is the same every day: the Part menu chooses the Hour. Where no translation was found, the Latin is repeated.": "Officium parvum idem est omni die: index Partium Horam eligit. Ubi nulla versio inventa est, Latina iterantur."
 };

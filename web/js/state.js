@@ -31,6 +31,7 @@ export const state = {
   feastDate: params.get('f') || null, // the feast page: the feast of this date
   saint: params.get('s') || '', // a saint's page: its place in web/lives ("12-06#0")
   bookRite: params.get('rite') || store.get('bookRite', ''), // Ambrosian or Sarum, shown as a book (bookrite.js)
+  parvum: params.get('lo') || store.get('parvum', ''), // 'dominican' or 'cistercian': that rite's Little Office (bookrite.js)
   slavonic: store.get('slavonic', 'off') === 'on', // the Roman rite in Slavonic (Rite → Slavonic): see slavonic-day.js
   slvMode: store.get('slvMode', 'native'), // 'slv' | 'latin' | 'native': Slavonic alone, with the Latin, or with the language chosen
   chant: store.get('chant', 'off') === 'on', // Gregorian notation in place of the Latin (Office)
@@ -137,6 +138,8 @@ export const viewName = () => (state.view === 'mass' ? 'the Mass' : 'the Divine 
 /** The rite of a version: the Dominican and Cistercian have their own; the others are Roman. */
 export const RITE_OF = { op1962: 'dominican', op1954: 'dominican', op1909: 'dominican', c1951: 'cistercian', cav: 'cistercian' };
 export const riteOf = (v) => RITE_OF[v] ?? 'roman';
+/** The Roman Little Office of Our Lady (Version menu): Divinum Officium's, as in this version. */
+export const ROMAN_PARVUM = '1962';
 /** The Roman rite in Slavonic: chosen in the Rite menu, and a Roman version. */
 export const slavonicOn = () => state.slavonic && riteOf(state.version) === 'roman';
 /** The rites whose pages are the day's texts (the others, Ambrosian and Sarum, have their own page). */

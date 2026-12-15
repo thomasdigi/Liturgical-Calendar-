@@ -6,9 +6,9 @@ import { defaultComparison, fixComparison, openInfo, syncControls, syncMasses, s
 import { fetchDay, fetchPart, nearestBuiltDay, skeletonAfter } from './data.js';
 import { clearRecent, renderRecent, runFeastSearch, runSearch, syncSearchOptions } from './search.js';
 import { initA11y, reducedMotion } from './a11y.js';
-import { RANGE, avail, calendarHas, clampDate, comboBuilt, config, currentPartId, day, maxSizeIndex, params, setAvail, setConfig, setDay, setRANGE, shownLangId, sizeIndex, state, versionHasMass, rubricsFor, riteOf, slavonicOn, DAY_RITES } from './state.js';
+import { RANGE, avail, calendarHas, clampDate, comboBuilt, config, currentPartId, day, maxSizeIndex, params, setAvail, setConfig, setDay, setRANGE, shownLangId, sizeIndex, state, versionHasMass, rubricsFor, riteOf, slavonicOn, DAY_RITES, ROMAN_PARVUM } from './state.js';
 import { render, setPendingScroll } from './text.js';
-import { BOOK_RITES, bookOn, renderBook, setPlace } from './bookrite.js';
+import { BOOK_RITES, PARVUM_RITES, bookOn, parvumOn, renderBook, setPlace } from './bookrite.js';
 import { renderSacristan } from './sacristan.js';
 import { renderWheel } from './wheel.js';
 import { initYear, renderYear } from './yearpage.js';
@@ -71,7 +71,17 @@ export async function init() {
 
   $('calendar').onchange = (e) => { state.calendar = e.target.value; store.set('calendar', state.calendar); syncControls(); load(); };
   $('version').onchange = (e) => {
-    if (bookOn()) { setPlace({ ed: e.target.value, part: '' }); load(); return; } // an edition of the Ambrosian or Sarum books
+    const v = e.target.value, rite = riteOf(state.version);
+    // The Little Office of Our Lady (Version menu): Dominican, Cistercian as a book; Roman as the votive office.
+    if (v === 'parvum' && PARVUM_RITES.includes(rite) && !bookOn()) { state.parvum = rite; store.set('parvum', rite); syncControls(); load(); return; }
+    if (v === 'parvum' && rite === 'roman') {
+      state.version = ROMAN_PARVUM; state.office = 'parvum'; state.view = 'office';
+      if (!['matins', 'lauds', 'prime', 'terce', 'sext', 'none', 'vespers', 'compline'].includes(state.hour)) state.hour = 'matins';
+      syncControls(); load(); return;
+    }
+    if (parvumOn()) { state.parvum = ''; store.set('parvum', ''); }
+    else if (bookOn()) { setPlace({ ed: v, part: '' }); load(); return; } // an edition of the Ambrosian or Sarum books
+    if (state.office === 'parvum') state.office = 'day';
     state.version = e.target.value; store.set('version', state.version); store.set(`version:${state.slavonic && riteOf(state.version) === 'roman' ? 'slavonic' : riteOf(state.version)}`, state.version); syncControls(); load();
   };
   // The rite: Roman, Dominican and Cistercian show the day's texts (each with its own versions);
@@ -304,6 +314,7 @@ export async function init() {
 function openRite(rite) {
   // Ambrosian, Sarum: on this page, as a book (bookrite.js).
   state.bookRite = BOOK_RITES.includes(rite) ? rite : ''; store.set('bookRite', state.bookRite);
+  state.parvum = ''; store.set('parvum', '');
   if (state.bookRite) {
     if (state.slavonic) { state.slavonic = false; store.set('slavonic', 'off'); }
     state.page = 'day'; syncControls(); load(); window.scrollTo(0, 0);

@@ -972,5 +972,9 @@ export default {
  "Ambrosian (1954)": "Ambrosiano (1954)",
  "The Mass of the day is not here yet": "La misa del día aún no está aquí",
  "The Mass of this day is not on this site yet: choose another in the Part menu.": "La misa de este día aún no está en este sitio: elija otra en el menú Parte.",
- "The date chooses the text; the Part menu chooses another for this date.": "La fecha elige el texto; el menú Parte elige otro para esta fecha."
+ "The date chooses the text; the Part menu chooses another for this date.": "La fecha elige el texto; el menú Parte elige otro para esta fecha.",
+ "Every day": "Cada día",
+ "Matins and Lauds only": "Solo maitines y laudes",
+ "15th century": "siglo XV",
+ "The Little Office is the same every day: the Part menu chooses the Hour. Where no translation was found, the Latin is repeated.": "El oficio parvo es el mismo cada día: el menú Parte elige la hora. Donde no se halló traducción, se repite el latín."
 };
