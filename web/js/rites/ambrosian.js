@@ -1196,5 +1196,6 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-pent2', { la: 'In Die Sancto Pentecostes, ad Vesperas II', en: 'Pentecost, Second Vespers' }, LV('vesp-pent2')],
   ['vesp-pent-f1', { la: 'Feria II infra Octavam Pentecostes (et Feria IV et VI)', en: 'Monday in the octave of Pentecost (also Wednesday and Friday)' }, LV('vesp-pent-f1')],
   ['vesp-pent-f2', { la: 'Feria III infra Octavam Pentecostes (et Feria V)', en: 'Tuesday in the octave of Pentecost (also Thursday)' }, LV('vesp-pent-f2')],
+  ['vesp-pent-sab', { la: 'Sabbato infra Octavam Pentecostes', en: 'Saturday in the octave of Pentecost (Ember Saturday)' }, LV('vesp-pent-sab')],
   // </vesp-year>
 ];
