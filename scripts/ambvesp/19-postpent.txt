@@ -512,3 +512,724 @@ Grant, we pray, almighty God, that we who glory in the most Sacred Heart of Your
 @dv
 @ky
 @end
+
+// Sundays II–XV after Pentecost: generated from the earlier texts the book refers to; the rest as in the Sunday psalter (p. 383).
+
+= vesp-pp2 | Dominica II post Pentecosten | The Second Sunday after Pentecost | pp. 383–384 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A In multitudine * magnitudinis ejus laudate Dominum: in sono tubæ laudate eum. | According to the multitude * of His greatness praise the Lord: praise Him with sound of trumpet.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Ostende in me, Domine, bonitatem tuam, quoniam indignum me salvabis. * Et laudabo te per omnes dies vitæ meæ.
+℣. Quoniam te laudat omnis virtus cælorum, et tua est gloria in sæcula sæculorum. * Et laudabo te per omnes dies vitæ meæ.
+--
+℟. Show in me, O Lord, Your goodness, for You will save me, unworthy as I am. * And I will praise You all the days of my life.
+℣. For all the power of the heavens praises You, and Yours is the glory for ever and ever. * And I will praise You all the days of my life.
+! The antiphons, psalms and prayers are those of the Sunday psalter (p. 3), except what is given here.
+@copy vesp-0 Psalmi Canticum_B._M._V._(Luc._1)
+@maghead
+A Exultavit * spiritus meus in Deo: respexit Dominus humilitatem meam. | My spirit * has rejoiced in God: the Lord has regarded my lowliness.
+@mag
+@gp
+A Exultavit spiritus meus in Deo: respexit Dominus humilitatem meam. | My spirit has rejoiced in God: the Lord has regarded my lowliness.
+@ky
+@dv
+@copy vesp-0 Canticum_B._M._V._(Luc._1) Psallenda_(Responsorium_in_Baptisterio) +4
+# Psallenda I | Psallenda I
+Non veni * vocare justos, sed peccatores ad pœnitentiam.
+@use GPLA
+Non veni vocare justos, sed peccatores ad pœnitentiam.
+--
+I came not * to call the just, but sinners to penance.
+@use GPEN
+I came not to call the just, but sinners to penance.
+@compl A
+@dv
+@copy vesp-0 Psallenda_(Responsorium_in_Baptisterio) Psallenda_II +7
+# Psallenda II | Psallenda II
+Peccata mea, Domine, * sicut sagittæ infixa sunt in me: antequam vulnera generent in me, sana me medicamento pœnitentiæ.
+@use GPLA
+Peccata mea, Domine, sicut sagittæ infixa sunt in me: antequam vulnera generent in me, sana me medicamento pœnitentiæ.
+--
+My sins, O Lord, * are fixed in me like arrows: before they make wounds in me, heal me with the medicine of penance.
+@use GPEN
+My sins, O Lord, are fixed in me like arrows: before they make wounds in me, heal me with the medicine of penance.
+! Commemoration of the octave of Corpus Christi (p. 384); the order follows the book (check).
+# Commemoratio Octavæ Corporis Domini | Commemoration of the octave of Corpus Christi
+@copy vesp-corp2 Psallenda_II Oratio
+# Oratio | Prayer
+[pe] Concede nobis, omnipotens Deus: ut qui solemnitatem Corporis et Sanguinis Domini nostri Jesu Christi venerando colimus, cælestibus desideriis accensi, fontem vitæ æternæ sitiamus.
+--
+Grant us, almighty God, that we who reverently keep the solemnity of the Body and Blood of our Lord Jesus Christ, kindled with heavenly desires, may thirst for the fountain of eternal life.
+@dv
+@ky
+@tail
+
+= vesp-pp3 | Dominica III post Pentecosten | The Third Sunday after Pentecost | pp. 389–390 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Ego * ad Dominum clamavi, et exaudivit me vespere, mane et meridie. | I * have cried to the Lord, and He heard me evening, morning and noon.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Veniant mihi, Domine, miserationes tuæ, ut vivam: * Quia lex tua meditatio mea est.
+℣. Manus tuæ, Domine, fecerunt me, et plasmaverunt me: da mihi intellectum. * Quia lex tua meditatio mea est.
+--
+℟. Let Your mercies come to me, O Lord, and I shall live: * For Your law is my meditation.
+℣. Your hands, O Lord, have made me and formed me: give me understanding. * For Your law is my meditation.
+! The antiphons, psalms and prayers are those of the Sunday psalter (p. 3), except what is given here.
+@copy vesp-0 Psalmi Canticum_B._M._V._(Luc._1)
+@maghead
+A Humilitatem meam * respexit Dominus: anima mea magnifica Deum. | The Lord * has regarded my lowliness: my soul, magnify God.
+@mag
+@gp
+A Humilitatem meam respexit Dominus: anima mea magnifica Deum. | The Lord has regarded my lowliness: my soul, magnify God.
+@ky
+@dv
+@copy vesp-0 Canticum_B._M._V._(Luc._1) Psallenda_(Responsorium_in_Baptisterio) +4
+# Psallenda I | Psallenda I
+Oculi mei * semper ad Dominum; quia ipse evellet de laqueo pedes meos.
+@use GPLA
+Oculi mei semper ad Dominum; quia ipse evellet de laqueo pedes meos.
+--
+My eyes * are ever towards the Lord; for He shall pluck my feet out of the snare.
+@use GPEN
+My eyes are ever towards the Lord; for He shall pluck my feet out of the snare.
+@compl A
+@dv
+@copy vesp-0 Psallenda_(Responsorium_in_Baptisterio) Psallenda_II +7
+# Psallenda II | Psallenda II
+Pax in cælo, * pax in terra, pax in omni populo, pax sacerdotibus Ecclesiarum Dei.
+@use GPLA
+Pax in cælo, pax in terra, pax in omni populo, pax sacerdotibus Ecclesiarum Dei.
+--
+Peace in heaven, * peace on earth, peace in all the people, peace to the priests of the Churches of God.
+@use GPEN
+Peace in heaven, peace on earth, peace in all the people, peace to the priests of the Churches of God.
+@compl B
+@dv
+@copy vesp-0 Psallenda_II Conclusio +4
+@ky
+@tail
+
+= vesp-pp4 | Dominica IV post Pentecosten | The Fourth Sunday after Pentecost | pp. 390–391 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Intende * voci orationis meæ, Rex meus et Deus meus. | Hearken * to the voice of my prayer, O my King and my God.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Mira opera tua, Domine: * Et anima mea cognoscit valde.
+℣. Tu formasti me, et posuisti super me manum tuam: mirificata est scientia tua. * Et anima mea cognoscit valde.
+--
+℟. Wonderful are Your works, O Lord: * And my soul knows it right well.
+℣. You have formed me, and have laid Your hand upon me: Your knowledge is become wonderful. * And my soul knows it right well.
+! The antiphons, psalms and prayers are those of the Sunday psalter (p. 3), except what is given here.
+@copy vesp-0 Psalmi Canticum_B._M._V._(Luc._1)
+@maghead
+A Fecit Dominus * potentiam in brachio suo. | The Lord * has shown might in His arm.
+@mag
+@gp
+A Fecit Dominus potentiam in brachio suo. | The Lord has shown might in His arm.
+@ky
+@dv
+@copy vesp-0 Canticum_B._M._V._(Luc._1) Psallenda_(Responsorium_in_Baptisterio) +4
+# Psallenda I | Psallenda I
+Populum humilem * salvum facies, Domine, et oculos superborum humiliabis.
+@use GPLA
+Populum humilem salvum facies, Domine, et oculos superborum humiliabis.
+--
+You will save * the humble people, O Lord, and will bring down the eyes of the proud.
+@use GPEN
+You will save the humble people, O Lord, and will bring down the eyes of the proud.
+@compl A
+@dv
+@copy vesp-0 Psallenda_(Responsorium_in_Baptisterio) Psallenda_II +7
+# Psallenda II | Psallenda II
+Fratres, * sit nobis cor unum in Deo, et anima una. Auctor pacis, Rex æterne, ab omni malo tu nos defende.
+@use GPLA
+Fratres, sit nobis cor unum in Deo, et anima una. Auctor pacis, Rex æterne, ab omni malo tu nos defende.
+--
+Brethren, * let us have one heart in God, and one soul. Author of peace, eternal King, defend us from all evil.
+@use GPEN
+Brethren, let us have one heart in God, and one soul. Author of peace, eternal King, defend us from all evil.
+@compl B
+@dv
+@copy vesp-0 Psallenda_II Conclusio +4
+@ky
+@tail
+
+= vesp-pp5 | Dominica V post Pentecosten | The Fifth Sunday after Pentecost | p. 391 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Ad vesperum * demoretur fletus, Domine, et ad matutinum lætitia. | In the evening * weeping shall have place, O Lord, and in the morning gladness.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Erravi sicut ovis, quæ perierat: * Require servum tuum, Domine.
+℣. Declinate a me, maligni, et scrutabor mandata Dei mei. * Require servum tuum, Domine.
+--
+℟. I have gone astray like a sheep that was lost: * Seek Your servant, O Lord.
+℣. Depart from me, you malignant, and I will search the commandments of my God. * Seek Your servant, O Lord.
+! The antiphons, psalms and prayers are those of the Sunday psalter (p. 3), except what is given here.
+@copy vesp-0 Psalmi Canticum_B._M._V._(Luc._1)
+@maghead
+A Magnificemus * Christum, Regem, Dominum: qui superbos humiliat, et exaltat humiles. | Let us magnify * Christ, the King, the Lord: who humbles the proud and exalts the humble.
+@mag
+@gp
+A Magnificemus Christum, Regem, Dominum: qui superbos humiliat, et exaltat humiles. | Let us magnify Christ, the King, the Lord: who humbles the proud and exalts the humble.
+@ky
+@dv
+@copy vesp-0 Canticum_B._M._V._(Luc._1) Psallenda_(Responsorium_in_Baptisterio) +4
+# Psallenda I | Psallenda I
+Fac nobiscum, Domine, * signum in bonum: ut videant qui oderunt nos, et confundantur.
+@use GPLA
+Fac nobiscum, Domine, signum in bonum: ut videant qui oderunt nos, et confundantur.
+--
+Show us, O Lord, * a token for good: that they who hate us may see, and be confounded.
+@use GPEN
+Show us, O Lord, a token for good: that they who hate us may see, and be confounded.
+@compl A
+@dv
+@copy vesp-0 Psallenda_(Responsorium_in_Baptisterio) Psallenda_II +7
+# Psallenda II | Psallenda II
+Exurge, * Domine, non prævaleat homo: tibi derelictus est egenus et pauper.
+@use GPLA
+Exurge, Domine, non prævaleat homo: tibi derelictus est egenus et pauper.
+--
+Arise, * O Lord, let not man prevail: to You the poor man is left.
+@use GPEN
+Arise, O Lord, let not man prevail: to You the poor man is left.
+@compl B
+@dv
+@copy vesp-0 Psallenda_II Conclusio +4
+@ky
+@tail
+
+= vesp-pp6 | Dominica VI post Pentecosten | The Sixth Sunday after Pentecost | p. 391 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Salus vultus tui, * Deus, suscepit me; et laudabo nomen Dei cum cantico, et magnificabo eum in laude. | The salvation of Your countenance, * O God, has upheld me; and I will praise the name of God with a canticle, and magnify Him with praise.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Domine Deus, miserator et misericors, * Patiens et multum misericors et verax, respice in nos, et miserere nobis.
+℣. Quoniam magnus es tu, et faciens mirabilia. Tu es Deus solus. * Patiens et multum misericors et verax, respice in nos, et miserere nobis.
+--
+℟. O Lord God, compassionate and merciful, * Patient and of much mercy and true, look upon us and have mercy on us.
+℣. For You are great and do wonderful things. You alone are God. * Patient and of much mercy and true, look upon us and have mercy on us.
+! The antiphons, psalms and prayers are those of the Sunday psalter (p. 3), except what is given here.
+@copy vesp-0 Psalmi Canticum_B._M._V._(Luc._1)
+@maghead
+A Recordatus * mei Deus, fecit in me magna qui potens est. | God * has remembered me: He that is mighty has done great things in me.
+@mag
+@gp
+A Recordatus mei Deus, fecit in me magna qui potens est. | God has remembered me: He that is mighty has done great things in me.
+@ky
+@dv
+@copy vesp-0 Canticum_B._M._V._(Luc._1) Psallenda_(Responsorium_in_Baptisterio) +4
+# Psallenda I | Psallenda I
+Tibi, Domine, * derelictus est pauper, pupillo tu eris adjutor.
+@use GPLA
+Tibi, Domine, derelictus est pauper, pupillo tu eris adjutor.
+--
+To You, O Lord, * the poor man is left: You will be a helper to the orphan.
+@use GPEN
+To You, O Lord, the poor man is left: You will be a helper to the orphan.
+@compl A
+@dv
+@copy vesp-0 Psallenda_(Responsorium_in_Baptisterio) Psallenda_II +7
+# Psallenda II | Psallenda II
+Nec observavimus, * nec fecimus quæ præcepisti nobis, ut bene nobis esset; peccavimus, Domine, miserere nobis.
+@use GPLA
+Nec observavimus, nec fecimus quæ præcepisti nobis, ut bene nobis esset; peccavimus, Domine, miserere nobis.
+--
+We have not observed * nor done what You commanded us, that it might go well with us; we have sinned, O Lord, have mercy on us.
+@use GPEN
+We have not observed nor done what You commanded us, that it might go well with us; we have sinned, O Lord, have mercy on us.
+@compl B
+@dv
+@copy vesp-0 Psallenda_II Conclusio +4
+@ky
+@tail
+
+= vesp-pp7 | Dominica VII post Pentecosten | The Seventh Sunday after Pentecost | p. 392 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Laudans * invocabo Dominum, et ab inimicis meis salvus ero. | Praising * I will call upon the Lord, and I shall be saved from my enemies.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Ostende in me, Domine, bonitatem tuam, quoniam indignum me salvabis. * Et laudabo te per omnes dies vitæ meæ.
+℣. Quoniam te laudat omnis virtus cælorum, et tua est gloria in sæcula sæculorum. * Et laudabo te per omnes dies vitæ meæ.
+--
+℟. Show in me, O Lord, Your goodness, for You will save me, unworthy as I am. * And I will praise You all the days of my life.
+℣. For all the power of the heavens praises You, and Yours is the glory for ever and ever. * And I will praise You all the days of my life.
+! The antiphons, psalms and prayers are those of the Sunday psalter (p. 3), except what is given here.
+@copy vesp-0 Psalmi Canticum_B._M._V._(Luc._1)
+@maghead
+A Fac, Deus, * potentiam in brachio tuo: disperde superbos et exalta humiles. | Show might, O God, * in Your arm: scatter the proud and exalt the humble.
+@mag
+@gp
+A Fac, Deus, potentiam in brachio tuo: disperde superbos et exalta humiles. | Show might, O God, in Your arm: scatter the proud and exalt the humble.
+@ky
+@dv
+@copy vesp-0 Canticum_B._M._V._(Luc._1) Psallenda_(Responsorium_in_Baptisterio) +4
+# Psallenda I | Psallenda I
+Inclina ad me * aurem tuam, et salva me. Hallelujah, hallelujah, hallelujah.
+@use GPLA
+Inclina ad me aurem tuam, et salva me. Hallelujah, hallelujah, hallelujah.
+--
+Bow down Your ear * to me, and save me. Hallelujah, hallelujah, hallelujah.
+@use GPEN
+Bow down Your ear to me, and save me. Hallelujah, hallelujah, hallelujah.
+@compl A
+@dv
+@copy vesp-0 Psallenda_(Responsorium_in_Baptisterio) Psallenda_II +7
+# Psallenda II | Psallenda II
+Peccata mea, Domine, * sicut sagittæ infixa sunt in me: antequam vulnera generent in me, sana me medicamento pœnitentiæ.
+@use GPLA
+Peccata mea, Domine, sicut sagittæ infixa sunt in me: antequam vulnera generent in me, sana me medicamento pœnitentiæ.
+--
+My sins, O Lord, * are fixed in me like arrows: before they make wounds in me, heal me with the medicine of penance.
+@use GPEN
+My sins, O Lord, are fixed in me like arrows: before they make wounds in me, heal me with the medicine of penance.
+@compl B
+@dv
+@copy vesp-0 Psallenda_II Conclusio +4
+@ky
+@tail
+
+= vesp-pp8 | Dominica VIII post Pentecosten | The Eighth Sunday after Pentecost | p. 392 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Deus misereatur nobis, * et benedicat nos: illuminet vultum suum super nos. | May God have mercy on us, * and bless us: may He cause the light of His countenance to shine upon us.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Veniant mihi, Domine, miserationes tuæ, ut vivam: * Quia lex tua meditatio mea est.
+℣. Manus tuæ, Domine, fecerunt me, et plasmaverunt me: da mihi intellectum. * Quia lex tua meditatio mea est.
+--
+℟. Let Your mercies come to me, O Lord, and I shall live: * For Your law is my meditation.
+℣. Your hands, O Lord, have made me and formed me: give me understanding. * For Your law is my meditation.
+! The antiphons, psalms and prayers are those of the Sunday psalter (p. 3), except what is given here.
+@copy vesp-0 Psalmi Canticum_B._M._V._(Luc._1)
+@maghead
+A Magnificemus, * honoremus Regem cæli, quia omnes ambulantes in superbia potens est humiliare. | Let us magnify * and honour the King of heaven, for He is able to humble all who walk in pride.
+@mag
+@gp
+A Magnificemus, honoremus Regem cæli, quia omnes ambulantes in superbia potens est humiliare. | Let us magnify and honour the King of heaven, for He is able to humble all who walk in pride.
+@ky
+@dv
+@copy vesp-0 Canticum_B._M._V._(Luc._1) Psallenda_(Responsorium_in_Baptisterio) +4
+# Psallenda I | Psallenda I
+Salva nos, Domine, * Deus noster: salva nos, et congrega nos de nationibus.
+@use GPLA
+Salva nos, Domine, Deus noster: salva nos, et congrega nos de nationibus.
+--
+Save us, O Lord, * our God: save us, and gather us from among the nations.
+@use GPEN
+Save us, O Lord, our God: save us, and gather us from among the nations.
+@compl A
+@dv
+@copy vesp-0 Psallenda_(Responsorium_in_Baptisterio) Psallenda_II +7
+# Psallenda II | Psallenda II
+Pax in cælo, * pax in terra, pax in omni populo, pax sacerdotibus Ecclesiarum Dei.
+@use GPLA
+Pax in cælo, pax in terra, pax in omni populo, pax sacerdotibus Ecclesiarum Dei.
+--
+Peace in heaven, * peace on earth, peace in all the people, peace to the priests of the Churches of God.
+@use GPEN
+Peace in heaven, peace on earth, peace in all the people, peace to the priests of the Churches of God.
+@compl B
+@dv
+@copy vesp-0 Psallenda_II Conclusio +4
+@ky
+@tail
+
+= vesp-pp9 | Dominica IX post Pentecosten | The Ninth Sunday after Pentecost | p. 392 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A In multitudine * magnitudinis ejus laudate Dominum: in sono tubæ laudate eum. | According to the multitude * of His greatness praise the Lord: praise Him with sound of trumpet.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Mira opera tua, Domine: * Et anima mea cognoscit valde.
+℣. Tu formasti me, et posuisti super me manum tuam: mirificata est scientia tua. * Et anima mea cognoscit valde.
+--
+℟. Wonderful are Your works, O Lord: * And my soul knows it right well.
+℣. You have formed me, and have laid Your hand upon me: Your knowledge is become wonderful. * And my soul knows it right well.
+! The antiphons, psalms and prayers are those of the Sunday psalter (p. 3), except what is given here.
+@copy vesp-0 Psalmi Canticum_B._M._V._(Luc._1)
+@maghead
+A Sicut locutus es * ad patres nostros, Domine, recordare misericordiæ tuæ. | As You spoke * to our fathers, O Lord, remember Your mercy.
+@mag
+@gp
+A Sicut locutus es ad patres nostros, Domine, recordare misericordiæ tuæ. | As You spoke to our fathers, O Lord, remember Your mercy.
+@ky
+@dv
+@copy vesp-0 Canticum_B._M._V._(Luc._1) Psallenda_(Responsorium_in_Baptisterio) +4
+# Psallenda I | Psallenda I
+Oculi mei * semper ad Dominum; quia ipse evellet de laqueo pedes meos.
+@use GPLA
+Oculi mei semper ad Dominum; quia ipse evellet de laqueo pedes meos.
+--
+My eyes * are ever towards the Lord; for He shall pluck my feet out of the snare.
+@use GPEN
+My eyes are ever towards the Lord; for He shall pluck my feet out of the snare.
+@compl A
+@dv
+@copy vesp-0 Psallenda_(Responsorium_in_Baptisterio) Psallenda_II +7
+# Psallenda II | Psallenda II
+Fratres, * sit nobis cor unum in Deo, et anima una. Auctor pacis, Rex æterne, ab omni malo tu nos defende.
+@use GPLA
+Fratres, sit nobis cor unum in Deo, et anima una. Auctor pacis, Rex æterne, ab omni malo tu nos defende.
+--
+Brethren, * let us have one heart in God, and one soul. Author of peace, eternal King, defend us from all evil.
+@use GPEN
+Brethren, let us have one heart in God, and one soul. Author of peace, eternal King, defend us from all evil.
+@compl B
+@dv
+@copy vesp-0 Psallenda_II Conclusio +4
+@ky
+@tail
+
+= vesp-pp10 | Dominica X post Pentecosten | The Tenth Sunday after Pentecost | p. 393 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Ego * ad Dominum clamavi, et exaudivit me vespere, mane et meridie. | I * have cried to the Lord, and He heard me evening, morning and noon.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Erravi sicut ovis, quæ perierat: * Require servum tuum, Domine.
+℣. Declinate a me, maligni, et scrutabor mandata Dei mei. * Require servum tuum, Domine.
+--
+℟. I have gone astray like a sheep that was lost: * Seek Your servant, O Lord.
+℣. Depart from me, you malignant, and I will search the commandments of my God. * Seek Your servant, O Lord.
+! The antiphons, psalms and prayers are those of the Sunday psalter (p. 3), except what is given here.
+@copy vesp-0 Psalmi Canticum_B._M._V._(Luc._1)
+@maghead
+A Abraham * et semen ejus, usque in sæculum magnifica Dominum. | Abraham * and his seed, magnify the Lord for ever.
+@mag
+@gp
+A Abraham et semen ejus, usque in sæculum magnifica Dominum. | Abraham and his seed, magnify the Lord for ever.
+@ky
+@dv
+@copy vesp-0 Canticum_B._M._V._(Luc._1) Psallenda_(Responsorium_in_Baptisterio) +4
+# Psallenda I | Psallenda I
+Populum humilem * salvum facies, Domine, et oculos superborum humiliabis.
+@use GPLA
+Populum humilem salvum facies, Domine, et oculos superborum humiliabis.
+--
+You will save * the humble people, O Lord, and will bring down the eyes of the proud.
+@use GPEN
+You will save the humble people, O Lord, and will bring down the eyes of the proud.
+@compl A
+@dv
+@copy vesp-0 Psallenda_(Responsorium_in_Baptisterio) Psallenda_II +7
+# Psallenda II | Psallenda II
+Exurge, * Domine, non prævaleat homo: tibi derelictus est egenus et pauper.
+@use GPLA
+Exurge, Domine, non prævaleat homo: tibi derelictus est egenus et pauper.
+--
+Arise, * O Lord, let not man prevail: to You the poor man is left.
+@use GPEN
+Arise, O Lord, let not man prevail: to You the poor man is left.
+@compl B
+@dv
+@copy vesp-0 Psallenda_II Conclusio +4
+@ky
+@tail
+
+= vesp-pp11 | Dominica XI post Pentecosten | The Eleventh Sunday after Pentecost | pp. 393–394 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Intende * voci orationis meæ, Rex meus et Deus meus. | Hearken * to the voice of my prayer, O my King and my God.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Domine Deus, miserator et misericors, * Patiens et multum misericors et verax, respice in nos, et miserere nobis.
+℣. Quoniam magnus es tu, et faciens mirabilia. Tu es Deus solus. * Patiens et multum misericors et verax, respice in nos, et miserere nobis.
+--
+℟. O Lord God, compassionate and merciful, * Patient and of much mercy and true, look upon us and have mercy on us.
+℣. For You are great and do wonderful things. You alone are God. * Patient and of much mercy and true, look upon us and have mercy on us.
+! The antiphons, psalms and prayers are those of the Sunday psalter (p. 3), except what is given here.
+@copy vesp-0 Psalmi Canticum_B._M._V._(Luc._1)
+@maghead
+A Anima mea, * magnifica Deum, quia respexit humilitatem meam. | My soul, * magnify God, for He has regarded my lowliness.
+@mag
+@gp
+A Anima mea, magnifica Deum, quia respexit humilitatem meam. | My soul, magnify God, for He has regarded my lowliness.
+@ky
+@dv
+@copy vesp-0 Canticum_B._M._V._(Luc._1) Psallenda_(Responsorium_in_Baptisterio) +4
+# Psallenda I | Psallenda I
+Fac nobiscum, Domine, * signum in bonum: ut videant qui oderunt nos, et confundantur.
+@use GPLA
+Fac nobiscum, Domine, signum in bonum: ut videant qui oderunt nos, et confundantur.
+--
+Show us, O Lord, * a token for good: that they who hate us may see, and be confounded.
+@use GPEN
+Show us, O Lord, a token for good: that they who hate us may see, and be confounded.
+@compl A
+@dv
+@copy vesp-0 Psallenda_(Responsorium_in_Baptisterio) Psallenda_II +7
+# Psallenda II | Psallenda II
+Publicanus * a longe stans, percutiebat pectus suum, dicens: Deus, propitius esto mihi peccatori.
+@use GPLA
+Publicanus a longe stans, percutiebat pectus suum, dicens: Deus, propitius esto mihi peccatori.
+--
+The publican, * standing afar off, struck his breast, saying: O God, be merciful to me a sinner.
+@use GPEN
+The publican, standing afar off, struck his breast, saying: O God, be merciful to me a sinner.
+@compl B
+@dv
+@copy vesp-0 Psallenda_II Conclusio +4
+@ky
+@tail
+
+= vesp-pp12 | Dominica XII post Pentecosten | The Twelfth Sunday after Pentecost | p. 394 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Ad vesperum * demoretur fletus, Domine, et ad matutinum lætitia. | In the evening * weeping shall have place, O Lord, and in the morning gladness.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Ostende in me, Domine, bonitatem tuam, quoniam indignum me salvabis. * Et laudabo te per omnes dies vitæ meæ.
+℣. Quoniam te laudat omnis virtus cælorum, et tua est gloria in sæcula sæculorum. * Et laudabo te per omnes dies vitæ meæ.
+--
+℟. Show in me, O Lord, Your goodness, for You will save me, unworthy as I am. * And I will praise You all the days of my life.
+℣. For all the power of the heavens praises You, and Yours is the glory for ever and ever. * And I will praise You all the days of my life.
+! The antiphons, psalms and prayers are those of the Sunday psalter (p. 3), except what is given here.
+@copy vesp-0 Psalmi Canticum_B._M._V._(Luc._1)
+@maghead
+A Exultavit * spiritus meus in Deo: respexit Dominus humilitatem meam. | My spirit * has rejoiced in God: the Lord has regarded my lowliness.
+@mag
+@gp
+A Exultavit spiritus meus in Deo: respexit Dominus humilitatem meam. | My spirit has rejoiced in God: the Lord has regarded my lowliness.
+@ky
+@dv
+@copy vesp-0 Canticum_B._M._V._(Luc._1) Psallenda_(Responsorium_in_Baptisterio) +4
+# Psallenda I | Psallenda I
+Tibi, Domine, * derelictus est pauper, pupillo tu eris adjutor.
+@use GPLA
+Tibi, Domine, derelictus est pauper, pupillo tu eris adjutor.
+--
+To You, O Lord, * the poor man is left: You will be a helper to the orphan.
+@use GPEN
+To You, O Lord, the poor man is left: You will be a helper to the orphan.
+@compl A
+@dv
+@copy vesp-0 Psallenda_(Responsorium_in_Baptisterio) Psallenda_II +7
+# Psallenda II | Psallenda II
+Peccata mea, Domine, * sicut sagittæ infixa sunt in me: antequam vulnera generent in me, sana me medicamento pœnitentiæ.
+@use GPLA
+Peccata mea, Domine, sicut sagittæ infixa sunt in me: antequam vulnera generent in me, sana me medicamento pœnitentiæ.
+--
+My sins, O Lord, * are fixed in me like arrows: before they make wounds in me, heal me with the medicine of penance.
+@use GPEN
+My sins, O Lord, are fixed in me like arrows: before they make wounds in me, heal me with the medicine of penance.
+@compl B
+@dv
+@copy vesp-0 Psallenda_II Conclusio +4
+@ky
+@tail
+
+= vesp-pp13 | Dominica XIII post Pentecosten | The Thirteenth Sunday after Pentecost | p. 394 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Salus vultus tui, * Deus, suscepit me; et laudabo nomen Dei cum cantico, et magnificabo eum in laude. | The salvation of Your countenance, * O God, has upheld me; and I will praise the name of God with a canticle, and magnify Him with praise.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Veniant mihi, Domine, miserationes tuæ, ut vivam: * Quia lex tua meditatio mea est.
+℣. Manus tuæ, Domine, fecerunt me, et plasmaverunt me: da mihi intellectum. * Quia lex tua meditatio mea est.
+--
+℟. Let Your mercies come to me, O Lord, and I shall live: * For Your law is my meditation.
+℣. Your hands, O Lord, have made me and formed me: give me understanding. * For Your law is my meditation.
+! The antiphons, psalms and prayers are those of the Sunday psalter (p. 3), except what is given here.
+@copy vesp-0 Psalmi Canticum_B._M._V._(Luc._1)
+@maghead
+A Humilitatem meam * respexit Dominus: anima mea magnifica Deum. | The Lord * has regarded my lowliness: my soul, magnify God.
+@mag
+@gp
+A Humilitatem meam respexit Dominus: anima mea magnifica Deum. | The Lord has regarded my lowliness: my soul, magnify God.
+@ky
+@dv
+@copy vesp-0 Canticum_B._M._V._(Luc._1) Psallenda_(Responsorium_in_Baptisterio) +4
+# Psallenda I | Psallenda I
+Inclina ad me * aurem tuam, et salva me. Hallelujah, hallelujah, hallelujah.
+@use GPLA
+Inclina ad me aurem tuam, et salva me. Hallelujah, hallelujah, hallelujah.
+--
+Bow down Your ear * to me, and save me. Hallelujah, hallelujah, hallelujah.
+@use GPEN
+Bow down Your ear to me, and save me. Hallelujah, hallelujah, hallelujah.
+@compl A
+@dv
+@copy vesp-0 Psallenda_(Responsorium_in_Baptisterio) Psallenda_II +7
+# Psallenda II | Psallenda II
+Pax in cælo, * pax in terra, pax in omni populo, pax sacerdotibus Ecclesiarum Dei.
+@use GPLA
+Pax in cælo, pax in terra, pax in omni populo, pax sacerdotibus Ecclesiarum Dei.
+--
+Peace in heaven, * peace on earth, peace in all the people, peace to the priests of the Churches of God.
+@use GPEN
+Peace in heaven, peace on earth, peace in all the people, peace to the priests of the Churches of God.
+@compl B
+@dv
+@copy vesp-0 Psallenda_II Conclusio +4
+@ky
+@tail
+
+= vesp-pp14 | Dominica XIV post Pentecosten | The Fourteenth Sunday after Pentecost | p. 394 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Laudans * invocabo Dominum, et ab inimicis meis salvus ero. | Praising * I will call upon the Lord, and I shall be saved from my enemies.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Mira opera tua, Domine: * Et anima mea cognoscit valde.
+℣. Tu formasti me, et posuisti super me manum tuam: mirificata est scientia tua. * Et anima mea cognoscit valde.
+--
+℟. Wonderful are Your works, O Lord: * And my soul knows it right well.
+℣. You have formed me, and have laid Your hand upon me: Your knowledge is become wonderful. * And my soul knows it right well.
+! The antiphons, psalms and prayers are those of the Sunday psalter (p. 3), except what is given here.
+@copy vesp-0 Psalmi Canticum_B._M._V._(Luc._1)
+@maghead
+A Fecit Dominus * potentiam in brachio suo. | The Lord * has shown might in His arm.
+@mag
+@gp
+A Fecit Dominus potentiam in brachio suo. | The Lord has shown might in His arm.
+@ky
+@dv
+@copy vesp-0 Canticum_B._M._V._(Luc._1) Psallenda_(Responsorium_in_Baptisterio) +4
+# Psallenda I | Psallenda I
+Oculi mei * semper ad Dominum; quia ipse evellet de laqueo pedes meos.
+@use GPLA
+Oculi mei semper ad Dominum; quia ipse evellet de laqueo pedes meos.
+--
+My eyes * are ever towards the Lord; for He shall pluck my feet out of the snare.
+@use GPEN
+My eyes are ever towards the Lord; for He shall pluck my feet out of the snare.
+@compl A
+@dv
+@copy vesp-0 Psallenda_(Responsorium_in_Baptisterio) Psallenda_II +7
+# Psallenda II | Psallenda II
+Fratres, * sit nobis cor unum in Deo, et anima una. Auctor pacis, Rex æterne, ab omni malo tu nos defende.
+@use GPLA
+Fratres, sit nobis cor unum in Deo, et anima una. Auctor pacis, Rex æterne, ab omni malo tu nos defende.
+--
+Brethren, * let us have one heart in God, and one soul. Author of peace, eternal King, defend us from all evil.
+@use GPEN
+Brethren, let us have one heart in God, and one soul. Author of peace, eternal King, defend us from all evil.
+@compl B
+@dv
+@copy vesp-0 Psallenda_II Conclusio +4
+@ky
+@tail
+
+= vesp-pp15 | Dominica XV post Pentecosten | The Fifteenth Sunday after Pentecost | p. 395 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Deus misereatur nobis, * et benedicat nos: illuminet vultum suum super nos. | May God have mercy on us, * and bless us: may He cause the light of His countenance to shine upon us.
+@dv
+@use SUN_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Erravi sicut ovis, quæ perierat: * Require servum tuum, Domine.
+℣. Declinate a me, maligni, et scrutabor mandata Dei mei. * Require servum tuum, Domine.
+--
+℟. I have gone astray like a sheep that was lost: * Seek Your servant, O Lord.
+℣. Depart from me, you malignant, and I will search the commandments of my God. * Seek Your servant, O Lord.
+! The antiphons, psalms and prayers are those of the Sunday psalter (p. 3), except what is given here.
+@copy vesp-0 Psalmi Canticum_B._M._V._(Luc._1)
+@maghead
+A Magnificemus * Christum, Regem, Dominum: qui superbos humiliat, et exaltat humiles. | Let us magnify * Christ, the King, the Lord: who humbles the proud and exalts the humble.
+@mag
+@gp
+A Magnificemus Christum, Regem, Dominum: qui superbos humiliat, et exaltat humiles. | Let us magnify Christ, the King, the Lord: who humbles the proud and exalts the humble.
+@ky
+@dv
+@copy vesp-0 Canticum_B._M._V._(Luc._1) Psallenda_(Responsorium_in_Baptisterio) +4
+# Psallenda I | Psallenda I
+Populum humilem * salvum facies, Domine, et oculos superborum humiliabis.
+@use GPLA
+Populum humilem salvum facies, Domine, et oculos superborum humiliabis.
+--
+You will save * the humble people, O Lord, and will bring down the eyes of the proud.
+@use GPEN
+You will save the humble people, O Lord, and will bring down the eyes of the proud.
+@compl A
+@dv
+@copy vesp-0 Psallenda_(Responsorium_in_Baptisterio) Psallenda_II +7
+# Psallenda II | Psallenda II
+Exurge, * Domine, non prævaleat homo: tibi derelictus est egenus et pauper.
+@use GPLA
+Exurge, Domine, non prævaleat homo: tibi derelictus est egenus et pauper.
+--
+Arise, * O Lord, let not man prevail: to You the poor man is left.
+@use GPEN
+Arise, O Lord, let not man prevail: to You the poor man is left.
+@compl B
+@dv
+@copy vesp-0 Psallenda_II Conclusio +4
+@ky
+@tail
