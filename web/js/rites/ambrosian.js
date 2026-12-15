@@ -1153,5 +1153,12 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-q5-f5', { la: 'Feria VI hebd. V in Quadragesima', en: 'Friday, week 5 of Lent' }, LV('vesp-q5-f5')],
   ['vesp-q5-sab', { la: 'Sabbato in Traditione Symboli', en: 'Saturday of the Handing-on of the Creed (week 5 of Lent)' }, LV('vesp-q5-sab')],
   ['vesp-s0325', { la: 'In Festo Annunciationis B. M. V.', en: 'The Annunciation of the Blessed Virgin Mary' }, LV('vesp-s0325')],
+  ['§', { la: 'Ad Vesperas in Hebdomada Authentica', en: 'Vespers of Holy Week' }],
+  ['vesp-hs-dom', { la: 'Dominica Olivarum', en: 'Palm Sunday' }, LV('vesp-hs-dom')],
+  ['vesp-hs-f1', { la: 'Feria II in Hebdomada Authentica', en: 'Monday of Holy Week' }, LV('vesp-hs-f1')],
+  ['vesp-hs-f2', { la: 'Feria III in Hebdomada Authentica', en: 'Tuesday of Holy Week' }, LV('vesp-hs-f2')],
+  ['vesp-hs-f3', { la: 'Feria IV in Hebdomada Authentica', en: 'Wednesday of Holy Week' }, LV('vesp-hs-f3')],
+  ['vesp-hs-f4', { la: 'Feria V in Cœna Domini', en: 'Maundy Thursday' }, LV('vesp-hs-f4')],
+  ['vesp-hs-f5', { la: 'Feria VI in Parasceve', en: 'Good Friday' }, LV('vesp-hs-f5')],
   // </vesp-year>
 ];

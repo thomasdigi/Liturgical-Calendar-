@@ -1,0 +1,458 @@
+// Holy Week, "Hebdomada Authentica" (Liber Vesperalis, 1939, pp. 261 ff.).
+§ Ad Vesperas in Hebdomada Authentica | Vespers of Holy Week
+
+@def VEXILLA
+# Hymnus | The Hymn
+Vexilla Regis prodeunt,
+Fulget Crucis mysterium,
+Qua Vita mortem pertulit,
+Et morte vitam reddidit.
+Figunt cruenti Numinis
+Clavi manus, vestigia:
+Redemptionis gratia
+Hic immolatur hostia.
+Post vulneratus impiæ
+Mucrone diro lanceæ:
+Ut nos lavaret crimine,
+Manavit unda et sanguine.
+Impleta sunt quæ concinit
+David fideli carmine,
+Dicendo nationibus:
+Regnavit a ligno Deus.
+Arbor decora et fulgida,
+Ornata Regis purpura:
+Electa digno stipite
+Tam sancta membra tangere.
+Beata, cujus brachiis
+Salus pependit sæculi:
+Statera facta est corporis,
+Tulitque prædam Tartari.
+O Crux, ave, spes unica,
+Hoc Passionis tempore:
+Piis adauge gratiam,
+Reisque dele crimina.
+Te, summa cæli Trinitas,
+Collaudet omnis spiritus;
+Quos per Crucis mysterium
+Salvas, tuere jugiter.
+Amen.
+--
+The banners of the King go forth,
+The mystery of the Cross shines out,
+On which Life suffered death,
+And by death gave back life.
+The nails of the bleeding God
+Pierce His hands and feet:
+For the grace of our redemption
+Here the Victim is offered.
+Then, wounded by the cruel
+And dreadful point of the lance,
+To wash us from our guilt
+He poured forth water and blood.
+Fulfilled is what David sang
+In his faithful song,
+Saying to the nations:
+God has reigned from the tree.
+O tree of beauty and of light,
+Adorned with the purple of the King,
+Chosen, a worthy trunk,
+To touch such holy limbs.
+Blessed tree, upon whose arms
+Hung the ransom of the world:
+It became the balance of His body,
+And took away the prey of hell.
+Hail, O Cross, our only hope,
+In this time of the Passion:
+Increase grace in the devout,
+And blot out the sins of the guilty.
+Let every spirit praise You,
+O Trinity, most high in heaven;
+Those whom by the mystery of the Cross
+You save, guard for ever.
+Amen.
+@enddef
+
+= vesp-hs-dom | Dominica Olivarum | Palm Sunday | pp. 261–267 | day
+@base vesp-q5-dom
+@replace Antiphona_in_choro
+# Antiphona in choro | Antiphon in choir
+A Quanta audivimus * et cognovimus ea, et patres nostri narraverunt nobis, non sunt abscondita a filiis eorum in generatione altera. | How great things have we heard * and known, and our fathers have told us: they have not been hidden from their children in another generation.
+@dv
+@end
+@replace Hymnus
+@use VEXILLA
+@dv
+@end
+@replace Responsorium_in_choro Oratio_I
+# Responsorium in choro | Responsory in choir
+℟. Exaudi me, Domine, in tua justitia, * Et non intres in judicium cum servo tuo.
+℣. Eripe me de inimicis meis, Deus meus, quia ad te confugi: doce me facere voluntatem tuam, quia tu es Deus meus. * Et non intres in judicium cum servo tuo.
+--
+℟. Hear me, O Lord, in Your justice, * And enter not into judgement with Your servant.
+℣. Deliver me from my enemies, my God, for to You have I fled: teach me to do Your will, for You are my God. * And enter not into judgement with Your servant.
+# Psalmi | The Psalms
+A De inimicis meis, * Deus, eripe me: ab insurgentibus in me libera me, Domine. | From my enemies * deliver me, O God: and defend me from them that rise up against me, O Lord.
+@ps 58
+@ps 133
+@ps 116
+@gp
+A De inimicis meis, Deus, eripe me: ab insurgentibus in me libera me, Domine. | From my enemies deliver me, O God: and defend me from them that rise up against me, O Lord.
+! Psalm 58 is said whole, followed by Ecce nunc and Laudate (p. 94).
+@ky
+@dv
+@end
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Populum tuum, quæsumus, Domine, ad te toto corde converte: quia quos defendis etiam delinquentes, majori pietate tueris sincera mente devotos.
+--
+Turn Your people to You with their whole heart, we pray, O Lord: for if You defend them even when they sin, with greater kindness You protect them when they are devoted with a sincere mind.
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1)
+@maghead
+A Mittens hæc mulier * unguentum hoc in corpus meum, ad sepeliendum me fecit. | This woman, in pouring * this ointment upon My body, has done it for My burial.
+@mag
+@gp
+A Mittens hæc mulier unguentum hoc in corpus meum, ad sepeliendum me fecit. | This woman, in pouring this ointment upon My body, has done it for My burial.
+@ky
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Ascendant ad te, Domine, supplicum preces: ut qui diu pro nostris offensionibus castigati sumus, miserationis tuæ veniam sentiamus.
+--
+Let the prayers of Your suppliants rise up to You, O Lord: that we who have long been chastised for our offences may feel the pardon of Your mercy.
+@dv
+@end
+@replace Psallenda_I
+# Psallenda I | Psallenda I
+Obstrue, * Domine, os loquentium iniquitatem; quia in vanum quærunt animam meam.
+@use GPLA
+Obstrue, Domine, os loquentium iniquitatem; quia in vanum quærunt animam meam.
+--
+Stop, * O Lord, the mouth of them that speak wickedness; for in vain they seek my soul.
+@use GPEN
+Stop, O Lord, the mouth of them that speak wickedness; for in vain they seek my soul.
+@end
+@replace Responsorium_in_Baptisterio
+# Responsorium in Baptisterio | Responsory at the Baptistery
+! The book marks it with an abbreviation that is hard to read (check: probably “a Not.”, sung by the notaries).
+℟. Custodi me, Domine, de manu peccatoris, ab hominibus iniquis libera me: * Qui cogitaverunt supplantare gressus meos.
+℣. Exaudi, Domine, vocem orationis meæ; quia acuerunt ut gladium linguas suas. Venenum aspidum sub labiis eorum, * Qui cogitaverunt supplantare gressus meos.
+--
+℟. Keep me, O Lord, from the hand of the wicked, and from unjust men deliver me: * Who have proposed to overthrow my steps.
+℣. Hear, O Lord, the voice of my prayer; for they have sharpened their tongues like a sword. The venom of asps is under their lips, * Who have proposed to overthrow my steps.
+@dv
+@end
+@replace Oratio_III
+# Oratio III | Prayer III
+[pd] Tueatur, quæsumus, Domine, dextera tua populum supplicantem, et purificatum dignanter erudiat: ut consolatione præsenti ad futura bona proficiat.
+--
+May Your right hand, we pray, O Lord, protect Your people in their prayer, and graciously teach them once cleansed: that by present consolation they may advance towards the good things to come.
+@end
+@replace Psalmi_versus_quatuor Oratio_IV
+# Psalmi versus quatuor | Four verses of a psalm
+A Ab insurgentibus in me * libera me, Domine. | From them that rise up against me * defend me, O Lord.
+@ps 58:4
+@gp
+A Ab insurgentibus in me libera me, Domine. | From them that rise up against me defend me, O Lord.
+@use LENT_COMPL_A
+@dv
+@end
+@replace Oratio_IV
+# Oratio IV | Prayer IV
+[pd] Da nobis, quæsumus, Domine, tua digne semper tractare mysteria: ut miserationibus tuis congruo tibi respondeamus obsequio, et fiducialius impetranda poscamus.
+--
+Grant us, we pray, O Lord, ever worthily to handle Your mysteries: that we may answer Your mercies with fitting service, and ask with greater trust for what we seek to obtain.
+@dv
+@end
+@replace Psallenda_II
+# Psallenda II | Psallenda II
+Domine, * quid multiplicati sunt qui tribulant me? Multi insurgunt adversum me: exurge, salva me, Deus meus.
+@use GPLA
+Domine, quid multiplicati sunt qui tribulant me? Multi insurgunt adversum me: exurge, salva me, Deus meus.
+--
+O Lord, * why are they multiplied that afflict me? Many rise up against me: arise, save me, O my God.
+@use GPEN
+O Lord, why are they multiplied that afflict me? Many rise up against me: arise, save me, O my God.
+@compl B
+@dv
+@end
+
+@def HS_CLOSE
+@dv
+@ky12
+@tail
+@enddef
+
+= vesp-hs-f1 | Feria II in Hebdomada Authentica | Monday of Holy Week | pp. 267–270 | day
+@open
+! The Vespers of Monday, Tuesday and Wednesday of Holy Week have one psalm only, said whole, then one prayer; there is no Magnificat.
+@luc 1
+@dv
+@use VEXILLA
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Induta est caro mea putredine et sordibus pulveris: * Cutis mea aruit, et contracta est. Memento, Domine, quia ventus est vita mea.
+℣. Quoniam non revertetur oculus meus, ut videat bona, nec aspiciet me visus hominis. * Cutis mea aruit, et contracta est. Memento, Domine, quia ventus est vita mea.
+--
+℟. My flesh is clothed with rottenness and the filth of dust: * My skin is withered and drawn together. Remember, O Lord, that my life is but wind.
+℣. For my eye shall not return to see good things, nor shall the sight of man behold me. * My skin is withered and drawn together. Remember, O Lord, that my life is but wind.
+# Psalmi | The Psalm
+A Apprehende * arma et scutum, et exurge in adjutorium mihi. | Take hold * of arms and shield, and rise up to help me.
+@ps 34
+@gp
+A Apprehende arma et scutum, et exurge in adjutorium mihi. | Take hold of arms and shield, and rise up to help me.
+! At the end of this psalm the Gloria Patri is said at once (“statim”). The repeat of the antiphon is given as elsewhere in the book (check).
+@ky
+@dv
+# Oratio | Prayer
+[pd] Adjuva nos, Deus salutaris noster: et ad beneficia recolenda, quibus nos instaurare dignatus es, tribue venire gaudentes.
+--
+Help us, O God our Saviour: and grant us to come rejoicing to the remembrance of the benefits by which You have deigned to renew us.
+! Then Kyrie eleison twelve times, sung in turn, and the end as usual (p. 12). This is kept also on the two following days.
+@use HS_CLOSE
+
+= vesp-hs-f2 | Feria III in Hebdomada Authentica | Tuesday of Holy Week | pp. 270–273 | day
+@open
+@luc 1
+@dv
+@use VEXILLA
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Paucitas dierum meorum finitur brevi: relaxa ergo mihi, Domine, * Plangam paululum dolorem meum, antequam vadam et non revertar, ad terram tenebrosam et opertam mortis caligine.
+℣. Domine, exaudi orationem meam, et clamor meus ad te perveniat. * Plangam paululum dolorem meum, antequam vadam et non revertar, ad terram tenebrosam et opertam mortis caligine.
+--
+℟. The fewness of my days shall soon be ended: let me alone then, O Lord, * That I may lament my sorrow a little, before I go and return no more, to a land that is dark and covered with the mist of death.
+℣. O Lord, hear my prayer, and let my cry come to You. * That I may lament my sorrow a little, before I go and return no more, to a land that is dark and covered with the mist of death.
+# Psalmi | The Psalm
+A Ab insurgentibus in me * exaltabis me: a viro iniquo libera me, Domine. | Above them that rise up against me * You will lift me up: from the unjust man deliver me, O Lord.
+@ps 17
+@gp
+A Ab insurgentibus in me exaltabis me: a viro iniquo libera me, Domine. | Above them that rise up against me You will lift me up: from the unjust man deliver me, O Lord.
+@ky
+@dv
+# Oratio | Prayer
+[pd] Tua nos misericordia, Deus, et ab omni subreptione vetustatis expurget, et capaces sanctæ novitatis efficiat.
+--
+May Your mercy, O God, both cleanse us from every stealthy remnant of our old state, and make us fit for holy newness.
+@use HS_CLOSE
+
+= vesp-hs-f3 | Feria IV in Hebdomada Authentica | Wednesday of Holy Week | pp. 273–276 | day
+@open
+@luc 1
+@dv
+@use VEXILLA
+@dv
+# Responsorium in choro | Responsory in choir
+! Sung by the subdeacon.
+℟. Desiderium meum, Omnipotens, audi: * Et tribue mihi auditorem; qui æquitatem proponat contra me, ut perveniat ad victoriam judicium meum.
+℣. Deus, in adjutorium meum intende; Domine, ad adjuvandum me festina. * Et tribue mihi auditorem; qui æquitatem proponat contra me, ut perveniat ad victoriam judicium meum.
+--
+℟. Hear my desire, O Almighty: * And grant me a hearer, that one may set forth equity against me, so that my judgement may come to victory.
+℣. O God, come to my assistance; O Lord, make haste to help me. * And grant me a hearer, that one may set forth equity against me, so that my judgement may come to victory.
+# Psalmi | The Psalm
+A Deus, * ne elonges a me: Deus meus, in auxilium meum respice. | O God, * be not far from me: my God, look to my help.
+@ps 70
+@gp
+A Deus, ne elonges a me: Deus meus, in auxilium meum respice. | O God, be not far from me: my God, look to my help.
+@ky
+@dv
+# Oratio | Prayer
+[pee] Deus, qui pro nobis Filium tuum Crucis patibulum subire voluisti, ut inimici a nobis expelleres potestatem: concede nobis famulis tuis: ut Resurrectionis ejus gratiam consequamur.
+--
+O God, who willed that Your Son should undergo for us the gibbet of the Cross, to drive from us the power of the enemy: grant to us Your servants, that we may obtain the grace of His Resurrection.
+@use HS_CLOSE
+
+@def HYMNUM_CANAMUS
+# Hymnus | The Hymn
+Hymnum canamus supplices,
+Laudes Deo cum cantico,
+Nostrum genus qui noxium
+Suo redemit sanguine.
+Caligo noctem duxerat,
+Noctem cruentam crimine:
+Cum venit ad cœnam ferus
+Christi sacratam proditor.
+Jesus futura nunciat
+Apostolis cœnantibus:
+Morti Magistrum perfidus
+Conviva tradet cælicum.
+Judas pudoris immemor
+Christi genis dat osculum;
+Pium sed Agnus innocens
+Negare nescit osculum.
+Tunc vilis argenti nitor
+Lucem pependit sæculi;
+Mercator axis pessimus
+Solem tenebris vendidit.
+Præses Pilatus inscium
+Jesum fatetur criminis,
+Undique palmas abluens
+Plebis furori tradidit.
+At turba sævi perdita
+Vitam latronis præferens
+Damnat supernum Judicem,
+Crucique Regem destinat.
+Vinclis Barabbas solvitur,
+Quem culpa morti addixerat;
+Et Vita mundi cæditur,
+Per quam resurgunt mortui.
+Patri simulque Filio,
+Tibique, Sancte Spiritus,
+Sicut fuit, sit jugiter
+Sæclum per omne gloria.
+Amen.
+--
+Let us sing a hymn in supplication,
+Praises to God with a song,
+Who redeemed our guilty race
+With His own blood.
+Darkness had brought on the night,
+A night bloody with crime,
+When to Christ's sacred supper
+Came the cruel betrayer.
+Jesus foretells what is to come
+To the Apostles at supper:
+The faithless guest will give up
+The heavenly Master to death.
+Judas, forgetful of shame,
+Gives Christ a kiss upon the cheek;
+But the gentle, innocent Lamb
+Knows not how to refuse the kiss.
+Then the cheap glitter of silver
+Was weighed against the Light of the world;
+The worst of traders
+Sold the Sun of heaven to darkness.
+Pilate the governor declares
+Jesus guiltless of crime,
+And, washing his hands on every side,
+Gives Him up to the people's fury.
+But the lost and savage crowd,
+Preferring the life of a robber,
+Condemns the Judge on high,
+And appoints the King to the Cross.
+Barabbas is loosed from his chains,
+Whom his guilt had given to death;
+And the Life of the world is struck down,
+Through whom the dead rise again.
+To the Father and to the Son,
+And to You, O Holy Spirit,
+As it was, so be there ever
+Glory through every age.
+Amen.
+@enddef
+
+@def BENEDICTUS_DOMINUS
+℣. Benedictus Dominus, qui vivit et regnat in sæcula sæculorum.
+℟. Amen.
+--
+℣. Blessed be the Lord, who lives and reigns for ever and ever.
+℟. Amen.
+@enddef
+
+= vesp-hs-f4 | Feria V in Cœna Domini | Maundy Thursday | pp. 276–279 | day
+@open
+@luc 0
+@dv
+@use HYMNUM_CANAMUS
+@dv
+# Responsorium in choro | Responsory in choir
+! The book marks who sings it with an abbreviation that is cut off (“ab Arc…”: check, probably “ab Archiepiscopo”).
+℟. Omnes vos scandalum patiemini in me hac nocte, dicit Dominus. Scriptum est enim: * Percutiam pastorem, et dispergentur oves gregis.
+℣. Sic una hora non potuistis vigilare, qui exhortabamini mori mecum? Vel Judam videte, quomodo non dormit, sed festinat tradere me Judæis. Surgite, eamus; appropinquavit enim hora, sicut scriptum est: * Percutiam pastorem, et dispergentur oves gregis.
+--
+℟. All of you shall be scandalised in Me this night, says the Lord. For it is written: * I will strike the shepherd, and the sheep of the flock shall be dispersed.
+℣. So could you not watch one hour, you who urged one another to die with Me? Or see Judas, how he does not sleep, but makes haste to betray Me to the Jews. Rise, let us go; for the hour is at hand, as it is written: * I will strike the shepherd, and the sheep of the flock shall be dispersed.
+! Then in choir the Lesson of Jonas is sung, and then the Mass. When it is finished, there is said:
+@dv
+# Psalmi | The Psalms
+A Illi patrifamilias * euntes, dicite: Magister dicit: Apud te facio Pascha cum discipulis meis. | Go and say * to the master of the house: The Master says: I keep the Pasch at your house with My disciples.
+@ps 69
+@ps 133
+@ps 116
+@gp
+A Illi patrifamilias euntes, dicite: Magister dicit: Apud te facio Pascha cum discipulis meis. | Go and say to the master of the house: The Master says: I keep the Pasch at your house with My disciples.
+! Psalm 69 is followed by Ecce nunc and Laudate (p. 94).
+@ky
+@dv
+# Oratio I | Prayer I
+[pd] Præsta, quæsumus, omnipotens Deus: sic nos ab epulis abstinere carnalibus, ut a vitiis irruentibus pariter jejunemus.
+--
+Grant, we pray, almighty God, that we may so abstain from fleshly feasting as to fast likewise from the vices that assail us.
+# Oratio II | Prayer II
+[pd] Parce nobis, omnipotens Deus: ne nos, sicut meremur, affligas; sed ad bonum potius tua pietate convertas.
+--
+Spare us, almighty God: do not afflict us as we deserve, but rather by Your goodness turn us to what is good.
+# Oratio III | Prayer III
+[pee] Concede credentibus nobis, misericors Deus, salvum de Christi passione remedium: ut humanæ fragilitatis præteritæ culpæ laqueos, æternæ suffragio pietatis absolvas.
+--
+Grant to us who believe, O merciful God, a saving remedy from the passion of Christ: that by the help of Your eternal goodness You may loose the snares of the past guilt of human frailty.
+# Oratio IV | Prayer IV
+[pee] Omnipotens sempiterne Deus, qui vitam humani generis pro nobis, Filio tuo moriente, salvasti: præsta, quæsumus: ut in hac populi tui devotione fructus proveniat gaudiorum.
+--
+Almighty, everlasting God, who saved the life of mankind for us by the death of Your Son: grant, we pray, that from this devotion of Your people the fruit of joys may come forth.
+! The four prayers are said one after another, as the book prints them.
+@dv
+@ky
+@tail
+
+= vesp-hs-f5 | Feria VI in Parasceve | Good Friday | pp. 279–284 | day
+! Pater noster and Ave Maria are said secretly. Then aloud:
+! On this day “Benedictus Dominus” is said in place of “Dominus vobiscum”.
+
+@use BENEDICTUS_DOMINUS
+
+@use HYMNUM_CANAMUS
+# Responsorium in choro | Responsory in choir
+! The book marks who sings it with an abbreviation that is cut off (“ab Arch…”: check).
+℟. Animæ impiorum fremebant adversum me, et gravatum est super eos cor meum, pro eo quod statuerunt pretium meum * Triginta argenteos, quo appretiatus sum ab eis.
+℣. Diviserunt sibi vestimenta mea, et super vestem meam miserunt sortem. * Triginta argenteos, quo appretiatus sum ab eis.
+--
+℟. The souls of the wicked raged against me, and my heart was heavy upon them, because they set my price * At thirty pieces of silver, at which I was prized by them.
+℣. They parted my garments among them, and upon my vesture they cast lots. * At thirty pieces of silver, at which I was prized by them.
+
+@use BENEDICTUS_DOMINUS
+
+# Psalmi | The Psalms
+A Diviserunt sibi * vestimenta mea, et super vestem meam miserunt sortem. | They parted * my garments among them, and upon my vesture they cast lots.
+@ps 21
+@ps 133
+@ps 116
+A Diviserunt sibi vestimenta mea, et super vestem meam miserunt sortem. | They parted my garments among them, and upon my vesture they cast lots.
+! Psalm 21 is followed by Ecce nunc and Laudate (p. 94), without Gloria Patri. The repeat of the antiphon is given as elsewhere in the book (check).
+
+@use BENEDICTUS_DOMINUS
+
+# Oratio | Prayer
+[qt] Largire sensibus nostris, summe Reparator, omnipotens Deus: ut temporalem Filii tui mortem, per opera sancta, vitam perpetuam esse credamus.
+--
+Grant to our minds, almighty God, supreme Restorer, that through holy works we may believe the temporal death of Your Son to be life everlasting.
+
+@use BENEDICTUS_DOMINUS
+
+# Responsoria | Responsories
+! The first is sung by the deacons at the horn of the altar.
+℟. Eram quasi agnus innocens, ductus sum ad immolandum, et nesciebam. Concilium fecerunt inimici mei adversum me, dicentes: * Venite, mittamus lignum in panem ejus, et conteramus eum de terra viventium.
+℣. Exurge, Domine, præveni eos, et subverte illos, qui cogitaverunt adversum me, dicentes: * Venite, mittamus lignum in panem ejus, et conteramus eum de terra viventium.
+--
+℟. I was as an innocent lamb, led to be a victim, and I knew not. My enemies took counsel against me, saying: * Come, let us put wood on his bread, and cut him off from the land of the living.
+℣. Arise, O Lord, go before them, and overthrow them that have plotted against me, saying: * Come, let us put wood on his bread, and cut him off from the land of the living.
+
+℟. Hierusalem, luge, et exue te vestibus jucunditatis: induere cinere cum cilicio; * Quia in te est occisus Salvator Israel.
+℣. Luctum unigeniti fac tibi planctum amarum. * Quia in te est occisus Salvator Israel.
+--
+℟. Jerusalem, mourn, and put off your garments of gladness: clothe yourself with ashes and haircloth; * For in you the Saviour of Israel was slain.
+℣. Make mourning as for an only son, a bitter lamentation. * For in you the Saviour of Israel was slain.
+
+℟. Velum templi scissum est, et omnis terra tremuit. Latro de cruce clamabat, dicens: * Memento mei, Domine, dum veneris in regnum tuum.
+℣. Miserere mei, Deus, miserere mei, quoniam in te confidit anima mea. * Memento mei, Domine, dum veneris in regnum tuum.
+--
+℟. The veil of the temple was rent, and all the earth trembled. The thief cried out from the cross, saying: * Remember me, O Lord, when You come into Your kingdom.
+℣. Have mercy on me, O God, have mercy on me, for my soul trusts in You. * Remember me, O Lord, when You come into Your kingdom.
+
+@use BENEDICTUS_DOMINUS
+
+! Then in choir the Solemn Prayers are said, as in the Missal; otherwise the Vespers end at once, as follows.
+@tail
+
