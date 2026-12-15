@@ -252,3 +252,469 @@ We beseech You, almighty God, that we may be kept in heaven by the mercy of Him 
 @dv
 @ky
 @tail
+
+@def ILLUMINANS
+# Hymnus | The Hymn
+Illuminans, Altissime,
+Poli nitentis sidera,
+Pax, vita, lumen, veritas,
+Jesu, fave precantibus.
+Seu stella partum Virginis
+Cælo micans signaverit,
+Et hoc adoratum die
+Præsepe Magos duxerit.
+Seu mystico Baptismate
+Fluenta Jordanis retro
+Conversa quondam tertio
+Præsente sacraris die.
+Vel hydriis plenis aqua
+Vini saporem infuderis;
+Hausit minister conscius,
+Quod ipse non impleverat.
+Aquas colorari videns,
+Inebriare flumina,
+Transire mutatas stupet
+Undas in usus alteros.
+Sic quinque millibus virum,
+Dum quinque panes dividunt,
+Edentium sub dentibus
+In ore crescebat cibus.
+Multiplicabatur magis
+Dispendio panis suo;
+Quis hæc videns mirabitur
+Juges meatus fontium?
+Inter manus frangentium
+Panis rigatur profluus:
+Intacta, quæ non fregerant,
+Fragmenta subrepunt viris.
+Jesu, tibi sit gloria,
+Qui apparuisti gentibus,
+Cum Patre et Almo Spiritu
+In sempiterna sæcula.
+Amen.
+--
+Most High, who light up
+The stars of the shining sky,
+Peace, life, light and truth,
+Jesus, be kind to those who pray.
+Whether the star, shining in heaven,
+Marked out the Virgin's child-bearing,
+And on this day led the Magi
+To worship at the manger;
+Or whether by a mystic Baptism
+You hallowed the streams of Jordan,
+Once turned back,
+On this day, the third of the wonders, being present;
+Or whether You poured the taste of wine
+Into the jars full of water;
+The servant, who knew, drew out
+What he himself had not filled.
+Seeing the waters take colour
+And the streams make men drunk,
+He is amazed that the waves, changed,
+Pass over to another use.
+So for five thousand men,
+While they share out five loaves,
+Under the teeth of those who ate
+The food grew in their mouths.
+The bread was multiplied the more
+By being spent;
+Who that sees this will wonder
+At the unfailing flow of springs?
+In the hands of those who broke it
+The bread flows out abundantly:
+Untouched pieces, which they had not broken,
+Steal up into the men's hands.
+Glory be to You, O Jesus,
+Who appeared to the Gentiles,
+With the Father and the loving Spirit,
+For everlasting ages.
+Amen.
+@enddef
+@def EPI_HODIERNA
+[pe] Deus, qui hodierna die Unigenitum tuum gentibus, stella duce, revelasti: concede propitius: ut, qui jam te ex fide cognovimus, usque ad contemplandam speciem celsitudinis tuæ perducamur.
+--
+O God, who on this day revealed Your Only-begotten to the Gentiles by the guidance of a star: mercifully grant that we, who know You now by faith, may be led on to behold the beauty of Your majesty.
+@enddef
+@def EPI_PRAESTA
+[pe] Præsta, quæsumus, omnipotens Deus: ut Salvatoris mundi, stella duce, manifestata Nativitas mentibus nostris reveletur semper et crescat.
+--
+Grant, we pray, almighty God, that the Nativity of the Saviour of the world, made known by the guidance of a star, may ever be revealed to our minds and grow in them.
+@enddef
+@def CHRISTOPH_OR
+[pd] Præsta, omnipotens Deus, cordibus nostris: ut jugiter Ægyptiacæ servitutis et peccati jugum excutere, et majestati tuæ apparere in cælesti patria valeamus.
+--
+Grant, almighty God, to our hearts, that we may ever shake off the yoke of the bondage of Egypt and of sin, and may be able to appear before Your majesty in the heavenly homeland.
+@enddef
+@def INTERROGABAT
+# Responsorium in choro | Responsory in choir
+! Sung by the deacon.
+℟. Interrogabat Magos Herodes: Quod signum vidistis super natum Regem? * Stellam magnam fulgentem cognovimus, et venimus adorare eum. Hallelujah.
+℣. Magi venerunt ab oriente Jerosolymam, dicentes: Ubi est qui natus est, Rex Judæorum? * Stellam magnam fulgentem cognovimus, et venimus adorare eum. Hallelujah.
+--
+℟. Herod asked the Magi: What sign have you seen over the new-born King? * We have seen a great shining star, and are come to adore Him. Alleluia.
+℣. Magi came from the east to Jerusalem, saying: Where is He that is born King of the Jews? * We have seen a great shining star, and are come to adore Him. Alleluia.
+@enddef
+
+= vesp-s0106a | In Epiphania Domini, ad Vesperas I | The Epiphany of the Lord, First Vespers | pp. 139–146 | eve
+@open
+! The Vigil of the Epiphany, 5 January. If the Vigil falls on a Sunday, the Office is of the Sunday (p. 139). On the evening of the Vigil these First Vespers of the Epiphany are said.
+# Lucernarium | Lucernarium
+℟. Apud te, Domine, fons est vitæ; in lumine tuo videbimus lumen: * Prætende misericordiam tuam scientibus te.
+℣. Non veniat mihi pes superbiæ, et manus peccatoris non moveat me: * Prætende misericordiam tuam scientibus te.
+℟. Apud te, Domine, fons est vitæ; in lumine tuo videbimus lumen: * Prætende misericordiam tuam scientibus te.
+--
+℟. With You, O Lord, is the fountain of life; in Your light we shall see light: * Extend Your mercy to them that know You.
+℣. Let not the foot of pride come to me, and let not the hand of the sinner move me: * Extend Your mercy to them that know You.
+℟. With You, O Lord, is the fountain of life; in Your light we shall see light: * Extend Your mercy to them that know You.
+@dv
+# Antiphona in choro | Antiphon in choir
+! Only if this falls on a Sunday (p. 80):
+A Jerusalem, surge, et sta in alto, et vide jucunditatem, quæ veniet tibi a Deo tuo. | Jerusalem, arise, and stand on high, and behold the joy that shall come to you from your God.
+@dv
+@use ILLUMINANS
+@dv
+@use INTERROGABAT
+! After the Responsory, four Lessons with their Psalmelli and prayers are read in choir, as in the Antiphonale Missarum (p. 59); then the Mass of the Vigil is sung, as in the same book, unless the Vigil falls on a Sunday.
+# Psalmi | The Psalms
+A Illuminatio mea * et salus mea Dominus: quem timebo? | The Lord is my light * and my salvation: whom shall I fear?
+@ps 26
+@ps 133
+@ps 116
+@gp
+A Illuminatio mea et salus mea Dominus: quem timebo? | The Lord is my light and my salvation: whom shall I fear?
+@ky
+@dv
+# Oratio I | Prayer I
+[qt] Annue nobis, quæsumus, omnipotens Deus: ut, sicut scrutantibus Magis hodie cognitus est Dominus noster Jesus Christus, et adoratus a cunctis gentibus; ita et sensibus nostris manifestus adveniat, et omni homini innotescat.
+--
+Grant us, we pray, almighty God, that as our Lord Jesus Christ was today made known to the searching Magi and adored by all nations, so He may come manifest to our understanding and be made known to every man.
+A Apud te, * Domine, fons est vitæ; et in lumine tuo videbimus lumen. | With You, * O Lord, is the fountain of life; and in Your light we shall see light.
+@ps 35:6-13
+@gp
+A Apud te, Domine, fons est vitæ; et in lumine tuo videbimus lumen. | With You, O Lord, is the fountain of life; and in Your light we shall see light.
+@ky
+@dv
+# Oratio II | Prayer II
+@use EPI_HODIERNA
+
+@dv
+@maghead
+! The book marks this antiphon "Duplex" (check: how it is doubled). If these Vespers fall on a Sunday, it is not doubled but said like the other antiphons.
+A Orietur * stella ex Jacob, et exurget homo ex Israel. | A star * shall rise out of Jacob, and a man shall spring up from Israel.
+@mag
+@gp
+A Orietur stella ex Jacob, et exurget homo ex Israel. | A star shall rise out of Jacob, and a man shall spring up from Israel.
+@ky
+@dv
+# Oratio III | Prayer III
+@use EPI_PRAESTA
+
+# In Dominica | On a Sunday
+! Only if these Vespers fall on a Sunday; the commemoration of the Sunday is left out.
+# Psallenda | Psallenda
+Virgo Verbum concepit, * Virgo permansit, Virgo genuit Regem omnium regum.
+@use GPLA
+Virgo Verbum concepit, Virgo permansit, Virgo genuit Regem omnium regum.
+--
+A Virgin conceived the Word, * a Virgin she remained, a Virgin she bore the King of all kings.
+@use GPEN
+A Virgin conceived the Word, a Virgin she remained, a Virgin she bore the King of all kings.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+@use DEUS_SALUTIS
+
+@dv
+@ky
+@tail
+
+= vesp-s0106 | In Epiphania Domini, ad Vesperas II | The Epiphany of the Lord, Second Vespers | pp. 147–154 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+Omnes Patriarchæ * præclamaverunt te, et omnes Prophetæ annunciaverunt te: pastoribus Angeli ostenderunt te; cæli per stellam declaraverunt te: et omnes Justi cum gaudio susceperunt te.
+Omnes Patriarchæ præclamaverunt te... (repeated)
+Gloria Patri. Omnes Patriarchæ...
+Sicut erat. Omnes Patriarchæ...
+Kyrie eleison. Kyrie eleison. Kyrie eleison.
+--
+All the Patriarchs * proclaimed You, and all the Prophets foretold You: Angels showed You to the shepherds; the heavens declared You by a star: and all the Just received You with joy.
+All the Patriarchs proclaimed You... (repeated)
+Glory be to the Father. All the Patriarchs...
+As it was. All the Patriarchs...
+Lord, have mercy. Lord, have mercy. Lord, have mercy.
+@dv
+@use ILLUMINANS
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Ecce completa sunt omnia, quæ prædicta sunt Mariæ Virgini ab Angelo Domini. Natus est Puer, in præsepio positus, a pastoribus demonstratus, et in cælis a Patre clamatus: * Hic est Filius meus, in quo bene complacui.
+℟. Ecce completa sunt omnia... (repeated)
+℣. Ego autem constitutus sum Rex ab eo super Sion montem sanctum ejus, prædicans præceptum Domini. Dominus dixit ad me: * Hic est Filius meus, in quo bene complacui.
+--
+℟. Behold, all things are fulfilled that were foretold to the Virgin Mary by the Angel of the Lord. The Child is born, laid in a manger, shown by the shepherds, and proclaimed from heaven by the Father: * This is My Son, in whom I am well pleased.
+℟. Behold, all things are fulfilled... (repeated)
+℣. But I am appointed King by Him over Sion His holy mountain, preaching His commandment. The Lord has said to Me: * This is My Son, in whom I am well pleased.
+# Psalmi | The Psalms
+A Apparuit gratia * Salvatoris nostri: et vidimus gloriam Dei. | The grace of our Saviour * has appeared: and we have seen the glory of God.
+@ps 84
+@ps 133
+@ps 116
+@gp
+A Apparuit gratia Salvatoris nostri: et vidimus gloriam Dei. | The grace of our Saviour has appeared: and we have seen the glory of God.
+@ky
+@dv
+# Oratio I | Prayer I
+[qv] Deus, qui hunc diem electionis gentium primitiis consecrasti, et per luminis tui stellam manifestum te nobis ostendisti: tribue, quæsumus: ut nova cælorum et mirabilis claritas in nostris semper cordibus oriatur.
+--
+O God, who hallowed this day with the first-fruits of the calling of the Gentiles, and by the star of Your light showed Yourself plainly to us: grant, we pray, that the new and wonderful brightness of the heavens may ever rise in our hearts.
+@dv
+@maghead
+A Ecce completa sunt, * quæ prædicta sunt ab Angelo Virgini Mariæ. | Behold, * the things are fulfilled which were foretold by the Angel to the Virgin Mary.
+@mag
+@gp
+A Ecce completa sunt, quæ prædicta sunt ab Angelo Virgini Mariæ. | Behold, the things are fulfilled which were foretold by the Angel to the Virgin Mary.
+@ky
+@dv
+# Oratio II | Prayer II
+[pe] Tribue, quæsumus, omnipotens Deus: ut, sicut omnes nationes veniunt gaudentes adorare Christum Regem Dominum natum; ita et hæc præclara lux habitet semper in nobis.
+--
+Grant, we pray, almighty God, that as all nations come rejoicing to adore Christ the Lord, the new-born King, so this glorious light may ever dwell in us.
+@dv
+# Psallenda I | Psallenda I
+Apparuit in mundo, * cujus principium nescitur in cælo: de Virgine nasci dignatus est, qui omnia creavit.
+@use GPLA
+Apparuit in mundo, cujus principium nescitur in cælo: de Virgine nasci dignatus est, qui omnia creavit.
+--
+He has appeared in the world, * whose beginning is not known in heaven: He who created all things deigned to be born of a Virgin.
+@use GPEN
+He has appeared in the world, whose beginning is not known in heaven: He who created all things deigned to be born of a Virgin.
+# Responsorium in Baptisterio | Responsory at the Baptistery
+℟. Vidimus stellam ejus in oriente, cujus splendor illuminat mundum. * Et nos cum muneribus venimus adorare eum.
+℣. Magi venerunt ab oriente Jerosolymam, dicentes: Ubi est qui natus est, Rex Judæorum? * Et nos cum muneribus venimus adorare eum.
+--
+℟. We have seen His star in the east, whose brightness lights up the world. * And we are come with gifts to adore Him.
+℣. Magi came from the east to Jerusalem, saying: Where is He that is born King of the Jews? * And we are come with gifts to adore Him.
+@dv
+# Oratio III | Prayer III
+[pe] Omnipotens, sempiterne Deus, qui Verbi tui Incarnationem præclari testimonio sideris indicasti: concede: ut semper in mentibus nostris tuæ appareat stella justitiæ, et noster in tua sit confessione thesaurus.
+--
+Almighty, everlasting God, who made known the Incarnation of Your Word by the witness of a bright star: grant that the star of Your justice may ever appear in our minds, and that our treasure may be in confessing You.
+# Psalmi versus quatuor | Four verses of a psalm
+! Four verses of the Canticle of Zachary (Luke 1).
+A Benedictus Dominus * Deus Israel, qui facit mirabilia solus. | Blessed be the Lord * the God of Israel, who alone does wonderful things.
+Benedictus Dominus Deus Israel, * quia visitavit et fecit redemptionem plebis suæ.
+Et erexit nobis cornu salutis, * in domo David pueri sui:
+Sicut locutus est per os sanctorum prophetarum suorum, * qui ab ævo sunt;
+Dare salutare de inimicis nostris, * et de manu omnium qui oderunt nos.
+--
+Blessed be the Lord God of Israel, * because He has visited and wrought the redemption of His people.
+And has raised up a horn of salvation to us, * in the house of David His servant:
+As He spoke by the mouth of His holy prophets, * who are from the beginning;
+To give salvation from our enemies, * and from the hand of all that hate us.
+@gp
+A Benedictus Dominus Deus Israel, qui facit mirabilia solus. | Blessed be the Lord the God of Israel, who alone does wonderful things.
+@compl A
+@dv
+# Oratio IV | Prayer IV
+@use EPI_HODIERNA
+
+@dv
+# Psallenda II | Psallenda II
+Videntes stellam Magi * gavisi sunt gaudio magno: et intrantes domum obtulerunt Domino aurum, thus et myrrham.
+@use GPLA
+Videntes stellam Magi gavisi sunt gaudio magno: et intrantes domum obtulerunt Domino aurum, thus et myrrham.
+--
+When the Magi saw the star, * they rejoiced with exceeding great joy: and entering the house they offered to the Lord gold, frankincense and myrrh.
+@use GPEN
+When the Magi saw the star, they rejoiced with exceeding great joy: and entering the house they offered to the Lord gold, frankincense and myrrh.
+@compl B
+@dv
+# Oratio V | Prayer V
+[pd] Adesto, Domine, supplicationibus nostris: et populo tuo, quem tibi ex omnibus gentibus elegisti, veritatis tuæ lumen ostende.
+--
+Be present, O Lord, to our prayers: and show the light of Your truth to Your people, whom You have chosen for Yourself out of all nations.
+@dv
+# Commemoratio Reditus Christi ex Ægypto | Commemoration of the Return of Christ from Egypt
+@def TOLLE
+# Psallenda | Psallenda
+Tolle Puerum * et Matrem ejus, et vade in terram Israel; defuncti sunt enim qui quærebant animam Pueri.
+@use GPLA
+Tolle Puerum et Matrem ejus, et vade in terram Israel; defuncti sunt enim qui quærebant animam Pueri.
+--
+Take the Child * and His Mother, and go into the land of Israel; for they are dead that sought the life of the Child.
+@use GPEN
+Take the Child and His Mother, and go into the land of Israel; for they are dead that sought the life of the Child.
+@enddef
+@use TOLLE
+@compl B
+@dv
+# Oratio | Prayer
+@use CHRISTOPH_OR
+
+@dv
+@ky
+@tail
+
+= vesp-s0107 | Christophoria sive Reditus Christi ex Ægypto | The Return of Christ from Egypt | pp. 154–156 | day
+@open
+! 7 January, the first day within the octave of the Epiphany. If it falls on a Sunday, the Sunday is commemorated, and then the octave (check: the book gives no texts for the Sunday here).
+@luc 0
+@dv
+@use LAETAMINI
+@dv
+# Hymnus | The Hymn
+Herodis insanus furor,
+Ut rupe fluctus frangitur,
+Ut fumus aura solvitur,
+Defunctus orbem liberat.
+Ales Josepho mittitur,
+Qui dormienti nunciet,
+Cum Matre tollat Filium
+Terraque sistat patria.
+Fama recenti territus,
+Et voce jussus Angeli,
+Iter capessit Nazareth,
+Ut scripta vatum compleat.
+Nos deprecemur Filium,
+Recta reponat semita,
+Illinc reducens gratia,
+Quo nostra culpa flexerat.
+Jesu, tibi sit gloria,
+Qui natus es de Virgine,
+Cum Patre et almo Spiritu
+In sempiterna sæcula.
+Amen.
+--
+The mad fury of Herod,
+As a wave is broken on a rock,
+As smoke is scattered by the wind,
+Is dead and sets the world free.
+A winged messenger is sent to Joseph,
+To tell him as he sleeps
+To take up the Son with His Mother
+And to set Him in His homeland.
+Alarmed by fresh tidings,
+And bidden by the Angel's voice,
+He takes the road to Nazareth,
+That he may fulfil the writings of the prophets.
+Let us pray the Son
+To set us back on the right path,
+Leading us back by His grace
+From where our fault had turned us aside.
+Glory be to You, O Jesus,
+Who were born of the Virgin,
+With the Father and the loving Spirit,
+For everlasting ages.
+Amen.
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Ex Ægypto vocavi Filium meum. * Defuncti sunt enim qui quærebant animam Pueri.
+℣. Angelus Domini apparuit Joseph, dicens: Surge, tolle Puerum et Matrem ejus, et vade in terram Israel. * Defuncti sunt enim qui quærebant animam Pueri.
+--
+℟. Out of Egypt have I called My Son. * For they are dead that sought the life of the Child.
+℣. The Angel of the Lord appeared to Joseph, saying: Arise, take the Child and His Mother, and go into the land of Israel. * For they are dead that sought the life of the Child.
+# Psalmi | The Psalms
+A Facta est Judæa * sanctificatio ejus, Israel potestas ejus. | Judea was made * His sanctuary, Israel His dominion.
+@ps 113
+@ps 133
+@ps 116
+@gp
+A Facta est Judæa sanctificatio ejus, Israel potestas ejus. | Judea was made His sanctuary, Israel His dominion.
+@ky
+@dv
+# Oratio I | Prayer I
+@use CHRISTOPH_OR
+
+@dv
+@maghead
+A Beatam me dicent * omnes generationes, quia ancillam humilem respexit Deus. | All generations * shall call me blessed, for God has regarded His lowly handmaid.
+@mag
+@gp
+A Beatam me dicent omnes generationes, quia ancillam humilem respexit Deus. | All generations shall call me blessed, for God has regarded His lowly handmaid.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Subveni nobis, Domine, quæsumus, et concede: ut prava desideria deleantur ex animis nostris, et victoriam ex hoste reportemus.
+--
+Help us, O Lord, we pray, and grant that evil desires may be blotted out of our souls, and that we may carry off the victory over the enemy.
+@dv
+# Psallenda I | Psallenda I
+Deus autem * Rex noster operatus est salutem in medio terræ.
+@use GPLA
+Deus autem Rex noster operatus est salutem in medio terræ.
+--
+But God * our King has wrought salvation in the midst of the earth.
+@use GPEN
+But God our King has wrought salvation in the midst of the earth.
+@compl A
+@dv
+# Oratio III | Prayer III
+@use DEUS_SALUTIS
+
+@dv
+# Psallenda II | Psallenda II
+Virgo Verbum concepit, * Virgo permansit, Virgo genuit Regem omnium regum.
+@use GPLA
+Virgo Verbum concepit, Virgo permansit, Virgo genuit Regem omnium regum.
+--
+A Virgin conceived the Word, * a Virgin she remained, a Virgin she bore the King of all kings.
+@use GPEN
+A Virgin conceived the Word, a Virgin she remained, a Virgin she bore the King of all kings.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+[pe] Deus, qui in Filii tui humilitate jacentem mundum erexisti: fidelibus tuis perpetuam concede lætitiam; ut, quos a perpetuæ mortis eripuisti casibus, gaudiis facias perfrui sempiternis.
+--
+O God, who by the lowliness of Your Son raised up the fallen world: grant to Your faithful lasting joy; that those whom You have snatched from the perils of everlasting death You may make to enjoy everlasting gladness.
+@dv
+# Commemoratio Octavæ | Commemoration of the octave
+@copy vesp-s0106 Psallenda_II Oratio_V
+# Oratio | Prayer
+[pd] Adesto, Domine, supplicationibus nostris: et populo tuo, quem tibi ex omnibus gentibus elegisti, veritatis tuæ lumen ostende.
+--
+Be present, O Lord, to our prayers: and show the light of Your truth to Your people, whom You have chosen for Yourself out of all nations.
+@dv
+@ky
+@tail
+
+= vesp-epioct | Infra Octavam Epiphaniæ | Within the octave of the Epiphany | pp. 156–157 | day
+@open
+! From 8 January, the second day within the octave. If the First Sunday after the Epiphany falls on this day or on the following days within the octave, the Office is of the Sunday, with a commemoration of the octave.
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+! Said once only.
+A Omnes Patriarchæ * præclamaverunt te, et omnes Prophetæ annunciaverunt te: pastoribus Angeli ostenderunt te; cæli per stellam declaraverunt te: et omnes Justi cum gaudio susceperunt te. | All the Patriarchs * proclaimed You, and all the Prophets foretold You: Angels showed You to the shepherds; the heavens declared You by a star: and all the Just received You with joy.
+@dv
+@use ILLUMINANS
+@dv
+# Responsorium in choro | Responsory in choir
+! It is not repeated before the verse.
+℟. Ecce completa sunt omnia, quæ prædicta sunt Mariæ Virgini ab Angelo Domini. Natus est Puer, in præsepio positus, a pastoribus demonstratus, et in cælis a Patre clamatus: * Hic est Filius meus, in quo bene complacui.
+℣. Ego autem constitutus sum Rex ab eo super Sion montem sanctum ejus, prædicans præceptum Domini. Dominus dixit ad me: * Hic est Filius meus, in quo bene complacui.
+--
+℟. Behold, all things are fulfilled that were foretold to the Virgin Mary by the Angel of the Lord. The Child is born, laid in a manger, shown by the shepherds, and proclaimed from heaven by the Father: * This is My Son, in whom I am well pleased.
+℣. But I am appointed King by Him over Sion His holy mountain, preaching His commandment. The Lord has said to Me: * This is My Son, in whom I am well pleased.
+@copy vesp-s0106 Psalmi Psallenda_I
+# Psallenda I | Psallenda I
+Apparuit in mundo, * cujus principium nescitur in cælo: de Virgine nasci dignatus est, qui omnia creavit.
+@use GPLA
+Apparuit in mundo, cujus principium nescitur in cælo: de Virgine nasci dignatus est, qui omnia creavit.
+--
+He has appeared in the world, * whose beginning is not known in heaven: He who created all things deigned to be born of a Virgin.
+@use GPEN
+He has appeared in the world, whose beginning is not known in heaven: He who created all things deigned to be born of a Virgin.
+@compl A
+@dv
+@copy vesp-s0106 Oratio_III Psalmi_versus_quatuor
+@dv
+@copy vesp-s0106 Psallenda_II Oratio_V
+# Oratio IV | Prayer IV
+[pd] Adesto, Domine, supplicationibus nostris: et populo tuo, quem tibi ex omnibus gentibus elegisti, veritatis tuæ lumen ostende.
+--
+Be present, O Lord, to our prayers: and show the light of Your truth to Your people, whom You have chosen for Yourself out of all nations.
+@dv
+@ky
+@tail
