@@ -1246,5 +1246,7 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-c-apostn2', { la: 'In Natali plurimorum Apostolorum, ad Vesperas II', en: 'The Common of several Apostles, Second Vespers' }, LV('vesp-c-apostn2')],
   ['vesp-c-mart1', { la: 'In Natali unius Martyris, ad Vesperas I', en: 'The Common of one Martyr, First Vespers' }, LV('vesp-c-mart1')],
   ['vesp-c-mart2', { la: 'In Natali unius Martyris, ad Vesperas II', en: 'The Common of one Martyr, Second Vespers' }, LV('vesp-c-mart2')],
+  ['vesp-c-martn1', { la: 'In Natali plurium Martyrum, ad Vesperas I', en: 'The Common of several Martyrs, First Vespers' }, LV('vesp-c-martn1')],
+  ['vesp-c-martn2', { la: 'In Natali plurium Martyrum, ad Vesperas II', en: 'The Common of several Martyrs, Second Vespers' }, LV('vesp-c-martn2')],
   // </vesp-year>
 ];

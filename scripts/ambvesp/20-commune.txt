@@ -286,53 +286,7 @@ A In omnem terram exivit sonus Apostolorum, et in fines orbis terræ verba eorum
 @tail
 
 // One Martyr (pp. 455–463). Also for a Martyr and Bishop, unless a rubric says otherwise.
-@def MART_HYMNS
-# Hymnus | The Hymn
-! Of a Martyr (p. 455):
-Deus, tuorum militum
-Sors et corona, præmium,
-Laudes canentes Martyris
-Absolve nexu criminis.
-Hic nempe mundi gaudia,
-Et blanda vitæ commoda
-Caduca rite deputans,
-Pervenit ad cælestia.
-Pœnas cucurrit fortiter,
-Et sustulit viriliter:
-Fuso triumphans sanguine
-Æterna dona possidet.
-Hic nos precantes supplices
-Te poscimus, piissime,
-In hoc triumpho Martyris,
-Dimitte noxam servulis.
-Deo Patri sit gloria,
-Ejusque soli Filio
-Cum Spiritu Paraclito
-Nunc et per omne sæculum.
-Amen.
---
-O God, of those that fought thy fight,
-Portion, and prize, and crown of light,
-Break every bond of sin and shame
-As now we praise thy martyr's name.
-He recked not of the world's allure,
-Its pleasant ease he did abjure:
-Knew all as fleeting, passed it by,
-And reached the throne prepared on high.
-Bravely the course of pain he ran,
-And bare his torments as a man:
-In triumph thus his blood outpoured,
-He now possesses the reward.
-With humble voice and suppliant word
-We pray thee therefore, holy Lord,
-While we thy martyr's feast-day keep,
-Forgive thy loved and erring sheep.
-Glory to God the Father be,
-And to His only Son,
-With the Spirit, the Paraclete,
-Now and through every age.
-Amen.
-! Of a Martyr and Bishop (p. 456), or at will for any Martyr:
+@def MART_AET_TEXT
 Æterna Christi munera
 Et Martyrum victorias,
 Laudes ferentes debitas,
@@ -384,6 +338,60 @@ And to You, O Holy Spirit,
 As it was, so may there be for ever
 Glory through all the ages.
 Amen.
+@enddef
+@def MART_AET
+# Hymnus | The Hymn
+@use MART_AET_TEXT
+@enddef
+
+@def MART_HYMNS
+# Hymnus | The Hymn
+! Of a Martyr (p. 455):
+Deus, tuorum militum
+Sors et corona, præmium,
+Laudes canentes Martyris
+Absolve nexu criminis.
+Hic nempe mundi gaudia,
+Et blanda vitæ commoda
+Caduca rite deputans,
+Pervenit ad cælestia.
+Pœnas cucurrit fortiter,
+Et sustulit viriliter:
+Fuso triumphans sanguine
+Æterna dona possidet.
+Hic nos precantes supplices
+Te poscimus, piissime,
+In hoc triumpho Martyris,
+Dimitte noxam servulis.
+Deo Patri sit gloria,
+Ejusque soli Filio
+Cum Spiritu Paraclito
+Nunc et per omne sæculum.
+Amen.
+--
+O God, of those that fought thy fight,
+Portion, and prize, and crown of light,
+Break every bond of sin and shame
+As now we praise thy martyr's name.
+He recked not of the world's allure,
+Its pleasant ease he did abjure:
+Knew all as fleeting, passed it by,
+And reached the throne prepared on high.
+Bravely the course of pain he ran,
+And bare his torments as a man:
+In triumph thus his blood outpoured,
+He now possesses the reward.
+With humble voice and suppliant word
+We pray thee therefore, holy Lord,
+While we thy martyr's feast-day keep,
+Forgive thy loved and erring sheep.
+Glory to God the Father be,
+And to His only Son,
+With the Spirit, the Paraclete,
+Now and through every age.
+Amen.
+! Of a Martyr and Bishop (p. 456), or at will for any Martyr:
+@use MART_AET_TEXT
 @enddef
 
 @def MART_LAET
@@ -580,4 +588,155 @@ Ut tibi, Domine, placere possimus, beati Martyris tui N. precibus adjuvemur. Per
 ~
 @dv
 @ky
+@tail
+
+// Several Martyrs (pp. 464–470).
+@def MARTN_TAIL
+# Psallenda | Psallenda
+Justi et Sancti * in Domino gaudete: vos elegit Dominus hæreditatem sibi.
+@use GPLA
+Justi et Sancti in Domino gaudete: vos elegit Dominus hæreditatem sibi.
+--
+~
+
+@use SANCTI_TUI
+@dv
+# Oratio IV | Prayer IV
+Præsta, quæsumus, omnipotens Deus: ut non desinant Sancti tui pro nostris tibi supplicare peccatis, a quibus voluisti pro peccatoribus exorari. Per Dominum.
+--
+~
+@dv
+@ky
+! When the Office meets the commemoration of other Martyrs, this is said (pp. 466–467):
+# Psallenda | Psallenda
+Sancti tui, Domine, * florebunt sicut lilia; et sicut odor Libani erunt ante te.
+@use GPLA
+Sancti tui, Domine, florebunt sicut lilia; et sicut odor Libani erunt ante te.
+--
+~
+
+@use SANCTI_TUI
+@dv
+# Oratio | Prayer
+Protector fidelium Deus, et sanctarum lumen animarum, supplicum tuorum preces dignanter exaudi: ut spiritualium virtutum amore flagrantes sanctorum Martyrum tuorum N. et N. consortio copulemur. Per Dominum.
+--
+~
+@dv
+@ky
+@enddef
+
+@def MARTN_OR1
+# Oratio I | Prayer I
+Deus, qui glorificaris in concilio sanctorum Martyrum tuorum N. et N.: respice ad preces humilitatis nostræ: ut quorum solemnia celebramus, eorum precibus adjuvari mereamur. Per Dominum.
+--
+~
+@dv
+@enddef
+
+@def MARTN_OR2
+# Oratio II | Prayer II
+Deus, qui nos concedis beatorum Martyrum tuorum N. et N. natalitia colere: da nobis in æterna beatitudine de eorum societate gaudere. Per Dominum.
+--
+O God, Who permits us to celebrate the birthday of Your holy Martyrs N. and N., grant that we may enjoy their companionship in everlasting happiness. Through our Lord.
+@dv
+@enddef
+
+@def MARTN_OR3
+# Oratio III | Prayer III
+Deus, qui Sanctis tuis copiosa fide pugnantibus certaminis gloriam tribuisti: annue, quæsumus: ut eam in nobis suis patrociniis operentur, quam sibi præstitam per tuam gloriam didicerunt. Per Dominum.
+--
+~
+@dv
+@enddef
+
+= vesp-c-martn1 | In Natali plurium Martyrum, ad Vesperas I | The Common of several Martyrs, First Vespers | pp. 464–467 | eve
+@open
+! In solemn Vespers: the Lucernarium “Signatum est” (p. 114) and the Responsory with the Boys “Isti sunt” (p. 451), as for several Apostles. In Vespers that are not solemn, as below.
+@copy vesp-s1228 Lucernarium Antiphona_in_choro
+# Antiphona in choro | Antiphon in choir
+A Justi epulentur, * exultent in conspectu Dei, delectentur in lætitia tua, Domine. | Let the just feast, * and rejoice before God: and be delighted with gladness, O Lord.
+@dv
+@use MART_AET
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Vidi sanctos * congregatos, sicut rosæ germinant sub umbra montis, * Et sicut lilia odorem suavitatis habentes.
+℣. Sub umbra Domini requiescunt justi, et sicut vitis florebit memoria eorum. * Et sicut lilia odorem suavitatis habentes.
+℟. Vidi sanctos congregatos, sicut rosæ germinant sub umbra montis, et sicut lilia odorem suavitatis habentes.
+--
+~
+@dv
+# Psalmi | The Psalms
+A In conspectu sanctorum * psallam tibi, Domine. | In the sight of the saints * I will sing praise to You, O Lord.
+@ps 137
+@ps 133
+@ps 116
+@gp
+A In conspectu sanctorum psallam tibi, Domine. | In the sight of the saints I will sing praise to You, O Lord.
+@ky
+@dv
+@use MARTN_OR1
+# Antiphona et Psalmus 115 | Antiphon and Psalm 115
+A Pretiosa * in conspectu Domini mors sanctorum ejus. | Precious * in the sight of the Lord is the death of His saints.
+@ps 115
+@gp
+A Pretiosa in conspectu Domini mors sanctorum ejus. | Precious in the sight of the Lord is the death of His saints.
+@ky
+@dv
+@use MARTN_OR2
+@maghead
+A Respexit Dominus * ad humilitatem sanctorum suorum. | ~
+@mag
+@gp
+A Respexit Dominus ad humilitatem sanctorum suorum. | ~
+@ky
+@dv
+@use MARTN_OR3
+@use MARTN_TAIL
+@tail
+
+= vesp-c-martn2 | In Natali plurium Martyrum, ad Vesperas II | The Common of several Martyrs, Second Vespers | pp. 467–470 | day
+@open
+@copy vesp-s1228 Lucernarium Antiphona_in_choro
+# Antiphona in choro | Antiphon in choir
+A Justi epulentur, * exultent in conspectu Dei, delectentur in lætitia tua, Domine. | Let the just feast, * and rejoice before God: and be delighted with gladness, O Lord.
+@dv
+@use MART_AET
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Verumtamen * justi confitebuntur nomini tuo, et habitabunt recti cum vultu tuo, * Domine.
+℣. Eripe me, Domine, ab homine malo, a viro iniquo libera me. * Domine.
+℟. Verumtamen justi confitebuntur nomini tuo, et habitabunt recti cum vultu tuo, Domine.
+--
+℟. But as for the just, * they shall give glory to Your name: and the upright shall dwell with Your countenance, * O Lord.
+℣. Deliver me, O Lord, from the evil man: rescue me from the unjust man. * O Lord.
+℟. But as for the just, they shall give glory to Your name: and the upright shall dwell with Your countenance, O Lord.
+@dv
+# Psalmi | The Psalms
+A Vos estis * amici mei, qui perseverastis mecum usque ad finem. | ~
+! Psalm 32 is printed in two parts: the first here, the second after the first prayer.
+@ps 32:1-11
+@ps 133
+@ps 116
+@gp
+A Vos estis amici mei, qui perseverastis mecum usque ad finem. | ~
+@ky
+@dv
+@use MARTN_OR1
+# Antiphona et Psalmus 32 | Antiphon and Psalm 32
+A Fratres mei * et amici mei, venite ad regnum Patris mei: dicit Dominus. | ~
+@ps 32:12-22
+@gp
+A Fratres mei et amici mei, venite ad regnum Patris mei: dicit Dominus. | ~
+@ky
+@dv
+@use MARTN_OR2
+@maghead
+A Dico autem vobis * amicis meis: Ne timeatis ab iis, qui occidunt corpus. | And I say to you, * My friends: Be not afraid of them who kill the body.
+@mag
+@gp
+A Dico autem vobis amicis meis: Ne timeatis ab iis, qui occidunt corpus. | And I say to you, My friends: Be not afraid of them who kill the body.
+@ky
+@dv
+@use MARTN_OR3
+@use MARTN_TAIL
 @tail
