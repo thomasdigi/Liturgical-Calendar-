@@ -1197,5 +1197,9 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-pent-f1', { la: 'Feria II infra Octavam Pentecostes (et Feria IV et VI)', en: 'Monday in the octave of Pentecost (also Wednesday and Friday)' }, LV('vesp-pent-f1')],
   ['vesp-pent-f2', { la: 'Feria III infra Octavam Pentecostes (et Feria V)', en: 'Tuesday in the octave of Pentecost (also Thursday)' }, LV('vesp-pent-f2')],
   ['vesp-pent-sab', { la: 'Sabbato infra Octavam Pentecostes', en: 'Saturday in the octave of Pentecost (Ember Saturday)' }, LV('vesp-pent-sab')],
+  ['§', { la: 'Ad Vesperas post Pentecosten', en: 'Vespers after Pentecost' }],
+  ['vesp-trin', { la: 'Festum SS. Trinitatis (Dominica I post Pentecosten)', en: 'Trinity Sunday' }, LV('vesp-trin')],
+  ['vesp-corp1', { la: 'In Solemnitate Sacratissimi Corporis Christi, ad Vesperas I', en: 'Corpus Christi, First Vespers' }, LV('vesp-corp1')],
+  ['vesp-corp2', { la: 'In Solemnitate Sacratissimi Corporis Christi, ad Vesperas II', en: 'Corpus Christi, Second Vespers (and the days of the octave)' }, LV('vesp-corp2')],
   // </vesp-year>
 ];

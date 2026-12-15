@@ -1,0 +1,326 @@
+// From Trinity Sunday to Advent (Liber Vesperalis, 1939, pp. 371 ff.).
+// From the Monday after Trinity Sunday until Advent the weekday Vespers are of the common weekday (p. 373).
+§ Ad Vesperas post Pentecosten | Vespers after Pentecost
+
+@def TRIN_HYMN
+# Hymnus | The Hymn
+Terræ polique Conditor,
+Pater parentem nesciens,
+Fœcunda cujus comparem
+Gignit sibi mens Filium;
+Summi Parentis Unice,
+Matrisque Fili Virginis,
+Sumpta medens mortalium
+In carne carni noxiæ;
+Tu, Spiritus cælestium
+Largitor alme munerum,
+Tuis rigentes pectorum,
+Fibras adurens ignibus:
+Salva precantes, Trinitas,
+Defende, simplex Unitas,
+Cum Patre Proles cælica
+Et utriusque Spiritus.
+Amen.
+--
+Maker of earth and heaven,
+Father who know no parent,
+Whose fruitful mind begets for Himself
+A Son equal to Himself;
+Only Son of the most high Father,
+And Son of a Virgin Mother,
+Healing, in the flesh You took,
+What harmed the flesh of mortals;
+You, Holy Spirit, loving Giver
+Of the gifts of heaven,
+Burning with Your fires
+The cold fibres of our hearts:
+Save us who pray, O Trinity,
+Defend us, simple Unity,
+The heavenly Son with the Father
+And the Spirit of both.
+Amen.
+@enddef
+
+= vesp-trin | Festum SS. Trinitatis (Dominica I post Pentecosten) | Trinity Sunday | pp. 371–373 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Deus misereatur nobis, * et benedicat nos: illuminet vultum suum super nos. | May God have mercy on us, * and bless us: may He cause the light of His countenance to shine upon us.
+@use TRIN_HYMN
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Domine Deus, miserator et misericors, * Patiens et multum misericors et verax, respice in nos, et miserere nobis.
+℣. Quoniam magnus es tu, et faciens mirabilia. Tu es Deus solus. * Patiens et multum misericors et verax, respice in nos, et miserere nobis.
+--
+℟. O Lord God, compassionate and merciful, * Patient and of much mercy and true, look upon us and have mercy on us.
+℣. For You are great and do wonderful things. You alone are God. * Patient and of much mercy and true, look upon us and have mercy on us.
+@dv
+! The antiphons and psalms are those of Sunday (p. 3).
+@copy vesp-0 Psalmi Oratio
+# Oratio I | Prayer I
+[pd] Omnipotens sempiterne Deus, qui dedisti famulis tuis in confessione veræ fidei æternæ Trinitatis gloriam agnoscere, et in potentia Majestatis adorare Unitatem, quæsumus: ut ejusdem fidei firmitate ab omnibus muniamur adversis.
+--
+Almighty, everlasting God, who have given Your servants, in the confession of the true faith, to acknowledge the glory of the eternal Trinity, and in the power of Your Majesty to adore the Unity: we pray that by firmness in this same faith we may be defended from all adversity.
+@dv
+@maghead
+A Tres sunt * qui testimonium dant in cælo, Pater, Verbum, et Spiritus Sanctus: et hi tres Unum sunt. | There are three * who give testimony in heaven, the Father, the Word, and the Holy Spirit: and these three are One.
+@mag
+@gp
+A Tres sunt qui testimonium dant in cælo, Pater, Verbum, et Spiritus Sanctus: et hi tres Unum sunt. | There are three who give testimony in heaven, the Father, the Word, and the Holy Spirit: and these three are One.
+@ky
+@dv
+# Oratio II | Prayer II
+[pee] Domine Deus, Pater omnipotens, famulos tuæ Majestati subjectos per unicum Filium tuum in virtute Sancti Spiritus benedic et protege: ut ab omni hoste securi in tua jugiter laude lætentur.
+--
+O Lord God, almighty Father, bless and protect, through Your only Son, in the power of the Holy Spirit, Your servants who are subject to Your Majesty: that, safe from every enemy, they may rejoice continually in Your praise.
+@dv
+# Psallenda I | Psallenda I
+! As on the Saturday in the octave of Pentecost (p. 369).
+Cum venerit * Paraclitus quem ego mittam vobis a Patre, Spiritus veritatis qui a Patre procedit, ille testimonium perhibebit de me. Hallelujah.
+@use GPLA
+Cum venerit Paraclitus quem ego mittam vobis a Patre, Spiritus veritatis qui a Patre procedit, ille testimonium perhibebit de me. Hallelujah.
+--
+When the Paraclete is come, * whom I will send you from the Father, the Spirit of truth who proceeds from the Father, He shall give testimony of Me. Hallelujah.
+@use GPEN
+When the Paraclete is come, whom I will send you from the Father, the Spirit of truth who proceeds from the Father, He shall give testimony of Me. Hallelujah.
+@compl A
+@dv
+# Oratio III | Prayer III
+[pd] Perveniant ad te, Domine, supplicum preces: et qui te in Personis Trinum, et in Essentia Unum adorant, eos tibi soli fac jugiter deservire.
+--
+May the prayers of Your suppliants come to You, O Lord: and make those who adore You as Three in Persons and One in Essence ever to serve You alone.
+@dv
+# Psallenda II | Psallenda II
+Euntes * docete omnes gentes, baptizantes eos in nomine Patris, et Filii, et Spiritus Sancti.
+@use GPLA
+Euntes docete omnes gentes, baptizantes eos in nomine Patris, et Filii, et Spiritus Sancti.
+--
+Going, * teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Spirit.
+@use GPEN
+Going, teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Spirit.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+[pd] Concede, quæsumus, omnipotens Deus: ut sicut te Unum ac Trinum confitemur, ita divinitatis tuæ perpetuo fruamur aspectu.
+--
+Grant, we pray, almighty God, that as we confess You One and Three, so we may enjoy for ever the sight of Your Godhead.
+@dv
+@ky
+@tail
+
+@def CORP_HYMN
+# Hymnus | The Hymn
+Verbum supernum prodiens,
+Nec Patris linquens dexteram,
+Ad opus suum exiens,
+Venit ad vitæ vesperam.
+In mortem a discipulo
+Suis tradendus æmulis,
+Prius in vitæ ferculo
+Se tradidit discipulis.
+Quibus sub bina specie
+Carnem dedit et Sanguinem:
+Ut duplicis substantiæ
+Totum cibaret hominem.
+Se nascens dedit socium,
+Convescens in edulium,
+Se moriens in pretium,
+Se regnans dat in præmium.
+O salutaris Hostia,
+Quæ cæli pandis ostium,
+Bella premunt hostilia;
+Da robur, fer auxilium.
+Uni Trinoque Domino
+Sit sempiterna gloria,
+Qui vitam sine termino
+Nobis donet in Patria.
+Amen.
+--
+The heav'nly Word proceeding forth,
+Yet leaving not the Father's side,
+And going to his work on earth
+Had reached at length life's eventide.
+By false disciple to be given
+To foemen for his blood athirst,
+Himself, the living bread from heaven,
+He gave to his disciples first.
+To them he gave, in twofold kind,
+His very flesh, his very blood:
+In love's own fullness thus designed
+Of the whole man to be the food.
+By birth, our fellow-man was he;
+Our meat, while sitting at the board;
+He died, our ransomer to be;
+He ever reigns, our great reward.
+O saving victim, opening wide
+The gate of heaven to man below,
+Our foes press on from every side,
+Thine aid supply, thy strength bestow.
+To thy great name be endless praise,
+Immortal Godhead, One in Three;
+O grant us endless length of days
+In our true native land, with thee.
+Amen.
+@enddef
+
+@def CORP_O1
+# Oratio I | Prayer I
+[qv] Deus, qui nobis sub Sacramento mirabili passionis tuæ memoriam reliquisti, tribue, quæsumus: ita nos Corporis et Sanguinis tui sacra mysteria venerari, ut redemptionis tuæ fructum in nobis jugiter sentiamus.
+--
+O God, who under a wonderful Sacrament have left us a memorial of Your Passion: grant, we pray, that we may so venerate the sacred mysteries of Your Body and Blood as always to feel within us the fruit of Your redemption.
+@enddef
+
+@def CORP_MID
+# Oratio II | Prayer II
+[pe] Concede nobis, omnipotens Deus: ut qui solemnitatem Corporis et Sanguinis Domini nostri Jesu Christi venerando colimus, cælestibus desideriis accensi, fontem vitæ æternæ sitiamus.
+--
+Grant us, almighty God, that we who reverently keep the solemnity of the Body and Blood of our Lord Jesus Christ, kindled with heavenly desires, may thirst for the fountain of eternal life.
+@dv
+@maghead
+A O quam suavis est, * Domine, spiritus tuus, qui ut dulcedinem tuam in filios demonstrares, pane suavissimo de cælo præstito, esurientes implesti bonis, divites dimittens inanes. | O how sweet, * O Lord, is Your spirit, who, to show Your sweetness to Your children, giving them the sweetest bread from heaven, have filled the hungry with good things, sending the rich away empty.
+@mag
+@gp
+A O quam suavis est, Domine, spiritus tuus, qui ut dulcedinem tuam in filios demonstrares, pane suavissimo de cælo præstito, esurientes implesti bonis, divites dimittens inanes. | O how sweet, O Lord, is Your spirit, who, to show Your sweetness to Your children, giving them the sweetest bread from heaven, have filled the hungry with good things, sending the rich away empty.
+@ky
+@dv
+# Oratio III | Prayer III
+[qv] Fac nos, quæsumus, Domine, divinitatis tuæ sempiterna fruitione repleri: quam pretiosi Corporis et Sanguinis tui temporalis perceptio præfigurat.
+--
+Grant, we pray, O Lord, that we may be filled with the everlasting enjoyment of Your Godhead, which the receiving in time of Your precious Body and Blood foreshadows.
+@enddef
+
+@def CORP_LAST
+# Oratio | Prayer
+[pe] Deus, de cujus gratiæ rore descendit ut ad Mysteria tua purgatis sensibus accedamus, præsta, quæsumus: ut in honore Corporis et Sanguinis Domini nostri Jesu Christi annua devotione solemnia celebrando, competens deferamus obsequium.
+--
+O God, from the dew of whose grace it comes that we approach Your Mysteries with cleansed senses: grant, we pray, that, keeping with yearly devotion the solemnity in honour of the Body and Blood of our Lord Jesus Christ, we may offer You fitting service.
+@enddef
+
+= vesp-corp1 | In Solemnitate Sacratissimi Corporis Christi, ad Vesperas I | Corpus Christi, First Vespers | pp. 375–380 | eve
+@open
+# Lucernarium | Lucernarium
+℟. Accedite ad Dominum Deum, et illuminamini: * Et vultus vestri non erubescent.
+℣. Gustate et videte quoniam suavis est Dominus. * Et vultus vestri non erubescent.
+℟. Accedite ad Dominum Deum, et illuminamini: * Et vultus vestri non erubescent.
+--
+℟. Come to the Lord God, and be enlightened: * And your faces shall not be confounded.
+℣. O taste, and see that the Lord is sweet. * And your faces shall not be confounded.
+℟. Come to the Lord God, and be enlightened: * And your faces shall not be confounded.
+@dv
+# Antiphona in choro | Antiphon in choir
+A Ego sum * Panis vivus qui de cælo descendi: si quis manducaverit ex hoc Pane, vivet in æternum: et panis quem ego dabo, Caro mea est pro mundi vita. | I am * the living Bread which came down from heaven: if any man eat of this Bread, he shall live for ever: and the bread that I will give is My Flesh, for the life of the world.
+@use CORP_HYMN
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Homo quidam fecit cœnam magnam, et misit servum suum hora cœnæ dicere invitatis ut venirent; * Quia jam parata sunt omnia.
+℣. Venite, comedite panem meum, et bibite vinum quod miscui vobis; * Quia jam parata sunt omnia.
+--
+℟. A certain man made a great supper, and sent his servant at the hour of supper to say to them that were invited, that they should come; * For now all things are ready.
+℣. Come, eat my bread, and drink the wine which I have mingled for you; * For now all things are ready.
+@dv
+# Psalmi | The Psalms
+A Cœnantibus Apostolis, * accepit Jesus panem, benedixit ac fregit, deditque eis ad vescendum. | While the Apostles were at supper, * Jesus took bread, blessed and broke it, and gave it to them to eat.
+@ps 112
+@ps 133
+@ps 116
+@gp
+A Cœnantibus Apostolis, accepit Jesus panem, benedixit ac fregit, deditque eis ad vescendum. | While the Apostles were at supper, Jesus took bread, blessed and broke it, and gave it to them to eat.
+@ky
+@dv
+@use CORP_O1
+@dv
+# Antiphona et Psalmus 146 | Antiphon and Psalm 146
+! The book gives “Ps. Laudate Dominum, 44”; taken here as Psalm 146 of the Saturday psalter (check).
+A Accipite * et comedite: Hoc est Corpus meum, quod pro vobis tradetur. | Take * and eat: This is My Body, which shall be delivered for you.
+@ps 146
+@gp
+A Accipite et comedite: Hoc est Corpus meum, quod pro vobis tradetur. | Take and eat: This is My Body, which shall be delivered for you.
+@ky
+@dv
+@use CORP_MID
+@dv
+# Psallenda | Psallenda
+O sacrum convivium * in quo Christus sumitur, recolitur memoria Passionis ejus, mens impletur gratia, et futuræ gloriæ nobis pignus datur. Hallelujah.
+@use GPLA
+O sacrum convivium in quo Christus sumitur, recolitur memoria Passionis ejus, mens impletur gratia, et futuræ gloriæ nobis pignus datur. Hallelujah.
+--
+O sacred banquet, * in which Christ is received, the memory of His Passion is renewed, the mind is filled with grace, and a pledge of future glory is given to us. Hallelujah.
+@use GPEN
+O sacred banquet, in which Christ is received, the memory of His Passion is renewed, the mind is filled with grace, and a pledge of future glory is given to us. Hallelujah.
+! The book has “Completorium I. Quoniam tu, 10”: check which Completorium is meant.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+[pe] Deus, de cujus gratiæ rore descendit ut ad Mysteria tua purgatis sensibus accedamus, præsta, quæsumus: ut in honore Corporis et Sanguinis Domini nostri Jesu Christi annua devotione solemnia celebrando, competens deferamus obsequium.
+--
+O God, from the dew of whose grace it comes that we approach Your Mysteries with cleansed senses: grant, we pray, that, keeping with yearly devotion the solemnity in honour of the Body and Blood of our Lord Jesus Christ, we may offer You fitting service.
+@dv
+@ky
+@tail
+
+= vesp-corp2 | In Solemnitate Sacratissimi Corporis Christi, ad Vesperas II | Corpus Christi, Second Vespers (and the days of the octave) | pp. 380–383 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Qui manducat * meam Carnem, et bibit meum Sanguinem, in me manet, et ego in eo. | He that eats * My Flesh, and drinks My Blood, abides in Me, and I in him.
+@use CORP_HYMN
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Immolabit hædum multitudo filiorum Israel ad vesperum Paschæ: * Et edent carnes et panes azymos.
+℣. Pascha nostrum immolatus est Christus. Itaque epulemur in azymis sinceritatis et veritatis: * Et edent carnes et panes azymos.
+--
+℟. The whole multitude of the children of Israel shall sacrifice a kid in the evening of the Pasch: * And they shall eat the flesh and unleavened bread.
+℣. Christ our Pasch is sacrificed. Therefore let us feast with the unleavened bread of sincerity and truth: * And they shall eat the flesh and unleavened bread.
+@dv
+# Psalmi | The Psalms
+A Cibavit eos Dominus * ex adipe frumenti, et de petra melle saturavit eos. | The Lord fed them * with the fat of wheat, and filled them with honey out of the rock.
+@ps 80
+@ps 133
+@ps 116
+@gp
+A Cibavit eos Dominus ex adipe frumenti, et de petra melle saturavit eos. | The Lord fed them with the fat of wheat, and filled them with honey out of the rock.
+@ky
+@dv
+@use CORP_O1
+@dv
+# Antiphona et Psalmus 19 | Antiphon and Psalm 19
+A Memor sit Dominus * sacrificii tui, et holocaustum tuum pingue fiat. | May the Lord be mindful * of your sacrifice, and may your whole burnt offering be made fat.
+@ps 19
+@gp
+A Memor sit Dominus sacrificii tui, et holocaustum tuum pingue fiat. | May the Lord be mindful of your sacrifice, and may your whole burnt offering be made fat.
+@ky
+@dv
+@use CORP_MID
+@dv
+# Psallenda I | Psallenda I
+Communione Calicis * quo Deus ipse sumitur, non vitulorum sanguine, congregavit nos Dominus.
+@use GPLA
+Communione Calicis quo Deus ipse sumitur, non vitulorum sanguine, congregavit nos Dominus.
+--
+By the communion of the Chalice, * in which God Himself is received, not by the blood of calves, has the Lord gathered us together.
+@use GPEN
+By the communion of the Chalice, in which God Himself is received, not by the blood of calves, has the Lord gathered us together.
+@compl A
+@dv
+# Oratio IV | Prayer IV
+[pe] Præsta, quæsumus, omnipotens Deus: ut qui hodierna die Corporis et Sanguinis Filii tui solemnia recolunt, cælestis vitæ fiant conversatione perpetui.
+--
+Grant, we pray, almighty God, that those who this day keep again the solemnity of the Body and Blood of Your Son may be made lasting in the life of heaven.
+@dv
+# Psallenda II | Psallenda II
+Angelorum esca * nutrivisti populum tuum, et Panem de cælo præstitisti eis. Hallelujah, hallelujah.
+@use GPLA
+Angelorum esca nutrivisti populum tuum, et Panem de cælo præstitisti eis. Hallelujah, hallelujah.
+--
+With the food of Angels * You fed Your people, and gave them Bread from heaven. Hallelujah, hallelujah.
+@use GPEN
+With the food of Angels You fed Your people, and gave them Bread from heaven. Hallelujah, hallelujah.
+@compl B
+@dv
+@use CORP_LAST
+@dv
+@ky
+@tail
+! On each weekday of the octave, unless a feast of the first or second class falls, Vespers are as here (p. 380).
