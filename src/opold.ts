@@ -33,8 +33,8 @@ function load<T>(version: string, name: string): T | null {
     let v = existsSync(p) ? JSON.parse(gunzipSync(readFileSync(p)).toString('utf8')) : null;
     // Offices the site lacks, built by scripts/op1909fill.ts, are laid over its days (and their texts added).
     const fill = resolve(DIR, version, 'fill.json.gz');
-    if (v && existsSync(fill) && ['days', 'la', 'en'].includes(name)) {
-      const add = JSON.parse(gunzipSync(readFileSync(fill)).toString('utf8'))[name];
+    const add = v && existsSync(fill) && name !== 'feasts' ? JSON.parse(gunzipSync(readFileSync(fill)).toString('utf8'))[name] : undefined;
+    if (add) {
       if (name === 'days') for (const d of Object.keys(add)) FILLED.add(d);
       v = { ...v, ...add };
     }
@@ -66,7 +66,12 @@ function header(t: string[][]): DayHeader {
 function sections(ids: string[], la: Store, ve: Store): Section[] {
   const out: Section[] = [];
   for (const id of ids) {
-    const a = la[id] ?? [], b = ve[id] ?? a;
+    const a = la[id] ?? [];
+    // a block made here (1909) that this language lacks: the Incipit of the other season from its own block, with the
+    // last line in Latin; else the Latin, marked as not translated
+    const own = !ve[id] && /-[la]$/.test(id) ? ve[id.slice(0, -2)] : undefined;
+    const b = ve[id] ?? (own ? own.map(([h, ls], i) => [h, i === 0 ? [...ls.slice(0, -1), '\u0001' + a[0][1].at(-1)] : ls]) as Segs
+      : a.map(([h, ls]) => [h, ls.map((l) => '\u0001' + l)]) as Segs);
     a.forEach(([head, lines], i) => {
       const [vhead, vlines] = b[i] ?? [head, lines];
       const fallback: number[] = [];

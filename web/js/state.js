@@ -102,9 +102,12 @@ export const chantAvailable = () => state.view === 'office' && state.office === 
 
 /** Chant shown now: chosen, available, and not comparing. Chanting shows the Latin only. */
 export const chanting = () => state.chant && chantAvailable() && !state.compare && !slavonicOn();
-/** The Dominican and Cistercian texts of this app are in Latin and English only: in another language, the Latin alone. */
+/** The languages of the Dominican Offices of 1954 and 1909 (matched from Divinum Officium, src/opold.ts). */
+const OLD_OP_LANGS = { op1954: ['en', 'it', 'pl', 'fr', 'es', 'pt', 'cs', 'de', 'hu'], op1909: ['en', 'it', 'pl', 'fr', 'es', 'pt'] };
+/** The Dominican and Cistercian texts of this app are in Latin and English only (the old Dominican Offices, in the
+ *  languages above): in another language, the Latin alone. */
 export const cistercianLatinOnly = () =>
-  shownLangId() !== 'en' && (['op1962', 'op1954', 'op1909'].includes(state.version) || (state.view === 'mass' && ['c1951', 'cav'].includes(state.version)));
+  shownLangId() !== 'en' && (state.version === 'op1962' || (OLD_OP_LANGS[state.version] && !OLD_OP_LANGS[state.version].includes(shownLangId())) || (state.view === 'mass' && ['c1951', 'cav'].includes(state.version)));
 export const shownDisplay = () => (slavonicOn() ? (state.slvMode === 'slv' ? 'latin' : 'both') : chanting() || cistercianLatinOnly() ? 'latin' : state.display);
 
 /**

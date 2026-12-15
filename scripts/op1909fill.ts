@@ -41,6 +41,8 @@ const put = (a: Segs, b: Segs) => {
   const id = createHash('sha1').update(JSON.stringify([a, b])).digest('hex').slice(0, 10);
   la[id] = a; en[id] = b; return id;
 };
+const LANGS = ['it', 'pl', 'fr', 'es', 'pt'];
+const other: Record<string, Record<string, Segs>> = {};
 const feasts: Record<string, { h: Record<string, string[]>; source: string }> = {};
 (async () => {
   for (const f of FEASTS) {
@@ -51,6 +53,15 @@ const feasts: Record<string, { h: Record<string, string[]>; source: string }> = 
         const lat = s.latin.split('<br>\n').map((l) => (f.from === 'op1962' ? withJ(l) : l));
         return put([[s.heading?.latin ?? '', lat]], [[s.heading?.vernacular ?? '', s.vernacular.split('<br>\n')]]);
       });
+      // the same sections in the other languages of the 1909 Office, where DO builds them alike
+      for (const lg of LANGS) {
+        const q = await buildPart(f.date, hr.id, f.from as never, lg as never).catch(() => null);
+        if (!q || q.sections.length !== p.sections.length) continue;
+        q.sections.forEach((s, i) => {
+          if (s.latin.split('<br>\n').length !== p.sections[i].latin.split('<br>\n').length) return;
+          (other[lg] ??= {})[h[hr.id][i]] = [[s.heading?.vernacular ?? '', s.vernacular.split('<br>\n')]];
+        });
+      }
     }
     feasts[f.title] = { h, source: `${f.note}; built for ${f.date}` };
     console.log(f.title, Object.values(h).map((x) => x.length).join(' '));
@@ -65,5 +76,5 @@ const feasts: Record<string, { h: Record<string, string[]>; source: string }> = 
     days[d] = { t, tv: t, h: feasts[o.title].h };
     console.log('day', d, o.title);
   }
-  writeFileSync('sources/dominican-old/op1909/fill.json.gz', gzipSync(JSON.stringify({ days, feasts, la, en })));
+  writeFileSync('sources/dominican-old/op1909/fill.json.gz', gzipSync(JSON.stringify({ days, feasts, la, en, ...other })));
 })();

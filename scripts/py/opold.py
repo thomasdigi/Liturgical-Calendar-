@@ -85,7 +85,7 @@ def vern(line, idx, stats):
         return '\u0001' + html(line)     # no translation: the Latin stands (the app marks the line)
     stats[0] += 1
     first = re.match(r'<c>(.)</c>', body)
-    if first: v = f'<span class="initial">{v[0]}</span>{v[1:]}'
+    if first and v: v = f'<span class="initial">{v[0]}</span>{v[1:]}'
     return (lead_h + ' ' if lead_h else '') + v
 
 def save(path, obj):

@@ -366,6 +366,7 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
 - 15 Dec 2026 — Votive Masses: for the Bishop on the anniversary of his election or consecration, and on the 25th or 50th anniversary of marriage (1962 Missal, pp. [72] and [77], read from archive.org's text of the same edition as the Drive copy; texts/missa/*/Commune/AnnivEpiscopi.txt and AnnivMatrimonii.txt). English: Douay-Rheims for Scripture, DO's prayers for the Pope's anniversary adapted, the rest mine.
 - 15 Dec 2026 — **Dominican 1909: the Office for any year.** Each day is built from a day of the 14 months with the same Office, with the commemorations the rules name (DOMINICAN-OLD.md, step B 4): 97.9% of the days of 2028–2032. New to-check point 66.
 - 15 Dec 2026 — **Orationes diversae** (1962 Missal, pp. [104]–[115]): 35 sets, 111 prayers, as one page at the end of Votive Masses → for various needs. Latin read from archive.org's text of the Missal and corrected by hand, with DO's accents (about 60 words accented by hand); English: 9 prayers from DO, the rest mine (sources/orationes-diversae/, scripts/py/orationes.py). New to-check point 67.
+- 15 Dec 2026 — **Dominican Office of 1954 and 1909 in more languages**: Italian, Polish, French, Spanish and Portuguese for both; Czech, German and Hungarian for 1954 only. Matched line by line from Divinum Officium's texts in each language, as the English was (1954: 64–78% of distinct lines; 1909: 69–74%); nothing translated anew; unmatched lines show the Latin, marked (DOMINICAN-OLD.md).
 
 ## To check
 

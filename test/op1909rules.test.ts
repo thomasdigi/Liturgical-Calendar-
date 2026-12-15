@@ -48,3 +48,17 @@ describe('Dominican 1909 Office for any year', () => {
     expect(b.parts.find((p) => p.id === 'vespers')!.sections[0].latin).toMatch(/aus tibi Dómine/);
   });
 });
+
+describe('Dominican 1954 and 1909 in other languages', () => {
+  it('has Italian for both, and Czech for 1954 only', async () => {
+    const { buildOldOPDay } = await import('../src/opold.ts');
+    const it54 = buildOldOPDay('2027-03-03', 'general' as never, 'op1954' as never, 'it' as never, 'x');
+    const v = it54.parts.find((p) => p.id === 'vespers')!.sections[0].vernacular;
+    expect(v).toMatch(/Vieni, o Dio/);
+    const it09 = buildOldOPDay('2026-12-26', 'general' as never, 'op1909' as never, 'it' as never, 'x');
+    expect(it09.parts[0].sections.some((s) => /Salmi|Notturno/.test(s.vernacular + s.heading.vernacular))).toBe(true);
+    const { existsSync } = await import('node:fs');
+    expect(existsSync('sources/dominican-old/op1954/cs.json.gz')).toBe(true);
+    expect(existsSync('sources/dominican-old/op1909/cs.json.gz')).toBe(false);
+  });
+});

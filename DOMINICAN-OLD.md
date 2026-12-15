@@ -61,6 +61,13 @@ only `python3 -I scripts/py/opold.py <download dir> en it pl fr es pt` (a few mi
 Scripture fallback has Bibles for French, Spanish and Portuguese (and German); Italian and Polish would need one.
 Nothing has to be translated by hand: the gaps are the same Dominican texts that English lacks.
 
+**Done (15 Dec).** Italian, Polish, French, Spanish and Portuguese for both versions; Czech, German and Hungarian for
+1954 only (`python3 -I scripts/py/opold.py <download dir> it pl fr es pt cs de hu`, then the 1909 cs/de/hu files
+left out). Distinct lines matched — 1954: it 78%, fr 77%, pl 76%, es 76%, cs 72%, pt 70%, de 65%, hu 64%; 1909: pt 74%,
+it 71%, fr 71%, pl 69%, es 69% (English, for comparison: the figures above, weighted by use, are higher). Nothing was
+translated anew: a line with no match shows its Latin, marked. The Christmas-week feasts of 1909 (fill.json.gz) carry
+the same languages from DO; the commemorations put together for other years (step B 4) are in Latin and English only.
+
 ## Step B — a calendar of our own, for any year
 
 **Goal.** The app works out the Office of any date itself, as Divinum Officium does, instead of reading
