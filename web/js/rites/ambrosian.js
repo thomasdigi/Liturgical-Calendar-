@@ -1145,5 +1145,13 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-q4-f4', { la: 'Feria V hebd. IV in Quadragesima', en: 'Thursday, week 4 of Lent' }, LV('vesp-q4-f4')],
   ['vesp-q4-f5', { la: 'Feria VI hebd. IV in Quadragesima', en: 'Friday, week 4 of Lent' }, LV('vesp-q4-f5')],
   ['vesp-q4-sab', { la: 'Sabbato hebd. IV in Quadragesima', en: 'Saturday, week 4 of Lent' }, LV('vesp-q4-sab')],
+  ['vesp-q5-dom', { la: 'Dominica V in Quadragesima', en: 'The Fifth Sunday of Lent' }, LV('vesp-q5-dom')],
+  ['vesp-q5-f1', { la: 'Feria II hebd. V in Quadragesima', en: 'Monday, week 5 of Lent' }, LV('vesp-q5-f1')],
+  ['vesp-q5-f2', { la: 'Feria III hebd. V in Quadragesima', en: 'Tuesday, week 5 of Lent' }, LV('vesp-q5-f2')],
+  ['vesp-q5-f3', { la: 'Feria IV hebd. V in Quadragesima', en: 'Wednesday, week 5 of Lent' }, LV('vesp-q5-f3')],
+  ['vesp-q5-f4', { la: 'Feria V hebd. V in Quadragesima', en: 'Thursday, week 5 of Lent' }, LV('vesp-q5-f4')],
+  ['vesp-q5-f5', { la: 'Feria VI hebd. V in Quadragesima', en: 'Friday, week 5 of Lent' }, LV('vesp-q5-f5')],
+  ['vesp-q5-sab', { la: 'Sabbato in Traditione Symboli', en: 'Saturday of the Handing-on of the Creed (week 5 of Lent)' }, LV('vesp-q5-sab')],
+  ['vesp-s0325', { la: 'In Festo Annunciationis B. M. V.', en: 'The Annunciation of the Blessed Virgin Mary' }, LV('vesp-s0325')],
   // </vesp-year>
 ];

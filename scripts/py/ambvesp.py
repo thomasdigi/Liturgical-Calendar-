@@ -9,7 +9,7 @@
 #   A Latin antiphon | English antiphon            an antiphon ("Ant." is put before; the * is dropped)
 #   a prayer: Latin lines, a line "--", English lines (as many), ended by a blank line (or a line that
 #     starts with @ # ! or an antiphon line). A block given by @use needs a blank line before it. A first Latin line
-#     that starts "[pe] ", "[pd] ", "[qv] ", "[qt] " or "[pde] " gets that ending after the last line.
+#     that starts "[pe] ", "[pd] ", "[qv] ", "[qt] ", "[pde] " or "[pee] " gets that ending after the last line.
 #   @open @dv @ky @ky12 @gp @mag @tail             common pieces (from the weekday Vespers)
 #   @luc N                                         the Lucernarium of vesp-N (heading and text)
 #   @ps N  /  @ps N:4  /  @ps N:153-160            Psalm N (Vulgate, with Douay-Rheims): whole, its first 4 verses, or verses 153-160
@@ -60,6 +60,8 @@ END = {
           'Which lives and reigns with You in the unity of the Holy Ghost, God, for ever and ever.\n℟. Amen.'),
   'pde': ('Per Dominum nostrum Jesum Christum Filium tuum, qui tecum vivit et regnat in unitate ejusdem Spiritus sancti Deus, per omnia sæcula sæculorum.\n℟. Amen.',
           'Through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the same Holy Ghost, God, for ever and ever.\n℟. Amen.'),
+  'pee': ('Per eumdem Dominum nostrum Jesum Christum Filium tuum, qui tecum vivit et regnat in unitate ejusdem Spiritus sancti Deus, per omnia sæcula sæculorum.\n℟. Amen.',
+          'Through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the same Holy Ghost, God, for ever and ever.\n℟. Amen.'),
 }
 
 # ---------- the psalms (Divinum Officium's Vulgate and Douay-Rheims) ----------
@@ -168,7 +170,7 @@ def build(lines, where):
         def stop(t): return not t.strip() or t[:1] in '@#!' or t.startswith('= ') or t.startswith('//') or (t.startswith('A ') and ' | ' in t)
         while i < len(lines) and not stop(lines[i]): en.append(lines[i].rstrip()); i += 1
         end = None
-        m = re.match(r'\[(pe|pd|qv|qt|pde|qdt)\] ', la[0])
+        m = re.match(r'\[(pe|pd|qv|qt|pde|pee|qdt)\] ', la[0])
         if m: end = m.group(1); la[0] = la[0][m.end():]
         assert len(la) == len(en), f'{where}: {len(la)} Latin lines, {len(en)} English: {la[0][:50]}'
         if end: la.append(END[end][0]); en.append(END[end][1])
@@ -183,7 +185,7 @@ def build_based(lines, where):
     base, pre, reps, i = None, [], [], 0
     while i < len(lines):
         s = lines[i].rstrip(); i += 1
-        if s.startswith('@base '): base = [b for b in load(s.split()[1]) if not ('rubric' in b and 'Liber Vesperalis (Milan, 1939)' in b['rubric']['en'])]
+        if s.startswith('@base '): base = [b for k, b in enumerate(load(s.split()[1])) if not (k < 4 and 'rubric' in b and 'Liber Vesperalis' in b['rubric']['en'])]
         elif s.startswith('@replace '):
             w = s.split()[1:]; body = []
             while lines[i].strip() != '@end': body.append(lines[i]); i += 1
