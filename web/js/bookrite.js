@@ -37,6 +37,9 @@ let DAYMASS = null;
  *  the Use of Sarum: the Mass by its calendar) */
 const dated = () => state.bookRite === 'ambrosian' || (state.bookRite === 'sarum' && mode() === 'mass');
 
+/** The Full Mass (the Ordinary with the day's parts in it): the Ambrosian Mass, when chosen. */
+export const fullBook = () => state.bookRite === 'ambrosian' && mode() === 'mass' && state.massMode === 'full';
+
 /** The edition and part shown now, and the day's plan when the date chose it. */
 function current() {
   const rite = RITES[state.bookRite];
@@ -100,6 +103,8 @@ function sections(list, L) {
   };
   const vnOf = (x) => x[L.id] ?? x[L.id.split('-')[0]] ?? x.en ?? x.la;
   for (const b of list) {
+    if (b.slot) continue; // a place for the day's text in the Full Mass (rites/ambrosian-full.js)
+    if (b.brk) { close(); continue; } // the Ordinary goes on after the day's text, under no heading
     if (b.h) { close(); s = { h: { la: b.h.la, vn: vnOf(b.h) }, la: [], vn: [] }; continue; }
     s ??= { h: null, la: [], vn: [] };
     if (b.prayer) {
@@ -141,6 +146,10 @@ export async function renderBook() {
   let body = typeof part[2] === 'function'
     ? await part[2]().catch(() => [{ rubric: { en: 'This text could not be loaded. Check your connection.' } }]) : part[2];
   if (plan?.from) body = body.slice(plan.from);
+  if (fullBook() && !['ordinarium', 'kalendarium', 'rubricae'].includes(part[0])) {
+    const { fullMass } = await import('./rites/ambrosian-full.js');
+    body = fullMass(RITES.ambrosian.mass[0].parts.find(([id]) => id === 'ordinarium')[2], body);
+  }
   if (!bookOn()) return;
   const langNote = !['en', 'la'].includes(state.lang) && !body.some((b) => (b.prayer ?? b.rubric)?.[state.lang])
     ? `<p class="hint">${esc(t('The texts of this rite are translated into English only.'))}</p>` : '';

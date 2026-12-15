@@ -6,7 +6,7 @@
 //    in the DATA cache. Served from there at once, refreshed in the background when online.
 //  - Lives of the saints (lives/…): like the texts, saved as they're read.
 //  - Site settings (data/config.json, data/available.json): network first.
-const SHELL = 'shell-v63';
+const SHELL = 'shell-v64';
 const DATA = 'data-v1'; // keep in step with web/js/offline.js
 
 const SHELL_FILES = [
@@ -89,6 +89,7 @@ const SHELL_FILES = [
   'js/rites/sarum-proper.js',
   'js/rites/sarum.js',
   'js/rites/sarum-day.js',
+  'js/rites/ambrosian-full.js',
   'js/rulelinks.js',
   'js/tour.js',
   'js/peek.js',

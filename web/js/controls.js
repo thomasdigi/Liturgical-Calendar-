@@ -170,6 +170,16 @@ export function syncControls() {
     $('lang').querySelectorAll('option').forEach((o) => { o.disabled = false; o.textContent = lang(o.value).label; });
     syncBookControls();
   }
+  // The Ambrosian Mass has a Full Mass of its own (the Ordinary with the day's parts): the same two buttons.
+  const bookFull = book && state.bookRite === 'ambrosian' && state.view !== 'office';
+  document.body.classList.toggle('book-full', bookFull);
+  if (bookFull) {
+    $('full-btn').disabled = false;
+    $('full-btn').title = t('Show the Ordinary of the Mass as well');
+    $('full-hint').hidden = true;
+    document.querySelectorAll('#massmode button[data-mass]').forEach((b) =>
+      b.setAttribute('aria-pressed', String(b.dataset.mass === (state.massMode === 'full' ? 'full' : 'propers'))));
+  }
   updateUrl();
 }
 

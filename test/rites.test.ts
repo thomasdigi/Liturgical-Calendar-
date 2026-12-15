@@ -98,6 +98,49 @@ describe('the Ambrosian calendar (web/js/rites/ambrosian-day.js)', async () => {
   });
 });
 
+describe('the Ambrosian Full Mass (web/js/rites/ambrosian-full.js)', async () => {
+  // @ts-expect-error plain JavaScript module, no types
+  const { fullMass, kindOf } = await import('../web/js/rites/ambrosian-full.js');
+  // @ts-expect-error plain JavaScript module, no types
+  const { ORDINARIUM } = await import('../web/js/rites/ambrosian.js');
+  type B = { h?: { la: string }; prayer?: { la: string }; slot?: string };
+  const parts = RITES.ambrosian.mass[0].parts as Part[];
+  const heads = (list: B[]) => list.filter((b) => b.h).map((b) => b.h!.la);
+  it('knows the places of the Proper', () => {
+    expect(kindOf('Ingressa')).toBe('ingressa');
+    expect(kindOf('Léctio sancti Evangélii secundum Matthæum (c. 24)')).toBe('evangelium');
+    expect(kindOf('Lectio Isaiæ Prophetæ (c. 51)')).toBe('lectio');
+    expect(kindOf('Antiphona post Evangelium')).toBe('postev');
+    expect(kindOf('Oratio post Communionem')).toBe('transitorium');
+    expect(kindOf('Hallelujah')).toBe('epistola');
+  });
+  it('puts the day\'s parts in the Ordinary, in order, and keeps the whole of both', () => {
+    const proper = parts.find(([id]) => id === 'adventus-1')![2] as B[];
+    const full = fullMass(ORDINARIUM, proper) as B[];
+    const h = heads(full);
+    const at = (x: string) => (h.includes(x) ? h.indexOf(x) : h.findIndex((y) => y.startsWith(x)));
+    expect(at('Ad gradus altaris')).toBe(0);
+    for (const [a, b] of [['Ingressa et Gloria', 'Ingressa'], ['Ingressa', 'Oratio super populum'], ['Oratio super populum', 'Lectio Isai'],
+      ['Psalmellus', 'Epistola'], ['Epistola', 'Léctio sancti Evang'], ['Antiphona post', 'Oratio super sindonem'],
+      ['Oratio super sindonem', 'Offertorium'], ['Symbolum', 'Oratio super oblatam'], ['Canon', 'Confractorium'], ['Transitorium', 'Conclusio']])
+      expect(at(a), `${a} before ${b}`).toBeLessThan(at(b));
+    // Every prayer of the Proper is there, and the common Preface gives way to the proper one.
+    const text = full.map((b) => b.prayer?.la ?? '');
+    for (const b of proper) if (b.prayer) expect(text).toContain(b.prayer.la);
+    expect(text.some((x) => x.startsWith('Vere quia dignum') && x.includes('* per Christum'))).toBe(false);
+    expect(text.some((x) => x.startsWith('Te ígitur'))).toBe(true);
+    expect(full.some((b) => b.slot)).toBe(false);
+  });
+  it('makes a Full Mass of every Proper without losing a block', () => {
+    for (const [id, , body] of parts) {
+      if (typeof body !== 'object' || ['ordinarium', 'kalendarium', 'rubricae'].includes(id)) continue;
+      const full = fullMass(ORDINARIUM, body) as B[];
+      const text = full.map((b) => b.prayer?.la);
+      for (const b of body as B[]) if (b.prayer) expect(text, id).toContain(b.prayer.la);
+    }
+  });
+});
+
 describe('the Sarum calendar (web/js/rites/sarum-day.js)', async () => {
   // @ts-expect-error plain JavaScript module, no types
   const { sarumMass } = await import('../web/js/rites/sarum-day.js');

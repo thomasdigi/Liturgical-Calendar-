@@ -81,6 +81,8 @@ button, input, select { font: inherit; color: inherit; }
 #book-part { max-width: min(520px, 72vw); }
 body:not(.book) #bookbar,
 body.book :is(#week, .weekmore, #massmode, #officebar, #hours, #compare, #comparebar, #outline, .meta .swatch) { display: none; }
+body.book.book-full #massmode { display: flex; }
+body.book-full :is(#massform, #masschoice, #full-hint) { display: none; }
 /* The Roman rite in Slavonic: Slavonic, Slavonic and Latin, Slavonic and the language chosen. */
 body.slavonic #display [data-display="latin"] { order: 1; }
 body.slavonic #display [data-display="vernacular"] { order: 2; }

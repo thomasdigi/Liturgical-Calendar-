@@ -21,7 +21,7 @@ Later (15 Dec): "continue the work on the Ambrosian rite, Slavonic and Sarum… 
 - Do not work around blocked sites: SSPX bot protection, CPDL's Cloudflare check, gregobase (denied), HathiTrust (403), web.archive.org (blocked). Avoid the revised Butler and modern saint sites. Do not hammer the Wikisource API.
 - Be thorough with rubrics. Say "check" where unsure. No notes about checking translations with a native speaker.
 - UI strings go in `translations/app.tsv` (columns: en de fr es la pt), then run `npm run translations`. Never edit `web/js/ui/*.js` by hand. Do not write `t(cond ? 'x' : 'y')`: use an object map.
-- Bump `SHELL` in `web/sw.js` when JS or JSON changes (now `shell-v63`).
+- Bump `SHELL` in `web/sw.js` when JS or JSON changes (now `shell-v64`).
 - Use `python3 -I` for scripts. No subagents unless asked. Use `mv`, not `rm -r`.
 
 ## ROADMAP.md layout
@@ -29,7 +29,7 @@ Order: "## Progress log" (just before "## To check"), "## To check" (points 1-54
 
 ## Checks before publishing
 - `npx tsc --noEmit`
-- `npx vitest run` (251 tests). Do not pipe it into `tail`: that hides failures. Save the output to a file and grep for "Tests".
+- `npx vitest run` (254 tests). Do not pipe it into `tail`: that hides failures. Save the output to a file and grep for "Tests".
 - Local test: `PORT=8765 npx tsx scripts/serve.ts`, then stop it with `pkill -f scripts/serve.ts`. In Playwright set `localStorage.tourSeen='1'`. In a fresh container `data/` does not exist: make it and write `data/local-texts.json` (the sha1 of every `texts/**/*.txt`, as `scripts/localtexts.ts` does), or the server spends a very long time on its first start. Book rites in the URL: `?date=2026-12-24&view=office&rite=ambrosian`.
 - The user hates failed builds. Watch the build after each merge.
 
@@ -53,7 +53,8 @@ Order: "## Progress log" (just before "## To check"), "## To check" (points 1-54
 
 ## State of the work (15 Dec 2026)
 ### Ambrosian: about 65%
-Done: the whole Mass Proper (1954 Missal), the date picks the Mass on about 90% of days, Prime to None (Diurnum 1882), weekday Vespers, Christmas Vespers (Liber Vesperalis 1939), Compline.
+The full plan, step by step, is in AMBROSIAN-PLAN.md (follow its order).
+Done: the whole Mass Proper (1954 Missal), Full Mass (the Ordinary with the day's parts, `web/js/rites/ambrosian-full.js`), the date picks the Mass on about 90% of days, Prime to None (Diurnum 1882), weekday Vespers, Christmas Vespers (Liber Vesperalis 1939), Compline.
 Missing:
 - Matins and Lauds: no source.
 - The Vespers of the other feasts and seasons: Liber Vesperalis on archive.org (see above), the same way as Christmas. Next step.

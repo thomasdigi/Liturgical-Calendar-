@@ -15,7 +15,7 @@ import { AMB_PROPER } from './ambrosian-proper.js';
 
 export const AMBROSIAN_SOURCE = 'Missale Ambrosianum (Milan, 1954), Ordinarium Missae, pp. 211–244';
 
-const ORDINARIUM = [
+export const ORDINARIUM = [
   H('Ad gradus altaris', 'At the steps of the altar'),
   R('The priest who is to celebrate Mass, standing at the lowest step of the altar, signs himself with the sign of the cross, saying aloud:'),
   P('In nómine Patris, et Fílii, et Spíritus sancti.\n℟. Amen.',
@@ -54,6 +54,7 @@ const ORDINARIUM = [
 
   H('Ingressa et Gloria', 'The Ingressa and the Gloria'),
   R('Then the celebrant goes to the Epistle corner, where, signing himself ✠, he begins the Ingressa (the entrance chant of the day). When it is finished, opening and joining his hands, he says:'),
+  { slot: 'ingressa' },
   P('℣. Dóminus vobíscum.\n℟. Et cum spíritu tuo.',
     '℣. The Lord be with you.\n℟. And with your spirit.'),
   R('Then, opening, raising and joining his hands and bowing his head, he says, if it is to be said, Glória in excélsis Deo, and goes on with hands joined. At “Adorámus te”, “Grátias ágimus tibi”, “Jesu Christe” and “súscipe deprecatiónem nostram” he bows his head towards the cross. At the end, saying “Cum sancto Spíritu”, he signs himself ✠. (The book gives four chant tones for the intonation: festive, simple, Sunday and solemn.)'),
@@ -63,6 +64,7 @@ const ORDINARIUM = [
   P('℣. Dóminus vobíscum.\n℟. Et cum spíritu tuo.',
     '℣. The Lord be with you.\n℟. And with your spirit.'),
   R('Afterwards, as the order of the Office requires, he says one or more Prayers over the people (Oratio super populum); and so for the others. Then again: ℣. Dóminus vobíscum.'),
+  { slot: 'populum' },
 
   H('Lectio, Epistola, Evangelium', 'The Lesson, the Epistle and the Gospel'),
   R('Then, having read the title of the Lesson (if it is to be said), bowing towards the cross with hands joined, he says secretly: Jube, Dómine, benedícere (“Pray, Lord, a blessing”). Then he blesses himself ✠ at once, with his left hand below his breast. If the Lesson is from the Old Testament he says:'),
@@ -71,16 +73,19 @@ const ORDINARIUM = [
   R('If it is from the New:'),
   P('Apostólica Léctio sit nobis salútis erudítio.',
     'May the apostolic Lesson be to us a teaching of salvation.'),
+  { slot: 'lectio' },
   R('So the Lesson follows, with its Psalmellus and Verse. After this, having read the title of the Epistle and asked the blessing as above, the priest blesses himself thus ✠:'),
   P('Apostólica doctrína répleat nos grátia divína.',
     'May the apostolic teaching fill us with divine grace.'),
   R('Then follows the Epistle, with the Verse in Hallelujah, or with the Cantus, according to the season. When it is finished, the priest, the book having been carried to the Gospel corner, standing in the middle of the altar with hands joined and bowing low, says:'),
+  { slot: 'epistola' },
   P('Munda cor meum, ac lábia mea, omnípotens Deus, qui lábia Isaíæ Prophétæ cálculo mundásti ignito: ita me tua grata miseratióne dignáre mundáre, ut sanctum Evangélium tuum digne váleam nuntiáre. Per Christum Dóminum.',
     'Cleanse my heart and my lips, almighty God, who cleansed the lips of the Prophet Isaias with a burning coal: so be pleased by Your gracious mercy to cleanse me, that I may worthily proclaim Your holy Gospel. Through Christ our Lord.'),
   R('Then, turned to the book, with hands joined, he says ℣. Dóminus vobíscum; and announcing the title of the Gospel, he signs the book ✠ with his right thumb, and himself ✠ on the forehead, ✠ the mouth and ✠ the breast. While Glória tibi, Dómine is answered, bowing towards the cross with hands joined, he says: Jube, Dómine, benedícere; and at once says the blessing:'),
   P('Dóminus sit in corde meo, et in lábiis meis: ut digne, et competénter annúntiem Evangélium suum, in nómine ✠ Patris, et Fílii, et Spíritus sancti.',
     'The Lord be in my heart and on my lips, that I may worthily and fittingly proclaim His Gospel: in the name ✠ of the Father, and of the Son, and of the Holy Ghost.'),
   R('Then, standing with hands joined, he reads the Gospel. When it is finished, the server answers:'),
+  { slot: 'evangelium' },
   P('Laus tibi, Christe.', 'Praise be to You, O Christ.'),
   R('And the priest kisses the book where the Gospel he read begins, saying:'),
   P('Per Evangélica dicta deleántur nostra delícta.',
@@ -89,9 +94,11 @@ const ORDINARIUM = [
   P('℣. Dóminus vobíscum.\n℟. Et cum spíritu tuo.\nKýrie eléison, Kýrie eléison, Kýrie eléison.',
     '℣. The Lord be with you.\n℟. And with your spirit.\nLord, have mercy. Lord, have mercy. Lord, have mercy.'),
   R('Then, with hands joined, he reads the Antiphon after the Gospel (Antiphona post Evangelium), if it is to be read; then, opening and joining his hands, he says:'),
+  { slot: 'postev' },
   P('℣. Pacem habéte.\n℟. Ad te, Dómine.',
     '℣. Have peace.\n℟. To You, O Lord.'),
   R('This verse is said by the deacon, if there is one. Again the priest says ℣. Dóminus vobíscum, and then, with hands outstretched, the Prayer over the cloth (Oratio super sindonem) of the day.'),
+  { slot: 'sindonem' },
 
   H('Offertorium', 'The Offertory'),
   R('When the prayer is finished, the priest takes the paten with the host and offers it, saying:'),
@@ -133,6 +140,7 @@ const ORDINARIUM = [
   P('Ecce odor Sanctórum Dei, tamquam odor agri pleni, quem Deus benedíxit.',
     'Behold the odour of the Saints of God, as the smell of a plentiful field, which God hath blessed.'),
   R('Then he reads the Offertory (Offertorium) in its place; when it has been read, opening and joining his hands, he says: ℣. Dóminus vobíscum.'),
+  { slot: 'offertorium' },
 
   H('Symbolum Constantinopolitanum', 'The Creed'),
   R('Then, opening, raising and joining his hands, he says (if it is to be said) Credo in unum Deum, and continues with hands joined. At “in unum Deum”, “Jesum Christum” and “simul adorátur, et conglorificátur” he bows his head. When he comes to “Et incarnátus est” he genuflects until “Crucifíxus”. At the end, saying “et vitam ventúri séculi”, he signs himself with the sign of the cross.'),
@@ -141,11 +149,13 @@ const ORDINARIUM = [
   R('At “de cælis” the priest genuflects; at “Crucifíxus” he rises and goes on. (Note: in the Ambrosian rite the Creed comes after the Offertory, not after the Gospel.) Then:'),
   P('℣. Dóminus vobíscum.\n℟. Et cum spíritu tuo.', '℣. The Lord be with you.\n℟. And with your spirit.'),
   R('Then, with hands outstretched, he adds the Prayer over the offerings (Oratio super oblata) of the day.'),
+  { slot: 'oblatam' },
 
   H('Præfatio', 'The Preface'),
   R('At the end of that prayer, saying “per ómnia sécula seculórum”, he lays his hands on the altar on either side; then he raises them a little, to the breast, so that one palm faces the other, while he says “Sursum corda”. Joining them, he bows his head at “Grátias agámus”. Then he holds them apart until the end of the Preface; and at “Sanctus” he joins his hands before the breast and goes on bowing. At “Benedíctus qui venit” he stands upright and signs himself. Note well the place where a proper Preface is to be joined on, so that the proper fits the common at the right point (marked * and ** below).'),
   P('℣. Per ómnia sécula seculórum.\n℟. Amen.\n℣. Dóminus vobíscum.\n℟. Et cum spíritu tuo.\n℣. Sursum corda.\n℟. Habémus ad Dóminum.\n℣. Grátias agámus Dómino Deo nostro.\n℟. Dignum et justum est.',
     '℣. For ever and ever.\n℟. Amen.\n℣. The Lord be with you.\n℟. And with your spirit.\n℣. Lift up your hearts.\n℟. We have them lifted up to the Lord.\n℣. Let us give thanks to the Lord our God.\n℟. It is fitting and right.'),
+  { slot: 'praefatio' },
   P('Vere quia dignum et justum est, æquum et salutáre, nos tibi semper hic, et ubíque grátias ágere, Dómine sancte, Pater omnípotens, ætérne Deus: * per Christum Dóminum nostrum.\n** Per quem majestátem tuam laudant Ángeli, venerántur Archángeli: Throni, Dominatiónes, Virtútes, Principátus, et Potestátes adórant. Quem Chérubim et Séraphim sócia exultatióne concélebrant. Cum quibus et nostras voces, ut admítti júbeas deprecámur, súpplici confessióne dicéntes:',
     'Truly it is fitting and right, just and for our salvation, that we should always, here and everywhere, give thanks to You, O holy Lord, Father almighty, everlasting God: * through Christ our Lord.\n** Through whom the Angels praise Your majesty, the Archangels revere it; the Thrones, Dominations, Virtues, Principalities and Powers adore it; and the Cherubim and Seraphim celebrate it together in shared joy. With them we pray You to bid our voices also be admitted, as we say in humble praise:'),
   P('Sanctus, Sanctus, Sanctus Dóminus Deus Sábaoth. Pleni sunt cæli et terra glória tua. Hosánna in excélsis. Benedíctus qui venit in nómine Dómini. Hosánna in excélsis.',
@@ -265,6 +275,7 @@ const ORDINARIUM = [
   P('Commíxtio ✠ consecráti Córporis et Sánguinis Dómini nostri Jesu Christi, nobis edéntibus et suméntibus profíciat ad vitam et gáudium sempitérnum.',
     'May the mingling ✠ of the consecrated Body and Blood of our Lord Jesus Christ profit us who eat and receive it unto life and everlasting joy.'),
   R('He covers the chalice, genuflects, rises, and says the Confractorium (the chant of the day at the Fraction). Then, having said Orémus in a low voice and with head bowed, he continues aloud, with hands joined:'),
+  { slot: 'confractorium' },
   P('Orémus.\nPræcéptis salutáribus móniti, et divína institutióne formáti, audémus dícere:',
     'Let us pray.\nTaught by saving precepts and formed by divine instruction, we make bold to say:'),
   R('With hands outstretched he says the Lord’s Prayer; at the first petition he bows his head.'),
@@ -316,6 +327,7 @@ const ORDINARIUM = [
   P('Confírma hoc, Deus, quod operátus es in nobis: et dona Ecclésiæ tuæ perpétuam tranquillitátem et pacem.',
     'Confirm, O God, what thou hast wrought in us; and give Your Church lasting quiet and peace.'),
   R('He takes the ablution, wipes the chalice, folds the corporal and covers the chalice in the usual way. Then at the Epistle corner he says the Transitorium (the Communion chant of the day) and the Prayer after Communion. When it is finished he says (sung):'),
+  { slot: 'transitorium' },
   P('℣. Dóminus vobíscum.\n℟. Et cum spíritu tuo.\nKýrie eléison, Kýrie eléison, Kýrie eléison.',
     '℣. The Lord be with you.\n℟. And with your spirit.\nLord, have mercy. Lord, have mercy. Lord, have mercy.'),
 
