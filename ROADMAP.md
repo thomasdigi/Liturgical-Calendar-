@@ -375,6 +375,7 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
 - 15 Dec 2026 — Ambrosian: the Common of a Bishop and Confessor (and Bishop and Doctor), First and Second Vespers (Liber Vesperalis pp. 470–478).
 - 15 Dec 2026 — Ambrosian: the Common of a Priest and Confessor (and Priest and Doctor), First and Second Vespers (Liber Vesperalis pp. 478–484; the book gives Second Vespers as First).
 - 15 Dec 2026 — Ambrosian: the Common of one Confessor (pp. 484–488) and of a Virgin and Martyr (also for a Virgin only, pp. 488–496), First and Second Vespers. The book has no Common of Abbots.
+- 15 Dec 2026 — Settings: the “Take the tour” button and the “Keep Jump to… at the top” box taken out (the tour still starts on a first visit). Slavonic: the printed booklets (Settings → Print, and the booklet builder) now give the Mass in Slavonic, with the Latin or the language chosen beside it, as on screen.
 
 ## To check
 
