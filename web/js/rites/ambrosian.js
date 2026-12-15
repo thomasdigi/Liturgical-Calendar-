@@ -1180,5 +1180,7 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-pa1-sab', { la: 'Sabbato ante Dominicam II post Pascha', en: 'Saturday before the Second Sunday after Easter' }, LV('vesp-pa1-sab')],
   ['vesp-pa2-dom', { la: 'Dominica II post Pascha', en: 'Second Sunday after Easter' }, LV('vesp-pa2-dom')],
   ['vesp-pa3-dom', { la: 'Dominica III post Pascha', en: 'Third Sunday after Easter' }, LV('vesp-pa3-dom')],
+  ['vesp-pa4-dom', { la: 'Dominica IV post Pascha', en: 'Fourth Sunday after Easter' }, LV('vesp-pa4-dom')],
+  ['vesp-pa5-dom', { la: 'Dominica V post Pascha', en: 'Fifth Sunday after Easter' }, LV('vesp-pa5-dom')],
   // </vesp-year>
 ];

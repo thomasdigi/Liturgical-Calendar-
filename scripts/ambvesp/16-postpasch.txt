@@ -567,3 +567,103 @@ Grant, we pray, almighty God, that the love of Christian devotion may return to 
 @dv
 @ky
 @tail
+
+= vesp-pa4-dom | Dominica IV post Pascha | Fourth Sunday after Easter | p. 339 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Hallelujah. * Dominus memor fuit nostri, et benedixit nos. Hallelujah, hallelujah. | Hallelujah. * The Lord has been mindful of us, and has blessed us. Hallelujah, hallelujah.
+@use HIC_EST
+@dv
+@copy vesp-pa2-dom Responsorium_in_choro Psalmi
+@copy vesp-0 Psalmi Oratio
+@hall Psalmi Oratio_I
+# Oratio I | Prayer I
+[pd] Deus, qui errantibus ut in viam possint redire justitiæ, veritatis tuæ lumen ostendis: da cunctis qui christiana professione censentur, et illa respuere, quæ huic inimica sunt nomini, et ea quæ sunt apta sectari.
+--
+O God, who show the light of Your truth to those who go astray, that they may return to the way of righteousness: grant to all who are counted Christians to reject what is contrary to that name, and to follow what befits it.
+@dv
+@maghead
+! As at First Vespers of Easter (p. 289), to the melody of “Sanctum Nomen”.
+A Hallelujah, * hallelujah, hallelujah, hallelujah. | Hallelujah, * hallelujah, hallelujah, hallelujah.
+@mag
+@gp
+A Hallelujah, hallelujah, hallelujah, hallelujah. | Hallelujah, hallelujah, hallelujah, hallelujah.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Actiones nostras, quæsumus, Domine, aspirando præveni et adjuvando prosequere: ut cuncta nostra operatio et oratio a te semper incipiat, et per te cœpta finiatur.
+--
+Go before our actions, we pray, O Lord, by Your inspiration, and follow them with Your help: that all our work and prayer may always begin from You, and, so begun, be ended through You.
+@dv
+@use INCLINA
+@compl A
+@dv
+# Oratio III | Prayer III
+[pee] Da, misericors Deus: ut in resurrectione Domini nostri Jesu Christi percipiamus veraciter portionem.
+--
+Grant, merciful God, that we may truly receive a share in the resurrection of our Lord Jesus Christ.
+@dv
+# Psallenda II | Psallenda II
+@use HALL_PSALL
+@compl B
+@dv
+@use PS_O4
+@dv
+@ky
+@tail
+
+= vesp-pa5-dom | Dominica V post Pascha | Fifth Sunday after Easter | pp. 340–341 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Hallelujah. * Quis Deus magnus sicut Deus noster? Hallelujah. | Hallelujah. * Who is a great God like our God? Hallelujah.
+@use HIC_EST
+@dv
+@copy vesp-pa3-dom Responsorium_in_choro Psalmi
+@copy vesp-0 Psalmi Oratio
+@hall Psalmi Oratio_I
+# Oratio I | Prayer I
+[pd] Deus, qui hoc nobis confers gratia, ut justi ex impiis et beati efficiamur ex miseris, adesto operibus tuis, adesto muneribus: ut, quibus inest fidei justificatio, non desit perseverantiæ fortitudo.
+--
+O God, who by grace grant us to be made just from ungodly and blessed from wretched, stand by Your works, stand by Your gifts: that those who have the justification of faith may not lack the strength of perseverance.
+@dv
+@maghead
+! The antiphon is sung to the melody of “Fac Deus”.
+A Hallelujah, * hallelujah, hallelujah, hallelujah, hallelujah. | Hallelujah, * hallelujah, hallelujah, hallelujah, hallelujah.
+@mag
+@gp
+A Hallelujah, hallelujah, hallelujah, hallelujah, hallelujah. | Hallelujah, hallelujah, hallelujah, hallelujah, hallelujah.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Auxiliare, Domine, temporibus nostris: ut, tua nos ubique dextera protegente, et religionis integritas et christiani nominis securitas reparata consistat.
+--
+Help us, O Lord, in our times: that, Your right hand protecting us everywhere, both the soundness of religion and the safety of the Christian name may be restored and stand firm.
+@dv
+# Psallenda I | Psallenda I
+Qui sequitur me * non ambulat in tenebris, sed habebit lumen vitæ. Hallelujah.
+@use GPLA
+Qui sequitur me non ambulat in tenebris, sed habebit lumen vitæ. Hallelujah.
+--
+He that follows Me * walks not in darkness, but shall have the light of life. Hallelujah.
+@use GPEN
+He that follows Me walks not in darkness, but shall have the light of life. Hallelujah.
+@compl A
+@dv
+# Oratio III | Prayer III
+[pd] Adesto, quæsumus, Domine, familiæ tuæ et dignanter impende: ut, quibus fidei gratiam contulisti, et coronam largiaris æternam.
+--
+Be present, we pray, O Lord, to Your household and graciously bestow on it: that to those on whom You have conferred the grace of faith You may also give the eternal crown.
+@dv
+# Psallenda II | Psallenda II
+! Sung to the melody of “Vigilate”.
+@use HALL_PSALL
+@compl B
+@dv
+@use PS_O4
+@dv
+@ky
+@tail
