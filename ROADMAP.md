@@ -112,7 +112,14 @@ otherwise mine.
 **Order:** 37 → 38 → 39 (Psalter and Proper of the Season first, then the Saints) → 40 → 41 → 42.
 **Size:** large: about the size of the Cistercian work, over several sessions; the rules (38) are most of it.
 
-**Documents to get** (in the Drive, in PDFs under 10 MB each, or as text):
+**Found on archive.org (15 Dec 2026), with usable text:**
+- *Breviarium juxta ritum S. Ordinis Prædicatorum*, Cormier, 1909, both volumes, with the *Rubricæ generales* (`BrevariumIuxtaRitumSacriOrdinisPraedicatorum`: prior_djvu.txt, posterior_djvu.txt; the OCR reads well).
+- The same Breviary of 1894 (`BreviariumIuxtaRitum`), to compare.
+- Dominican *Ordo divini officii* for 1912, 1915 and 1944 (KUL Lublin scans on archive.org, e.g. `dlibra.kul.pl.34313_V-6842_Ordo-Divini-Officii-` = 1944), and older years (1836–1889): day-by-day answers to test the rules of 1909 and 1954.
+- The 1962 Breviary (`breviariumiuxtar0001cath`, lending only): after the reform, not the right base.
+- dominicanrite.com: day-by-day Offices of 1954 and 1909 for Nov 2026–Dec 2027 (data/office/ and data/office1909/), Latin usable; its code and English not to be copied.
+
+**Still to get** (in the Drive, in PDFs under 10 MB each, or as text):
 - *Breviarium juxta ritum Sacri Ordinis Prædicatorum* (Theissling, Rome 1924), both volumes — or any edition 1909–1954.
 - The *Rubricæ generales Breviarii O.P.* (at the front of that Breviary) — the most important for #38.
 - *Missale O.P.* 1939: the *Kalendarium perpetuum* (pp. 14–22) and the supplements up to 1954.
