@@ -127,7 +127,7 @@ def build(lines, where):
         if s.startswith('# '):
             la, en = [x.strip() for x in s[2:].split('|')]; d.append(h(la, en)); continue
         if s.startswith('! '): d.append(r(s[2:].strip())); continue
-        if s.startswith('A '):
+        if s.startswith('A ') and ' | ' in s:
             la, en = [x.strip().replace(' *', '') for x in s[2:].split('|')]
             d.append(p('Ant. ' + la, 'Ant. ' + en)); continue
         if s.startswith('@'):
