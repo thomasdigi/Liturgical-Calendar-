@@ -27,6 +27,7 @@ export const loadRites = async () => {
   RITES ??= (await import('./rites/index.js')).RITES;
   DAYMASS ??= { ambrosian: (await import('./rites/ambrosian-day.js')).ambrosianMass, sarum: (await import('./rites/sarum-day.js')).sarumMass };
   VESPERS ??= (await import('./rites/ambrosian-office.js')).ambrosianVespers;
+  HOURSET ??= (await import('./rites/ambrosian-day.js')).ambrosianHoursSet;
   return RITES;
 };
 
@@ -41,7 +42,7 @@ export function setPlace(patch) {
 /** Mass or Office: the Office only where the rite has it here. */
 const mode = () => (parvumOn() || (RITES?.[state.bookRite] && !RITES[state.bookRite].mass.length) || (state.view === 'office' && RITES?.[state.bookRite]?.office.length) ? 'office' : 'mass');
 
-let DAYMASS = null, VESPERS = null;
+let DAYMASS = null, VESPERS = null, HOURSET = null;
 /** Does the date choose the text here? (the Ambrosian rite: the Mass by its calendar, Vespers by the weekday;
  *  the Use of Sarum: the Mass by its calendar) */
 const dated = (ed) => !ed?.undated && (state.bookRite === 'ambrosian' || (state.bookRite === 'sarum' && mode() === 'mass'));
@@ -162,7 +163,7 @@ async function withOrat(body, key) {
  *  "Orat. II" at Sext, "Orat. ult." at None): last evening's Vespers if they were today's First; else this evening's,
  *  unless they are tomorrow's First Vespers; else the day's own Office (St Stephen's, said after Christmas Vespers). */
 const LITTLE = ['tertia', 'sexta', 'nona'];
-let VIDX = null, HC = null;
+let VIDX = null, HC = null, HT = null;
 async function dayPrayer(parts, hour) {
   VIDX ??= fetch('ambrosian/vesp-index.json').then((r) => r.json()).catch(() => { VIDX = null; return {}; });
   const idx = await VIDX, has = (x) => parts.some(([id]) => id === x);
@@ -218,8 +219,18 @@ export async function renderBook() {
     if (c?.[part[0]] && at >= 0) body = [...body.slice(0, at), { h: { la: 'De Communi', en: `Of the Common of ${c.t}` } },
       { rubric: { en: `On this day the short reading, the short responsory and the chapter are of the Common, in place of those above (Diurnal 1882, pp. ${c.p}):` } },
       ...c[part[0]], ...body.slice(at)];
-    if (c?.[part[0]]) at = body.findIndex((x) => x.h?.la === 'In Feriis');
-    if (d && at >= 0) body = [...body.slice(0, at), { h: { la: 'Oratio diei', en: 'The prayer of the day' } },
+    // A day of the season with parts of its own (web/ambrosian/hor-temp.json), unless a saint's Common is said.
+    HT ??= fetch('ambrosian/hor-temp.json').then((r) => r.json()).catch(() => { HT = null; return {}; });
+    const s = !c?.[part[0]] && HOURSET && (await HT)[HOURSET(state.date)];
+    if (s?.[part[0]] && at >= 0) body = [...body.slice(0, at), { h: { la: 'De Tempore', en: `Of ${s.t}` } },
+      { rubric: { en: `On this day the short reading, the short responsory and the chapter are those of the season, in place of those above (Diurnal 1882, pp. ${s.p}):` } },
+      ...s[part[0]], ...body.slice(at)];
+    if (c?.[part[0]] || s?.[part[0]]) at = body.findIndex((x) => x.h?.la === 'In Feriis');
+    const own = s?.pr?.[part[0]];
+    if (own && at >= 0) body = [...body.slice(0, at), { h: { la: 'Oratio', en: 'The prayer' } },
+      { rubric: { en: `On this day, after ℣. Dominus vobiscum, this prayer is said in place of the Sunday or ferial prayer (Diurnal 1882, pp. ${s.p}):` } },
+      { prayer: own }, ...body.slice(at)];
+    else if (d && at >= 0) body = [...body.slice(0, at), { h: { la: 'Oratio diei', en: 'The prayer of the day' } },
       { rubric: { en: `On this day, after ℣. Dominus vobiscum, the prayer of the day is said in place of the Sunday or ferial prayer: here ${d.from}, as the Diurnal (1882) says: at Terce the first prayer of First Vespers, at Sext the second, at None the last (check: on the weekdays of Lent the Diurnal gives Terce and Sext a prayer of their own).` } },
       { prayer: d.prayer }, ...body.slice(at)];
   }
