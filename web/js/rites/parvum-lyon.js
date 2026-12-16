@@ -11,7 +11,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Invitatorium Jesum de Maria natum, Venite adoremus.",
-"en": "Invitatorium Jesum de Maria natum, Venite adoremus."
+"nt": true
 }
 },
 {
@@ -41,19 +41,19 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "O Quam glorifica luce coruscas,\nStirpis Davidicae regia proles;\nSublimis residens, virgo Maria,\nSupra Coeligenas aetheris omnes!",
-"en": "O Quam glorifica luce coruscas,\nStirpis Davidicae regia proles;\nSublimis residens, virgo Maria,\nSupra Coeligenas aetheris omnes!"
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Tu cum virgineo mater honore\nCoelorum Domino pectoris aulam\nSacris visceribus casta dedisti:\nHumanos Deus hinc induit artus.",
-"en": "Tu cum virgineo mater honore\nCoelorum Domino pectoris aulam\nSacris visceribus casta dedisti:\nHumanos Deus hinc induit artus."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Quem cunctus venerans orbis adorat,\nCui nunc rite genu flectitur omne;\nA quo, te precibus subveniente,\nAeterni petimus gaudia regni.",
-"en": "Quem cunctus venerans orbis adorat,\nCui nunc rite genu flectitur omne;\nA quo, te precibus subveniente,\nAeterni petimus gaudia regni."
+"nt": true
 }
 },
 {
@@ -77,7 +77,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Ave.",
-"en": "Ant. Ave."
+"nt": true
 }
 },
 {
@@ -119,7 +119,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Ave, gratia plena: Dominus tecum: benedicta tu in mulieribus. Luc. 1",
-"en": "Ant. Ave, gratia plena: Dominus tecum: benedicta tu in mulieribus. Luc. 1"
+"nt": true
 }
 },
 {
@@ -131,7 +131,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Pater noster, etc.",
-"en": "Pater noster, etc."
+"nt": true
 }
 },
 {
@@ -155,7 +155,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Ecce.",
-"en": "Ant. Ecce."
+"nt": true
 }
 },
 {
@@ -209,7 +209,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Pater noster, etc.",
-"en": "Pater noster, etc."
+"nt": true
 }
 },
 {
@@ -233,7 +233,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Quod nascetur.",
-"en": "Ant. Quod nascetur."
+"nt": true
 }
 },
 {
@@ -299,7 +299,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Pater noster, etc.",
-"en": "Pater noster, etc."
+"nt": true
 }
 },
 {
@@ -317,7 +317,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Adjecit Dominus loqui ad Achaz, dicens: Pete tibi signum a Domino Deo tuo in profundum inferni, sive in excelsum supra. Et dixit Achaz: Non petam, et non tentabo Dominum. Et dixit: Audite ergo, domus David; Numquid parum vobis est molestos esse hominibus; quia molesti estis et Deo meo? Propter hoc dabit Dominus ipse vobis signum: Ecce Virgo concipiet, et pariet filium, et vocabitur nomen ejus Emmanuel. Tu autem.\n℟. Benedicam. ut supra.",
-"en": "Adjecit Dominus loqui ad Achaz, dicens: Pete tibi signum a Domino Deo tuo in profundum inferni, sive in excelsum supra. Et dixit Achaz: Non petam, et non tentabo Dominum. Et dixit: Audite ergo, domus David; Numquid parum vobis est molestos esse hominibus; quia molesti estis et Deo meo? Propter hoc dabit Dominus ipse vobis signum: Ecce Virgo concipiet, et pariet filium, et vocabitur nomen ejus Emmanuel. Tu autem.\n℟. Benedicam. ut supra."
+"nt": true
 }
 },
 {
@@ -329,7 +329,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Quanto tempore heres parvulus est, nihil differt a servo; cum sit dominus omnium; sed sub tutoribus et actoribus est usque ad praefinitum tempus a patre: ita et nos, cum essemus parvuli, sub elementis mundi eramus servientes. At ubi venit plenitudo temporis, misit Deus Filium suum, factum ex muliere, factum sub lege; ut eos qui sub lege erant redimeret; ut adoptionem filiorum reciperemus. Tu autem.\n℟. Quod in ea. ut supra.",
-"en": "Quanto tempore heres parvulus est, nihil differt a servo; cum sit dominus omnium; sed sub tutoribus et actoribus est usque ad praefinitum tempus a patre: ita et nos, cum essemus parvuli, sub elementis mundi eramus servientes. At ubi venit plenitudo temporis, misit Deus Filium suum, factum ex muliere, factum sub lege; ut eos qui sub lege erant redimeret; ut adoptionem filiorum reciperemus. Tu autem.\n℟. Quod in ea. ut supra."
+"nt": true
 }
 },
 {
@@ -341,13 +341,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Apertum est templum Dei in caelo, et visa est arca testamenti ejus in templo ejus: et facta sunt fulgura, et voces, et terrae motus, et grando magna. Et signum magnum apparuit in caelo: Mulier amicta sole, et luna sub pedibus ejus: et in capite ejus corona stellarum duodecim. Tu autem.\n℟. Deus ex femine. ut supra.",
-"en": "Apertum est templum Dei in caelo, et visa est arca testamenti ejus in templo ejus: et facta sunt fulgura, et voces, et terrae motus, et grando magna. Et signum magnum apparuit in caelo: Mulier amicta sole, et luna sub pedibus ejus: et in capite ejus corona stellarum duodecim. Tu autem.\n℟. Deus ex femine. ut supra."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Non dicitur Te Deum.",
-"en": "Non dicitur Te Deum."
+"nt": true
 }
 },
 {
@@ -440,25 +440,25 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Capitulum Jerem. 32.\nCreavit Dominus novum super terram: Femina circumdabit virum.",
-"en": "Capitulum Jerem. 32.\nCreavit Dominus novum super terram: Femina circumdabit virum."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Hymnus Nunc aurora. ut supra.",
-"en": "Hymnus Nunc aurora. ut supra."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "℣. Recordatus est Dominus misericordiae suae.\n℟. Et veritatis suae domui Israel. Psalmus 97",
-"en": "℣. Recordatus est Dominus misericordiae suae.\n℟. Et veritatis suae domui Israel. Psalmus 97"
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Ad Benedictus Ant. Beata quae credidisti: quoniam perficientur ea quae dicta sunt tibi a Domino. Luc. 1.",
-"en": "Ad Benedictus Ant. Beata quae credidisti: quoniam perficientur ea quae dicta sunt tibi a Domino. Luc. 1."
+"nt": true
 }
 },
 {
@@ -521,13 +521,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Memento, de Deo Deus,\nQuod matre natus Virgine,\nNostri misertus, perditi\nMundi redemptor veneris.",
-"en": "Memento, de Deo Deus,\nQuod matre natus Virgine,\nNostri misertus, perditi\nMundi redemptor veneris."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Et nos, Dei Virgo parens,\nVultu benigno respice:\nPlacabilem tua prece\nFac esse nobis Filium.",
-"en": "Et nos, Dei Virgo parens,\nVultu benigno respice:\nPlacabilem tua prece\nFac esse nobis Filium."
+"nt": true
 }
 },
 {
@@ -575,19 +575,19 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Filius Dei factus est ei ex semine David secundum carnem.",
-"en": "Ant. Filius Dei factus est ei ex semine David secundum carnem."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Capitulum Isaiae, 11.\nEgreditur virga de radice Jesse; et flos de radice ejus ascendet: et requiescet super eum Spiritus Domini.",
-"en": "Capitulum Isaiae, 11.\nEgreditur virga de radice Jesse; et flos de radice ejus ascendet: et requiescet super eum Spiritus Domini."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Responsorium breve Semen ejus * In aeternum manebit. Semen.\n℣. Et thronus ejus sicut sol * in conspectu meo, * In aeternum. Gloria Patri. Semen. Ps. 88.\n℣. Dominabitur a mari usque ad mare,\n℟. Et usque ad terminos orbis terrarum. Ps. 71.",
-"en": "Responsorium breve Semen ejus * In aeternum manebit. Semen.\n℣. Et thronus ejus sicut sol * in conspectu meo, * In aeternum. Gloria Patri. Semen. Ps. 88.\n℣. Dominabitur a mari usque ad mare,\n℟. Et usque ad terminos orbis terrarum. Ps. 71."
+"nt": true
 }
 },
 {
@@ -599,7 +599,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Protege, Domine, famulos tuos subsidiis pacis; et beatae Mariae semper virginis patrociniis confidentes: a cunctis hostibus et periculis redde securos. Per Dominum.",
-"en": "Protege, Domine, famulos tuos subsidiis pacis; et beatae Mariae semper virginis patrociniis confidentes: a cunctis hostibus et periculis redde securos. Per Dominum."
+"nt": true
 }
 }
 ]
@@ -656,25 +656,25 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. De Maria natus est Jesus, qui vocatur Christus.",
-"en": "Ant. De Maria natus est Jesus, qui vocatur Christus."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Capitulum Isaiae, 7.\nDabit Dominus ipse vobis signum; Ecce Virgo concipiet, et pariet filium: et vocabitur nomen ejus Emmanuel.",
-"en": "Capitulum Isaiae, 7.\nDabit Dominus ipse vobis signum; Ecce Virgo concipiet, et pariet filium: et vocabitur nomen ejus Emmanuel."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Responsorium breve Deus in medio ejus; * Non commovebitur. Deus.\n℣. Adjuvabit eam * mane diluculo: * Non commovebitur. Gloria. Deus. Ps. 45.",
-"en": "Responsorium breve Deus in medio ejus; * Non commovebitur. Deus.\n℣. Adjuvabit eam * mane diluculo: * Non commovebitur. Gloria. Deus. Ps. 45."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "℣. Elegit eam Dominus ℟. In habitationem sibi. Ps. 131.",
-"en": "℣. Elegit eam Dominus ℟. In habitationem sibi. Ps. 131."
+"nt": true
 }
 },
 {
@@ -743,19 +743,19 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Peperit filium masculum, qui recturus erat omnes gentes.",
-"en": "Ant. Peperit filium masculum, qui recturus erat omnes gentes."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Capitulum Mich. 5.",
-"en": "Capitulum Mich. 5."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Egredietur qui sit dominator in Israel: et egressus ejus ab initio, a diebus aeternitatis; Propter hoc dabit eos usque ad tempus in quo parturientis pariet: et reliquiae fratrum ejus convertentur ad filios Israel.",
-"en": "Egredietur qui sit dominator in Israel: et egressus ejus ab initio, a diebus aeternitatis; Propter hoc dabit eos usque ad tempus in quo parturientis pariet: et reliquiae fratrum ejus convertentur ad filios Israel."
+"nt": true
 }
 },
 {
@@ -830,19 +830,19 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Beatus venter qui te portavit, et ubera quae suxisti.",
-"en": "Ant. Beatus venter qui te portavit, et ubera quae suxisti."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Capitulum Galat. 4.\nUbi venit plenitudo temporis, misit Deus Filium suum, factum ex muliere, factum sub lege; ut eos qui sub lege erant redimeret: ut adoptionem filiorum reciperemus.",
-"en": "Capitulum Galat. 4.\nUbi venit plenitudo temporis, misit Deus Filium suum, factum ex muliere, factum sub lege; ut eos qui sub lege erant redimeret: ut adoptionem filiorum reciperemus."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Responsorium breve Misericordia et veritas Obviaverunt sibi. Misericordia. ℣. Iustitia et pax osculatae sunt; Obviaverunt sibi. Gloria Patri. Misericordia.\n℣. Veritas de terra orta est, ℟. Et iustitia de caelo prospexit. Ps. 84.",
-"en": "Responsorium breve Misericordia et veritas Obviaverunt sibi. Misericordia. ℣. Iustitia et pax osculatae sunt; Obviaverunt sibi. Gloria Patri. Misericordia.\n℣. Veritas de terra orta est, ℟. Et iustitia de caelo prospexit. Ps. 84."
+"nt": true
 }
 },
 {
@@ -854,7 +854,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Famulatorum, tuorum, quaesumus, Domine, delictis ignosce; ut qui tibi placere de actibus nostris non valemus: Genitricis Filii tui Domini nostri intercessione salvemur. Per eundem Dominum.",
-"en": "Famulatorum, tuorum, quaesumus, Domine, delictis ignosce; ut qui tibi placere de actibus nostris non valemus: Genitricis Filii tui Domini nostri intercessione salvemur. Per eundem Dominum."
+"nt": true
 }
 }
 ]
@@ -869,7 +869,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Deus, in adjutorium etc.\nAnt. In me ancilla.",
-"en": "℣. Deus, in adjutorium etc.\nAnt. In me ancilla."
+"nt": true
 }
 },
 {
@@ -935,13 +935,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. In me ancilla sua adimplevit Dominus misericordiam suam quam promisit domui Israel.",
-"en": "Ant. In me ancilla sua adimplevit Dominus misericordiam suam quam promisit domui Israel."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Capitulum Eccli. 24.\nQui creavit me, requievit in tabernaculo meo, et dixit mihi; In Jacob inhabitare, et in Israel hereditare, et in electis meis mitte radices: Et sic in Sion firmata sum.",
-"en": "Capitulum Eccli. 24.\nQui creavit me, requievit in tabernaculo meo, et dixit mihi; In Jacob inhabitare, et in Israel hereditare, et in electis meis mitte radices: Et sic in Sion firmata sum."
+"nt": true
 }
 },
 {
@@ -995,13 +995,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Anima mea exultabit in Domino,\n℟. Et delectabitur super salutari suo. Ps. 34.",
-"en": "℣. Anima mea exultabit in Domino,\n℟. Et delectabitur super salutari suo. Ps. 34."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Ad Magnificat. Ant. 8. G. Beatum me dicent omnes generationes; quia fecit mihi magna qui potens est, et sanctum nomen ejus. Luc. 1.",
-"en": "Ad Magnificat. Ant. 8. G. Beatum me dicent omnes generationes; quia fecit mihi magna qui potens est, et sanctum nomen ejus. Luc. 1."
+"nt": true
 }
 },
 {
@@ -1082,7 +1082,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. In omni gente quae audierit nomen tuum, magnificabitur super te Deus Israel. Judith, 13.",
-"en": "Ant. In omni gente quae audierit nomen tuum, magnificabitur super te Deus Israel. Judith, 13."
+"nt": true
 }
 },
 {
@@ -1094,13 +1094,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Virgo, Dei genitrix, quem totus non capit orbis,\nIn tua se clausit viscera factus homo.\nHinc merito dicent te saecula cuncta beatam :\nHinc populi matrem te dominamque colunt.\nSuscipe, quos pia plebs tibi pendere certat honores :\nAnnue, sollicitam quam prece poscit, opem.\nGloria magna Patri: compar sit gloria Nato ;\nAmborum tibi par, Spiritus alme, decus. Amen.",
-"en": "Virgo, Dei genitrix, quem totus non capit orbis,\nIn tua se clausit viscera factus homo.\nHinc merito dicent te saecula cuncta beatam :\nHinc populi matrem te dominamque colunt.\nSuscipe, quos pia plebs tibi pendere certat honores :\nAnnue, sollicitam quam prece poscit, opem.\nGloria magna Patri: compar sit gloria Nato ;\nAmborum tibi par, Spiritus alme, decus. Amen."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Capitulum Judith. 13.\nNomen tuum Dominus in aeternum magnificavit: ut non recedat laus tua de ore hominum: qui memores fuerint virtutis Domini in aeternum.",
-"en": "Capitulum Judith. 13.\nNomen tuum Dominus in aeternum magnificavit: ut non recedat laus tua de ore hominum: qui memores fuerint virtutis Domini in aeternum."
+"nt": true
 }
 },
 {
@@ -1112,7 +1112,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ad Nunc dimittis Ant. Memorare, Domine, humilitatis tuae et invoca Dominum, et libera nos de morte. Esdr. 15.",
-"en": "Ad Nunc dimittis Ant. Memorare, Domine, humilitatis tuae et invoca Dominum, et libera nos de morte. Esdr. 15."
+"nt": true
 }
 },
 {
@@ -1130,7 +1130,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Beata et gloriosa semperque virgo Maria, quaesumus, Domine, intercedendo gloriosa nos protegat, et ad vitam perducat aeternam. Per Dominum.",
-"en": "Beata et gloriosa semperque virgo Maria, quaesumus, Domine, intercedendo gloriosa nos protegat, et ad vitam perducat aeternam. Per Dominum."
+"nt": true
 }
 },
 {
@@ -1142,7 +1142,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Inviolata, integra et casta es, Maria: Quae es effecta fulgida caeli porta.\nO mater alma Christi carissima, Suscipe pia laudum praeconia.\nNostra ut pura pectora et corpora,\nTe nunc flagitant devota corda et ora.\nTua per precata dulcisona,\nNobis concedas veniam per saecula.\nO benigna! O benigna! O benigna!\nQuae sola inviolata permansisti.",
-"en": "Inviolata, integra et casta es, Maria: Quae es effecta fulgida caeli porta.\nO mater alma Christi carissima, Suscipe pia laudum praeconia.\nNostra ut pura pectora et corpora,\nTe nunc flagitant devota corda et ora.\nTua per precata dulcisona,\nNobis concedas veniam per saecula.\nO benigna! O benigna! O benigna!\nQuae sola inviolata permansisti."
+"nt": true
 }
 },
 {
@@ -1160,7 +1160,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Famulatorum tuorum,\nquaesumus Domine,\ndelictis ignosce; ut qui tibi\nplacere de actibus nostris\nnon valemus: Genitricis Filii\ntui Domini nostri intercessione\nsalvemur. Per eundem Dominum.",
-"en": "Famulatorum tuorum,\nquaesumus Domine,\ndelictis ignosce; ut qui tibi\nplacere de actibus nostris\nnon valemus: Genitricis Filii\ntui Domini nostri intercessione\nsalvemur. Per eundem Dominum."
+"nt": true
 }
 }
 ]

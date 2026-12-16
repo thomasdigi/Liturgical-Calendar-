@@ -126,7 +126,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora.",
-"en": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora."
+"nt": true
 }
 },
 {
@@ -186,7 +186,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Sancta Dei Genitrix, Virgo Semper Maria.\n℟. Intercede pro nobis, ad Dominum, Deum nostrum. (Alleluja).",
-"en": "℣. Sancta Dei Genitrix, Virgo Semper Maria.\n℟. Intercede pro nobis, ad Dominum, Deum nostrum. (Alleluja)."
+"nt": true
 }
 },
 {
@@ -312,7 +312,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Pater noster... (secreto)",
-"en": "Pater noster... (secreto)"
+"nt": true
 }
 },
 {
@@ -447,7 +447,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Assumpta est Maria.",
-"en": "Ant. Assumpta est Maria."
+"nt": true
 }
 },
 {
@@ -537,7 +537,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "O gloriosa Domina,\nExcelsa super sidera,\nQui te creavit, provide\nLactasti sacro ubere.",
-"en": "O gloriosa Domina,\nExcelsa super sidera,\nQui te creavit, provide\nLactasti sacro ubere."
+"nt": true
 }
 },
 {
@@ -597,7 +597,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora.",
-"en": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora."
+"nt": true
 }
 },
 {
@@ -609,7 +609,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ad Bened. Ant. O gloriosa Dei Genitrix.",
-"en": "Ad Bened. Ant. O gloriosa Dei Genitrix."
+"nt": true
 }
 },
 {
@@ -633,7 +633,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. O gloriosa Dei Genitrix, Virgo semper Maria, quae Dominum omnium meruisti portare, et Regem Angelorum sola Virgo lactare: nostri, quaesumus, pia memorare et pro nobis semper Christum deprecare: ut, tuis fulti patrociniis, ad caelestia regna mereamur pervenire.",
-"en": "Ant. O gloriosa Dei Genitrix, Virgo semper Maria, quae Dominum omnium meruisti portare, et Regem Angelorum sola Virgo lactare: nostri, quaesumus, pia memorare et pro nobis semper Christum deprecare: ut, tuis fulti patrociniis, ad caelestia regna mereamur pervenire."
+"nt": true
 }
 },
 {
@@ -714,7 +714,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Maria, Mater gratiae,\nMater misericordiae,\nTu nos ab hoste protege\nEt hora mortis suscipe.",
-"en": "Maria, Mater gratiae,\nMater misericordiae,\nTu nos ab hoste protege\nEt hora mortis suscipe."
+"nt": true
 }
 },
 {
@@ -762,13 +762,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora.",
-"en": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Ant. Assumpta est Maria.",
-"en": "Ant. Assumpta est Maria."
+"nt": true
 }
 },
 {
@@ -852,7 +852,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℟. Intercede pro nobis ad Dominum, Deum nostrum, alleluja.",
-"en": "℟. Intercede pro nobis ad Dominum, Deum nostrum, alleluja."
+"nt": true
 }
 },
 {
@@ -882,7 +882,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Virgo Maria, non est tibi similis orta in mundo inter mulieres: florens ut rosa, fragrans sicut lilium: ora pro nobis, sancta Dei Génitrix. (Alleluja).",
-"en": "Ant. Virgo Maria, non est tibi similis orta in mundo inter mulieres: florens ut rosa, fragrans sicut lilium: ora pro nobis, sancta Dei Génitrix. (Alleluja)."
+"nt": true
 }
 },
 {
@@ -921,13 +921,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Memento, salutis Auctor,\nQuod nostri quondam corporis,\nEx illibata Virgine Nascendo,\nformam sumpseris.",
-"en": "Memento, salutis Auctor,\nQuod nostri quondam corporis,\nEx illibata Virgine Nascendo,\nformam sumpseris."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Maria, Mater gratiae,\nMater misericordiae,\nTu nos ab hoste protege\nEt hora mortis suscipe.",
-"en": "Maria, Mater gratiae,\nMater misericordiae,\nTu nos ab hoste protege\nEt hora mortis suscipe."
+"nt": true
 }
 },
 {
@@ -975,13 +975,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora.",
-"en": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Ant. Maria Virgo.",
-"en": "Ant. Maria Virgo."
+"nt": true
 }
 },
 {
@@ -1083,7 +1083,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Virgo Maria, non est tibi similis orta in mundo inter mulieres: florens ut rosa, fragrans sicut lilium: ora pro nobis, sancta Dei Genitrix. (Alleluja).",
-"en": "Ant. Virgo Maria, non est tibi similis orta in mundo inter mulieres: florens ut rosa, fragrans sicut lilium: ora pro nobis, sancta Dei Genitrix. (Alleluja)."
+"nt": true
 }
 },
 {
@@ -1128,7 +1128,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Maria, Mater gratiae,\nMater misericordiae,\nTu nos ab hoste protege\nEt hora mortis suscipe.",
-"en": "Maria, Mater gratiae,\nMater misericordiae,\nTu nos ab hoste protege\nEt hora mortis suscipe."
+"nt": true
 }
 },
 {
@@ -1176,7 +1176,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora.",
-"en": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora."
+"nt": true
 }
 },
 {
@@ -1224,7 +1224,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. In ordorem unguentorum tuorum curiumus: adolescentulae dilexerunt te nimis. (Alleluia).",
-"en": "Ant. In ordorem unguentorum tuorum curiumus: adolescentulae dilexerunt te nimis. (Alleluia)."
+"nt": true
 }
 },
 {
@@ -1242,7 +1242,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℟. Post partum, Virgo, Inviolata permansisti. Post.\n℟. Dei Genitrix, intercede pro nobis. Inviolata. Gloria Patri, et Filio, et Spiritui Sancto. Post.",
-"en": "℟. Post partum, Virgo, Inviolata permansisti. Post.\n℟. Dei Genitrix, intercede pro nobis. Inviolata. Gloria Patri, et Filio, et Spiritui Sancto. Post."
+"nt": true
 }
 },
 {
@@ -1253,8 +1253,8 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Tempore Paschali:\\\n℟. Post partum, Virgo, inviolata permansisti, Alleluia, alleluia. Post.\n℣. Dei Genitrix, intercede pro nobis. Alleluia, alleluia. Gloria Patri. Post.\n℣. Speciosa facta es et suavis.\n℟. In deliciis tuis, sancta Dei Genitrix, alleluia.",
-"en": "Tempore Paschali:\\\n℟. Post partum, Virgo, inviolata permansisti, Alleluia, alleluia. Post.\n℣. Dei Genitrix, intercede pro nobis. Alleluia, alleluia. Gloria Patri. Post.\n℣. O holy Mother of God.\n℟. In deliciis tuis, sancta Dei Genitrix, alleluia."
+"la": "Tempore Paschali:\n℟. Post partum, Virgo, inviolata permansisti, Alleluia, alleluia. Post.\n℣. Dei Genitrix, intercede pro nobis. Alleluia, alleluia. Gloria Patri. Post.\n℣. Speciosa facta es et suavis.\n℟. In deliciis tuis, sancta Dei Genitrix, alleluia.",
+"en": "Tempore Paschali:\n℟. Post partum, Virgo, inviolata permansisti, Alleluia, alleluia. Post.\n℣. Dei Genitrix, intercede pro nobis. Alleluia, alleluia. Gloria Patri. Post.\n℣. O holy Mother of God.\n℟. In deliciis tuis, sancta Dei Genitrix, alleluia."
 }
 },
 {
@@ -1278,7 +1278,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Virgo Maria, non est tibi similis orta in mundo inter mulieres: florens ut rosa, fragrans sicut lilium: ora pro nobis, sancta Dei Genitrix. (Alleluia).",
-"en": "Ant. Virgo Maria, non est tibi similis orta in mundo inter mulieres: florens ut rosa, fragrans sicut lilium: ora pro nobis, sancta Dei Genitrix. (Alleluia)."
+"nt": true
 }
 },
 {
@@ -1323,7 +1323,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Maria, Mater gratiae,\nMater misericordiae,\nTu nos ab hoste protege\nEt hora mortis suscipe.",
-"en": "Maria, Mater gratiae,\nMater misericordiae,\nTu nos ab hoste protege\nEt hora mortis suscipe."
+"nt": true
 }
 },
 {
@@ -1371,7 +1371,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora.",
-"en": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora."
+"nt": true
 }
 },
 {
@@ -1419,7 +1419,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Pulchra es Pulchra es et decora, filia Jerusaelem, terribilis ut castrorum acies ordinata. (Alleluja).",
-"en": "Ant. Pulchra es Pulchra es et decora, filia Jerusaelem, terribilis ut castrorum acies ordinata. (Alleluja)."
+"nt": true
 }
 },
 {
@@ -1449,7 +1449,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Speciosa facta es et suavis, Alleluja, alleluja.\n℟. In deliciis tuis, sancta Dei Genitrix. Alleluja, alleluja. Gloria Patri. Speciosa.\n℣. Eligit eam Deus, et praelegit eam.\n℟. Et habitare eam facit in tabernaculo suo, alleluja.",
-"en": "℣. Speciosa facta es et suavis, Alleluja, alleluja.\n℟. In deliciis tuis, sancta Dei Genitrix. Alleluja, alleluja. Gloria Patri. Speciosa.\n℣. Eligit eam Deus, et praelegit eam.\n℟. Et habitare eam facit in tabernaculo suo, alleluja."
+"nt": true
 }
 },
 {
@@ -1473,7 +1473,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Benedicamus Domino. (Alleluja).\n℟. Deo gratias. (Alleluja).",
-"en": "℣. Benedicamus Domino. (Alleluja).\n℟. Deo gratias. (Alleluja)."
+"nt": true
 }
 },
 {
@@ -1644,7 +1644,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ad Magnificat Ant. Sancta Maria.\nTempore Paschali Ant. Regina Caeli.",
-"en": "Ad Magnificat Ant. Sancta Maria.\nTempore Paschali Ant. Regina Caeli."
+"nt": true
 }
 },
 {
@@ -1662,13 +1662,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Sancta Maria, succurre miseris, juva pusillanimes, refove flebiles, ora pro populo, interveni pro clero, intercede pro devoto femineo sexu.",
-"en": "Ant. Sancta Maria, succurre miseris, juva pusillanimes, refove flebiles, ora pro populo, interveni pro clero, intercede pro devoto femineo sexu."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Tempore Paschali Ant. Regina caeli, laetare, alleluja; quia quem meruisti portare, alleluja, resurrexit, sicut dixit, alleluja: ora pro nobis Deum, alleluja.",
-"en": "Tempore Paschali Ant. Regina caeli, laetare, alleluja; quia quem meruisti portare, alleluja, resurrexit, sicut dixit, alleluja: ora pro nobis Deum, alleluja."
+"nt": true
 }
 },
 {
@@ -1692,7 +1692,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Virgo Maria, non est tibi similis orta in mundo inter mulieres: florens ut rosa, fragrans sicut lilium: ora pro nobis, sancta Dei Genitrix. (Alleluja).",
-"en": "Ant. Virgo Maria, non est tibi similis orta in mundo inter mulieres: florens ut rosa, fragrans sicut lilium: ora pro nobis, sancta Dei Genitrix. (Alleluja)."
+"nt": true
 }
 },
 {
@@ -1779,7 +1779,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Cum jocunditate memoriam beatae Mariae celebremus, ut ipsa pro nobis intercedat ad Dominum Jesum Christum. (Alleluja).",
-"en": "Ant. Cum jocunditate memoriam beatae Mariae celebremus, ut ipsa pro nobis intercedat ad Dominum Jesum Christum. (Alleluja)."
+"nt": true
 }
 },
 {
@@ -1845,7 +1845,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Sub tuum praesidium confugimus, sancta Dei Genitrix: nostras deprecationes ne despicias in necessitatibus nostris, sed a periculis cunctis libera nos semper, Virgo gloriosa et benedicta. (Alleluja).",
-"en": "Ant. Sub tuum praesidium confugimus, sancta Dei Genitrix: nostras deprecationes ne despicias in necessitatibus nostris, sed a periculis cunctis libera nos semper, Virgo gloriosa et benedicta. (Alleluja)."
+"nt": true
 }
 },
 {
@@ -1881,7 +1881,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "redOmnia dicuntur ut supra\nPer Annum notantur, praeter sequenta:",
-"en": "redOmnia dicuntur ut supra\nPer Annum notantur, praeter sequenta:"
+"nt": true
 }
 }
 ]
@@ -1921,7 +1921,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℟. Missus est Angelus Gabriel ad Mariam Virginem desponsatam Joseph, nuntians ei verbum; et expavescit Virgo de lumine: ne timeas, Maria; invenisti enim gratiam apud Deum:\n℣. Ecce, concipies et paries, et Filius Altissimi vocabitur.\n℟. Dabit illi Dominus Deus sedem David, patris ejus; et regnabit in domo Jacob in aeternum. Ecce.",
-"en": "℟. Missus est Angelus Gabriel ad Mariam Virginem desponsatam Joseph, nuntians ei verbum; et expavescit Virgo de lumine: ne timeas, Maria; invenisti enim gratiam apud Deum:\n℣. Ecce, concipies et paries, et Filius Altissimi vocabitur.\n℟. Dabit illi Dominus Deus sedem David, patris ejus; et regnabit in domo Jacob in aeternum. Ecce."
+"nt": true
 }
 },
 {
@@ -1975,7 +1975,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Suscipe verbum.",
-"en": "℣. Suscipe verbum."
+"nt": true
 }
 },
 {
@@ -2185,7 +2185,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "redOmnia dicuntur ut supra\nPer Annum notantur, praeter sequenta:",
-"en": "redOmnia dicuntur ut supra\nPer Annum notantur, praeter sequenta:"
+"nt": true
 }
 }
 ]
@@ -2219,7 +2219,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Virgo verbo concepit, * Virgo permansit, Virgo peperit Regem omnium regum.",
-"en": "Virgo verbo concepit, * Virgo permansit, Virgo peperit Regem omnium regum."
+"nt": true
 }
 },
 {
@@ -2276,7 +2276,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Rubum, quern viderat Moyses * incombustum, conservatam agnovimus tuam laudabilem virginitatem: Dei Genitrix, intercede pro nobis.",
-"en": "Ant. Rubum, quern viderat Moyses * incombustum, conservatam agnovimus tuam laudabilem virginitatem: Dei Genitrix, intercede pro nobis."
+"nt": true
 }
 }
 ]
@@ -2318,7 +2318,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ad Magnif. Ant. Nesciens mater Virgo * virum, peperit sine dolore Salvatorem saeculorum: ipsum Regem Angelorum sola Virgo lactabat ubere de caelo pleno.",
-"en": "Ad Magnif. Ant. Nesciens mater Virgo * virum, peperit sine dolore Salvatorem saeculorum: ipsum Regem Angelorum sola Virgo lactabat ubere de caelo pleno."
+"nt": true
 }
 }
 ]

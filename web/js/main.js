@@ -74,8 +74,8 @@ export async function init() {
     const v = e.target.value, rite = riteOf(state.version);
     // The Little Office of Our Lady (Version menu): Dominican, Cistercian as a book; Roman as the votive office.
     if (v === 'parvum' && PARVUM_RITES.includes(rite) && !bookOn()) { state.parvum = rite; store.set('parvum', rite); syncControls(); load(); return; }
-    if (v === 'parvum-monastic' && rite === 'roman') { state.parvum = 'monastic'; store.set('parvum', 'monastic'); if (state.office === 'parvum') state.office = 'day'; syncControls(); load(); return; }
-    if (v === 'parvum' && rite === 'roman') {
+    if (v === 'parvum-monastic' && rite === 'roman' && !bookOn()) { state.parvum = 'monastic'; store.set('parvum', 'monastic'); if (state.office === 'parvum') state.office = 'day'; syncControls(); load(); return; }
+    if (v === 'parvum' && rite === 'roman' && !bookOn()) { // not the Ambrosian or Sarum book's own
       state.office = 'parvum'; state.view = 'office'; // the version stays as chosen
       if (!['matins', 'lauds', 'prime', 'terce', 'sext', 'none', 'vespers', 'compline'].includes(state.hour)) state.hour = 'matins';
       syncControls(); load(); return;

@@ -149,7 +149,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Alma Virgo virginum, intercede pro nobis ad Dominum.",
-"en": "Alma Virgo virginum, intercede pro nobis ad Dominum."
+"nt": true
 }
 },
 {
@@ -185,7 +185,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Benedicta tu in mulieribus, et benedictus fructus ventris tui. Quia...",
-"en": "Benedicta tu in mulieribus, et benedictus fructus ventris tui. Quia..."
+"nt": true
 }
 },
 {
@@ -203,7 +203,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ora mente pia pro nobis, Virgo Maria. Amen.",
-"en": "Ora mente pia pro nobis, Virgo Maria. Amen."
+"nt": true
 }
 },
 {
@@ -215,7 +215,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Sancta Maria, piarum piissima,\nintercede pro nobis, sanctarum sanctissima,\nut per te, Virgo, nostra sumat precamina\nqui pro nobis ex te natus regnat super aethera,\nut sua caritate nostra deleantur peccamina.\nTu autem, Domine, et cetera.",
-"en": "Sancta Maria, piarum piissima,\nintercede pro nobis, sanctarum sanctissima,\nut per te, Virgo, nostra sumat precamina\nqui pro nobis ex te natus regnat super aethera,\nut sua caritate nostra deleantur peccamina.\nTu autem, Domine, et cetera."
+"nt": true
 }
 },
 {
@@ -245,7 +245,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Sancta Dei Genetrix sit nobis auxiliatrix. Amen.",
-"en": "Sancta Dei Genetrix sit nobis auxiliatrix. Amen."
+"nt": true
 }
 },
 {
@@ -332,7 +332,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. O admirabile.",
-"en": "Ant. O admirabile."
+"nt": true
 }
 },
 {
@@ -458,7 +458,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "O gloriosa domina\nexcelsa supra sydera,\nqui te creavit provide\nlactasti sacro ubere.",
-"en": "O gloriosa domina\nexcelsa supra sydera,\nqui te creavit provide\nlactasti sacro ubere."
+"nt": true
 }
 },
 {
@@ -506,7 +506,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. O gloriosa Dei Genitrix.",
-"en": "Ant. O gloriosa Dei Genitrix."
+"nt": true
 }
 },
 {
@@ -530,7 +530,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. O gloriosa Dei Genitrix, Virgo semper Maria, quae Dominum omnium meruisti portare,\nRegem Angelorum sola Virgo lactare; nostri, quaesumus, pia, memorare,\net pro nobis Christum deprecare: ut tuis suffulti patrociniis ad caelestia regna mereamur pervenire.",
-"en": "Ant. O gloriosa Dei Genitrix, Virgo semper Maria, quae Dominum omnium meruisti portare,\nRegem Angelorum sola Virgo lactare; nostri, quaesumus, pia, memorare,\net pro nobis Christum deprecare: ut tuis suffulti patrociniis ad caelestia regna mereamur pervenire."
+"nt": true
 }
 },
 {
@@ -800,7 +800,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dilexit Andream Dominus.",
-"en": "Dilexit Andream Dominus."
+"nt": true
 }
 },
 {
@@ -812,7 +812,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "In odorem suavitatis.",
-"en": "In odorem suavitatis."
+"nt": true
 }
 },
 {
@@ -842,7 +842,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Valde honorandus est beatus Ioannes Evangelista, qui supra pectus Domini in coena recubuit.",
-"en": "Valde honorandus est beatus Ioannes Evangelista, qui supra pectus Domini in coena recubuit."
+"nt": true
 }
 },
 {
@@ -902,7 +902,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Vox sancti Bartholomaei Apostoli quasi tuba vehemens est; ambulant cum eo Angeli Dei.",
-"en": "Ant. Vox sancti Bartholomaei Apostoli quasi tuba vehemens est; ambulant cum eo Angeli Dei."
+"nt": true
 }
 },
 {
@@ -974,7 +974,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Stephanus vidit caelos apertos, vidit et introivit: beatus homo cui caeli patebunt.",
-"en": "Ant. Stephanus vidit caelos apertos, vidit et introivit: beatus homo cui caeli patebunt."
+"nt": true
 }
 },
 {
@@ -1046,7 +1046,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Tu per Thomae sanguinem, quem pro te impendit, fac nos, Christe, scandere quo Thomas ascendit.",
-"en": "Tu per Thomae sanguinem, quem pro te impendit, fac nos, Christe, scandere quo Thomas ascendit."
+"nt": true
 }
 },
 {
@@ -1076,7 +1076,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Iste est qui pro lege Dei sui morti se tradidit, et non dubitavit mori;\nab iniquis interfectus est, et in aeternum vivit cum Christo: Agnum secutus est et invenit palmam.",
-"en": "Iste est qui pro lege Dei sui morti se tradidit, et non dubitavit mori;\nab iniquis interfectus est, et in aeternum vivit cum Christo: Agnum secutus est et invenit palmam."
+"nt": true
 }
 },
 {
@@ -1106,7 +1106,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Duodenis cubitis similis gigas; corde tamen humilis,\nsequitur infantes: facie terribilis terruit malignos, intus amicabilis allexit benignos.",
-"en": "Ant. Duodenis cubitis similis gigas; corde tamen humilis,\nsequitur infantes: facie terribilis terruit malignos, intus amicabilis allexit benignos."
+"nt": true
 }
 },
 {
@@ -1118,7 +1118,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Gloriosus animus beati Christofori.",
-"en": "Gloriosus animus beati Christofori."
+"nt": true
 }
 },
 {
@@ -1130,7 +1130,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Se noluit subicere nisi meliori.",
-"en": "Se noluit subicere nisi meliori."
+"nt": true
 }
 },
 {
@@ -1148,7 +1148,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Ave Rex gentis Anglorum, miles Regis Angelorum;\no Edmunde, flos Martyrum, velut rosa vel lilium,\nfunde preces ad Dominum pro salute fidelium.",
-"en": "Ant. Ave Rex gentis Anglorum, miles Regis Angelorum;\no Edmunde, flos Martyrum, velut rosa vel lilium,\nfunde preces ad Dominum pro salute fidelium."
+"nt": true
 }
 },
 {
@@ -1178,7 +1178,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Qui vult venire post me, dicit Dominus, abneget semetipsum, et tollat crucem suam, et sequatur me.",
-"en": "Ant. Qui vult venire post me, dicit Dominus, abneget semetipsum, et tollat crucem suam, et sequatur me."
+"nt": true
 }
 },
 {
@@ -1208,7 +1208,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Martyres Dei Domino benedicite in aeternum.",
-"en": "Ant. Martyres Dei Domino benedicite in aeternum."
+"nt": true
 }
 },
 {
@@ -1220,7 +1220,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Exultent iusti in conspectu Dei, et delectentur in laetitia.",
-"en": "Exultent iusti in conspectu Dei, et delectentur in laetitia."
+"nt": true
 }
 },
 {
@@ -1238,7 +1238,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Sancte Germane, Christi Confessor, audi rogantes servulos,\net impetratam nobis caelitus tu defer indulgentiam.",
-"en": "Ant. Sancte Germane, Christi Confessor, audi rogantes servulos,\net impetratam nobis caelitus tu defer indulgentiam."
+"nt": true
 }
 },
 {
@@ -1268,7 +1268,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Beatus Nicholaus adhuc puerulus multo ieiunio macerabat corpus.",
-"en": "Beatus Nicholaus adhuc puerulus multo ieiunio macerabat corpus."
+"nt": true
 }
 },
 {
@@ -1280,7 +1280,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ora pro nobis, beate Nicholae.\nUt digni efficiamur.",
-"en": "Ora pro nobis, beate Nicholae.\nUt digni efficiamur."
+"nt": true
 }
 },
 {
@@ -1298,7 +1298,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. O Martine, o pie, quam pium est gaudere de te!\nO Martine, Prophetis compar, Apostolis consortus,\nPresulum gemma fide et meritis, egregie pietate, misericordia et caritate ineffabilis:\nsuccurre nobis nunc et ante Deum.",
-"en": "Ant. O Martine, o pie, quam pium est gaudere de te!\nO Martine, Prophetis compar, Apostolis consortus,\nPresulum gemma fide et meritis, egregie pietate, misericordia et caritate ineffabilis:\nsuccurre nobis nunc et ante Deum."
+"nt": true
 }
 },
 {
@@ -1328,7 +1328,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Inclite doctor, ave; praeceptor idonee, salve.\nTu lumen caecis, tu das vestigia claudis, solamen mestis;\nprecibus pia vota rependis. O Presul pie Ioannes, nobis miserere.",
-"en": "Ant. Inclite doctor, ave; praeceptor idonee, salve.\nTu lumen caecis, tu das vestigia claudis, solamen mestis;\nprecibus pia vota rependis. O Presul pie Ioannes, nobis miserere."
+"nt": true
 }
 },
 {
@@ -1358,7 +1358,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. O Willelme, Pastor bone, cleri Pater et Patrone mundi,\nnobis in agone confer opem, et depone vitae sordes,\net corona caelestis da gaudia.",
-"en": "Ant. O Willelme, Pastor bone, cleri Pater et Patrone mundi,\nnobis in agone confer opem, et depone vitae sordes,\net corona caelestis da gaudia."
+"nt": true
 }
 },
 {
@@ -1370,7 +1370,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Magnificavit eum in conspectu regum,\net dedit illi coronam gloriae.",
-"en": "Magnificavit eum in conspectu regum,\net dedit illi coronam gloriae."
+"nt": true
 }
 },
 {
@@ -1388,7 +1388,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. O vir misericordiae, Leonarde sanctissime,\nassis nobis per omnia, optinendo salubria.",
-"en": "Ant. O vir misericordiae, Leonarde sanctissime,\nassis nobis per omnia, optinendo salubria."
+"nt": true
 }
 },
 {
@@ -1418,7 +1418,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Sint lumbi nostri praecincti, et lucernae ardentes in manibus nostris.",
-"en": "Sint lumbi nostri praecincti, et lucernae ardentes in manibus nostris."
+"nt": true
 }
 },
 {
@@ -1448,7 +1448,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Anna, parens sublimis Domini, quae est Mater misericordiae,\ngemma nitens caelestis curiae, te laudamus amore filiae.",
-"en": "Ant. Anna, parens sublimis Domini, quae est Mater misericordiae,\ngemma nitens caelestis curiae, te laudamus amore filiae."
+"nt": true
 }
 },
 {
@@ -1460,7 +1460,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ora pro nobis, beata Anna.\nUt digni efficiamur.",
-"en": "Ora pro nobis, beata Anna.\nUt digni efficiamur."
+"nt": true
 }
 },
 {
@@ -1478,7 +1478,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Maria Magdalena unxit pedes Iesu,\net extersit capillis suis, et domus impleta est ex odore unguenti.",
-"en": "Ant. Maria Magdalena unxit pedes Iesu,\net extersit capillis suis, et domus impleta est ex odore unguenti."
+"nt": true
 }
 },
 {
@@ -1490,7 +1490,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dimissa sunt ei peccata multa,\nquoniam dilexit multum.",
-"en": "Dimissa sunt ei peccata multa,\nquoniam dilexit multum."
+"nt": true
 }
 },
 {
@@ -1508,7 +1508,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Virgo sancta Katherina, Graeciae gemma, urbe Alexandria, et costi regis erat filia.",
-"en": "Ant. Virgo sancta Katherina, Graeciae gemma, urbe Alexandria, et costi regis erat filia."
+"nt": true
 }
 },
 {
@@ -1550,7 +1550,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Erat autem Margareta annorum quindecim, cum ab impio Olibrio tradebatur in carcerem.",
-"en": "Ant. Erat autem Margareta annorum quindecim, cum ab impio Olibrio tradebatur in carcerem."
+"nt": true
 }
 },
 {
@@ -1592,7 +1592,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Ave gemma pretiosa, Virgo decens et formosa, Etheldreda Deo digna,\npia Mater et benigna, fac ut haec digne familia tua canat praeconia.",
-"en": "Ant. Ave gemma pretiosa, Virgo decens et formosa, Etheldreda Deo digna,\npia Mater et benigna, fac ut haec digne familia tua canat praeconia."
+"nt": true
 }
 },
 {
@@ -1622,7 +1622,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Pulcra facie, sed pulcrior fide, in sanctitate fulgida et plena felicitate complevit dies suos alma Virgo Fides.",
-"en": "Ant. Pulcra facie, sed pulcrior fide, in sanctitate fulgida et plena felicitate complevit dies suos alma Virgo Fides."
+"nt": true
 }
 },
 {
@@ -1652,7 +1652,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Virgines sanctae Dei, orate pro nobis, ut scelerum veniam per vos accipere mereamur.",
-"en": "Ant. Virgines sanctae Dei, orate pro nobis, ut scelerum veniam per vos accipere mereamur."
+"nt": true
 }
 },
 {
@@ -1682,7 +1682,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Sancti Dei omnes, intercedite pro nostra omniumque salute.",
-"en": "Ant. Sancti Dei omnes, intercedite pro nostra omniumque salute."
+"nt": true
 }
 },
 {

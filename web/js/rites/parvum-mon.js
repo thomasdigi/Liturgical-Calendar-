@@ -179,7 +179,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Pater noster... (secreto)",
-"en": "Pater noster... (secreto)"
+"nt": true
 }
 },
 {
@@ -263,7 +263,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Pater noster... (secreto)",
-"en": "Pater noster... (secreto)"
+"nt": true
 }
 },
 {
@@ -347,7 +347,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Pater noster... (secreto)",
-"en": "Pater noster... (secreto)"
+"nt": true
 }
 },
 {
@@ -752,7 +752,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum Assumpta est Maria in caelum.\nAnt. in Adventu Missus est.\nAnt. a Nativitate usque ad Purificationem O admirabile commercium!",
-"en": "Ant. a Purificatione usque ad Adventum Assumpta est Maria in caelum.\nAnt. in Adventu Missus est.\nAnt. a Nativitate usque ad Purificationem O admirabile commercium!"
+"nt": true
 }
 },
 {
@@ -770,19 +770,19 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum Assumpta est Maria in caelum: gaudent Angeli, laudantes benedicunt Dominum.\nAnt. a Purificatione usque ad Adventum Maria Virgo assumpta est.",
-"en": "Ant. a Purificatione usque ad Adventum Assumpta est Maria in caelum: gaudent Angeli, laudantes benedicunt Dominum.\nAnt. a Purificatione usque ad Adventum Maria Virgo assumpta est."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Ant. in Adventu Missus est Gabriel Angelus ad Mariam Virginem desponsatam Joseph.\nAnt. in Adventu Ave, Maria.",
-"en": "Ant. in Adventu Missus est Gabriel Angelus ad Mariam Virginem desponsatam Joseph.\nAnt. in Adventu Ave, Maria."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Ant. a Nativitate usque ad Purificationem O admirabile commercium! Creator generis humani, animatum corpus sumens, de Virgine nasci dignatus est; et procedens homo sine semine, largitus est nobis suam Deitatem.\nAnt. a Nativitate usque ad Purificationem Quando natus es.",
-"en": "Ant. a Nativitate usque ad Purificationem O admirabile commercium! Creator generis humani, animatum corpus sumens, de Virgine nasci dignatus est; et procedens homo sine semine, largitus est nobis suam Deitatem.\nAnt. a Nativitate usque ad Purificationem Quando natus es."
+"nt": true
 }
 },
 {
@@ -800,19 +800,19 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum Maria Virgo assumpta est ad aethereum thalamum, in quo Rex regum stellato sedet solio.\nAnt. a Purificatione usque ad Adventum In odorem.",
-"en": "Ant. a Purificatione usque ad Adventum Maria Virgo assumpta est ad aethereum thalamum, in quo Rex regum stellato sedet solio.\nAnt. a Purificatione usque ad Adventum In odorem."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Ant. in Adventu Ave, Maria, gratia plena; Dominus tecum: benedicta tu in mulieribus.\nAnt. in Adventu Ne timeas, Maria.",
-"en": "Ant. in Adventu Ave, Maria, gratia plena; Dominus tecum: benedicta tu in mulieribus.\nAnt. in Adventu Ne timeas, Maria."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Ant. a Nativitate usque ad Purificationem Quando natus es ineffabiliter ex Virgine, tunc impletae sunt Scripturae: sicut pluvia in vellus descendisti, ut salvum faceres genus humanum: te laudamus, Deus noster.\nAnt. a Nativitate usque ad Purificationem Rubum, quem viderat Moyses.",
-"en": "Ant. a Nativitate usque ad Purificationem Quando natus es ineffabiliter ex Virgine, tunc impletae sunt Scripturae: sicut pluvia in vellus descendisti, ut salvum faceres genus humanum: te laudamus, Deus noster.\nAnt. a Nativitate usque ad Purificationem Rubum, quem viderat Moyses."
+"nt": true
 }
 },
 {
@@ -842,19 +842,19 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum In odorem unguentorum tuorum currimus: adolescentulae dilexerunt te nimis.\nAnt. a Purificatione usque ad Adventum Benedicta.",
-"en": "Ant. a Purificatione usque ad Adventum In odorem unguentorum tuorum currimus: adolescentulae dilexerunt te nimis.\nAnt. a Purificatione usque ad Adventum Benedicta."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Ant. in Adventu Ne timeas, Maria, invenisti gratiam apud Dominum: ecce concipies et paries filium.\nAnt. in Adventu Dabit ei Dominus.",
-"en": "Ant. in Adventu Ne timeas, Maria, invenisti gratiam apud Dominum: ecce concipies et paries filium.\nAnt. in Adventu Dabit ei Dominus."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Ant. a Nativitate usque ad Purificationem Rubum, quem viderat Moyses incombustum, conservatam agnovimus tuam laudabilem virginitatem: Dei Genetrix, intercede pro nobis.\nAnt. a Nativitate usque ad Purificationem Germinavit radix Iesse.",
-"en": "Ant. a Nativitate usque ad Purificationem Rubum, quem viderat Moyses incombustum, conservatam agnovimus tuam laudabilem virginitatem: Dei Genetrix, intercede pro nobis.\nAnt. a Nativitate usque ad Purificationem Germinavit radix Iesse."
+"nt": true
 }
 },
 {
@@ -872,19 +872,19 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum Benedicta filia tu a Domino: quia per te fructum vitae communicavimus.\nAnt. a Purificatione usque ad Adventum Pulchra es.",
-"en": "Ant. a Purificatione usque ad Adventum Benedicta filia tu a Domino: quia per te fructum vitae communicavimus.\nAnt. a Purificatione usque ad Adventum Pulchra es."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Ant. in Adventu Dabit ei Dominus sedem David, patris ejus, et regnabit in aeternum.\nAnt. in Adventu Ecce ancilla Domini.",
-"en": "Ant. in Adventu Dabit ei Dominus sedem David, patris ejus, et regnabit in aeternum.\nAnt. in Adventu Ecce ancilla Domini."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Ant. a Nativitate usque ad Purificationem Germinavit radix Iesse, orta est stella ex Iacob: Virgo peperit Salvatorem; te laudamus, Deus noster.\nAnt. a Nativitate usque ad Purificationem Ecce Maria.",
-"en": "Ant. a Nativitate usque ad Purificationem Germinavit radix Iesse, orta est stella ex Iacob: Virgo peperit Salvatorem; te laudamus, Deus noster.\nAnt. a Nativitate usque ad Purificationem Ecce Maria."
+"nt": true
 }
 },
 {
@@ -902,7 +902,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum Pulchra es, et decora, filia Jerusalem: terribilis ut castrorum acies ordinata.\nAnt. in Adventu Ecce ancilla Domini: fiat mihi secundum verbum tuum.\nAnt. a Nativitate usque ad Purificationem Ecce Maria genuit nobis Salvatorem, quem Ioannes videns, exclamavit, dicens: Ecce Agnus Dei, ecce qui tollit peccata mundi, alleluia.",
-"en": "Ant. a Purificatione usque ad Adventum Pulchra es, et decora, filia Jerusalem: terribilis ut castrorum acies ordinata.\nAnt. in Adventu Ecce ancilla Domini: fiat mihi secundum verbum tuum.\nAnt. a Nativitate usque ad Purificationem Ecce Maria genuit nobis Salvatorem, quem Ioannes videns, exclamavit, dicens: Ecce Agnus Dei, ecce qui tollit peccata mundi, alleluia."
+"nt": true
 }
 },
 {
@@ -944,7 +944,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "O gloriosa Domina,\nExcelsa super sidera:\nQui te creavit, provide\nLactasti sacro ubere.",
-"en": "O gloriosa Domina,\nExcelsa super sidera:\nQui te creavit, provide\nLactasti sacro ubere."
+"nt": true
 }
 },
 {
@@ -980,7 +980,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum Beata Dei Genitrix, Maria.\nAnt. in Adventu Spiritus Sanctus.\nAnt. a Nativitate usque ad Purificationem Mirabile mysterium.",
-"en": "Ant. a Purificatione usque ad Adventum Beata Dei Genitrix, Maria.\nAnt. in Adventu Spiritus Sanctus.\nAnt. a Nativitate usque ad Purificationem Mirabile mysterium."
+"nt": true
 }
 },
 {
@@ -998,7 +998,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum Beata Dei Genitrix, Maria, Virgo perpetua, templum Domini, sacrarium Spiritus Sancti, sola sine exemplo placuisti Domino nostro Jesu Christo: ora pro populo, interveni pro clero, intercede pro devoto femineo sexu.\nAnt. in Adventu Spiritus Sanctus in te descendet, Maria: ne timeas, habebis in utero Filium Dei, alleluja.\nAnt. a Nativitate usque ad Purificationem Mirabile mysterium declaratur hodie: innovantur naturae, Deus homo factus est: id quod fuit permansit, et quod non erat assumpsit; non commixtionem passus, neque divisionem.",
-"en": "Ant. a Purificatione usque ad Adventum Beata Dei Genitrix, Maria, Virgo perpetua, templum Domini, sacrarium Spiritus Sancti, sola sine exemplo placuisti Domino nostro Jesu Christo: ora pro populo, interveni pro clero, intercede pro devoto femineo sexu.\nAnt. in Adventu Spiritus Sanctus in te descendet, Maria: ne timeas, habebis in utero Filium Dei, alleluja.\nAnt. a Nativitate usque ad Purificationem Mirabile mysterium declaratur hodie: innovantur naturae, Deus homo factus est: id quod fuit permansit, et quod non erat assumpsit; non commixtionem passus, neque divisionem."
+"nt": true
 }
 },
 {
@@ -1183,7 +1183,7 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Salve, Regina, mater misericordiae;\nVita, dulcedo, et spes nostra, salve.\nAd te clamamus exules filii Hevae.\\\nAd te suspiramus gementes et flentes in hac lacrimarum valle.\nEia ergo, Advocata nostra, illos tuos misericordes oculos ad nos converte.\nEt Iesum, benedictum fructum ventris tui, nobis post hoc exsilium ostende.\nO clemens, O pia, O dulcis Virgo Maria.",
+"la": "Salve, Regina, mater misericordiae;\nVita, dulcedo, et spes nostra, salve.\nAd te clamamus exules filii Hevae.\nAd te suspiramus gementes et flentes in hac lacrimarum valle.\nEia ergo, Advocata nostra, illos tuos misericordes oculos ad nos converte.\nEt Iesum, benedictum fructum ventris tui, nobis post hoc exsilium ostende.\nO clemens, O pia, O dulcis Virgo Maria.",
 "en": "Hail holy Queen, Mother of Mercy,\nour life, our sweetness, and our hope.\nTo thee do we cry, poor banished children of Eve.\nAd te suspiramus gementes et flentes in hac lacrimarum valle.\nEia ergo, Advocata nostra, illos tuos misericordes oculos ad nos converte.\nEt Iesum, benedictum fructum ventris tui, nobis post hoc exsilium ostende.\nO clement, O loving, O sweet Virgin Mary."
 }
 },
@@ -1247,7 +1247,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Maria Mater gratiae,\nMater misericordiae:\nTu nos ab hoste protege,\nEt hora mortis suscipe.",
-"en": "Maria Mater gratiae,\nMater misericordiae:\nTu nos ab hoste protege,\nEt hora mortis suscipe."
+"nt": true
 }
 },
 {
@@ -1259,7 +1259,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum Assumpta est.\nAnt. in Adventu Missus est.\nAnt. a Nativitate usque ad Purificationem O admirabile commercium!",
-"en": "Ant. a Purificatione usque ad Adventum Assumpta est.\nAnt. in Adventu Missus est.\nAnt. a Nativitate usque ad Purificationem O admirabile commercium!"
+"nt": true
 }
 },
 {
@@ -1301,7 +1301,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum Assumpta est Maria in caelum: gaudent Angeli, laudantes benedicunt Dominum.\nAnt. in Adventu Missus est Gabriel Angelus ad Mariam Virginem desponsatam Joseph.\nAnt. a Nativitate usque ad Purificationem O admirabile commercium! Creator generis humani, animatum corpus sumens, de Virgine nasci dignatus est; et procedens homo sine semine, largitus est nobis suam Deitatem.",
-"en": "Ant. a Purificatione usque ad Adventum Assumpta est Maria in caelum: gaudent Angeli, laudantes benedicunt Dominum.\nAnt. in Adventu Missus est Gabriel Angelus ad Mariam Virginem desponsatam Joseph.\nAnt. a Nativitate usque ad Purificationem O admirabile commercium! Creator generis humani, animatum corpus sumens, de Virgine nasci dignatus est; et procedens homo sine semine, largitus est nobis suam Deitatem."
+"nt": true
 }
 },
 {
@@ -1424,7 +1424,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Maria Mater gratiae,\nMater misericordiae:\nTu nos ab hoste protege,\nEt hora mortis suscipe.",
-"en": "Maria Mater gratiae,\nMater misericordiae:\nTu nos ab hoste protege,\nEt hora mortis suscipe."
+"nt": true
 }
 },
 {
@@ -1436,7 +1436,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum Maria Virgo.\nAnt. in Adventu Ave, Maria.\nAnt. a Nativitate usque ad Purificationem Quando natus es.",
-"en": "Ant. a Purificatione usque ad Adventum Maria Virgo.\nAnt. in Adventu Ave, Maria.\nAnt. a Nativitate usque ad Purificationem Quando natus es."
+"nt": true
 }
 },
 {
@@ -1478,7 +1478,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum Maria Virgo assumpta est ad aethereum thalamum, in quo Rex regum stellato sedet solio.\nAnt. in Adventu Ave, Maria, gratia plena; Dominus tecum: benedicta tu in mulieribus.\nAnt. a Nativitate usque ad Purificationem Quando natus es ineffabiliter ex Virgine, tunc impletae sunt Scripturae: sicut pluvia in vellus descendisti, ut salvum faceres genus humanum: te laudamus, Deus noster.",
-"en": "Ant. a Purificatione usque ad Adventum Maria Virgo assumpta est ad aethereum thalamum, in quo Rex regum stellato sedet solio.\nAnt. in Adventu Ave, Maria, gratia plena; Dominus tecum: benedicta tu in mulieribus.\nAnt. a Nativitate usque ad Purificationem Quando natus es ineffabiliter ex Virgine, tunc impletae sunt Scripturae: sicut pluvia in vellus descendisti, ut salvum faceres genus humanum: te laudamus, Deus noster."
+"nt": true
 }
 },
 {
@@ -1601,7 +1601,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Maria Mater gratiae,\nMater misericordiae:\nTu nos ab hoste protege,\nEt hora mortis suscipe.",
-"en": "Maria Mater gratiae,\nMater misericordiae:\nTu nos ab hoste protege,\nEt hora mortis suscipe."
+"nt": true
 }
 },
 {
@@ -1613,7 +1613,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum In odorem.\nAnt. in Adventu Ne timeas, Maria.\nAnt. a Nativitate usque ad Purificationem Rubum, quem viderat.",
-"en": "Ant. a Purificatione usque ad Adventum In odorem.\nAnt. in Adventu Ne timeas, Maria.\nAnt. a Nativitate usque ad Purificationem Rubum, quem viderat."
+"nt": true
 }
 },
 {
@@ -1655,7 +1655,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum In odorem unguentorum tuorum currimus: adolescentulae dilexerunt te nimis.\nAnt. in Adventu Ne timeas, Maria, invenisti gratiam apud Dominum: ecce concipies et paries filium.\nAnt. a Nativitate usque ad Purificationem Rubum, quem viderat Moyses incombustum, conservatam agnovimus tuam laudabilem virginitatem: Dei Genitrix, intercede pro nobis.",
-"en": "Ant. a Purificatione usque ad Adventum In odorem unguentorum tuorum currimus: adolescentulae dilexerunt te nimis.\nAnt. in Adventu Ne timeas, Maria, invenisti gratiam apud Dominum: ecce concipies et paries filium.\nAnt. a Nativitate usque ad Purificationem Rubum, quem viderat Moyses incombustum, conservatam agnovimus tuam laudabilem virginitatem: Dei Genitrix, intercede pro nobis."
+"nt": true
 }
 },
 {
@@ -1772,7 +1772,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Maria Mater gratiae,\nMater misericordiae:\nTu nos ab hoste protege,\nEt hora mortis suscipe.",
-"en": "Maria Mater gratiae,\nMater misericordiae:\nTu nos ab hoste protege,\nEt hora mortis suscipe."
+"nt": true
 }
 },
 {
@@ -1784,7 +1784,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum Pulchra es.\nAnt. in Adventu Ecce ancilla Domini.\nAnt. a Nativitate usque ad Purificationem Ecce Maria.",
-"en": "Ant. a Purificatione usque ad Adventum Pulchra es.\nAnt. in Adventu Ecce ancilla Domini.\nAnt. a Nativitate usque ad Purificationem Ecce Maria."
+"nt": true
 }
 },
 {
@@ -1826,7 +1826,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum Pulchra es, et decora, filia Jerusalem: terribilis ut castrorum acies ordinata.\nAnt. in Adventu Ecce ancilla Domini: fiat mihi secundum verbum tuum.\nAnt. a Nativitate usque ad Purificationem Ecce Maria genuit nobis Salvatorem, quem Ioannes videns, exclamavit, dicens: Ecce Agnus Dei, ecce qui tollit peccata mundi, alleluia.",
-"en": "Ant. a Purificatione usque ad Adventum Pulchra es, et decora, filia Jerusalem: terribilis ut castrorum acies ordinata.\nAnt. in Adventu Ecce ancilla Domini: fiat mihi secundum verbum tuum.\nAnt. a Nativitate usque ad Purificationem Ecce Maria genuit nobis Salvatorem, quem Ioannes videns, exclamavit, dicens: Ecce Agnus Dei, ecce qui tollit peccata mundi, alleluia."
+"nt": true
 }
 },
 {
@@ -1949,7 +1949,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum Dum esset Rex.\nAnt. in Adventu Missus est.\nAnt. a Nativitate usque ad Purificationem O admirabile commercium!",
-"en": "Ant. a Purificatione usque ad Adventum Dum esset Rex.\nAnt. in Adventu Missus est.\nAnt. a Nativitate usque ad Purificationem O admirabile commercium!"
+"nt": true
 }
 },
 {
@@ -1967,19 +1967,19 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum Dum esset Rex in accubitu suo, nardus mea dedit odorem suavitatis.\nAnt. a Purificatione usque ad Adventum Laeva ejus.",
-"en": "Ant. a Purificatione usque ad Adventum Dum esset Rex in accubitu suo, nardus mea dedit odorem suavitatis.\nAnt. a Purificatione usque ad Adventum Laeva ejus."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Ant. in Adventu Missus est Gabriel Angelus ad Mariam Virginem desponsatam Joseph.\nAnt. in Adventu Ave, Maria.",
-"en": "Ant. in Adventu Missus est Gabriel Angelus ad Mariam Virginem desponsatam Joseph.\nAnt. in Adventu Ave, Maria."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Ant. a Nativitate usque ad Purificationem O admirabile commercium! Creator generis humani, animatum corpus sumens, de Virgine nasci dignatus est; et procedens homo sine semine, largitus est nobis suam Deitatem.\nAnt. a Nativitate usque ad Purificationem Quando natus es.",
-"en": "Ant. a Nativitate usque ad Purificationem O admirabile commercium! Creator generis humani, animatum corpus sumens, de Virgine nasci dignatus est; et procedens homo sine semine, largitus est nobis suam Deitatem.\nAnt. a Nativitate usque ad Purificationem Quando natus es."
+"nt": true
 }
 },
 {
@@ -1997,19 +1997,19 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum Laeva ejus sub capite meo, et dextera illius amplexabitur me.\nAnt. a Purificatione usque ad Adventum Nigra sum.",
-"en": "Ant. a Purificatione usque ad Adventum Laeva ejus sub capite meo, et dextera illius amplexabitur me.\nAnt. a Purificatione usque ad Adventum Nigra sum."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Ant. in Adventu Ave, Maria, gratia plena; Dominus tecum: benedicta tu in mulieribus.\nAnt. in Adventu Ne timeas, Maria.",
-"en": "Ant. in Adventu Ave, Maria, gratia plena; Dominus tecum: benedicta tu in mulieribus.\nAnt. in Adventu Ne timeas, Maria."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Ant. a Nativitate usque ad Purificationem Quando natus es ineffabiliter ex Virgine, tunc impletae sunt Scripturae: sicut pluvia in vellus descendisti, ut salvum faceres genus humanum: te laudamus, Deus noster.\nAnt. a Nativitate usque ad Purificationem Rubum, quem viderat Moyses.",
-"en": "Ant. a Nativitate usque ad Purificationem Quando natus es ineffabiliter ex Virgine, tunc impletae sunt Scripturae: sicut pluvia in vellus descendisti, ut salvum faceres genus humanum: te laudamus, Deus noster.\nAnt. a Nativitate usque ad Purificationem Rubum, quem viderat Moyses."
+"nt": true
 }
 },
 {
@@ -2027,19 +2027,19 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum Nigra sum, sed formosa, filiae Jerusalem; ideo dilexit me Rex, et introduxit me in cubiculum suum.\nAnt. a Purificatione usque ad Adventum Jam hiems transiit.",
-"en": "Ant. a Purificatione usque ad Adventum Nigra sum, sed formosa, filiae Jerusalem; ideo dilexit me Rex, et introduxit me in cubiculum suum.\nAnt. a Purificatione usque ad Adventum Jam hiems transiit."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Ant. in Adventu Ne timeas, Maria, invenisti gratiam apud Dominum: ecce concipies et paries filium.\nAnt. in Adventu Dabit ei Dominus.",
-"en": "Ant. in Adventu Ne timeas, Maria, invenisti gratiam apud Dominum: ecce concipies et paries filium.\nAnt. in Adventu Dabit ei Dominus."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Ant. a Nativitate usque ad Purificationem Rubum, quem viderat Moyses incombustum, conservatam agnovimus tuam laudabilem virginitatem: Dei Genetrix, intercede pro nobis.\nAnt. a Nativitate usque ad Purificationem Germinavit radix Jesse.",
-"en": "Ant. a Nativitate usque ad Purificationem Rubum, quem viderat Moyses incombustum, conservatam agnovimus tuam laudabilem virginitatem: Dei Genetrix, intercede pro nobis.\nAnt. a Nativitate usque ad Purificationem Germinavit radix Jesse."
+"nt": true
 }
 },
 {
@@ -2057,19 +2057,19 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum Jam hiems transiit, imber abiit et recessit: surge, amica mea, et veni.\nAnt. a Purificatione usque ad Adventum Speciosa.",
-"en": "Ant. a Purificatione usque ad Adventum Jam hiems transiit, imber abiit et recessit: surge, amica mea, et veni.\nAnt. a Purificatione usque ad Adventum Speciosa."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Ant. in Adventu Dabit ei Dominus sedem David, patris ejus, et regnabit in aeternum.\nAnt. in Adventu Ecce ancilla Domini.",
-"en": "Ant. in Adventu Dabit ei Dominus sedem David, patris ejus, et regnabit in aeternum.\nAnt. in Adventu Ecce ancilla Domini."
+"nt": true
 }
 },
 {
 "prayer": {
 "la": "Ant. a Nativitate usque ad Purificationem Germinavit radix Jesse, orta est stella ex Jacob: Virgo peperit Salvatorem; te laudamus, Deus noster.\nAnt. a Nativitate usque ad Purificationem Ecce Maria.",
-"en": "Ant. a Nativitate usque ad Purificationem Germinavit radix Jesse, orta est stella ex Jacob: Virgo peperit Salvatorem; te laudamus, Deus noster.\nAnt. a Nativitate usque ad Purificationem Ecce Maria."
+"nt": true
 }
 },
 {
@@ -2087,7 +2087,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum Speciosa facta es et suavis in deliciis tuis, sancta Dei Genitrix.\nAnt. in Adventu Ecce ancilla Domini: fiat mihi secundum verbum tuum.\nAnt. a Nativitate usque ad Purificationem Ecce Maria genuit nobis Salvatorem, quem Ioannes videns, exclamavit, dicens: Ecce Agnus Dei, ecce qui tollit peccata mundi, alleluia.",
-"en": "Ant. a Purificatione usque ad Adventum Speciosa facta es et suavis in deliciis tuis, sancta Dei Genitrix.\nAnt. in Adventu Ecce ancilla Domini: fiat mihi secundum verbum tuum.\nAnt. a Nativitate usque ad Purificationem Ecce Maria genuit nobis Salvatorem, quem Ioannes videns, exclamavit, dicens: Ecce Agnus Dei, ecce qui tollit peccata mundi, alleluia."
+"nt": true
 }
 },
 {
@@ -2152,7 +2152,7 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Virgo singularis,\\\nInter omnes mitis,\nNos culpis solutos\nMites fac et castos.",
+"la": "Virgo singularis,\nInter omnes mitis,\nNos culpis solutos\nMites fac et castos.",
 "en": "Maid all maids excelling,\nPassing meek and lowly,\nWin for sinners pardon,\nMake us chaste and holy."
 }
 },
@@ -2195,7 +2195,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum Beata Mater et intacta Virgo, gloriosa Regina mundi, intercede pro nobis ad Dominum.\nAnt. in Adventu Spiritus Sanctus in te descendet, Maria: ne timeas, habebis in utero Filium Dei, alleluja.\nTempore Paschali loco praecedentis: Ant. Regina caeli,laetare, alleluia; quia quem meruisti portare, alleluia; resurrexit, sicut dixit, alleluia: ora pro nobis Deum, alleluia.\nAnt. a Nativitate usque ad Purificationem Magnum hereditatis mysterium: templum Dei factus est uterus nescientis virum: non est pollutus ex ea carnem assumens; omnes gentes venient dicentes: Gloria tibi, Domine.",
-"en": "Ant. a Purificatione usque ad Adventum Beata Mater et intacta Virgo, gloriosa Regina mundi, intercede pro nobis ad Dominum.\nAnt. in Adventu Spiritus Sanctus in te descendet, Maria: ne timeas, habebis in utero Filium Dei, alleluja.\nTempore Paschali loco praecedentis: Ant. Regina caeli,laetare, alleluia; quia quem meruisti portare, alleluia; resurrexit, sicut dixit, alleluia: ora pro nobis Deum, alleluia.\nAnt. a Nativitate usque ad Purificationem Magnum hereditatis mysterium: templum Dei factus est uterus nescientis virum: non est pollutus ex ea carnem assumens; omnes gentes venient dicentes: Gloria tibi, Domine."
+"nt": true
 }
 },
 {
@@ -2360,7 +2360,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Maria Mater gratiae,\nMater misericordiae:\nTu nos ab hoste protege,\nEt hora mortis suscipe.",
-"en": "Maria Mater gratiae,\nMater misericordiae:\nTu nos ab hoste protege,\nEt hora mortis suscipe."
+"nt": true
 }
 },
 {
@@ -2420,7 +2420,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. a Purificatione usque ad Adventum Sub tuum praesidium confugimus, sancta Dei Genitrix, nostras deprecationes ne despicias in necessitatibus nostris: sed a periculis cunctis libera nos semper, Virgo gloriosa et benedicta.\nAnt. in Adventu piritus Sanctus in te descendet, Maria: ne timeas habebis in utero Filium Dei, Alleluia.\nTempore Paschali loco praecedentis: Ant. Regina caeli,laetare, alleluia; quia quem meruisti portare, alleluia; resurrexit, sicut dixit, alleluia: ora pro nobis Deum, alleluia.\nAnt. a Nativitate usque ad Purificationem Magnum hereditatis mysterium! Templum Dei factus est uterus nescientis virum: non est pollutus ex ea carnem assumens: omnes gentes venient dicentes: Gloria tibi, Domine.",
-"en": "Ant. a Purificatione usque ad Adventum Sub tuum praesidium confugimus, sancta Dei Genitrix, nostras deprecationes ne despicias in necessitatibus nostris: sed a periculis cunctis libera nos semper, Virgo gloriosa et benedicta.\nAnt. in Adventu piritus Sanctus in te descendet, Maria: ne timeas habebis in utero Filium Dei, Alleluia.\nTempore Paschali loco praecedentis: Ant. Regina caeli,laetare, alleluia; quia quem meruisti portare, alleluia; resurrexit, sicut dixit, alleluia: ora pro nobis Deum, alleluia.\nAnt. a Nativitate usque ad Purificationem Magnum hereditatis mysterium! Templum Dei factus est uterus nescientis virum: non est pollutus ex ea carnem assumens: omnes gentes venient dicentes: Gloria tibi, Domine."
+"nt": true
 }
 },
 {

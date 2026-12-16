@@ -45,18 +45,45 @@ def resolve(lang, base, file, sec, depth=0):
             if t is not None: break
         if t is not None: break
     if t is None:
-        return None if lang == 'Latin' else resolve('Latin', base, file, sec, depth)
-    m = re.match(r'^@([\w/\-]*?)(?::([^:\n]*))?(?::(.*))?$', t.strip())
-    if m and depth < 6:
+        if lang == 'Latin': return None
+        # As Divinum Officium does: what the translation's file leaves out is taken from the Latin file's
+        # references (to a Common, another day), read in the translation; plain Latin text stays Latin.
+        for root in ROOTS:
+            P = sections(f'{root}missa/Latin/{base}/{file}.txt')
+            lt = P.get(sec + ' (ad missam)') or P.get(sec)
+            if lt is not None and lt.strip().startswith('@'): t = lt; break
+            if lt is None and '__inherit' in P and depth < 6:
+                b2, f2 = P['__inherit'][0].rsplit('/', 1)
+                got = resolve(lang, b2, f2, sec, depth + 1)
+                if got is not None: return got
+        if t is None: return resolve('Latin', base, file, sec, depth)
+    if depth >= 6: return t
+    # Each line that is a reference (@file:section:edit) is replaced by the text it names; a section can hold
+    # several (a commemoration). Condition lines: "(sed commune …)" drops the next line (another Common's choice);
+    # "(sed rubrica 196…)" and "(deinde …)" are kept as before 1960 (no effect); "_" separates.
+    out, skip = [], False
+    for l in t.split('\n'):
+        ls = l.strip()
+        if skip: skip = False; continue
+        if ls.startswith('(') and ls.endswith(')'):
+            if re.match(r'^\(sed commune', ls): skip = True
+            continue
+        if ls == '_': continue
+        m = re.match(r'^@([\w/\-]*?)(?::([^:\n]*))?(?::(.*))?$', ls)
+        if not m: out.append(l); continue
         ref, s2, subst = m.group(1), m.group(2) or sec, m.group(3) or ''
         b2, f2 = (ref.rsplit('/', 1) if '/' in ref else (base, ref or file))
         got = resolve(lang, b2, f2, s2.strip() or sec, depth + 1)
-        if got and subst:
-            for a, b in re.findall(r's/((?:[^/\\]|\\.)*)/((?:[^/\\]|\\.)*)/', subst):
-                try: got = re.sub(a, b.replace('\\', ''), got, count=1)
+        if got is None: out.append(l); continue
+        subst = subst.strip()
+        if re.match(r'^\d+(-\d+)?$', subst):
+            a, _, b = subst.partition('-'); got = '\n'.join(got.split('\n')[int(a) - 1:int(b or a)])
+        elif subst:
+            for a, b, fl in re.findall(r's/((?:[^/\\]|\\.)*)/((?:[^/\\]|\\.)*)/([gismx]*)', subst):
+                try: got = re.sub(a, b.replace('\\', ''), got, count=0 if 'g' in fl else 1, flags=re.S if 's' in fl else 0)
                 except re.error: pass
-        return got
-    return t
+        out.append(got)
+    return '\n'.join(out)
 
 def render(lang, raw):
     if raw is None: return None

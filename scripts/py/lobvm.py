@@ -286,6 +286,7 @@ def convert(lines):
     def flush():
         nonlocal para
         if para and cur is not None:
+            para = [re.sub(r'\s*\\+$', '', l).replace('cae1o', 'caelo') for l in para]   # TeX line ends; a scan slip
             la, en = [], []
             got = [english(l) for l in para]
             for i in range(len(para) - 1):
@@ -300,7 +301,10 @@ def convert(lines):
                 else:
                     stats[0] += 1
                 la.append(l); en.append(v)
-            cur[2].append({'prayer': {'la': '\n'.join(la), 'en': '\n'.join(en)}})
+            if all(v is None for v in got):   # nothing matched: the Latin alone, shown in grey as untranslated
+                cur[2].append({'prayer': {'la': '\n'.join(la), 'nt': True}})
+            else:
+                cur[2].append({'prayer': {'la': '\n'.join(la), 'en': '\n'.join(en)}})
         para = []
 
     for raw in lines:

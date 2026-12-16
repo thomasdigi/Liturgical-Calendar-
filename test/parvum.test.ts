@@ -14,8 +14,9 @@ describe('the Little Offices of Our Lady (web/js/rites/parvum-*.js)', () => {
         expect(name.la).toMatch(/^Ad /);
         for (const b of blocks) {
           if (!b.prayer) continue;
+          if (b.prayer.nt) { expect(b.prayer.en).toBeUndefined(); continue; } // no English found: the Latin, in grey
           expect(b.prayer.la.split('\n')).toHaveLength(b.prayer.en.split('\n').length); // the English beside each line
-          expect(b.prayer.la + b.prayer.en).not.toMatch(/\\[a-z]|[{}]|\u0002/); // no LaTeX left
+          expect(b.prayer.la + b.prayer.en).not.toMatch(/\\[a-z]|\\$|\\\n|[{}]|\u0002/); // no LaTeX left
         }
       }
     });
