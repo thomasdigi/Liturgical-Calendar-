@@ -1300,5 +1300,13 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-s0414', { la: 'S. Justini Martyris, ad Vesperas II', en: 'St Justin, Martyr, Second Vespers' }, LV('vesp-s0414')],
   ['vesp-s0508a', { la: 'In Festo S. Victoris Martyris, ad Vesperas I', en: 'St Victor, Martyr, First Vespers' }, LV('vesp-s0508a')],
   ['vesp-s0508', { la: 'In Festo S. Victoris Martyris, ad Vesperas II', en: 'St Victor, Martyr, Second Vespers' }, LV('vesp-s0508')],
+  ['vesp-s0510a', { la: 'Translatio S. Nazarii Martyris, ad Vesperas I', en: 'The Translation of St Nazarius, Martyr, First Vespers' }, LV('vesp-s0510a')],
+  ['vesp-s0514a', { la: 'Elevatio SS. Ambrosii, Protasii, Gervasii, ad Vesperas I', en: 'The Elevation of Sts Ambrose, Protasius and Gervasius, First Vespers' }, LV('vesp-s0514a')],
+  ['vesp-s0514', { la: 'Elevatio SS. Ambrosii, Protasii, Gervasii, ad Vesperas II', en: 'The Elevation of Sts Ambrose, Protasius and Gervasius, Second Vespers' }, LV('vesp-s0514')],
+  ['vesp-s0525a', { la: 'S. Dionysii Episc. et Conf., ad Vesperas I', en: 'St Dionysius, Bishop and Confessor, First Vespers' }, LV('vesp-s0525a')],
+  ['vesp-s0525', { la: 'S. Dionysii Episc. et Conf., ad Vesperas II', en: 'St Dionysius, Bishop and Confessor, Second Vespers' }, LV('vesp-s0525')],
+  ['vesp-s0526a', { la: 'S. Philippi Nerii Sacerd. et Conf., ad Vesperas I', en: 'St Philip Neri, Priest and Confessor, First Vespers' }, LV('vesp-s0526a')],
+  ['vesp-s0526', { la: 'S. Philippi Nerii Sacerd. et Conf., ad Vesperas II', en: 'St Philip Neri, Priest and Confessor, Second Vespers' }, LV('vesp-s0526')],
+  ['vesp-s0529', { la: 'SS. Sisinii, Martyrii et Alexandri MM.', en: 'Sts Sisinius, Martyrius and Alexander, Martyrs' }, LV('vesp-s0529')],
   // </vesp-year>
 ];
