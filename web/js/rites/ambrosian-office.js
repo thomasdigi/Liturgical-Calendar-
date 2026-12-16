@@ -212,25 +212,31 @@ const saintOf = (t) => {
 
 /** The saints whose Vespers in the book have more of their own than prayers (antiphons, hymn…): MMDD → pages. */
 const FULLER = {
-  '0118': 'p. 555', '0119': 'p. 560', '0120': 'p. 561', '0121': 'p. 563', '0122': 'p. 568', '0124': 'p. 573',
+  '0124': 'p. 573',
   '0125': 'p. 576', '0131': 'p. 580', '0205': 'p. 583', '0214': 'p. 588', '0414': 'p. 599', '0506': 'p. 608',
   '0508': 'p. 611', '0509': 'p. 614', '0513': 'p. 618', '0525': 'p. 624', '0526': 'p. 625', '0529': 'p. 627',
   '0611': 'p. 629', '0617': 'p. 635', '0619': 'p. 638', '0622': 'p. 643', '0706': 'p. 661', '0712': 'p. 664',
   '0723': 'p. 679', '0728': 'p. 685', '0731': 'p. 693', '0810': 'p. 701', '0813': 'p. 711', '0824': 'p. 721',
-  '0828': 'p. 725', '0922': 'p. 749', '1029': 'p. 779', '1110': 'p. 797', '1111': 'p. 506', '1118': 'p. 512',
-  '1123': 'p. 520', '1125': 'p. 522', '1206': 'p. 539',
+  '0828': 'p. 725', '0922': 'p. 749', '1029': 'p. 779', '1110': 'p. 797',
 };
 
 /** A weekday with no Vespers of its own: the First Vespers of tomorrow's saint, if kept with some solemnity, or else
  *  the Second Vespers of today's, from the Common (the rules of concurrence are simplified here: check). */
 function saintCommon(t, has, ranked = false) {
   const today = saintOf(t), next = saintOf(t + DAY);
-  const pick = next?.common && next.rank && has(`vesp-c-${next.common}1`) ? [next, 1]
-    : today?.common && (!ranked || today.rank) && has(`vesp-c-${today.common}2`) ? [today, 2] : null;
+  // A saint with Vespers of their own here (vesp-sMMDD: the book's own parts laid over the Common) takes them on
+  // both evenings (or vesp-sMMDDa on the eve, where the book gives two); else the Common.
+  const own = (x, n) => (!x ? '' : n === 1 && has(`vesp-s${x.key}a`) ? `vesp-s${x.key}a` : `vesp-s${x.key}`);
+  const can = (x, n) => x && (has(own(x, n)) || (x.common && has(`vesp-c-${x.common}${n}`)));
+  // A saint whose own Second Vespers the book gives keeps them, unless tomorrow's saint has First Vespers of their own too.
+  const keep = today && has(own(today, 2)) && !(next && has(own(next, 1)));
+  const pick = !keep && can(next, 1) && next.rank ? [next, 1] : can(today, 2) && (!ranked || today.rank) ? [today, 2] : null;
   if (!pick) return null;
-  const [s, n] = pick, key = s.key;
+  const [s, n] = pick, key = s.key, which = n === 1 ? 'First' : 'Second';
+  const simple = ' (Which Vespers are said when two feasts meet is simplified here: check.)';
+  if (has(own(s, n))) return { id: own(s, n), orat: key, note: [`${which} Vespers of ${s.title}.${simple}`] };
   const more = FULLER[key] ? ` The book gives more of this saint's own parts (${FULLER[key]}): they are not here yet.` : '';
-  return { id: `vesp-c-${s.common}${n}`, orat: key, note: [`${n === 1 ? 'First' : 'Second'} Vespers of ${s.title}, from the Common of ${COMMON_NAMES[s.common]}, with the saint's own prayers where the book gives them.${more} (Which Vespers are said when two feasts meet is simplified here: check.)`] };
+  return { id: `vesp-c-${s.common}${n}`, orat: key, note: [`${which} Vespers of ${s.title}, from the Common of ${COMMON_NAMES[s.common]}, with the saint's own prayers where the book gives them.${more}${simple}`] };
 }
 
 /** The day St Joseph is kept: 19 March, or the Monday after when it is a Sunday from Septuagesima on, or the

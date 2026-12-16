@@ -1,0 +1,784 @@
+// The Proper of the Saints, continued: the saints with more of their own parts, laid over their Common
+// (@base). Their own prayers come from orationes.src (vesp-orat.json), put in by the app.
+
+// St Martin, 11 November (pp. 505–511).
+@def MART1111_HYMN
+# Hymnus | Hymn
+Virtute clarus bellica,
+Martinus arma consecrans,
+Levesque palmas abdicans,
+Trophæa cælo destinat.
+Miles rogantem pauperem,
+Diviso amictu, contegit:
+Mox ipsa Jesus obvius
+In veste splendens adstitit.
+O grata cælo munera!
+Rex regum amictus gloria,
+Qui vestit orbem, hac dextera
+Donoque gaudet indui!
+Exul timendus hostibus
+Partes Arii despicit:
+Accepta gestans vulnera,
+Pererrat instar Martyris.
+Tum strata morbis corpora
+Signo salutis erigit,
+Minaxque pellit dæmones,
+Victor malorum et tartari.
+Ut lepra quondam abscederet,
+Jordane mersa est septies:
+Ast illa tanti Præsulis
+Uno fugatur osculo.
+Mors ipsa frustra sæviens,
+Defleta jam cadavera
+Jussu potentis dexteræ
+Ter prompta luci reddidit.
+Rogamus ergo supplices:
+Tu nos ab alto dirige
+Ad bella, ad aras, astraque
+Miles, Sacerdos, Pontifex.
+Patri, simulque Filio,
+Tibique, Sancte Spiritus,
+Sicut fuit, sit jugiter
+Sæclum per omne gloria.
+Amen.
+--
+~
+@dv
+@enddef
+@def MART1111_PS
+# Psalmi | The Psalms
+A Refloruit * caro mea, et ex voluntate mea confitebor Domino. | My flesh hath flourished again, * and with my will I will give praise to the Lord.
+@ps 27
+@ps 133
+@ps 116
+@gp
+A Refloruit caro mea, et ex voluntate mea confitebor Domino. | My flesh hath flourished again, and with my will I will give praise to the Lord.
+@ky
+@dv
+@enddef
+@def MART1111_111
+# Antiphona et Psalmus 111 | Antiphon and Psalm 111
+A Justitia ejus * manet in sæculum sæculi. | His justice * remaineth for ever and ever.
+@ps 111
+@gp
+A Justitia ejus manet in sæculum sæculi. | His justice remaineth for ever and ever.
+@ky
+@dv
+@enddef
+@def MART1111_PSALL
+# Psallenda | Psallenda
+Dixerunt discipuli * ad beatum Martinum: Cur nos, pater, deseris? aut cui nos desolatos relinquis? Invadent enim gregem tuum lupi rapaces.
+@use GPLA
+Dixerunt discipuli ad beatum Martinum: Cur nos, pater, deseris? aut cui nos desolatos relinquis? Invadent enim gregem tuum lupi rapaces.
+--
+His disciples said * unto blessed Martin: Father, why wilt thou go away from us? or with whom wilt thou leave us orphans? For ravening wolves will break in upon thy flock.
+@use GPEN
+His disciples said unto blessed Martin: Father, why wilt thou go away from us? or with whom wilt thou leave us orphans? For ravening wolves will break in upon thy flock.
+
+@use SANCTI_TUI
+@dv
+@enddef
+
+= vesp-s1111a | S. Martini Episc. et Conf., ad Vesperas I | St Martin, Bishop and Confessor, First Vespers | pp. 505–509 | eve
+@base vesp-c-pont1 own
+@replace Lucernarium Psalmi
+# Lucernarium | Lucernarium
+℟. Lux orta est justo, et rectis corde * Lætitia.
+℣. Dominus regnavit, exsultet terra: lætentur insulæ multæ. * Lætitia.
+℟. Lux orta est justo, et rectis corde lætitia.
+--
+℟. Light is risen for the just, and for the upright of heart * Joy.
+℣. The Lord has reigned, let the earth rejoice: let the many islands be glad. * Joy.
+℟. Light is risen for the just, and for the upright of heart joy.
+@dv
+@use MART1111_HYMN
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Vicarius Apostolis * Martinus, decus Ecclesiæ, * Orbem terræ sanctificans divisa cum Christo veste.
+℟. Vicarius Apostolis Martinus, decus Ecclesiæ, orbem terræ sanctificans divisa cum Christo veste.
+℣. Ex ore infantium et lactentium Martinus laudem Dei perfecit. * Orbem terræ sanctificans divisa cum Christo veste.
+--
+~
+@dv
+@end
+@replace Psalmi Oratio_I
+@use MART1111_PS
+@end
+@replace Antiphona_et_Psalmus_115 Oratio_II
+@use MART1111_111
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@maghead
+A Oculis et manibus * in cælum semper intentus, invictum ab oratione spiritum non relaxabat. | With eyes and hands * lifted up to heaven, he never let his mighty spirit slacken in prayer.
+@mag
+@gp
+A Oculis et manibus in cælum semper intentus, invictum ab oratione spiritum non relaxabat. | With eyes and hands lifted up to heaven, he never let his mighty spirit slacken in prayer.
+@ky
+@dv
+@end
+@replace Psallenda Oratio_IV
+@use MART1111_PSALL
+@end
+
+= vesp-s1111 | S. Martini Episc. et Conf., ad Vesperas II | St Martin, Bishop and Confessor, Second Vespers | pp. 509–511 | day
+@base vesp-c-pont2 own
+! If these Vespers meet the Vespers of Saturday I of Advent, they are not of the Saint, but of the Saturday of Advent (p. 511).
+@replace Hymnus Psalmi
+@use MART1111_HYMN
+# Responsorium in choro | Responsory in choir
+℟. Beati Martini * meritum factumque laudamus. Pauperem nudum, clamyde indutum, audit Jesum clara voce dicentem: * Martinus adhuc catechumenus hac me veste contexit.
+℣. Vere memor Dominus dictorum suorum, qui ante prædixerat: Quamdiu fecistis uni ex minimis istis, mihi fecistis. * Martinus adhuc catechumenus hac me veste contexit.
+--
+~
+@dv
+@end
+@replace Psalmi Oratio_I
+@use MART1111_PS
+@end
+@replace Antiphona_et_Psalmus_111 Oratio_II
+@use MART1111_111
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@maghead
+A Martinus * Abrahæ sinu lætus excipitur; Martinus, hic pauper et modicus, cælum dives ingreditur, hymnis cælestibus honoratur. | Martin * is called joyfully into Abraham's bosom; Martin, who was poor here and of small estimation, entereth rich into heaven, and the songs of heaven are raised in his honour.
+@mag
+@gp
+A Martinus Abrahæ sinu lætus excipitur; Martinus, hic pauper et modicus, cælum dives ingreditur, hymnis cælestibus honoratur. | Martin is called joyfully into Abraham's bosom; Martin, who was poor here and of small estimation, entereth rich into heaven, and the songs of heaven are raised in his honour.
+@ky
+@dv
+@end
+@replace Psallenda Oratio_IV
+@use MART1111_PSALL
+@end
+
+// St Romanus, Martyr, 18 November (pp. 512–515): the Common, except what follows.
+= vesp-s1118 | S. Romani Martyris | St Romanus, Martyr | pp. 512–515 | day
+@base vesp-c-mart2 own
+@replace Responsorium_in_choro Psalmi
+# Responsorium in choro | Responsory in choir
+℟. Dominus * mihi dat linguam eruditionis, hallelujah; * Ut sciam, quando oporteat me dicere: Hallelujah, hallelujah.
+℣. Benedictus Dominus Deus meus, qui dedit mihi linguam, non carnalem sed spiritalem; * Ut sciam, quando oporteat me dicere: Hallelujah, hallelujah.
+--
+~
+@dv
+@end
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+A Os meum * loquetur sapientiam, et meditatio cordis mei prudentiam. | My mouth * shall speak wisdom, and the meditation of my heart understanding.
+@ps 48
+@ps 133
+@ps 116
+@gp
+A Os meum loquetur sapientiam, et meditatio cordis mei prudentiam. | My mouth shall speak wisdom, and the meditation of my heart understanding.
+@ky
+@dv
+@end
+@replace Antiphona_et_Psalmus_8 Oratio_II
+# Antiphona et Psalmus 70 | Antiphon and Psalm 70
+A Lingua mea * meditabitur justitiam tuam. | My tongue * shall meditate Your justice.
+@ps 70
+@gp
+A Lingua mea meditabitur justitiam tuam. | My tongue shall meditate Your justice.
+@ky
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@maghead
+A Si linguæ * membrum abscideris, tacentem Deus audit. | ~
+@mag
+@gp
+A Si linguæ membrum abscideris, tacentem Deus audit. | ~
+@ky
+@dv
+@end
+@replace Psallenda Oratio_IV
+# Psallenda | Psallenda
+Exultabunt * labia mea, dum cantavero tibi; et anima mea, quam redemisti, Domine.
+@use GPLA
+Exultabunt labia mea, dum cantavero tibi; et anima mea, quam redemisti, Domine.
+--
+My lips * shall greatly rejoice, when I shall sing to You; and my soul, which You have redeemed, O Lord.
+@use GPEN
+My lips shall greatly rejoice, when I shall sing to You; and my soul, which You have redeemed, O Lord.
+
+@use SANCTI_TUI
+@dv
+@end
+
+@def LUC_LUXORTA
+# Lucernarium | Lucernarium
+℟. Lux orta est justo, et rectis corde * Lætitia.
+℣. Dominus regnavit, exsultet terra: lætentur insulæ multæ. * Lætitia.
+℟. Lux orta est justo, et rectis corde lætitia.
+--
+℟. Light is risen for the just, and for the upright of heart * Joy.
+℣. The Lord has reigned, let the earth rejoice: let the many islands be glad. * Joy.
+℟. Light is risen for the just, and for the upright of heart joy.
+@dv
+@enddef
+
+// St Clement, Pope and Martyr, 23 November (pp. 520–522): First Vespers own; Second Vespers from the Common.
+= vesp-s1123a | S. Clementis Papæ et Mart., ad Vesperas I | St Clement, Pope and Martyr, First Vespers | pp. 520–522 | eve
+@base vesp-c-mart1 own
+! Of the Common of a Martyr and Bishop, except what follows (p. 520).
+@replace Lucernarium Hymnus
+@use LUC_LUXORTA
+@end
+@replace Responsorium_in_choro Psalmi
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Orante Clemente, * apparuit ei Agnus Dei, de sub cujus pede fons vivus emanavit. * Videntes populi laudem dicebant: Fluminis impetus lætificat civitatem Dei.
+℟. Orante Clemente, apparuit ei Agnus Dei, de sub cujus pede fons vivus emanavit. Videntes populi laudem dicebant: Fluminis impetus lætificat civitatem Dei.
+℣. Quoniam percussit petram, et fluxerunt aquæ. * Videntes populi laudem dicebant: Fluminis impetus lætificat civitatem Dei.
+--
+℟. While Clement was at prayer, * there appeared unto him the Lamb of God, from beneath whose foot flowed a fountain of living waters. * The people, seeing it, gave praise, saying: The stream of the river maketh the city of God joyful.
+℟. While Clement was at prayer, there appeared unto him the Lamb of God, from beneath whose foot flowed a fountain of living waters. The people, seeing it, gave praise, saying: The stream of the river maketh the city of God joyful.
+℣. Because he struck the rock, and the waters gushed out. * The people, seeing it, gave praise, saying: The stream of the river maketh the city of God joyful.
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@maghead
+A Vidi supra montem * Agnum stantem, de sub cujus pede fons vivus emanavit. | I saw on the mountain * the Lamb standing, from beneath whose foot flowed a fountain of living waters.
+@mag
+@gp
+A Vidi supra montem Agnum stantem, de sub cujus pede fons vivus emanavit. | I saw on the mountain the Lamb standing, from beneath whose foot flowed a fountain of living waters.
+@ky
+@dv
+@end
+@replace Psallenda Oratio_IV
+# Psallenda | Psallenda
+Fluminis impetus * lætificat civitatem Dei: et in medio ejus Dominus non commovebitur.
+@use GPLA
+Fluminis impetus lætificat civitatem Dei: et in medio ejus Dominus non commovebitur.
+--
+The stream of the river * maketh the city of God joyful: and in the midst thereof the Lord shall not be moved.
+@use GPEN
+The stream of the river maketh the city of God joyful: and in the midst thereof the Lord shall not be moved.
+
+@use SANCTI_TUI
+@dv
+@end
+
+// The Chair of St Peter, 18 January (pp. 555–560).
+@def PETR0118_HYMN
+# Hymnus | Hymn
+Quodcumque in orbe nexibus revinxeris,
+Erit revinctum, Petre, in arce siderum:
+Et quod resolvit hic potestas tradita,
+Erit solutum cæli in alto vertice:
+In fine mundi judicabis sæculum.
+Patri perenne sit per ævum gloria,
+Tibique laudes concinamus inclytas,
+Æterne Nate: sit, Superne Spiritus,
+Honor decusque tibi: sancta jugiter
+Laudetur omne Trinitas per sæculum.
+Amen.
+--
+Peter, whatever thou shalt bind on earth,
+The same is bound above the starry sky;
+What here thy delegated power doth loose,
+Is loosed in heaven's supremest court on high:
+To judgement shalt thou come, when the world's end is nigh.
+Praise to the Father, through all ages be;
+Praise to the consubstantial sovereign Son,
+And Holy Ghost, one glorious Trinity;
+To whom all majesty and might belong;
+So sing we now, and such be our eternal song.
+Amen.
+@dv
+@enddef
+@def PETR0118_REST
+# Antiphona et Psalmus 138 | Antiphon and Psalm 138
+A Petre, amas me? * Domine, tu scis quia amo te. | Peter, lovest thou Me? * Lord, Thou knowest that I love thee.
+@ps 138
+@gp
+A Petre, amas me? Domine, tu scis quia amo te. | Peter, lovest thou Me? Lord, Thou knowest that I love thee.
+@ky
+@dv
+@enddef
+@def PETR0118_MAG
+@maghead
+A Simon Joannis, * diligis me plus his? Tu scis, Domine, quia amo te. | Simon, son of John, * lovest thou Me more than these? Lord, Thou knowest that I love thee.
+@mag
+@gp
+A Simon Joannis, diligis me plus his? Tu scis, Domine, quia amo te. | Simon, son of John, lovest thou Me more than these? Lord, Thou knowest that I love thee.
+@ky
+@dv
+@enddef
+@def PETR0118_PSALL
+# Psallenda | Psallenda
+Ego * pro te rogavi, Petre, ut non deficiat fides tua: et tu aliquando conversus confirma fratres tuos.
+@use GPLA
+Ego pro te rogavi, Petre, ut non deficiat fides tua: et tu aliquando conversus confirma fratres tuos.
+--
+I have prayed * for thee, Peter, that thy faith fail not: and thou, when thou art converted, strengthen thy brethren.
+@use GPEN
+I have prayed for thee, Peter, that thy faith fail not: and thou, when thou art converted, strengthen thy brethren.
+
+@use SANCTI_TUI
+@dv
+@enddef
+@def PETR0118_ANT
+A Tu es Pastor ovium, * Princeps Apostolorum: tibi tradidit Dominus claves regni cælorum. | Thou art the Shepherd * of the sheep, and the Prince of the Apostles, and unto thee are given the keys of the kingdom of heaven.
+@enddef
+@def PETR0118_ANT2
+A Tu es Pastor ovium, Princeps Apostolorum: tibi tradidit Dominus claves regni cælorum. | Thou art the Shepherd of the sheep, and the Prince of the Apostles, and unto thee are given the keys of the kingdom of heaven.
+@enddef
+
+= vesp-s0118a | In Festo Cathedræ S. Petri, ad Vesperas I | The Chair of St Peter, First Vespers | pp. 555–559 | eve
+@base vesp-c-apost1 own
+@replace Lucernarium Psalmi
+@use LUC_LUXORTA
+@use PETR0118_HYMN
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Tu es Pastor ovium, * Princeps Apostolorum: * Tibi tradidit Dominus claves regni cælorum.
+℟. Tu es Pastor ovium, Princeps Apostolorum: tibi tradidit Dominus claves regni cælorum.
+℣. Beatus vir, qui non abiit in consilio impiorum, et in via peccatorum non stetit: * Tibi tradidit Dominus claves regni cælorum.
+--
+℟. Thou art the Shepherd of the sheep, * and the Prince of the Apostles: * And unto thee are given the keys of the kingdom of heaven.
+℟. Thou art the Shepherd of the sheep, and the Prince of the Apostles: and unto thee are given the keys of the kingdom of heaven.
+℣. Blessed is the man who hath not walked in the counsel of the ungodly, nor stood in the way of sinners: * And unto thee are given the keys of the kingdom of heaven.
+@dv
+@end
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+@use PETR0118_ANT
+@ps 46
+@ps 133
+@ps 116
+@gp
+@use PETR0118_ANT2
+@ky
+@dv
+@end
+@replace Antiphona_et_Psalmus_138 Oratio_II
+@use PETR0118_REST
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@use PETR0118_MAG
+@end
+@replace Psallenda Oratio_IV
+@use PETR0118_PSALL
+@end
+
+= vesp-s0118 | In Festo Cathedræ S. Petri, ad Vesperas II | The Chair of St Peter, Second Vespers | pp. 559–560 | day
+@base vesp-c-apost2 own
+@replace Hymnus Psalmi
+@use PETR0118_HYMN
+# Responsorium in choro | Responsory in choir
+℟. Principatum * et potestatem dedi tibi, pascere oves meas: * Dicit Dominus.
+℣. Et ecce posui te Pastorem populi, et tibi tradidi claves regni cælorum. * Dicit Dominus.
+--
+~
+@dv
+@end
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+@use PETR0118_ANT
+@ps 18
+@ps 133
+@ps 116
+@gp
+@use PETR0118_ANT2
+@ky
+@dv
+@end
+@replace Antiphona_et_Psalmus_138 Oratio_II
+@use PETR0118_REST
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@use PETR0118_MAG
+@end
+@replace Psallenda Oratio_IV
+@use PETR0118_PSALL
+@end
+
+// St Sebastian, 20 January (pp. 560–563): First Vespers own; Second Vespers from the Common, with his prayers.
+= vesp-s0120a | S. Sebastiani Martyris, ad Vesperas I | St Sebastian, Martyr, First Vespers | pp. 560–563 | eve
+@base vesp-c-mart1 own
+! The Responsory and the Psalms of the Common of a Martyr (p. 456); the rest as below.
+@replace Lucernarium Hymnus
+@use LUC_LUXORTA
+@end
+@replace Hymnus Responsorium_in_choro
+# Hymnus | Hymn
+Sebastiani Martyris,
+Concivis almi, supplices
+Diem sacratum vocibus
+Canamus omnes debitas.
+Athleta Christi nobilis,
+Ardens amore prælii,
+Linquit tepentem patriam,
+Pugnamque Romæ destinat.
+Hic cultor alti dogmatis,
+Virtute plenus cælica,
+Idola damnans, inclyti
+Trophæa sperat Martyris.
+Loris revinctus plurimis,
+Qua stipes ingens tollitur,
+Vibrata tela suscipit
+Umbone nudo pectoris.
+Fit silva corpus ferrea;
+Sed ære mens constantior
+Ut molle ferrum despicit:
+Ferum precatur, sæviat.
+Manantis unda sanguinis
+Exangue corpus nuntiat;
+Sed casta noctu fœmina
+Plagas tumentes recreat.
+Cæleste robur Militi
+Adacta præbent vulnera;
+Rursum tyrannum provocans,
+Expirat inter vulnera.
+Nunc cæli in arce considens,
+Bellator o fortissime,
+Luem fugando Civium,
+Tuere clemens corpora.
+Patri, simulque Filio,
+Tibique, Sancte Spiritus,
+Sicut fuit, sit jugiter
+Sæclum per omne gloria.
+Amen.
+--
+~
+@dv
+@end
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+A Sebastianus Martyr * dixit ad Marcellianum: Discant nunc milites Christi fide armari, non ferro. | ~
+@ps 20
+@ps 133
+@ps 116
+@gp
+A Sebastianus Martyr dixit ad Marcellianum: Discant nunc milites Christi fide armari, non ferro. | ~
+@ky
+@dv
+@end
+@replace Antiphona_et_Psalmus_63 Oratio_II
+# Antiphona et Psalmus 63 | Antiphon and Psalm 63
+A Angelus Domini * venit ad Chromatium, dicens: Misit me Dominus curare vulnera tua. | ~
+@ps 63
+@gp
+A Angelus Domini venit ad Chromatium, dicens: Misit me Dominus curare vulnera tua. | ~
+@ky
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@maghead
+A A voce Angeli * sanissimus factus est Chromatius: cœpit pedibus currere: et laudare Dominum. | ~
+@mag
+@gp
+A A voce Angeli sanissimus factus est Chromatius: cœpit pedibus currere: et laudare Dominum. | ~
+@ky
+@dv
+@end
+@replace Psallenda Oratio_IV
+# Psallenda | Psallenda
+Sebastianus * dixit Marcelliano et Marco: Non vos seducant blandimenta mulierum; sed erigite trophæum gloriosi certaminis vestri.
+@use GPLA
+Sebastianus dixit Marcelliano et Marco: Non vos seducant blandimenta mulierum; sed erigite trophæum gloriosi certaminis vestri.
+--
+~
+
+@use SANCTI_TUI
+@dv
+@end
+
+@def LUC_LUCERNA
+# Lucernarium | Lucernarium
+℟. Lucerna * pedibus meis verbum tuum, Domine, * Et lumen semitis meis.
+℣. Juravi et statui custodire judicia justitiæ tuæ. * Et lumen semitis meis.
+℟. Lucerna pedibus meis verbum tuum, Domine, et lumen semitis meis.
+--
+℟. Your word * is a lamp to my feet, O Lord, * And a light to my paths.
+℣. I have sworn and am determined to keep the judgments of Your justice. * And a light to my paths.
+℟. Your word is a lamp to my feet, O Lord, and a light to my paths.
+@dv
+@enddef
+
+// St Agnes, 21 January (pp. 563–567).
+@def AGN0121_HYMN
+# Hymnus | Hymn
+Agnetis, almæ virginis,
+Natalis est, quo spiritum
+Cælo refudit debitum,
+Pio sacrata sanguine.
+Matura martyrio fuit,
+Matura nondum nuptiis;
+Nutabat in viris fides,
+Cedebat et fessus senex.
+Metu parentes territi
+Claustrum pudoris auxerant;
+Solvit fores custodiæ
+Fides teneri nescia.
+Prodire quis nuptum putet:
+Sic læta vultu ducitur,
+Novas viro ferens opes,
+Dotata censu sanguinis.
+Aras nefandi numinis
+Adolere tædis cogitur,
+Respondet: Haud tales faces
+Sumpsere Christi Virgines.
+Hic ignis extinguit fidem,
+Hæc flamma lumen eripit:
+Hic, hic ferite, ut profluo
+Cruore restinguam focos.
+Percussa quam pompam tulit!
+Nam veste se totam tegens,
+Curam pudoris præstitit,
+Ne quis retectam cerneret.
+In morte vivebat pudor,
+Vultumque texerat manu:
+Terram genu flexo petit,
+Lapsu verecundo cadens.
+Jesu, tibi sit gloria,
+Qui natus es de Virgine,
+Cum Patre, et Almo Spiritu
+In sempiterna sæcula.
+Amen.
+--
+~
+@dv
+@enddef
+@def AGN0121_REST
+# Psalmi | The Psalms
+A Discede a me, * pabulum mortis; quia jam ab alio amatore præventa sum. | Depart from me, * prey of death, for I am prevented by another Lover.
+@ps 114
+@ps 133
+@ps 116
+@gp
+A Discede a me, pabulum mortis; quia jam ab alio amatore præventa sum. | Depart from me, prey of death, for I am prevented by another Lover.
+@ky
+@dv
+@enddef
+@def AGN0121_115
+# Antiphona et Psalmus 115 | Antiphon and Psalm 115
+A Posuit signum * in faciem meam, ut nullum præter eum amatorem admittam. | He hath sealed me * in my forehead, that I may let in no other lover but Him.
+@ps 115
+@gp
+A Posuit signum in faciem meam, ut nullum præter eum amatorem admittam. | He hath sealed me in my forehead, that I may let in no other lover but Him.
+@ky
+@dv
+@enddef
+@def AGN0121_MAG
+@maghead
+A Mel et lac * ex ejus ore suscepi, et sanguis ejus ornavit genas meas. | I have sucked honey and milk * out of His Mouth, and His Blood is red on my cheeks.
+@mag
+@gp
+A Mel et lac ex ejus ore suscepi, et sanguis ejus ornavit genas meas. | I have sucked honey and milk out of His Mouth, and His Blood is red on my cheeks.
+@ky
+@dv
+@enddef
+@def AGN0121_PSALL
+# Psallenda | Psallenda
+Agnes, famula Dei, * nec terrore concutitur, nec blandimentis seducitur: ideoque, quia in Christo habet fiduciam.
+@use GPLA
+Agnes, famula Dei, nec terrore concutitur, nec blandimentis seducitur: ideoque, quia in Christo habet fiduciam.
+--
+~
+
+@use SANCTI_TUI
+@dv
+@enddef
+
+= vesp-s0121a | S. Agnetis Virg. et Mart., ad Vesperas I | St Agnes, Virgin and Martyr, First Vespers | pp. 563–567 | eve
+@base vesp-c-virg1 own
+@replace Lucernarium Psalmi
+@use LUC_LUCERNA
+@use AGN0121_HYMN
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Amo Christum, * pro cujus amore thalamum introibo: cujus Mater Virgo est: cujus Pater fœminam nescit: cujus mihi organa modulatis vocibus cantant: * Quem cum amavero, casta sum: cum tetigero, munda sum: cum accepero, virgo sum.
+℟. Amo Christum, pro cujus amore thalamum introibo: cujus Mater Virgo est: cujus Pater fœminam nescit: cujus mihi organa modulatis vocibus cantant: quem cum amavero, casta sum: cum tetigero, munda sum: cum accepero, virgo sum.
+℣. Mel et lac ex ejus ore suscepi, et sanguis ejus ornavit genas meas: * Quem cum amavero, casta sum: cum tetigero, munda sum: cum accepero, virgo sum.
+--
+℟. I love Christ, * for whose love I am entering into the marriage-chamber: His Mother is a Virgin, His Father knoweth not a woman; the instruments of His music sound sweetly together in my ears: * If I love Him I shall be chaste, if I touch Him I shall be clean, if I embrace Him I shall be a virgin indeed.
+℟. I love Christ, for whose love I am entering into the marriage-chamber: His Mother is a Virgin, His Father knoweth not a woman; the instruments of His music sound sweetly together in my ears: if I love Him I shall be chaste, if I touch Him I shall be clean, if I embrace Him I shall be a virgin indeed.
+℣. I have sucked honey and milk out of His Mouth, and His Blood is red on my cheeks: * If I love Him I shall be chaste, if I touch Him I shall be clean, if I embrace Him I shall be a virgin indeed.
+@dv
+@end
+@replace Psalmi Oratio_I
+@use AGN0121_REST
+@end
+@replace Antiphona_et_Psalmus_44 Oratio_II
+@use AGN0121_115
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@use AGN0121_MAG
+@end
+@replace Psallenda Oratio_IV
+@use AGN0121_PSALL
+@end
+
+= vesp-s0121 | S. Agnetis Virg. et Mart., ad Vesperas II | St Agnes, Virgin and Martyr, Second Vespers | p. 567 | day
+@base vesp-c-virg2 own
+! The Lucernarium and the antiphon in choir of the Common (p. 495); the rest as in First Vespers, but the Responsory is said without the Boys.
+@replace Hymnus Psalmi
+@use AGN0121_HYMN
+# Responsorium in choro | Responsory in choir
+℟. Amo Christum, * pro cujus amore thalamum introibo: cujus Mater Virgo est: cujus Pater fœminam nescit: cujus mihi organa modulatis vocibus cantant: * Quem cum amavero, casta sum: cum tetigero, munda sum: cum accepero, virgo sum.
+℣. Mel et lac ex ejus ore suscepi, et sanguis ejus ornavit genas meas: * Quem cum amavero, casta sum: cum tetigero, munda sum: cum accepero, virgo sum.
+--
+℟. I love Christ, * for whose love I am entering into the marriage-chamber: His Mother is a Virgin, His Father knoweth not a woman; the instruments of His music sound sweetly together in my ears: * If I love Him I shall be chaste, if I touch Him I shall be clean, if I embrace Him I shall be a virgin indeed.
+℣. I have sucked honey and milk out of His Mouth, and His Blood is red on my cheeks: * If I love Him I shall be chaste, if I touch Him I shall be clean, if I embrace Him I shall be a virgin indeed.
+@dv
+@end
+@replace Psalmi Oratio_I
+@use AGN0121_REST
+@end
+@replace Antiphona_et_Psalmus_86 Oratio_II
+@use AGN0121_115
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@use AGN0121_MAG
+@end
+@replace Psallenda Oratio_IV
+@use AGN0121_PSALL
+@end
+
+// St Vincent, Deacon and Martyr, 22 January (pp. 568–572).
+@def VINC0122_HYMN
+# Hymnus | Hymn
+Beate Martyr, prospera
+Diem triumphalem tuum,
+Quo sanguinis merces tibi
+Corona, Vincenti, datur.
+Hic te ex tenebris sæculi,
+Tortore victo et judice,
+Evexit ad cælum dies,
+Christoque ovantem reddidit.
+Nunc Angelorum particeps
+Luces in insigni stola,
+Quam testis indomabilis
+Rivis cruoris laveras.
+Levita de tribu sacra,
+Minister altaris Dei,
+Septem ex columnis lacteis
+Martyr triumpho nobilis.
+Tu solus, o bis inclyte,
+Solus bravii duplicis
+Palmas tulisti: tu duas
+Simul parasti laureas.
+In morte victor aspera,
+Dum deinde post mortem pari
+Victor triumpho proteris
+Solo latronem corpore.
+Per vincla, flammas, ungulas,
+Per carceralem stipitem,
+Per fragmen illud testeum,
+Quo parta crevit gloria;
+Adesto nunc, et percipe
+Voces precantum supplices
+Nostri reatus efficax
+Orator ad thronum Dei.
+Deo Patri sit gloria,
+Ejusque soli Filio,
+Cum Spiritu Paraclito
+Nunc et per omne sæculum.
+Amen.
+--
+~
+@dv
+@enddef
+@def VINC0122_A1
+A Immola Deo * sacrificium laudis, et redde Altissimo vota tua. | Offer to God * the sacrifice of praise, and pay thy vows to the most High.
+@enddef
+@def VINC0122_A1R
+A Immola Deo sacrificium laudis, et redde Altissimo vota tua. | Offer to God the sacrifice of praise, and pay thy vows to the most High.
+@enddef
+@def VINC0122_A2
+A Sacrificium laudis * honorificavit me Dominus. | ~
+@enddef
+@def VINC0122_A2R
+A Sacrificium laudis honorificavit me Dominus. | ~
+@enddef
+@def VINC0122_TAIL
+@maghead
+A Calicem * salutaris accipiam, et nomen Domini invocabo. | I will take * the chalice of salvation, and I will call upon the name of the Lord.
+@mag
+@gp
+A Calicem salutaris accipiam, et nomen Domini invocabo. | I will take the chalice of salvation, and I will call upon the name of the Lord.
+@ky
+@dv
+@enddef
+@def VINC0122_PSALL
+# Psallenda | Psallenda
+Sanctum Vincentium * Cæsar torqueri jubet: Christiani vero vulnera ejus osculabantur; alii autem pro salutis remedio sanctum ejus sanguinem suis manibus excipiebant.
+@use GPLA
+Sanctum Vincentium Cæsar torqueri jubet: Christiani vero vulnera ejus osculabantur; alii autem pro salutis remedio sanctum ejus sanguinem suis manibus excipiebant.
+--
+~
+
+@use SANCTI_TUI
+@dv
+@enddef
+
+= vesp-s0122a | S. Vincentii Levitæ et Mart., ad Vesperas I | St Vincent, Deacon and Martyr, First Vespers | pp. 568–572 | eve
+@base vesp-c-mart1 own
+@replace Lucernarium Psalmi
+@use LUC_LUXORTA
+@use VINC0122_HYMN
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Sanctus Vincentius, * cujus palma tenetur, vivit in Christo: * Gemma sacerdotum, dux urbis atque magister, tendit ad cælestia regna.
+℟. Sanctus Vincentius, cujus palma tenetur, vivit in Christo: gemma sacerdotum, dux urbis atque magister, tendit ad cælestia regna.
+℣. Levita de tribu sacra, minister altaris Dei; * Gemma sacerdotum, dux urbis atque magister, tendit ad cælestia regna.
+--
+~
+@dv
+@end
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+@use VINC0122_A1
+@ps 49:1-14
+@ps 133
+@ps 116
+@gp
+@use VINC0122_A1R
+@ky
+@dv
+@end
+@replace Antiphona_et_Psalmus_63 Oratio_II
+# Antiphona et Psalmus 49 | Antiphon and Psalm 49
+@use VINC0122_A2
+@ps 49:15-23
+@gp
+@use VINC0122_A2R
+@ky
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@use VINC0122_TAIL
+@end
+@replace Psallenda Oratio_IV
+@use VINC0122_PSALL
+@end
+
+= vesp-s0122 | S. Vincentii Levitæ et Mart., ad Vesperas II | St Vincent, Deacon and Martyr, Second Vespers | p. 572 | day
+@base vesp-c-mart2 own
+! The Lucernarium, the antiphon in choir and the Responsory of the Common of a Martyr (p. 460); the rest as below.
+@replace Hymnus Responsorium_in_choro
+@use VINC0122_HYMN
+@end
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+@use VINC0122_A1
+@ps 114
+@ps 133
+@ps 116
+@gp
+@use VINC0122_A1R
+@ky
+@dv
+@end
+@replace Antiphona_et_Psalmus_8 Oratio_II
+# Antiphona et Psalmus 115 | Antiphon and Psalm 115
+@use VINC0122_A2
+@ps 115
+@gp
+@use VINC0122_A2R
+@ky
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@use VINC0122_TAIL
+@end
+@replace Psallenda Oratio_IV
+@use VINC0122_PSALL
+@end

@@ -107,7 +107,9 @@ describe('the Ambrosian Vespers of a date (web/js/rites/ambrosian-office.js)', a
   it('chooses the Vespers of Advent and Christmas, and the weekday Vespers on other days', () => {
     expect(ambrosianVespers('2026-11-14', has).id).toBe('vesp-adv1-sab'); // the Saturday before the first Sunday
     expect(ambrosianVespers('2026-11-15', has).id).toBe('vesp-adv1-dom');
-    expect(ambrosianVespers('2026-11-18', has).id).toBe('vesp-c-mart2'); // St Romanus (Privil.) before the Advent feria
+    expect(ambrosianVespers('2026-11-18', has).id).toBe('vesp-s1118'); // St Romanus (Privil.), his own Vespers, before the Advent feria
+    expect(ambrosianVespers('2026-11-10', has).id).toBe('vesp-s1111a'); // First Vespers of St Martin
+    expect(ambrosianVespers('2026-11-11', has).id).toBe('vesp-s1111');
     expect(ambrosianVespers('2026-11-18', has).orat).toBe('1118'); // with his own prayers
     expect(ambrosianVespers('2026-12-15', has).id).toBe('vesp-adv5-f2');
     expect(ambrosianVespers('2026-11-21', has).id).toBe('vesp-adv1-f6');

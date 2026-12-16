@@ -1277,5 +1277,16 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-s0319', { la: 'In Festo S. Joseph Sponsi B. Mariæ V., ad Vesperas II', en: 'St Joseph, Spouse of the Blessed Virgin Mary, Second Vespers' }, LV('vesp-s0319')],
   ['vesp-s1104a', { la: 'In Festo S. Caroli Pont. et Conf., ad Vesperas I', en: 'St Charles Borromeo, Bishop and Confessor, First Vespers' }, LV('vesp-s1104a')],
   ['vesp-s1104', { la: 'In Festo S. Caroli Pont. et Conf., ad Vesperas II', en: 'St Charles Borromeo, Bishop and Confessor, Second Vespers' }, LV('vesp-s1104')],
+  ['vesp-s1111a', { la: 'S. Martini Episc. et Conf., ad Vesperas I', en: 'St Martin, Bishop and Confessor, First Vespers' }, LV('vesp-s1111a')],
+  ['vesp-s1111', { la: 'S. Martini Episc. et Conf., ad Vesperas II', en: 'St Martin, Bishop and Confessor, Second Vespers' }, LV('vesp-s1111')],
+  ['vesp-s1118', { la: 'S. Romani Martyris', en: 'St Romanus, Martyr' }, LV('vesp-s1118')],
+  ['vesp-s1123a', { la: 'S. Clementis Papæ et Mart., ad Vesperas I', en: 'St Clement, Pope and Martyr, First Vespers' }, LV('vesp-s1123a')],
+  ['vesp-s0118a', { la: 'In Festo Cathedræ S. Petri, ad Vesperas I', en: 'The Chair of St Peter, First Vespers' }, LV('vesp-s0118a')],
+  ['vesp-s0118', { la: 'In Festo Cathedræ S. Petri, ad Vesperas II', en: 'The Chair of St Peter, Second Vespers' }, LV('vesp-s0118')],
+  ['vesp-s0120a', { la: 'S. Sebastiani Martyris, ad Vesperas I', en: 'St Sebastian, Martyr, First Vespers' }, LV('vesp-s0120a')],
+  ['vesp-s0121a', { la: 'S. Agnetis Virg. et Mart., ad Vesperas I', en: 'St Agnes, Virgin and Martyr, First Vespers' }, LV('vesp-s0121a')],
+  ['vesp-s0121', { la: 'S. Agnetis Virg. et Mart., ad Vesperas II', en: 'St Agnes, Virgin and Martyr, Second Vespers' }, LV('vesp-s0121')],
+  ['vesp-s0122a', { la: 'S. Vincentii Levitæ et Mart., ad Vesperas I', en: 'St Vincent, Deacon and Martyr, First Vespers' }, LV('vesp-s0122a')],
+  ['vesp-s0122', { la: 'S. Vincentii Levitæ et Mart., ad Vesperas II', en: 'St Vincent, Deacon and Martyr, Second Vespers' }, LV('vesp-s0122')],
   // </vesp-year>
 ];

@@ -15,7 +15,8 @@
 #   @ps N  /  @ps N:4  /  @ps N:153-160            Psalm N (Vulgate, with Douay-Rheims): whole, its first 4 verses, or verses 153-160
 #   @compl A / @compl B / @compl ben               Completorium I. Regnum (II. Benedictus) / I. Quoniam (II. Benedictus) / Benedictus es
 #   § Latin | English                             a section heading in the Part menu (before the Offices it heads)
-#   @base FILE, @replace HEADING [TO] … @end   an Office made from another, with some sections replaced
+#   @base FILE [own], @replace HEADING [TO] … @end   an Office made from another, with some sections replaced
+#                                                  (own: without the base's opening rubrics)
 #   @hall FROM TO                                  (with @base) add Hallelujah to the repeated antiphons between two headings
 #   @copy FILE FROM [TO]                           blocks of web/ambrosian/FILE.json from heading FROM up to heading TO (-N: leave out the last N; +N: only the last N)
 #   @def NAME ... @enddef, @use NAME               a named group of lines, used anywhere (in any source file)
@@ -195,7 +196,10 @@ def build_based(lines, where):
     base, pre, reps, i = None, [], [], 0
     while i < len(lines):
         s = lines[i].rstrip(); i += 1
-        if s.startswith('@base '): base = [b for k, b in enumerate(load(s.split()[1])) if not (k < 4 and 'rubric' in b and 'Liber Vesperalis' in b['rubric']['en'])]
+        if s.startswith('@base '):
+            base = [b for k, b in enumerate(load(s.split()[1])) if not (k < 4 and 'rubric' in b and 'Liber Vesperalis' in b['rubric']['en'])]
+            if s.split()[2:] == ['own']:   # the base's own opening rubrics (about the Common) are left out
+                f = next(j for j, b in enumerate(base) if 'h' in b); base = base[:2] + [b for b in base[2:f] if 'rubric' not in b] + base[f:]
         elif s.startswith('@replace '):
             w = s.split()[1:]; body = []
             while lines[i].strip() != '@end': body.append(lines[i]); i += 1
