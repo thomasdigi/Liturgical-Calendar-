@@ -1,0 +1,113 @@
+// The Commons' own parts of Terce, Sext and None, from the Diurnum Ambrosianum (Milan, 1882), read from the page
+// images (archive.org, diurnumambrosia00unkngoog). Built by scripts/py/ambhorc.py into web/ambrosian/hor-comm.json.
+// The prayers are those of First Vespers (Terce: I, Sext: II, None: the last), as the book says after each chapter.
+// Pages 568–569 (the Terce of a Bishop and Confessor) are missing from the scan.
+
+= apost | 547–548 | one Apostle
+@tertia
+E Eccli. 44 | Benedictio Domini super caput justi: et ideo dedit illi hæreditatem, et divisit ei partem in tribubus duodecim; et invenit gratiam in conspectu omnis carnis. || The blessing of the Lord is upon the head of the just: and therefore he gave him an inheritance, and divided him his portion in twelve tribes; and he found favour in the sight of all flesh.
+R Missus sum Apostolus a Domino. | Prædicare hominibus viam salutis.
+C Bene annuntiavi justitiam tuam, Domine, * In Ecclesia magna. || I have declared thy justice, O Lord, * in a great church.
+@sexta
+E Eccli. 45 | Magnificavit eum Dominus in conspectu inimicorum, et in verbis suis monstra placavit: glorificavit eum in conspectu regum, et beatificavit illum in gloria. || The Lord magnified him in the sight of his enemies, and with his words he made prodigies to cease: he glorified him in the sight of kings, and made him blessed in glory.
+R Bene annuntiavi justitiam tuam, Domine. | In Ecclesia magna. || I have declared thy justice, O Lord. | In a great church.
+C Gloria et honore coronasti eum, Domine: * Et constituisti eum super opera manuum tuarum.
+@nona
+E Eccli. 45 | Dedit illi præcepta et legem vitæ et disciplinæ; excelsum fecit illum, et elegit illum ex omni carne. || He gave him commandments, and a law of life and instruction; he exalted him, and chose him out of all flesh.
+R Gloria et honore coronasti eum, Domine. | Et constituisti eum super opera manuum tuarum. || Thou hast crowned him with glory and honour, O Lord. | And hast set him over the works of thy hands.
+C Per os Apostoli sui * Dominus locutus est.
+
+= mart | 558–559 | one Martyr
+@tertia
+E Jac. 1 | Fratres: Beatus vir, qui suffert tentationem: quoniam, cum probatus fuerit, accipiet coronam vitæ, quam repromisit Deus diligentibus se.
+R Posuisti, Domine, super caput ejus. | Coronam de lapide pretioso. || Thou hast set, O Lord, upon his head | A crown of precious stones.
+C Lætabitur justus in Domino: * Sperabit in eo, et laudabuntur omnes recti corde.
+@sexta
+E Sap. 10 | Justum deduxit Dominus per vias rectas, et ostendit illi regnum Dei, et dedit illi scientiam Sanctorum. || The Lord guided the just in right paths, and showed him the kingdom of God, and gave him the knowledge of the holy things.
+R Amavit eum Dominus et ornavit eum. | Stolam gloriæ induit eum.
+C Justus in perpetuum vivet: * Et apud Dominum est merces ejus. || The just shall live for evermore: * and his reward is with the Lord.
+@nona
+E Sap. 10 | Custodivit illum Dominus ab inimicis, et a seductoribus tutavit eum, et certamen forte dedit illi, ut vinceret. || The Lord kept him safe from his enemies, and defended him from seducers, and gave him a strong conflict, that he might overcome.
+R Magna est gloria ejus in salute tua, Domine. | Gloriam et magnum decorem impones super eum. || His glory is great in thy salvation, O Lord. | Glory and great beauty shalt thou lay upon him.
+C Justus ut palma florebit: * Sicut cedrus quæ in Libano est, multiplicabitur. || The just shall flourish like the palm tree: * he shall grow up like the cedar of Libanus.
+
+= martn | 564–565 | several Martyrs
+@tertia
+E Hebr. 11 | Fratres: Sancti per fidem vicerunt regna, operati sunt justitiam, adepti sunt repromissiones in Christo Jesu Domino nostro. || Brethren: The Saints by faith conquered kingdoms, wrought justice, obtained promises in Christ Jesus our Lord.
+R Justorum animæ in manu Dei sunt. | Et non tanget illos tormentum mortis.
+C Justi autem in perpetuum vivent: * Et apud Dominum est merces eorum. || The just shall live for evermore: * and their reward is with the Lord.
+@sexta
+E Sap. 3 | Justorum animæ in manu Dei sunt, et non tanget illos tormentum mortis: visi sunt oculis insipientium mori; illi autem sunt in pace. || The souls of the just are in the hand of God, and the torment of death shall not touch them: in the sight of the unwise they seemed to die; but they are in peace.
+R Justi autem in perpetuum vivent. | Et apud Dominum est merces eorum.
+C Lætamini in Domino * Et exsultate, justi: et gloriamini, omnes recti corde.
+@nona
+E Rom. 8 | Fratres: Scimus, quoniam diligentibus Deum omnia cooperantur in bonum, iis, qui secundum propositum vocati sunt Sancti. || Brethren: We know that to them that love God all things work together unto good, to such as, according to his purpose, are called to be saints.
+R Exsultent justi in conspectu Dei. | Delectentur in lætitia tua, Domine. || Let the just rejoice before God. | Let them be delighted with thy gladness, O Lord.
+C Exsultabunt Sancti in gloria: * Lætabuntur in cubilibus suis.
+
+= pont | 570 | a Bishop and Confessor
+@sexta
+E Eccli. 44 | Ecce Sacerdos magnus, qui in diebus suis placuit Deo, et inventus est justus: et in tempore iracundiæ factus est reconciliatio.
+R Tu es Sacerdos in æternum. | Secundum ordinem Melchisedech.
+C Statuit illi Dominus testamentum æternum: * Et dedit ei Sacerdotium magnum. || The Lord made an everlasting covenant with him: * and gave him a great priesthood.
+@nona
+E Hebr. 5 | Fratres: Omnis Pontifex ex hominibus assumptus, pro hominibus constituitur in his quæ sunt ad Deum, ut offerat dona et sacrificia pro peccatis: qui condolere possit iis, qui ignorant et errant. || Brethren: Every high priest taken from among men is ordained for men in the things that appertain to God, that he may offer up gifts and sacrifices for sins: who can have compassion on them that are ignorant and that err.
+R Statuit illi Dominus testamentum æternum. | Et dedit ei Sacerdotium magnum. || The Lord made an everlasting covenant with him. | And gave him a great priesthood.
+C Beatificavit illum Dominus in gloria: * Et fungi Sacerdotio fecit eum in sempiternum. || The Lord made him blessed in glory: * and made him to execute the office of the priesthood for ever.
+
+= sac | 574–576 | a Priest and Confessor
+@tertia
+E Eccli. 39 | Collaudabunt multi sapientiam ejus, et usque in sæculum non delebitur. Non recedet memoria ejus, et nomen ejus requiretur a generatione in generationem. || Many shall praise his wisdom, and it shall never be forgotten. The memory of him shall not depart away, and his name shall be in request from generation to generation.
+R Justum deduxit Dominus per vias rectas. | Et ostendit illi regnum Dei.
+C In memoria æterna erit justus: * Ab auditu malo non timebit.
+@sexta
+E Eccli. 35 | Oblatio justi impinguat altare, et odor suavitatis est in conspectu Altissimi. Sacrificium justi acceptum est, et memoriam ejus non obliviscetur Dominus. || The oblation of the just maketh the altar fat, and is an odour of sweetness in the sight of the most High. The sacrifice of the just is acceptable, and the Lord will not forget the memorial thereof.
+R In memoria æterna erit justus. | Ab auditu malo non timebit. || The just shall be in everlasting remembrance. | He shall not fear the evil hearing.
+C Confessio ejus super cælum et terram: * Et exaltavit cornu populi sui.
+@nona
+E Eccli. 45 | Factum est illi in testamentum æternum fungi sacerdotio et habere laudem in nomine ipsius, et offerre illi incensum dignum in odorem suavitatis. || This was made to him for an everlasting testament, to execute the office of the priesthood, and to have praise in his name, and to offer him worthy incense for an odour of sweetness.
+R Confessio ejus super cælum et terram. | Et exaltavit cornu populi sui.
+C Beatus ille servus, * Quem, cum venerit, Dominus ejus invenerit vigilantem. || Blessed is that servant, * whom when his lord shall come he shall find watching.
+
+= conf | 578–579 | one Confessor
+@tertia
+E Eccli. 39 | Justus cor suum tradet ad vigilandum diluculo ad Dominum, qui fecit illum, et in conspectu Altissimi deprecabitur.
+R Justum deduxit Dominus per vias rectas. | Et ostendit illi regnum Dei.
+C In memoria æterna erit justus: * Ab auditu malo non timebit.
+@sexta
+E 1 Tim. 6 | Gratias ago Deo meo, quia confessus es bonam confessionem coram multis testibus. || I give thanks to my God, because thou hast confessed a good confession before many witnesses.
+R In memoria æterna erit justus. | Ab auditu malo non timebit. || The just shall be in everlasting remembrance. | He shall not fear the evil hearing.
+C Confessio ejus super cælum et terram: * Et exaltavit cornu populi sui.
+@nona
+E Eccli. 44 | Benedictionem omnium gentium dedit illi Dominus: et testamentum suum confirmavit super caput ejus. || The Lord gave him the blessing of all nations, and confirmed his covenant upon his head.
+R Confessio ejus super cælum et terram. | Et exaltavit cornu populi sui.
+C Beatus ille servus, * Quem, cum venerit, Dominus ejus invenerit vigilantem. || Blessed is that servant, * whom when his lord shall come he shall find watching.
+
+= virg | 584–585 | a Virgin
+@tertia
+E 2 Cor. 10 | Fratres: Qui gloriatur, in Domino glorietur: non enim qui seipsum commendat, ille probatus est; sed quem Dominus commendat. || Brethren: He that glorieth, let him glory in the Lord. For not he who commendeth himself is approved, but he whom the Lord commendeth.
+R Sancta N., intercede pro nobis. | Deprecare pro nobis Filium Dei.
+C Hæc Virgo sapiens * Et una de numero prudentum. || This is a wise virgin, * and one of the number of the careful.
+@sexta
+E Sap. 7 | Sapientia vincit malitiam: attingit ergo a fine usque ad finem fortiter, et disponit omnia suaviter. || Wisdom overcometh malice: she reacheth therefore from end to end mightily, and ordereth all things sweetly.
+R Diffusa est gratia in labiis tuis. | Propterea benedixit te Deus in æternum.
+C Pulchra facie * Et pulchrior fide, beata es, Virgo.
+@nona
+E 2 Cor. 11 | Fratres: Æmulor vos Dei æmulatione: despondi enim vos uni viro virginem castam exhibere Christo. || Brethren: I am jealous of you with the jealousy of God: for I have espoused you to one husband, that I may present you as a chaste virgin to Christ.
+R Specie tua et pulchritudine tua. | Intende, prospere procede, et regna.
+C Concupivit Rex speciem tuam: * Quia ipse est Dominus Deus tuus. || The King hath greatly desired thy beauty: * for he is the Lord thy God.
+
+= matr | 587–588 | a holy woman
+@tertia
+E Eccli. 51 | Confitebor tibi, Domine Rex, et collaudabo te Deum salvatorem meum. Confitebor nomini tuo, quoniam adjutor et protector factus es mihi, et liberasti corpus meum a perditione.
+R Sancta N., intercede pro nobis. | Deprecare pro nobis Filium Dei.
+C Diffusa est gratia in labiis tuis: * Propterea benedixit te Deus in æternum.
+@sexta
+E Eccli. 51 | Laudabo nomen tuum assidue et collaudabo illud in confessione: et exaudita est oratio mea.
+R Diffusa est gratia in labiis tuis. | Propterea benedixit te Deus in æternum.
+C Specie tua et pulchritudine tua: * Intende, prospere procede, et regna.
+@nona
+E Eccli. 51 | Liberasti me de perditione et eripuisti me de tempore iniquo: propterea confitebor et laudem dicam nomini tuo, Domine, Deus noster. || Thou hast delivered me from destruction, and hast saved me out of the evil time: therefore I will give thanks, and praise thy name, O Lord our God.
+R Specie tua et pulchritudine tua. | Intende, prospere procede, et regna.
+C Concupivit Rex speciem tuam: * Quia ipse est Dominus Deus tuus. || The King hath greatly desired thy beauty: * for he is the Lord thy God.
+

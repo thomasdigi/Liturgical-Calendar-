@@ -16,13 +16,13 @@ a line in the ROADMAP progress log. Places where the books are unclear say "chec
 | Mass: Proper (1954) | Every Mass of the book is in, from OCR; not yet proofread page by page; about 10 feasts and some Lent Sundays missing or partial |
 | Mass: calendar | Done (`ambrosian-day.js`): the date chooses the Mass on about 9 days in 10 |
 | Mass: Ordinary and Proper together ("Full Mass") | Not yet: the Ordinary and the Proper are separate parts |
-| Office: Prime, Terce, Sext, None | The ordinary weekday form (Diurnal 1882, pp. 1–27); Terce, Sext and None add the day's prayer, from the day's Vespers. Not yet: the Diurnal's own prayers for the Hours (Lent weekdays, the saints), and the proper short readings and responsories |
+| Office: Prime, Terce, Sext, None | The ordinary weekday form (Diurnal 1882, pp. 1–27); Terce, Sext and None add the day's prayers (of First Vespers: I, II, the last) and, on saints' days from a Common, the Common's short reading, responsory and chapter. Not yet: the Proper of the Season's own parts of these Hours (Sundays, Lent, feasts of the Lord) and the saints with their own (St Charles) |
 | Office: Vespers | Done for every day of the year: the weekdays, the Proper of the Season, the Proper of the Saints (all the saints with their own parts, Our Lady's feasts, the Archangels), the Commons, and 126 saints' own prayers, chosen by the date. Left: a few small own parts (see ROADMAP To check 79) |
 | Office: Compline | Done, with its seasonal forms, Good Friday and Easter Day |
 | Office: Matins and Lauds | Nothing: no source yet |
 | Office: calendar (which Office, first and second Vespers, commemorations) | Not yet |
 
-Rough measure (16 Dec, evening): the Mass is about 85% done; Vespers about 97%, Compline about 97%, Prime to None about 55% (the day's prayer is in; the Diurnal's own parts of the day are not), Matins and Lauds 0% (no source): the Office about 60%; the whole rite about 72%.
+Rough measure (16 Dec, night): the Mass is about 85% done; Vespers about 97%, Compline about 97%, Prime to None about 65% (the day's prayers and the Commons are in; the season's own parts are not), Matins and Lauds 0% (no source): the Office about 62%; the whole rite about 73%.
 
 ## The sources
 

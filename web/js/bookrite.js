@@ -160,7 +160,7 @@ async function withOrat(body, key) {
  *  "Orat. II" at Sext, "Orat. ult." at None): last evening's Vespers if they were today's First; else this evening's,
  *  unless they are tomorrow's First Vespers; else the day's own Office (St Stephen's, said after Christmas Vespers). */
 const LITTLE = ['tertia', 'sexta', 'nona'];
-let VIDX = null;
+let VIDX = null, HC = null;
 async function dayPrayer(parts, hour) {
   VIDX ??= fetch('ambrosian/vesp-index.json').then((r) => r.json()).catch(() => { VIDX = null; return {}; });
   const idx = await VIDX, has = (x) => parts.some(([id]) => id === x);
@@ -180,7 +180,7 @@ async function dayPrayer(parts, hour) {
     if (pr?.prayer) prayers.push([b.h.la, pr.prayer]);
   });
   const pick = hour === 'tertia' ? prayers[0] : hour === 'sexta' ? prayers[1] : prayers.at(-1);
-  return pick && { from: `${pick[0]} of the Vespers of ${part[1].en}`, prayer: pick[1] };
+  return pick && { from: `${pick[0]} of the Vespers of ${part[1].en}`, prayer: pick[1], common: v.id.match(/^vesp-c-([a-z]+)[12]$/)?.[1].replace(/^apostn$/, 'apost') };
 }
 
 /** Draw the rite's part on the day page. */
@@ -209,7 +209,14 @@ export async function renderBook() {
   if (plan?.orat) body = await withOrat(body, plan.orat);
   if (m === 'office' && dated(ed) && LITTLE.includes(part[0]) && VESPERS) {
     const d = await dayPrayer(ed.parts.filter(([id]) => id !== '§'), part[0]);
-    const at = body.findIndex((x) => x.h?.la === 'In Feriis');
+    let at = body.findIndex((x) => x.h?.la === 'In Feriis');
+    // A saint from the Common: the Common's short reading, responsory and chapter (web/ambrosian/hor-comm.json).
+    HC ??= fetch('ambrosian/hor-comm.json').then((r) => r.json()).catch(() => { HC = null; return {}; });
+    const c = d?.common && (await HC)[d.common];
+    if (c?.[part[0]] && at >= 0) body = [...body.slice(0, at), { h: { la: 'De Communi', en: `Of the Common of ${c.t}` } },
+      { rubric: { en: `On this day the short reading, the short responsory and the chapter are of the Common, in place of those above (Diurnal 1882, pp. ${c.p}):` } },
+      ...c[part[0]], ...body.slice(at)];
+    if (c?.[part[0]]) at = body.findIndex((x) => x.h?.la === 'In Feriis');
     if (d && at >= 0) body = [...body.slice(0, at), { h: { la: 'Oratio diei', en: 'The prayer of the day' } },
       { rubric: { en: `On this day, after ℣. Dominus vobiscum, the prayer of the day is said in place of the Sunday or ferial prayer: here ${d.from}, as the Diurnal (1882) says: at Terce the first prayer of First Vespers, at Sext the second, at None the last (check: on the weekdays of Lent the Diurnal gives Terce and Sext a prayer of their own).` } },
       { prayer: d.prayer }, ...body.slice(at)];
