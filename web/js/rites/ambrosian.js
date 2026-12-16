@@ -1308,5 +1308,11 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-s0526a', { la: 'S. Philippi Nerii Sacerd. et Conf., ad Vesperas I', en: 'St Philip Neri, Priest and Confessor, First Vespers' }, LV('vesp-s0526a')],
   ['vesp-s0526', { la: 'S. Philippi Nerii Sacerd. et Conf., ad Vesperas II', en: 'St Philip Neri, Priest and Confessor, Second Vespers' }, LV('vesp-s0526')],
   ['vesp-s0529', { la: 'SS. Sisinii, Martyrii et Alexandri MM.', en: 'Sts Sisinius, Martyrius and Alexander, Martyrs' }, LV('vesp-s0529')],
+  ['vesp-s0611a', { la: 'S. Barnabæ Apostoli, ad Vesperas I', en: 'St Barnabas, Apostle, First Vespers' }, LV('vesp-s0611a')],
+  ['vesp-s0611', { la: 'S. Barnabæ Apostoli, ad Vesperas II', en: 'St Barnabas, Apostle, Second Vespers' }, LV('vesp-s0611')],
+  ['vesp-s0615', { la: 'S. Viti Martyris', en: 'St Vitus, Martyr' }, LV('vesp-s0615')],
+  ['vesp-s0619a', { la: 'In Festo SS. Protasii et Gervasii MM., ad Vesperas I', en: 'Sts Protasius and Gervasius, Martyrs, First Vespers' }, LV('vesp-s0619a')],
+  ['vesp-s0619', { la: 'In Festo SS. Protasii et Gervasii MM., ad Vesperas II', en: 'Sts Protasius and Gervasius, Martyrs, Second Vespers' }, LV('vesp-s0619')],
+  ['vesp-s0622', { la: 'S. Juliani Martyris', en: 'St Julian, Martyr' }, LV('vesp-s0622')],
   // </vesp-year>
 ];

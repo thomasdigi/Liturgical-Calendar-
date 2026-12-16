@@ -1627,3 +1627,316 @@ A Nolite timere, pusillus grex, quia complacuit Patri vestro dare vobis regnum. 
 @ky
 @dv
 @end
+
+// St Barnabas, Apostle, 11 June (pp. 629–633).
+@def BARN0611_HYMN
+# Hymnus | Hymn
+Regis Supernæ Nuntio
+Laudes canamus Barnabæ,
+Qui missus urbem Numini,
+Urbique Numen attulit.
+Fundum paternum distrahit,
+Empturus agro sidera:
+Almoque plenus Spiritu
+Verbum revelat gentibus.
+Dum spargit ignes cælicos,
+Incendit aras dæmonum;
+Signisque et ore fulminans,
+Nomen Tonantis respuit.
+Sedes deinde gestiens
+Adit parentes Insubrum;
+Intrare sed diis negat
+Profana cultis mœnia:
+Qua semen admittit solum,
+Semen salutis injicit;
+Crucisque signa subrigens,
+Ascribit axi milites.
+Mox fonte sacro civium
+Submissa mergit tempora:
+Et primus aris immolat
+Cælestis Agni victimam.
+Nunc inter astra lumine
+Gaudens beato cælitum,
+Tuere quos fons et tuus
+Cinis sepultus consecrat.
+Patri, simulque Filio,
+Tibique, Sancte Spiritus,
+Sicut fuit, sit jugiter
+Sæclum per omne gloria.
+Amen.
+--
+~
+@dv
+@enddef
+@def BARN0611_RESP
+℟. Ministrantibus illis * Domino et jejunantibus dixit Spiritus Sanctus: * Segregate mihi Saulum et Barnabam in opus, ad quod assumpsi eos.
+@enddef
+@def BARN0611_RESPV
+℣. Barnabas erat vir bonus et plenus Spiritu Sancto et fide: * Segregate mihi Saulum et Barnabam in opus, ad quod assumpsi eos.
+--
+℟. As they were ministering * to the Lord, and fasting, the Holy Ghost said to them: * Separate Me Saul and Barnabas, for the work whereunto I have taken them.
+@enddef
+@def BARN0611_A1
+A Barnabas * vendidit agrum, et attulit pretium, et posuit ante pedes Apostolorum. | Barnabas * sold his land, and brought the price, and laid it at the feet of the Apostles.
+@enddef
+@def BARN0611_A1R
+A Barnabas vendidit agrum, et attulit pretium, et posuit ante pedes Apostolorum. | Barnabas sold his land, and brought the price, and laid it at the feet of the Apostles.
+@enddef
+@def BARN0611_REST
+# Antiphona et Psalmus 138 | Antiphon and Psalm 138
+A Audiebant * Barnabam et Paulum narrantes, quanta Deus fecisset signa et prodigia in gentibus per eos. | They heard * Barnabas and Paul telling what great signs and wonders God had wrought among the Gentiles by them.
+@ps 138
+@gp
+A Audiebant Barnabam et Paulum narrantes, quanta Deus fecisset signa et prodigia in gentibus per eos. | They heard Barnabas and Paul telling what great signs and wonders God had wrought among the Gentiles by them.
+@ky
+@dv
+@enddef
+@def BARN0611_MAG
+@maghead
+A Missus sum * Apostolus a Domino prædicare hominibus viam salutis. | ~
+@mag
+@gp
+A Missus sum Apostolus a Domino prædicare hominibus viam salutis. | ~
+@ky
+@dv
+@enddef
+
+= vesp-s0611a | S. Barnabæ Apostoli, ad Vesperas I | St Barnabas, Apostle, First Vespers | pp. 629–633 | eve
+@base vesp-c-apost1 own
+@replace Hymnus Psalmi
+@use BARN0611_HYMN
+# Responsorium cum Infantibus | Responsory with the Boys
+@use BARN0611_RESP
+℟. Ministrantibus illis Domino et jejunantibus dixit Spiritus Sanctus: segregate mihi Saulum et Barnabam in opus, ad quod assumpsi eos.
+@use BARN0611_RESPV
+℟. As they were ministering to the Lord, and fasting, the Holy Ghost said to them: separate Me Saul and Barnabas, for the work whereunto I have taken them.
+℣. Barnabas was a good man, and full of the Holy Ghost and of faith: * Separate Me Saul and Barnabas, for the work whereunto I have taken them.
+@dv
+@end
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+@use BARN0611_A1
+@ps 46
+@ps 133
+@ps 116
+@gp
+@use BARN0611_A1R
+@ky
+@dv
+@end
+@replace Antiphona_et_Psalmus_138 Oratio_II
+@use BARN0611_REST
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@use BARN0611_MAG
+@end
+@replace Psallenda Oratio_IV
+@use ELEV0514_PSALL
+@end
+
+= vesp-s0611 | S. Barnabæ Apostoli, ad Vesperas II | St Barnabas, Apostle, Second Vespers | p. 633 | day
+@base vesp-c-apost2 own
+! The Lucernarium and the antiphon in choir of the Common; the hymn and the Responsory of First Vespers, without the Boys; the rest as in First Vespers (p. 633).
+@replace Hymnus Psalmi
+@use BARN0611_HYMN
+# Responsorium in choro | Responsory in choir
+@use BARN0611_RESP
+@use BARN0611_RESPV
+℣. Barnabas was a good man, and full of the Holy Ghost and of faith: * Separate Me Saul and Barnabas, for the work whereunto I have taken them.
+@dv
+@end
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+@use BARN0611_A1
+@ps 18
+@ps 133
+@ps 116
+@gp
+@use BARN0611_A1R
+@ky
+@dv
+@end
+@replace Antiphona_et_Psalmus_138 Oratio_II
+@use BARN0611_REST
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@use BARN0611_MAG
+@end
+@replace Psallenda Oratio_IV
+@use ELEV0514_PSALL
+@end
+
+// St Vitus, Martyr, 15 June (p. 634): the Common of one Martyr, with his own Psallenda.
+= vesp-s0615 | S. Viti Martyris | St Vitus, Martyr | p. 634 | day
+@base vesp-c-mart2 own
+! Of the Common of one Martyr, except what follows (p. 634).
+@replace Psallenda Oratio_IV
+# Psallenda | Psallenda
+O quam beatus * Vitus in perpetuum, qui taliter promeruit a Domino accipere coronam indulgentiæ et triumphalem palmam martyrii.
+@use GPLA
+O quam beatus Vitus in perpetuum, qui taliter promeruit a Domino accipere coronam indulgentiæ et triumphalem palmam martyrii.
+--
+~
+
+@use SANCTI_TUI
+@dv
+@end
+
+// Sts Protasius and Gervasius, Martyrs, 19 June (pp. 637–643).
+@def PG0619_HYMN
+# Hymnus | Hymn
+Grates tibi, Jesu, novas
+Novi repertor muneris,
+Protasio, Gervasio,
+Cano, repertis fratribus.
+Piæ latebant hostiæ,
+Sed non latebat fons sacer:
+Latere sanguis non potest,
+Qui clamat ad Deum Patrem.
+Cælo refulgens gratia
+Artus revelavit sacros:
+Nequimus esse martyres,
+Sed invenimus Martyres.
+Hic quis requirat testium
+Voces, ubi factum est Fides?
+Sanatus impos mentium
+Opus fatetur Martyrum.
+Cæcus, recepto lumine,
+Mortis sacræ meritum probat:
+Severus est nomen viro,
+Usus minister publici.
+Ut Martyrum vestem attigit,
+Et ora tersit nubila,
+Lumen refulsit illico,
+Fugitque pulsa cæcitas.
+Soluta turba vinculis,
+Spiris draconum libera,
+Emissa totis urbibus,
+Domum redit cum gratia.
+Vetusta sæcla vidimus,
+Jactata semicinctia,
+Tactuque et umbra corporum
+Ægris salutem redditam.
+Patri, simulque Filio,
+Tibique Sancte Spiritus,
+Sicut fuit, sit jugiter
+Sæclum per omne gloria.
+Amen.
+--
+~
+@dv
+@enddef
+@def PG0619_A1
+A Plantati * in domo Domini, in atriis Dei nostri florebunt. | They that are planted * in the house of the Lord shall flourish in the courts of the house of our God.
+@enddef
+@def PG0619_A1R
+A Plantati in domo Domini, in atriis Dei nostri florebunt. | They that are planted in the house of the Lord shall flourish in the courts of the house of our God.
+@enddef
+@def PG0619_PSALL
+# Psallenda | Psallenda
+Sanctus Ambrosius * dixit: Gratias tibi, Domine Jesu; quod hoc tempore tales nobis Sanctorum Martyrum spiritus excitasti, quo Ecclesia tua præsidia majora desiderat. Cognoscant omnes quales ego propugnatores requiram, qui propugnare possint, impugnari non soleant.
+@use GPLA
+Sanctus Ambrosius dixit: Gratias tibi, Domine Jesu; quod hoc tempore tales nobis Sanctorum Martyrum spiritus excitasti, quo Ecclesia tua præsidia majora desiderat. Cognoscant omnes quales ego propugnatores requiram, qui propugnare possint, impugnari non soleant.
+--
+~
+
+@use SANCTI_TUI
+@dv
+@enddef
+
+= vesp-s0619a | In Festo SS. Protasii et Gervasii MM., ad Vesperas I | Sts Protasius and Gervasius, Martyrs, First Vespers | pp. 637–641 | eve
+@base vesp-c-martn1 own
+@replace Lucernarium Psalmi
+@copy vesp-c-apostn1 Lucernarium Hymnus
+@use PG0619_HYMN
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Hi sunt, * qui secuti sunt Domini mei Jesu Christi vestigia. Nihil terrenum, nihilque carnale concupiscentes, * Ad hoc pertingere meruerunt, ut Christi Martyres fierent.
+℟. Hi sunt, qui secuti sunt Domini mei Jesu Christi vestigia. Nihil terrenum, nihilque carnale concupiscentes, ad hoc pertingere meruerunt, ut Christi Martyres fierent.
+℣. Ecce quam bonum et quam jucundum, habitare fratres in unum. * Ad hoc pertingere meruerunt, ut Christi Martyres fierent.
+--
+~
+@dv
+@end
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+@use PG0619_A1
+@ps 91
+@ps 133
+@ps 116
+@gp
+@use PG0619_A1R
+@ky
+@dv
+@end
+@replace Antiphona_et_Psalmus_115 Oratio_II
+# Antiphona et Psalmus 132 | Antiphon and Psalm 132
+A Ecce * quam bonum est fratres habitare in unum usque in sæculum. | Behold * how good it is for brethren to dwell together in unity for ever.
+@ps 132
+@gp
+A Ecce quam bonum est fratres habitare in unum usque in sæculum. | Behold how good it is for brethren to dwell together in unity for ever.
+@ky
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@maghead
+A Dico autem vobis * amicis meis: Ne timeatis ab iis, qui occidunt corpus. | And I say to you, * My friends: Be not afraid of them who kill the body.
+@mag
+@gp
+A Dico autem vobis amicis meis: Ne timeatis ab iis, qui occidunt corpus. | And I say to you, My friends: Be not afraid of them who kill the body.
+@ky
+@dv
+@end
+@replace Psallenda Oratio_IV
+@use PG0619_PSALL
+@end
+
+= vesp-s0619 | In Festo SS. Protasii et Gervasii MM., ad Vesperas II | Sts Protasius and Gervasius, Martyrs, Second Vespers | pp. 642–643 | day
+@base vesp-c-martn2 own
+! The Lucernarium and the antiphon in choir of the Common of several Martyrs; the rest as below and as in First Vespers (p. 642).
+@replace Hymnus Psalmi
+@use PG0619_HYMN
+# Responsorium in choro | Responsory in choir
+℟. Hæc est * vera fraternitas, quæ numquam potuit violari certamine: qui effuso sanguine secuti sunt Dominum. * Contemnentes aulam regiam pervenerunt ad regna cælestia.
+℣. Hi sunt, qui monita mea secuti sunt; respuentes prædia et divitias, secuti sunt Domini mei Jesu Christi vestigia. * Contemnentes aulam regiam pervenerunt ad regna cælestia.
+--
+℟. Theirs is a brotherhood indeed, * whose tie no storms availed to sever: together they followed the Lord in the shedding of their blood. * Together they set at nought the Royal Palace; together they attained unto the kingdom of heaven.
+℣. These are they who followed My counsels; despising lands and riches, they followed the footsteps of my Lord Jesus Christ. * Together they set at nought the Royal Palace; together they attained unto the kingdom of heaven.
+@dv
+@end
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+@use PG0619_A1
+@ps 32
+@ps 133
+@ps 116
+@gp
+@use PG0619_A1R
+@ky
+@dv
+@end
+@replace Antiphona_et_Psalmus_32 Oratio_II
+# Antiphona et Psalmus 127 | Antiphon and Psalm 127
+A Fratres mei * et amici mei, venite ad regnum Patris mei: dicit Dominus. | ~
+@ps 127
+@gp
+A Fratres mei et amici mei, venite ad regnum Patris mei: dicit Dominus. | ~
+@ky
+@dv
+@end
+@replace Psallenda Oratio_IV
+@use PG0619_PSALL
+@end
+
+// St Julian, Martyr, 22 June (pp. 643–644): one Vespers, the Common of one Martyr with his own Responsory.
+= vesp-s0622 | S. Juliani Martyris | St Julian, Martyr | pp. 643–644 | day
+@base vesp-c-mart2 own
+! Of the Common of one Martyr, except what follows (p. 643).
+@replace Responsorium_in_choro Psalmi
+# Responsorium in choro | Responsory in choir
+℟. Domine, * Deus virtutum, * Beatus homo qui sperat in te.
+℣. Domine, Deus virtutum, exaudi precem meam: auribus percipe, Deus Jacob: protector noster, aspice, Deus, et respice. * Beatus homo qui sperat in te.
+--
+℟. O Lord, * God of hosts, * Blessed is the man that trusteth in You.
+℣. O Lord God of hosts, hear my prayer: give ear, O God of Jacob: behold, O God our protector, and look. * Blessed is the man that trusteth in You.
+@dv
+@end
