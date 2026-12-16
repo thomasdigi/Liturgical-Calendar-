@@ -17,12 +17,12 @@ a line in the ROADMAP progress log. Places where the books are unclear say "chec
 | Mass: calendar | Done (`ambrosian-day.js`): the date chooses the Mass on about 9 days in 10 |
 | Mass: Ordinary and Proper together ("Full Mass") | Not yet: the Ordinary and the Proper are separate parts |
 | Office: Prime, Terce, Sext, None | The ordinary weekday form only (Diurnal 1882, pp. 1–27); no proper of the day |
-| Office: Vespers | The seven weekdays, and the whole Proper of the Season from the Vesperal 1939 (Advent to Christ the King, 145 Offices), chosen by the date; the Saints and Commons not yet |
+| Office: Vespers | The seven weekdays, the whole Proper of the Season, the great feasts of the saints, the Commons, and the saints' own prayers (125 saints), chosen by the date. Not yet: the other parts of about 40 saints who have more than prayers, Our Lady's lesser feasts and the Archangels |
 | Office: Compline | Done, with its seasonal forms |
 | Office: Matins and Lauds | Nothing: no source yet |
 | Office: calendar (which Office, first and second Vespers, commemorations) | Not yet |
 
-Rough measure (15 Dec, evening): the Mass is about 85% done, the Office about 60%, the whole rite about 70%.
+Rough measure (16 Dec): the Mass is about 85% done; Vespers about 85%, Compline about 90%, Prime to None about 40% (no proper of the day), Matins and Lauds 0% (no source): the Office about 55%; the whole rite about 70%.
 
 ## The sources
 
