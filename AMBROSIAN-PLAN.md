@@ -13,7 +13,7 @@ a line in the ROADMAP progress log. Places where the books are unclear say "chec
 | Part | State |
 |---|---|
 | Mass: Ordinary (1954) | Done, read from the page images |
-| Mass: Proper (1954) | Every Mass of the book is in, from OCR; not yet proofread page by page; every day of the year has its Mass (16 Dec); a few Masses lack their opening chant or prayer from the scan; scan noise cleaned 16 Dec (about 600 blocks still need the page images) |
+| Mass: Proper (1954) | Every Mass of the book is in, from OCR; not yet proofread page by page; every day of the year has its Mass (16 Dec); a few Masses lack their opening chant or prayer from the scan; scan noise cleaned 16 Dec, openings read from the page images (about 100 texts still open oddly, mostly rubric scraps) |
 | Mass: calendar | Done (`ambrosian-day.js`): the date chooses the Mass on about 9 days in 10 |
 | Mass: Ordinary and Proper together ("Full Mass") | Not yet: the Ordinary and the Proper are separate parts |
 | Office: Prime, Terce, Sext, None | The ordinary weekday form (Diurnal 1882, pp. 1–27); Terce, Sext and None add the day's prayers (of First Vespers: I, II, the last) and, on saints' days from a Common, the Common's short reading, responsory and chapter. Not yet: the Proper of the Season's own parts of these Hours (Sundays, Lent, feasts of the Lord) and the saints with their own (St Charles) |
