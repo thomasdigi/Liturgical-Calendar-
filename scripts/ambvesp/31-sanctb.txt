@@ -1940,3 +1940,281 @@ A Fratres mei et amici mei, venite ad regnum Patris mei: dicit Dominus. | ~
 ℣. O Lord God of hosts, hear my prayer: give ear, O God of Jacob: behold, O God our protector, and look. * Blessed is the man that trusteth in You.
 @dv
 @end
+
+// St Thomas, Apostle, 3 July (pp. 659–660): the Common of an Apostle, with his own antiphon at the Magnificat and
+// Psallenda.
+@def THOM0703_TAIL
+@maghead
+A Quia vidisti me, * Thoma, credidisti: beati qui non viderunt, et crediderunt, dicit Dominus. | Because you have seen Me, * Thomas, you have believed: blessed are they that have not seen, and have believed, says the Lord.
+@mag
+@gp
+A Quia vidisti me, Thoma, credidisti: beati qui non viderunt, et crediderunt, dicit Dominus. | Because you have seen Me, Thomas, you have believed: blessed are they that have not seen, and have believed, says the Lord.
+@ky
+@dv
+@enddef
+@def THOM0703_PSALL
+# Psallenda | Psallenda
+Misi digitum meum * in fixuram clavorum, et manus meas in latus ejus. Dixi: Dominus meus et Deus meus.
+@use GPLA
+Misi digitum meum in fixuram clavorum, et manus meas in latus ejus. Dixi: Dominus meus et Deus meus.
+--
+I put my finger * into the print of the nails, and my hands into His side. I said: My Lord and my God.
+@use GPEN
+I put my finger into the print of the nails, and my hands into His side. I said: My Lord and my God.
+
+@use SANCTI_TUI
+@dv
+@enddef
+= vesp-s0703a | S. Thomæ Apostoli, ad Vesperas I | St Thomas, Apostle, First Vespers | pp. 659–660 | eve
+@base vesp-c-apost1 own
+! Of the Common of an Apostle, except what follows; the Psallenda “Misi digitum” without Hallelujah (p. 660).
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@use THOM0703_TAIL
+@end
+@replace Psallenda Oratio_IV
+@use THOM0703_PSALL
+@end
+= vesp-s0703 | S. Thomæ Apostoli, ad Vesperas II | St Thomas, Apostle, Second Vespers | pp. 659–660 | day
+@base vesp-c-apost2 own
+! Of the Common of an Apostle, except what follows; the Psallenda “Misi digitum” without Hallelujah (p. 660).
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@use THOM0703_TAIL
+@end
+@replace Psallenda Oratio_IV
+@use THOM0703_PSALL
+@end
+
+// Sts Cyril and Methodius, Bishops and Confessors, 6 July (pp. 661–663).
+@def CM0706_HYMN
+# Hymnus | Hymn
+Lux, o decora patriæ,
+Slavisque amica gentibus,
+Salvete, Fratres: annuo
+Vos efferemus cantico.
+Quos Roma plaudens excipit
+Complexa mater filios
+Auget corona Præsulum
+Novoque firmat robore.
+Terra ad usque barbaras
+Inferre Christum pergitis;
+Quot vanus error luserat,
+Almo repletis lumine.
+Noxis soluta pectora
+Ardor supernus abripit:
+Mutatur horror veprium
+In sanctitatis flosculos.
+Et nunc serena Cælitum
+Locati in aula, supplici
+Adeste voto: Slavicas
+Servate gentes Numini.
+Errore mersos unicum
+Ovile Christi congreget;
+Factis avitis æmula
+Fides virescat pulchrior.
+Tu nos, beata Trinitas,
+Cælesti amore concita,
+Patrumque natus inclyta
+Da persequi vestigia.
+Amen.
+--
+O lovely light of fatherland!
+Kind beacon to Slavonic race,
+Brothers, all hail! your festival
+With yearly canticle we grace.
+Whom Rome applauding did receive,
+As mother doth her sons embrace,
+With pontiff's mitre deck your brows,
+Gird with new strength, new toil to face.
+To far-off barb'rous lands ye hie,
+Knowledge and love of Christ to bear;
+Whom error vain had long deceived,
+Ye now with light replenish fair.
+In hearts unfettered from the grasp
+Of ill, doth heav'nly ardour glow;
+Where horrid thorns the land devoured,
+The flowers of holiness now grow.
+At length in heav'nly court enthroned,
+Ye rest securely; as we pray,
+Oh, hear our cry: the Slavic race
+Vouchsafe from God may never stray.
+All wanderers plunged in errors dark
+May Christ's one fold to union bring;
+While emulous of ancestral deeds
+May faith to new-born beauty spring.
+Do thou, O blissful Trinity,
+Inflame us with thy heav'nly fires,
+And grant the sons may ever tread
+The noble footsteps of their sires.
+Amen.
+@dv
+@enddef
+@def CM0706_TAIL
+@maghead
+A O quam speciosi pedes * evangelizantium pacem, evangelizantium bona, dicentium Sion: Regnabit Deus tuus. | How beautiful are the feet * of them that preach the gospel of peace, that bring glad tidings of good things, that say to Sion: Your God shall reign.
+@mag
+@gp
+A O quam speciosi pedes evangelizantium pacem, evangelizantium bona, dicentium Sion: Regnabit Deus tuus. | How beautiful are the feet of them that preach the gospel of peace, that bring glad tidings of good things, that say to Sion: Your God shall reign.
+@ky
+@dv
+@enddef
+@def CM0706_PSALL
+# Psallenda | Psallenda
+Isti sunt * viri sancti quos elegit Dominus in caritate non ficta, et dedit illis gratiam sempiternam.
+@use GPLA
+Isti sunt viri sancti quos elegit Dominus in caritate non ficta, et dedit illis gratiam sempiternam.
+--
+These are holy men, * whom the Lord hath chosen in love unfeigned, and hath given them grace everlasting.
+@use GPEN
+These are holy men, whom the Lord hath chosen in love unfeigned, and hath given them grace everlasting.
+
+@use SANCTI_TUI
+@dv
+@enddef
+
+= vesp-s0706a | SS. Cyrilli et Methodii, Pont. et Conf., ad Vesperas I | Sts Cyril and Methodius, Bishops and Confessors, First Vespers | pp. 661–663 | eve
+@base vesp-c-pont1 own
+! The Responsory with the Boys is “Sapientia justum” of the Common (p. 472), said of two (“justos… liberavit eos”); the psalms as in the Common of a Bishop and Confessor (p. 473).
+@replace Lucernarium Psalmi
+@copy vesp-c-apostn1 Lucernarium Hymnus
+@use CM0706_HYMN
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Sapientia * justos deduxit in viam rectam, * Et a pereuntibus impiis liberavit eos Dominus.
+℟. Sapientia justos deduxit in viam rectam, et a pereuntibus impiis liberavit eos Dominus.
+℣. Justi autem, si morte aliqua præoccupati fuerint, in refrigerio erunt. * Et a pereuntibus impiis liberavit eos Dominus.
+--
+~
+@dv
+@end
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+A Sacerdotes tui * induantur justitiam, et sancti tui exsultent. | Let Your priests * be clothed with justice, and let Your saints rejoice.
+! The antiphon is given only by its opening words, “Sacerdotes tui” (p. 483): check.
+@ps 114
+@ps 133
+@ps 116
+@gp
+A Sacerdotes tui induantur justitiam, et sancti tui exsultent. | Let Your priests be clothed with justice, and let Your saints rejoice.
+@ky
+@dv
+@end
+@replace Antiphona_et_Psalmus_115 Oratio_II
+# Antiphona et Psalmus 115 | Antiphon and Psalm 115
+A Pretiosa * in conspectu Domini mors sanctorum ejus. | Precious * in the sight of the Lord is the death of His saints.
+@ps 115
+@gp
+A Pretiosa in conspectu Domini mors sanctorum ejus. | Precious in the sight of the Lord is the death of His saints.
+@ky
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@use CM0706_TAIL
+@end
+@replace Psallenda Oratio_IV
+@use CM0706_PSALL
+@end
+
+= vesp-s0706 | SS. Cyrilli et Methodii, Pont. et Conf., ad Vesperas II | Sts Cyril and Methodius, Bishops and Confessors, Second Vespers | p. 663 | day
+@base vesp-c-pont2 own
+! The Responsory and the rest of the Common of a Bishop and Confessor, except the prayers, the antiphon at the Magnificat and the Psallenda, as in First Vespers (p. 663).
+@replace Lucernarium Responsorium_in_choro
+@copy vesp-s1228 Lucernarium Antiphona_in_choro
+# Antiphona in choro | Antiphon in choir
+A Justi epulentur, * exultent in conspectu Dei, delectentur in lætitia tua, Domine. | Let the just feast, * and rejoice before God: and be delighted with gladness, O Lord.
+@dv
+@use CM0706_HYMN
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@use CM0706_TAIL
+@end
+@replace Psallenda Oratio_IV
+@use CM0706_PSALL
+@end
+
+= vesp-s0712a | SS. Naboris et Felicis Martyrum, ad Vesperas I | Sts Nabor and Felix, Martyrs, First Vespers | pp. 664–668 | eve
+@base vesp-c-martn1 own
+@replace Lucernarium Psalmi
+@copy vesp-c-apostn1 Lucernarium Hymnus
+@use VICT0508_HYMN
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Interrogavi Angelum, * dicens: Quis est iste, qui Sanctis dedit coronam? Et dixit mihi: * Filius Dei est, quem confessi sunt in sæcula.
+℣. In conspectu Agni steterunt ante thronum, et palmæ in manibus eorum. Clamabant voce magna, dicentes: * Filius Dei est, quem confessi sunt in sæcula.
+--
+~
+@dv
+@end
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+A Transierunt * de gente in gentem, et de regno ad populum alterum. | They passed * from nation to nation, and from one kingdom to another people.
+@ps 104
+@ps 133
+@ps 116
+@gp
+A Transierunt de gente in gentem, et de regno ad populum alterum. | They passed from nation to nation, and from one kingdom to another people.
+@ky
+@dv
+@end
+@replace Antiphona_et_Psalmus_115 Oratio_II
+# Antiphona et Psalmus 125 | Antiphon and Psalm 125
+A Venientes * venient in exultatione, portantes manipulos suos. | Coming * they shall come with joyfulness, carrying their sheaves.
+@ps 125
+@gp
+A Venientes venient in exultatione, portantes manipulos suos. | Coming they shall come with joyfulness, carrying their sheaves.
+@ky
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@maghead
+A Vos amici mei estis, * si feceritis quæ præcipio vobis. | You are My friends, * if you do the things that I command you.
+@mag
+@gp
+A Vos amici mei estis, si feceritis quæ præcipio vobis. | You are My friends, if you do the things that I command you.
+@ky
+@dv
+@end
+@replace Psallenda Oratio_IV
+# Psallenda | Psallenda
+Psallite Domino, * Sancti ejus, et confitemini memoriæ sanctitatis ejus.
+@use GPLA
+Psallite Domino, Sancti ejus, et confitemini memoriæ sanctitatis ejus.
+--
+Sing to the Lord, * O you His saints: and give praise to the memory of His holiness.
+@use GPEN
+Sing to the Lord, O you His saints: and give praise to the memory of His holiness.
+
+@use SANCTI_TUI
+@dv
+@end
+
+= vesp-s0712 | SS. Naboris et Felicis Martyrum, ad Vesperas II | Sts Nabor and Felix, Martyrs, Second Vespers | pp. 669–670 | day
+@base vesp-c-martn2 own
+@replace Hymnus Psalmi
+@use VICT0508_HYMN
+# Responsorium in choro | Responsory in choir
+℟. Isti sunt * Mauri genere, et Sanctorum cives: incolæ terræ, sed Christi sunt domestici. * Omnipotens Dominus gloriosi martyrii triumpho coronavit eos.
+℣. Victor, Nabor, Felix, gloriosi milites Christi, quos Ecclesiæ sociavit fides: hos fideliter concertantes. * Omnipotens Dominus gloriosi martyrii triumpho coronavit eos.
+--
+~
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@maghead
+A Mauri quidem genere, * sed nostri cives: incolæ terræ, sed Christi domestici. | ~
+@mag
+@gp
+A Mauri quidem genere, sed nostri cives: incolæ terræ, sed Christi domestici. | ~
+@ky
+@dv
+@end
+@replace Psallenda Oratio_IV
+# Psallenda | Psallenda
+Vos, * qui aliquando eratis longe, facti estis prope in sanguine Agni. Jam non estis hospites, nec peregrini: sed estis cives Sanctorum et domestici Dei.
+@use GPLA
+Vos, qui aliquando eratis longe, facti estis prope in sanguine Agni. Jam non estis hospites, nec peregrini: sed estis cives Sanctorum et domestici Dei.
+--
+You, * who some time were afar off, are made nigh by the blood of the Lamb. Now you are no more strangers and foreigners: but you are fellow citizens with the saints, and the domestics of God.
+@use GPEN
+You, who some time were afar off, are made nigh by the blood of the Lamb. Now you are no more strangers and foreigners: but you are fellow citizens with the saints, and the domestics of God.
+
+@use SANCTI_TUI
+@dv
+@end

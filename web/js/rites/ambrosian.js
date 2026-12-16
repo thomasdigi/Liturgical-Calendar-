@@ -1314,5 +1314,11 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-s0619a', { la: 'In Festo SS. Protasii et Gervasii MM., ad Vesperas I', en: 'Sts Protasius and Gervasius, Martyrs, First Vespers' }, LV('vesp-s0619a')],
   ['vesp-s0619', { la: 'In Festo SS. Protasii et Gervasii MM., ad Vesperas II', en: 'Sts Protasius and Gervasius, Martyrs, Second Vespers' }, LV('vesp-s0619')],
   ['vesp-s0622', { la: 'S. Juliani Martyris', en: 'St Julian, Martyr' }, LV('vesp-s0622')],
+  ['vesp-s0703a', { la: 'S. Thomæ Apostoli, ad Vesperas I', en: 'St Thomas, Apostle, First Vespers' }, LV('vesp-s0703a')],
+  ['vesp-s0703', { la: 'S. Thomæ Apostoli, ad Vesperas II', en: 'St Thomas, Apostle, Second Vespers' }, LV('vesp-s0703')],
+  ['vesp-s0706a', { la: 'SS. Cyrilli et Methodii, Pont. et Conf., ad Vesperas I', en: 'Sts Cyril and Methodius, Bishops and Confessors, First Vespers' }, LV('vesp-s0706a')],
+  ['vesp-s0706', { la: 'SS. Cyrilli et Methodii, Pont. et Conf., ad Vesperas II', en: 'Sts Cyril and Methodius, Bishops and Confessors, Second Vespers' }, LV('vesp-s0706')],
+  ['vesp-s0712a', { la: 'SS. Naboris et Felicis Martyrum, ad Vesperas I', en: 'Sts Nabor and Felix, Martyrs, First Vespers' }, LV('vesp-s0712a')],
+  ['vesp-s0712', { la: 'SS. Naboris et Felicis Martyrum, ad Vesperas II', en: 'Sts Nabor and Felix, Martyrs, Second Vespers' }, LV('vesp-s0712')],
   // </vesp-year>
 ];

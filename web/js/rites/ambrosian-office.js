@@ -212,7 +212,6 @@ const saintOf = (t) => {
 
 /** The saints whose Vespers in the book have more of their own than prayers (antiphons, hymn…): MMDD → pages. */
 const FULLER = {
-  '0706': 'p. 661', '0712': 'p. 664',
   '0723': 'p. 679', '0728': 'p. 685', '0731': 'p. 693', '0810': 'p. 701', '0813': 'p. 711', '0824': 'p. 721',
   '0828': 'p. 725', '0922': 'p. 749', '1029': 'p. 779', '1110': 'p. 797',
 };
