@@ -1288,5 +1288,17 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-s0121', { la: 'S. Agnetis Virg. et Mart., ad Vesperas II', en: 'St Agnes, Virgin and Martyr, Second Vespers' }, LV('vesp-s0121')],
   ['vesp-s0122a', { la: 'S. Vincentii Levitæ et Mart., ad Vesperas I', en: 'St Vincent, Deacon and Martyr, First Vespers' }, LV('vesp-s0122a')],
   ['vesp-s0122', { la: 'S. Vincentii Levitæ et Mart., ad Vesperas II', en: 'St Vincent, Deacon and Martyr, Second Vespers' }, LV('vesp-s0122')],
+  ['vesp-s0124a', { la: 'SS. Babylæ Episc. et trium Puerorum Martyrum, ad Vesperas I', en: 'Sts Babylas, Bishop, and the three Boys, Martyrs, First Vespers' }, LV('vesp-s0124a')],
+  ['vesp-s0125a', { la: 'In Conversione S. Pauli Apost., ad Vesperas I', en: 'The Conversion of St Paul, First Vespers' }, LV('vesp-s0125a')],
+  ['vesp-s0125', { la: 'In Conversione S. Pauli Apost., ad Vesperas II', en: 'The Conversion of St Paul, Second Vespers' }, LV('vesp-s0125')],
+  ['vesp-s0131', { la: 'S. Julii Sacerd. et Conf.', en: 'St Julius, Priest and Confessor' }, LV('vesp-s0131')],
+  ['vesp-s0205a', { la: 'S. Agathæ Virg. et Mart., ad Vesperas I', en: 'St Agatha, Virgin and Martyr, First Vespers' }, LV('vesp-s0205a')],
+  ['vesp-s0205', { la: 'S. Agathæ Virg. et Mart., ad Vesperas II', en: 'St Agatha, Virgin and Martyr, Second Vespers' }, LV('vesp-s0205')],
+  ['vesp-s0222a', { la: 'In Festo Cathedræ S. Petri Antiochiæ, ad Vesperas I', en: 'The Chair of St Peter at Antioch, First Vespers' }, LV('vesp-s0222a')],
+  ['vesp-s0222', { la: 'In Festo Cathedræ S. Petri Antiochiæ, ad Vesperas II', en: 'The Chair of St Peter at Antioch, Second Vespers' }, LV('vesp-s0222')],
+  ['vesp-s0414a', { la: 'S. Justini Martyris, ad Vesperas I', en: 'St Justin, Martyr, First Vespers' }, LV('vesp-s0414a')],
+  ['vesp-s0414', { la: 'S. Justini Martyris, ad Vesperas II', en: 'St Justin, Martyr, Second Vespers' }, LV('vesp-s0414')],
+  ['vesp-s0508a', { la: 'In Festo S. Victoris Martyris, ad Vesperas I', en: 'St Victor, Martyr, First Vespers' }, LV('vesp-s0508a')],
+  ['vesp-s0508', { la: 'In Festo S. Victoris Martyris, ad Vesperas II', en: 'St Victor, Martyr, Second Vespers' }, LV('vesp-s0508')],
   // </vesp-year>
 ];
