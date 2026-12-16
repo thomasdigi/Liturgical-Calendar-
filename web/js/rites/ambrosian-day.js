@@ -20,14 +20,14 @@ const sundayFrom = (t) => t + ((7 - new Date(t).getUTCDay()) % 7) * DAY;
 const mmdd = (t) => { const d = new Date(t); return String(d.getUTCMonth() + 1).padStart(2, '0') + String(d.getUTCDate()).padStart(2, '0'); };
 
 const SUN_EPI = ['amb-145', 'epiphania-2', 'epiphania-3', 'amb-25', 'amb-26', 'amb-27'];
-const SUN_PENT = [null, 'amb-85', 'amb-86', 'amb-88', 'amb-89', 'amb-90', 'amb-91', 'amb-92', 'amb-93', 'amb-94', 'amb-95', null, 'amb-96', 'amb-97', 'amb-98'];
+const SUN_PENT = [null, 'amb-85', 'amb-86', 'amb-88', 'amb-89', 'amb-90', 'amb-91', 'amb-92', 'amb-93', 'amb-94', 'amb-95', 'amb-95-1', 'amb-96', 'amb-97', 'amb-98', 'amb-98-1'];
 const LENT = [ // weeks 1–6 of Lent, Sunday to Saturday (Friday: no Mass in Ambrosian Lent)
-  [null, 'amb-31', 'amb-32', 'amb-33', 'amb-34', 'FRI', 'amb-35'],
-  [null, null, 'amb-36', 'amb-37', 'amb-38', 'FRI', 'amb-39'],
-  ['amb-40', 'amb-41', 'amb-42', 'amb-43', 'amb-44', 'FRI', null],
+  ['amb-30-1', 'amb-31', 'amb-32', 'amb-33', 'amb-34', 'FRI', 'amb-35'],
+  ['amb-35-1', 'amb-35-2', 'amb-36', 'amb-37', 'amb-38', 'FRI', 'amb-39'],
+  ['amb-40', 'amb-41', 'amb-42', 'amb-43', 'amb-44', 'FRI', 'amb-44-1'],
   ['amb-45', 'amb-46', 'amb-47', 'amb-48', 'amb-49', 'FRI', 'amb-50'],
   ['amb-51', 'amb-52', 'amb-53', 'amb-54', 'amb-55', 'FRI', 'amb-56'],
-  [null, 'amb-57', 'amb-58', 'amb-59', 'amb-60', 'amb-393', 'amb-394'],
+  ['amb-56-1', 'amb-57', 'amb-58', 'amb-59', 'amb-60', 'amb-393', 'amb-394'],
 ];
 const LENT_NAMES = ['Dominica I in Quadragesima', 'Dominica II in Quadragesima, de Samaritana', '', '', '', 'Dominica in Ramis Palmarum'];
 const LENT_WEEK = ['I', 'II', 'III', 'IV', 'V'];
@@ -88,10 +88,11 @@ function seasonOf(t) {
   if (days === 38) return { id: 'amb-78', priv: true };
   if (days === 39) return { id: 'amb-79', priv: true };
   if (days >= 43 && days <= 45) return { id: ['amb-80', 'amb-81', 'amb-82'][days - 43], priv: true };
-  if (days >= 40 && days < 48) return sunday ? { id: null, name: 'Dominica post Ascensionem', sunday } : { id: 'amb-79', feria: true };
+  if (days >= 40 && days < 48) return sunday ? { id: 'amb-79-1', sunday } : { id: 'amb-79', feria: true };
   if (days === 48) return { id: 'amb-83', priv: true };
   if (days >= 49 && days < 56) return { id: 'amb-84', priv: true, sunday, feria: !sunday };
-  if (days === 60) return { id: null, name: 'Corpus Domini', priv: true, check: true };
+  if (days === 56) return { id: 'amb-84-1', sunday, priv: true, alt: 'amb-85' };
+  if (days === 60) return { id: 'amb-85-1', priv: true };
   if (days === 68) return { id: 'amb-87', priv: false, lordFeast: true };
   // After Pentecost: until the Beheading of St John (29 Aug), then after it until October, the Sundays of October, after the Dedication.
   const decoll1 = sundayFrom(utc(y, 8, 30)), oct1 = sundayFrom(utc(y, 10, 1)), ded = oct1 + 14 * DAY;
