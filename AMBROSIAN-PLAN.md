@@ -16,13 +16,13 @@ a line in the ROADMAP progress log. Places where the books are unclear say "chec
 | Mass: Proper (1954) | Every Mass of the book is in, from OCR; not yet proofread page by page; about 10 feasts and some Lent Sundays missing or partial |
 | Mass: calendar | Done (`ambrosian-day.js`): the date chooses the Mass on about 9 days in 10 |
 | Mass: Ordinary and Proper together ("Full Mass") | Not yet: the Ordinary and the Proper are separate parts |
-| Office: Prime, Terce, Sext, None | The ordinary weekday form only (Diurnal 1882, pp. 1–27); no proper of the day |
-| Office: Vespers | The seven weekdays, the whole Proper of the Season, the great feasts of the saints, the Commons, and the saints' own prayers (125 saints), chosen by the date. Not yet: the other parts of about 40 saints who have more than prayers, Our Lady's lesser feasts and the Archangels |
-| Office: Compline | Done, with its seasonal forms |
+| Office: Prime, Terce, Sext, None | The ordinary weekday form (Diurnal 1882, pp. 1–27); Terce, Sext and None add the day's prayer, from the day's Vespers. Not yet: the Diurnal's own prayers for the Hours (Lent weekdays, the saints), and the proper short readings and responsories |
+| Office: Vespers | Done for every day of the year: the weekdays, the Proper of the Season, the Proper of the Saints (all the saints with their own parts, Our Lady's feasts, the Archangels), the Commons, and 126 saints' own prayers, chosen by the date. Left: a few small own parts (see ROADMAP To check 79) |
+| Office: Compline | Done, with its seasonal forms, Good Friday and Easter Day |
 | Office: Matins and Lauds | Nothing: no source yet |
 | Office: calendar (which Office, first and second Vespers, commemorations) | Not yet |
 
-Rough measure (16 Dec): the Mass is about 85% done; Vespers about 85%, Compline about 90%, Prime to None about 40% (no proper of the day), Matins and Lauds 0% (no source): the Office about 55%; the whole rite about 70%.
+Rough measure (16 Dec, evening): the Mass is about 85% done; Vespers about 97%, Compline about 97%, Prime to None about 55% (the day's prayer is in; the Diurnal's own parts of the day are not), Matins and Lauds 0% (no source): the Office about 60%; the whole rite about 72%.
 
 ## The sources
 
@@ -54,7 +54,7 @@ Rough measure (16 Dec): the Mass is about 85% done; Vespers about 85%, Compline 
 - **B2. Vespers for the whole year** from the Vesperal (1939), checked against the Diurnal (1882): first the Proper of the Season (Advent to the last Sunday after the Dedication), then the Saints, then the Commons. *Done 15 Dec:* the whole of Advent (pp. 49–89, with the ferias de Exceptato), and Christmas Eve and Day; the Christmas season to the Purification (pp. 99–180), from source files in scripts/ambvesp/, chosen by the date; Septuagesima, Lent, the Annunciation and Holy Week to Good Friday (pp. 180–284), chosen by the date. Still missing in that part: the saints that take the Common (Martinian, 3 Jan; Faustinus and Jovita, 4 Jan).
 - **B3. Prime to None for the whole year**: the proper *epistolellae*, short responsories and prayers from the Diurnal.
 - **B4. The Office calendar**: which Office each day, first and second Vespers and which gives way, commemorations, the Saturday Office of Our Lady, the ferias de Exceptato, Holy Week. Rules from the Calendarium (1864/1868) and Maraschi, checked against the 2021 calendar.
-- **B5. Compline**: the proper changes on feasts and in seasons (already partly in).
+- **B5. Compline**: the proper changes on feasts and in seasons. *Done 16 Dec* (the feasts' short form, Lent, Good Friday, Easter, the anthems of Our Lady).
 - **B6. Matins and Lauds**, when the Breviary comes (see "Missing").
 - **B7. The Office of the Dead**, when its PDF comes.
 

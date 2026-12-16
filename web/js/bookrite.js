@@ -156,6 +156,33 @@ async function withOrat(body, key) {
   return body;
 }
 
+/** Terce, Sext and None take the day's prayer from its Vespers (the Diurnal's "Oratio de Vesperis"): this evening's,
+ *  unless they are tomorrow's First Vespers; then last evening's, if they were today's First Vespers. */
+const LITTLE = ['tertia', 'sexta', 'nona'];
+let VIDX = null;
+async function dayPrayer(parts) {
+  VIDX ??= fetch('ambrosian/vesp-index.json').then((r) => r.json()).catch(() => { VIDX = null; return {}; });
+  const idx = await VIDX, has = (x) => parts.some(([id]) => id === x);
+  const eve = (id) => id === 'vesp-nat1' || idx[id]?.[2] === 'eve';
+  let v = VESPERS(state.date, has);
+  if (eve(v.id)) {
+    const p = VESPERS(new Date(Date.parse(state.date) - 864e5).toISOString().slice(0, 10), has);
+    // or else the day's own Office (St Stephen's, said after Christmas Vespers)
+    const mine = `vesp-s${state.date.slice(5, 7)}${state.date.slice(8)}`;
+    v = eve(p.id) ? p : has(mine) ? { id: mine } : null;
+  }
+  if (!v || /^vesp-\d$/.test(v.id)) return null;
+  const part = parts.find(([id]) => id === v.id);
+  // A saint: the first of their own prayers (the Common's, said with "N.", only where the book gives none).
+  const o = v.orat && (await (ORAT ??= fetch('ambrosian/vesp-orat.json').then((r) => r.json()).catch(() => ({}))))[v.orat];
+  const own = o && (o.I ?? o.II ?? o.III ?? o.IV);
+  if (own) return { from: `the Vespers of ${o.t} (Liber Vesperalis, p. ${o.p})`, prayer: own };
+  const body = await part[2]().catch(() => []);
+  const i = body.findIndex((b) => b.h?.la === 'Oratio I');
+  const pr = i < 0 ? null : body.slice(i + 1).find((b) => b.prayer && !b.prayer.la.startsWith('℣'));
+  return pr && { from: `the Vespers of ${part[1].en}`, prayer: pr.prayer };
+}
+
 /** Draw the rite's part on the day page. */
 export async function renderBook() {
   await loadRites();
@@ -180,6 +207,13 @@ export async function renderBook() {
     ? await part[2]().catch(() => [{ rubric: { en: 'This text could not be loaded. Check your connection.' } }]) : part[2];
   if (plan?.from) body = body.slice(plan.from);
   if (plan?.orat) body = await withOrat(body, plan.orat);
+  if (m === 'office' && dated(ed) && LITTLE.includes(part[0]) && VESPERS) {
+    const d = await dayPrayer(ed.parts.filter(([id]) => id !== '§'));
+    const at = body.findIndex((x) => x.h?.la === 'In Feriis');
+    if (d && at >= 0) body = [...body.slice(0, at), { h: { la: 'Oratio diei', en: 'The prayer of the day' } },
+      { rubric: { en: `On this day, after ℣. Dominus vobiscum, the prayer of the day is said in place of the Sunday or ferial prayer: here it is taken from ${d.from} (check: on some days the Diurnal gives Terce and Sext a prayer of their own).` } },
+      { prayer: d.prayer }, ...body.slice(at)];
+  }
   if (fullBook() && !['ordinarium', 'kalendarium', 'rubricae'].includes(part[0])) {
     const { fullMass } = await import('./rites/ambrosian-full.js');
     body = fullMass(RITES.ambrosian.mass[0].parts.find(([id]) => id === 'ordinarium')[2], body);
