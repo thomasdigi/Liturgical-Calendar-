@@ -3358,3 +3358,473 @@ Præsta, quæsumus, omnipotens Deus: ut fideles tui, qui ad Dolorum Beatæ Mari�
 @dv
 @ky
 @tail
+
+// The Holy Guardian Angels, 2 October (pp. 763–767).
+@def CUST1002_HYMN
+# Hymnus | Hymn
+Custos, preces mortalium
+Audi canoras, Angele,
+Quos magnus orbis Conditor
+Tuæ dedit custodiæ.
+Nos sævientis igneo
+Draconis ore libera,
+Nostrum genus qui noxiæ
+Fructu fefellit arboris.
+Si quando tentet devium
+Decepta planta tramitem,
+Humana cæli dirige
+Ad semitam vestigia.
+Momenta nostri singula
+Defende, tutor Spiritus:
+Et deserentem corpora
+Astris repone patriis.
+Deo Patri sit gloria,
+Ejusque soli Filio,
+Cum Spiritu Paraclito
+Nunc et per omne sæculum.
+Amen.
+--
+~
+@dv
+@enddef
+@def CUST1002_REST
+# Psalmi | The Psalms
+A In conspectu * Angelorum psallam tibi, Domine. | I will sing praise to You * in the sight of the Angels, O Lord.
+@ps 137
+@ps 133
+@ps 116
+@gp
+A In conspectu Angelorum psallam tibi, Domine. | I will sing praise to You in the sight of the Angels, O Lord.
+@ky
+@dv
+# Oratio I | Prayer I
+Deus, qui ineffabili providentia sanctos Angelos tuos ad nostram custodiam mittere dignaris: largire supplicibus tuis: et eorum semper protectione defendi, et æterna societate gaudere. Per Dominum.
+--
+O God, Who in Your unspeakable Providence have been pleased to give Your holy Angels charge over us, to keep us: mercifully grant unto our prayers, that we be both ever fenced by their wardship here, and everlastingly blessed by their fellowship hereafter. Through our Lord.
+@dv
+# Antiphona et Psalmus 90 | Antiphon and Psalm 90
+A In manibus * portabunt te; ne quando offendas ad lapidem pedem tuum. | In their hands * they shall bear you up: lest you dash your foot against a stone.
+@ps 90
+@gp
+A In manibus portabunt te; ne quando offendas ad lapidem pedem tuum. | In their hands they shall bear you up: lest you dash your foot against a stone.
+@ky
+@dv
+# Oratio II | Prayer II
+Deus, qui miro ordine Angelorum ministeria hominumque dispensas: concede propitius: ut, qui tibi ministrantes in cælo semper assistunt, ab his vita nostra muniatur in terris. Per Dominum.
+--
+O God, Who have ordained and constituted the services of Angels and men in a wonderful order: mercifully grant, that as Your holy Angels always do You service in heaven, so by them our life may be defended on earth. Through our Lord.
+@dv
+@maghead
+A Angelum pacis * et gratiæ dona nobis, Domine, Deus noster. | ~
+@mag
+@gp
+A Angelum pacis et gratiæ dona nobis, Domine, Deus noster. | ~
+@ky
+@dv
+# Oratio III | Prayer III
+Concede nos, omnipotens Deus, eorum semper patrocinio foveri: quorum custodia regimur ac munimur. Per Dominum.
+--
+~
+@dv
+# Psallenda | Psallenda
+Angelis suis * Deus mandavit de te, ut custodiant te in omnibus viis tuis.
+@use GPLA
+Angelis suis Deus mandavit de te, ut custodiant te in omnibus viis tuis.
+--
+God has given His Angels charge * over you, to keep you in all your ways.
+@use GPEN
+God has given His Angels charge over you, to keep you in all your ways.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+Quæsumus, omnipotens Deus: ut Sanctorum Angelorum custodia a præsentibus periculis liberemur, et ad vitam perveniamus æternam. Per Dominum.
+--
+~
+@dv
+@ky
+@enddef
+= vesp-s1002a | SS. Angelorum Custodum, ad Vesperas I | The Holy Guardian Angels, First Vespers | pp. 763–766 | eve
+@open
+@use LUC_QUONIAM
+@use CUST1002_HYMN
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Angelis suis * Deus mandavit de te, * Ut custodiant te in omnibus viis tuis.
+℣. In manibus portabunt te; ne quando offendas ad lapidem pedem tuum. * Ut custodiant te in omnibus viis tuis.
+--
+℟. God has given His Angels * charge over you, * To keep you in all your ways.
+℣. In their hands they shall bear you up: lest you dash your foot against a stone. * To keep you in all your ways.
+@dv
+@use CUST1002_REST
+@tail
+
+= vesp-s1002 | SS. Angelorum Custodum, ad Vesperas II | The Holy Guardian Angels, Second Vespers | pp. 766–767 | day
+@open
+@use LUC_QUONIAM
+@use LAETAMINI
+@dv
+@use CUST1002_HYMN
+# Responsorium in choro | Responsory in choir
+℟. In conspectu gentium * nolite timere; vos enim in cordibus vestris adorate et timete Dominum: * Angelus enim ejus vobiscum est.
+℣. Stetit Angelus juxta aram templi, habens thuribulum aureum in manu sua: * Angelus enim ejus vobiscum est.
+--
+~
+@dv
+@use CUST1002_REST
+@tail
+
+// St Raphael the Archangel, 24 October (pp. 773–778).
+@def RAPH1024_HYMN
+# Hymnus | Hymn
+Divine ductor Raphael,
+Hymnum benignus suscipe,
+Quem nos canendo supplices
+Lætis sacramus vocibus.
+Cursum salutis dirige,
+Gressusque nostros promove,
+Ne quando aberrent devii,
+Cæli relicto tramite.
+Tu nos ab alto respice:
+Lucem micantem desuper
+A Patre Sancto luminum
+Nostris refundas mentibus.
+Ægris medelam perfice,
+Cæcisque noctem discute,
+Morbos fugando corporum,
+Dona vigorem cordibus.
+Astans superno Judici
+Causam perora criminum,
+Iramque mulce vindicem,
+Fidus rogator Numinis.
+Magni resumptor prælii
+Hostem superbum deprime,
+Contra rebelles Spiritus
+Da robur, auge gratiam.
+Deo Patri sit gloria,
+Ejusque soli Filio,
+Cum Spiritu Paraclito,
+In sæculorum sæcula.
+Amen.
+--
+~
+@dv
+@enddef
+@def RAPH1024_REST
+# Psalmi | The Psalms
+A Ingressus Tobias * invenit juvenem præcinctum, et quasi paratum ad ambulandum, et ignorans quod Angelus esset, salutavit eum. | When Tobias went in, * he found a young man with his loins girded, and as it were ready to set forth, and knowing not that it was an Angel, he saluted him.
+@ps 8
+@ps 133
+@ps 116
+@gp
+A Ingressus Tobias invenit juvenem præcinctum, et quasi paratum ad ambulandum, et ignorans quod Angelus esset, salutavit eum. | When Tobias went in, he found a young man with his loins girded, and as it were ready to set forth, and knowing not that it was an Angel, he saluted him.
+@ky
+@dv
+# Oratio I | Prayer I
+Deus, qui beatum Raphaelem Archangelum Tobiæ, famulo tuo, comitem dedisti in via: concede nobis famulis tuis: ut ejusdem semper protegamur custodia et muniamur auxilio. Per Dominum.
+--
+O God, Who gave Your blessed Archangel Raphael unto Your servant Tobias to be his fellow wayfarer: grant unto us, Your servants, that we may ever be kept by his care and defended by his help. Through our Lord.
+@dv
+# Antiphona et Psalmus 18 | Antiphon and Psalm 18
+A Angelus Raphael * seipsum occultans ait: Ego sum Azarias, magni Ananiæ filius. | The Angel Raphael * hid himself, and said: I am Azarias, the son of Ananias the Great.
+@ps 18
+@gp
+A Angelus Raphael seipsum occultans ait: Ego sum Azarias, magni Ananiæ filius. | The Angel Raphael hid himself, and said: I am Azarias, the son of Ananias the Great.
+@ky
+@dv
+# Oratio II | Prayer II
+Beati Raphaelis Archangeli merita venerantes te deprecamur, omnipotens Deus: ut qui Majestati tuæ in cælo semper assistit, apud clementiam tuam perpetuus nobis intercessor existat. Per Dominum.
+--
+~
+@dv
+@maghead
+A Missus est * Angelus Raphael ad Tobiam et Saram, ut curaret eos. | The Angel Raphael was sent * unto Tobias and Sara to heal them.
+@mag
+@gp
+A Missus est Angelus Raphael ad Tobiam et Saram, ut curaret eos. | The Angel Raphael was sent unto Tobias and Sara to heal them.
+@ky
+@dv
+# Oratio III | Prayer III
+Omnipotens ac misericors Deus, qui beati Raphaelis Archangeli auxilio Tobiæ visum restituere voluisti: præsta, quæsumus: ut, eodem nobis opitulante, ab omni cæcitate mentis et corporis liberemur. Per Dominum.
+--
+~
+@dv
+@enddef
+@def RAPH1024_IV
+@compl B
+@dv
+# Oratio IV | Prayer IV
+Deus, qui fidelibus tuis via es et veritas: concede propitius: ut ope beati Raphaelis Archangeli a vitæ numquam semita deviemus. Per Dominum.
+--
+~
+@dv
+@ky
+@enddef
+= vesp-s1024a | S. Raphaelis Archangeli, ad Vesperas I | St Raphael the Archangel, First Vespers | pp. 773–776 | eve
+@open
+@use LUC_QUONIAM
+@use RAPH1024_HYMN
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Ingressus * Angelus ad Tobiam, salutavit eum, et dixit: Gaudium sit tibi semper: * Forti animo esto; in proximo enim est, ut a Deo cureris.
+℣. Et respondens Tobias ait: Quale gaudium mihi erit, qui in tenebris sedeo, et lumen cæli non video? * Forti animo esto; in proximo enim est, ut a Deo cureris.
+--
+℟. The Angel went in * unto Tobias and saluted him and said: Joy be ever with you: * Be of good courage, for it is at hand that God should heal you.
+℣. And Tobias answered and said: What joy shall I have, who sit in darkness, and see not the light of heaven? * Be of good courage, for it is at hand that God should heal you.
+@dv
+@use RAPH1024_REST
+# Psallenda | Psallenda
+Ego sum * Raphael Angelus, qui asto ante Dominum: vos autem benedicite Deum, et narrate omnia mirabilia ejus. Hallelujah.
+@use GPLA
+Ego sum Raphael Angelus, qui asto ante Dominum: vos autem benedicite Deum, et narrate omnia mirabilia ejus. Hallelujah.
+--
+I am the Angel Raphael * who stand before the Lord: but bless God, and tell of all His wondrous works. Alleluia.
+@use GPEN
+I am the Angel Raphael who stand before the Lord: but bless God, and tell of all His wondrous works. Alleluia.
+@use RAPH1024_IV
+@tail
+
+= vesp-s1024 | S. Raphaelis Archangeli, ad Vesperas II | St Raphael the Archangel, Second Vespers | pp. 776–778 | day
+@open
+@use LUC_QUONIAM
+# Antiphona in choro | Antiphon in choir
+A In conspectu * Angelorum psallam tibi, Deus meus. | I will sing praise to You * in the sight of the Angels, my God.
+@dv
+@use RAPH1024_HYMN
+# Responsorium in choro | Responsory in choir
+℟. Tempus est * ut revertar ad eum, qui me misit, dixit Angelus Raphael: * Vos autem benedicite Dominum, et narrate omnia mirabilia ejus.
+℣. Confitemini ei coram omnibus viventibus; quia fecit vobiscum misericordiam suam. * Vos autem benedicite Dominum, et narrate omnia mirabilia ejus.
+--
+~
+@dv
+@use RAPH1024_REST
+# Psallenda | Psallenda
+Princeps gloriosissime, * Raphael Archangele, esto memor nostri hic et ubique: semper precare pro nobis Filium Dei.
+@use GPLA
+Princeps gloriosissime, Raphael Archangele, esto memor nostri hic et ubique: semper precare pro nobis Filium Dei.
+--
+O Prince most glorious, * Raphael the Archangel, remember us here and everywhere: always entreat for us the Son of God.
+@use GPEN
+O Prince most glorious, Raphael the Archangel, remember us here and everywhere: always entreat for us the Son of God.
+@use RAPH1024_IV
+@tail
+
+// St Gabriel the Archangel, 5 December (pp. 531–536). The rest of Second Vespers is taken from First (check).
+@def GAB1205_HYMN
+# Hymnus | Hymn
+Regis supremi Nuncio
+Festum sacremus canticum,
+Qui nos ab alto visitet,
+Cælique donis repleat.
+Hic jussa reddens Numinis
+Almam salutat Virginem,
+Matrisque honorem deferens
+Cælesti adimplet gratia.
+Maria secum provida
+Vocem revolvens Angeli,
+Arcana Verbi cogitat,
+Turbata fatu mystico.
+Mentem serenans Aliger
+Velamen altum detegit,
+Fideque firma muniens
+Castum timorem discutit.
+Ancilla fidens protinus
+Votis supernis annuit,
+Partus futuri præscia,
+Salvo pudoris vinculo.
+Functus decoro munere,
+Victor triumphat Gabriel,
+Astrisque demum redditus
+Felix reponit nuncium.
+Nobis precator, quæsumus,
+Adsis, Minister Spiritus,
+Aures benignæ Virginis
+Inflecte nostris vocibus.
+Patri simul cum Filio,
+Ac Spiritu Paraclito
+Sicut fuit, sit gloria
+In sæculorum sæcula.
+Amen.
+--
+~
+@dv
+@enddef
+@def GAB1205_REST
+# Psalmi | The Psalms
+A Ingresso Zacharia * templum Domini, apparuit ei Angelus stans a dextris altaris incensi. | When Zachary had entered * the temple of the Lord, there appeared to him an Angel standing on the right side of the altar of incense.
+@ps 18
+@ps 133
+@ps 116
+@gp
+A Ingresso Zacharia templum Domini, apparuit ei Angelus stans a dextris altaris incensi. | When Zachary had entered the temple of the Lord, there appeared to him an Angel standing on the right side of the altar of incense.
+@ky
+@dv
+# Oratio I | Prayer I
+Deus, qui inter cæteros Angelos ad annunciandum Incarnationis tuæ mysterium Gabrielem Archangelum elegisti: concede propitius: ut qui festum ejus celebramus in terris, ipsius patrocinium sentiamus in cælis. Qui vivis.
+--
+O God, Who chose the Archangel Gabriel from among all Your other Angels, to herald the mystery of Your Incarnation: mercifully grant that we who keep his feast upon earth may feel his protection in heaven. Who live.
+@dv
+# Antiphona et Psalmus 8 | Antiphon and Psalm 8
+A Ego sum * Gabriel Angelus, qui asto ante Deum, et missus sum loqui ad te. | I am * the Angel Gabriel, who stand before God, and am sent to speak to you.
+@ps 8
+@gp
+A Ego sum Gabriel Angelus, qui asto ante Deum, et missus sum loqui ad te. | I am the Angel Gabriel, who stand before God, and am sent to speak to you.
+@ky
+@dv
+# Oratio II | Prayer II
+Supplices te rogamus, omnipotens Deus: ut corda nostra ab omni vitiorum labe purgata Spiritus Sancti rore perfundantur: quem beatus Gabriel Archangelus in Unigeniti tui Matrem superventurum esse nunciavit. Qui tecum vivit et regnat in unitate ejusdem.
+--
+~
+@dv
+@maghead
+A Gabriel Angelus * locutus est Mariæ, dicens: Ecce concipies in utero, et paries filium, et vocabis nomen ejus Jesum. | The Angel Gabriel * spoke unto Mary, saying: Behold, you shall conceive in your womb, and bring forth a Son, and shall call His name Jesus.
+@mag
+@gp
+A Gabriel Angelus locutus est Mariæ, dicens: Ecce concipies in utero, et paries filium, et vocabis nomen ejus Jesum. | The Angel Gabriel spoke unto Mary, saying: Behold, you shall conceive in your womb, and bring forth a Son, and shall call His name Jesus.
+@ky
+@dv
+# Oratio III | Prayer III
+Sancti Gabrielis Archangeli merita recolentes, quæsumus, Domine, Deus noster: ut illius gratiæ participes esse mereamur, quam Beata Maria Virgo, eodem Angelo nunciante, apud te invenisse cognovit. Per Dominum.
+--
+~
+@dv
+# Psallenda | Psallenda
+Dixit autem Maria * ad Angelum: Quomodo fiet istud, quoniam virum non cognosco? Et respondens Gabriel Angelus, dixit ei: Spiritus Sanctus superveniet in te, et virtus Altissimi obumbrabit tibi.
+@use GPLA
+Dixit autem Maria ad Angelum: Quomodo fiet istud, quoniam virum non cognosco? Et respondens Gabriel Angelus, dixit ei: Spiritus Sanctus superveniet in te, et virtus Altissimi obumbrabit tibi.
+--
+Then said Mary * unto the Angel: How shall this be, seeing I know not man? And the Angel Gabriel answered and said unto her: The Holy Ghost shall come upon you, and the power of the Most High shall overshadow you.
+@use GPEN
+Then said Mary unto the Angel: How shall this be, seeing I know not man? And the Angel Gabriel answered and said unto her: The Holy Ghost shall come upon you, and the power of the Most High shall overshadow you.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+Vota populi tui, clementissime Pater, propitiatus exaudi: quia in ejus solemnitate tibi deferuntur, quem æternæ salutis Nuncium esse voluisti. Per Dominum.
+--
+~
+@dv
+@ky
+@enddef
+= vesp-s1205a | S. Gabrielis Archangeli, ad Vesperas I | St Gabriel the Archangel, First Vespers | pp. 531–535 | eve
+@open
+@use LUC_QUONIAM
+@use GAB1205_HYMN
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Descendit * Gabriel Angelus ad Zachariam, dicens: * Ne timeas, quoniam exaudita est deprecatio tua, et uxor tua Elisabeth pariet tibi filium, et vocabis nomen ejus Joannem.
+℣. Et Zacharias turbatus est videns, et timor irruit super eum; ait autem ad illum Angelus: * Ne timeas, quoniam exaudita est deprecatio tua, et uxor tua Elisabeth pariet tibi filium, et vocabis nomen ejus Joannem.
+--
+℟. The Angel Gabriel * came down to Zachary, saying: * Fear not, for your prayer is heard; and your wife Elizabeth shall bear you a son, and you shall call his name John.
+℣. And Zachary seeing him was troubled, and fear fell upon him; but the Angel said to him: * Fear not, for your prayer is heard; and your wife Elizabeth shall bear you a son, and you shall call his name John.
+@dv
+@use GAB1205_REST
+@tail
+
+= vesp-s1205 | S. Gabrielis Archangeli, ad Vesperas II | St Gabriel the Archangel, Second Vespers | pp. 535–536 | day
+@open
+@use LUC_QUONIAM
+# Antiphona in choro | Antiphon in choir
+A Respondens Angelus, * dixit ei: Ego sum Gabriel, qui asto ante Deum, et missus sum loqui ad te et hæc tibi evangelizare. | The Angel answering, * said to him: I am Gabriel, who stand before God, and am sent to speak to you, and to bring you these good tidings.
+@dv
+@use GAB1205_HYMN
+# Responsorium in choro | Responsory in choir
+℟. Ego sum Gabriel, * qui asto ante Deum; et missus sum loqui ad te, et hæc evangelizare: * Ecce eris tacens, et non poteris loqui usque in diem, quo hæc fiant.
+℣. Pro eo quod non credidisti verbis meis, quæ implebuntur tempore suo: * Ecce eris tacens, et non poteris loqui usque in diem, quo hæc fiant.
+--
+℟. I am Gabriel, * who stand before God; and am sent to speak to you, and to bring you these good tidings: * And behold, you shall be dumb, and shall not be able to speak until the day wherein these things shall come to pass.
+℣. Because you have not believed my words, which shall be fulfilled in their time: * And behold, you shall be dumb, and shall not be able to speak until the day wherein these things shall come to pass.
+@dv
+@use GAB1205_REST
+@tail
+
+// The Holy Rosary, the Monday after the first Sunday of October (pp. 758–762). Only Second Vespers are here: on the
+// Sunday evening the Sunday keeps its Vespers (check).
+= vesp-ros2 | In Festo SS. Rosarii, ad Vesperas II | The Holy Rosary, Second Vespers | pp. 758–762 | day
+@open
+@use LUC_QUONIAM
+# Antiphona in choro | Antiphon in choir
+A Beata Mater * et intacta Virgo, gloriosa regina mundi, sentiant omnes tuum juvamen quicumque celebrant tuam Sanctissimi Rosarii Solemnitatem. | ~
+@dv
+# Hymnus | Hymn
+Te gestientem gaudiis,
+Te sauciam doloribus,
+Te jugi amictam gloria,
+O Virgo Mater, pangimus.
+Ave, redundans gaudio,
+Dum concipis, dum visitas,
+Et edis, offers, invenis,
+Mater beata, Filium.
+Ave, dolens, et intimo
+In corde agonem, verbera,
+Spinas crucemque Filii
+Perpessa, princeps martyrum.
+Ave, in triumphis Filii,
+In ignibus Paracliti,
+In regni honore et lumine,
+Regina fulgens gloria.
+Venite, gentes, carpite
+Ex his rosas mysteriis,
+Et pulchri amoris inclytæ
+Matri coronas nectite.
+Jesu, tibi sit gloria,
+Qui natus es de Virgine,
+Cum Patre et almo Spiritu
+In sempiterna sæcula.
+Amen.
+--
+~
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Tu gloria Jerusalem, * tu lætitia Israel, tu honorificentia populi nostri, fecisti viriliter: * Quia cunctas hæreses sola interemisti.
+℣. Pulchra es et decora, terribilis ut castrorum acies ordinata: * Quia cunctas hæreses sola interemisti.
+--
+℟. You are the glory of Jerusalem, * you are the joy of Israel, you are the honour of our people, you have done manfully: * For you alone have slain all heresies.
+℣. Fair and comely are you, terrible as a camp set in battle array: * For you alone have slain all heresies.
+@dv
+# Psalmi | The Psalms
+A Virgo potens * sicut turris David; mille clypei pendent ex ea, omnis armatura fortium. | A Virgin most mighty, * like the tower of David, whereon there hang a thousand bucklers, all the armour of valiant men.
+@ps 53
+@ps 133
+@ps 116
+@gp
+A Virgo potens sicut turris David; mille clypei pendent ex ea, omnis armatura fortium. | A Virgin most mighty, like the tower of David, whereon there hang a thousand bucklers, all the armour of valiant men.
+@ky
+@dv
+# Oratio I | Prayer I
+Deus, cujus Unigenitus per vitam, mortem, et resurrectionem suam, nobis salutis æternæ præmia comparavit: concede, quæsumus: ut hæc mysteria sanctissimo beatæ Mariæ Virginis Rosario recolentes, et imitemur quod continent, et quod promittunt, assequamur. Per eumdem Dominum.
+--
+O God, Whose only-begotten Son, by His life, death and resurrection, has merited for us the rewards of eternal salvation: grant, we beseech You, that, meditating upon these mysteries in the most holy Rosary of the Blessed Virgin Mary, we may imitate what they contain and obtain what they promise. Through the same Lord.
+@dv
+# Antiphona et Psalmus 44 | Antiphon and Psalm 44
+A Quæ est ista, * speciosa sicut columba, quasi rosa plantata super rivos aquarum? | Who is this, * fair as a dove, like a rose planted beside the rivers of waters?
+@ps 44
+@gp
+A Quæ est ista, speciosa sicut columba, quasi rosa plantata super rivos aquarum? | Who is this, fair as a dove, like a rose planted beside the rivers of waters?
+@ky
+@dv
+# Oratio II | Prayer II
+Respice, Domine, fideles tuos in afflictione clamantes: ut qui Redemptoris nostri mysteria, ejusque Matris in eisdem participationem recolimus, illius meritis et hujus intercessione, ab instantibus malis eruamur. Per eumdem Dominum.
+--
+~
+@dv
+@use BEATA
+@ky
+@dv
+# Oratio III | Prayer III
+Protege, Domine, famulos tuos subsidiis pacis: et beatæ Mariæ gaudia, dolores, et gloriam recolentes, ejus patrociniis a cunctis hostibus redde securos. Per Dominum.
+--
+~
+@dv
+# Psallenda | Psallenda
+Benedixit te Dominus * in virtute sua, quia per te ad nihilum redegit inimicos nostros.
+@use GPLA
+Benedixit te Dominus in virtute sua, quia per te ad nihilum redegit inimicos nostros.
+--
+The Lord has blessed you * by His power, because through you He has brought our enemies to nought.
+@use GPEN
+The Lord has blessed you by His power, because through you He has brought our enemies to nought.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+Concede, misericors Deus, fragilitati nostræ præsidium: ut qui per sanctissimi Rosarii mysteria beatæ Dei Genitricis memoriam colimus, intercessionis ejus auxilio a nostris iniquitatibus resurgamus. Per eumdem Dominum.
+--
+Most merciful God, grant a succour unto the frailty of our nature: that as we keep the memory of the holy Mother of God through the mysteries of the most holy Rosary, so by the help of her intercession we may be raised up from our sins. Through the same Lord.
+@dv
+@ky
+@tail

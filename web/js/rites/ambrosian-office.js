@@ -179,6 +179,7 @@ function summerTide(t, md, wd, y) {
   if (t === ded) return ['vesp-ded2', ''];
   if (t === rex - DAY) return ['vesp-rex1', ''];
   if (t === rex) return ['vesp-rex2', ''];
+  if (t === oct1 + DAY) return ['vesp-ros2', '']; // the Holy Rosary, on the Monday (p. 758)
   if (wd !== 0) return [null, ''];
   if (t > ded) { const k = (t - ded) / (7 * DAY); return [`vesp-pded${k}`, `Dominica ${ROMAN[k]} post Dedicationem`]; }
   if (t === oct1) return ['vesp-oct1', ''];
