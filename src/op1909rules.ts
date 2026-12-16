@@ -160,6 +160,8 @@ function temporal(d: string): Temp {
 
 /** May this feast be said on a day of the season of this strength? (Rubricæ § III; check where marked) */
 function allowed(f: Feast, tp: Temp, inSolemnOctave: boolean): boolean {
+  // A solemn octave day of the season (Corpus Christi) yields only to a Totum Duplex; a Duplex is moved (as on the site, 2027-06-03).
+  if (tp.rank === 'Solemnis') return f.level > 45;
   switch (tp.cls) {
     case 'excl': return false;
     case 'strong': return f.level >= 40 && EVEN_ON_SUNDAY.test(plain(f.title));
