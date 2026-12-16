@@ -2829,3 +2829,200 @@ I said to the wicked: Do not act wickedly; and to the sinners: Lift not up the h
 A Lætabitur justus * in Domino, et sperabit in eo, et laudabuntur omnes recti corde. | The just shall rejoice * in the Lord, and shall hope in Him: and all the upright in heart shall be praised.
 @dv
 @end
+
+// Sts Maurice and his Companions, Martyrs, 22 September (pp. 749–751): one Vespers (privileged).
+= vesp-s0922 | SS. Mauritii et Soc. Martyrum | Sts Maurice and Companions, Martyrs | pp. 749–751 | day
+@base vesp-c-martn2 own
+! Of the Common of several Martyrs, except what follows (p. 749).
+@replace Responsorium_in_choro Psalmi
+# Responsorium in choro | Responsory in choir
+℟. Hæc est * turba Sanctorum, quam beatus Mauritius in agonem fidei armavit. Ipse fuit auctor et in passione socius: * Et ideo meruit coronam gloriæ.
+℣. Jacebant millia Martyrum pro Christi nomine cæsa: * Et ideo meruit coronam gloriæ.
+--
+~
+@dv
+@end
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+A Sex millia sexcenti * pro Christo jacent Martyres, Mauritio auctore. | ~
+@ps 32:1-11
+@ps 133
+@ps 116
+@gp
+A Sex millia sexcenti pro Christo jacent Martyres, Mauritio auctore. | ~
+@ky
+@dv
+@end
+@replace Antiphona_et_Psalmus_32 Oratio_II
+# Antiphona et Psalmus 32 | Antiphon and Psalm 32
+A Cursum * consummaverunt Martyres, et fidem custodierunt sicut Sancti; pro Christo jugulati sunt et coronavit eos. | ~
+@ps 32:12-22
+@gp
+A Cursum consummaverunt Martyres, et fidem custodierunt sicut Sancti; pro Christo jugulati sunt et coronavit eos. | ~
+@ky
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@maghead
+A Quatuor hi proceres * Mauritius et Candidus, Victor, Exuperius, preces nostras foveant. | ~
+@mag
+@gp
+A Quatuor hi proceres Mauritius et Candidus, Victor, Exuperius, preces nostras foveant. | ~
+@ky
+@dv
+@end
+@replace Psallenda Oratio_IV
+# Psallenda | Psallenda
+Triumphant * sancti Martyres Christi, qui sub Maximiano mortem decreverunt suscipere: et cum sancto Mauritio regna cælestia sumpserunt.
+@use GPLA
+Triumphant sancti Martyres Christi, qui sub Maximiano mortem decreverunt suscipere: et cum sancto Mauritio regna cælestia sumpserunt.
+--
+~
+
+@use SANCTI_TUI
+@dv
+@end
+
+// The Dedication of the Lateran Basilica, 9 November (p. 797): all from the Anniversary of the Dedication of a Church.
+= vesp-s1109a | Dedicatio Basilicæ SS. Salvatoris, ad Vesperas I | The Dedication of the Lateran Basilica, First Vespers | p. 797 | eve
+@base vesp-deda1
+= vesp-s1109 | Dedicatio Basilicæ SS. Salvatoris, ad Vesperas II | The Dedication of the Lateran Basilica, Second Vespers | p. 797 | day
+@base vesp-deda2
+
+// The Dedication of St Michael the Archangel, 29 September (pp. 752–757).
+@def LUC_QUONIAM
+# Lucernarium | Lucernarium
+℟. Quoniam tu illuminas lucernam meam, Domine: * Deus meus, illumina tenebras meas.
+℣. Quoniam in te eripiar a tentatione: * Deus meus, illumina tenebras meas.
+℟. Quoniam tu illuminas lucernam meam, Domine: * Deus meus, illumina tenebras meas.
+--
+℟. For You light my lamp, O Lord: * my God, enlighten my darkness.
+℣. For by You I shall be delivered from temptation: * my God, enlighten my darkness.
+℟. For You light my lamp, O Lord: * my God, enlighten my darkness.
+@dv
+@enddef
+@def MICH0929_HYMN
+# Hymnus | Hymn
+Invicte Princeps Michael,
+Ducis superni militum,
+Te supplicantes, quæsumus,
+Ut nos benignus visites.
+Verbi sequaces Angeli,
+Apostolique, et Cælites
+Locum serenent jugiter,
+In quo precantes degimus.
+Quas concinendo Virgines,
+Et quas beati Præsules
+Fundunt rogantes, Numini
+Preces rogatus offeras.
+Hostem repellat impium,
+Opemque pacis dirigat:
+Unaque nostra pectora
+Fides sacrata muniat.
+Vox supplicantum protinus
+Ascendat ad thronum Dei:
+Mentesque nostras erigat,
+Qui sede fulget splendida.
+Sit ejus hic potentia,
+Hic firma flagret caritas,
+Hic ad salutis commoda
+Opem ferat fidelibus.
+Culpas nocentes auferat,
+Vagosque sensus corrigat,
+Et dirigat vestigia
+Rectis precantum semitis.
+In arce lucis fulgida
+Hæc sacra scribat carmina:
+Simulque nostra nomina
+Reponat in vitæ libro.
+Patri, simulque Filio,
+Tibique, Sancte Spiritus,
+Sicut fuit, sit jugiter
+Sæclum per omne gloria.
+Amen.
+--
+~
+@dv
+@enddef
+@def MICH0929_REST
+# Psalmi | The Psalms
+A Qui facit * Angelos suos spiritus, et ministros suos ignem ardentem. | Who makes * His Angels spirits: and His ministers a burning fire.
+@ps 103
+@ps 133
+@ps 116
+@gp
+A Qui facit Angelos suos spiritus, et ministros suos ignem ardentem. | Who makes His Angels spirits: and His ministers a burning fire.
+@ky
+@dv
+# Oratio I | Prayer I
+Da nobis, omnipotens Deus, beati Michaelis Archangeli honore ad summa proficere: ut cujus in terris gloriam prædicamus, ejus quoque precibus adjuvemur in cælis. Per Dominum.
+--
+~
+@dv
+# Antiphona et Psalmus 137 | Antiphon and Psalm 137
+A Angelum pacis * et gratiæ dona nobis, Domine, Deus noster. | ~
+@ps 137
+@gp
+A Angelum pacis et gratiæ dona nobis, Domine, Deus noster. | ~
+@ky
+@dv
+# Oratio II | Prayer II
+Deus, qui miro ordine Angelorum ministeria hominumque dispensas: concede propitius: ut, qui tibi ministrantes in cælo semper assistunt, ab his vita nostra muniatur in terris. Per Dominum.
+--
+O God, Who have ordained and constituted the services of Angels and men in a wonderful order: mercifully grant, that as Your holy Angels always do You service in heaven, so by them our life may be defended on earth. Through our Lord.
+@dv
+@maghead
+A Michael * Archangelus erit in adjutorio populo Dei. | The Archangel Michael * shall be a help to the people of God.
+@mag
+@gp
+A Michael Archangelus erit in adjutorio populo Dei. | The Archangel Michael shall be a help to the people of God.
+@ky
+@dv
+# Oratio III | Prayer III
+Adesto plebi tuæ, misericors Deus: et, ut gratiæ tuæ potiora beneficia percipiat, beati Michaelis Archangeli fac supplicem deprecationibus sublevari. Per Dominum.
+--
+~
+@dv
+# Psallenda | Psallenda
+Cælestis militiæ * Princeps, magne Michael, deprecare Christum pro afflictorum gemitu, Redemptorem mundi.
+@use GPLA
+Cælestis militiæ Princeps, magne Michael, deprecare Christum pro afflictorum gemitu, Redemptorem mundi.
+--
+~
+@compl B
+@dv
+# Oratio IV | Prayer IV
+Beati Archangeli tui Michaelis interventione suffulti, supplices te, Domine, deprecamur: ut, quod honore prosequimur, contingamus et mente. Per Dominum.
+--
+~
+@dv
+@ky
+@enddef
+= vesp-s0929a | Dedicatio S. Michaelis Archangeli, ad Vesperas I | The Dedication of St Michael the Archangel, First Vespers | pp. 752–756 | eve
+@open
+@use LUC_QUONIAM
+@use MICH0929_HYMN
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Factum est * silentium in cælo, dum committeret draco bellum cum Michaele Archangelo: et audita est vox * Millia millium dicentium: Honor et potestas data est Deo nostro in sæcula.
+℣. Vidi librum in dextera Dei, scriptum intus et foris. * Millia millium dicentium: Honor et potestas data est Deo nostro in sæcula.
+--
+~
+@dv
+@use MICH0929_REST
+@tail
+
+= vesp-s0929 | Dedicatio S. Michaelis Archangeli, ad Vesperas II | The Dedication of St Michael the Archangel, Second Vespers | pp. 756–757 | day
+@open
+@use LUC_QUONIAM
+# Antiphona in choro | Antiphon in choir
+A Fundamenta ejus * in montibus sanctis: diligit Dominus portas Sion super omnia tabernacula Jacob. | The foundations thereof * are in the holy mountains: the Lord loves the gates of Sion above all the tabernacles of Jacob.
+@dv
+@use MICH0929_HYMN
+# Responsorium in choro | Responsory in choir
+℟. Fundata est * Ecclesia super verticem montis: et exaltata est super omnes colles: * Et venient ad eam omnes gentes magnificantes Deum.
+℣. Fundamenta ejus in montibus sanctis: diligit Dominus portas Sion super omnia tabernacula Jacob: * Et venient ad eam omnes gentes magnificantes Deum.
+--
+~
+@dv
+@use MICH0929_REST
+@tail

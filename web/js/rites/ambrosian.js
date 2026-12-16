@@ -1332,5 +1332,10 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-s0824a', { la: 'In Festo S. Bartholomæi Apostoli, ad Vesperas I', en: 'St Bartholomew, Apostle, First Vespers' }, LV('vesp-s0824a')],
   ['vesp-s0829a', { la: 'In Decollatione S. Joannis Baptistæ, ad Vesperas I', en: 'The Beheading of St John the Baptist, First Vespers' }, LV('vesp-s0829a')],
   ['vesp-s0829', { la: 'In Decollatione S. Joannis Baptistæ, ad Vesperas II', en: 'The Beheading of St John the Baptist, Second Vespers' }, LV('vesp-s0829')],
+  ['vesp-s0922', { la: 'SS. Mauritii et Soc. Martyrum', en: 'Sts Maurice and Companions, Martyrs' }, LV('vesp-s0922')],
+  ['vesp-s1109a', { la: 'Dedicatio Basilicæ SS. Salvatoris, ad Vesperas I', en: 'The Dedication of the Lateran Basilica, First Vespers' }, LV('vesp-s1109a')],
+  ['vesp-s1109', { la: 'Dedicatio Basilicæ SS. Salvatoris, ad Vesperas II', en: 'The Dedication of the Lateran Basilica, Second Vespers' }, LV('vesp-s1109')],
+  ['vesp-s0929a', { la: 'Dedicatio S. Michaelis Archangeli, ad Vesperas I', en: 'The Dedication of St Michael the Archangel, First Vespers' }, LV('vesp-s0929a')],
+  ['vesp-s0929', { la: 'Dedicatio S. Michaelis Archangeli, ad Vesperas II', en: 'The Dedication of St Michael the Archangel, Second Vespers' }, LV('vesp-s0929')],
   // </vesp-year>
 ];

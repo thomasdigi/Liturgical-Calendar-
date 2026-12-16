@@ -213,9 +213,7 @@ const saintOf = (t) => {
 };
 
 /** The saints whose Vespers in the book have more of their own than prayers (antiphons, hymn…): MMDD → pages. */
-const FULLER = {
-  '0922': 'p. 749', '1029': 'p. 779', '1110': 'p. 797',
-};
+const FULLER = {};
 
 /** A weekday with no Vespers of its own: the First Vespers of tomorrow's saint, if kept with some solemnity, or else
  *  the Second Vespers of today's, from the Common (the rules of concurrence are simplified here: check). */
