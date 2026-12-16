@@ -121,10 +121,12 @@ function sections(list, L) {
     if (b.h) { close(); s = { h: { la: b.h.la, vn: vnOf(b.h) }, la: [], vn: [] }; continue; }
     s ??= { h: null, la: [], vn: [] };
     if (b.prayer) {
-      let a = lines(b.prayer.la ?? ''), v = lines(vnOf(b.prayer) ?? '');
+      // The Slavonic Mass: a part with no translation in the language chosen shows its Latin (lat), in grey.
+      const noTr = b.prayer.lat && L.id !== 'la' && !(b.prayer[L.id] ?? b.prayer[L.id.split('-')[0]]);
+      let a = lines(b.prayer.la ?? ''), v = lines((noTr ? b.prayer.lat : vnOf(b.prayer)) ?? '');
       if (a.length !== v.length) { a = [a.join(' ')]; v = [v.join(' ')]; }
       // no translation yet: the Latin again, in grey
-      if (b.prayer.nt && !b.prayer[L.id] && L.id !== 'la') v = v.map((x) => `<span class="untr">${x}</span>`);
+      if (noTr || (b.prayer.nt && !b.prayer[L.id] && L.id !== 'la')) v = v.map((x) => `<span class="untr">${x}</span>`);
       s.la.push(...a); s.vn.push(...v);
     } else if (b.rubric) {
       // The instructions are in the translation only: in red in both columns, so they show whichever is chosen.
@@ -228,7 +230,7 @@ export async function renderBook() {
   if (!bookOn()) return;
   const langNote = !['en', 'la'].includes(state.lang) && !body.some((b) => (b.prayer ?? b.rubric)?.[state.lang])
     ? `<p class="hint">${esc(t('The texts of this rite are translated into English only.'))}</p>` : '';
-  const ntNote = body.some((b) => b.prayer?.nt) ? `<p class="hint">${esc(t('Lines in grey have no translation yet: the Latin is repeated.'))}</p>` : '';
+  const ntNote = body.some((b) => b.prayer?.nt || (b.prayer?.lat && state.lang !== 'la' && !(b.prayer[state.lang] ?? b.prayer[state.lang.split('-')[0]]))) ? `<p class="hint">${esc(t('Lines in grey have no translation yet: the Latin is repeated.'))}</p>` : '';
   const kal = body.some((b) => b.kal) ? await import('./devotions.js') : null;
   const html = body.some((b) => b.kal)
     ? body.map((b) => (b.kal ? kal.kalTable(b.kal, b.month) : b.h ? `<h3>${esc(b.h.la)}</h3>` : b.rubric ? `<p class="hint">${esc(b.rubric[state.lang] ?? b.rubric.en)}</p>` : '')).join('')
