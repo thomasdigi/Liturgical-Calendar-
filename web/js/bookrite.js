@@ -156,31 +156,31 @@ async function withOrat(body, key) {
   return body;
 }
 
-/** Terce, Sext and None take the day's prayer from its Vespers (the Diurnal's "Oratio de Vesperis"): this evening's,
- *  unless they are tomorrow's First Vespers; then last evening's, if they were today's First Vespers. */
+/** Terce, Sext and None take the prayers of the day's First Vespers (the Diurnal, 1882: "Orat. I de Vesp. I" at Terce,
+ *  "Orat. II" at Sext, "Orat. ult." at None): last evening's Vespers if they were today's First; else this evening's,
+ *  unless they are tomorrow's First Vespers; else the day's own Office (St Stephen's, said after Christmas Vespers). */
 const LITTLE = ['tertia', 'sexta', 'nona'];
 let VIDX = null;
-async function dayPrayer(parts) {
+async function dayPrayer(parts, hour) {
   VIDX ??= fetch('ambrosian/vesp-index.json').then((r) => r.json()).catch(() => { VIDX = null; return {}; });
   const idx = await VIDX, has = (x) => parts.some(([id]) => id === x);
   const eve = (id) => id === 'vesp-nat1' || idx[id]?.[2] === 'eve';
-  let v = VESPERS(state.date, has);
-  if (eve(v.id)) {
-    const p = VESPERS(new Date(Date.parse(state.date) - 864e5).toISOString().slice(0, 10), has);
-    // or else the day's own Office (St Stephen's, said after Christmas Vespers)
-    const mine = `vesp-s${state.date.slice(5, 7)}${state.date.slice(8)}`;
-    v = eve(p.id) ? p : has(mine) ? { id: mine } : null;
-  }
+  const mine = `vesp-s${state.date.slice(5, 7)}${state.date.slice(8)}`;
+  const yest = VESPERS(new Date(Date.parse(state.date) - 864e5).toISOString().slice(0, 10), has);
+  let v = yest;
+  if (!eve(v.id)) { v = VESPERS(state.date, has); if (eve(v.id)) v = has(mine) ? { id: mine, orat: mine.slice(6) } : null; }
   if (!v || /^vesp-\d$/.test(v.id)) return null;
   const part = parts.find(([id]) => id === v.id);
-  // A saint: the first of their own prayers (the Common's, said with "N.", only where the book gives none).
-  const o = v.orat && (await (ORAT ??= fetch('ambrosian/vesp-orat.json').then((r) => r.json()).catch(() => ({}))))[v.orat];
-  const own = o && (o.I ?? o.II ?? o.III ?? o.IV);
-  if (own) return { from: `the Vespers of ${o.t} (Liber Vesperalis, p. ${o.p})`, prayer: own };
-  const body = await part[2]().catch(() => []);
-  const i = body.findIndex((b) => b.h?.la === 'Oratio I');
-  const pr = i < 0 ? null : body.slice(i + 1).find((b) => b.prayer && !b.prayer.la.startsWith('℣'));
-  return pr && { from: `the Vespers of ${part[1].en}`, prayer: pr.prayer };
+  let body = await part[2]().catch(() => []);
+  if (v.orat) body = await withOrat(body, v.orat);
+  const prayers = [];
+  body.forEach((b, i) => {
+    if (!/^Oratio [IV]+$/.test(b.h?.la ?? '')) return;
+    const pr = body.slice(i + 1).find((x) => x.h || (x.prayer && !x.prayer.la.startsWith('℣')));
+    if (pr?.prayer) prayers.push([b.h.la, pr.prayer]);
+  });
+  const pick = hour === 'tertia' ? prayers[0] : hour === 'sexta' ? prayers[1] : prayers.at(-1);
+  return pick && { from: `${pick[0]} of the Vespers of ${part[1].en}`, prayer: pick[1] };
 }
 
 /** Draw the rite's part on the day page. */
@@ -208,10 +208,10 @@ export async function renderBook() {
   if (plan?.from) body = body.slice(plan.from);
   if (plan?.orat) body = await withOrat(body, plan.orat);
   if (m === 'office' && dated(ed) && LITTLE.includes(part[0]) && VESPERS) {
-    const d = await dayPrayer(ed.parts.filter(([id]) => id !== '§'));
+    const d = await dayPrayer(ed.parts.filter(([id]) => id !== '§'), part[0]);
     const at = body.findIndex((x) => x.h?.la === 'In Feriis');
     if (d && at >= 0) body = [...body.slice(0, at), { h: { la: 'Oratio diei', en: 'The prayer of the day' } },
-      { rubric: { en: `On this day, after ℣. Dominus vobiscum, the prayer of the day is said in place of the Sunday or ferial prayer: here it is taken from ${d.from} (check: on some days the Diurnal gives Terce and Sext a prayer of their own).` } },
+      { rubric: { en: `On this day, after ℣. Dominus vobiscum, the prayer of the day is said in place of the Sunday or ferial prayer: here ${d.from}, as the Diurnal (1882) says: at Terce the first prayer of First Vespers, at Sext the second, at None the last (check: on the weekdays of Lent the Diurnal gives Terce and Sext a prayer of their own).` } },
       { prayer: d.prayer }, ...body.slice(at)];
   }
   if (fullBook() && !['ordinarium', 'kalendarium', 'rubricae'].includes(part[0])) {
