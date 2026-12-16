@@ -193,6 +193,8 @@ function summerTide(t, md, wd, y) {
 /** The Common a saint's title points to ('apost', 'mart', …), or null: Our Lord, Our Lady, the Angels, vigils,
  *  octaves and the saints the Commons do not fit (St Mary Magdalene, St Joseph…) have none here. */
 function commonOf(title) {
+  if (/Annae Matris/.test(title)) return 'matr'; // St Anne and St Joachim: their titles name Our Lady, but the book
+  if (/Joachim/.test(title)) return 'conf';        // gives them the Commons
   if (/Vigilia|Octav|Commem|B\. M\. V|Archang|Angel|Joannis Bapt|JOSEPH|Magdal|Ambrosii, Protasii/.test(title)) return null;
   if (/\bAp\.|Apost|\bEv\.|Evang/.test(title)) return /^Ss\./i.test(title) ? 'apostn' : 'apost';
   if (/Matron|Vid\.|Vidu|Reg\./.test(title)) return 'matr';
@@ -212,8 +214,7 @@ const saintOf = (t) => {
 
 /** The saints whose Vespers in the book have more of their own than prayers (antiphons, hymn…): MMDD → pages. */
 const FULLER = {
-  '0728': 'p. 685', '0731': 'p. 693', '0810': 'p. 701', '0813': 'p. 711', '0824': 'p. 721',
-  '0828': 'p. 725', '0922': 'p. 749', '1029': 'p. 779', '1110': 'p. 797',
+  '0922': 'p. 749', '1029': 'p. 779', '1110': 'p. 797',
 };
 
 /** A weekday with no Vespers of its own: the First Vespers of tomorrow's saint, if kept with some solemnity, or else

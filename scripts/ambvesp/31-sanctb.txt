@@ -2423,3 +2423,409 @@ O Martyr Domini, Apollinaris præclare, qui beatis precibus lumen reddidisti cæ
 @use SANCTI_TUI
 @dv
 @end
+
+// Sts Nazarius and Celsus, 28 July (pp. 685–692).
+= vesp-s0728a | SS. Nazarii et Celsi Martyrum, ad Vesperas I | Sts Nazarius and Celsus, Martyrs, First Vespers | pp. 685–690 | eve
+@base vesp-c-martn1 own
+@replace Lucernarium Psalmi
+@copy vesp-c-apostn1 Lucernarium Hymnus
+@copy vesp-s0510a Hymnus Responsorium_in_choro
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Isti sunt * duo viri misericordiæ, qui assistunt * Ante Dominum, dominatorem universæ terræ.
+℣. Hi sunt qui non coinquinaverunt vestimenta sua, ambulant mecum in albis, quia sic sunt digni. * Ante Dominum, dominatorem universæ terræ.
+--
+~
+@dv
+@end
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+A Notas * mihi fecisti vias vitæ, Domine. | You have made known * to me the ways of life, O Lord.
+@ps 15
+@ps 133
+@ps 116
+@gp
+A Notas mihi fecisti vias vitæ, Domine. | You have made known to me the ways of life, O Lord.
+@ky
+@dv
+@end
+@replace Antiphona_et_Psalmus_115 Oratio_II
+# Antiphona et Psalmus 16 | Antiphon and Psalm 16
+A Satiabor, * Domine, dum manifestabitur mihi gloria tua. | I shall be satisfied, * O Lord, when Your glory shall appear.
+@ps 16
+@gp
+A Satiabor, Domine, dum manifestabitur mihi gloria tua. | I shall be satisfied, O Lord, when Your glory shall appear.
+@ky
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@maghead
+A Sancte vir Dei, * libera nos per Deum, qui te salvavit. | ~
+@mag
+@gp
+A Sancte vir Dei, libera nos per Deum, qui te salvavit. | ~
+@ky
+@dv
+@end
+@replace Psallenda Oratio_IV
+# Psallenda | Psallenda
+Nazarius et Celsus, * ipsi sunt vasa sacra: Martyres Christi orant pro populo.
+@use GPLA
+Nazarius et Celsus, ipsi sunt vasa sacra: Martyres Christi orant pro populo.
+--
+~
+
+@use SANCTI_TUI
+@dv
+@end
+
+= vesp-s0728 | SS. Nazarii et Celsi Martyrum, ad Vesperas II | Sts Nazarius and Celsus, Martyrs, Second Vespers | pp. 690–692 | day
+@base vesp-s0728a
+@replace Lucernarium Psalmi
+@copy vesp-c-martn2 Lucernarium Hymnus
+@copy vesp-s0510a Hymnus Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Sancti tui, * Domine, mirabile consecuti sunt iter, servientes præceptis tuis, ut invenirentur illæsi in aquis validis: * Terra apparuit arida, et in mari longe via sine impedimento.
+℣. Quis similis tibi in diis, Domine; aut quis similis tibi, gloriosus in Sanctis? * Terra apparuit arida, et in mari longe via sine impedimento.
+--
+~
+@dv
+@end
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+A Religio matris meæ, * baptismum Petri: demonstra mihi justitias Domini. | ~
+@ps 85:11-17
+@ps 133
+@ps 116
+@gp
+A Religio matris meæ, baptismum Petri: demonstra mihi justitias Domini. | ~
+@ky
+@dv
+@end
+@replace Antiphona_et_Psalmus_16 Oratio_II
+# Antiphona et Psalmus 115 | Antiphon and Psalm 115
+A Notas * mihi fecisti vias vitæ, Domine. | You have made known * to me the ways of life, O Lord.
+@ps 115
+@gp
+A Notas mihi fecisti vias vitæ, Domine. | You have made known to me the ways of life, O Lord.
+@ky
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@maghead
+A Beatus Nazarius * una cum Celso parvulo meruerunt a Domino coronam perpetuam. | ~
+@mag
+@gp
+A Beatus Nazarius una cum Celso parvulo meruerunt a Domino coronam perpetuam. | ~
+@ky
+@dv
+@end
+
+// St Calimerius, Bishop of Milan and Martyr, 31 July (pp. 693–694): First Vespers own; the rest from the Common.
+= vesp-s0731a | S. Calimerii Episc. et Mart., ad Vesperas I | St Calimerius, Bishop and Martyr, First Vespers | pp. 693–694 | eve
+@base vesp-c-mart1 own
+@replace Hymnus Responsorium_in_choro
+# Hymnus | Hymn
+Optata fulsit Præsulis
+Lux sacra Calimerii,
+Qui luce splendens nominis,
+Splendore crevit sanguinis.
+Græcis ab oris profugus,
+Ut sede tuta sisteret,
+Romæ Sacrorum Principem
+Hospes rogat Telesphorum.
+Sed pulsus inde ab impiis
+Effugit, atque illinc vagus,
+Divina qua ducit manus,
+Ad nostra venit mœnia.
+Hic fovit illum caritas
+Castritiani Episcopi:
+Crevitque sic virtutibus,
+Successor ut mox fieret.
+Sed dum profana numina
+Verbo tonante fulminat,
+Percussus ense barbaro,
+Ad astra victor evolat.
+Putei profundo mergitur,
+Ut sol in undis occidens;
+Ut clarior resurgeret,
+Cruore totus innatat.
+Tu, Christe, tanti Martyris
+Nobis rogatu subveni:
+Pellatque nostra crimina
+Sincera virtus Præsulis.
+Patri, simulque Filio,
+Tibique, Sancte Spiritus,
+Sicut fuit, sit jugiter
+Sæclum per omne gloria.
+Amen.
+--
+~
+@dv
+@end
+@replace Psallenda Oratio_IV
+# Psallenda | Psallenda
+Ego sum Pastor bonus: * bonus Pastor animam suam ponit pro ovibus suis.
+@use GPLA
+Ego sum Pastor bonus: bonus Pastor animam suam ponit pro ovibus suis.
+--
+I am the good Shepherd: * the good Shepherd gives his life for his sheep.
+@use GPEN
+I am the good Shepherd: the good Shepherd gives his life for his sheep.
+
+@use SANCTI_TUI
+@dv
+@end
+
+// St Lawrence, Martyr, 10 August (pp. 703–710).
+= vesp-s0810a | In Festo S. Laurentii Martyris, ad Vesperas I | St Lawrence, Martyr, First Vespers | pp. 703–707 | eve
+@base vesp-c-mart1 own
+@replace Lucernarium Psalmi
+@use LUC_LUXORTA
+# Hymnus | Hymn
+Apostolorum supparem,
+Laurentium Archidiaconum,
+Pari corona Martyrum
+Romana sacravit fides.
+Xystum sequens hic Martyrem,
+Responsa Vatis retulit:
+Mœrere, fili, desine:
+Sequere me post triduum.
+Nec territus pœnæ metu,
+Hæres futurus sanguinis,
+Spectavit obtutu pio,
+Quod ipse mox persolveret.
+Jam tunc in illo Martyre
+Egit triumphum Martyris,
+Successor æquus, syngrapham
+Vocis tenens et sanguinis.
+Post triduum jussus tamen
+Census sacratos prodere,
+Spondet pie, nec abnuit,
+Addens dolum victoriæ.
+Spectaculum pulcherrimum!
+Egena cogit agmina,
+Inopesque monstrans, prædicat:
+Hi sunt opes Ecclesiæ.
+Lucro piorum perpetes
+Inopes profecto sunt opes:
+Avarus illusus dolet,
+Flammas et ultrices parat.
+Fugit perustus carnifex,
+Suisque cedit ignibus:
+Versate me, Martyr vocat:
+Vorate coctum, si lubet.
+Patri, simulque Filio,
+Tibique, Sancte Spiritus,
+Sicut fuit, sit jugiter
+Sæclum per omne gloria.
+Amen.
+--
+~
+@dv
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Puer meus, * noli timere, dicit Dominus. Si transieris per ignem, flamma non comburet te; * Et odor ignis non erit in te.
+℣. Veni, fidelissime, bone dispensator. Suscipiant te Angeli mei. * Et odor ignis non erit in te.
+--
+~
+@dv
+@end
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+A Proba me, * Domine, et tenta me: ure renes meos et cor meum. | Prove me, * O Lord, and try me: burn my reins and my heart.
+@ps 25
+@ps 133
+@ps 116
+@gp
+A Proba me, Domine, et tenta me: ure renes meos et cor meum. | Prove me, O Lord, and try me: burn my reins and my heart.
+@ky
+@dv
+@end
+@replace Antiphona_et_Psalmus_63 Oratio_II
+# Antiphona et Psalmus 16 | Antiphon and Psalm 16
+A Igne me * examinasti: et non est inventa in me iniquitas. | You have tried me * by fire: and iniquity has not been found in me.
+@ps 16
+@gp
+A Igne me examinasti: et non est inventa in me iniquitas. | You have tried me by fire: and iniquity has not been found in me.
+@ky
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@use PAUL0125_MAG
+@end
+@replace Psallenda Oratio_IV
+# Psallenda | Psallenda
+Manducabunt pauperes, * et saturabuntur: et laudabunt Dominum, qui requirunt eum.
+@use GPLA
+Manducabunt pauperes, et saturabuntur: et laudabunt Dominum, qui requirunt eum.
+--
+The poor shall eat * and shall be filled: and they shall praise the Lord that seek Him.
+@use GPEN
+The poor shall eat and shall be filled: and they shall praise the Lord that seek Him.
+
+@use SANCTI_TUI
+@dv
+@end
+
+= vesp-s0810 | In Festo S. Laurentii Martyris, ad Vesperas II | St Lawrence, Martyr, Second Vespers | pp. 707–710 | day
+@base vesp-s0810a
+@replace Lucernarium Psalmi
+@use LUC_EXORTUM
+@dv
+# Antiphona in choro | Antiphon in choir
+A Igne * me examinasti, et non est inventa in me iniquitas: ut non loquatur os meum opera hominum: propter verba labiorum tuorum ego custodivi vias duras. | You have tried me * by fire, and iniquity has not been found in me: that my mouth may not speak the works of men: for the sake of the words of Your lips, I have kept hard ways.
+@dv
+@copy vesp-s0810a Hymnus Responsorium_cum_Infantibus
+# Responsorium in choro | Responsory in choir
+℟. Meruit esse * hostia Christi Levita Laurentius; qui, dum assaretur, non negavit Dominum: * Et ipse inventus est sacrificium et minister.
+℣. Spectaculum pulcherrimum! Egena cogit agmina: inopesque monstrans prædicat: Hi sunt opes Ecclesiæ. * Et ipse inventus est sacrificium et minister.
+--
+~
+@dv
+@end
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+A Dispersit, * dedit pauperibus: justitia ejus manet in sæculum sæculi. | He has distributed, * he has given to the poor: his justice remains for ever and ever.
+@ps 111
+@ps 133
+@ps 116
+@gp
+A Dispersit, dedit pauperibus: justitia ejus manet in sæculum sæculi. | He has distributed, he has given to the poor: his justice remains for ever and ever.
+@ky
+@dv
+@end
+@replace Antiphona_et_Psalmus_16 Oratio_II
+# Antiphona et Psalmus 69 | Antiphon and Psalm 69
+A Gratias ago * Deo meo; quia hostia Christi effici merui; accusatus, non negavi; interrogatus, Christum confessus sum. | ~
+@ps 69
+@gp
+A Gratias ago Deo meo; quia hostia Christi effici merui; accusatus, non negavi; interrogatus, Christum confessus sum. | ~
+@ky
+@dv
+@end
+@replace Psallenda Oratio_IV
+# Psallenda | Psallenda
+In craticula * sanctum Deum non negavi: et ad ignem applicatus, Christum confessus sum: probasti cor meum, et visitasti nocte: igne me examinasti, et non est inventa in me iniquitas.
+@use GPLA
+In craticula sanctum Deum non negavi: et ad ignem applicatus, Christum confessus sum: probasti cor meum, et visitasti nocte: igne me examinasti, et non est inventa in me iniquitas.
+--
+~
+
+@use SANCTI_TUI
+@dv
+@end
+
+// St Hippolytus, Martyr, 13 August (p. 711).
+= vesp-s0813 | S. Hippolyti Martyris | St Hippolytus, Martyr | p. 711 | day
+@base vesp-c-mart2 own
+! Of the Common of one Martyr, except what follows (p. 711).
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@maghead
+A O Hippolyte, * si credis in Filium Dei, thesauros tibi ostendo, et vitam æternam promitto. | ~
+@mag
+@gp
+A O Hippolyte, si credis in Filium Dei, thesauros tibi ostendo, et vitam æternam promitto. | ~
+@ky
+@dv
+@end
+@replace Psallenda Oratio_IV
+# Psallenda | Psallenda
+Hi in curribus * et hi in equis: nos autem in nomine Domini.
+@use GPLA
+Hi in curribus et hi in equis: nos autem in nomine Domini.
+--
+Some trust in chariots, * and some in horses: but we in the name of the Lord.
+@use GPEN
+Some trust in chariots, and some in horses: but we in the name of the Lord.
+
+@use SANCTI_TUI
+@dv
+@end
+
+// St Bartholomew, Apostle, 24 August (pp. 721–722): First Vespers of the Common with two antiphons of his own.
+= vesp-s0824a | In Festo S. Bartholomæi Apostoli, ad Vesperas I | St Bartholomew, Apostle, First Vespers | pp. 721–722 | eve
+@base vesp-c-apost1 own
+! Of the Common of one Apostle, except what follows (p. 721).
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+A Clamabat Dæmon: * Apostole Dei, incendunt me orationes tuæ. | ~
+@ps 46
+@ps 133
+@ps 116
+@gp
+A Clamabat Dæmon: Apostole Dei, incendunt me orationes tuæ. | ~
+@ky
+@dv
+@end
+@replace Antiphona_et_Psalmus_138 Oratio_II
+# Antiphona et Psalmus 138 | Antiphon and Psalm 138
+A Beatum Apostolum, * cæsum flagellis, jussit Tyrannus excoriari. | ~
+@ps 138
+@gp
+A Beatum Apostolum, cæsum flagellis, jussit Tyrannus excoriari. | ~
+@ky
+@dv
+@end
+
+// The Beheading of St John the Baptist, 29 August (pp. 726–729): laid over the Birth of St John (24 June).
+= vesp-s0829a | In Decollatione S. Joannis Baptistæ, ad Vesperas I | The Beheading of St John the Baptist, First Vespers | pp. 726–729 | eve
+@base vesp-s0624a
+@replace Responsorium_cum_Infantibus Psalmi
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Verum dicendo * odiosus apparuit bestiæ terræ. Puellæ saltanti imperavit mater: * Nihil aliud petas, nisi caput Joannis.
+℣. Noluit intelligere ut bene ageret. Iniquitatem meditata est in corde suo. * Nihil aliud petas, nisi caput Joannis.
+--
+~
+@dv
+@end
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+A Educ de carcere * animam meam ad confitendum nomini tuo, Domine. | Bring my soul * out of prison, that I may praise Your name, O Lord.
+@ps 141
+@ps 133
+@ps 116
+@gp
+A Educ de carcere animam meam ad confitendum nomini tuo, Domine. | Bring my soul out of prison, that I may praise Your name, O Lord.
+@ky
+@dv
+@end
+@replace Antiphona_et_Psalmus Oratio_II
+# Antiphona et Psalmus 35 | Antiphon and Psalm 35
+A Quid petam, * mater, nisi caput Joannis? | ~
+@ps 35
+@gp
+A Quid petam, mater, nisi caput Joannis? | ~
+@ky
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@maghead
+A Puellæ saltanti * imperavit mater: Nihil aliud petas, nisi caput Joannis. | ~
+@mag
+@gp
+A Puellæ saltanti imperavit mater: Nihil aliud petas, nisi caput Joannis. | ~
+@ky
+@dv
+@end
+@replace Psallenda Oratio_IV
+# Psallenda | Psallenda
+Dixi iniquis: * Nolite inique agere; et delinquentibus: Nolite exaltare cornu.
+@use GPLA
+Dixi iniquis: Nolite inique agere; et delinquentibus: Nolite exaltare cornu.
+--
+I said to the wicked: * Do not act wickedly; and to the sinners: Lift not up the horn.
+@use GPEN
+I said to the wicked: Do not act wickedly; and to the sinners: Lift not up the horn.
+
+@use SANCTI_TUI
+@dv
+@end
+
+= vesp-s0829 | In Decollatione S. Joannis Baptistæ, ad Vesperas II | The Beheading of St John the Baptist, Second Vespers | p. 729 | day
+@base vesp-s0829a
+@replace Lucernarium Hymnus
+@use LUC_EXORTUM
+@dv
+# Antiphona in choro | Antiphon in choir
+A Lætabitur justus * in Domino, et sperabit in eo, et laudabuntur omnes recti corde. | The just shall rejoice * in the Lord, and shall hope in Him: and all the upright in heart shall be praised.
+@dv
+@end

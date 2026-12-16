@@ -779,7 +779,15 @@ Omnipotens sempiterne Deus: da cordibus nostris illam sequi tuarum rectitudinem 
 
 = vesp-s0624a | In Nativitate S. Joannis Baptistæ, ad Vesperas I | The Birth of St John the Baptist, First Vespers | pp. 644–648 | eve
 @open
-@copy vesp-nat1 Lucernarium Hymnus
+# Lucernarium | Lucernarium
+℟. Paravi lucernam Christo meo: inimicos ejus induam confusione. * Super ipsum autem florebit sanctificatio mea.
+℣. Memento, Domine, David, et omnis mansuetudinis ejus. * Super ipsum autem florebit sanctificatio mea.
+℟. Paravi lucernam Christo meo: inimicos ejus induam confusione. * Super ipsum autem florebit sanctificatio mea.
+--
+℟. I have prepared a lamp for my Christ: His enemies I will clothe with confusion. * But upon Him shall my sanctification flourish.
+℣. O Lord, remember David, and all his meekness. * But upon Him shall my sanctification flourish.
+℟. I have prepared a lamp for my Christ: His enemies I will clothe with confusion. * But upon Him shall my sanctification flourish.
+@dv
 @use JB_HYMN
 # Responsorium cum Infantibus | Responsory with the Boys
 ℟. Priusquam * te formarem in utero, novi te: et antequam exires de ventre, sanctificavi te: * Et Prophetam in gentibus posui te.

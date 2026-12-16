@@ -1323,5 +1323,14 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-s0722a', { la: 'In Festo S. Mariæ Magdalenæ, ad Vesperas I', en: 'St Mary Magdalene, First Vespers' }, LV('vesp-s0722a')],
   ['vesp-s0722', { la: 'In Festo S. Mariæ Magdalenæ, ad Vesperas II', en: 'St Mary Magdalene, Second Vespers' }, LV('vesp-s0722')],
   ['vesp-s0723', { la: 'S. Apollinaris Episc. et Mart., ad Vesperas II', en: 'St Apollinaris, Bishop and Martyr, Second Vespers' }, LV('vesp-s0723')],
+  ['vesp-s0728a', { la: 'SS. Nazarii et Celsi Martyrum, ad Vesperas I', en: 'Sts Nazarius and Celsus, Martyrs, First Vespers' }, LV('vesp-s0728a')],
+  ['vesp-s0728', { la: 'SS. Nazarii et Celsi Martyrum, ad Vesperas II', en: 'Sts Nazarius and Celsus, Martyrs, Second Vespers' }, LV('vesp-s0728')],
+  ['vesp-s0731a', { la: 'S. Calimerii Episc. et Mart., ad Vesperas I', en: 'St Calimerius, Bishop and Martyr, First Vespers' }, LV('vesp-s0731a')],
+  ['vesp-s0810a', { la: 'In Festo S. Laurentii Martyris, ad Vesperas I', en: 'St Lawrence, Martyr, First Vespers' }, LV('vesp-s0810a')],
+  ['vesp-s0810', { la: 'In Festo S. Laurentii Martyris, ad Vesperas II', en: 'St Lawrence, Martyr, Second Vespers' }, LV('vesp-s0810')],
+  ['vesp-s0813', { la: 'S. Hippolyti Martyris', en: 'St Hippolytus, Martyr' }, LV('vesp-s0813')],
+  ['vesp-s0824a', { la: 'In Festo S. Bartholomæi Apostoli, ad Vesperas I', en: 'St Bartholomew, Apostle, First Vespers' }, LV('vesp-s0824a')],
+  ['vesp-s0829a', { la: 'In Decollatione S. Joannis Baptistæ, ad Vesperas I', en: 'The Beheading of St John the Baptist, First Vespers' }, LV('vesp-s0829a')],
+  ['vesp-s0829', { la: 'In Decollatione S. Joannis Baptistæ, ad Vesperas II', en: 'The Beheading of St John the Baptist, Second Vespers' }, LV('vesp-s0829')],
   // </vesp-year>
 ];
