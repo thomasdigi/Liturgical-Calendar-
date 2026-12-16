@@ -53,6 +53,9 @@ export function ambrosianVespers(iso, has = () => true) {
   if (!id) [id, name] = christmasTide(t, md, wd, y);
   if (!id) [id, name, extra = []] = lentTide(t, wd, y);
   if (!id && t < adv1 - DAY) [id, name, extra = []] = summerTide(t, md, wd, y);
+  // A saint kept with some solemnity (Sol., Privil.) takes the place of a weekday of Advent (not the ferias de
+  // Exceptato) or of Eastertide, Saturdays apart (check).
+  if (id && wd !== 6 && /^vesp-(adv\d-f|pa1-f)/.test(id)) { const c = saintCommon(t, has, true); if (c) return c; }
   if (id && has(id)) return { id, note: [...extra, ...(NOTES[id] ?? [])] };
   if (!id) { const c = saintCommon(t, has); if (c) return c; }
   return { id: weekday, note: name ? [`The proper Vespers of ${name} are not here yet: these are the weekday Vespers of the psalter.`] : [] };
@@ -204,18 +207,30 @@ const COMMON_NAMES = { apost: 'one Apostle', apostn: 'several Apostles', mart: '
 const saintOf = (t) => {
   const d = new Date(t), key = `${String(d.getUTCMonth() + 1).padStart(2, '0')}${String(d.getUTCDate()).padStart(2, '0')}`;
   const f = (KALENDAR_AMB_1954[key] ?? []).find(([, rank]) => !/Commem/.test(rank));
-  return f ? { title: f[0], rank: f[1], common: commonOf(f[0]) } : null;
+  return f ? { title: f[0], rank: f[1], common: commonOf(f[0]), key } : null;
+};
+
+/** The saints whose Vespers in the book have more of their own than prayers (antiphons, hymn…): MMDD → pages. */
+const FULLER = {
+  '0118': 'p. 555', '0119': 'p. 560', '0120': 'p. 561', '0121': 'p. 563', '0122': 'p. 568', '0124': 'p. 573',
+  '0125': 'p. 576', '0131': 'p. 580', '0205': 'p. 583', '0214': 'p. 588', '0414': 'p. 599', '0506': 'p. 608',
+  '0508': 'p. 611', '0509': 'p. 614', '0513': 'p. 618', '0525': 'p. 624', '0526': 'p. 625', '0529': 'p. 627',
+  '0611': 'p. 629', '0617': 'p. 635', '0619': 'p. 638', '0622': 'p. 643', '0706': 'p. 661', '0712': 'p. 664',
+  '0723': 'p. 679', '0728': 'p. 685', '0731': 'p. 693', '0810': 'p. 701', '0813': 'p. 711', '0824': 'p. 721',
+  '0828': 'p. 725', '0922': 'p. 749', '1029': 'p. 779', '1110': 'p. 797', '1111': 'p. 506', '1118': 'p. 512',
+  '1123': 'p. 520', '1125': 'p. 522', '1206': 'p. 539',
 };
 
 /** A weekday with no Vespers of its own: the First Vespers of tomorrow's saint, if kept with some solemnity, or else
  *  the Second Vespers of today's, from the Common (the rules of concurrence are simplified here: check). */
-function saintCommon(t, has) {
+function saintCommon(t, has, ranked = false) {
   const today = saintOf(t), next = saintOf(t + DAY);
   const pick = next?.common && next.rank && has(`vesp-c-${next.common}1`) ? [next, 1]
-    : today?.common && has(`vesp-c-${today.common}2`) ? [today, 2] : null;
+    : today?.common && (!ranked || today.rank) && has(`vesp-c-${today.common}2`) ? [today, 2] : null;
   if (!pick) return null;
-  const [s, n] = pick;
-  return { id: `vesp-c-${s.common}${n}`, note: [`${n === 1 ? 'First' : 'Second'} Vespers of ${s.title}, from the Common of ${COMMON_NAMES[s.common]}: the proper parts the book gives for this saint are not here yet. (Which Vespers are said when two feasts meet is simplified here: check.)`] };
+  const [s, n] = pick, key = s.key;
+  const more = FULLER[key] ? ` The book gives more of this saint's own parts (${FULLER[key]}): they are not here yet.` : '';
+  return { id: `vesp-c-${s.common}${n}`, orat: key, note: [`${n === 1 ? 'First' : 'Second'} Vespers of ${s.title}, from the Common of ${COMMON_NAMES[s.common]}, with the saint's own prayers where the book gives them.${more} (Which Vespers are said when two feasts meet is simplified here: check.)`] };
 }
 
 /** The day St Joseph is kept: 19 March, or the Monday after when it is a Sunday from Septuagesima on, or the

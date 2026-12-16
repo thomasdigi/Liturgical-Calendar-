@@ -62,7 +62,7 @@ function current() {
     if (m === 'office' && VESPERS) {
       const v = VESPERS(state.date, (x) => parts.some(([id]) => id === x));
       want = v.id;
-      if (v.note.length) plan = { id: v.id, note: v.note };
+      if (v.note.length) plan = { id: v.id, note: v.note, orat: v.orat };
     }
   }
   const part = parts.find(([id]) => id === want) ?? (plan ? null : parts.find(([id]) => id === p.part) ?? parts[0]);
@@ -138,6 +138,24 @@ function sections(list, L) {
   return out.join('');
 }
 
+/** A saint's own prayers (web/ambrosian/vesp-orat.json, by MMDD) in place of the Common's Oratio I–IV. */
+let ORAT = null;
+async function withOrat(body, key) {
+  ORAT ??= fetch('ambrosian/vesp-orat.json').then((r) => r.json()).catch(() => { ORAT = null; return {}; });
+  const o = (await ORAT)[key];
+  if (!o) return body;
+  body = [...body];
+  for (const n of ['I', 'II', 'III', 'IV']) {
+    if (!o[n]) continue;
+    const i = body.findIndex((b) => b.h?.la === `Oratio ${n}`);
+    if (i < 0) continue;
+    let j = i + 1;
+    while (j < body.length && !body[j].h && !body[j].prayer?.la.startsWith('℣. Dominus vobiscum')) j++;
+    body.splice(i + 1, j - i - 1, { rubric: { en: `Of ${o.t} (p. ${o.p}):` } }, { prayer: o[n] });
+  }
+  return body;
+}
+
 /** Draw the rite's part on the day page. */
 export async function renderBook() {
   await loadRites();
@@ -161,6 +179,7 @@ export async function renderBook() {
   let body = typeof part[2] === 'function'
     ? await part[2]().catch(() => [{ rubric: { en: 'This text could not be loaded. Check your connection.' } }]) : part[2];
   if (plan?.from) body = body.slice(plan.from);
+  if (plan?.orat) body = await withOrat(body, plan.orat);
   if (fullBook() && !['ordinarium', 'kalendarium', 'rubricae'].includes(part[0])) {
     const { fullMass } = await import('./rites/ambrosian-full.js');
     body = fullMass(RITES.ambrosian.mass[0].parts.find(([id]) => id === 'ordinarium')[2], body);

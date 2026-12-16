@@ -249,4 +249,18 @@ if __name__ == '__main__':
             rows.append(f"  [{q(o[0])}, {{ la: {q(la)}, en: {q(en)} }}, LV({q(o[0])})],\n")
     i, j = src.index(a) + len(a), src.index(b)
     open(js, 'w', encoding='utf-8').write(src[:i] + ''.join(rows) + src[j:])
-    print('built', len(OFFICES))
+    # The saints' own prayers (scripts/ambvesp/orationes.src), put in place of the Common's on their day (bookrite.js).
+    orat, cur = {}, None
+    for n, l in enumerate(open(f'{root}/scripts/ambvesp/orationes.src', encoding='utf-8').read().split('\n'), 1):
+        l = l.strip()
+        if not l or l.startswith('//'): continue
+        if l.startswith('& '):
+            key, pages, title = [x.strip() for x in l[2:].split('|')]
+            cur = orat.setdefault(key, {'p': pages, 't': title}); continue
+        m = re.match(r'^(I|II|III|IV) (?:\[(\w+)\] )?(.+?) \| (.+)$', l)
+        if not m or cur is None: raise SystemExit(f'orationes.src:{n}: bad line')
+        num, end, la, en = m.groups()
+        if end: la, en = la + '\n' + END[end][0], (en + '\n' + END[end][1] if en != '~' else en)
+        cur[num] = {'la': la, 'en': en} if en != '~' else {'la': la, 'nt': True}
+    json.dump(orat, open(f'{AMB}/vesp-orat.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    print('built', len(OFFICES), 'and the prayers of', len(orat), 'saints')

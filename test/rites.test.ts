@@ -107,7 +107,9 @@ describe('the Ambrosian Vespers of a date (web/js/rites/ambrosian-office.js)', a
   it('chooses the Vespers of Advent and Christmas, and the weekday Vespers on other days', () => {
     expect(ambrosianVespers('2026-11-14', has).id).toBe('vesp-adv1-sab'); // the Saturday before the first Sunday
     expect(ambrosianVespers('2026-11-15', has).id).toBe('vesp-adv1-dom');
-    expect(ambrosianVespers('2026-11-18', has).id).toBe('vesp-adv1-f3');
+    expect(ambrosianVespers('2026-11-18', has).id).toBe('vesp-c-mart2'); // St Romanus (Privil.) before the Advent feria
+    expect(ambrosianVespers('2026-11-18', has).orat).toBe('1118'); // with his own prayers
+    expect(ambrosianVespers('2026-12-15', has).id).toBe('vesp-adv5-f2');
     expect(ambrosianVespers('2026-11-21', has).id).toBe('vesp-adv1-f6');
     expect(ambrosianVespers('2026-11-22', has).id).toBe('vesp-adv2-dom');
     expect(ambrosianVespers('2026-12-05', has).id).toBe('vesp-adv3-f6');
@@ -190,7 +192,7 @@ describe('the Ambrosian Vespers of a date (web/js/rites/ambrosian-office.js)', a
     expect(v('2027-04-03')).toBe('vesp-pasch-sab');
     expect(v('2027-04-04')).toBe('vesp-albis');
     expect(v('2027-04-05')).toBe('vesp-s0325'); // the Annunciation, moved after Low Sunday
-    expect(v('2027-04-07')).toBe('vesp-pa1-f3');
+    expect(v('2027-04-07')).toBe('vesp-c-matr1'); // First Vespers of St Frances of Rome
     expect(v('2027-04-11')).toBe('vesp-pa2-dom');
     expect(v('2027-04-21')).toBe('vesp-pa1-f3'); // the weekdays repeat the first week
     expect(v('2027-05-02')).toBe('vesp-pa5-dom'); // a Sunday evening keeps its Vespers before the Holy Cross
