@@ -3026,3 +3026,335 @@ A Fundamenta ejus * in montibus sanctis: diligit Dominus portas Sion super omnia
 @dv
 @use MICH0929_REST
 @tail
+
+// Our Lady of Mount Carmel, 16 July (pp. 672–673); Our Lady of the Snows, 5 August, is said all alike (p. 698).
+@def CARM0716_REST
+# Psalmi | The Psalms
+A Ave, Virgo Maria, * gratia plena: Dominus tecum. | Hail, Virgin Mary, * full of grace: the Lord is with you.
+@ps 114
+@ps 133
+@ps 116
+@gp
+A Ave, Virgo Maria, gratia plena: Dominus tecum. | Hail, Virgin Mary, full of grace: the Lord is with you.
+@ky
+@dv
+# Oratio I | Prayer I
+Omnipotens sempiterne Deus, famulos tuos dextera potentiæ tuæ a cunctis protege periculis: et beata Maria semper Virgine intercedente, fac eos præsenti gaudere prosperitate et futura. Per Dominum.
+--
+~
+@dv
+# Antiphona et Psalmus 44 | Antiphon and Psalm 44
+A Beata progenies, * unde Christus natus est: quam gloriosa est Virgo, quæ cæli Regem genuit. | ~
+@ps 44
+@gp
+A Beata progenies, unde Christus natus est: quam gloriosa est Virgo, quæ cæli Regem genuit. | ~
+@ky
+@dv
+# Oratio II | Prayer II
+Supplicationem servorum tuorum, Deus miserator, exaudi: ut, qui in festivitate Dei Genitricis et Virginis Mariæ congregamur, ejus intercessionibus a te de instantibus periculis eruamur. Per eumdem Dominum.
+--
+~
+@dv
+@maghead
+A Ecce ancilla Domini, * fiat mihi secundum verbum tuum. | Behold the handmaid of the Lord: * be it done to me according to your word.
+@mag
+@gp
+A Ecce ancilla Domini, fiat mihi secundum verbum tuum. | Behold the handmaid of the Lord: be it done to me according to your word.
+@ky
+@dv
+# Oratio III | Prayer III
+Concede nos famulos tuos, quæsumus, Domine Deus, perpetua mentis et corporis prosperitate gaudere: et gloriosa Beatæ Mariæ semper Virginis intercessione, a præsenti liberari tristitia, et æterna perfrui lætitia. Per Dominum.
+--
+Grant, we beseech You, O Lord God, unto Your servants, that they may remain continually in the enjoyment of prosperity both of mind and body, and by the glorious intercession of the Blessed Mary, always a Virgin, may be delivered from present sadness, and enter into the joy of Your eternal gladness. Through our Lord.
+@dv
+# Psallenda | Psallenda
+Virgo Verbum concepit, * Virgo permansit, Virgo genuit Regem omnium regum.
+@use GPLA
+Virgo Verbum concepit, Virgo permansit, Virgo genuit Regem omnium regum.
+--
+A Virgin conceived the Word, * a Virgin she remained, a Virgin she bore the King of all kings.
+@use GPEN
+A Virgin conceived the Word, a Virgin she remained, a Virgin she bore the King of all kings.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+Concede, quæsumus, misericors Deus, fragilitati nostræ præsidium: ut, qui Sanctæ Dei Genitricis Mariæ memoriam agimus, intercessionis ejus auxilio a nostris iniquitatibus resurgamus. Per eumdem Dominum.
+--
+Most merciful God, grant, we beseech You, a succour unto the frailty of our nature: that as we keep the memory of the holy Mother of God, so by the help of her intercession we may be raised up from our sins. Through the same Lord.
+@dv
+@ky
+@enddef
+= vesp-s0716a | In Festo B. M. V. de Monte Carmelo, ad Vesperas I | Our Lady of Mount Carmel, First Vespers | pp. 672–673 | eve
+@open
+@use LUC_QUONIAM
+@copy vesp-s0325 Hymnus Responsorium_in_choro
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Sancta Dei Genitrix, * Intercede pro nobis.
+℣. Deprecare pro nobis Filium Dei. * Intercede pro nobis.
+--
+~
+@dv
+@use CARM0716_REST
+@tail
+
+= vesp-s0716 | In Festo B. M. V. de Monte Carmelo, ad Vesperas II | Our Lady of Mount Carmel, Second Vespers | p. 673 | day
+@open
+@use LUC_QUONIAM
+# Antiphona in choro | Antiphon in choir
+A Ornavit me * ornamento suo: posuit coronam capiti meo Rex meus et Deus meus. | ~
+@dv
+@copy vesp-s0325 Hymnus Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Sancta Dei Genitrix, * Intercede pro nobis.
+℣. Deprecare pro nobis Filium Dei. * Intercede pro nobis.
+--
+~
+@dv
+@use CARM0716_REST
+@tail
+
+= vesp-s0805a | In Festo S. Mariæ ad Nives, ad Vesperas I | Our Lady of the Snows, First Vespers | p. 698 | eve
+@base vesp-s0716a
+! All as on the feast of Our Lady of Mount Carmel (16 July, pp. 672–673).
+= vesp-s0805 | In Festo S. Mariæ ad Nives, ad Vesperas II | Our Lady of the Snows, Second Vespers | p. 698 | day
+@base vesp-s0716
+! All as on the feast of Our Lady of Mount Carmel (16 July, p. 673).
+
+// The Presentation of Our Lady, 21 November (pp. 516–518): as on her Birth (8 September), with prayers of its own.
+@def PRES1121_OR
+@replace Oratio_I Antiphona_et_Psalmus_44
+# Oratio I | Prayer I
+Supplicationem servorum tuorum, Deus miserator, exaudi: ut, qui in Præsentatione Dei Genitricis et Virginis Mariæ congregamur, ejus intercessionibus a te de instantibus periculis eruamur. Per eumdem Dominum.
+--
+~
+@dv
+@end
+@replace Oratio_II Canticum_B._M._V._(Luc._1)
+# Oratio II | Prayer II
+Deus, qui virginalem aulam Beatæ Mariæ, in qua habitares, eligere dignatus es: da, quæsumus: ut sua nos defensione munitos, jucundos facias suæ interesse festivitati. Qui vivis.
+--
+~
+@dv
+@end
+@replace Oratio_III Psallenda
+# Oratio III | Prayer III
+Famulis tuis, quæsumus, Domine, cælestis gratiæ munus impartire: ut, quibus Beatæ Virginis Mariæ Partus extitit salutis exordium, Præsentationis ejus votiva solemnitas pacis tribuat incrementum. Per Dominum.
+--
+Grant unto Your servants, we beseech You, O Lord, the gift of Your heavenly grace: that, as the Child-bearing of the Blessed Virgin Mary was for them the beginning of salvation, so the votive solemnity of her Presentation may give them an increase of peace. Through our Lord.
+@dv
+@end
+@replace Oratio_IV Conclusio
+# Oratio IV | Prayer IV
+Concede nobis, quæsumus, omnipotens Deus, ad beatæ Mariæ semper Virginis gaudia æterna pertingere: de cujus nos veneranda Præsentatione tribuis annua solemnitate gaudere. Per Dominum.
+--
+~
+@dv
+@ky
+@end
+@enddef
+= vesp-s1121a | Præsentationis B. M. V., ad Vesperas I | The Presentation of the Blessed Virgin Mary, First Vespers | pp. 516–518 | eve
+@base vesp-s0908a
+! As on the Birth of Our Lady (8 September), with the prayers below (pp. 516–518).
+@use PRES1121_OR
+= vesp-s1121 | Præsentationis B. M. V., ad Vesperas II | The Presentation of the Blessed Virgin Mary, Second Vespers | p. 518 | day
+@base vesp-s0908
+! As on the Birth of Our Lady (8 September), with the prayers of First Vespers (p. 518).
+@use PRES1121_OR
+
+// The Holy Name of Mary, 12 September (pp. 733–737).
+@def NOM0912_REST
+# Psalmi | The Psalms
+A Quam admirabile * est Nomen tuum in universa terra! | How admirable * is Your name in the whole earth!
+@ps 114
+@ps 133
+@ps 116
+@gp
+A Quam admirabile est Nomen tuum in universa terra! | How admirable is Your name in the whole earth!
+@ky
+@dv
+# Oratio I | Prayer I
+Concede, quæsumus, omnipotens Deus: ut fideles tui, qui sub Sanctissimæ Virginis Mariæ Nomine et protectione lætantur, ejus pia intercessione a cunctis malis liberentur in terris, et ad gaudia æterna pervenire mereantur in cælis. Per Dominum.
+--
+Grant, we beseech You, O Almighty God, that Your faithful people, who rejoice in the Name and keeping of the most holy Virgin Mary, may by her loving prayers be freed from all ills upon earth, and worthily attain unto Your everlasting joy in heaven. Through our Lord.
+@dv
+# Antiphona et Psalmus 44 | Antiphon and Psalm 44
+A Omnis terra * adoret te, et psallat tibi: psalmum dicat Nomini tuo. | Let all the earth * adore You, and sing to You: let it sing a psalm to Your name.
+@ps 44
+@gp
+A Omnis terra adoret te, et psallat tibi: psalmum dicat Nomini tuo. | Let all the earth adore You, and sing to You: let it sing a psalm to Your name.
+@ky
+@dv
+# Oratio II | Prayer II
+Precibus et meritis Beatæ Mariæ semper Virginis, cujus Nomini hodiernas persolvimus laudes, eripe nos, quæsumus, Domine, a præsentibus ærumnis: ut, exterioribus curis soluti, debitum Nomini tuo impendere possimus obsequium. Per Dominum.
+--
+~
+@dv
+@maghead
+A Divulgatum est * Nomen ejus usque ad introitum Ægypti propter crebras victorias. | ~
+@mag
+@gp
+A Divulgatum est Nomen ejus usque ad introitum Ægypti propter crebras victorias. | ~
+@ky
+@dv
+# Oratio III | Prayer III
+Præsta, omnipotens et misericors Deus: ut qui venerabile Deiparæ Virginis Mariæ Nomen colimus, illud etiam in hora mortis invocare valeamus. Per Dominum.
+--
+~
+@dv
+# Psallenda | Psallenda
+Virgo Verbum concepit, * Virgo permansit, Virgo genuit Regem omnium regum.
+@use GPLA
+Virgo Verbum concepit, Virgo permansit, Virgo genuit Regem omnium regum.
+--
+A Virgin conceived the Word, * a Virgin she remained, a Virgin she bore the King of all kings.
+@use GPEN
+A Virgin conceived the Word, a Virgin she remained, a Virgin she bore the King of all kings.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+Beatissimæ Virginis Mariæ Nomen venerantibus da nobis, quæsumus, Domine: ut ejus quoque virtutes imitantes, nostra in cælis nomina scripta esse gaudeamus. Per Dominum.
+--
+~
+@dv
+@ky
+@enddef
+= vesp-s0912a | SS. Nominis B. M. V., ad Vesperas I | The Holy Name of Mary, First Vespers | pp. 733–736 | eve
+@open
+@use LUC_QUONIAM
+@copy vesp-s0325 Hymnus Responsorium_in_choro
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Missus est * Angelus Gabriel a Deo ad Virginem, desponsatam viro, cui nomen erat Joseph, * Et Nomen Virginis Maria.
+℣. Et ingressus Angelus ad eam dixit: Ave, gratia plena: Dominus tecum: * Et Nomen Virginis Maria.
+--
+℟. The Angel Gabriel * was sent from God to a virgin espoused to a man whose name was Joseph: * And the virgin's name was Mary.
+℣. And the Angel being come in, said unto her: Hail, full of grace: the Lord is with you: * And the virgin's name was Mary.
+@dv
+@use NOM0912_REST
+@tail
+
+= vesp-s0912 | SS. Nominis B. M. V., ad Vesperas II | The Holy Name of Mary, Second Vespers | pp. 736–737 | day
+@open
+@use LUC_QUONIAM
+# Antiphona in choro | Antiphon in choir
+A Sit nomen ejus * benedictum in sæcula: ante solem permanebit Nomen ejus. | Let His name * be blessed for evermore: His name continues before the sun.
+@dv
+@copy vesp-s0325 Hymnus Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Narrabo * Nomen tuum fratribus meis: * In medio Ecclesiæ laudabo te.
+℣. Et sperent in te, qui noverunt Nomen tuum. * In medio Ecclesiæ laudabo te.
+--
+℟. I will declare * Your name to my brethren: * In the midst of the church will I praise You.
+℣. And let them trust in You who know Your name. * In the midst of the church will I praise You.
+@dv
+@use NOM0912_REST
+@tail
+
+// The Seven Dolours of Our Lady, 15 September (pp. 738–743). On the eve the Second Vespers of the Holy Cross are
+// said with a commemoration (p. 737); First Vespers, when said, are these without the antiphon in choir (p. 738).
+= vesp-s0915 | In Festo Septem Dolorum B. M. V., ad Vesperas II | The Seven Dolours of Our Lady, Second Vespers | pp. 739–743 | day
+@open
+@use LUC_QUONIAM
+# Antiphona in choro | Antiphon in choir
+A Addidit Dominus * dolorem dolori meo: laboravi in gemitu meo, et requiem non inveni. | The Lord has added * sorrow to my sorrow: I am wearied with my groans, and I find no rest.
+@dv
+# Hymnus | Hymn
+! The order of the stanzas after the first is read from the two columns of the book (check).
+Dum vitam in ara Golgothæ
+Auctor salutis immolat;
+Maria amoris æmula
+Jungit doloris hostiam.
+O Passionis mutuæ
+Alterna cordis vulnera!
+In Matre Proles condolet,
+In Prole Mater deficit.
+Jesum quot ictus vulnerant,
+Materna scindunt viscera;
+Sertumque Christi spineum
+In corde Matris figitur.
+Mater doloris nescia
+Gavisa Partum viderat:
+O quanto agone Filium
+Nunc pressa nobis parturit!
+Mors ipsa tandem Filium
+Miserta pœnis eximit;
+Jam tota sola in Virgine
+Sævit superstes passio.
+Christi recedens spiritus
+Evasit ictum lanceæ:
+Sed sæva vulnus irritum
+In Matre cuspis vindicat.
+Victis resurge ab inferis
+Nunc, Christe: fortis Fœmina
+Per spem fidemque prævenit
+Stando triumphum Filii.
+O Virgo, amore Seraphim
+Vincens, dolore Martyres,
+Fac nostrum amore ferveat,
+Et cor dolore langueat.
+Jesu, Tibi sit gloria,
+Qui natus es de Virgine,
+Cum Patre et almo Spiritu,
+In sempiterna sæcula.
+Amen.
+--
+~
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Postquam * Filius tuus, o Beata Mater, emisit spiritum, * Ipsius non attigit animam crudelis lancea, quæ ejusdem latus aperuit, sed tuam utique animam pertransivit.
+℣. Nam Jesu Christi anima jam ibi non erat; sed tua plane inde nequibat avelli. * Ipsius non attigit animam crudelis lancea, quæ ejusdem latus aperuit, sed tuam utique animam pertransivit.
+--
+~
+@dv
+# Psalmi | The Psalms
+A Veni * in altitudinem maris, et tempestas demersit me. | I am come * into the depth of the sea: and a tempest has overwhelmed me.
+@ps 68:2-5
+@ps 133
+@ps 116
+@gp
+A Veni in altitudinem maris, et tempestas demersit me. | I am come into the depth of the sea: and a tempest has overwhelmed me.
+@ky
+@dv
+# Oratio I | Prayer I
+Æterne, omnipotens Pater, qui Unigeniti Filii tui Passioni dilectissimam ejus Matrem adstare voluisti: preces populorum tuorum propitiatus exaudi: et, quos ad ipsius Beatæ Mariæ Virginis transfixionem devote recolendam evocasti, ejusdem gaudiorum tribuas esse consortes. Per eumdem Dominum.
+--
+~
+@dv
+# Antiphona et Psalmus 87 | Antiphon and Psalm 87
+A Elongasti a me * amicum et proximum, et notos meos a miseria mea. | Friend and neighbour * You have put far from me: and my acquaintance, because of misery.
+@ps 87:10-19
+@gp
+A Elongasti a me amicum et proximum, et notos meos a miseria mea. | Friend and neighbour You have put far from me: and my acquaintance, because of misery.
+@ky
+@dv
+# Oratio II | Prayer II
+Domine Jesu Christe, qui Crucis patibulo pro salute nostra affixus dilectum Discipulum vicarium pro te Matri tuæ filium clementer attribuisti: te supplices exoramus: ut nos quoque per adoptionis gratiam inter ejusdem Genitricis tuæ filios connumerati, a te et ab electis tuis nunquam separemur. Qui vivis.
+--
+~
+@dv
+@maghead
+A Magnificetur * anima mea in oculis Domini, et liberet me de omni angustia. | Let my soul * be magnified in the sight of the Lord, and let Him deliver me from all distress.
+@mag
+@gp
+A Magnificetur anima mea in oculis Domini, et liberet me de omni angustia. | Let my soul be magnified in the sight of the Lord, and let Him deliver me from all distress.
+@ky
+@dv
+# Oratio III | Prayer III
+Misericordiam tuam, omnipotens Christe, Beata Maria Virgo nobis imploret: cujus sacratissimam animam in hora Passionis tuæ doloris gladius pertransivit. Qui vivis.
+--
+~
+@dv
+# Psallenda | Psallenda
+Passionis Christi * clarissimum speculum effectum erat cor Virginis: in corpore Filius, in mente erat Genitrix crucifixa.
+@use GPLA
+Passionis Christi clarissimum speculum effectum erat cor Virginis: in corpore Filius, in mente erat Genitrix crucifixa.
+--
+~
+@compl B
+@dv
+# Oratio IV | Prayer IV
+Præsta, quæsumus, omnipotens Deus: ut fideles tui, qui ad Dolorum Beatæ Mariæ Virginis memoriam devote celebrandam convenerunt, post hujus vitæ angustias, ad æterna gaudia pervenire mereantur. Per Dominum.
+--
+~
+@dv
+@ky
+@tail
