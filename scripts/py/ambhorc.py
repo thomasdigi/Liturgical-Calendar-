@@ -1,5 +1,5 @@
 """The Commons' own parts of Terce, Sext and None (Diurnum Ambrosianum, 1882): the short reading (Epistolella), the
-short responsory and the chapter. Source: scripts/ambvesp/horae-communia.txt; writes web/ambrosian/hor-comm.json.
+short responsory and the chapter. Source: scripts/ambvesp/horae-communia.src; writes web/ambrosian/hor-comm.json.
 
     python3 -I -B scripts/py/ambhorc.py
 
@@ -71,7 +71,7 @@ def build(src):
 
 if __name__ == '__main__':
     amben.setup()
-    data = build('scripts/ambvesp/horae-communia.txt')
+    data = build('scripts/ambvesp/horae-communia.src')
     json.dump(data, open('web/ambrosian/hor-comm.json', 'w'), ensure_ascii=False, separators=(',', ':'))
     for k, v in data.items():
         nt = sum(b['prayer'].get('nt', False) for h in ('tertia', 'sexta', 'nona') for b in v.get(h, []))

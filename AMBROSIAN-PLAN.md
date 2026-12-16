@@ -22,7 +22,7 @@ a line in the ROADMAP progress log. Places where the books are unclear say "chec
 | Office: Matins and Lauds | Nothing: no source yet |
 | Office: calendar (which Office, first and second Vespers, commemorations) | Not yet |
 
-Rough measure (16 Dec, night): the Mass is about 85% done; Vespers about 97%, Compline about 97%, Prime to None about 65% (the day's prayers and the Commons are in; the season's own parts are not), Matins and Lauds 0% (no source): the Office about 62%; the whole rite about 73%.
+Rough measure (16 Dec, morning review): the Mass is about 88% done (every saint's day now has its Mass; 9 days of the season still have none); Vespers about 98%, Compline about 97%, Prime to None about 65% (the day's prayers and the Commons are in; the season's own parts are not), Matins and Lauds 0% (no source): the Office about 62%; the whole rite about 73%.
 
 ## The sources
 

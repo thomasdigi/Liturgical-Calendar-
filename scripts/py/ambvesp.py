@@ -228,13 +228,45 @@ def hall(d, lines):
                 d[j] = {'prayer': {'la': p['la'] + ' Hallelujah.', 'en': p['en'] + ' Hallelujah.'}}
     return d
 
+# The saint's name in place of the Common's "N." in a saint's own Office (scripts/ambvesp/nomina.src). The case is
+# guessed from the word before: "beato N." ablative; "Virgo N.", "Apostolus (tuus) N." nominative; "tuam N." accusative;
+# ", N.," vocative; else genitive. "N. et N." takes the list of several saints.
+NOMINA = {}
+def nomina():
+    for l in open(f'{root}/scripts/ambvesp/nomina.src', encoding='utf-8'):
+        if l.strip() and not l.startswith('//'):
+            f = [x.strip() for x in l.split('|')]; NOMINA[f[0]] = f[1:]
+NB = r'(?<![A-Za-z])N\.(?= |,|:|;|$)'
+def name_la(t, n):
+    if n[0] == '*': return re.sub(NB + ' et ' + NB, n[1], t)
+    def case(m):
+        b = t[:m.start()]
+        if re.search(r'\bbeato $', b): return n[3]
+        if re.search(r'\b(Virgo|tuus|Apostolus) $', b): return n[0]
+        if re.search(r'\btuam $', b): return n[2]
+        if b.endswith(', ') and t[m.end():m.end() + 1] == ',': return n[4]
+        return n[1]
+    return re.sub(NB, case, t)
+def name_en(t, n):
+    return re.sub(NB + ' and ' + NB, n[-1], t) if n[0] == '*' else re.sub(NB, n[-1], t)
+def fill_names(oid, d):
+    m = re.match(r'^vesp-s(\d{4})', oid); n = m and NOMINA.get(m.group(1))
+    if not n: return d
+    for x in d:
+        q = x.get('prayer')
+        if not q or 'D. N.' in q['la']: continue
+        q['la'] = name_la(q['la'], n)
+        if q.get('en'): q['en'] = name_en(q['en'], n)
+    return d
+
 if __name__ == '__main__':
-    read_sources()
+    read_sources(); nomina()
     for oid, (lines, f) in OFFICES.items():
         f5 = [x.strip() for x in lines[0][2:].split('|')] + ['day']
+        if len(f5) < 5: raise SystemExit(f"{f}: bad header {lines[0]!r}")
         _, la, en, pages, when = f5[:5]
         based = any(x.strip().startswith('@base ') for x in lines)
-        d = hall((build_based if based else build)([x for x in lines[1:] if not x.startswith('@hall ')], f'{f}: {oid}'), lines)
+        d = fill_names(oid, hall((build_based if based else build)([x for x in lines[1:] if not x.startswith('@hall ')], f'{f}: {oid}'), lines))
         d.insert(2 if d[:2] == v0[:2] else 0, r(f'{la}: Liber Vesperalis (Milan, 1939), {pages}.'))
         open(f'{AMB}/{oid}.json', 'w').write(json.dumps(d, ensure_ascii=False, separators=(',', ':')))
     def meta(v):
