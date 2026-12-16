@@ -1320,5 +1320,8 @@ export const AMBROSIAN_OFFICE_1830 = [
   ['vesp-s0706', { la: 'SS. Cyrilli et Methodii, Pont. et Conf., ad Vesperas II', en: 'Sts Cyril and Methodius, Bishops and Confessors, Second Vespers' }, LV('vesp-s0706')],
   ['vesp-s0712a', { la: 'SS. Naboris et Felicis Martyrum, ad Vesperas I', en: 'Sts Nabor and Felix, Martyrs, First Vespers' }, LV('vesp-s0712a')],
   ['vesp-s0712', { la: 'SS. Naboris et Felicis Martyrum, ad Vesperas II', en: 'Sts Nabor and Felix, Martyrs, Second Vespers' }, LV('vesp-s0712')],
+  ['vesp-s0722a', { la: 'In Festo S. Mariæ Magdalenæ, ad Vesperas I', en: 'St Mary Magdalene, First Vespers' }, LV('vesp-s0722a')],
+  ['vesp-s0722', { la: 'In Festo S. Mariæ Magdalenæ, ad Vesperas II', en: 'St Mary Magdalene, Second Vespers' }, LV('vesp-s0722')],
+  ['vesp-s0723', { la: 'S. Apollinaris Episc. et Mart., ad Vesperas II', en: 'St Apollinaris, Bishop and Martyr, Second Vespers' }, LV('vesp-s0723')],
   // </vesp-year>
 ];

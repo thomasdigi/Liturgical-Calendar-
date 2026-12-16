@@ -2218,3 +2218,208 @@ You, who some time were afar off, are made nigh by the blood of the Lamb. Now yo
 @use SANCTI_TUI
 @dv
 @end
+
+// St Mary Magdalene, 22 July (pp. 676–679).
+@def MAGD0722_HYMN
+# Hymnus | Hymn
+Cælestis aulæ Principi,
+Cives beati, psallite,
+Qui sedulus non desinit
+Oves vocare perditas.
+Soror Maria Lazari
+Multo gravata crimine,
+Jesu tenens vestigia,
+Cæli requirit semitas.
+Allapsa plantis, ubere
+Dei repletur gratia:
+Fletuque summi fervidos
+Ignes amoris excitat.
+Pedes rigabat lacrymis,
+Tergebat atque crinibus:
+Unguenta fundens optima,
+Dat plura plantis oscula.
+Simonis ut livor videt,
+Illacrymantem despicit:
+Propheta, dicens, si foret,
+Istius acta agnosceret.
+Sed qui reliquit sidera,
+Ut servet orbem noxium,
+Divina clemens gaudia
+Parat gementi fœminæ.
+Audit benignas pœnitens
+Voces Maria Judicis:
+Tibi remitto singula,
+Quæ perpetrasti crimina.
+Sic Magdalenæ semitas
+Oves sequantur perditæ:
+Lupum timentes Tartari
+Beata carpent pascua.
+Patri, simulque Filio,
+Tibique, Sancte Spiritus,
+Sicut fuit, sit jugiter
+Sæclum per omne gloria.
+Amen.
+--
+~
+@dv
+@enddef
+= vesp-s0722a | In Festo S. Mariæ Magdalenæ, ad Vesperas I | St Mary Magdalene, First Vespers | pp. 676–678 | eve
+@base vesp-c-matr1 own
+@replace Lucernarium Psalmi
+@use LUC_LUCERNA
+@dv
+@use MAGD0722_HYMN
+# Responsorium cum Infantibus | Responsory with the Boys
+℟. Tulerunt Dominum meum, et nescio ubi posuerunt eum. * Noli flere, Maria; resurrexit Dominus. Hallelujah, hallelujah.
+℣. Venit Maria plorans videre sepulcrum. Dicit ei Angelus: * Noli flere, Maria; resurrexit Dominus. Hallelujah, hallelujah.
+--
+℟. They have taken away my Lord, and I know not where they have laid Him. * Weep not, Mary; the Lord is risen. Hallelujah, hallelujah.
+℣. Mary came weeping to see the tomb. The Angel said to her: * Weep not, Mary; the Lord is risen. Hallelujah, hallelujah.
+@dv
+@end
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+A Domine, * si fuisses hic, non fuisset mortuus frater meus. | Lord, * if You had been here, my brother had not died.
+@ps 66
+@ps 133
+@ps 116
+@gp
+A Domine, si fuisses hic, non fuisset mortuus frater meus. | Lord, if You had been here, my brother had not died.
+@ky
+@dv
+@end
+@replace Antiphona_et_Psalmus_44 Oratio_II
+# Antiphona et Psalmus 31 | Antiphon and Psalm 31
+A Maria * unxit pedes Jesu, et extersit capillis suis, et domus impleta est odore unguenti. | Mary * anointed the feet of Jesus, and wiped them with her hair: and the house was filled with the odour of the ointment.
+@ps 31
+@gp
+A Maria unxit pedes Jesu, et extersit capillis suis, et domus impleta est odore unguenti. | Mary anointed the feet of Jesus, and wiped them with her hair: and the house was filled with the odour of the ointment.
+@ky
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@maghead
+A Mittens hæc mulier * unguentum hoc in corpus meum, ad sepeliendum me fecit. | This woman, in pouring * this ointment upon My body, has done it for My burial.
+@mag
+@gp
+A Mittens hæc mulier unguentum hoc in corpus meum, ad sepeliendum me fecit. | This woman, in pouring this ointment upon My body, has done it for My burial.
+@ky
+@dv
+@end
+@replace Psallenda Oratio_IV
+# Psallenda | Psallenda
+Non veni * vocare justos, sed peccatores ad pœnitentiam.
+@use GPLA
+Non veni vocare justos, sed peccatores ad pœnitentiam.
+--
+I came not * to call the just, but sinners to penance.
+@use GPEN
+I came not to call the just, but sinners to penance.
+
+@use SANCTI_TUI
+@dv
+@end
+
+= vesp-s0722 | In Festo S. Mariæ Magdalenæ, ad Vesperas II | St Mary Magdalene, Second Vespers | pp. 678–679 | day
+@base vesp-s0722a
+@replace Lucernarium Hymnus
+@use LUC_EXORTUM
+@dv
+# Antiphona in choro | Antiphon in choir
+A Hallelujah. * Noli flere, Maria. Hallelujah. Resurrexit Dominus. Hallelujah, hallelujah. | Hallelujah. * Weep not, Mary. Hallelujah. The Lord is risen. Hallelujah, hallelujah.
+@dv
+@end
+
+// St Apollinaris, 23 July (pp. 679–684). The book gives First Vespers (p. 680) only "if they are said": St Mary
+// Magdalene's Second Vespers come first, with a commemoration of St Apollinaris (check), so only his Second Vespers are here.
+= vesp-s0723 | S. Apollinaris Episc. et Mart., ad Vesperas II | St Apollinaris, Bishop and Martyr, Second Vespers | pp. 681–684 | day
+@base vesp-c-mart2 own
+@replace Hymnus Psalmi
+# Hymnus | Hymn
+Apollinaris Martyris
+Piis triumphum vocibus,
+Lætisque palmam mentibus
+Promat fidelis concio.
+Petri Ravennam jussibus
+Profectus, addit lumina
+Cæcis, prius quam mœnia
+Intraret Axis Nuncius.
+Theclam, Tribuni conjugem,
+Ægram cubantem pristinæ
+Reddens saluti, Numinis
+Plures vocavit ad Fidem.
+Mutam rogatus visere
+Curat puellam, spiritus
+Quam torserat nequissimus,
+Fandique morem contulit.
+Vitæ redonat filiam
+Ruffi solutam corpore:
+Morbique vinclis liberam
+Christo sacravit virginem.
+Squalore lepræ sordidum
+Monens, fideli pectore
+Regem Supernum credere,
+Sanavit undis abluens.
+Tauri carentem lumine,
+Pulsis tenebris, filium
+Lucem serenis visibus
+Orando jussit cernere.
+Hic inter aras dæmonum
+Delubra solus diruit,
+Famem necemque pertulit,
+Cælo refudit spiritum.
+Deo Patri sit gloria
+Ejusque soli Filio
+Cum Spiritu Paraclito,
+Nunc et per omne sæculum.
+Amen.
+--
+~
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Deus, * qui operaris cum Petro magistro meo, operare et mecum inter gentes. * Ut cognoscant te verum Deum, et credant in te.
+℣. Deus, in adjutorium meum intende: Domine, ad adjuvandum me festina. * Ut cognoscant te verum Deum, et credant in te.
+--
+~
+@dv
+@end
+@replace Psalmi Oratio_I
+# Psalmi | The Psalms
+A Apollinaris Martyris * festa recolimus: qui pro Christi nomine tormenta sustinuit. | ~
+@ps 114
+@ps 133
+@ps 116
+@gp
+A Apollinaris Martyris festa recolimus: qui pro Christi nomine tormenta sustinuit. | ~
+@ky
+@dv
+@end
+@replace Antiphona_et_Psalmus_8 Oratio_II
+# Antiphona et Psalmus 115 | Antiphon and Psalm 115
+A Apollinaris Martyr, * per unigenitum Filium Dei, et coronam quam meruisti, intercede pro nobis. | ~
+@ps 115
+@gp
+A Apollinaris Martyr, per unigenitum Filium Dei, et coronam quam meruisti, intercede pro nobis. | ~
+@ky
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_III
+@maghead
+A Super cæcati oculos * beatus Apollinaris signum Crucis edidit, lumenque ei reddidit. | ~
+@mag
+@gp
+A Super cæcati oculos beatus Apollinaris signum Crucis edidit, lumenque ei reddidit. | ~
+@ky
+@dv
+@end
+@replace Psallenda Oratio_IV
+# Psallenda | Psallenda
+O Martyr Domini, * Apollinaris præclare, qui beatis precibus lumen reddidisti cæcato, et Tribuni conjugi donasti medelam.
+@use GPLA
+O Martyr Domini, Apollinaris præclare, qui beatis precibus lumen reddidisti cæcato, et Tribuni conjugi donasti medelam.
+--
+~
+
+@use SANCTI_TUI
+@dv
+@end

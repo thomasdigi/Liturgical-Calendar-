@@ -110,6 +110,9 @@ describe('the Ambrosian Vespers of a date (web/js/rites/ambrosian-office.js)', a
     expect(ambrosianVespers('2026-11-18', has).id).toBe('vesp-s1118'); // St Romanus (Privil.), his own Vespers, before the Advent feria
     expect(ambrosianVespers('2026-11-10', has).id).toBe('vesp-s1111a'); // First Vespers of St Martin
     expect(ambrosianVespers('2026-11-11', has).id).toBe('vesp-s1111');
+    expect(ambrosianVespers('2027-07-21', has).id).toBe('vesp-s0722a'); // St Mary Magdalene, First Vespers
+    expect(ambrosianVespers('2027-07-22', has).id).toBe('vesp-s0722'); // her Second Vespers, before St Apollinaris
+    expect(ambrosianVespers('2027-07-23', has).id).toBe('vesp-s0723');
     expect(ambrosianVespers('2026-11-18', has).orat).toBe('1118'); // with his own prayers
     expect(ambrosianVespers('2026-12-15', has).id).toBe('vesp-adv5-f2');
     expect(ambrosianVespers('2026-11-21', has).id).toBe('vesp-adv1-f6');

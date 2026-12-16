@@ -212,7 +212,7 @@ const saintOf = (t) => {
 
 /** The saints whose Vespers in the book have more of their own than prayers (antiphons, hymn…): MMDD → pages. */
 const FULLER = {
-  '0723': 'p. 679', '0728': 'p. 685', '0731': 'p. 693', '0810': 'p. 701', '0813': 'p. 711', '0824': 'p. 721',
+  '0728': 'p. 685', '0731': 'p. 693', '0810': 'p. 701', '0813': 'p. 711', '0824': 'p. 721',
   '0828': 'p. 725', '0922': 'p. 749', '1029': 'p. 779', '1110': 'p. 797',
 };
 
@@ -224,8 +224,9 @@ function saintCommon(t, has, ranked = false) {
   // both evenings (or vesp-sMMDDa on the eve, where the book gives two); else the Common.
   const own = (x, n) => (!x ? '' : n === 1 && has(`vesp-s${x.key}a`) ? `vesp-s${x.key}a` : `vesp-s${x.key}`);
   const can = (x, n) => x && (has(own(x, n)) || (x.common && has(`vesp-c-${x.common}${n}`)));
-  // A saint whose own Second Vespers the book gives keeps them, unless tomorrow's saint has First Vespers of their own too.
-  const keep = today && has(own(today, 2)) && !(next && has(own(next, 1)));
+  // A saint whose own Second Vespers the book gives keeps them, unless tomorrow's saint has First Vespers of their own
+  // too (vesp-sMMDDa: one own office for both evenings yields, as St Apollinaris yields to St Mary Magdalene).
+  const keep = today && has(own(today, 2)) && !(next && has(`vesp-s${next.key}a`));
   const pick = !keep && can(next, 1) && next.rank ? [next, 1] : can(today, 2) && (!ranked || today.rank) ? [today, 2] : null;
   if (!pick) return null;
   const [s, n] = pick, key = s.key, which = n === 1 ? 'First' : 'Second';
