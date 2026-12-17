@@ -137,7 +137,8 @@ export function ambrosianHoursSet(iso) {
   if (t >= adv1) return `adv${Math.floor((t - wd * DAY - adv1) / (7 * DAY)) + 1}`;
   const E = easter(y), days = Math.round((t - E) / DAY);
   if (days < -63 && wd === 0 && Math.round((t - sundayFrom(utc(y, 1, 7))) / (7 * DAY)) === 1) return 'jesu';
-  if ([-37, -30, -23, -16, -9].includes(days)) return 'lentfri';
+  const fri = [-37, -30, -23, -16, -9].indexOf(days); // the Litanies after Terce differ: week IV repeats week I's
+  if (fri >= 0) return ['lentfri', 'lentfri2', 'lentfri3', 'lentfri', 'lentfri5'][fri];
   if (days >= -6 && days <= -4) return `hebd${days + 8}`;
   if (days === 39) return 'asc';
   if (days >= 0 && days < 49 && !(days >= 43 && days <= 45)) return 'pasch';

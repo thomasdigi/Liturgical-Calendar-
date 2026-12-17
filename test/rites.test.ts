@@ -334,7 +334,10 @@ describe('the season’s own parts of Terce, Sext and None (web/ambrosian/hor-te
     expect(ambrosianHoursSet('2027-01-08')).toBe('epi'); // within the octave
     expect(ambrosianHoursSet('2027-01-10')).toBeNull(); // the Sunday within it
     expect(ambrosianHoursSet('2027-02-19')).toBe('lentfri');
-    expect(ambrosianHoursSet('2027-03-19')).toBe('lentfri');
+    expect(ambrosianHoursSet('2027-03-19')).toBe('lentfri5');
+    expect(ambrosianHoursSet('2027-03-12')).toBe('lentfri'); // week IV: as week I
+    expect(ambrosianHoursSet('2027-02-26')).toBe('lentfri2');
+    expect(sets.lentfri3.litania).toBeTruthy();
     expect(ambrosianHoursSet('2027-03-22')).toBe('hebd2');
     expect(ambrosianHoursSet('2027-03-24')).toBe('hebd4');
     expect(ambrosianHoursSet('2027-03-25')).toBeNull(); // Maundy Thursday: check

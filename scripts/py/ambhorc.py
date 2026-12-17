@@ -6,6 +6,7 @@ short responsory and the chapter. Source: scripts/ambvesp/horae-communia.src; wr
 It also builds the season's own parts (scripts/ambvesp/horae-tempore.src -> web/ambrosian/hor-temp.json), where
     = key < base | pages | name       copies the hours of an earlier set and replaces only the lines given
     F first half | second half | verse  the short responsory of the ferias (without Hallelúja)
+    @litania, then X text [|| English] / Y rubric   the Litanies after Terce (Fridays of Lent)
     P prayer, or its first words [|| English]  the hour's own prayer (English from the site's Vespers or Mass, else
                                         the English given, else grey)
 A chapter that already ends in "Hallelúja." is taken as it stands; one ending "Laus tibi, Dómine." (Holy Week) has no Hallelúja.
@@ -86,13 +87,16 @@ def build(src):
             k, _, base = [x.strip() for x in k.partition('<')]
             cur = out[k] = {'p': p, 't': t}
             if base:
-                for h in ('tertia', 'sexta', 'nona'):
-                    cur[h] = [dict(b) for b in out[base][h]]
+                for h in ('tertia', 'sexta', 'nona', 'litania'):
+                    if h in out[base]:
+                        cur[h] = [dict(b) for b in out[base][h]]
                 if 'pr' in out[base]:
                     cur['pr'] = dict(out[base]['pr'])
             continue
         if l.startswith('@'):
             hn = l[1:].strip()
+            if hn == 'litania':
+                cur[hn] = []  # a set's own Litanies replace those of its base
             hour = cur.setdefault(hn, [])
             continue
         kind, body = l[0], l[2:]
@@ -127,6 +131,13 @@ def build(src):
             b = {'la': f'Cap. {core}{end}\n{KY}'}
             if e:
                 b['en'] = f'Chapter. {e}{eend}\nLord, have mercy. Lord, have mercy. Lord, have mercy.'
+        elif kind in 'XY':  # the Litanies: X a text (" / " for a new line) [|| English], Y a rubric (English)
+            if kind == 'Y':
+                hour.append({'kind': 'Y', 'rubric': body.strip()})
+            else:
+                la, e = body.strip().replace(' / ', '\n'), g and ' | '.join(g).replace(' / ', '\n')
+                hour.append({'kind': 'X', 'prayer': {'la': la, 'en': e} if e else {'la': la, 'nt': True}})
+            continue
         elif kind == 'P':
             pr = prayer(body.strip())
             if pr.get('nt') and g:  # English given in the source: my own translation
@@ -148,6 +159,8 @@ def build(src):
         else:
             hour.append(new)
     for v in out.values():
+        if 'litania' in v:
+            v['litania'] = [{'rubric': {'en': x['rubric']}} if x['kind'] == 'Y' else {'prayer': x['prayer']} for x in v['litania']]
         for h in ('tertia', 'sexta', 'nona'):
             if h in v and not v[h]:
                 del v[h]  # an hour with only its own prayer
@@ -167,5 +180,5 @@ if __name__ == '__main__':
       data = build(f'scripts/ambvesp/horae-{src}.src')
       json.dump(data, open(f'web/ambrosian/hor-{dst}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
       for k, v in data.items():
-        nt = sum(b.get('prayer', {}).get('nt', False) for h in ('tertia', 'sexta', 'nona') for b in v.get(h, []))
+        nt = sum(b.get('prayer', {}).get('nt', False) for h in ('tertia', 'sexta', 'nona', 'litania') for b in v.get(h, []))
         print(dst, k, 'untranslated:', nt)

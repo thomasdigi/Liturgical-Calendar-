@@ -21,7 +21,8 @@ const utc = (y, m, d) => Date.UTC(y, m - 1, d);
 const sundayFrom = (t) => t + ((7 - new Date(t).getUTCDay()) % 7) * DAY;
 const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV'];
 
-/** Vespers of an ISO date: { id, note: [English lines] }. has(id) says whether a part is on the site. */
+/** Vespers of an ISO date: { id, note: [English lines], orat?: MMDD of the saint whose prayers are said, comm?: the
+ *  saint commemorated { key, title, common } }. has(id) says whether a part is on the site. */
 export function ambrosianVespers(iso, has = () => true) {
   const [y, m, d] = iso.split('-').map(Number), t = utc(y, m, d), wd = new Date(t).getUTCDay();
   const md = iso.slice(5), weekday = `vesp-${wd}`;
@@ -241,10 +242,11 @@ function saintCommon(t, has, ranked = false) {
   const pick = first ? [next, 1, today] : can(today, 2) && (!ranked || today.rank) ? [today, 2, next] : can(next, 1) && (!ranked || next.rank) ? [next, 1, today] : null;
   if (!pick) return null;
   const [s, n, other] = pick, key = s.key, which = n === 1 ? 'First' : 'Second';
-  const rule = ` ${other ? `With a commemoration of ${other.title} (its prayer is not shown here). ` : ''}(Whose Vespers: as the Ambrosian Ordo of 1864 has it: check.)`;
-  if (has(own(s, n))) return { id: own(s, n), orat: key, note: [`${which} Vespers of ${s.title}.${rule}`] };
+  const rule = ` ${other ? `With a commemoration of ${other.title} (its prayer is given before the Conclusion). ` : ''}(Whose Vespers: as the Ambrosian Ordo of 1864 has it: check.)`;
+  const comm = other ? { key: other.key, title: other.title, common: other.common } : undefined;
+  if (has(own(s, n))) return { id: own(s, n), orat: key, comm, note: [`${which} Vespers of ${s.title}.${rule}`] };
   const more = FULLER[key] ? ` The book gives more of this saint's own parts (${FULLER[key]}): they are not here yet.` : '';
-  return { id: `vesp-c-${s.common}${n}`, orat: key, note: [`${which} Vespers of ${s.title}, from the Common of ${COMMON_NAMES[s.common]}, with the saint's own prayers where the book gives them.${more}${rule}`] };
+  return { id: `vesp-c-${s.common}${n}`, orat: key, comm, note: [`${which} Vespers of ${s.title}, from the Common of ${COMMON_NAMES[s.common]}, with the saint's own prayers where the book gives them.${more}${rule}`] };
 }
 
 /** The day St Joseph is kept: 19 March, or the Monday after when it is a Sunday from Septuagesima on, or the

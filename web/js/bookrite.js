@@ -63,7 +63,7 @@ function current() {
     if (m === 'office' && VESPERS) {
       const v = VESPERS(state.date, (x) => parts.some(([id]) => id === x));
       want = v.id;
-      if (v.note.length) plan = { id: v.id, note: v.note, orat: v.orat };
+      if (v.note.length) plan = { id: v.id, note: v.note, orat: v.orat, comm: v.comm };
     }
   }
   const part = parts.find(([id]) => id === want) ?? (plan ? null : parts.find(([id]) => id === p.part) ?? parts[0]);
@@ -159,6 +159,26 @@ async function withOrat(body, key) {
   return body;
 }
 
+/** A commemoration at Vespers, before the Conclusion: the saint's own first prayer (vesp-orat.json), else the first
+ *  prayer of their Common, with N. for the name (check: the book's Psallenda and verse of the commemoration are not
+ *  shown). */
+async function withComm(body, c, parts) {
+  ORAT ??= fetch('ambrosian/vesp-orat.json').then((r) => r.json()).catch(() => { ORAT = null; return {}; });
+  const o = (await ORAT)[c.key];
+  let pr = o?.I ?? o?.II, from = o ? ` (p. ${o.p})` : '';
+  if (!pr && c.common) {
+    const part = parts.find(([id]) => id === `vesp-c-${c.common}2`) ?? parts.find(([id]) => id === `vesp-c-${c.common}1`);
+    const cb = typeof part?.[2] === 'function' ? await part[2]().catch(() => []) : part?.[2] ?? [];
+    const i = cb.findIndex((b) => b.h?.la === 'Oratio I');
+    pr = i >= 0 ? cb.slice(i + 1).find((b) => b.prayer)?.prayer : null;
+    from = ', from the Common (N.: the saint\'s name)';
+  }
+  if (!pr) return body;
+  const at = body.findIndex((b) => b.h?.la === 'Conclusio');
+  const add = [{ h: { la: 'Commemoratio', en: 'Commemoration' } }, { rubric: { en: `Of ${c.title}${from} (check):` } }, { prayer: pr }];
+  return at < 0 ? [...body, ...add] : [...body.slice(0, at), ...add, ...body.slice(at)];
+}
+
 /** Terce, Sext and None take the prayers of the day's First Vespers (the Diurnal, 1882: "Orat. I de Vesp. I" at Terce,
  *  "Orat. II" at Sext, "Orat. ult." at None): last evening's Vespers if they were today's First; else this evening's,
  *  unless they are tomorrow's First Vespers; else the day's own Office (St Stephen's, said after Christmas Vespers). */
@@ -183,7 +203,7 @@ async function dayPrayer(parts, hour) {
     if (pr?.prayer) prayers.push([b.h.la, pr.prayer]);
   });
   const pick = hour === 'tertia' ? prayers[0] : hour === 'sexta' ? prayers[1] : prayers.at(-1);
-  return pick && { from: `${pick[0]} of the Vespers of ${part[1].en}`, prayer: pick[1], common: v.id.match(/^vesp-c-([a-z]+)[12]$/)?.[1].replace(/^apostn$/, 'apost') };
+  return pick && { from: `${pick[0]} of the Vespers of ${part[1].en}`, prayer: pick[1], common: v.id.match(/^vesp-c-([a-z]+)[12]$/)?.[1].replace(/^apostn$/, 'apost'), feast: /^vesp-s\d/.test(v.id) };
 }
 
 /** Draw the rite's part on the day page. */
@@ -210,6 +230,7 @@ export async function renderBook() {
     ? await part[2]().catch(() => [{ rubric: { en: 'This text could not be loaded. Check your connection.' } }]) : part[2];
   if (plan?.from) body = body.slice(plan.from);
   if (plan?.orat) body = await withOrat(body, plan.orat);
+  if (plan?.comm) body = await withComm(body, plan.comm, ed.parts);
   if (m === 'office' && dated(ed) && LITTLE.includes(part[0]) && VESPERS) {
     const d = await dayPrayer(ed.parts.filter(([id]) => id !== '§'), part[0]);
     let at = body.findIndex((x) => x.h?.la === 'In Feriis');
@@ -221,7 +242,9 @@ export async function renderBook() {
       ...c[part[0]], ...body.slice(at)];
     // A day of the season with parts of its own (web/ambrosian/hor-temp.json), unless a saint's Common is said.
     HT ??= fetch('ambrosian/hor-temp.json').then((r) => r.json()).catch(() => { HT = null; return {}; });
-    const s = !c?.[part[0]] && HOURSET && (await HT)[HOURSET(state.date)];
+    // A feast with Vespers of its own (St Joseph, the Annunciation…) or a saint's Common sets the season's parts aside:
+    // in Lent only these are kept on a weekday (the ferias of Lent are privileged).
+    const s = !c?.[part[0]] && !d?.feast && HOURSET && (await HT)[HOURSET(state.date)];
     if (s?.[part[0]] && at >= 0) body = [...body.slice(0, at), { h: { la: 'De Tempore', en: `Of ${s.t}` } },
       { rubric: { en: `On this day the short reading, the short responsory and the chapter are those of the season, in place of those above (Diurnal 1882, pp. ${s.p}):` } },
       ...s[part[0]], ...body.slice(at)];
@@ -233,6 +256,8 @@ export async function renderBook() {
     else if (d && at >= 0) body = [...body.slice(0, at), { h: { la: 'Oratio diei', en: 'The prayer of the day' } },
       { rubric: { en: `On this day, after ℣. Dominus vobiscum, the prayer of the day is said in place of the Sunday or ferial prayer: here ${d.from}, as the Diurnal (1882) says: at Terce the first prayer of First Vespers, at Sext the second, at None the last (check).` } },
       { prayer: d.prayer }, ...body.slice(at)];
+    // The Fridays of Lent: the Litanies after Terce.
+    if (part[0] === 'tertia' && s?.litania) body = [...body, { h: { la: 'Litaniæ', en: 'The Litanies after Terce' } }, ...s.litania];
   }
   if (fullBook() && !['ordinarium', 'kalendarium', 'rubricae'].includes(part[0])) {
     const { fullMass } = await import('./rites/ambrosian-full.js');
