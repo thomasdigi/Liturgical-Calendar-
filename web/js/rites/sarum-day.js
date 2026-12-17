@@ -73,12 +73,11 @@ const SAINTS = {
 };
 // The rank of each feast, from the Kalendar of the Sarum Breviary (Procter and Wordsworth, 1882, fasc. 1):
 // D a double feast (principal, greater, lesser or inferior double), 9 a feast of nine lessons, 3r of three lessons with
-// rulers of the choir, 3 of three lessons, m a memory only, v a vigil. The rest are of three lessons. Not found in the
-// Kalendar's scan text, so guessed (check): St Patrick (3), SS Tiburtius and Valerian (3), St Faith (9), the
-// Translation of St Osmund (9, "non Sarum"), St Michael on Mount Tumba (9).
+// rulers of the choir, 3 of three lessons, m a memory only, v a vigil. The rest are of three lessons. St Patrick is
+// only a later addition (1514, 1521), with no rank: three lessons here (check).
 const RANK = {
   ...Object.fromEntries('11-30 12-21 02-02 02-24 03-12 03-25 04-04 04-23 04-25 05-01 05-03 05-26 06-24 06-29 07-02 07-07 07-25 08-06 08-07 08-15 08-24 08-28 09-08 09-14 09-21 09-29 09-30 10-13 10-18 10-28 11-01'.split(' ').map((d) => [d, 'D'])),
-  ...Object.fromEntries('12-04 12-06 12-13 01-19 01-20 01-21 01-22 02-05 02-06 02-22 03-01 03-02 03-18 03-20 03-21 04-03 05-25 06-09 06-11 06-16 06-20 06-22 06-30 07-06 07-11 07-15 07-16 07-20 07-22 07-26 08-03 08-10 08-22 08-29 09-01 09-04 09-16 09-22 10-01 10-06 10-09 10-15 10-16 10-17 10-19 10-25 11-02 11-03 11-06 11-11 11-15 11-16 11-17 11-20 11-22 11-23 11-25'.split(' ').map((d) => [d, '9'])),
+  ...Object.fromEntries('12-04 12-06 12-13 01-19 01-20 01-21 01-22 02-05 02-06 02-22 03-01 03-02 03-18 03-20 03-21 04-03 05-25 06-09 06-11 06-16 06-20 06-22 06-30 07-06 07-11 07-15 07-16 07-20 07-22 07-26 08-03 08-10 08-22 08-29 09-01 09-04 09-16 09-22 10-01 10-09 10-15 10-16 10-17 10-19 10-25 11-02 11-03 11-06 11-11 11-15 11-16 11-17 11-20 11-22 11-23 11-25'.split(' ').map((d) => [d, '9'])),
   ...Object.fromEntries('04-28 05-06 05-07 05-19'.split(' ').map((d) => [d, '3r'])),
   ...Object.fromEntries('08-17 08-18 08-19 09-09 09-11'.split(' ').map((d) => [d, 'm'])),
   ...Object.fromEntries('11-29 06-23 06-28 08-09 08-14 09-20 10-27'.split(' ').map((d) => [d, 'v'])),
@@ -157,10 +156,13 @@ function season(t) {
   // After Trinity, to Advent. The Ember days of September: the Wednesday, Friday and Saturday after Holy Cross day.
   const cross = utc(y, 9, 14), emb = cross + (((3 - weekday(cross)) + 7) % 7 || 7) * DAY, e = Math.round((t - emb) / DAY);
   if (e === 0 || e === 2 || e === 3) return { id: ['sar-149', null, 'sar-150', 'sar-151'][e], privileged: true, strong: true, note };
-  const n = Math.floor((off - 56) / 7);
-  const id = TRINITY[Math.min(n, 25)];
+  // The Sunday next before Advent always has the Mass "Excita" (the 25th); the others follow on, and when there are
+  // more Sundays than Masses the Office "Dicit Dominus" of the 23rd–25th is repeated (rubric at the 25th Sunday).
+  const lastWeek = t >= advent1(y) - 7 * DAY;
+  const n = lastWeek ? 25 : Math.min(Math.floor((off - 56) / 7), 24);
+  const id = TRINITY[n];
   if (wd === 3 && TRINITY_WED[n]) return { id: TRINITY_WED[n], privileged: false, note: PENT_WED_LABEL[TRINITY_WED[n]] ? [] : note };
-  const more = n > 25 ? ['There are more Sundays than the Missal has here: the twenty-fifth is repeated (check).'] : [];
+  const more = !lastWeek && Math.floor((off - 56) / 7) > 24 ? ['There are more Sundays than the Missal has: the Mass of the 24th Sunday, whose Office “Dicit Dominus” the book has sung on three Sundays (check).'] : [];
   return { id, privileged: wd === 0, note: wd === 0 ? more : [...more, 'The Mass of the Sunday, said on the weekdays (check).'] };
 }
 
@@ -194,9 +196,9 @@ function verdict(t, md) {
   // Whitsun week, as Easter week (St Mark's rubric); doubles are moved here (check).
   if (off >= 50 && off <= 55) return r === 'D' ? 'move' : 'omit';
   if (wd === 0) {
-    // Septuagesima to Passion Sunday: every feast is moved, even a double; one of three lessons has a memory only.
-    // The Purification on Septuagesima keeps the Sunday (the Sunday's service is put off): so too on Sexagesima and
-    // Quinquagesima (check).
+    // Septuagesima to Palm Sunday: every feast of nine lessons is moved to the next free weekday, even a double; one
+    // of three lessons has a memory only. The Purification keeps Septuagesima, Sexagesima or Quinquagesima Sunday (the
+    // Pica, at Septuagesima).
     if (off >= -63 && off <= -7) return md === '02-02' && off <= -49 ? 'keep' : ruled(r) ? 'move' : 'memory';
     // Advent: moved to the Monday (as St Andrew and St Nicholas are).
     if (t >= advent1(y) && md < '12-24') return ruled(r) ? 'move' : 'memory';
@@ -206,7 +208,8 @@ function verdict(t, md) {
   }
   // The weekdays of Lent (Ash Wednesday to the Wednesday in Holy Week): a feast of nine lessons is kept, and the Mass of
   // the fast is said as well; of a feast of three lessons nothing is said, not even a memory.
-  if (off >= -46 && off <= -4) return r === 'D' || r === '9' ? 'lent' : 'omit';
+  // From Passion Sunday on, only a double is kept ("infra Passionem nichil fiat de Festis Sanctorum, nisi duplex": the Pica).
+  if (off >= -46 && off <= -4) return r === 'D' || (r === '9' && off < -14) ? 'lent' : 'omit';
   // The Ember days: a feast of nine lessons has its Mass after Terce, the fast's after None (rubric at St Felix).
   if (EMBER.has(s.id)) return r === 'D' || r === '9' ? 'fast' : 'memory';
   if (s.strong) return r === 'D' ? 'move' : 'memory'; // Christmas, Ascension, Corpus Christi (check)
@@ -217,7 +220,7 @@ function verdict(t, md) {
 function free(t, r) {
   const s = season(t), y = new Date(t).getUTCFullYear(), off = Math.round((t - easter(y)) / DAY);
   if (weekday(t) === 0 || s.strong || (off >= -3 && off <= 7) || (off >= 50 && off <= 55)) return false;
-  if (off >= -46 && off <= -4 && !(r === 'D' || r === '9')) return false;
+  if (off >= -46 && off <= -4 && !(r === 'D' || (r === '9' && off < -14))) return false;
   const own = saintOf(t);
   return !own || !(ruled(rankOf(own[2])) || rankOf(own[2]) === 'v') || ['omit', 'memory', 'move', 'easter'].includes(verdict(t, own[2]));
 }
@@ -258,7 +261,7 @@ export function sarumMass(isoDate) {
       const out = [`${name}.`, ...shared(md)];
       if (v === 'lent') out.push('In Lent the Mass of the fast is said as well, after None, at the high altar (rubric at the Annunciation).');
       if (v === 'fast') out.push('On an Ember day the Mass of the fast is said as well, after None (rubric at St Felix).');
-      if (v === 'sunday') out.push('A feast with rulers of the choir takes the Sunday; the Sunday’s Mass is said in the chapter house (rubric at St Felix; check).');
+      if (v === 'sunday') out.push('A feast with rulers of the choir takes the Sunday; the Sunday’s Mass is said in the chapter house (rubric at St Felix; Breviary, De Dominicis et Festivitatibus).');
       return { id: own[0], note: out };
     }
     const what = moved ? 'memory' : v;

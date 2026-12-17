@@ -303,6 +303,8 @@ describe('the Sarum calendar (web/js/rites/sarum-day.js)', async () => {
     expect(sarumMass('2026-12-07').id).toBe('sar-158'); // … is kept on the Monday
     expect(sarumMass('2027-06-20').id).toBe('sar-223'); // a feast of nine lessons takes a Sunday after Trinity
     expect(sarumMass('2026-11-08').id).not.toBe('sar-309'); // one of three lessons does not
+    expect(sarumMass('2027-03-18').id).not.toBe('sar-190'); // St Edward (nine lessons) in Passion week: nothing
+    expect(sarumMass('2027-11-21').id).toBe('sar-148'); // the Sunday before Advent: Excita
   });
   it('names only Masses that are on the site, every day of seven years', () => {
     for (let t = Date.UTC(2024, 0, 1); t < Date.UTC(2031, 0, 1); t += 864e5) {
