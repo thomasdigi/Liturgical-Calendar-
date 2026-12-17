@@ -14,7 +14,7 @@ import { resolve } from 'node:path';
 import { HOURS, type CalendarId, type HourId, type LanguageId, type VersionId } from './config.ts';
 import type { DayHeader, LiturgicalColor, Section } from './parse.ts';
 import type { DayData, PartData } from './day.ts';
-import { office1909, addDays, type Office } from './op1909rules.ts';
+import { office1909, addDays, vespers1909, suffragia1909, preces1909, type Office } from './op1909rules.ts';
 import { office1954, type Office1954 } from './op1954rules.ts';
 /** The versions whose days of other years are built from the 14 months, and their rules. */
 const RULES: Record<string, (d: string) => Office | Office1954> = { op1909: office1909, op1954: office1954 };
@@ -127,7 +127,7 @@ function builtDay(date: string, v: string): StoredDay | null {
   const feast = m ? null : load<{ feasts: Record<string, { h: StoredDay['h'] }> }>(v, 'fill')?.feasts[RULES[v](date).title];
   if (!m && !feast) return null;
   const days = load<Record<string, StoredDay>>(v, 'days')!;
-  if (!m) { const o = RULES[v](date); const t = [[o.title, o.rank], ...o.commemorations.map((c) => [`Commemoratio: ${c}`])]; return { t, tv: t, h: feast!.h }; }
+  if (!m) { const o = RULES[v](date); const t = [[o.title, o.rank], ...o.commemorations.map((c) => [`Commemoratio: ${c}`])]; return { t, tv: t, h: v === 'op1909' ? rules1909(date, { ...feast!.h }, null) : feast!.h }; }
   const model = days[m.from];
   // the title: for 1954, a day of the season keeps the site's own wording (the rules' titles are only near it)
   const head = v === 'op1954' && m.o.kind !== 'feast' && m.own ? model.t[0] : [m.o.title, m.o.rank];
@@ -169,7 +169,73 @@ function builtDay(date: string, v: string): StoredDay | null {
     };
     for (const hour of Object.keys(h) as HourId[]) h[hour] = h[hour]!.map(swap);
   }
-  return { t, tv: t, h };
+  return { t, tv: t, h: v === 'op1909' ? rules1909(date, h, m.from) : h };
+}
+
+/** Whose Vespers a stored day of 1909 has: the day's own (its prayer is that of its Lauds) or the morrow's. */
+function storedVespers(d: string): 'today' | 'tomorrow' | null {
+  const days = load<Record<string, StoredDay>>('op1909', 'days')!, la = load<Store>('op1909', 'la')!;
+  const or = (x: string, hr: HourId) => (days[x]?.h[hr] ?? []).find((id) => la[id]?.[0]?.[0] === 'Oratio');
+  const ve = or(d, 'vespers');
+  if (!ve) return null;
+  return ve === or(d, 'lauds') ? 'today' : ve === or(addDays(d, 1), 'lauds') ? 'tomorrow' : null;
+}
+const isComm = (la: Store, id: string) => /^Commemorati/.test(la[id]?.[0]?.[0] ?? '');
+const SUFFRAGE = /Sub tuum præsídium|Regáli ex progénie|Crucem sanctam súbiit/;
+/** A block of the 14 months whose text matches (the first found), for an Hour. */
+function blockLike(hour: HourId, test: (id: string) => boolean): string | undefined {
+  const days = load<Record<string, StoredDay>>('op1909', 'days')!;
+  for (const d of Object.keys(days).sort()) { const id = (days[d].h[hour] ?? []).find(test); if (id) return id; }
+  return undefined;
+}
+/**
+ * A built day of 1909 put right by the rules (src/op1909rules.ts): whose Vespers (and Compline) are said, the
+ * commemorations then due, the common memories at Lauds and Vespers, and the Preces at Prime and Compline.
+ */
+function rules1909(date: string, h: StoredDay['h'], from: string | null): StoredDay['h'] {
+  const v = 'op1909', days = load<Record<string, StoredDay>>(v, 'days')!, la = load<Store>(v, 'la')!;
+  const want = vespers1909(date) === 'today' ? 'today' : 'tomorrow';
+  const o = office1909(date), next = office1909(addDays(date, 1));
+  let comms: string[] | null = null;
+  const key = (x: Office, d: string) => plainKey(x.title) + '|' + (x.kind === 'feast' ? '' : new Date(d).getUTCDay());
+  const fits = (d: string) => storedVespers(d) === want && (want === 'today' ? key(office1909(d), d) === key(o, date) : key(office1909(addDays(d, 1)), addDays(d, 1)) === key(next, addDays(date, 1)));
+  if (from && storedVespers(from) && !fits(from)) {
+    // the model's evening belongs to another Office: take an evening of the 14 months that has the one wanted
+    const src = Object.keys(days).sort().find(fits);
+    if (src) {
+      h.vespers = days[src].h.vespers;
+      if (days[src].h.compline) h.compline = days[src].h.compline;
+      if (want === 'today') comms = [...o.commemorations, ...(next.kind === 'feast' ? [next.title] : [])];
+    }
+  }
+  if (want === 'tomorrow' && from) comms = [...(o.kind === 'feast' ? [o.title] : []), ...next.commemorations];
+  for (const hour of ['lauds', 'vespers'] as const) {
+    if (!h[hour]) continue;
+    let ids = h[hour]!.filter((id) => !(isComm(la, id) && (comms && hour === 'vespers' ? true : SUFFRAGE.test(JSON.stringify(la[id])))));
+    const add = [
+      ...(comms && hour === 'vespers' ? comms.map((c) => commemoration(c, hour, v)) : []),
+      ...suffragia1909(date, hour).map((s) => {
+        if (s === 'Memoria de B. Maria Virgine') return blockLike(hour, (id) => isComm(la, id) && /Sub tuum præsídium|Regáli ex progénie/.test(JSON.stringify(la[id])));
+        if (s === 'Memoria de Cruce') return blockLike('vespers', (id) => isComm(la, id) && /Crucem sanctam súbiit/.test(JSON.stringify(la[id])));
+        return commemoration(s, hour, v);
+      }),
+    ].filter(Boolean) as string[];
+    const at = ids.findIndex((id) => /^Conclusio/.test(la[id]?.[0]?.[0] ?? ''));
+    ids = [...ids];
+    ids.splice(at < 0 ? ids.length : at, 0, ...add);
+    h[hour] = ids;
+  }
+  for (const hour of ['prime', 'compline'] as const) {
+    if (!h[hour]) continue;
+    const isPreces = (id: string) => la[id]?.some(([hd]) => hd === 'Preces');
+    const has = h[hour]!.some(isPreces), want = preces1909(date, hour);
+    if (has && !want) h[hour] = h[hour]!.filter((id) => !isPreces(id));
+    if (!has && want) {
+      const p = blockLike(hour, isPreces), at = h[hour]!.findIndex((id) => /^Oratio/.test(la[id]?.[0]?.[0] ?? ''));
+      if (p && at >= 0) h[hour] = [...h[hour]!.slice(0, at), p, ...h[hour]!.slice(at)];
+    }
+  }
+  return h;
 }
 
 /** A commemoration block (made into the stores): the Sunday's texts from extra.json, else a rubric naming it. */
@@ -231,7 +297,10 @@ function ownDay(title: string, hour: HourId, v: string): [Segs, Segs] | null {
   const days = load<Record<string, StoredDay>>(v, 'days')!, la = load<Store>(v, 'la')!, en = load<Store>(v, 'en')!;
   const own = Object.keys(days).find((d) => !FILLED.has(d) && plainKey(RULES[v](d).title) === plainKey(title));
   if (!own) return null;
-  const ids = days[own].h[hour] ?? [];
+  // 1909: the day's evening may hold the morrow's first Vespers; then its own first Vespers (the evening before), or its Lauds
+  let ids = days[own].h[hour] ?? [];
+  if (v === 'op1909' && hour === 'vespers' && storedVespers(own) !== 'today')
+    ids = storedVespers(addDays(own, -1)) === 'tomorrow' ? days[addDays(own, -1)].h.vespers ?? [] : days[own].h.lauds ?? [];
   const canticle = ids.find((id) => /Benedictus|Magnificat/.test(la[id]?.[0]?.[0] ?? ''));
   const oratio = ids.find((id) => /^Oratio/.test(la[id]?.[0]?.[0] ?? ''));
   if (!canticle || !oratio) return null;

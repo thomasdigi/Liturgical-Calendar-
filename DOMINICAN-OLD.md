@@ -110,7 +110,12 @@ the same languages from DO; the commemorations put together for other years (ste
    named Maria (Bl. Louis-Marie Grignon) counted as a feast of Our Lady when moved feasts are ordered. `scripts/op1909ordo.ts` reads the 1913 Ordo (the scan labelled 1912): its columns are
    jumbled, so only the named Sundays can be dated; there the Ordo keeps the Sunday over feasts, which is the 1913
    reform, not 1909, so the Ordo cannot test the 1909 Sunday rule. No Ordo of 1915 or earlier is in hand.
-   Not yet: concurrence (whose Vespers), preces, suffrages.
+   Since 17 Dec also from the Rubricæ: concurrence (`vespers1909`, § XXV: whose Vespers, or split "a Capitulo"),
+   the common memories at Lauds and Vespers (`suffragia1909`, §§ XXXII–XXXIII: Our Lady on Saturdays and Sundays,
+   St Dominic on Tuesdays, St Thomas on Wednesdays, the Sacrament on Thursdays, the Cross in Paschaltide) and the
+   Preces (`preces1909`). Against the 14 months: Vespers 328 of 355 evenings (the rest mostly two Duplex feasts in a
+   row, where the site gives the first its second Vespers and the Rubricæ, n. 10, split them: check), the memories
+   of Our Lady and the Cross 750 and 751 of 762 Hours, the Preces 756 of 762.
 3. **Texts.** The psalter, the Proper of the Season, the Proper of the Saints and the Commons, in Latin, taken from
    the stores already made (`sources/dominican-old/`), filled from the 1909 Breviary's text where a feast is not in
    the 14 months.
@@ -136,7 +141,9 @@ the same languages from DO; the commemorations put together for other years (ste
      commemorates the same Sunday or saint, else the antiphon and prayer of the saint's own day. The end of the
      Incipit (Allelúia or Laus tibi Dómine) follows the season. 2028–2032: 1789 of 1827 days (97.9%) are built;
      in 2028, 63 of 1165 commemorations show their name only. Missing: Lent and Advent ferias the 14 months do not
-     have, Bl. Zdislava, some Sundays. Not yet adjusted: concurrence at Vespers and other seasonal parts (check).
+     have, Bl. Zdislava, some Sundays. Since 17 Dec a built day takes the evening of the Office the rules give
+     (concurrence), with its commemorations, the common memories and the Preces; the weekday memories (St Dominic, St
+     Thomas, the Sacrament, Our Lady on Saturday) show their name only. Other seasonal parts not adjusted (check).
 5. **Test** against the Ordos of 1912 and 1915 and against the 14 months; then the app uses it for every year.
 
 Size: several sessions; the rules (2) are most of the work. Step 1 can start with the sources above.
