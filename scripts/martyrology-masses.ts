@@ -114,6 +114,8 @@ const OLD_MARTYROLOGY: Record<string, Common> = {
   '03-13 Christina': 'vm', '05-20 Aurea': 'vm', '06-27 Gundenis': 'vm', '09-07 Reine': 'vm', '10-05 Caritina': 'vm',
   '03-25 Matrona': 'wm', '07-08 Glyceria': 'wm', '08-02 Centola': 'wm', '11-23 Mustiola': 'wm',
   '05-20 Lydia': 'w', '09-03 Phoebe': 'w', '12-31 Melania': 'w', '04-08 Herodion': 'c',
+  '02-08 Quinta': 'wm', // "Coïnthæ Mártyris"
+  '09-22 Basilia': 'vm', '10-03 Candida': 'vm', // Basilla (20 May) and Candida (29 Aug) of Rome, "Vírginis et Mártyris" (check: same saint)
 };
 /** Groups the 2004 title itself settles: men, none a martyr, all hermits, monks, priests or deacons (Confessors), or
  *  bishops (Confessor Bishops); and for the old Martyrology, Hesychius and companions, bishops and martyrs (11-26 there). */
@@ -137,6 +139,9 @@ const KNOWN: Record<string, Common> = {
   '05-14 Mazzarello': 'v', '06-24 García Zavala': 'v', '07-09 Pauline': 'v', '07-13 Barbieri': 'v', '09-19 Rodat': 'v',
   '02-20 Jacinta': 'v',
   '07-29 Martha': 'v', '01-26 Timothy': 'mb', '11-16 Léocade': 'c',
+  '05-26 Felicissima': 'vm', '08-04 Ia': 'vm', '07-20 Fu Guilin': 'vm', '03-14 Paulina': 'w', '03-14 Ève': 'v',
+  '01-26 Xenophon': 'c', '05-30 Emmelia': 'c', '07-08 Aquila': 'c', '09-23 Zechariah': 'c', '07-28 Prochorus': 'mm',
+  '09-29 Michael': 'apw', // the Archangels: St Michael's own Mass
   '03-01 Cao Guiying': 'wm', '06-15 Cui Lianshi': 'wm', '06-28 Du Zhaoshi': 'wm', '07-07 Guo Lishi': 'wm',
   '07-16 Zhang Heshi': 'wm', '07-22 Wang Lishi': 'wm', '11-23 Yu So-sa': 'wm', '03-25 Clitherow': 'wm',
   '09-16 Ludmila': 'wm', '08-07 Afra': 'wm', '07-30 Godelieve': 'wm',
