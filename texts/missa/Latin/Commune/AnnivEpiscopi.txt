@@ -1,0 +1,70 @@
+[Officium]
+Missa votíva in anniversario electiónis aut consecrationis Episcopi
+
+[Rank]
+In anniversario Episcopi;;Duplex;;3
+
+[Rank] (rubrica 1960)
+In anniversario Episcopi;;Duplex Ii. classis;;5
+
+[Rule]
+Gloria
+
+[Introitus]
+!Ps 131:9-10
+v. Sacerdótes tui, Dómine, índuant justítiam, et sancti tui exsúltent: propter David servum tuum, non avértas fáciem Christi tui. (Allelúja, allelúja.)
+!Ps 131:1
+Meménto, Dómine, David: et omnis mansuetúdinis ejus.
+&Gloria
+v. Sacerdótes tui, Dómine, índuant justítiam, et sancti tui exsúltent: propter David servum tuum, non avértas fáciem Christi tui. (Allelúja, allelúja.)
+
+[Oratio]
+Deus, ómnium fidélium pastor et rector, fámulum tuum N., quem pastórem Ecclesiæ N. præésse voluísti, propítius réspice: da ei, quǽsumus, verbo et exémplo, quibus præest, profícere; ut ad vitam, una cum grege sibi crédito, pervéniat sempitérnam.
+$Per Dominum
+
+[Lectio]
+Lectio Epístolæ beáti Pauli Apóstoli ad Hebrǽos
+!Hebr 5:1-4
+Fratres: Omnis póntifex ex homínibus assúmptus, pro homínibus constitúitur in iis quæ sunt ad Deum, ut offerat dona, et sacrifícia pro peccátis: qui condolére possit iis qui ígnorant et errant: quóniam et ipse circúmdatus est infirmitáte: et proptérea debet, quemádmodum pro pópulo, ita étiam et pro semetípso offérre pro peccátis. Nec quisquam sumit sibi honórem, sed qui vocátur a Deo, tamquam Aaron.
+
+[Graduale]
+!Ps 131:16-17
+Sacerdótes ejus índuam salutári: et sancti ejus exsultatióne exsultábunt.
+V. Illuc prodúcam cornu David: parávi lucérnam Christo meo.
+Allelúja, allelúja.
+!Ps 109:4
+V. Jurávit Dóminus, et non pœnitébit eum: Tu es sacerdos in ætérnum, secúndum ordinem Melchísedech. Allelúja.
+
+[Tractus]
+!Ps 111:1-3
+Beátus vir, qui timet Dominum: in mandátis ejus cupit nimis.
+V. Potens in terra erit semen ejus: generátio rectórum benedicétur.
+V. Gloria et divítiæ in domo ejus: et justítia ejus manet in sǽculum sǽculi.
+
+[GradualeP]
+Allelúja, allelúja.
+!Ps 109:4
+V. Jurávit Dóminus, et non pœnitébit eum: Tu es sacerdos in ætérnum, secúndum ordinem Melchísedech. Allelúja.
+!Eccli 45:9
+V. Amávit eum Dóminus, et ornávit eum: stolam glóriæ índuit eum. Allelúja.
+
+[Evangelium]
+Sequéntia ++ sancti Evangélii secúndum Marcum
+!Marc 13:33-37
+In illo témpore: Dixit Jesus discípulis suis: Vidéte, vigiláte et oráte: nescítis enim quando tempus sit. Sicut homo, qui péregre proféctus réliquit domum suam, et dedit servis suis potestátem cujúsque óperis, et janitóri præcépit ut vígilet. Vigiláte ergo, (nescítis enim quando dóminus domus véniat: sero, an média nocte, an galli cantu, an mane) ne, cum vénerit repénte, invéniat vos dormiéntes. Quod autem vobis dico, ómnibus dico: Vigiláte.
+
+[Offertorium]
+!Ps 88:25
+Véritas mea et misericórdia mea cum ipso: et in nómine meo exaltábitur cornu ejus. (Allelúja.)
+
+[Secreta]
+Oblátis, quǽsumus, Dómine, placáre munéribus: et fámulum tuum N., quem pastórem Ecclesiæ N. præésse voluísti, assídua protectióne gubérna.
+$Per Dominum
+
+[Communio]
+!Matt 24:46-47
+Beátus servus, quem, cum vénerit dóminus, invénerit vigilantem: amen dico vobis, super ómnia bona sua constítuet eum. (Allelúja.)
+
+[Postcommunio]
+Hæc nos, quǽsumus, Dómine, divíni sacraménti percéptio prótegat: et fámulum tuum N., quem pastórem Ecclesiæ N. præésse voluísti; una cum commísso sibi grege, salvet semper et múniat.
+$Per Dominum

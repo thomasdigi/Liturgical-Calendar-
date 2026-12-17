@@ -5,7 +5,7 @@ import { $, store } from './util.js';
 import { state } from './state.js';
 import { t } from './ui.js';
 
-const on = () => store.get('jumpPin', 'off') === 'on';
+const on = () => !!$('jump-pin') && store.get('jumpPin', 'off') === 'on'; // the setting was taken out of Settings
 let frame = 0;
 
 /** The part being read: the last section with a name whose top has passed the top of the screen. */

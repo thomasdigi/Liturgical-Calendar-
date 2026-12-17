@@ -6,7 +6,7 @@
 // with what follows it, and a long text breaks between its lines, so the preview shows exactly the
 // pages that are printed.
 import { dayChapter, ordinaryChapter, rangeDates } from './epub.js';
-import { comboLabel, config, fullAvailable, inRange, lang, shownLangId, state, versionHasMass } from './state.js';
+import { comboLabel, config, fullAvailable, inRange, lang, shownDisplay, shownLangId, slavonicOn, state, versionHasMass } from './state.js';
 import { $, esc, shift, store } from './util.js';
 import { fmtDate, t } from './ui.js';
 import { trackEvent } from './analytics.js';
@@ -237,7 +237,8 @@ function datesFor(o) {
 
 const dayCache = new Map();
 async function chapter(date, n, opts) {
-  const key = JSON.stringify([state.calendar, state.version, date, opts]);
+  opts = { ...opts, slavonic: slavonicOn() };
+  const key = JSON.stringify([state.calendar, state.version, date, opts, opts.slavonic && state.slvMode]);
   if (!dayCache.has(key)) dayCache.set(key, dayChapter(date, n, opts).catch((e) => { dayCache.delete(key); throw e; }));
   return dayCache.get(key);
 }
@@ -261,7 +262,7 @@ export async function bookletHtml(o, onProgress = () => {}) {
   if (!days.length) throw new Error(t('None of these days could be loaded (are you offline?).'));
   const span = dates.length === 1 ? fmtDate(dates[0], 'long') : t('{from} to {to}', { from: fmtDate(dates[0], 'medium'), to: fmtDate(dates.at(-1), 'medium') });
   const whatTitle = t(ordinary ? 'The Ordinary of the Mass' : o.contents === 'mass' ? 'The Mass' : o.contents === 'office' ? 'The Divine Office' : 'The Mass and Divine Office');
-  const langs = o.display === 'latin' ? t('Latin') : o.display === 'vernacular' ? lang(langId).label : t('Latin and {lang}', { lang: lang(langId).label });
+  const langs = langNames()[o.display];
   const cover = o.cover ? `<div class="bk-cover"><p class="cross">✠</p><h1>${esc(whatTitle)}</h1>${ordinary ? '' : `<p>${esc(span)}</p>`}
       <p>${esc(comboLabel(state.calendar, state.version))} · ${esc(langs)}</p>
       <p class="bk-small">${t('Texts from Divinum Officium (MIT License).')}</p></div>` : '';
@@ -333,7 +334,16 @@ export async function printBookletWith(o, onProgress) {
 /** The old Settings → Print choices (the coming Sunday, or a week): the builder's defaults otherwise. */
 export function printBooklet({ what, contents }, onProgress = () => {}) {
   const o = { ...readOptions(), days: what === 'sunday' ? 'sunday' : 'week', contents };
+  if (slavonicOn()) o.display = shownDisplay(); // in Slavonic: the languages on screen
   return printBookletWith(o, onProgress);
+}
+
+/** The names of the Languages choices: in Slavonic the first column is the Slavonic, the second the Latin or the language chosen. */
+function langNames() {
+  const L = lang(shownLangId()).label;
+  if (!slavonicOn()) return { latin: t('Latin'), vernacular: L, both: t('Latin and {lang}', { lang: L }) };
+  const second = state.slvMode === 'latin';
+  return { latin: t('Slavonic'), vernacular: second ? t('Latin') : L, both: second ? t('Slavonic and Latin') : t('Slavonic and {language}', { language: L }) };
 }
 
 // ---------- the builder ----------
@@ -421,8 +431,7 @@ const schedule = () => { clearTimeout(timer); timer = setTimeout(preview, 250); 
 export function openBookletBuilder() {
   const dlg = $('booklet-dialog');
   fillForm(readOptions());
-  $('bkb-display').querySelector('[value="vernacular"]').textContent = lang(shownLangId()).label;
-  $('bkb-display').querySelector('[value="both"]').textContent = t('Latin and {lang}', { lang: lang(shownLangId()).label });
+  for (const [k, v] of Object.entries(langNames())) $('bkb-display').querySelector(`[value="${k}"]`).textContent = v;
   // First the question: the Mass, the Office or the Ordinary? (The Texts choice can change it afterwards.)
   // The reader's last answer comes first.
   $('bkb-ask').hidden = false;

@@ -1,0 +1,47 @@
+// Pieces used by many Offices. See scripts/py/ambvesp.py for the format.
+
+@def C2LA
+Completorium II. Benedictus es, Domine Deus patrum nostrorum, et laudabilis et gloriosus in sæcula.
+Kyrie eleison. Kyrie eleison. Kyrie eleison.
+@enddef
+@def C2EN
+Completorium II. Blessed are You, O Lord, the God of our fathers, and worthy to be praised and glorified for ever.
+Lord, have mercy. Lord, have mercy. Lord, have mercy.
+@enddef
+@def GPLA
+Gloria Patri. Sicut erat.
+@enddef
+@def GPEN
+Glory be to the Father. As it was.
+@enddef
+@def HYMN_END_LA
+Jesu, tibi sit gloria,
+Qui natus es de Virgine,
+Cum Patre et almo Spiritu
+In sempiterna sæcula.
+Amen.
+@enddef
+@def HYMN_END_EN
+Glory be to You, O Jesus,
+Who were born of the Virgin,
+With the Father and the loving Spirit,
+For everlasting ages.
+Amen.
+@enddef
+@def SANCTI_TUI
+Completorium I. Sancti tui, Domine, semper benedicent te: gloriam regni tui dicent semper, hallelujah, hallelujah.
+@use C2LA
+--
+Completorium I. Your saints, O Lord, shall bless You for ever: they shall speak of the glory of Your kingdom for ever, alleluia, alleluia.
+@use C2EN
+@enddef
+@def LUC_EXORTUM
+# Lucernarium | Lucernarium
+℟. Exortum est in tenebris * Lumen rectis corde.
+℣. Beatus vir qui timet Dominum, in mandatis ejus cupiet nimis. * Lumen rectis corde.
+℟. Exortum est in tenebris lumen rectis corde.
+--
+℟. In the darkness there has risen * A light to the upright of heart.
+℣. Blessed is the man that fears the Lord: he shall delight exceedingly in His commandments. * A light to the upright of heart.
+℟. In the darkness there has risen a light to the upright of heart.
+@enddef

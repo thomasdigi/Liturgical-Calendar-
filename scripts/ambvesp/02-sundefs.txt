@@ -1,0 +1,313 @@
+// Pieces of the Sunday Vespers (pp. 1-12) used again on the Sundays of the year; taken from vesp-0.json.
+
+@def SUN_HYMN
+# Hymnus | The Hymn
+Deus Creator omnium
+Polique Rector, vestiens
+Diem decoro lumine,
+Noctem soporis gratia:
+Artus solutos ut quies
+Reddat laboris usui,
+Mentesque fessas allevet,
+Luctusque solvat anxios.
+Grates peracto jam die
+Et noctis exortu preces,
+Voti reos ut adjuves,
+Hymnum canentes solvimus.
+Te cordis ima concinant,
+Te vox sonora concrepet,
+Te diligat castus amor,
+Te mens adoret sobria.
+Ut cum profunda clauserit
+Diem caligo noctium,
+Fides tenebras nesciat,
+Et nox fide reluceat.
+Dormire mentem ne sinas,
+Dormire culpa noverit:
+Castos fides refrigerans
+Somni vaporem temperet.
+Exuta sensu lubrico
+Te cordis alta somnient,
+Nec hostis invidi dolo
+Pavor quietos suscitet.
+Christum rogemus et Patrem,
+Christi Patrisque Spiritum:
+Unum potens per omnia
+Fove precantes, Trinitas.
+Deo Patri sit gloria
+Ejusque soli Filio
+Cum Spiritu Paraclito
+In sempiterna sæcula. Amen.
+--
+O God, Creator of all things
+and Ruler of the heavens, who clothe
+the day with lovely light,
+the night with the gift of sleep:
+that rest may give back our loosened limbs
+to the use of labour,
+lift up our weary minds,
+and loose our anxious griefs.
+Now that the day is done,
+and night is rising, we give thanks and pray;
+bound by our vow, we pay it,
+singing a hymn, that You may help us.
+Let the depths of our heart sing of You,
+let our sounding voice ring out to You,
+let chaste love love You,
+let the sober mind adore You.
+So that, when the deep dark of night
+has shut in the day,
+faith may know no darkness,
+and night may shine with faith.
+Do not let the mind sleep;
+let sin know how to sleep;
+let faith, refreshing the chaste,
+temper the heavy mist of sleep.
+Freed from slippery feeling,
+let the heart’s depths dream of You;
+and let no fear, by the guile of the envious foe,
+rouse those who rest.
+Let us ask Christ and the Father,
+and the Spirit of Christ and the Father:
+One, mighty in all things,
+O Trinity, cherish those who pray.
+To God the Father be glory
+and to His only Son,
+with the Spirit, the Paraclete,
+for everlasting ages. Amen.
+@enddef
+@def SUN_PSALMI
+# Psalmi | Psalms
+Ant. Dixit Dominus.
+--
+Ant. The Lord said.
+
+# Psalmus 109. | Psalm 109
+Dixit Dominus Domino meo: * Sede a dextris meis,
+Donec ponam inimicos tuos * scabellum pedum tuorum.
+Virgam virtutis tuæ emittet Dominus ex Sion; * et domináberis in medio inimicorum tuorum.
+Tecum principium in die virtutis tuæ, in splendoribus sanctorum; * ex utero ante lucíferum genui te.
+Juravit Dominus, et non pœnitébit eum: * Tu es Sacerdos in æternum secundum ordinem Melchísedech.
+Dominus a dextris tuis; * confrégit in die iræ suæ reges.
+Judicabit in nationibus, implébit ruinas, * conquassabit capita, super terram, multorum.
+De torrente in via bibet; * propterea exaltabit caput.
+--
+The Lord said to my Lord: * Sit thou at my right hand:
+Until I make thy enemies * thy footstool.
+The Lord will send forth the sceptre of thy power out of Sion: * rule thou in the midst of thy enemies.
+With thee is the principality in the day of thy strength: in the brightness of the saints: * from the womb before the day star I begot thee.
+The Lord hath sworn, and he will not repent: * Thou art a priest for ever according to the order of Melchisedech.
+The Lord at thy right hand * hath broken kings in the day of his wrath.
+He shall judge among nations, he shall fill ruins: * he shall crush the heads in the land of many.
+He shall drink of the torrent in the way: * therefore shall he lift up the head.
+
+Gloria Patri et Filio et Spiritui sancto.
+Sicut erat in principio, et nunc et semper, et in sæcula sæculorum. Amen.
+--
+Glory be to the Father, and to the Son, and to the Holy Ghost.
+As it was in the beginning, is now, and ever shall be, world without end. Amen.
+
+Ant. Dixit Dominus Domino meo: Sede a dextris meis.
+--
+Ant. The Lord said to my Lord: Sit thou at my right hand.
+
+Ant. Magna opera.
+--
+Ant. Great are the works.
+
+# Psalmus 110. | Psalm 110
+Contebor tibi, Domine, in toto corde meo, in consilio rectorum et congregatione: * magna opera Domini;
+Exquisíta in omnes voluntates ejus: confessio et magnificentia opus ejus; * et justitia ejus manet in sæculum sæculi.
+Memoriam fecit mirabilium suorum misericors et miserator Dominus; * escam dedit timentibus se.
+Memor fuit in sæculum testamenti sui; * virtutem operum suorum annunciavit populo suo,
+Ut det illis hæreditatem gentium: * opera manuum ejus veritas et judicium:
+Fidelia omnia mandata ejus, confirmata in saculum sæculi, * facta in veritate et æquitate.
+Redemptionem misit populo suo, mandavit in æternum testamentum suum: * sanctum et terribile nomen ejus.
+Initium sapientiæ est timor Domini; intellectus autem bonus omnibus facientibus eum; * laudatio ejus manet in sæculum sæculi.
+--
+I will praise thee, O Lord, with my whole heart; in the council of the just, and in the congregation. * Great are the works of the Lord:
+Sought out according to all his wills. His work is praise and magnificence: * and his justice continueth for ever and ever.
+He hath made a remembrance of his wonderful works, being a merciful and gracious Lord: * (5a) he hath given food to them that fear him.
+He will be mindful for ever of his covenant: * (6) he will shew forth to his people the power of his works.
+That he may give them the inheritance of the Gentiles: * the works of his hands are truth and judgment.
+All his commandments are faithful: confirmed for ever and ever, * made in truth and equity.
+He hath sent redemption to his people: * he hath commanded his covenant for ever. (bow head) Holy and terrible is his name:
+(10a) the fear of the Lord is the beginning of wisdom. A good understanding to all that do it: * his praise continueth for ever and ever.
+
+Gloria Patri et Filio et Spiritui sancto.
+Sicut erat in principio, et nunc et semper, et in sæcula sæculorum. Amen.
+--
+Glory be to the Father, and to the Son, and to the Holy Ghost.
+As it was in the beginning, is now, and ever shall be, world without end. Amen.
+
+Ant. Magna opera Domini.
+--
+Ant. Great are the works of the Lord.
+
+Ant. Misericors.
+--
+Ant. Merciful.
+
+# Psalmus 111. | Psalm 111
+Beatus vir qui timet Dominum; * in mandatis ejus cupiet nimis.
+Potens erit in terra semen ejus, * generatio rectorum benedicetur.
+Gloria et divitiæ in domo ejus: * et justitia ejus manet in sæculum sæculi.
+Exortum est in tenebris lumen rectis corde: * misericors et miserator et justus Dominus Deus.
+Jucundus homo qui miseretur et cómmodat, dispónet sermones suos in judicio; * quoniam in sæculum non commovébitur.
+In memoria æterna erit justus; * ab audítu malo non timebit.
+Paratum cor ejus sperare in Domino, confirmatum est cor ejus; * non commovébitur, donec vídeat inimicos suos.
+Dispersit, dedit pauperibus: * justitia ejus manet in sæculum sæculi;
+Cornu ejus exaltabitur in gloria: peccator videbit et irascetur; * dentibus suis fremet et tabescet: desiderium peccatorum períbit.
+--
+Blessed is the man that feareth the Lord: * he shall delight exceedingly in his commandments.
+His seed shall be mighty upon earth: * the generation of the righteous shall be blessed.
+Glory and wealth shall be in his house: * and his justice remaineth for ever and ever.
+To the righteous a light is risen up in darkness: * he is merciful, and compassionate and just.
+Acceptable is the man that sheweth mercy and lendeth: he shall order his words with judgment: * (6) because he shall not be moved for ever.
+The just shall be in everlasting remembrance: * he shall not fear the evil hearing.
+His heart is ready to hope in the Lord: (8) his heart is strengthened, * he shall not be moved until he look over his enemies.
+He hath distributed, he hath given to the poor: his justice remaineth for ever and ever: * his horn shall be exalted in glory.
+The wicked shall see, and shall be angry, he shall gnash with his teeth and pine away: * the desire of the wicked shall perish.
+
+Gloria Patri et Filio et Spiritui sancto.
+Sicut erat in principio, et nunc et semper, et in sæcula sæculorum. Amen.
+--
+Glory be to the Father, and to the Son, and to the Holy Ghost.
+As it was in the beginning, is now, and ever shall be, world without end. Amen.
+
+Ant. Misericors et miserator et justus Dominus.
+--
+Ant. The Lord is merciful, and compassionate, and just.
+
+Ant. Sit nomen Domini.
+--
+Ant. Blessed be the name of the Lord.
+
+# Psalmus 112. | Psalm 112
+Laudate, pueri, Dominum, * laudate nomen Domini.
+Sit nomen Domini benedictum, * ex hoc nunc et usque in sæculum.
+A solis ortu usque ad occasum * laudate nomen Domini.
+Excelsus super omnes gentes Dominus, * et super cælos gloria ejus.
+Quis sicut Dominus Deus noster, qui in altis hábitat, * et humilia réspicit in cælo et in terra?
+Súscitans a terra ínopem, * et de stércore érigens pauperem,
+Ut cóllocet eum cum princípibus, * cum princípibus populi sui.
+Qui habitare facit stérilem in domo, * matrem filiorum lætantem.
+--
+Praise the Lord, ye children: * praise ye the name of the Lord.
+(bow head) Blessed be the name of the Lord, * from henceforth now and for ever.
+From the rising of the sun unto the going down of the same, * the name of the Lord is worthy of praise.
+The Lord is high above all nations; * and his glory above the heavens.
+Who is as the Lord our God, who dwelleth on high: * (6) and looketh down on the low things in heaven and in earth?
+Raising up the needy from the earth, * and lifting up the poor out of the dunghill:
+That he may place him with princes, * with the princes of his people.
+Who maketh a barren woman to dwell in a house, * the joyful mother of children.
+
+Gloria Patri et Filio et Spiritui sancto.
+Sicut erat in principio, et nunc et semper, et in sæcula sæculorum. Amen.
+--
+Glory be to the Father, and to the Son, and to the Holy Ghost.
+As it was in the beginning, is now, and ever shall be, world without end. Amen.
+
+Ant. Sit nomen Domini benedictum in sæcula.
+--
+Ant. Blessed be the name of the Lord for ever.
+
+! At the end of the first week of the psalter: Ant. Nomini tuo. At the end of the second week: Ant. Nos qui vivimus.
+Ant. Nomini tuo. (or: Nos qui vivimus.)
+--
+Ant. To Thy name. (or: We that live.)
+
+# Psalmus 113. | Psalm 113
+In éxitu Israel de Ægypto, * domus Jacob de populo barbaro.
+Facta est Judæa sanctificatio ejus, * Israel potestas ejus.
+Mare vidit et fugit; * Jordanis conversus est retrorsum.
+Montes exsultavérunt ut aríetes, * et colles sicut agni ovium.
+Quid est, mare, quod fugisti? * et tu, Jordanis, quare conversus es retrorsum?
+Montes, quare exsultastis ut aríetes? * et colles, velut agni ovium?
+A facie Domini mota est terra, * a facie Dei Jacob,
+Qui convertit petram in stagna aquarum, * et rupem in fontes aquarum.
+Non nobis, Domine, non nobis, * sed nomini tuo da gloriam,
+Super misericordiam tuam et veritatem tuam; * ne quando dicant gentes: Ubi est Deus eorum?
+Deus autem noster in cælo sursum, in cælo et super terram: * omnia quæcumque voluit, fecit.
+Simulacra gentium argentum et aurum, * opera manuum hominum.
+Os habent, et non loquentur; * oculos habent, et non videbunt.
+Aures habent, et non audient; * nares habent, et non odorabunt.
+Manus habent, et non palpabunt; * pedes habent, et non ambulabunt. Non clamabunt in gútture suo; * neque enim est spiritus in ore ipsorum.
+Similes illis fiant qui faciunt ea, * et omnes qui confidunt in eis.
+Domus Israel speravit in Domino; * adjútor eorum et protector eorum est.
+Domus Aaron speravit in Domino; * adjútor eorum et protector eorum est.
+Qui timent Dominum, speravérunt in Domino; * adjútor eorum et protector eorum est.
+Dominus memor fuit nostri et benedixit nos; benedixit domum Israel; * benedixit domum Aaron.
+Benedixit omnes timentes Dominum, * pusillos cum majoribus.
+Adjíciat Dominus super vos, * super vos et super filios vestros.
+Benedicti vos a Domino, qui fecit cælum et terram: * cælum cæli Domino; terram autem dedit filiis hominum.
+Non mortui laudabunt te, Domine, * neque omnes qui descendunt in infernum;
+Sed nos, qui vivimus, benedícimus Dominum, * ex hoc nunc et usque in sæculum.
+--
+When Israel went out of Egypt, * the house of Jacob from a barbarous people:
+Judea was made his sanctuary, * Israel his dominion.
+The sea saw and fled: * Jordan was turned back.
+The mountains skipped like rams, * and the hills like the lambs of the flock.
+What ailed thee, O thou sea, that thou didst flee: * and thou, O Jordan, that thou wast turned back?
+Ye mountains, that ye skipped like rams, * and ye hills, like lambs of the flock?
+At the presence of the Lord the earth was moved, * at the presence of the God of Jacob:
+Who turned the rock into pools of water, * and the stony hill into fountains of waters.
+Not to us, O Lord, not to us; * but to thy name give glory.
+For thy mercy, and for thy truth’s sake: * lest the Gentiles should say: Where is their God?
+But our God is in heaven: * he hath done all things whatsoever he would.
+The idols of the Gentiles are silver and gold, * the works of the hands of men.
+They have mouths and speak not: * they have eyes and see not.
+They have ears and hear not: * they have noses and smell not.
+They have hands and feel not: they have feet and walk not: * neither shall they cry out through their throat.
+Let them that make them become like unto them: * and all such as trust in them.
+The house of Israel hath hoped in the Lord: * he is their helper and their protector.
+The house of Aaron hath hoped in the Lord: * he is their helper and their protector.
+They that fear the Lord have hoped in the Lord: * he is their helper and their protector.
+The Lord hath been mindful of us, and hath blessed us. He hath blessed the house of Israel: * he hath blessed the house of Aaron.
+He hath blessed all that fear the Lord, * both little and great.
+May the Lord add blessings upon you: * upon you, and upon your children.
+Blessed be you of the Lord, who made heaven and earth. * The heaven of heaven is the Lord’s: but the earth he has given to the children of men.
+The dead shall not praise thee, O Lord: * nor any of them that go down to hell.
+But we that live bless the Lord: * from this time now and for ever.
+
+Gloria Patri et Filio et Spiritui sancto.
+Sicut erat in principio, et nunc et semper, et in sæcula sæculorum. Amen.
+--
+Glory be to the Father, and to the Son, and to the Holy Ghost.
+As it was in the beginning, is now, and ever shall be, world without end. Amen.
+
+Ant. Nomini tuo da gloriam, Domine. (or: Nos qui vivimus, benedicimus Dominum.)
+--
+Ant. To Thy name, O Lord, give glory. (or: We that live bless the Lord.)
+
+Kyrie eleison. Kyrie eleison. Kyrie eleison.
+--
+Lord, have mercy. Lord, have mercy. Lord, have mercy.
+@enddef
+@def FORTITUDO
+Fortitudo fidelium, Deus, resurrectio mortuorum: præbe tuis fidelibus firmitatem, et restitue nobis dona salutis.
+Per Dominum nostrum Jesum Christum Filium tuum, qui tecum vivit et regnat in unitate Spiritus sancti Deus, per omnia sæcula sæculorum.
+℟. Amen.
+--
+O God, the strength of the faithful and the resurrection of the dead: give firmness to Your faithful, and restore to us the gifts of salvation.
+Through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Ghost, God, for ever and ever.
+℟. Amen.
+@enddef
+@def EXAUDI
+Exaudi nos, misericors Deus: et mentibus nostris gratiæ tuæ lumen ostende.
+Per Dominum nostrum Jesum Christum Filium tuum, qui tecum vivit et regnat in unitate Spiritus sancti Deus, per omnia sæcula sæculorum.
+℟. Amen.
+--
+Hear us, merciful God: and show to our minds the light of Your grace.
+Through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Ghost, God, for ever and ever.
+℟. Amen.
+@enddef
+@def OS_NOSTRUM
+Os nostrum, Domine, gaudio repleatur: et in tua misericordia semper exultet.
+Per Dominum nostrum Jesum Christum Filium tuum, qui tecum vivit et regnat in unitate Spiritus sancti Deus, per omnia sæcula sæculorum.
+℟. Amen.
+--
+Let our mouth, O Lord, be filled with joy: and ever rejoice in Your mercy.
+Through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Ghost, God, for ever and ever.
+℟. Amen.
+@enddef

@@ -63,10 +63,32 @@ export const VERSIONS = [
     mass: 'Ordo Praedicatorum Dominican 1962',
   },
   {
+    id: 'op1954',
+    label: 'Dominican 1954',
+    // Not from DO: the Office of the Dominican Breviary before 1955, from dominicanrite.com's Latin with DO's
+    // translations matched line by line (src/opold.ts, scripts/py/opold.py). Office only, 1 Nov 2026 – 31 Dec 2027.
+    office: 'Ordo Praedicatorum - 1954 (dominicanrite.com)',
+    mass: null,
+  },
+  {
+    id: 'op1909',
+    label: 'Dominican 1909',
+    // As op1954, from the Breviary of 1909 (Cormier).
+    office: 'Ordo Praedicatorum - 1909 (dominicanrite.com)',
+    mass: null,
+  },
+  {
     id: 'm1963',
     label: 'Monastic 1963',
     office: 'Monastic - 1963',
     // Office only: DO has no monastic Missal (its Mass page would follow the Roman calendar).
+    mass: null,
+  },
+  {
+    id: 'm1963b',
+    label: 'Monastic 1963 (Le Barroux)',
+    // The Monastic Office of 1963 as kept at the Abbey of Le Barroux (Divinum Officium's own version).
+    office: 'Monastic - 1963 - Barroux',
     mass: null,
   },
   {
@@ -243,6 +265,8 @@ export const VOTIVE_MASSES = [
   { id: 'thanksgiving', group: 'needs', label: 'Of thanksgiving', do: 'Gratiae', date: '2026-09-09' },
   { id: 'propaganda', group: 'votive', label: 'For the Propagation of the Faith', do: 'Propaganda', date: '2026-09-09' },
   { id: 'pope', group: 'votive', label: 'For the Pope: the anniversary of his election', do: 'Coronatio', date: '2026-09-09' },
+  { id: 'bishop', group: 'votive', label: 'For the Bishop: the anniversary of his election or consecration', do: 'AnnivEpiscopi', date: '2026-09-09' },
+  { id: 'wedding-anniversary', group: 'votive', label: 'On the 25th or 50th anniversary of marriage', do: 'AnnivMatrimonii', date: '2026-09-09' },
   // First Friday and First Saturday (the Mass of the feast, 1962 Missal; page opened from the calendar)
   { id: 'first-friday', group: 'first', label: 'First Friday: the Sacred Heart of Jesus', date: '2026-06-12' },
   { id: 'first-saturday', group: 'first', label: 'First Saturday: the Immaculate Heart of Mary', date: '2026-08-22' },

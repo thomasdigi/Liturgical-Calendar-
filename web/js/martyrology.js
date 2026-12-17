@@ -41,7 +41,7 @@ export function initMartyrology() {
 
 // "Rule of St Benedict": the day's reading from the Rule, read at Prime in the Monastic and
 // Cistercian Offices (Divinum Officium divides the Rule over the year; its own Latin and English).
-const RULE_VERSIONS = ['m1963', 'm1930', 'm1617', 'c1951', 'cav'];
+const RULE_VERSIONS = ['m1963', 'm1963b', 'm1930', 'm1617', 'c1951', 'cav'];
 
 export async function openRule() {
   const dlg = $('rule-dialog');

@@ -154,13 +154,3 @@ function end() {
   document.body.classList.remove('tour-still');
   els = null;
 }
-
-/** The first visit: the tour starts once the day is drawn (not over a dialog, not on a shared link to another page). */
-export function initTour() {
-  $('tour-start')?.addEventListener('click', () => { $('settings-panel').close?.(); startTour(); });
-  if (store.get('tourSeen', '') || state.page !== 'day') return;
-  setTimeout(() => {
-    if (store.get('tourSeen', '') || state.page !== 'day' || document.querySelector('dialog[open]')) return;
-    startTour();
-  }, 1800);
-}

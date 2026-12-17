@@ -12,6 +12,7 @@ describe('the rubrics of each version', () => {
     expect(rubricsFor('c1951')).toEqual([]);
     expect(rubricsFor('cav')).toEqual([]);
     expect(rubricsFor('m1963')).toEqual(['rubrics-mass', 'rubrics-monastic']);
+    expect(rubricsFor('m1963b')).toEqual(['rubrics-mass', 'rubrics-monastic']);
     for (const v of ['1954', '1906', '1570']) expect(rubricsFor(v)).toEqual(['rubrics-office-old']);
     for (const v of ['1962', 'some-future-version']) expect(rubricsFor(v)).toEqual(['rubrics-mass', 'rubrics-office']);
   });

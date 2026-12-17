@@ -1,0 +1,1744 @@
+// Lent (Liber Vesperalis, 1939, pp. 191 ff.).
+§ Ad Vesperas in Quadragesima | Vespers of Lent
+
+@def LENT_COMPL_A
+Completorium I. Regnum tuum, Domine, Te decet hymnus, et dominatio tua in omni generatione et progenie; Te decet laus.
+@use C2LA
+--
+Completorium I. Your kingdom, O Lord: a hymn becomes You; and Your dominion in every generation and generation: praise becomes You.
+@use C2EN
+@enddef
+
+@def LENT_HYMN
+# Hymnus | The Hymn
+! The book gives the stanza “Dicamus omnes cernui” with its own chant (check: whether it is sung again after the other stanzas).
+Ex more docti mystico
+Servemus hoc jejunium,
+Deno dierum circulo
+Ducto quater notissimo.
+Lex et prophetæ primitus
+Hoc prætulerunt, postmodum
+Christus sacravit, omnium
+Rex, atque Factor temporum.
+Utamur ergo parcius
+Verbis, cibis et potibus,
+Somno, jocis; et arctius
+Perstemus in custodia.
+Vitemus autem pessima,
+Quæ subruunt mentes vagas,
+Nullumque demus callido
+Hosti locum tyrannidis.
+Dicamus omnes cernui,
+Clamemus atque singuli,
+Ploremus ante Judicem,
+Flectamus iram vindicem.
+Nostris malis offendimus
+Tuam, Deus, clementiam:
+Effunde nobis desuper,
+Remissor, indulgentiam.
+Memento, quod sumus tui,
+Licet caduci, plasmatis:
+Ne des honorem nominis
+Tui, precamur, alteri.
+Laxa malum, quod fecimus:
+Auge bonum, quod poscimus:
+Placere quo tandem tibi
+Possimus hic et perpetim.
+Præsta beata Trinitas,
+Concede, simplex Unitas,
+Ut fructuosa sint tuis
+Jejuniorum munera.
+Amen.
+--
+Taught by the custom of the mystery,
+Let us keep this fast,
+Brought round in the well-known circle
+Of ten days taken four times.
+The law and the prophets first
+Showed it forth, and afterwards
+Christ hallowed it, the King
+And Maker of all times.
+Let us then use more sparingly
+Words, food and drink,
+Sleep and jests; and let us stand
+More strictly on our guard.
+Let us shun the worst things,
+Which undermine wandering minds,
+And give no room to the cunning
+Enemy's tyranny.
+Let us all say, bowing down,
+And let us each one cry,
+Let us weep before the Judge,
+Let us turn aside His avenging wrath.
+By our sins we have offended
+Your mercy, O God:
+Pour out on us from above,
+O Forgiver, Your pardon.
+Remember that we are Your handiwork,
+Frail though we be:
+Do not give the honour of Your name,
+We beg You, to another.
+Undo the evil we have done:
+Increase the good for which we ask:
+That at last we may please You
+Here and for ever.
+Grant, O blessed Trinity,
+Grant, O simple Unity,
+That the gifts of fasting
+May be fruitful to Your servants.
+Amen.
+@enddef
+
+= vesp-q1-dom | Dominica in Capite Quadragesimæ | The First Sunday of Lent | pp. 191–196 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Laudans * invocabo Dominum, et ab inimicis meis salvus ero. | Praising * I will call upon the Lord, and I shall be saved from my enemies.
+@dv
+@use LENT_HYMN
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Convertere, Domine, aliquantulum, et deprecare super servos tuos. Hallelujah, * hallelujah.
+℣. Repleti sumus mane misericordia tua; et exultavimus et delectati sumus. * Hallelujah.
+--
+℟. Return, O Lord, a little, and be entreated in favour of Your servants. Alleluia, * alleluia.
+℣. We are filled in the morning with Your mercy; and we have rejoiced and are delighted. * Alleluia.
+# Psalmi | The Psalms
+! Today only this psalm is said, with the psalms “Ecce nunc” and “Laudate”.
+A In exitu Israel de Ægypto, * domus Jacob de populo barbaro: Hallelujah, hallelujah, hallelujah. | When Israel went out of Egypt, * the house of Jacob from a barbarous people: Alleluia, alleluia, alleluia.
+@ps 113
+@ps 133
+@ps 116
+@gp
+A In exitu Israel de Ægypto, domus Jacob de populo barbaro: Hallelujah, hallelujah, hallelujah. | When Israel went out of Egypt, the house of Jacob from a barbarous people: Alleluia, alleluia, alleluia.
+@ky
+@dv
+# Oratio I | Prayer I
+[pd] Concede nobis, omnipotens Deus, præsidia militiæ christianæ sanctis inchoare jejuniis: ut contra spiritales nequitias pugnaturi, continentiæ salutaris muniamur auxiliis.
+--
+Grant us, almighty God, to begin with holy fasts the defences of our Christian warfare: that, going to fight against the spirits of wickedness, we may be armed with the help of healthful self-denial.
+@dv
+@maghead
+A Recedente diabolo, * ecce Angeli Dei accesserunt et ministrabant ei. | When the devil had departed, * behold, Angels of God came and ministered to Him.
+@mag
+@gp
+A Recedente diabolo, ecce Angeli Dei accesserunt et ministrabant ei. | When the devil had departed, behold, Angels of God came and ministered to Him.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Familiæ tuæ, quæsumus, Domine, absolve peccata mentesque purifica: ut venerabilis jejunii dies congrua devotione repetentes, quæ fideliter poscimus, impetrare mereamur.
+--
+Forgive, we pray, O Lord, the sins of Your household and purify their minds: that, keeping again with fitting devotion the days of the venerable fast, we may be found worthy to obtain what we faithfully ask.
+@dv
+# Psallenda I | Psallenda I
+Dominum * Deum tuum adorabis, et illi soli servies.
+@use GPLA
+Dominum Deum tuum adorabis, et illi soli servies.
+--
+The Lord * your God you shall adore, and Him only shall you serve.
+@use GPEN
+The Lord your God you shall adore, and Him only shall you serve.
+# Responsorium in Baptisterio | Responsory at the Baptistery
+℟. Israel, si me audieris, hallelujah: * Dabo tibi terram fluentem lac et mel; hallelujah.
+℣. Si custodieris mandata mea, quæ ego præcipio tibi. * Dabo tibi terram fluentem lac et mel; hallelujah.
+--
+℟. Israel, if you will hear Me, alleluia: * I will give you a land flowing with milk and honey; alleluia.
+℣. If you keep My commandments, which I command you. * I will give you a land flowing with milk and honey; alleluia.
+@dv
+# Oratio III | Prayer III
+@use FORTITUDO
+
+# Psalmi versus quatuor | Four verses of a psalm
+A Tempus acceptabile, * dies pœnitentiæ: cum abstinentia serviamus Domino. | An acceptable time, * days of penance: let us serve the Lord with abstinence.
+@ps 69:4
+@gp
+A Tempus acceptabile, dies pœnitentiæ: cum abstinentia serviamus Domino. | An acceptable time, days of penance: let us serve the Lord with abstinence.
+@compl A
+@dv
+# Oratio IV | Prayer IV
+@use EXAUDI
+
+@dv
+# Psallenda II | Psallenda II
+Non in solo pane * vivit homo, sed in omni verbo, quod procedit de ore Dei.
+@use GPLA
+Non in solo pane vivit homo, sed in omni verbo, quod procedit de ore Dei.
+--
+Not by bread alone * does man live, but by every word that proceeds from the mouth of God.
+@use GPEN
+Not by bread alone does man live, but by every word that proceeds from the mouth of God.
+# Responsorium | Responsory
+℟. Quadraginta dies et noctes aperti sunt cæli, et omnes animæ habentes spiritum vitæ * Ingressæ sunt in arca, et clausa est, hallelujah.
+℣. Patres nostri annunciaverunt nobis opus quod operatus es in diebus eorum, in diebus antiquis. * Ingressæ sunt in arca, et clausa est, hallelujah.
+--
+℟. For forty days and nights the heavens were opened, and all the souls that had the breath of life * Went into the ark, and it was shut, alleluia.
+℣. Our fathers have declared to us the work which You wrought in their days, in the days of old. * Went into the ark, and it was shut, alleluia.
+@compl B
+! From this hour until Holy Saturday Alleluia is not sung, until the hour of the Sacred Font, where Alleluia begins again; in its place is said “Laus tibi, Domine, Rex æternæ gloriæ”.
+@dv
+# Oratio V | Prayer V
+@use OS_NOSTRUM
+
+@dv
+@ky
+@tail
+
+@def AUDI
+# Hymnus | The Hymn
+Audi, benigne Conditor,
+Nostras preces cum fletibus,
+In hoc sacro jejunio
+Fusas quadragenario.
+Scrutator alme cordium,
+Infirma tu scis virium,
+Ad te reversis exhibe
+Remissionis gratiam.
+Multum quidem peccavimus;
+Sed parce confitentibus:
+Ad nominis laudem tui
+Confer medelam languidis.
+Sic corpus extra conteri
+Dona per abstinentiam,
+Jejunet ut mens sobria
+A labe prorsus criminum.
+Præsta, beata Trinitas,
+Concede, simplex Unitas,
+Ut fructuosa sint tuis
+Jejuniorum munera.
+Amen.
+--
+Hear, kind Creator,
+Our prayers, poured out with tears
+In this holy fast
+Of forty days.
+Loving searcher of hearts,
+You know the weakness of our strength:
+Show to those who return to You
+The grace of forgiveness.
+Much indeed have we sinned;
+But spare those who confess:
+For the praise of Your name
+Bring healing to the sick.
+Grant that the body may be outwardly subdued
+Through abstinence,
+So that the sober mind may fast
+Wholly from the stain of sin.
+Grant, O blessed Trinity,
+Grant, O simple Unity,
+That the gifts of fasting
+May be fruitful to Your servants.
+Amen.
+@enddef
+
+@def LENT_OPEN
+@luc 1
+@dv
+@use AUDI
+
+@dv
+@enddef
+
+@def LENT_DIRECTUS
+# Psalmus 90 directus | Psalm 90, said straight through
+! It is said without an antiphon, in a soft and low voice (“leni et gravi voce”).
+@ps 90
+@gp
+@compl ben
+@enddef
+
+@def LENT_CLOSE
+@dv
+@ky12
+@tail
+@enddef
+
+@def DIRIGATUR
+# Lucernarium | Lucernarium
+℟. Dirigatur oratio mea, sicut incensum, in conspectu tuo: elevatio manuum mearum * Sacrificium vespertinum.
+℣. Domine, clamavi ad te, exaudi me, intende voci orationis meæ. * Sacrificium vespertinum.
+℣. Pone, Domine, custodiam ori meo: * Sacrificium vespertinum.
+℟. Dirigatur oratio mea, sicut incensum, in conspectu tuo: elevatio manuum mearum sacrificium vespertinum.
+--
+℟. Let my prayer be directed as incense in Your sight: the lifting up of my hands * As the evening sacrifice.
+℣. O Lord, I have cried to You, hear me: attend to the voice of my prayer. * As the evening sacrifice.
+℣. Set a watch, O Lord, before my mouth: * As the evening sacrifice.
+℟. Let my prayer be directed as incense in Your sight: the lifting up of my hands as the evening sacrifice.
+@dv
+@use AUDI
+
+@dv
+@enddef
+
+@def LENT_FRIDAY
+! In choir, after the Responsory, on every Friday the four Lessons are sung with their Psalmelli and prayers.
+@copy vesp-5 Psalmi Oratio_I
+! On the Fridays of Lent there is only one prayer, and the Magnificat is not said.
+@copy vesp-5 Oratio_I Canticum_B._M._V._(Luc._1)
+@enddef
+
+= vesp-q1-f1 | Feria II hebd. I in Quadragesima | Monday, week 1 of Lent | pp. 197–200 | day
+@open
+! On the weekdays of Lent Vespers are always said before the meal.
+@use LENT_OPEN
+
+# Responsorium in choro | Responsory in choir
+! Sung by a lector.
+℟. Sana, Domine, de necessitatibus animas nostras: * Et ne concludas nos in manus inimici.
+℣. Statuisti in spatioso loco pedes meos. Miserere mei, Domine, quoniam tribulor. * Et ne concludas nos in manus inimici.
+--
+℟. Heal, O Lord, our souls of their needs: * And shut us not up in the hands of the enemy.
+℣. You have set my feet in a spacious place. Have mercy on me, O Lord, for I am afflicted. * And shut us not up in the hands of the enemy.
+@copy vesp-1 Psalmi Oratio_I
+# Oratio I | Prayer I
+[pd] Converte nos, Deus salutaris noster: et, ut nobis jejunium quadragesimale proficiat, mentes nostras cælestibus instrue disciplinis.
+--
+Convert us, O God our Saviour: and, that the Lenten fast may profit us, instruct our minds with heavenly teaching.
+@dv
+@copy vesp-1 Canticum_B._M._V._(Luc._1) Oratio_II
+# Oratio II | Prayer II
+[pd] Sanctifica, Domine, quæsumus, nostra jejunia: et cunctarum nobis indulgentiam propitius largire culparum.
+--
+Sanctify our fasts, we pray, O Lord: and mercifully grant us pardon for all our faults.
+@dv
+# Responsorium in Baptisterio | Responsory at the Baptistery
+℟. In adjutorium nostrum * Tu intende, Domine.
+℣. Domine, ad adjuvandum me festina. * Tu intende, Domine.
+--
+℟. To our help * Attend, O Lord.
+℣. O Lord, make haste to help me. * Attend, O Lord.
+@dv
+# Oratio III | Prayer III
+[pd] Tua nos, Domine, veritas semper illuminet: et ab omni pravitate defendat.
+--
+May Your truth, O Lord, ever enlighten us, and defend us from all wickedness.
+# Psalmi versus quatuor | Four verses of a psalm
+A In te speravi, * salva me, Domine Deus meus. | In You have I hoped: * save me, O Lord my God.
+@ps 7:4
+@gp
+A In te speravi, salva me, Domine Deus meus. | In You have I hoped: save me, O Lord my God.
+@use LENT_DIRECTUS
+@dv
+# Oratio IV | Prayer IV
+[pd] Ut cunctis nos, Domine, foveas adjumentis: tuis apta propitius disciplinis.
+--
+That You may cherish us, O Lord, with every help, mercifully fit us for Your teachings.
+@use LENT_CLOSE
+
+= vesp-q1-f2 | Feria III hebd. I in Quadragesima | Tuesday, week 1 of Lent | pp. 200–202 | day
+@open
+@use LENT_OPEN
+
+# Responsorium in choro | Responsory in choir
+℟. In Deo salutare meum, et gloria mea: * Deus auxilii mei, et spes mea in Deo est.
+℣. Sperate in eo omnis conventus plebis, effundite coram illo corda vestra; quia Deus adjutor noster est. * Deus auxilii mei, et spes mea in Deo est.
+--
+℟. In God is my salvation and my glory: * He is the God of my help, and my hope is in God.
+℣. Trust in Him, all you congregation of people: pour out your hearts before Him; for God is our helper. * He is the God of my help, and my hope is in God.
+@copy vesp-2 Psalmi Oratio_I
+# Oratio I | Prayer I
+[pd] Respice, Domine, familiam tuam, et præsta: ut apud te mens nostra tuo desiderio fulgeat, quæ se carnis maceratione castigat.
+--
+Look upon Your household, O Lord, and grant that our minds, which chasten themselves by mortifying the flesh, may shine before You with desire for You.
+@dv
+@maghead
+A Respice, Domine, * humilitatem meam. | Look, O Lord, * upon my lowliness.
+@mag
+@gp
+A Respice, Domine, humilitatem meam. | Look, O Lord, upon my lowliness.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Ascendant ad te, Domine, preces nostræ: et ab Ecclesia tua cunctam repelle nequitiam.
+--
+Let our prayers rise up to You, O Lord, and drive away all wickedness from Your Church.
+@dv
+# Responsorium in Baptisterio | Responsory at the Baptistery
+℟. Respice in me, Deus, * Et miserere mei.
+℣. Da potestatem puero tuo, et salvum fac filium ancillæ tuæ. * Et miserere mei.
+--
+℟. Look upon me, O God, * And have mercy on me.
+℣. Give Your command to Your servant, and save the son of Your handmaid. * And have mercy on me.
+@dv
+# Oratio III | Prayer III
+[pd] Ab omnibus nos, quæsumus, Domine, peccatis propitiatus absolve: ut, percepta venia peccatorum, liberis tibi mentibus serviamus.
+--
+Be appeased, we pray, O Lord, and absolve us from all our sins: that, having received pardon of our sins, we may serve You with free minds.
+@copy vesp-1 Psalmi_versus_quatuor Oratio_IV -2
+! The antiphon and four verses are those of Monday (p. 17).
+@use LENT_DIRECTUS
+@dv
+# Oratio IV | Prayer IV
+[pd] Iniquitates nostras ne respicias, Deus: sed sola nobis tua misericordia prosit indignis.
+--
+Look not upon our iniquities, O God: but let Your mercy alone avail us, unworthy as we are.
+@use LENT_CLOSE
+
+= vesp-q1-f3 | Feria IV hebd. I in Quadragesima | Wednesday, week 1 of Lent | pp. 202–206 | day
+@open
+@use LENT_OPEN
+
+# Responsorium in choro | Responsory in choir
+℟. Salvus ero, Domine, si me consolatus fueris: * Quamvis indignus ego sim, credo quia salvabis me.
+℣. Flecto genua cordis mei, peto veniam magnitudini tuæ. * Quamvis indignus ego sim, credo quia salvabis me.
+--
+℟. I shall be saved, O Lord, if You comfort me: * Unworthy though I be, I believe that You will save me.
+℣. I bow the knees of my heart, I ask pardon of Your greatness. * Unworthy though I be, I believe that You will save me.
+@copy vesp-3 Psalmi Oratio_I
+# Oratio I | Prayer I
+[pd] Preces nostras, quæsumus, Domine, clementer exaudi: et contra cuncta nobis adversantia dexteram tuæ Majestatis extende.
+--
+Mercifully hear our prayers, we pray, O Lord, and stretch forth the right hand of Your Majesty against all that is against us.
+@dv
+@copy vesp-3 Canticum_B._M._V._(Luc._1) Oratio_II
+# Oratio II | Prayer II
+[pd] Mentes nostras, quæsumus, Domine, lumine tuæ claritatis illustra: ut videre possimus, quæ agenda sunt, et quæ recta sunt agere valeamus.
+--
+Enlighten our minds, we pray, O Lord, with the light of Your brightness: that we may see what is to be done, and be able to do what is right.
+@dv
+# Responsoria | Responsories
+! Sung by a deacon (check).
+℟. Miserere mei, Deus: * Secundum magnam misericordiam tuam.
+℣. Et secundum multitudinem miserationum tuarum, dele iniquitatem meam: * Secundum magnam misericordiam tuam.
+--
+℟. Have mercy on me, O God: * According to Your great mercy.
+℣. And according to the multitude of Your tender mercies, blot out my iniquity: * According to Your great mercy.
+
+℟. Peccata juventutis meæ ne memor fueris, Domine; * Quia tu, Domine, suavis et rectus es.
+℣. Propter nomen tuum, Domine, propitiaberis peccato meo, multum est enim. * Quia tu, Domine, suavis et rectus es.
+--
+℟. The sins of my youth remember not, O Lord; * For You, O Lord, are sweet and righteous.
+℣. For Your name's sake, O Lord, You will pardon my sin, for it is great. * For You, O Lord, are sweet and righteous.
+
+℟. Miserere mihi, Domine, quoniam ad te clamavi * Tota die.
+℣. Lætifica animam servi tui; quia ad te, Domine, animam meam levavi. * Tota die.
+--
+℟. Have mercy on me, O Lord, for I have cried to You * All the day.
+℣. Give joy to the soul of Your servant; for to You, O Lord, I have lifted up my soul. * All the day.
+@dv
+# Oratio III | Prayer III
+[pd] Opitulare, Deus, inopibus, et paternum destitutis præbe solatium: ut, qui privamur humanis, divinis præsidiis adjuvemur.
+--
+Help the needy, O God, and give a father's comfort to the forsaken: that we who are deprived of human aid may be helped by divine protection.
+# Responsorium in Baptisterio | Responsory at the Baptistery
+! Sung by a deacon.
+℟. Adjuva me, Deus, et salvus ero. * Adjuva me, Domine.
+℣. Et refloruit caro mea, et ex voluntate mea confitebor illi. * Adjuva me, Domine.
+--
+℟. Help me, O God, and I shall be saved. * Help me, O Lord.
+℣. And my flesh has flourished again, and with my will I will give praise to Him. * Help me, O Lord.
+@dv
+# Oratio IV | Prayer IV
+[pd] Familiam tuam, quæsumus, Domine, cælesti protectione circumda: ut, te parcente, sit libera, te custodiente, a malis omnibus sit secura.
+--
+Surround Your household, we pray, O Lord, with heavenly protection: that, by Your sparing, it may be free, and, by Your keeping, safe from all evils.
+# Psalmi versus quatuor | Four verses of a psalm
+A Justus Dominus * justitiam dilexit. | The Lord is just, * and has loved justice.
+@ps 10:4
+@gp
+A Justus Dominus justitiam dilexit. | The Lord is just, and has loved justice.
+@use LENT_DIRECTUS
+@dv
+# Oratio V | Prayer V
+[pd] Fac nos, quæsumus, Domine Deus noster, in tua devotione gaudere: quia perpetua est et plena felicitas, si bonorum omnium tibi serviamus auctori.
+--
+Grant us, we pray, O Lord our God, to rejoice in devotion to You: for it is lasting and full happiness to serve You, the author of all good things.
+@use LENT_CLOSE
+
+= vesp-q1-f4 | Feria V hebd. I in Quadragesima | Thursday, week 1 of Lent | pp. 206–208 | day
+@open
+@use LENT_OPEN
+
+# Responsorium in choro | Responsory in choir
+℟. Salvum me fac, Domine, quoniam intraverunt aquæ * Usque ad animam meam.
+℣. Infixus sum in limo profundi, et non est substantia. * Usque ad animam meam.
+--
+℟. Save me, O Lord, for the waters are come in * Even unto my soul.
+℣. I stick fast in the mire of the deep, and there is no sure standing. * Even unto my soul.
+@copy vesp-4 Psalmi Oratio_I
+# Oratio I | Prayer I
+[pd] Devotionem populi tui, Deus, benignus intende: ut, qui per abstinentiam macerantur in corpore, per fructum boni operis reficiantur in mente.
+--
+Look kindly, O God, on the devotion of Your people: that those who are mortified in body by abstinence may be refreshed in mind by the fruit of good works.
+@dv
+@copy vesp-4 Canticum_B._M._V._(Luc._1) Oratio_II
+# Oratio II | Prayer II
+[pd] Da, quæsumus, Domine, populis christianis, quod profitentur, agnoscere: et cæleste munus diligere quod frequentant.
+--
+Grant, we pray, O Lord, to Christian peoples to understand what they profess, and to love the heavenly gift which they frequent.
+@dv
+# Responsorium in Baptisterio | Responsory at the Baptistery
+℟. Adjuva nos, Deus * Salutaris noster.
+℣. Propter honorem nominis tui, Domine, libera nos; et propitius esto peccatis nostris propter nomen tuum. * Salutaris noster.
+--
+℟. Help us, O God * Our Saviour.
+℣. For the glory of Your name, O Lord, deliver us; and forgive us our sins for Your name's sake. * Our Saviour.
+@dv
+# Oratio III | Prayer III
+[pd] Præsta, quæsumus, omnipotens Deus: ut liberis tibi mentibus serviamus.
+--
+Grant, we pray, almighty God, that we may serve You with free minds.
+# Psalmi versus quatuor | Four verses of a psalm
+A Respice * et exaudi me, Domine Deus meus. | Consider * and hear me, O Lord my God.
+@ps 12:4
+@gp
+A Respice et exaudi me, Domine Deus meus. | Consider and hear me, O Lord my God.
+@use LENT_DIRECTUS
+@dv
+# Oratio IV | Prayer IV
+[pd] Concede nobis, quæsumus, Domine, veniam peccatorum nostrorum: ut, quod meritis non præsumimus, indulgentiæ tuæ celeri largitate percipiamus.
+--
+Grant us, we pray, O Lord, pardon of our sins: that what we do not presume on our merits we may receive by the swift bounty of Your forgiveness.
+@use LENT_CLOSE
+
+= vesp-q1-f5 | Feria VI hebd. I in Quadragesima | Friday, week 1 of Lent | pp. 208–210 | day
+@open
+@use DIRIGATUR
+# Responsorium in choro | Responsory in choir
+℟. Adjutor meus, tibi psallam: quia Deus susceptor meus es: * Deus meus, misericordia mea.
+℣. Eripe me de inimicis meis, Deus meus, et ab insurgentibus in me libera me. * Deus meus, misericordia mea.
+--
+℟. O my helper, to You will I sing: for You, O God, are my defence: * My God, my mercy.
+℣. Deliver me from my enemies, O my God, and defend me from them that rise up against me. * My God, my mercy.
+@use LENT_FRIDAY
+@ky12
+@tail
+
+= vesp-q1-sab | Sabbato hebd. I in Quadragesima | Saturday, week 1 of Lent | pp. 210–211 | day
+@open
+@luc 6
+@dv
+@use AUDI
+
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Convertere, Domine, aliquantulum, et deprecare super servos tuos.
+℣. Repleti sumus mane misericordia tua; et exultavimus et delectati sumus.
+℟. Convertere, Domine, aliquantulum, et deprecare super servos tuos.
+--
+℟. Return, O Lord, a little, and be entreated in favour of Your servants.
+℣. We are filled in the morning with Your mercy; and we have rejoiced and are delighted.
+℟. Return, O Lord, a little, and be entreated in favour of Your servants.
+! Without Alleluia (p. 192); the repeat of the responsory is given here as the book's other responsories have it (check).
+@copy vesp-6 Psalmi Oratio_I
+# Oratio I | Prayer I
+[pd] Populum tuum, quæsumus, Domine, propitius respice: atque ab eo flagella tuæ iracundiæ clementer averte.
+--
+Look mercifully, we pray, O Lord, upon Your people, and graciously turn away from them the scourges of Your anger.
+@dv
+@maghead
+A Recedente diabolo, * ecce Angeli Dei accesserunt et ministrabant ei. | When the devil had departed, * behold, Angels of God came and ministered to Him.
+@mag
+@gp
+A Recedente diabolo, ecce Angeli Dei accesserunt et ministrabant ei. | When the devil had departed, behold, Angels of God came and ministered to Him.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Fideles tuos, Deus, benedictio desiderata confirmet: quæ eos, et a tua voluntate nunquam faciat dissentire, et tuis semper indulgeat beneficiis gratulari.
+--
+May the blessing they long for strengthen Your faithful, O God: that it may make them never to dissent from Your will, and ever let them rejoice in Your benefits.
+@dv
+@copy vesp-6 Psallenda_(Responsorium_in_Baptisterio)
+
+= vesp-q2-dom | Dominica II in Quadragesima | The Second Sunday of Lent | pp. 212–215 | day
+@base vesp-sexag
+@replace Antiphona_in_choro
+# Antiphona in choro | Antiphon in choir
+A Ad vesperum * demoretur fletus, Domine, et ad matutinum lætitia. | In the evening * weeping shall have place, O Lord, and in the morning gladness.
+@dv
+@end
+@replace Hymnus
+@use LENT_HYMN
+
+@dv
+@end
+@replace Responsorium_in_choro Psalmi
+# Responsorium in choro | Responsory in choir
+℟. In omnibus exhibeamus nos sicut Dei ministros, in multa patientia; * Ut non vituperetur ministerium nostrum.
+℣. Ecce nunc tempus acceptabile, ecce nunc dies salutis, nemini dantes ullam offensionem; * Ut non vituperetur ministerium nostrum.
+--
+℟. In all things let us exhibit ourselves as the ministers of God, in much patience; * That our ministry be not blamed.
+℣. Behold, now is the acceptable time; behold, now is the day of salvation; giving no offence to any man; * That our ministry be not blamed.
+@end
+@replace Psalmi Oratio_I
+! The antiphons and psalms of Sunday (p. 3), except the antiphons of the last two psalms.
+@copy vesp-0 Psalmi Psalmus_112. -1
+A Sedebat Jesus * sic super puteum: mulieri samaritanæ aquam bibere postulabat. | Jesus sat * thus on the well: He asked the Samaritan woman for water to drink.
+@ps 112
+@gp
+A Sedebat Jesus sic super puteum: mulieri samaritanæ aquam bibere postulabat. | Jesus sat thus on the well: He asked the Samaritan woman for water to drink.
+A In spiritu * et veritate, veri adoratores adorabunt Patrem. | In spirit * and in truth the true adorers shall adore the Father.
+@ps 113
+@gp
+A In spiritu et veritate, veri adoratores adorabunt Patrem. | In spirit and in truth the true adorers shall adore the Father.
+@ky
+@dv
+@end
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Inchoata jejunia, quæsumus, Domine, Ecclesiæ tuæ benigno favore prosequere: ut observantiam, quam corporaliter exercemus, mentibus valeamus implere sinceris.
+--
+Follow with kindly favour, we pray, O Lord, the fasts Your Church has begun: that the observance we keep in the body we may fulfil with sincere minds.
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1)
+@maghead
+A Meus cibus est, * ut faciam voluntatem ejus qui misit me: dicit Dominus. | My meat is * to do the will of Him that sent Me, says the Lord.
+@mag
+@gp
+A Meus cibus est, ut faciam voluntatem ejus qui misit me: dicit Dominus. | My meat is to do the will of Him that sent Me, says the Lord.
+@ky
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Adesto, Domine, supplicationibus nostris: ut hoc solemne jejunium, quod animabus corporibusque curandis salubriter institutum est, devoto servitio celebremus.
+--
+Be present, O Lord, to our prayers: that we may keep with devoted service this solemn fast, wholesomely ordained for the healing of souls and bodies.
+@dv
+@end
+@replace Psallenda_I
+# Psallenda I | Psallenda I
+Levate oculos vestros, * et videte regiones, quia albæ sunt jam ad messem.
+@use GPLA
+Levate oculos vestros, et videte regiones, quia albæ sunt jam ad messem.
+--
+Lift up your eyes, * and see the countries, for they are white already to harvest.
+@use GPEN
+Lift up your eyes, and see the countries, for they are white already to harvest.
+@end
+@replace Psalmus_103. Oratio_IV
+@ps 103:4
+@gp
+A Domine, Deus meus, magnificatus es vehementer. | O Lord my God, You are exceedingly great.
+Completorium I. Regnum tuum, Domine, Te decet hymnus, et dominatio tua in omni generatione et progenie; Te decet laus.
+@use C2LA
+--
+Completorium I. Your kingdom, O Lord: a hymn becomes You; and Your dominion in every generation and generation: praise becomes You.
+@use C2EN
+@dv
+@end
+@replace Psallenda_II
+# Psallenda II | Psallenda II
+Qui biberit aquam, * quam ego do, dicit Dominus Samaritanæ, fiet in eo fons aquæ salientis in vitam æternam.
+@use GPLA
+Qui biberit aquam, quam ego do, dicit Dominus Samaritanæ, fiet in eo fons aquæ salientis in vitam æternam.
+--
+He that shall drink of the water * that I will give, says the Lord to the Samaritan woman, it shall become in him a fountain of water springing up into life everlasting.
+@use GPEN
+He that shall drink of the water that I will give, says the Lord to the Samaritan woman, it shall become in him a fountain of water springing up into life everlasting.
+@compl B
+@dv
+@end
+
+= vesp-q2-f1 | Feria II hebd. II in Quadragesima | Monday, week 2 of Lent | p. 215 | day
+@base vesp-q1-f1
+! All as on Monday of the first week (p. 197), except what follows.
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Præsta, quæsumus, omnipotens Deus: ut familia tua, quæ se, affligendo carnem, ab alimentis abstinet, sectando justitiam, a culpa jejunet.
+--
+Grant, we pray, almighty God, that Your household, which, mortifying the flesh, abstains from food, may by following justice fast from sin.
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Adesto, quæsumus, Domine, supplicationibus nostris: ut esse, te largiente, mereamur et inter prospera humiles, et inter adversa securi.
+--
+Be present, we pray, O Lord, to our prayers: that by Your gift we may be found worthy to be humble in prosperity and secure in adversity.
+@dv
+@end
+@replace Psalmi_versus_quatuor Psalmus_90_directus
+@copy vesp-2 Psalmi_versus_quatuor Oratio_IV -2
+@end
+
+= vesp-q2-f2 | Feria III hebd. II in Quadragesima | Tuesday, week 2 of Lent | p. 216 | day
+@base vesp-q1-f2
+! All as on Tuesday of the first week (p. 200), except what follows.
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Perfice, quæsumus, Domine, benignus in nobis observantiæ sanctæ subsidium: ut, quæ, te auctore, facienda cognovimus, te operante, impleamus.
+--
+Kindly perfect in us, we pray, O Lord, the help of holy observance: that what we have learned by Your teaching to be done, we may fulfil by Your working.
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Deus, qui ob animarum medelam jejunii devotione castigari corpora præcepisti: concede: ut corda nostra ita pietatis tuæ valeant exercere mandata, quatenus ab omnibus possimus abstinere peccatis.
+--
+O God, who for the healing of souls commanded that bodies be chastened by the devotion of fasting: grant that our hearts may so carry out the commands of Your goodness, that we may be able to abstain from all sins.
+@dv
+@end
+@replace Psalmi_versus_quatuor Psalmus_90_directus
+# Psalmi versus quatuor | Four verses of a psalm
+A Conserva me, * Domine: quoniam in te speravi. | Preserve me, * O Lord: for I have put my trust in You.
+@ps 15:4
+@gp
+A Conserva me, Domine: quoniam in te speravi. | Preserve me, O Lord: for I have put my trust in You.
+@end
+
+= vesp-q2-f3 | Feria IV hebd. II in Quadragesima | Wednesday, week 2 of Lent | pp. 217–219 | day
+@base vesp-q1-f3
+! All as on Wednesday of the first week (p. 202), except what follows.
+@replace Psalmi Oratio_I
+@copy vesp-3 Psalmi Psalmus_127. -1
+A Benedicat te * Dominus ex Sion; et videas quæ bona sunt Jerusalem. | May the Lord * bless you out of Sion; and may you see the good things of Jerusalem.
+@ps 127
+@gp
+A Benedicat te Dominus ex Sion; et videas quæ bona sunt Jerusalem. | May the Lord bless you out of Sion; and may you see the good things of Jerusalem.
+@copy vesp-3 Psalmus_127. Psalmus_128. +1
+@copy vesp-3 Psalmus_128. Oratio_I
+@end
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Populum tuum, Domine, propitius respice: et quos ab escis carnalibus præcipis abstinere, a noxiis quoque vitiis cessare concede.
+--
+Look mercifully, O Lord, upon Your people: and grant that those whom You bid abstain from fleshly food may also cease from harmful vices.
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Deus, qui non despicis contritos corde et afflictos miseriis, populum tuum jejunii ad te devotione clamantem propitiatus exaudi: ut, quos humiliavit adversitas, attollat tuæ reparationis prosperitas.
+--
+O God, who do not despise the contrite of heart and those afflicted with miseries, be appeased and hear Your people crying to You with the devotion of fasting: that those whom adversity has humbled the prosperity of Your restoring may lift up.
+@dv
+@end
+@replace Responsoria
+# Responsoria | Responsories
+! Sung by a deacon (check).
+℟. Iniquitatem meam ego pronuncio, et cogitabo pro peccato meo; * Ne derelinquas me, Domine, Deus meus.
+℣. Quoniam iniquitates meæ superposuerunt caput meum, et sicut onus grave gravatæ sunt super me. * Ne derelinquas me, Domine, Deus meus.
+--
+℟. I will declare my iniquity, and I will think for my sin; * Forsake me not, O Lord my God.
+℣. For my iniquities are gone over my head, and as a heavy burden are become heavy upon me. * Forsake me not, O Lord my God.
+
+℟. Abscondi tamquam aurum peccatum meum, et iniquitatem celavi in sinu meo. * Peccavi, Domine, miserere mei.
+℣. Averte faciem tuam a peccatis meis: et omnes iniquitates meas dele. * Peccavi, Domine, miserere mei.
+--
+℟. I hid my sin like gold, and concealed my iniquity in my bosom. * I have sinned, O Lord, have mercy on me.
+℣. Turn away Your face from my sins: and blot out all my iniquities. * I have sinned, O Lord, have mercy on me.
+
+℟. Domine, non secundum peccata nostra retribuas nobis: quia tu scis figmentum nostrum: * Recordare quia pulvis sumus.
+℣. Peccavimus cum patribus nostris, injuste egimus, iniquitatem fecimus. * Recordare quia pulvis sumus.
+--
+℟. O Lord, repay us not according to our sins: for You know our frame: * Remember that we are dust.
+℣. We have sinned with our fathers, we have acted unjustly, we have wrought iniquity. * Remember that we are dust.
+@dv
+@end
+@replace Psalmi_versus_quatuor Psalmus_90_directus
+# Psalmi versus quatuor | Four verses of a psalm
+A Ab occultis meis * munda me, Domine. | From my secret sins * cleanse me, O Lord.
+# Ex Psalmo 18 | From Psalm 18
+Et ab alienis parce servo tuo.
+Si mei non fuerint dominati, tunc immaculatus ero; * et emundabor a delicto maximo.
+Et erunt ut complaceant eloquia oris mei; * et meditatio cordis mei in conspectu tuo semper.
+Domine, adjutor meus * et redemptor meus.
+--
+And from those of others spare Your servant.
+If they shall have no dominion over me, then shall I be without spot; * and I shall be cleansed from the greatest sin.
+And the words of my mouth shall be such as may please; * and the meditation of my heart always in Your sight.
+O Lord, my helper * and my redeemer.
+@gp
+A Ab occultis meis munda me, Domine. | From my secret sins cleanse me, O Lord.
+@end
+
+= vesp-q2-f4 | Feria V hebd. II in Quadragesima | Thursday, week 2 of Lent | pp. 220–221 | day
+@base vesp-q1-f4
+@replace Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+! Sung by the subdeacons.
+℟. Benedictus Deus domini mei Abraham, qui non abstulit misericordiam suam et veritatem a domino meo, * Et recto itinere me perduxit in domum fratris domini mei.
+℣. Cucurrit puella, et nunciavit in domo matris suæ omnia, quæ audierat: * Et recto itinere me perduxit in domum fratris domini mei.
+--
+℟. Blessed be the God of my master Abraham, who has not taken away His mercy and truth from my master, * And has brought me by a straight way into the house of my master's brother.
+℣. The maid ran, and told in her mother's house all that she had heard: * And has brought me by a straight way into the house of my master's brother.
+@end
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Adesto, Domine, famulis tuis, et perpetuam benignitatem largire poscentibus: ut iis, qui te auctorem et gubernatorem gloriantur habere, et grata restaures, et restaurata conserves.
+--
+Be present, O Lord, to Your servants, and grant Your unfailing kindness to those who ask: that for those who glory in having You as their author and ruler, You may restore what is pleasing, and keep what You have restored.
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Præsta nobis, quæsumus, Domine, auxilium gratiæ tuæ: ut, jejuniis et orationibus convenienter intenti, liberemur ab hostibus mentis et corporis.
+--
+Grant us, we pray, O Lord, the help of Your grace: that, duly intent on fasting and prayer, we may be delivered from the enemies of mind and body.
+@dv
+@end
+@replace Psalmi_versus_quatuor Psalmus_90_directus
+# Psalmi versus quatuor | Four verses of a psalm
+A In Domino sperans * non infirmabor. | Hoping in the Lord * I shall not be weakened.
+@ps 25:4
+@gp
+A In Domino sperans non infirmabor. | Hoping in the Lord I shall not be weakened.
+@end
+
+= vesp-q2-f5 | Feria VI hebd. II in Quadragesima | Friday, week 2 of Lent | p. 222 | day
+@base vesp-q1-f5
+@replace Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Exaudi me, Domine, quoniam benigna est * Misericordia tua.
+℣. Secundum multitudinem miserationum tuarum respice in me. * Misericordia tua.
+--
+℟. Hear me, O Lord, for kind is * Your mercy.
+℣. According to the multitude of Your tender mercies look upon me. * Your mercy.
+! In choir, after the Responsory, on every Friday the four Lessons are sung with their Psalmelli and prayers.
+@end
+
+= vesp-q2-sab | Sabbato hebd. II in Quadragesima | Saturday, week 2 of Lent | p. 222 | day
+@base vesp-q1-sab
+@replace Responsorium_in_choro Psalmi
+@copy vesp-q2-dom Responsorium_in_choro Psalmi
+@end
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Da, quæsumus, Domine, nostris effectum jejuniis salutarem: ut castigatio carnis assumpta ad nostrarum vegetationem transeat animarum.
+--
+Grant, we pray, O Lord, a saving effect to our fasts: that the chastening of the flesh we have taken up may pass into the strengthening of our souls.
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1)
+@maghead
+A Meus cibus est, * ut faciam voluntatem ejus qui misit me: dicit Dominus. | My meat is * to do the will of Him that sent Me, says the Lord.
+@mag
+@gp
+A Meus cibus est, ut faciam voluntatem ejus qui misit me: dicit Dominus. | My meat is to do the will of Him that sent Me, says the Lord.
+@ky
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Familiam tuam, quæsumus, Domine, continua pietate custodi: ut quæ in sola spe gratiæ cælestis innititur, cælesti etiam protectione muniatur.
+--
+Keep Your household, we pray, O Lord, with continual goodness: that, leaning only on the hope of heavenly grace, it may also be defended by heavenly protection.
+@dv
+@end
+
+= vesp-q3-dom | Dominica III in Quadragesima | The Third Sunday of Lent | pp. 223–226 | day
+@base vesp-q2-dom
+@replace Antiphona_in_choro
+# Antiphona in choro | Antiphon in choir
+A Deus misereatur nobis, * et benedicat nos: illuminet vultum suum super nos. | May God have mercy on us, * and bless us: may He cause the light of His countenance to shine upon us.
+@dv
+@end
+@replace Responsorium_in_choro Psalmi
+# Responsorium in choro | Responsory in choir
+! Sung by the subdeacon.
+℟. De profundis clamavi ad te, Domine: * Domine, exaudi orationem meam.
+℣. Quia apud te propitiatio est, et propter legem tuam sustinui te, Domine. * Domine, exaudi orationem meam.
+--
+℟. Out of the depths I have cried to You, O Lord: * Lord, hear my prayer.
+℣. For with You there is merciful forgiveness, and by reason of Your law I have waited for You, O Lord. * Lord, hear my prayer.
+@end
+@replace Psalmi Oratio_I
+! The antiphons and psalms of Sunday (p. 3).
+@copy vesp-0 Psalmi Oratio
+@end
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Adjuva, quæsumus, Domine, fragilitatem plebis tuæ jejunii sacramento: ut ad votivos paschalis celebritatis effectus, et corporaliter gubernata concurrat, et per tuam gratiam devota perveniat.
+--
+Help, we pray, O Lord, the frailty of Your people by the mystery of fasting: that, ruled in body, they may hasten towards the longed-for fruits of the paschal feast, and by Your grace come to it devout.
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1)
+@maghead
+A Ego gloriam meam * non quæro: est qui quærat et judicet. | I seek not * My own glory: there is One that seeks and judges.
+@mag
+@gp
+A Ego gloriam meam non quæro: est qui quærat et judicet. | I seek not My own glory: there is One that seeks and judges.
+@ky
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Sanctifica, quæsumus, Domine, propitius nostra jejunia: et cunctarum nobis indulgentiam largire placatus culparum.
+--
+Sanctify our fasts, we pray, O Lord, in Your kindness: and, appeased, grant us pardon of all our sins.
+@dv
+@end
+@replace Psallenda_I
+# Psallenda I | Psallenda I
+Si quis * sermonem meum servaverit, mortem non videbit in æternum.
+@use GPLA
+Si quis sermonem meum servaverit, mortem non videbit in æternum.
+--
+If any man * keep My word, he shall not see death for ever.
+@use GPEN
+If any man keep My word, he shall not see death for ever.
+@end
+@replace Responsorium_in_Baptisterio
+# Responsorium in Baptisterio | Responsory at the Baptistery
+℟. Propitiare, Domine, iniquitatibus nostris, et libera de interitu * Vitam nostram.
+℣. Homo, tamquam fœnum, dies ejus: et, sicut flos agri, ita florebit. * Vitam nostram.
+--
+℟. Be merciful, O Lord, to our iniquities, and deliver from destruction * Our life.
+℣. Man's days are as grass: as the flower of the field, so shall he flourish. * Our life.
+@dv
+@end
+@replace Psalmi_versus_quatuor Oratio_IV
+# Psalmi versus quatuor | Four verses of a psalm
+A Et clamor meus * ad te perveniat, Domine. | And let my cry * come to You, O Lord.
+@ps 101:4
+@gp
+A Et clamor meus ad te perveniat, Domine. | And let my cry come to You, O Lord.
+@use LENT_COMPL_A
+@dv
+@end
+@replace Psallenda_II
+# Psallenda II | Psallenda II
+Abraham, * pater vester, vidit diem meum, et gavisus est: dicit Dominus.
+@use GPLA
+Abraham, pater vester, vidit diem meum, et gavisus est: dicit Dominus.
+--
+Abraham, * your father, saw My day, and was glad: says the Lord.
+@use GPEN
+Abraham, your father, saw My day, and was glad: says the Lord.
+@compl B
+@dv
+@end
+
+= vesp-q3-f1 | Feria II hebd. III in Quadragesima | Monday, week 3 of Lent | p. 226 | day
+@base vesp-q1-f1
+! All as on Monday of the first week (p. 197), except what follows.
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Cordibus nostris, quæsumus, Domine, gratiam tuam benignus infunde: ut, sicut ab escis corporalibus abstinemus, ita sensus quoque nostros a noxiis retrahamus excessibus.
+--
+Kindly pour Your grace into our hearts, we pray, O Lord: that, as we abstain from bodily food, so we may also withdraw our senses from harmful excesses.
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Subdita tibi, Domine, plebis tuæ corda sanctifica: ut benedictionem tuam, quam jejuniis expetit, te donante, percipiens, et præsentibus gaudeat consolationibus et futuris.
+--
+Sanctify, O Lord, the hearts of Your people, made subject to You: that, receiving by Your gift the blessing it seeks by fasting, it may rejoice in consolations both present and to come.
+@dv
+@end
+@replace Psalmi_versus_quatuor Psalmus_90_directus
+# Psalmi versus quatuor | Four verses of a psalm
+A Sedebit Dominus * Rex in æternum. | The Lord shall sit * King for ever.
+@ps 28:4
+@gp
+A Sedebit Dominus Rex in æternum. | The Lord shall sit King for ever.
+@end
+
+= vesp-q3-f2 | Feria III hebd. III in Quadragesima | Tuesday, week 3 of Lent | p. 227 | day
+@base vesp-q1-f2
+! All as on Tuesday of the first week (p. 200), except what follows.
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Exaudi nos, omnipotens et misericors Deus: et continentiæ salutaris propitius nobis dona concede.
+--
+Hear us, almighty and merciful God: and in Your kindness grant us the gifts of saving self-restraint.
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Subveniat nobis, Domine, misericordia tua: ut ab imminentibus peccatorum nostrorum periculis, te mereamur protegente eripi, et te liberante salvari.
+--
+May Your mercy come to our help, O Lord: that from the dangers of our sins which threaten us we may be found worthy to be rescued by Your protection and saved by Your deliverance.
+@dv
+@end
+@replace Psalmi_versus_quatuor Psalmus_90_directus
+# Psalmi versus quatuor | Four verses of a psalm
+A Audivit Dominus, * et misertus est mihi. | The Lord has heard, * and has had mercy on me.
+# Psalmus 29. | Psalm 29 (verses 10–13)
+Numquid confitebitur tibi pulvis, * aut annuntiabit veritatem tuam?
+Audivit Dominus, et misertus est mei: * Dominus factus est adjutor meus.
+Convertisti planctum meum in gaudium mihi: * conscidisti saccum meum, et præcinxisti me lætitia;
+Ut cantet tibi gloria mea, et non compungar: * Domine, Deus meus, in æternum confitebor tibi.
+--
+Shall dust confess to You, * or declare Your truth?
+The Lord has heard, and has had mercy on me: * the Lord became my helper.
+You have turned for me my mourning into joy: * You have cut my sackcloth, and have girded me with gladness;
+To the end that my glory may sing to You, and I may not regret: * O Lord my God, I will give praise to You for ever.
+@gp
+A Audivit Dominus, et misertus est mihi. | The Lord has heard, and has had mercy on me.
+! The third verse follows the book: “præcinxisti me lætitia” (the Vulgate has “circumdedisti me”).
+@end
+
+= vesp-q3-f3 | Feria IV hebd. III in Quadragesima | Wednesday, week 3 of Lent | pp. 227–230 | day
+@base vesp-q1-f3
+! All as on Wednesday of the first week (p. 202), except what follows.
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Præsta nobis, quæsumus, Domine: ut salutaribus jejuniis eruditi, a noxiis quoque vitiis abstinentes, propitiationem tuam facilius impetremus.
+--
+Grant us, we pray, O Lord, that, taught by saving fasts and abstaining also from harmful vices, we may the more easily obtain Your mercy.
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Concede, quæsumus, omnipotens Deus: ut qui protectionis tuæ gratiam quærimus, liberati a malis omnibus secura tibi mente serviamus.
+--
+Grant, we pray, almighty God, that we who seek the grace of Your protection may be freed from all evils and serve You with a mind at peace.
+@dv
+@end
+@replace Responsoria
+# Responsoria | Responsories
+! Sung by a deacon (check).
+℟. Domine, defecit in dolore vita mea, et anni mei in gemitibus consummati sunt: * Libera me de manibus inimicorum meorum.
+℣. Illumina faciem tuam super servum tuum, et salvum me fac in tua misericordia. * Libera me de manibus inimicorum meorum.
+--
+℟. O Lord, my life is wasted with grief, and my years in sighs: * Deliver me out of the hands of my enemies.
+℣. Make Your face to shine upon Your servant; save me in Your mercy. * Deliver me out of the hands of my enemies.
+
+℟. Deus meus, confundor levare faciem meam ad te; quoniam facinora mea conduplicata sunt super me. * Quia peccavi tibi.
+℣. Miserere mei, Domine, quoniam conculcavit me homo; tota die bellans tribulavit me. * Quia peccavi tibi.
+--
+℟. My God, I am ashamed to lift up my face to You; for my misdeeds are doubled upon me. * For I have sinned against You.
+℣. Have mercy on me, O Lord, for man has trodden me under foot; all the day long he has afflicted me, fighting against me. * For I have sinned against You.
+
+℟. Vide humilitatem meam et laborem meum, Domine; et dimitte omnia peccata mea, * Deus meus; quia te sustinui tota die.
+℣. Ad te, Domine, levavi animam meam: Deus meus, in te confido, non erubescam. * Deus meus; quia te sustinui tota die.
+--
+℟. See my lowliness and my labour, O Lord; and forgive me all my sins, * My God; for I have waited on You all the day.
+℣. To You, O Lord, have I lifted up my soul: my God, in You I put my trust; let me not be ashamed. * My God; for I have waited on You all the day.
+@dv
+@end
+@replace Psalmi_versus_quatuor Psalmus_90_directus
+# Psalmi versus quatuor | Four verses of a psalm
+A In tua justitia * libera me, Domine. | In Your justice * deliver me, O Lord.
+# Psalmus 30. | Psalm 30 (first verses)
+In te, Domine, speravi: * non confundar in æternum.
+In tua justitia * libera me, et eripe me.
+Inclina ad me aurem tuam: * accelera, ut eripias me.
+Esto mihi in Deum protectorem, et in domum refugii: * ut salvum me facias.
+--
+In You, O Lord, have I hoped: * let me never be confounded.
+In Your justice * deliver me, and rescue me.
+Bow down Your ear to me: * make haste to rescue me.
+Be to me a God, a protector, and a house of refuge: * to save me.
+@gp
+A In tua justitia libera me, Domine. | In Your justice deliver me, O Lord.
+@end
+
+= vesp-q3-f4 | Feria V hebd. III in Quadragesima | Thursday, week 3 of Lent | pp. 230–231 | day
+@base vesp-q1-f4
+! All as on Thursday of the first week (p. 206), except what follows.
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Da, quæsumus, Domine, Rex æterne cunctorum: ut, sacro nos purificante jejunio, sinceris mentibus ad tua sancta ventura facias pervenire lætantes.
+--
+Grant, we pray, O Lord, eternal King of all, that, as the holy fast cleanses us, You may bring us with sincere minds and rejoicing to Your holy things to come.
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Deus, de cujus gratiæ rore descendit, ut ad mysteria tua purgatis sensibus accedamus: præsta, quæsumus: ut in eorum traditione solemniter honoranda competens deferamus obsequium.
+--
+O God, from the dew of whose grace it comes that we approach Your mysteries with cleansed senses: grant, we pray, that in the solemn honouring of their handing on we may offer fitting service.
+@dv
+@end
+@replace Psalmi_versus_quatuor Psalmus_90_directus
+# Psalmi versus quatuor | Four verses of a psalm
+A Verbo Domini * cæli firmati sunt. | By the word of the Lord * the heavens were established.
+# Psalmus 32. | Psalm 32 (first 4 verses)
+Gaudete, justi, in Domino: * rectos decet collaudatio.
+Confitemini Domino in cithara: * in psalterio decem chordarum psallite ei.
+Cantate ei canticum novum: * bene psallite ei in jubilatione.
+Quia rectum est verbum Domini, * et omnia opera ejus in fide.
+--
+Rejoice in the Lord, O you just: * praise becomes the upright.
+Give praise to the Lord on the harp: * sing to Him with the psaltery, the instrument of ten strings.
+Sing to Him a new canticle: * sing well to Him with jubilation.
+For the word of the Lord is right, * and all His works are done with faithfulness.
+@gp
+A Verbo Domini cæli firmati sunt. | By the word of the Lord the heavens were established.
+@end
+
+= vesp-q3-f5 | Feria VI hebd. III in Quadragesima | Friday, week 3 of Lent | pp. 231–232 | day
+@base vesp-q1-f5
+@replace Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+! Sung by the subdeacon.
+℟. Oravit Jacob, et dixit: Domine, qui dixisti mihi: Reverte in terram nativitatis tuæ, * Erue me de manu fratris mei: quia valde eum timeo.
+℣. Deus, in cujus conspectu ambulaverunt patres mei, qui docuisti me a juventute mea. * Erue me de manu fratris mei: quia valde eum timeo.
+--
+℟. Jacob prayed and said: O Lord, who said to me: Return into the land of your birth, * Deliver me from the hand of my brother: for I greatly fear him.
+℣. O God, in whose sight my fathers walked, who have taught me from my youth. * Deliver me from the hand of my brother: for I greatly fear him.
+! The rest as on Friday of the first week (p. 210).
+@end
+
+= vesp-q3-sab | Sabbato hebd. III in Quadragesima | Saturday, week 3 of Lent | p. 232 | day
+@base vesp-q1-sab
+@replace Responsorium_in_choro Psalmi
+@copy vesp-q3-dom Responsorium_in_choro Psalmi
+@end
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Præsta, quæsumus, omnipotens Deus: ut dignitas conditionis humanæ, quæ per immoderantiam fuerat sauciata, medicinalis parsimoniæ studio reformetur.
+--
+Grant, we pray, almighty God, that the dignity of human nature, which had been wounded by excess, may be restored by the practice of healing frugality.
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1)
+@copy vesp-q3-dom Canticum_B._M._V._(Luc._1) Oratio_II
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Adesto, quæsumus, Domine, propitius plebi tuæ: ut, quæ tibi non placent respuentes, tuorum potius repleantur delectionibus mandatorum.
+--
+Be kindly present to Your people, we pray, O Lord: that, rejecting what does not please You, they may rather be filled with delight in Your commandments.
+@dv
+@end
+
+= vesp-q4-dom | Dominica IV in Quadragesima | The Fourth Sunday of Lent | pp. 233–236 | day
+@base vesp-q3-dom
+@replace Antiphona_in_choro
+# Antiphona in choro | Antiphon in choir
+A In multitudine * magnitudinis ejus laudate Dominum: in sono tubæ laudate eum. | According to the multitude * of His greatness praise the Lord: praise Him with sound of trumpet.
+@dv
+@end
+@replace Responsorium_in_choro Psalmi
+# Responsorium in choro | Responsory in choir
+℟. Clamavi ad te de profundis, exaudi me, Domine: * Aures tuæ sint apertæ in orationem meam.
+℣. Quia apud te propitiatio est, et propter legem tuam sustinui te. * Aures tuæ sint apertæ in orationem meam.
+--
+℟. I have cried to You out of the depths; hear me, O Lord: * Let Your ears be open to my prayer.
+℣. For with You there is merciful forgiveness, and by reason of Your law I have waited for You. * Let Your ears be open to my prayer.
+@end
+@replace Psalmi Oratio_I
+! The antiphons and psalms of Sunday (p. 3), except the antiphon of the last psalm.
+@copy vesp-0 Psalmi Psalmus_113. -2
+A Tu credis * in Filium Dei? Credo, Domine: et procidens adoravit eum. | Do you believe * in the Son of God? I believe, Lord: and falling down he adored Him.
+@ps 113
+@gp
+A Tu credis in Filium Dei? Credo, Domine: et procidens adoravit eum. | Do you believe in the Son of God? I believe, Lord: and falling down he adored Him.
+@ky
+@dv
+@end
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Deus, qui homini ad imaginem tuam condito ideo das temporalia, ut largiaris æterna: Ecclesiam tuam spiritali fœcunditate multiplica: ut, qui sunt generatione terreni, fiant regeneratione cælestes.
+--
+O God, who give temporal things to man, made in Your image, so that You may bestow eternal things: multiply Your Church with spiritual fruitfulness: that those who are earthly by birth may become heavenly by rebirth.
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1)
+@maghead
+A Me oportet * operari opera ejus qui misit me, donec dies est: dicit Dominus. | I must work * the works of Him that sent Me, whilst it is day, says the Lord.
+@mag
+@gp
+A Me oportet operari opera ejus qui misit me, donec dies est: dicit Dominus. | I must work the works of Him that sent Me, whilst it is day, says the Lord.
+@ky
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Deus, in cujus præcipuis mirabilibus est humana reparatio, solve opera diaboli, et mortifera peccati vincula disrumpe: ut, destructa malignitate, quæ nocuit, vincat potius misericordia, quæ redemit.
+--
+O God, among whose chief wonders is the restoring of mankind, undo the works of the devil, and break the deadly bonds of sin: that, the malice which did harm being destroyed, the mercy which redeemed may rather prevail.
+@dv
+@end
+@replace Psallenda_I
+# Psallenda I | Psallenda I
+A sæculo * non est auditum, quia quis aperuit oculos cæci nati.
+@use GPLA
+A sæculo non est auditum, quia quis aperuit oculos cæci nati.
+--
+From the beginning of the world * it has not been heard that any man opened the eyes of one born blind.
+@use GPEN
+From the beginning of the world it has not been heard that any man opened the eyes of one born blind.
+@end
+@replace Responsorium_in_Baptisterio
+# Responsorium in Baptisterio | Responsory at the Baptistery
+! Sung by a deacon.
+℟. Ne derelinquas me, Domine, Pater et Dominator vitæ meæ; ut non corruam in conspectu adversariorum meorum; * Ne gaudeant de me inimici mei.
+℣. Pone, Domine, ori meo custodiam, et circa labia mea signaculum certum; ut non cadam, nec lingua mea perdat me. * Ne gaudeant de me inimici mei.
+--
+℟. Forsake me not, O Lord, Father and Ruler of my life; that I may not fall before my adversaries; * Lest my enemies rejoice over me.
+℣. Set a guard, O Lord, before my mouth, and a sure seal upon my lips; that I may not fall, and that my tongue destroy me not. * Lest my enemies rejoice over me.
+@dv
+@end
+@replace Psallenda_II
+# Psallenda II | Psallenda II
+Ille homo * qui dicitur Jesus, lutum fecit ex sputo, linivit oculos meos, et modo video.
+@use GPLA
+Ille homo qui dicitur Jesus, lutum fecit ex sputo, linivit oculos meos, et modo video.
+--
+That man * who is called Jesus made clay of spittle, and anointed my eyes, and now I see.
+@use GPEN
+That man who is called Jesus made clay of spittle, and anointed my eyes, and now I see.
+@compl B
+@dv
+@end
+
+= vesp-q4-f1 | Feria II hebd. IV in Quadragesima | Monday, week 4 of Lent | p. 237 | day
+@base vesp-q1-f1
+! All as on Monday of the first week (p. 197), except what follows.
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Præsta, quæsumus, omnipotens Deus: ut, observationes sacras annua devotione recolentes, et corpore tibi placeamus et mente.
+--
+Grant, we pray, almighty God, that, keeping again with yearly devotion these holy observances, we may please You both in body and in mind.
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Deprecationem nostram, quæsumus, Domine, benignus exaudi: et quibus supplicandi præstas affectum, tribue defensionis auxilium.
+--
+Kindly hear our prayer, we pray, O Lord: and to those to whom You give the desire to pray, grant the help of Your defence.
+@dv
+@end
+@replace Psalmi_versus_quatuor Psalmus_90_directus
+# Psalmi versus quatuor | Four verses of a psalm
+A Deus meus * et Dominus meus, in causam meam. | My God * and my Lord, to my cause.
+# Psalmus 34. | Psalm 34 (first verses)
+Judica, Domine, nocentes me: * expugna impugnantes me.
+Apprehende arma et scutum: * et exsurge in adjutorium mihi.
+Effunde frameam, et conclude adversus eos, qui me persequuntur: * dic animæ meæ: Salus tua ego sum.
+--
+Judge, O Lord, them that wrong me: * overthrow them that fight against me.
+Take hold of arms and shield: * and rise up to help me.
+Bring out the sword, and shut up the way against them that persecute me: * say to my soul: I am your salvation.
+@gp
+A Deus meus et Dominus meus, in causam meam. | My God and my Lord, to my cause.
+@end
+
+= vesp-q4-f2 | Feria III hebd. IV in Quadragesima | Tuesday, week 4 of Lent | pp. 238–239 | day
+@base vesp-q1-f2
+@replace Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Videns Jacob vestimenta Joseph, scidit vestimenta sua cum fletu, et dixit: * Fera pessima devoravit filium meum Joseph.
+℣. Congregatis autem cunctis liberis ejus, ut lenirent dolorem patris, noluitque consolationem recipere; ait: * Fera pessima devoravit filium meum Joseph.
+--
+℟. Jacob, seeing the garments of Joseph, tore his garments with weeping, and said: * An evil beast has devoured my son Joseph.
+℣. And when all his children were gathered together to comfort their father in his sorrow, he would not receive comfort, but said: * An evil beast has devoured my son Joseph.
+@end
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Miserere, Domine, populo tuo: et continuis tribulationibus laborantem propitius respirare concede.
+--
+Have mercy, O Lord, on Your people: and, labouring under continual troubles, kindly grant it to breathe again.
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Præsta nobis, omnipotens Deus: ut, quia vitiis subjacet nostra mortalitas, tua nos et medicina purificet et potentia tueatur.
+--
+Grant us, almighty God, that, since our mortal nature is subject to vices, Your healing may cleanse us and Your power protect us.
+@dv
+@end
+@replace Psalmi_versus_quatuor Psalmus_90_directus
+@copy vesp-4 Psalmi_versus_quatuor Oratio_IV -2
+@end
+
+= vesp-q4-f3 | Feria IV hebd. IV in Quadragesima | Wednesday, week 4 of Lent | pp. 239–242 | day
+@base vesp-q2-f3
+! All as on Wednesday of the first week (p. 202), except what follows. The antiphon of the second psalm (Beati omnes) is “Benedicat te”, as in the second week (p. 217).
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Deus, qui et justis præmia meritorum, et peccatoribus per jejunium veniam præbes: miserere supplicibus tuis: ut reatus nostri confessio indulgentiam valeat percipere delictorum.
+--
+O God, who give to the just the reward of their merits, and to sinners pardon through fasting: have mercy on Your suppliants: that the confession of our guilt may obtain the forgiveness of our offences.
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Præsta, quæsumus, omnipotens Deus; ut, quos jejunia votiva castigant, ipsa quoque devotio sancta lætificet: ut, terrenis affectibus mitigatis, facilius cælestia capiamus.
+--
+Grant, we pray, almighty God, that those whom vowed fasts chasten, holy devotion may also gladden: that, earthly desires being softened, we may the more easily lay hold of heavenly things.
+@dv
+@end
+@replace Responsoria
+# Responsoria | Responsories
+! Sung by a deacon (check).
+℟. In te speravi; libera me, Domine: * Ab omnibus persequentibus me tu eripe me.
+℣. Nequando rapiat, ut leo, animam meam, dum non est qui redimat, neque qui salvum faciat. * Ab omnibus persequentibus me tu eripe me.
+--
+℟. In You have I hoped; deliver me, O Lord: * From all them that persecute me, rescue me.
+℣. Lest at any time he seize upon my soul like a lion, while there is no one to redeem me, nor to save. * From all them that persecute me, rescue me.
+
+℟. In tribulatione mea, Deus meus, responde pro me, ut non insultent in me * Inimici mei.
+℣. Confundantur et revereantur simul, qui gratulantur malis meis: induantur confusione et reverentia * Inimici mei.
+--
+℟. In my trouble, my God, answer for me, that they may not mock at me, * My enemies.
+℣. Let them be ashamed and confounded together who rejoice at my evils: let them be clothed with confusion and shame, * My enemies.
+
+℟. Domine, Domine, virtus salutis meæ, obumbra caput meum * In die belli.
+℣. Non tradas me, Domine, a desiderio meo peccatori. Cogitaverunt adversum me: non me derelinquas. * In die belli.
+--
+℟. O Lord, O Lord, the strength of my salvation, overshadow my head * In the day of battle.
+℣. Give me not up, O Lord, from my desire to the wicked. They have plotted against me: forsake me not. * In the day of battle.
+@dv
+@end
+@replace Psalmi_versus_quatuor Psalmus_90_directus
+# Psalmi versus quatuor | Four verses of a psalm
+A Sana * animam meam, Domine, quoniam peccavi tibi. | Heal * my soul, O Lord, for I have sinned against You.
+# Psalmus 40. | Psalm 40 (first verses)
+Beatus qui intelligit super egenum et pauperem: * in die mala liberabit eum Dominus.
+Dominus conservet eum, et vivificet eum, * et beatum faciat eum super terram.
+Et non tradat eum in manibus inimicorum ejus: Dominus adjuvet eum super lectum doloris ejus: * universum stratum ejus versasti in infirmitate ejus.
+Ego dixi: Domine, miserere mei; * sana animam meam, quia peccavi tibi.
+--
+Blessed is he that understands concerning the needy and the poor: * the Lord will deliver him in the evil day.
+The Lord preserve him and give him life, * and make him blessed upon the earth.
+And deliver him not up to the hands of his enemies: the Lord help him on his bed of sorrow: * You have turned all his couch in his sickness.
+I said: O Lord, be merciful to me; * heal my soul, for I have sinned against You.
+@gp
+A Sana animam meam, Domine, quoniam peccavi tibi. | Heal my soul, O Lord, for I have sinned against You.
+@end
+
+= vesp-q4-f4 | Feria V hebd. IV in Quadragesima | Thursday, week 4 of Lent | pp. 242–243 | day
+@base vesp-q1-f4
+! All as on Thursday of the first week (p. 206), except what follows.
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Deus, qui ineffabilibus mundum renovas sacramentis: præsta, quæsumus: ut Ecclesia tua æternis proficiat institutis, et temporalibus non destituatur auxiliis.
+--
+O God, who renew the world by mysteries beyond words: grant, we pray, that Your Church may profit by eternal ordinances and not be left without help in temporal things.
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Populi tui, Deus, institutor et rector, peccata, quibus impugnatur, expelle: ut semper tibi sit placitus, et tuo munimine sit securus.
+--
+O God, founder and ruler of Your people, drive away the sins by which it is assailed: that it may always be pleasing to You and safe under Your protection.
+@dv
+@end
+@replace Psalmi_versus_quatuor Psalmus_90_directus
+# Psalmi versus quatuor | Four verses of a psalm
+A Tu es Deus meus * et fortitudo mea. | You are my God * and my strength.
+# Psalmus 42. | Psalm 42
+Judica me, Deus, et discerne causam meam * de gente non sancta.
+Ab homine iniquo et doloso * eripe me.
+Quia tu es, Deus, fortitudo mea; * quare me repulisti?
+Quare tristis incedo, dum affligit me inimicus? emitte lucem tuam et veritatem tuam; * ipsa me deduxerunt et adduxerunt in montem sanctum tuum, et in tabernacula tua.
+--
+Judge me, O God, and distinguish my cause * from the nation that is not holy.
+From the unjust and deceitful man * deliver me.
+For You are, O God, my strength; * why have You cast me off?
+Why do I go sorrowful whilst the enemy afflicts me? Send forth Your light and Your truth; * they have conducted me and brought me unto Your holy hill, and into Your tabernacles.
+@gp
+A Tu es Deus meus et fortitudo mea. | You are my God and my strength.
+@end
+
+= vesp-q4-f5 | Feria VI hebd. IV in Quadragesima | Friday, week 4 of Lent | p. 243 | day
+@base vesp-q1-f5
+! All as on Friday of the first week (p. 208).
+
+= vesp-q4-sab | Sabbato hebd. IV in Quadragesima | Saturday, week 4 of Lent | p. 243 | day
+@base vesp-q1-sab
+@replace Responsorium_in_choro Psalmi
+@copy vesp-q4-dom Responsorium_in_choro Psalmi
+@end
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Deus, qui sperantibus in te misereri potius eligis quam irasci: da nobis digne flere mala, quæ fecimus: ut consolationis tuæ gratiam invenire mereamur.
+--
+O God, who choose rather to have mercy than to be angry with those who hope in You: grant us worthily to weep for the evil we have done, that we may be found worthy to obtain the grace of Your consolation.
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1)
+@copy vesp-q4-dom Canticum_B._M._V._(Luc._1) Oratio_II
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Fiat, Domine, quæsumus, per gratiam tuam fructuosus nostræ devotionis affectus: quia tunc nobis proderunt suscepta jejunia, si tuæ sint placita pietati.
+--
+May the desire of our devotion, we pray, O Lord, be made fruitful by Your grace: for the fasts we have undertaken will profit us only if they are pleasing to Your goodness.
+@dv
+@end
+
+= vesp-q5-dom | Dominica V in Quadragesima | The Fifth Sunday of Lent | pp. 244–248 | day
+@base vesp-q4-dom
+@replace Antiphona_in_choro
+# Antiphona in choro | Antiphon in choir
+A Ego ad Dominum * clamavi, et exaudivit me vespere, mane et meridie. | I have cried to the Lord, * and He heard me evening, morning and noon.
+@dv
+@end
+@replace Responsorium_in_choro Psalmi
+# Responsorium in choro | Responsory in choir
+! Sung by the subdeacon.
+℟. Domine, Domine, virtus salutis meæ, obumbra caput meum * In die belli.
+℣. Non tradas me, Domine, a desiderio meo peccatori. Cogitaverunt adversum me: non me derelinquas. * In die belli.
+--
+℟. O Lord, O Lord, the strength of my salvation, overshadow my head * In the day of battle.
+℣. Give me not up, O Lord, from my desire to the wicked. They have plotted against me: forsake me not. * In the day of battle.
+@end
+@replace Psalmi Oratio_I
+! The antiphons and psalms of Sunday (p. 3), except the antiphons of the last two psalms.
+@copy vesp-0 Psalmi Psalmus_112. -1
+A Ad monumentum Lazari * clamat Jesus, dicens: Lazare, veni foras. | At the tomb of Lazarus * Jesus cries, saying: Lazarus, come forth.
+@ps 112
+@gp
+A Ad monumentum Lazari clamat Jesus, dicens: Lazare, veni foras. | At the tomb of Lazarus Jesus cries, saying: Lazarus, come forth.
+A Domine, * si fuisses hic, non fuisset mortuus frater meus. | Lord, * if You had been here, my brother had not died.
+@ps 113
+@gp
+A Domine, si fuisses hic, non fuisset mortuus frater meus. | Lord, if You had been here, my brother had not died.
+@ky
+@dv
+@end
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Da cordibus Ecclesiæ tuæ, quæsumus, Domine, desideria terrenæ conditionis abscindere, et cælestis vitæ spiritum sensibus ejus largus infunde; nec prævaleat auctor ille qui perdidit; sed vincat potius qui redemit: ut a vetustatis lege mundata proficiat, et ad æternam perveniat tuo munere novitatem.
+--
+Grant to the hearts of Your Church, we pray, O Lord, to cut away the desires of earthly life, and generously pour into its senses the spirit of heavenly life; let not that author who destroyed prevail, but rather let Him conquer who redeemed: that, cleansed from the law of the old state, it may advance, and by Your gift come to eternal newness.
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1)
+@maghead
+A Pater, * gratias tibi ago propter populum, qui circumstat; quia audisti me. | Father, * I give You thanks because of the people who stand about; for You have heard Me.
+@mag
+@gp
+A Pater, gratias tibi ago propter populum, qui circumstat; quia audisti me. | Father, I give You thanks because of the people who stand about; for You have heard Me.
+@ky
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Deus, qui licet salutem hominum semper opereris, nunc tamen populum tuum gratia abundantiore lætificas: respice propitius ad electionem nostram: et paternæ protectionis auxilium et regenerandos muniat et renatos.
+--
+O God, who, though You always work the salvation of men, now gladden Your people with more abundant grace: look kindly upon those You have chosen: and may the help of Your fatherly protection guard both those who are to be reborn and those already reborn.
+@dv
+@end
+@replace Psallenda_I
+# Psallenda I | Psallenda I
+Lazarus * amicus noster dormit: vadam ut resuscitem eum.
+@use GPLA
+Lazarus amicus noster dormit: vadam ut resuscitem eum.
+--
+Lazarus * our friend sleeps: I go to wake him.
+@use GPEN
+Lazarus our friend sleeps: I go to wake him.
+@end
+@replace Responsorium_in_Baptisterio
+# Responsorium in Baptisterio | Responsory at the Baptistery
+℟. Si ambulavero in medio tribulationis, vivificabis me, Domine. Super iram inimicorum meorum extendis manum tuam, * Et salvum me fecit dextera tua.
+℣. In quacumque die invocavero te, exaudi me, Domine. Multiplicabis in anima mea virtutem tuam, * Et salvum me fecit dextera tua.
+--
+℟. If I shall walk in the midst of trouble, You will quicken me, O Lord. Against the wrath of my enemies You stretch forth Your hand, * And Your right hand has saved me.
+℣. In whatever day I shall call upon You, hear me, O Lord. You shall multiply strength in my soul, * And Your right hand has saved me.
+@dv
+@end
+@replace Psalmi_versus_quatuor Oratio_IV
+# Psalmi versus quatuor | Four verses of a psalm
+A Martha, * surget frater tuus. Scio, Domine, quia resurget in resurrectione in novissimo die. | Martha, * your brother shall rise again. I know, Lord, that he shall rise again in the resurrection at the last day.
+# Psalmus 69. | Psalm 69 (first 4 verses)
+Deus, in adjutorium meum intende: * Domine, ad adjuvandum me festina.
+Confundantur et revereantur omnes, * qui quærunt animam meam.
+Avertantur retrorsum et confundantur, * qui volunt mihi mala.
+Avertantur statim erubescentes, * qui dicunt mihi: Euge, euge.
+--
+O God, come to my assistance: * O Lord, make haste to help me.
+Let them all be confounded and ashamed * that seek my soul.
+Let them be turned backward and confounded, * that desire evils to me.
+Let them be presently turned away blushing for shame * that say to me: 'Tis well, 'tis well.
+@gp
+A Martha, surget frater tuus. Scio, Domine, quia resurget in resurrectione in novissimo die. | Martha, your brother shall rise again. I know, Lord, that he shall rise again in the resurrection at the last day.
+@use LENT_COMPL_A
+@dv
+@end
+@replace Psallenda_II
+# Psallenda II | Psallenda II
+Lazarum * de monumento quatriduanum resuscitasti, ut in Trinitate te magnificemus, Domine.
+@use GPLA
+Lazarum de monumento quatriduanum resuscitasti, ut in Trinitate te magnificemus, Domine.
+--
+Lazarus, * four days dead, You raised from the tomb, that we may magnify You in the Trinity, O Lord.
+@use GPEN
+Lazarus, four days dead, You raised from the tomb, that we may magnify You in the Trinity, O Lord.
+@compl B
+@dv
+@end
+
+= vesp-q5-f1 | Feria II hebd. V in Quadragesima | Monday, week 5 of Lent | p. 249 | day
+@base vesp-q1-f1
+! All as on Monday of the first week (p. 197), except what follows.
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Quæsumus, omnipotens Deus, familiam tuam propitius respice: ut, te largiente, regatur in corpore; et, te servante, custodiatur in mente.
+--
+We pray You, almighty God, look kindly upon Your household: that by Your gift it may be ruled in body, and by Your keeping be guarded in mind.
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Da nobis, quæsumus, omnipotens Deus: ut qui nostræ infirmitatis conscii de tua virtute confidimus, sub tua semper pietate gaudeamus.
+--
+Grant us, we pray, almighty God, that we who, aware of our weakness, trust in Your strength, may ever rejoice under Your goodness.
+@dv
+@end
+@replace Psalmi_versus_quatuor Psalmus_90_directus
+# Psalmi versus quatuor | Four verses of a psalm
+A Deus noster * refugium et virtus. | Our God * is our refuge and strength.
+# Psalmus 45. | Psalm 45 (first verses)
+Adjutor in tribulationibus, * quæ invenerunt nos nimis.
+Propterea non timebimus, dum conturbabitur terra, * et transferentur montes in cor maris.
+Sonuerunt et turbatæ sunt aquæ ejus; * turbati sunt montes a fortitudine ejus.
+Fluminis impetus lætificat civitatem Dei: * sanctificavit tabernaculum suum Altissimus.
+--
+A helper in troubles, * which have found us exceedingly.
+Therefore we will not fear when the earth shall be troubled, * and the mountains shall be removed into the heart of the sea.
+Its waters roared and were troubled; * the mountains were troubled with its strength.
+The stream of the river makes the city of God joyful: * the Most High has sanctified His own tabernacle.
+@gp
+A Deus noster refugium et virtus. | Our God is our refuge and strength.
+@end
+
+= vesp-q5-f2 | Feria III hebd. V in Quadragesima | Tuesday, week 5 of Lent | p. 250 | day
+@base vesp-q1-f2
+! All as on Tuesday of the first week (p. 200), except what follows.
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Nostra tibi, quæsumus, Domine, sint accepta jejunia: quæ nos et expiando gratia tua dignos efficiant, et ad remedia perducant æterna.
+--
+May our fasts be acceptable to You, we pray, O Lord: that by cleansing us they may make us worthy of Your grace, and bring us to eternal remedies.
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Afflictionem familiæ tuæ, quæsumus, Domine, intende placatus: ut, indulta venia peccatorum, de tuis semper beneficiis glorietur.
+--
+Look with favour, we pray, O Lord, on the affliction of Your household: that, pardon of sins being granted, it may ever glory in Your benefits.
+@dv
+@end
+@replace Psalmi_versus_quatuor Psalmus_90_directus
+# Psalmi versus quatuor | Four verses of a psalm
+A Psallite * Deo nostro, psallite: psallite Regi nostro, psallite. | Sing praises * to our God, sing: sing praises to our King, sing.
+@ps 46:4
+@gp
+A Psallite Deo nostro, psallite: psallite Regi nostro, psallite. | Sing praises to our God, sing: sing praises to our King, sing.
+@end
+
+= vesp-q5-f3 | Feria IV hebd. V in Quadragesima | Wednesday, week 5 of Lent | pp. 251–253 | day
+@base vesp-q1-f3
+! All as on Wednesday of the first week (p. 202), except what follows.
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Exaudi, quæsumus, Domine, gemitum populi supplicantis: ut qui de meritorum qualitate diffidimus, non judicium, sed misericordiam consequi mereamur.
+--
+Hear, we pray, O Lord, the groaning of Your people in supplication: that we who have no trust in the worth of our merits may be found worthy to obtain not judgement but mercy.
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Sanctificato hoc jejunio, Deus, tuorum corda fidelium miserator illustra: et quibus devotionis præstas affectum, præbe supplicantibus pium benignus auditum.
+--
+Having sanctified this fast, O God, in Your mercy enlighten the hearts of Your faithful: and to those to whom You give the desire of devotion, kindly grant a loving hearing when they pray.
+@dv
+@end
+@replace Responsoria
+# Responsoria | Responsories
+! Sung by a deacon (check).
+℟. Discerne, Domine, causam meam de gente non sancta, et ab homine iniquo et doloso libera me; * Quia tu es, Deus, salutaris meus.
+℣. Confitebor tibi in cithara, Deus, Deus meus. Quare tristis es, anima mea, et quare conturbas me? Spera in Deum, quoniam confitebor illi: * Quia tu es, Deus, salutaris meus.
+--
+℟. Distinguish my cause, O Lord, from the nation that is not holy, and deliver me from the unjust and deceitful man; * For You, O God, are my Saviour.
+℣. I will give praise to You upon the harp, O God, my God. Why are you sad, O my soul, and why do you disquiet me? Hope in God, for I will still give praise to Him: * For You, O God, are my Saviour.
+
+℟. Dominus mecum est, tamquam bellator fortis; propterea persecuti sunt me, et intelligere non potuerunt. Domine, proba renes et corda: * Tibi revelavi causam meam.
+℣. Exurge, Domine, et intende judicium meum, Deus meus et Dominus meus: * Tibi revelavi causam meam.
+--
+℟. The Lord is with me as a strong warrior; therefore they have persecuted me, and could not understand. O Lord, who prove the reins and the heart: * To You have I revealed my cause.
+℣. Arise, O Lord, and attend to my judgement, my God and my Lord: * To You have I revealed my cause.
+
+℟. Judica causam meam, Domine, defensor meus: tu nosti cogitationes illorum adversum me: * Defende et judica.
+℣. Judica me, Deus, et discerne causam meam de gente non sancta; ab homine iniquo et doloso * Defende et judica.
+--
+℟. Judge my cause, O Lord, my defender: You know their thoughts against me: * Defend and judge.
+℣. Judge me, O God, and distinguish my cause from the nation that is not holy; from the unjust and deceitful man * Defend and judge.
+@dv
+@end
+@replace Psalmi_versus_quatuor Psalmus_90_directus
+@copy vesp-5 Psalmi_versus_quatuor Oratio_IV -2
+@end
+
+= vesp-q5-f4 | Feria V hebd. V in Quadragesima | Thursday, week 5 of Lent | pp. 253–255 | day
+@base vesp-q1-f4
+! All as on Thursday of the first week (p. 206), except what follows.
+@replace Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Inclina, Domine, aurem tuam et exaudi me; * Quoniam egenus et pauper ego sum.
+℣. Salvum fac servum tuum, Deus meus, sperantem in te: miserere mihi, Domine. * Quoniam egenus et pauper ego sum.
+--
+℟. Incline Your ear, O Lord, and hear me; * For I am needy and poor.
+℣. Save Your servant, O my God, that trusts in You: have mercy on me, O Lord. * For I am needy and poor.
+@end
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Jejunia, quæsumus, Domine, quæ sacris exequimur institutis: et nos a reatibus nostris semper expediant, et tuam nobis justitiam faciant esse placatam.
+--
+May the fasts which we keep by holy ordinance, we pray, O Lord, ever free us from our guilt, and make Your justice favourable to us.
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Esto, quæsumus, Domine, propitius plebi tuæ: ut, quæ tibi non placent respuentes, tuorum potius repleantur dilectionibus mandatorum.
+--
+Be kind to Your people, we pray, O Lord: that, rejecting what does not please You, they may rather be filled with love of Your commandments.
+@dv
+@end
+@replace Psalmi_versus_quatuor Psalmus_90_directus
+# Psalmi versus quatuor | Four verses of a psalm
+A Vovete * et reddite Domino Deo vestro. | Vow * and pay to the Lord your God.
+# Psalmus 75. | Psalm 75 (first verses)
+Notus in Judæa Deus: * in Israel magnum nomen ejus.
+Factus est in pace locus ejus: * et habitatio ejus in Sion.
+Ibi confregit potestates: * arcum, scutum, gladium et bellum.
+Illuminans tu mirabiliter a montibus æternis: turbati sunt omnes insipientes corde; * dormierunt somnum suum, et nihil invenerunt omnes viri divitiarum in manibus suis.
+--
+In Judea God is known: * His name is great in Israel.
+And His place is in peace: * and His abode in Sion.
+There has He broken the powers: * the bow, the shield, the sword, and the battle.
+You enlighten wonderfully from the everlasting hills: all the foolish of heart were troubled; * they have slept their sleep, and all the men of riches have found nothing in their hands.
+@gp
+A Vovete et reddite Domino Deo vestro. | Vow and pay to the Lord your God.
+@end
+
+= vesp-q5-f5 | Feria VI hebd. V in Quadragesima | Friday, week 5 of Lent | p. 255 | day
+@base vesp-q1-f5
+@replace Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Precamur, Domine, ut audias voces servorum tuorum, et obliviscaris iniquitates nostras: * Et peccatum nostrum non recorderis.
+℣. Nos quoque oramus ut servi Dei Patris tui, deleas iniquitates nostras: * Et peccatum nostrum non recorderis.
+--
+℟. We pray You, O Lord, to hear the voices of Your servants, and to forget our iniquities: * And remember not our sin.
+℣. We also pray, as servants of God Your Father, that You blot out our iniquities: * And remember not our sin.
+! The rest as on Friday of the first week (p. 208).
+@end
+
+= vesp-q5-sab | Sabbato in Traditione Symboli | Saturday of the Handing-on of the Creed (week 5 of Lent) | pp. 256–259 | day
+@base vesp-q1-sab
+@replace Responsorium_in_choro Oratio_I
+@copy vesp-q5-dom Responsorium_in_choro Psalmi
+# Psalmi | The Psalms
+A Quanta audivimus * et cognovimus ea, et patres nostri narraverunt nobis. | How great things have we heard * and known, and our fathers have told us.
+@ps 77
+@ps 133
+@ps 116
+@gp
+A Quanta audivimus et cognovimus ea, et patres nostri narraverunt nobis. | How great things have we heard and known, and our fathers have told us.
+! Psalm 77 is said whole, followed by Ecce nunc and Laudate (p. 94).
+@ky
+@dv
+@end
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Deus, qui humani generis ita es conditor, ut sis etiam reformator: propitiare populis adoptivis, et novo Testamento sobolem novæ prolis adscribe: ut filii promissionis, quod non potuerunt assequi per naturam, gaudeant se recepisse per gratiam.
+--
+O God, who are the maker of mankind in such a way as to be also its restorer: be gracious to Your adopted peoples, and enrol in the New Testament the offspring of a new birth: that the children of the promise may rejoice to have received by grace what they could not attain by nature.
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1)
+@copy vesp-q5-dom Canticum_B._M._V._(Luc._1) Oratio_II
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Da nobis observantiam, Domine, legitima devotione perfectam: ut, cum refrænatione carnalis alimoniæ, sancta tibi conversatione placeamus.
+--
+Grant us, O Lord, an observance made perfect by lawful devotion: that, while we restrain bodily food, we may please You by a holy way of life.
+@dv
+@end
+
+= vesp-s0325 | In Festo Annunciationis B. M. V. | The Annunciation of the Blessed Virgin Mary | pp. 259–260 | both
+@base vesp-adv5-f6
+! Solemnity of the Lord. If the feast falls on a Sunday of Lent, it is moved to the Monday after. If it falls in Holy Week or Easter week, it is moved to the Monday after Low Sunday (Dominica in Albis). When its First Vespers meet the Vespers of a Sunday of Lent or of Low Sunday, the Vespers are of the Sunday, with a commemoration of the feast (check: the book gives no texts for the commemoration). The Second Vespers are all as the First.
+@replace Antiphona_in_choro
+# Antiphona in choro | Antiphon in choir
+A O Virgo Virginum, * quomodo fiet istud? Quia nec primam te similem visa es, nec habere sequentem. Filiæ Jerusalem, quid me admiramini? Divinum est mysterium, hoc, quod cernitis. | O Virgin of virgins, * how shall this be? For neither before you was any like you, nor shall there be after. Daughters of Jerusalem, why do you wonder at me? What you behold is a divine mystery.
+@dv
+@end
+@replace Hymnus
+# Hymnus | The Hymn
+! The hymn of the Office “de Incarnatione” (p. 77), with the doxology “Deo Patri sit gloria”.
+Mysterium Ecclesiæ,
+Hymnum Christo referimus,
+Quem genuit Puerpera,
+Verbum Patris in Filio.
+Sola in sexu fœmina
+Electa es in sæculo,
+Quæ meruisti Dominum
+Sanctum portare in utero.
+Vates antiqui temporis
+Prædixerat quod factum est,
+Quia Virgo conciperet
+Et pareret Emmanuel.
+Mysterium hoc magnum est,
+Mariæ quod concessum est,
+Ut Deum, per quem omnia,
+Ex se videret progredi.
+Vere gratia plena es,
+Et gloriosa permanes;
+Quia ex te natus est Christus,
+Per quem facta sunt omnia.
+Pastores, qui audierant
+Cantari Deo gloriam,
+Cucurrerunt in Bethlehem,
+Natum videre Dominum.
+Sic Magi ab ortu solis,
+Per sideris indicium,
+Portantes typum gentium,
+Primi obtulerunt munera.
+Rogemus ergo, populi,
+Dei Matrem et Virginem,
+Ut ipsa nobis impetret
+Pacem et indulgentiam.
+Deo Patri sit gloria,
+Ejusque soli Filio,
+Cum Spiritu Paraclito
+In sempiterna sæcula.
+Amen.
+--
+The mystery of the Church:
+We sing a hymn to Christ,
+Whom the Virgin Mother bore,
+The Word of the Father in the Son.
+Alone of all women
+You were chosen in the world,
+Who were found worthy to carry
+The holy Lord in your womb.
+The prophet of olden time
+Foretold what has come to pass:
+That a Virgin should conceive
+And bring forth Emmanuel.
+Great is this mystery,
+Which was granted to Mary:
+That she should see God, by whom are all things,
+Come forth from herself.
+Truly you are full of grace,
+And you remain in glory;
+For of you was Christ born,
+By whom all things were made.
+The shepherds, who had heard
+Glory sung to God,
+Ran to Bethlehem
+To see the new-born Lord.
+So the Magi from the rising of the sun,
+Led by the sign of the star,
+Bearing the figure of the nations,
+Were the first to offer gifts.
+Let us then, O peoples, pray
+To the Mother of God and Virgin,
+That she may obtain for us
+Peace and pardon.
+To God the Father be glory,
+And to His only Son,
+With the Spirit, the Paraclete,
+For everlasting ages.
+Amen.
+@dv
+@end
+@replace Responsorium_in_choro
+@copy vesp-adv6-dom Responsorium_in_choro Psalmi
+@end
+@replace Oratio_I
+# Oratio I | Prayer I
+[pee] Omnipotens sempiterne Deus, qui coæternum tibi Filium, hodie pro mundi salute secundum carnem Spiritu Sancto concipiendum, angelico ministerio beatæ Mariæ semper Virgini declarasti: adesto propitius populo tuo: ut ad ejus nativitatem, pace concessa, liberioribus animis occurramus.
+--
+Almighty, everlasting God, who this day, by the ministry of an Angel, made known to blessed Mary ever Virgin that Your co-eternal Son was to be conceived according to the flesh by the Holy Spirit for the salvation of the world: be kindly present to Your people: that, peace being granted, we may go to meet His birth with freer hearts.
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Exaudi nos, Domine sancte, Pater omnipotens, æterne Deus, qui per beatæ Mariæ sacri uteri divinæ gratiæ obumbrationem, universum mundum illuminare dignatus es: majestatem tuam suppliciter exoramus: ut quod nostris meritis non valemus obtinere, ejus adipisci præsidiis mereamur.
+--
+Hear us, holy Lord, almighty Father, eternal God, who through the overshadowing of divine grace upon the sacred womb of blessed Mary were pleased to enlighten the whole world: we humbly beseech Your majesty, that what we cannot obtain by our own merits we may be found worthy to gain by her protection.
+@dv
+@end

@@ -1,0 +1,20 @@
+@Commune/Gratiae
+
+[Officium]
+Missa votiva in 25° et 50° anniversario a celebratione matrimonii
+
+[Rank]
+In anniversario matrimonii;;Duplex;;3
+
+[Rank] (rubrica 1960)
+In anniversario matrimonii;;Votiva II. classis;;5
+
+[Rule]
+Gloria
+Prefatio=Trinitate
+
+[Oratio]
+!Pro gratiárum actióne in 25° et 50° anniversário a celebratióne matrimónii, dici potest, ut votíva II classis, Missa aut de Ss.ma Trinitáte aut de beáta María Vírgine, addíta oratióne «pro gratiárum actióne» sub única conclusióne cum prima. Diébus I classis et domínicis hæc Missa votíva prohibétur. Missa finíta, super cónjuges dicúntur preces quæ inveniúntur in Rituáli románo. Hic, Missa de Ss.ma Trinitáte.
+Omnípotens sempitérne Deus, qui dedísti fámulis tuis in confessióne veræ fídei, ætérnæ Trinitátis glóriam agnóscere, et in poténtia majestátis adoráre unitátem: quǽsumus; ut, ejúsdem fídei firmitáte, ab ómnibus semper muniámur advérsis.
+Deus, cujus misericórdiæ non est númerus, et bonitátis infinítus est thesáurus: piíssimæ majestáti tuæ pro collátis donis grátias ágimus, tuam semper cleméntiam exorántes; ut, qui peténtibus postuláta concédis, eósdem non déserens, ad prǽmia futúra dispónas.
+$Per Dominum

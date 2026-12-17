@@ -73,9 +73,9 @@ function byName(saints, name) {
 }
 
 /** The saint named `name`: among the day's saints, else on another day when only one saint has all of the name's words (two at least). */
-async function find(today, name) {
+async function find(today, name, deep = true) {
   const here = byName(today, name);
-  if (here) return here;
+  if (here || !deep) return here;
   const words = enWords(name);
   if (words.length < 2) return null;
   const refs = [...new Set((await loadNames()).filter(([w]) => { const theirs = w.split(' '); return words.every((x) => theirs.some((y) => sameWord(x, y))); }).map(([, r]) => r))];
@@ -86,9 +86,10 @@ async function find(today, name) {
 
 /**
  * The saints of the day, as the pop-up lists them: [{ label, latin, saint }] (`saint` null when
- * there is no life of them). The feast and its commemorations first.
+ * there is no life of them). The feast and its commemorations first. With `deep` false, saints
+ * of other days are not searched for by name (that needs the list of all names).
  */
-export async function daySaints(day, header = day.header) {
+export async function daySaints(day, header = day.header, deep = true) {
   const [idx, today] = await Promise.all([loadIndex(), loadDay(day.date.slice(5))]);
   const out = [];
   const seen = new Set();
@@ -109,10 +110,10 @@ export async function daySaints(day, header = day.header) {
   }
   // The Sacristan page's saints: canonized after 1960, and the Roman Martyrology (2004).
   const lang = uiLang();
-  for (const s of newSaints(day.date)) add(s.name[lang] ?? s.name.en, lang === 'la', await find(today, s.name.en));
+  for (const s of newSaints(day.date)) add(s.name[lang] ?? s.name.en, lang === 'la', await find(today, s.name.en, deep));
   let mart = [];
   try { mart = await martyrologySaints(day.date); } catch { /* offline */ }
-  for (const [name] of mart) add(name, false, await find(today, name));
+  for (const [name] of mart) add(name, false, await find(today, name, deep));
   return out;
 }
 
@@ -123,15 +124,24 @@ export async function showLives(day, header) {
   const mine = ++seq;
   line.hidden = false;
   line.innerHTML = `<button type="button" class="lifebtn" id="life-btn" disabled>${esc(t('Life of the saint'))}</button>`;
+  // The lives are looked up once the day's text is drawn (they are not needed before the button is pressed).
+  await new Promise((go) => (window.requestIdleCallback ?? setTimeout)(go, { timeout: 1500 }));
+  if (mine !== seq) return;
+  // First without the saints of other days (most days have a life among their own): the whole
+  // list is then made only when the button is pressed. Else the search goes on to other days.
   let list = [];
-  try { list = await daySaints(day, header); } catch { /* offline: the button stays grey */ }
+  try { list = await daySaints(day, header, false); } catch { /* offline: the button stays grey */ }
+  const quick = list.some((x) => hasLife(x.saint));
+  if (!quick) try { list = await daySaints(day, header); } catch { /* offline */ }
   if (mine !== seq) return;
   const btn = $('life-btn');
-  const first = list.findIndex((x) => hasLife(x.saint));
   // No life of any saint of the day: no button.
-  if (first < 0) { line.hidden = true; line.innerHTML = ''; return; }
+  if (!list.some((x) => hasLife(x.saint))) { line.hidden = true; line.innerHTML = ''; return; }
   btn.disabled = false;
-  btn.onclick = () => openLives(list, first);
+  btn.onclick = async () => {
+    if (quick) { try { list = await daySaints(day, header); } catch { /* offline: the quick list */ } }
+    openLives(list, list.findIndex((x) => hasLife(x.saint)));
+  };
 }
 
 /** The saint at `ref` ("12-06#0"), or null. */

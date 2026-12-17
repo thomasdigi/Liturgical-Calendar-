@@ -1,6 +1,6 @@
 // Keeping the controls in step with the state; the translation pop-up; the page address.
 import { renderMassForm } from './massform.js';
-import { bookOn, syncBookControls } from './bookrite.js';
+import { PARVUM_OF, PARVUM_RITES, bookOn, parvumOn, syncBookControls } from './bookrite.js';
 import { riteOf, slavonicOn, RANGE, SIZES, altLangId, maxSizeIndex, versionHasMass, versionHasOrdinary, built, calendarHas, chantAvailable, chanting, cistercianLatinOnly, shownDisplay, comboBuilt, config, day, fullAvailable, lang, offers, showFull, shownLangId, sizeIndex, state, viewKey, rubricsFor } from './state.js';
 import { $, INFO_ICON, esc } from './util.js';
 import { t } from './ui.js';
@@ -55,12 +55,12 @@ export function syncControls() {
     return `<option value="${c.id}"${ok ? '' : ' disabled'}>${esc(t(c.label) + note)}</option>`;
   }).join('');
   // The Version menu: only the versions of the rite chosen (Roman, Dominican or Cistercian).
-  $('rite').value = bookOn() || (slavonicOn() ? 'slavonic' : riteOf(state.version));
+  $('rite').value = PARVUM_OF[bookOn()] || bookOn() || (slavonicOn() ? 'slavonic' : riteOf(state.version));
   $('version').innerHTML = config.versions.filter((v) => riteOf(v.id) === riteOf(state.version)).map((v) => {
     const exists = calendarHas(state.calendar, v.id);
     const ok = exists && comboBuilt(state.calendar, v.id);
     return `<option value="${v.id}"${ok ? '' : ' disabled'}>${esc(t(v.label) + (!exists ? ` (${t('not in this calendar')})` : ok ? '' : ` (${t('not on this site')})`))}</option>`;
-  }).join('');
+  }).join('') + parvumOption();
   $('lang').innerHTML = config.languages.map((l) => {
     const ok = offers(l.id);
     const why = ` (${t(!l[viewKey()] ? (viewWord === 'Mass' ? 'no Mass' : 'no Office') : 'not on this site')})`;
@@ -69,7 +69,7 @@ export function syncControls() {
   // A disabled option can still be the saved choice: keep it selected so the notice explains it.
   $('lang').querySelector(`option[value="${state.lang}"]`)?.removeAttribute('disabled');
   $('calendar').value = state.calendar;
-  $('version').value = state.version;
+  $('version').value = romanParvum() ? 'parvum' : state.version;
   $('lang').value = state.lang;
 
   const shownLabel = lang(shownLangId()).label;
@@ -170,6 +170,16 @@ export function syncControls() {
     $('lang').querySelectorAll('option').forEach((o) => { o.disabled = false; o.textContent = lang(o.value).label; });
     syncBookControls();
   }
+  // The Ambrosian Mass has a Full Mass of its own (the Ordinary with the day's parts): the same two buttons.
+  const bookFull = book && state.bookRite === 'ambrosian' && state.view !== 'office';
+  document.body.classList.toggle('book-full', bookFull);
+  if (bookFull) {
+    $('full-btn').disabled = false;
+    $('full-btn').title = t('Show the Ordinary of the Mass as well');
+    $('full-hint').hidden = true;
+    document.querySelectorAll('#massmode button[data-mass]').forEach((b) =>
+      b.setAttribute('aria-pressed', String(b.dataset.mass === (state.massMode === 'full' ? 'full' : 'propers'))));
+  }
   updateUrl();
 }
 
@@ -187,6 +197,17 @@ function votiveNotToday(id) {
   return '';
 }
 
+/** The Little Office of Our Lady in the Version menu: the Roman (Divinum Officium's, following the Roman version
+ *  chosen before it), the Dominican and the Cistercian (bookrite.js). The Ambrosian and Sarum have theirs among their editions. */
+const romanParvum = () => state.office === 'parvum' && state.view !== 'mass' && riteOf(state.version) === 'roman' && !slavonicOn();
+function parvumOption() {
+  const rite = riteOf(state.version);
+  if (slavonicOn() || (rite !== 'roman' && !PARVUM_RITES.includes(rite))) return '';
+  const year = rite === 'roman' ? (config.versions.find((v) => v.id === state.version)?.label.match(/\d{4}/)?.[0] ?? state.version) : rite === 'dominican' ? '1952' : '1771';
+  return `<option value="parvum">${esc(`${t('Little Office of Our Lady')} (${year})`)}</option>`
+    + (rite === 'roman' ? `<option value="parvum-monastic">${esc(`${t('Little Office of Our Lady')} (1930) – ${t('Monastic')}`)}</option>` : '');
+}
+
 /** The office selector: the Office of the day, or a votive office built for this day. */
 export function syncOffice() {
   const sat = new Date(`${state.date}T12:00:00Z`).getUTCDay() === 6;
@@ -198,7 +219,9 @@ export function syncOffice() {
   });
   // Only drop an unavailable choice once the day has loaded (a link may name one).
   if (day && state.office !== 'day' && !built.some((v) => v.id === state.office)) state.office = 'day';
-  $('office').innerHTML = `<option value="day">${t('Office of the Day')}</option>` + (config.votives ?? []).map((v) => {
+  // The Little Office is chosen in the Version menu: while it is shown, this menu is hidden.
+  $('office').closest('label').hidden = state.office === 'parvum';
+  $('office').innerHTML = `<option value="day">${t('Office of the Day')}</option>` + (config.votives ?? []).filter((v) => v.id !== 'parvum' || state.office === 'parvum').map((v) => {
     const ok = built.some((b) => b.id === v.id);
     const note = ` (${t(why[v.id] ?? (v.saturdaysOnly && !sat ? 'Saturdays only' : 'not on this site'))})`;
     return `<option value="${v.id}"${ok ? '' : ' disabled'}>${esc(t(v.label) + (ok ? '' : note))}</option>`;
@@ -256,7 +279,8 @@ export function updateUrl() {
   const p = new URLSearchParams({ date: state.date, view: state.view, calendar: state.calendar, version: state.version, lang: state.lang });
   if (state.page !== 'day') p.set('page', state.page);
   if (state.page === 'devotion') p.set('d', state.devotion);
-  if (bookOn()) p.set('rite', state.bookRite);
+  if (bookOn() && state.bookRite) p.set('rite', state.bookRite);
+  if (parvumOn()) p.set('lo', parvumOn());
   if (state.page === 'devotion' && (['appendix', 'ritual'].includes(state.devotion) || state.devotion.startsWith('rubrics') || state.devotion.startsWith('rite-') || state.devotion === 'kalendar-op') && state.appendix) p.set('a', state.appendix);
   if (state.page === 'feast' && state.feastDate) p.set('f', state.feastDate);
   if (state.page === 'votive' && state.votive) p.set('v', state.votive);

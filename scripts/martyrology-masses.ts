@@ -96,6 +96,50 @@ export function classify(title: string): Common | null {
   return 'c';
 }
 
+/**
+ * Saints the title leaves uncertain, settled by the Martyrology of the 1962 books (Divinum Officium's Latin text,
+ * horas/Latin/Martyrologium/MM-DD.txt): "virginis et martyris" → a Virgin Martyr; "martyris" only, or a wife,
+ * mother or widow → a Martyr not a Virgin (as the Missal's St Sabina, 29 August); "virginis" only → a Virgin; a
+ * "religiosa femina" or widow, not a martyr → neither; "confessorum" → Confessors; Philemon and Apphia, stoned
+ * together → several Martyrs. Key: "MM-DD Name" (a word of the 2004 title).
+ */
+const OLD_MARTYROLOGY: Record<string, Common> = {
+  '01-18 Prisca': 'vm', '01-23 Emerenziana': 'vm', '01-30 Martina': 'vm', '05-07 Domitilla': 'vm', '06-13 Felicola': 'vm',
+  '08-11 Susanna': 'vm', '09-16 Euphemia': 'vm', '09-22 Emerita': 'vm', '11-23 Lucrecia': 'vm', '11-24 Firmina': 'vm',
+  '12-02 Bibiana': 'vm', '12-25 Eugenia': 'vm', '03-31 Balbina': 'v',
+  '05-04 Antonina': 'wm', '05-28 Heliconis': 'wm', '06-15 Benilde': 'wm', '07-05 Cyrilla': 'wm', '07-13 Myrope': 'wm',
+  '07-30 Julitta': 'wm', '08-29 Sabina': 'wm', '10-12 Domnina': 'wm', '10-30 Eutropia': 'wm', '11-23 Felicita': 'wm',
+  '12-25 Anastasia': 'wm',
+  '07-02 Monégonde': 'w', '10-15 Hedwig': 'w', '02-27 Procopius': 'c', '11-22 Philemon': 'mm',
+};
+/** Groups the 2004 title itself settles: men, none a martyr, all hermits, monks, priests or deacons (Confessors), or
+ *  bishops (Confessor Bishops); and for the old Martyrology, Hesychius and companions, bishops and martyrs (11-26 there). */
+const BY_TITLE: Record<string, Common> = {
+  '03-26 Baronzio': 'c', '04-26 Guglielmo': 'c', '06-04 Nicola': 'c', '07-17 Zorard': 'c', '07-21 Simeon': 'c',
+  '07-25 Beatus': 'c', '08-01 Friard': 'c', '09-02 Alberto': 'c', '09-28 Chunialdus': 'c', '10-16 Amand': 'c',
+  '08-31 Nicodemus': 'c', '02-17 founders': 'c',
+  '07-16 Monulphe': 'cb', '02-03 Tigride': 'cb', '11-13 Florido': 'cb', '07-27 Gorazd': 'cb', '02-14 Methodius': 'cb',
+  '11-25 Hesychius': 'mm',
+};
+/**
+ * Saints settled from what is commonly known of their lives, not from the Martyrology's words (check): married women
+ * and widows (neither Virgin nor Martyr, or Martyr not a Virgin); nuns and founders never married (Virgins); the
+ * Chinese martyrs named "…shi" (the form of a married woman's name) and other married martyrs.
+ */
+const KNOWN: Record<string, Common> = {
+  '02-02 Lestonnac': 'w', '12-23 Youville': 'w', '07-23 Bridget': 'w', '11-17 Elizabeth': 'w', '09-15 Genova': 'w',
+  '03-21 Cambiagio': 'w', '06-23 Oignies': 'w', '04-09 Waltrude': 'w', '07-14 Toscana': 'w', '10-21 Céline': 'w',
+  '02-22 Cortona': 'w', '04-01 Egypt': 'w', '04-24 Clopas': 'w',
+  '02-02 Kasper': 'v', '02-02 Mantovani': 'v', '03-03 Verzeri': 'v', '03-02 Guerrero': 'v', '03-25 Filippini': 'v',
+  '05-14 Mazzarello': 'v', '06-24 García Zavala': 'v', '07-09 Pauline': 'v', '07-13 Barbieri': 'v', '09-19 Rodat': 'v',
+  '02-20 Jacinta': 'v',
+  '03-01 Cao Guiying': 'wm', '06-15 Cui Lianshi': 'wm', '06-28 Du Zhaoshi': 'wm', '07-07 Guo Lishi': 'wm',
+  '07-16 Zhang Heshi': 'wm', '07-22 Wang Lishi': 'wm', '11-23 Yu So-sa': 'wm', '03-25 Clitherow': 'wm',
+  '09-16 Ludmila': 'wm', '08-07 Afra': 'wm', '07-30 Godelieve': 'wm',
+};
+const settled = (md: string, title: string): Common | undefined =>
+  Object.entries({ ...OLD_MARTYROLOGY, ...BY_TITLE, ...KNOWN }).find(([k]) => k.startsWith(md) && title.includes(k.slice(6)))?.[1];
+
 if (import.meta.url === `file://${process.argv[1]}`) {
   const days: Record<string, string[]> = JSON.parse(readFileSync(SRC, 'utf8'));
   mkdirSync(OUT, { recursive: true });
@@ -107,7 +151,8 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       if (!md.startsWith(`${mm}-`)) continue;
       const list: [string, Common][] = [];
       for (const title of titles) {
-        const c = classify(title);
+        let c = classify(title);
+        if (c === '?') c = settled(md, title) ?? c;
         counts[c ?? 'none'] = (counts[c ?? 'none'] ?? 0) + 1;
         if (c) list.push([title, c]);
       }

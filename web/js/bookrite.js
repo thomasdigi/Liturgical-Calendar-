@@ -1,23 +1,33 @@
 // The Ambrosian rite and the Use of Sarum (Rite → Ambrosian, Sarum) on the same page as the other
 // rites, with the same controls: Mass or Office, the edition in the Version menu, the language,
 // Both / Latin / translation, the layout, the text size, reading mode and Jump to. For the Ambrosian
-// Mass the date chooses the Mass (rites/ambrosian-day.js); the Part menu chooses another for that date.
-// Sarum has no calendar on this site yet, so there the Part menu chooses the text.
+// and Sarum Mass the date chooses the Mass (rites/ambrosian-day.js, rites/sarum-day.js); the Part menu
+// chooses another for that date. The Sarum Office has no calendar here yet: the Part menu chooses it.
 // The texts are in web/js/rites/ (a part is [id, { la, en }, blocks]).
 import { $, esc, store } from './util.js';
 import { t } from './ui.js';
-import { lang, state } from './state.js';
+import { config, lang, riteOf, state } from './state.js';
 
-export const BOOK_RITES = ['ambrosian', 'sarum'];
-const NAMES = { ambrosian: 'Ambrosian rite', sarum: 'Use of Sarum' };
+export const BOOK_RITES = ['ambrosian', 'sarum', 'carmelite', 'carthusian', 'lyon', 'premonstratensian'];
+const NAMES = { ambrosian: 'Ambrosian rite', sarum: 'Use of Sarum', carmelite: 'Carmelite rite', carthusian: 'Carthusian rite', lyon: 'Rite of Lyon', premonstratensian: 'Premonstratensian rite' };
 
 /** The rite shown as a book now ('' for the day view). */
-export const bookOn = () => (state.page === 'day' && BOOK_RITES.includes(state.bookRite) ? state.bookRite : '');
+export const bookOn = () => (state.page !== 'day' ? '' : BOOK_RITES.includes(state.bookRite) ? state.bookRite : parvumOn());
+
+/** The Dominican and Cistercian rites show their Little Office of Our Lady as a book too (Version menu);
+ *  so does the Roman rite its Monastic one ('monastic'). PARVUM_OF: the rite each is under. */
+export const PARVUM_RITES = ['dominican', 'cistercian'];
+export const PARVUM_OF = { dominican: 'dominican', cistercian: 'cistercian', monastic: 'roman' };
+export const parvumOn = () => (!state.bookRite && !state.slavonic && PARVUM_OF[state.parvum] && riteOf(state.version) === PARVUM_OF[state.parvum] ? state.parvum : '');
+/** An edition's name in the Version menu: the Little Offices with their year (and note). */
+export const editionLabel = (x) => (x.year ? `${t(x.label)} (${t(x.year)})${x.note ? ` – ${t(x.note)}` : ''}` : x.label);
 
 let RITES = null;
 export const loadRites = async () => {
   RITES ??= (await import('./rites/index.js')).RITES;
-  DAYMASS ??= (await import('./rites/ambrosian-day.js')).ambrosianMass;
+  DAYMASS ??= { ambrosian: (await import('./rites/ambrosian-day.js')).ambrosianMass, sarum: (await import('./rites/sarum-day.js')).sarumMass };
+  VESPERS ??= (await import('./rites/ambrosian-office.js')).ambrosianVespers;
+  HOURSET ??= (await import('./rites/ambrosian-day.js')).ambrosianHoursSet;
   return RITES;
 };
 
@@ -25,28 +35,36 @@ export const loadRites = async () => {
  *  date: the date on which the part was chosen by hand; on other dates the calendar chooses (Ambrosian). */
 const placeOf = (rite) => { try { return JSON.parse(store.get(`book:${rite}`, '{}')) || {}; } catch { return {}; } };
 export function setPlace(patch) {
-  const rite = state.bookRite, p = placeOf(rite);
+  const rite = bookOn(), p = placeOf(rite);
   p[mode()] = { ...p[mode()], date: state.date, ...patch };
   store.set(`book:${rite}`, JSON.stringify(p));
 }
 /** Mass or Office: the Office only where the rite has it here. */
-const mode = () => (state.view === 'office' && RITES?.[state.bookRite]?.office.length ? 'office' : 'mass');
+const mode = () => (parvumOn() || (RITES?.[state.bookRite] && !RITES[state.bookRite].mass.length) || (state.view === 'office' && RITES?.[state.bookRite]?.office.length) ? 'office' : 'mass');
 
-let DAYMASS = null;
-/** Does the date choose the text here? (the Ambrosian rite: the Mass by its calendar, Vespers by the weekday) */
-const dated = () => state.bookRite === 'ambrosian';
+let DAYMASS = null, VESPERS = null, HOURSET = null;
+/** Does the date choose the text here? (the Ambrosian rite: the Mass by its calendar, Vespers by the weekday;
+ *  the Use of Sarum: the Mass by its calendar) */
+const dated = (ed) => !ed?.undated && (state.bookRite === 'ambrosian' || (state.bookRite === 'sarum' && mode() === 'mass'));
+
+/** The Full Mass (the Ordinary with the day's parts in it): the Ambrosian Mass, when chosen. */
+export const fullBook = () => state.bookRite === 'ambrosian' && mode() === 'mass' && state.massMode === 'full';
 
 /** The edition and part shown now, and the day's plan when the date chose it. */
 function current() {
-  const rite = RITES[state.bookRite];
+  const rite = RITES[bookOn()];
   const m = mode();
-  const p = placeOf(state.bookRite)[m] ?? {};
+  const p = placeOf(bookOn())[m] ?? {};
   const ed = rite[m].find((x) => x.id === p.ed) ?? rite[m][0];
   const parts = ed.parts.filter(([id]) => id !== '§');
   let plan = null, want = p.part;
-  if (dated() && p.date !== state.date) {
-    if (m === 'mass' && DAYMASS) { plan = DAYMASS(state.date); want = plan.id ?? ''; }
-    if (m === 'office') want = `vesp-${new Date(`${state.date}T12:00:00Z`).getUTCDay()}`;
+  if (dated(ed) && p.date !== state.date) {
+    if (m === 'mass' && DAYMASS) { plan = DAYMASS[state.bookRite](state.date); want = plan.id ?? ''; }
+    if (m === 'office' && VESPERS) {
+      const v = VESPERS(state.date, (x) => parts.some(([id]) => id === x));
+      want = v.id;
+      if (v.note.length) plan = { id: v.id, note: v.note, orat: v.orat };
+    }
   }
   const part = parts.find(([id]) => id === want) ?? (plan ? null : parts.find(([id]) => id === p.part) ?? parts[0]);
   return { rite, m, ed, part, plan };
@@ -56,9 +74,11 @@ function current() {
 export function syncBookControls() {
   if (!bookOn() || !RITES) return;
   const { rite, m, ed, part } = current();
-  $('version').innerHTML = rite[m].map((x) => `<option value="${x.id}">${esc(x.label)}</option>`).join('');
+  // The Dominican and Cistercian Little Office: the rite's versions are in the menu beside it.
+  const others = parvumOn() ? config.versions.filter((v) => riteOf(v.id) === PARVUM_OF[parvumOn()]).map((v) => `<option value="${v.id}">${esc(t(v.label))}</option>`).join('') : '';
+  $('version').innerHTML = others + rite[m].map((x) => `<option value="${x.id}">${esc(editionLabel(x))}</option>`).join('');
   $('version').value = ed.id;
-  $('calendar').innerHTML = `<option>${esc(dated() ? t('Ambrosian (1954)') : t('No calendar yet'))}</option>`;
+  $('calendar').innerHTML = `<option>${esc(ed.undated ? t('Every day') : !dated(ed) ? t('No calendar yet') : state.bookRite === 'sarum' ? t('Use of Sarum') : t('Ambrosian (1954)'))}</option>`;
   const opts = [];
   let open = false;
   for (const [id, name] of ed.parts) {
@@ -71,6 +91,7 @@ export function syncBookControls() {
   $('book-part').value = part?.[0] ?? '';
   document.querySelectorAll('#view button').forEach((b) => {
     if (b.dataset.view === 'office') b.disabled = !rite.office.length;
+    if (b.dataset.view === 'mass') b.disabled = !rite.mass.length;
     b.setAttribute('aria-pressed', String(b.dataset.view === m));
   });
 }
@@ -96,16 +117,22 @@ function sections(list, L) {
   };
   const vnOf = (x) => x[L.id] ?? x[L.id.split('-')[0]] ?? x.en ?? x.la;
   for (const b of list) {
+    if (b.slot) continue; // a place for the day's text in the Full Mass (rites/ambrosian-full.js)
+    if (b.brk) { close(); continue; } // the Ordinary goes on after the day's text, under no heading
     if (b.h) { close(); s = { h: { la: b.h.la, vn: vnOf(b.h) }, la: [], vn: [] }; continue; }
     s ??= { h: null, la: [], vn: [] };
     if (b.prayer) {
-      let a = lines(b.prayer.la ?? ''), v = lines(vnOf(b.prayer) ?? '');
+      // The Slavonic Mass: a part with no translation in the language chosen shows its Latin (lat), in grey.
+      const noTr = b.prayer.lat && L.id !== 'la' && !(b.prayer[L.id] ?? b.prayer[L.id.split('-')[0]]);
+      let a = lines(b.prayer.la ?? ''), v = lines((noTr ? b.prayer.lat : vnOf(b.prayer)) ?? '');
       if (a.length !== v.length) { a = [a.join(' ')]; v = [v.join(' ')]; }
+      // no translation yet: the Latin again, in grey
+      if (noTr || (b.prayer.nt && !b.prayer[L.id] && L.id !== 'la')) v = v.map((x) => `<span class="untr">${x}</span>`);
       s.la.push(...a); s.vn.push(...v);
     } else if (b.rubric) {
       // The instructions are in the translation only: in red in both columns, so they show whichever is chosen.
       const r = `<span class="rubric small">${esc(vnOf(b.rubric))}</span>`;
-      s.la.push(r); s.vn.push(r);
+      s.la.push(b.rubric.la ? `<span class="rubric small">${esc(b.rubric.la)}</span>` : r); s.vn.push(r);
     } else if (b.html) {
       s.la.push(b.html.la ?? ''); s.vn.push(vnOf(b.html) ?? '');
     }
@@ -114,13 +141,58 @@ function sections(list, L) {
   return out.join('');
 }
 
+/** A saint's own prayers (web/ambrosian/vesp-orat.json, by MMDD) in place of the Common's Oratio I–IV. */
+let ORAT = null;
+async function withOrat(body, key) {
+  ORAT ??= fetch('ambrosian/vesp-orat.json').then((r) => r.json()).catch(() => { ORAT = null; return {}; });
+  const o = (await ORAT)[key];
+  if (!o) return body;
+  body = [...body];
+  for (const n of ['I', 'II', 'III', 'IV']) {
+    if (!o[n]) continue;
+    const i = body.findIndex((b) => b.h?.la === `Oratio ${n}`);
+    if (i < 0) continue;
+    let j = i + 1;
+    while (j < body.length && !body[j].h && !body[j].prayer?.la.startsWith('℣. Dominus vobiscum')) j++;
+    body.splice(i + 1, j - i - 1, { rubric: { en: `Of ${o.t} (p. ${o.p}):` } }, { prayer: o[n] });
+  }
+  return body;
+}
+
+/** Terce, Sext and None take the prayers of the day's First Vespers (the Diurnal, 1882: "Orat. I de Vesp. I" at Terce,
+ *  "Orat. II" at Sext, "Orat. ult." at None): last evening's Vespers if they were today's First; else this evening's,
+ *  unless they are tomorrow's First Vespers; else the day's own Office (St Stephen's, said after Christmas Vespers). */
+const LITTLE = ['tertia', 'sexta', 'nona'];
+let VIDX = null, HC = null, HT = null;
+async function dayPrayer(parts, hour) {
+  VIDX ??= fetch('ambrosian/vesp-index.json').then((r) => r.json()).catch(() => { VIDX = null; return {}; });
+  const idx = await VIDX, has = (x) => parts.some(([id]) => id === x);
+  const eve = (id) => id === 'vesp-nat1' || idx[id]?.[2] === 'eve';
+  const mine = `vesp-s${state.date.slice(5, 7)}${state.date.slice(8)}`;
+  const yest = VESPERS(new Date(Date.parse(state.date) - 864e5).toISOString().slice(0, 10), has);
+  let v = yest;
+  if (!eve(v.id)) { v = VESPERS(state.date, has); if (eve(v.id)) v = has(mine) ? { id: mine, orat: mine.slice(6) } : null; }
+  if (!v || /^vesp-\d$/.test(v.id)) return null;
+  const part = parts.find(([id]) => id === v.id);
+  let body = await part[2]().catch(() => []);
+  if (v.orat) body = await withOrat(body, v.orat);
+  const prayers = [];
+  body.forEach((b, i) => {
+    if (!/^Oratio [IV]+$/.test(b.h?.la ?? '')) return;
+    const pr = body.slice(i + 1).find((x) => x.h || (x.prayer && !x.prayer.la.startsWith('℣')));
+    if (pr?.prayer) prayers.push([b.h.la, pr.prayer]);
+  });
+  const pick = hour === 'tertia' ? prayers[0] : hour === 'sexta' ? prayers[1] : prayers.at(-1);
+  return pick && { from: `${pick[0]} of the Vespers of ${part[1].en}`, prayer: pick[1], common: v.id.match(/^vesp-c-([a-z]+)[12]$/)?.[1].replace(/^apostn$/, 'apost') };
+}
+
 /** Draw the rite's part on the day page. */
 export async function renderBook() {
   await loadRites();
   syncBookControls();
   const { m, ed, part, plan } = current();
   const L = lang(state.lang) ?? lang('en');
-  $('weekday').textContent = t(NAMES[state.bookRite]);
+  $('weekday').textContent = parvumOn() ? t(ed.label) : t(NAMES[state.bookRite]);
   $('title').textContent = part?.[1].la ?? plan?.missing ?? (plan?.note.length ? '' : t('The Mass of the day is not here yet'));
   $('rank').textContent = part ? part[1][state.lang] ?? part[1].en ?? '' : '';
   $('swatch').style.background = 'transparent';
@@ -137,15 +209,45 @@ export async function renderBook() {
   let body = typeof part[2] === 'function'
     ? await part[2]().catch(() => [{ rubric: { en: 'This text could not be loaded. Check your connection.' } }]) : part[2];
   if (plan?.from) body = body.slice(plan.from);
+  if (plan?.orat) body = await withOrat(body, plan.orat);
+  if (m === 'office' && dated(ed) && LITTLE.includes(part[0]) && VESPERS) {
+    const d = await dayPrayer(ed.parts.filter(([id]) => id !== '§'), part[0]);
+    let at = body.findIndex((x) => x.h?.la === 'In Feriis');
+    // A saint from the Common: the Common's short reading, responsory and chapter (web/ambrosian/hor-comm.json).
+    HC ??= fetch('ambrosian/hor-comm.json').then((r) => r.json()).catch(() => { HC = null; return {}; });
+    const c = d?.common && (await HC)[d.common];
+    if (c?.[part[0]] && at >= 0) body = [...body.slice(0, at), { h: { la: 'De Communi', en: `Of the Common of ${c.t}` } },
+      { rubric: { en: `On this day the short reading, the short responsory and the chapter are of the Common, in place of those above (Diurnal 1882, pp. ${c.p}):` } },
+      ...c[part[0]], ...body.slice(at)];
+    // A day of the season with parts of its own (web/ambrosian/hor-temp.json), unless a saint's Common is said.
+    HT ??= fetch('ambrosian/hor-temp.json').then((r) => r.json()).catch(() => { HT = null; return {}; });
+    const s = !c?.[part[0]] && HOURSET && (await HT)[HOURSET(state.date)];
+    if (s?.[part[0]] && at >= 0) body = [...body.slice(0, at), { h: { la: 'De Tempore', en: `Of ${s.t}` } },
+      { rubric: { en: `On this day the short reading, the short responsory and the chapter are those of the season, in place of those above (Diurnal 1882, pp. ${s.p}):` } },
+      ...s[part[0]], ...body.slice(at)];
+    if (c?.[part[0]] || s?.[part[0]]) at = body.findIndex((x) => x.h?.la === 'In Feriis');
+    const own = s?.pr?.[part[0]];
+    if (own && at >= 0) body = [...body.slice(0, at), { h: { la: 'Oratio', en: 'The prayer' } },
+      { rubric: { en: `On this day, after ℣. Dominus vobiscum, this prayer is said in place of the Sunday or ferial prayer (Diurnal 1882, pp. ${s.p}):` } },
+      { prayer: own }, ...body.slice(at)];
+    else if (d && at >= 0) body = [...body.slice(0, at), { h: { la: 'Oratio diei', en: 'The prayer of the day' } },
+      { rubric: { en: `On this day, after ℣. Dominus vobiscum, the prayer of the day is said in place of the Sunday or ferial prayer: here ${d.from}, as the Diurnal (1882) says: at Terce the first prayer of First Vespers, at Sext the second, at None the last (check: on the weekdays of Lent the Diurnal gives Terce and Sext a prayer of their own).` } },
+      { prayer: d.prayer }, ...body.slice(at)];
+  }
+  if (fullBook() && !['ordinarium', 'kalendarium', 'rubricae'].includes(part[0])) {
+    const { fullMass } = await import('./rites/ambrosian-full.js');
+    body = fullMass(RITES.ambrosian.mass[0].parts.find(([id]) => id === 'ordinarium')[2], body);
+  }
   if (!bookOn()) return;
   const langNote = !['en', 'la'].includes(state.lang) && !body.some((b) => (b.prayer ?? b.rubric)?.[state.lang])
     ? `<p class="hint">${esc(t('The texts of this rite are translated into English only.'))}</p>` : '';
+  const ntNote = body.some((b) => b.prayer?.nt || (b.prayer?.lat && state.lang !== 'la' && !(b.prayer[state.lang] ?? b.prayer[state.lang.split('-')[0]]))) ? `<p class="hint">${esc(t('Lines in grey have no translation yet: the Latin is repeated.'))}</p>` : '';
   const kal = body.some((b) => b.kal) ? await import('./devotions.js') : null;
   const html = body.some((b) => b.kal)
     ? body.map((b) => (b.kal ? kal.kalTable(b.kal, b.month) : b.h ? `<h3>${esc(b.h.la)}</h3>` : b.rubric ? `<p class="hint">${esc(b.rubric[state.lang] ?? b.rubric.en)}</p>` : '')).join('')
     : sections(body, L);
   $('text').innerHTML = `<h2 class="part-title"><span class="la">${m === 'mass' ? 'Missa' : 'Officium'}</span><span class="vn">${esc(t(m === 'mass' ? 'Mass' : 'Office'))}</span></h2>
-    <p class="hint">${esc(ed.source)}. ${esc(t('Only part of this rite is here so far.'))} ${esc(dated() ? t('The date chooses the text; the Part menu chooses another for this date.') : t('There is no calendar for this rite here yet: choose the part.'))}</p>${notes}${langNote}${html}`;
+    <p class="hint">${esc(ed.source)}. ${esc(ed.undated ? t('The Little Office is the same every day: the Part menu chooses the Hour. Where no translation was found, the Latin is repeated.') : `${t('Only part of this rite is here so far.')} ${dated(ed) ? t('The date chooses the text; the Part menu chooses another for this date.') : t('There is no calendar for this rite here yet: choose the part.')}`)}</p>${notes}${langNote}${ntNote}${html}`;
   $('text').querySelectorAll('.rubric').forEach((el) => { if (el.textContent.trim().length > 14) el.classList.add('instr'); });
   const jumps = [...$('text').querySelectorAll('section[data-jump]')].map((el) => [el.id, el.dataset.jump]);
   $('jump').innerHTML = `<option value="">${t('Jump to…')}</option>${jumps.map(([id, l]) => `<option value="${id}">${esc(l)}</option>`).join('')}`;

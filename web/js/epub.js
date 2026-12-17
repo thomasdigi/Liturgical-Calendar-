@@ -90,8 +90,10 @@ export function zip(files) {
 // ---------- the texts ----------
 const dir = (langId, date) => `data/${state.calendar}/${state.version}/${langId}/${date.slice(0, 4)}/${date.slice(5)}`;
 
-async function loadPart(langId, date, id) {
-  const sections = await readPart(langId, id, date);
+async function loadPart(langId, date, id, slavonic) {
+  let sections = await readPart(langId, id, date);
+  // The Roman rite in Slavonic: the Mass with the Slavonic first, as on screen (slavonic-day.js).
+  if (slavonic && id.startsWith('mass')) sections = (await (await import('./slavonic-day.js')).toSlavonic(sections, (s) => s.vernacular)).sections;
   return sections.map((s) => ({ heading: s.heading.latin, headingVn: s.heading.vernacular, latin: s.latin, vernacular: s.vernacular }));
 }
 
@@ -116,7 +118,7 @@ const longDate = (d) => fmtDate(d, 'long');
 const COLOURS = { white: 'White', red: 'Red', green: 'Green', violet: 'Violet', rose: 'Rose', black: 'Black' };
 
 /** HTML (to become XHTML) for one day. */
-export async function dayChapter(date, n, { langId, contents, display, hours }) {
+export async function dayChapter(date, n, { langId, contents, display, hours, slavonic }) {
   const index = await getJson(`${dir(langId, date)}/index.json`);
   const L = lang(langId);
   // `hours`: only these Hours (the booklet builder's choice); all of them if not given.
@@ -130,7 +132,7 @@ export async function dayChapter(date, n, { langId, contents, display, hours }) 
   if (index.header.commemorations?.length) html += `<p class="com" lang="la">${t('Com.')} ${esc(index.header.commemorations.join('; '))}</p>`;
   html += '<p class="orn" aria-hidden="true">✠</p>';
   for (const p of want) {
-    const sections = await loadPart(langId, date, p.id);
+    const sections = await loadPart(langId, date, p.id, slavonic);
     const masses = index.masses ?? [];
     const label = p.id.startsWith('mass')
       ? (masses.length > 1 ? `${t('Mass')}: ${masses.find((m) => `mass${m.n > 1 ? `-${m.n}` : ''}` === p.id)?.label ?? ''}` : t('Mass'))
@@ -143,8 +145,9 @@ export async function dayChapter(date, n, { langId, contents, display, hours }) 
       if (!s.latin && !s.vernacular) { if (s.heading) html += `<p class="marker">${s.heading}</p>`; continue; }
       const head = s.heading || s.headingVn;
       if (head) html += `<h3><span lang="la">${s.heading}</span>${s.headingVn && s.headingVn !== s.heading ? ` <span class="vnh">· ${s.headingVn}</span>` : ''}</h3>`;
-      if (display !== 'vernacular') html += `<div class="la" lang="la">${s.latin}</div>`;
-      if (display !== 'latin') html += `<div class="vn" lang="${L.htmlLang}"${L.rtl ? ' dir="rtl"' : ''}>${s.vernacular}</div>`;
+      const cu = slavonic && p.id.startsWith('mass');
+      if (display !== 'vernacular') html += `<div class="la" lang="${cu ? 'cu' : 'la'}">${s.latin}</div>`;
+      if (display !== 'latin') html += `<div class="vn" lang="${cu && state.slvMode === 'latin' ? 'la' : L.htmlLang}"${L.rtl ? ' dir="rtl"' : ''}>${s.vernacular}</div>`;
     }
     html += '</section>';
   }

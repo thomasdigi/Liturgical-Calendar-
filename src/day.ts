@@ -33,6 +33,7 @@ import {
 import { parsePage, splitLines, type DayHeader, type Section } from './parse.ts';
 import { renderPart } from './render.ts';
 import { computeOrdo, type Ordo } from './ordo.ts';
+import { buildOldOPDay, isOldOP } from './opold.ts';
 
 /** A part of the day: 'mass', 'massFull', an Hour, or another Mass of the day: 'mass-2', 'massFull-3'. */
 export type PartKey = PartId | `mass-${number}` | `massFull-${number}` | `${VotiveId}-${HourId}`;
@@ -168,6 +169,8 @@ export async function buildDay(date: string, calendar: CalendarId, version: Vers
   getCalendar(calendar);
   const v = doSettings(calendar, version);
   if (!v) throw Object.assign(new Error(`The ${calendar} calendar has no ${version} version`), { code: 'ENOENT' });
+  // The Dominican Office of 1954 and 1909 are not DO's: they are read from sources/dominican-old/.
+  if (isOldOP(version)) return buildOldOPDay(date, calendar, version, lang, v.office);
 
   // The chant edition has the Hours of the day only (no Mass, no votive offices).
   const chant = isChant(lang);

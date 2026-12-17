@@ -1,12 +1,14 @@
 // Service worker: lets the app open and read saved texts without a connection.
 //
-//  - The app itself (page, styles, scripts, icons): network first, so a connected reader
-//    always gets the latest version; the saved copy is used offline.
+//  - The app itself (page, styles, scripts, icons): the saved copy at once, refreshed in the
+//    background, so the app opens without waiting on the network (on localhost, network first,
+//    so changes show at once). At install only what the start page needs is saved (CORE_FILES);
+//    the rest of SHELL_FILES is saved in the background once the app is open (see warm()).
 //  - Texts (data/…): saved as they're read, and by "Save for offline" (web/js/offline.js),
 //    in the DATA cache. Served from there at once, refreshed in the background when online.
 //  - Lives of the saints (lives/…): like the texts, saved as they're read.
 //  - Site settings (data/config.json, data/available.json): network first.
-const SHELL = 'shell-v62';
+const SHELL = 'shell-v64';
 const DATA = 'data-v1'; // keep in step with web/js/offline.js
 
 const SHELL_FILES = [
@@ -80,6 +82,15 @@ const SHELL_FILES = [
   'js/massform.js',
   'js/devotions/ritual.js',
   'js/rites/index.js',
+  'js/rites/parvum-op.js',
+  'js/rites/parvum-amb.js',
+  'js/rites/parvum-cist.js',
+  'js/rites/parvum-sarum.js',
+  'js/rites/parvum-carm.js',
+  'js/rites/parvum-cart.js',
+  'js/rites/parvum-lyon.js',
+  'js/rites/parvum-mon.js',
+  'js/rites/parvum-praem.js',
   'js/rites/ambrosian.js',
   'js/rites/ambrosian-proper.js',
   'js/rites/ambrosian-day.js',
@@ -88,6 +99,12 @@ const SHELL_FILES = [
   'js/rites/ambrosian-hours.js',
   'js/rites/sarum-proper.js',
   'js/rites/sarum.js',
+  'js/rites/sarum-day.js',
+  'js/rites/ambrosian-full.js',
+  'js/rites/ambrosian-office.js',
+  'js/rites/slavonic.js',
+  'js/rites/slavonic-proper.js',
+  'js/rites/slavonic-script.js',
   'js/rulelinks.js',
   'js/tour.js',
   'js/peek.js',
@@ -138,13 +155,35 @@ const SHELL_FILES = [
   'vendor/exsurge.js', // chant notation (copied in by scripts/site.ts)
 ];
 
+// The start page's scripts (scripts/site.ts puts the bundled start files here).
+const START_FILES = ['js/main.js'];
+/** Saved at install: the page, its look, the icons and the start scripts. */
+const CORE_FILES = [...SHELL_FILES.filter((f) => !f.endsWith('.js')), 'i18n.js', ...START_FILES];
+const fresh = (f) => new Request(f, { cache: 'reload' }); // not the browser's own copy of an older version
+const LOCAL = ['localhost', '127.0.0.1'].includes(location.hostname);
+
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches
       .open(SHELL)
-      .then((c) => c.addAll(SHELL_FILES))
+      .then((c) => c.addAll(CORE_FILES.map(fresh)))
       .then(() => self.skipWaiting()),
   );
+});
+
+/** The rest of the app, one file at a time, for use without a connection (asked by the page when idle). */
+async function warm() {
+  const cache = await caches.open(SHELL);
+  for (const f of SHELL_FILES) {
+    if (await cache.match(f)) continue;
+    try {
+      const response = await fetch(fresh(f));
+      if (response.ok) await cache.put(f, response);
+    } catch { return; } // offline: try again another time
+  }
+}
+self.addEventListener('message', (event) => {
+  if (event.data === 'warm') event.waitUntil(warm());
 });
 
 self.addEventListener('activate', (event) => {
@@ -174,12 +213,14 @@ async function networkFirst(request, cacheName) {
 }
 
 /** The saved copy at once if there is one (refreshed in the background), else the network. */
-async function savedFirst(request, event) {
-  const cache = await caches.open(DATA);
-  const saved = await cache.match(request);
+async function savedFirst(request, event, cacheName = DATA) {
+  const cache = await caches.open(cacheName);
+  // The app: a page address with ?date=… is the same page, saved once.
+  const key = cacheName === SHELL ? request.url.split('?')[0] : request;
+  const saved = await cache.match(key);
   const refresh = fetch(request)
     .then((response) => {
-      if (response.ok) cache.put(request, response.clone());
+      if (response.ok) cache.put(key, response.clone());
       return response;
     })
     .catch(() => null);
@@ -202,7 +243,7 @@ self.addEventListener('fetch', (event) => {
   } else if (/\/(data|lives)\//.test(path)) {
     event.respondWith(savedFirst(request, event));
   } else {
-    // The app itself; a page address with ?date=… is the same page.
-    event.respondWith(networkFirst(request, SHELL));
+    // The app itself.
+    event.respondWith(LOCAL ? networkFirst(request, SHELL) : savedFirst(request, event, SHELL));
   }
 });

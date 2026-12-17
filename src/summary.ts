@@ -11,6 +11,7 @@ import { DATA_DIR, indexPath } from './day.ts';
 import { fasting, type Fasting } from './fasting.ts';
 import { parsePage, type DayHeader } from './parse.ts';
 import { renderPart } from './render.ts';
+import { oldOPHeader, isOldOP } from './opold.ts';
 
 export interface DaySummary extends DayHeader {
   date: string;
@@ -34,6 +35,7 @@ async function headerFor(date: string, calendar: CalendarId, version: VersionId)
     const day = JSON.parse(await readFile(indexPath(date, calendar, version, 'en'), 'utf8'));
     return day.header;
   } catch {
+    if (isOldOP(version)) return oldOPHeader(date, version);
     return parsePage(await renderPart(date, 'lauds', version, 'en', calendar)).header;
   }
 }

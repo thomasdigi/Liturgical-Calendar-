@@ -1,0 +1,32 @@
+// The saint's name in place of the Common's "N.", in a saint's own Office (scripts/py/ambvesp.py).
+// One saint: MMDD | nominative | genitive | accusative | ablative | vocative | English
+// Several:   MMDD | * | genitive list | English list
+0120 | Sebastianus | Sebastiani | Sebastianum | Sebastiano | Sebastiane | Sebastian
+0121 | Agnes | Agnetis | Agnetem | Agnete | Agnes | Agnes
+0122 | Vincentius | Vincentii | Vincentium | Vincentio | Vincenti | Vincent
+0124 | * | Babylæ et sociorum ejus | Babylas and his companions
+0131 | Julius | Julii | Julium | Julio | Juli | Julius
+0205 | Agatha | Agathæ | Agatham | Agatha | Agatha | Agatha
+0222 | Petrus | Petri | Petrum | Petro | Petre | Peter
+0414 | Justinus | Justini | Justinum | Justino | Justine | Justin
+0508 | Victor | Victoris | Victorem | Victore | Victor | Victor
+0510 | Nazarius | Nazarii | Nazarium | Nazario | Nazari | Nazarius
+0514 | * | Ambrosii, Protasii et Gervasii | Ambrose, Protasius and Gervasius
+0525 | Dionysius | Dionysii | Dionysium | Dionysio | Dionysi | Dionysius
+0526 | Philippus | Philippi | Philippum | Philippo | Philippe | Philip
+0529 | * | Sisinii, Martyrii et Alexandri | Sisinius, Martyrius and Alexander
+0615 | Vitus | Viti | Vitum | Vito | Vite | Vitus
+0619 | * | Protasii et Gervasii | Protasius and Gervasius
+0622 | Julianus | Juliani | Julianum | Juliano | Juliane | Julian
+0703 | Thomas | Thomæ | Thomam | Thoma | Thoma | Thomas
+0712 | * | Naboris et Felicis | Nabor and Felix
+0723 | Apollinaris | Apollinaris | Apollinarem | Apollinare | Apollinaris | Apollinaris
+0728 | * | Nazarii et Celsi | Nazarius and Celsus
+0731 | Calimerius | Calimerii | Calimerium | Calimerio | Calimeri | Calimerius
+0810 | Laurentius | Laurentii | Laurentium | Laurentio | Laurenti | Lawrence
+0813 | Hippolytus | Hippolyti | Hippolytum | Hippolyto | Hippolyte | Hippolytus
+0824 | Bartholomæus | Bartholomæi | Bartholomæum | Bartholomæo | Bartholomæe | Bartholomew
+0922 | * | Mauritii et sociorum ejus | Maurice and his companions
+1111 | Martinus | Martini | Martinum | Martino | Martine | Martin
+1118 | Romanus | Romani | Romanum | Romano | Romane | Romanus
+1123 | Clemens | Clementis | Clementem | Clemente | Clemens | Clement

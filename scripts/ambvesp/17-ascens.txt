@@ -1,0 +1,460 @@
+// The Ascension (Liber Vesperalis, 1939, pp. 343–348).
+§ Ad Vesperas in Ascensione | Vespers of the Ascension
+
+@def ASC_HYMN
+# Hymnus | The Hymn
+Optatus orbis gaudio
+Sacratus illuxit dies,
+Quo nostra Christus spes Deus
+Ovans adivit æthera.
+Ad astra Christus dum redit,
+Sedem revisit propriam;
+Cæli triumphant cardines,
+Quod victor intrat sidera.
+Magni triumphum prælii!
+Mundi perempto principe,
+Offert cruentæ nobilem
+Carnis Parenti gloriam.
+Ad Patris inde dexteram
+Sedet Redemptor omnium,
+Portas recludens cælicas,
+Quas Protoplastus clauserat.
+O grande cunctis gaudium!
+Cum Natus almæ Virginis,
+Post sputa, flagra, post crucem,
+Sedem paternam possidet.
+Agamus ergo gratias
+Deo salutis vindici,
+Nostrum poli micantibus
+Corpus quod astris intulit.
+Sit Cælitum lætantibus
+Commune terris gaudium:
+Ut astra vultu recreat
+Jesus, nec orbem deserit.
+Nunc provocatis actibus
+Christum opperiri nos decet,
+Vitaque tali vivere,
+Quæ possit axem scandere.
+Jesu, tibi sit gloria,
+Qui victor in cælum redis,
+Cum Patre et almo Spiritu
+In sempiterna sæcula.
+Amen.
+--
+The longed-for day has dawned,
+Made holy by the gladness of the world,
+On which Christ, our hope and God,
+Went up in triumph to the heavens.
+While Christ returns to the stars,
+He sees again His own throne;
+The hinges of heaven rejoice
+That the victor enters the skies.
+The triumph of a great battle!
+The prince of the world being slain,
+He offers to the Father the noble glory
+Of the flesh that bled.
+Then at the Father's right hand
+Sits the Redeemer of all,
+Opening the gates of heaven
+Which the first-formed man had shut.
+O great joy to all!
+That the Son of the loving Virgin,
+After the spitting, the scourges, after the cross,
+Takes possession of His Father's throne.
+Let us then give thanks
+To God, the avenger who saves us,
+Who has brought our body
+Among the shining stars of heaven.
+Let there be to the rejoicing heavenly ones
+And to the earth one common joy:
+For Jesus gladdens the stars with His face,
+And does not forsake the world.
+Now, our deeds being roused,
+It befits us to wait for Christ,
+And to live such a life
+As may climb to the height of heaven.
+Jesus, glory be to You,
+Who return as victor to heaven,
+With the Father and the loving Spirit,
+For everlasting ages.
+Amen.
+@enddef
+
+@def ASCENDISTI
+Ascendisti in altum, * cepisti captivitatem, Dominus Deus benedictus. Hallelujah.
+@use GPLA
+Ascendisti in altum, cepisti captivitatem, Dominus Deus benedictus. Hallelujah.
+--
+You have ascended on high, * You have led captivity captive, the Lord God is blessed. Hallelujah.
+@use GPEN
+You have ascended on high, You have led captivity captive, the Lord God is blessed. Hallelujah.
+@enddef
+
+= vesp-asc1 | In Ascensione Domini, ad Vesperas I | The Ascension, First Vespers | pp. 343–348 | eve
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Ascendens in altum, * captivam duxit captivitatem; dedit dona hominibus. Hallelujah, hallelujah. | Ascending on high, * He led captivity captive; He gave gifts to men. Hallelujah, hallelujah.
+@use ASC_HYMN
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Ascendens in altum captivam duxit captivitatem: dedit dona hominibus. Hallelujah. Dominus Deus benedictus * Prosperum iter facit. Hallelujah, hallelujah.
+℣. Regna terræ, cantate Domino; cantate Deo, qui ascendit super cælos cælorum ad Orientem. * Prosperum iter facit. Hallelujah, hallelujah.
+--
+℟. Ascending on high He led captivity captive: He gave gifts to men. Hallelujah. The Lord God is blessed: * He makes our journey prosperous. Hallelujah, hallelujah.
+℣. Sing to the Lord, O kingdoms of the earth; sing to God, who mounts above the heaven of heavens to the east. * He makes our journey prosperous. Hallelujah, hallelujah.
+@dv
+# Psalmi | The Psalms
+A Parata * sedes tua, Deus. Hallelujah, hallelujah, hallelujah. | Your throne, O God, * is prepared. Hallelujah, hallelujah, hallelujah.
+@ps 92
+@ps 133
+@ps 116
+@gp
+A Parata sedes tua, Deus. Hallelujah, hallelujah, hallelujah. | Your throne, O God, is prepared. Hallelujah, hallelujah, hallelujah.
+@ky
+@dv
+# Oratio I | Prayer I
+[qv] Deus, qui ad declaranda tuæ miracula Majestatis post resurrectionem a mortuis hodie in cælos, Apostolis adstantibus, ascendisti, concede nobis tuæ pietatis auxilium: ut, secundum promissionem tuam, et tu nobiscum semper in terris, et nos tecum in cælo vivere mereamur.
+--
+O God, who, to show forth the wonders of Your Majesty, after Your resurrection from the dead ascended this day into heaven in the sight of the Apostles: grant us the help of Your loving kindness: that, according to Your promise, You may be ever with us on earth, and we may be found worthy to live with You in heaven.
+@dv
+# Antiphona et Psalmus 46 | Antiphon and Psalm 46
+A Ascendit Deus * in jubilatione. Hallelujah, hallelujah. | God is ascended * with jubilee. Hallelujah, hallelujah.
+@ps 46
+@gp
+A Ascendit Deus in jubilatione. Hallelujah, hallelujah. | God is ascended with jubilee. Hallelujah, hallelujah.
+@ky
+@dv
+# Oratio II | Prayer II
+[qve] Deus, qui ad cælos ascendens, discipulis tuis Spiritum Sanctum collaturum te dignatus es polliceri, præsta, quæsumus: ut, sicut Apostoli tui multifaria doctrinæ cælestis munera perceperunt, ita nobis quoque spiritualia dona concedas.
+--
+O God, who, ascending into heaven, deigned to promise Your disciples that You would send the Holy Spirit: grant, we pray, that as Your Apostles received the manifold gifts of heavenly teaching, so You may give spiritual gifts to us also.
+@dv
+@maghead
+A Sedes tua, Deus, * in sæculum sæculi. Hallelujah, hallelujah. | Your throne, O God, * is for ever and ever. Hallelujah, hallelujah.
+@mag
+@gp
+A Sedes tua, Deus, in sæculum sæculi. Hallelujah, hallelujah. | Your throne, O God, is for ever and ever. Hallelujah, hallelujah.
+@ky
+@dv
+# Oratio III | Prayer III
+[qt] Adesto, Domine, supplicationibus nostris: ut, sicut humani generis Salvatorem consedere tecum in tua Majestate confidimus, ita usque ad consummationem sæculi manere nobiscum, quemadmodum est pollicitus, sentiamus.
+--
+Hear our prayers, O Lord: that as we trust that the Saviour of mankind sits with You in Your Majesty, so we may feel Him abide with us, as He promised, to the end of the world.
+@dv
+# Psallenda | Psallenda
+@use ASCENDISTI
+@compl B
+@dv
+# Oratio IV | Prayer IV
+[pee] Concede, quæsumus, omnipotens Deus: ut qui hodierna die Unigenitum tuum Redemptorem nostrum ad cælos ascendisse credimus, ipsi quoque mente in cælestibus habitemus.
+--
+Grant, we pray, almighty God, that we who believe that Your Only-begotten, our Redeemer, ascended this day into heaven, may ourselves also dwell in mind in heavenly things.
+@dv
+@ky
+@tail
+
+= vesp-asc2 | In Ascensione Domini, ad Vesperas II | The Ascension, Second Vespers | p. 348 | day
+@base vesp-asc1
+! All as at First Vespers, except what follows.
+@replace Psallenda Conclusio
+# Psallenda I | Psallenda I
+Ascendo * ad Patrem meum et Patrem vestrum, Deum meum et Deum vestrum. Hallelujah.
+@use GPLA
+Ascendo ad Patrem meum et Patrem vestrum, Deum meum et Deum vestrum. Hallelujah.
+--
+I ascend * to My Father and to your Father, to My God and to your God. Hallelujah.
+@use GPEN
+I ascend to My Father and to your Father, to My God and to your God. Hallelujah.
+@compl A
+@dv
+# Oratio | Prayer
+[pee] Concede, quæsumus, omnipotens Deus: ut qui hodierna die Unigenitum tuum Redemptorem nostrum ad cælos ascendisse credimus, ipsi quoque mente in cælestibus habitemus.
+--
+Grant, we pray, almighty God, that we who believe that Your Only-begotten, our Redeemer, ascended this day into heaven, may ourselves also dwell in mind in heavenly things.
+@dv
+# Psallenda II | Psallenda II
+@use ASCENDISTI
+@compl B
+@dv
+# Oratio | Prayer
+[qt] Da, quæsumus, omnipotens Deus: illuc tuorum subsequi membra fidelium, quo Caput nostrum Principiumque processit.
+--
+Grant, we pray, almighty God, that the members of Your faithful may follow thither where our Head and Beginning has gone before.
+@dv
+@ky
+@end
+! On the weekdays that follow, until Pentecost (except the three Litany days and the feasts of Saints), the Office is as on the weekdays of the week after Low Sunday (p. 348).
+
+= vesp-asc-dom | Dominica post Ascensionem | Sunday after the Ascension | pp. 349–350 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Hallelujah. * Laudabo Dominum in vita mea, hallelujah: psallam Deo meo quamdiu ero. Hallelujah. | Hallelujah. * I will praise the Lord in my life, hallelujah: I will sing to my God as long as I shall be. Hallelujah.
+@use HIC_EST
+@dv
+@copy vesp-pa2-dom Responsorium_in_choro Psalmi
+@copy vesp-0 Psalmi Oratio
+@hall Psalmi Oratio_I
+# Oratio I | Prayer I
+[pd] Implorantes, Domine, misericordiam tuam populos fideles propitius intuere: ut, qui præter te alium non noverunt, tuis beneficiis glorientur.
+--
+Look kindly, O Lord, on the faithful peoples who implore Your mercy: that they who know no other but You may glory in Your benefits.
+@dv
+@maghead
+A Ego sum via, * veritas et vita: nemo venit ad Patrem nisi per me. Hallelujah, hallelujah, hallelujah, hallelujah, hallelujah. | I am the way, * the truth and the life: no man comes to the Father but by Me. Hallelujah, hallelujah, hallelujah, hallelujah, hallelujah.
+@mag
+@gp
+A Ego sum via, veritas et vita: nemo venit ad Patrem nisi per me. Hallelujah, hallelujah, hallelujah, hallelujah, hallelujah. | I am the way, the truth and the life: no man comes to the Father but by Me. Hallelujah, hallelujah, hallelujah, hallelujah, hallelujah.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Sancti nominis tui, Domine, timorem pariter et amorem fac nos habere perpetuum: quia numquam tua gubernatione destituis, quos in soliditate tuæ dilectionis instituis.
+--
+Make us, O Lord, to have at once a lasting fear and love of Your holy name: for You never leave without Your guidance those whom You establish in the firmness of Your love.
+@dv
+# Psallenda I | Psallenda I
+Clarifica me, Pater, * claritate quam habui, priusquam mundus fieret. Hallelujah.
+@use GPLA
+Clarifica me, Pater, claritate quam habui, priusquam mundus fieret. Hallelujah.
+--
+Glorify Me, O Father, * with the glory which I had before the world was. Hallelujah.
+@use GPEN
+Glorify Me, O Father, with the glory which I had before the world was. Hallelujah.
+@compl A
+@dv
+# Oratio III | Prayer III
+[pd] Tribue, quæsumus, omnipotens Deus: ut illuc redeat christianæ devotionis affectus, ubi tecum est nostra substantia.
+--
+Grant, we pray, almighty God, that the love of Christian devotion may return to where our nature is with You.
+@dv
+# Psallenda II | Psallenda II
+@use HALL_PSALL
+@compl B
+@dv
+@use PS_O4
+@dv
+@ky
+@tail
+! The three days that follow are the Litanies.
+
+= vesp-lit1 | Feria II post Ascensionem, primo die Litaniarum | Monday after the Ascension, first day of the Litanies | pp. 350–351 | day
+@base vesp-1
+! All of the common weekday (p. 13), except what follows. On the Litany days Hallelujah is not added.
+@replace Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Appropinquet oratio nostra * in conspectu tuo, Domine.
+℣. Intret postulatio nostra * in conspectu tuo, Domine.
+--
+℟. Let our prayer come near * in Your sight, O Lord.
+℣. Let our petition come in * in Your sight, O Lord.
+@end
+@replace Psallenda_(Responsorium_in_Baptisterio) Oratio_IV
+! After the prayer after the Magnificat, Vespers end with Kyrie eleison twelve times (p. 270), then “Benedicat”, etc.
+@ky12
+@tail
+@end
+@replace Oratio_IV
+@end
+
+= vesp-lit2 | Feria III post Ascensionem, secundo die Litaniarum | Tuesday after the Ascension, second day of the Litanies | p. 351 | day
+@base vesp-2
+! All of the common weekday (p. 18), except what follows. On the Litany days Hallelujah is not added.
+@replace Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Fiant aures tuæ intendentes * in orationem servi tui, Domine.
+℣. De profundis clamavi ad te, Domine: Domine, sint aures tuæ intendentes * in orationem servi tui, Domine.
+--
+℟. Let Your ears be attentive * to the prayer of Your servant, O Lord.
+℣. Out of the depths I have cried to You, O Lord: Lord, let Your ears be attentive * to the prayer of Your servant, O Lord.
+@end
+@replace Psallenda_(Responsorium_in_Baptisterio) Oratio_IV
+! After the prayer after the Magnificat, Vespers end with Kyrie eleison twelve times (p. 270), then “Benedicat”, etc.
+@ky12
+@tail
+@end
+@replace Oratio_IV
+@end
+
+= vesp-lit3 | Feria IV post Ascensionem, tertio die Litaniarum | Wednesday after the Ascension, third day of the Litanies | p. 352 | day
+@base vesp-3
+! All of the common weekday (p. 23). Today Vespers are said after the midday meal, at the usual hour, even when the Office is of the weekday. If the First Vespers of a Saint fall with these Vespers, the Vespers of the Saint are said.
+@replace Psallenda_(Responsorium_in_Baptisterio) Oratio_IV
+! After the prayer after the Magnificat, Vespers end with three Kyrie.
+@ky
+@tail
+@end
+@replace Oratio_IV
+@end
+
+@def VEXILLA_PASCH
+! Vexilla Regis (p. 261), with the verse “Paschale quæ fers gaudium”.
+# Hymnus | The Hymn
+Vexilla Regis prodeunt,
+Fulget Crucis mysterium,
+Qua Vita mortem pertulit,
+Et morte vitam reddidit.
+Figunt cruenti Numinis
+Clavi manus, vestigia:
+Redemptionis gratia
+Hic immolatur hostia.
+Post vulneratus impiæ
+Mucrone diro lanceæ:
+Ut nos lavaret crimine,
+Manavit unda et sanguine.
+Impleta sunt quæ concinit
+David fideli carmine,
+Dicendo nationibus:
+Regnavit a ligno Deus.
+Arbor decora et fulgida,
+Ornata Regis purpura:
+Electa digno stipite
+Tam sancta membra tangere.
+Beata, cujus brachiis
+Salus pependit sæculi:
+Statera facta est corporis,
+Tulitque prædam Tartari.
+O Crux, ave, spes unica,
+Paschale quæ fers gaudium:
+Piis adauge gratiam,
+Reisque dele crimina.
+Te, summa cæli Trinitas,
+Collaudet omnis spiritus;
+Quos per Crucis mysterium
+Salvas, tuere jugiter.
+Amen.
+--
+The banners of the King go forth,
+The mystery of the Cross shines out,
+On which Life suffered death,
+And by death gave back life.
+The nails of the bleeding God
+Pierce His hands and feet:
+For the grace of our redemption
+Here the Victim is offered.
+Then, wounded by the cruel
+And dreadful point of the lance,
+To wash us from our guilt
+He poured forth water and blood.
+Fulfilled is what David sang
+In his faithful song,
+Saying to the nations:
+God has reigned from the tree.
+O tree of beauty and of light,
+Adorned with the purple of the King,
+Chosen, a worthy trunk,
+To touch such holy limbs.
+Blessed tree, upon whose arms
+Hung the ransom of the world:
+It became the balance of His body,
+And took away the prey of hell.
+Hail, O Cross, our only hope,
+You who bring the joy of Easter:
+Increase grace in the devout,
+And blot out the sins of the guilty.
+Let every spirit praise You,
+O Trinity, most high in heaven;
+Those whom by the mystery of the Cross
+You save, guard for ever.
+Amen.
+@enddef
+
+@def CRUX_PSAL
+# Psallenda | Psallenda
+O Crux * benedicta, quæ sola fuisti digna portare Regem cælorum et Dominum. Hallelujah.
+@use GPLA
+O Crux benedicta, quæ sola fuisti digna portare Regem cælorum et Dominum. Hallelujah.
+--
+O blessed Cross, * which alone was worthy to bear the King and Lord of heaven. Hallelujah.
+@use GPEN
+O blessed Cross, which alone was worthy to bear the King and Lord of heaven. Hallelujah.
+@enddef
+
+= vesp-s0503 | In Festo Inventionis Sanctæ Crucis, ad Vesperas I | The Finding of the Holy Cross (3 May), First Vespers | pp. 353–357 | eve
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Ad vesperum * demoretur fletus, Domine, et ad matutinum lætitia. Hallelujah. | In the evening * weeping shall have place, O Lord, and in the morning gladness. Hallelujah.
+@use VEXILLA_PASCH
+@dv
+# Responsorium in choro | Responsory in choir
+℟. Agnus Dei Christus immolatus est pro salute mundi. Nam de parentis protoplasti fraude facta condolens, quando pomi noxialis mortis morsu corruit, * Ipse lignum tunc notavit, damna ligni ut solveret. Hallelujah.
+℣. Christus factus est pro nobis obediens usque ad mortem, mortem autem crucis. * Ipse lignum tunc notavit, damna ligni ut solveret. Hallelujah.
+--
+℟. Christ the Lamb of God was sacrificed for the salvation of the world. For, grieving at the deceit done to our first parent, when by the bite of the deadly apple he fell into death, * He Himself then marked out the tree, to undo the harm of the tree. Hallelujah.
+℣. Christ became obedient for us unto death, even the death of the cross. * He Himself then marked out the tree, to undo the harm of the tree. Hallelujah.
+@dv
+# Psalmi | The Psalms
+A Crucem tuam * adoramus, Domine: et sanctam Resurrectionem tuam glorificamus. Hallelujah. | Your Cross * we adore, O Lord: and we glorify Your holy Resurrection. Hallelujah.
+@ps 66
+@ps 133
+@ps 116
+@gp
+A Crucem tuam adoramus, Domine: et sanctam Resurrectionem tuam glorificamus. Hallelujah. | Your Cross we adore, O Lord: and we glorify Your holy Resurrection. Hallelujah.
+@ky
+@dv
+# Oratio I | Prayer I
+[qv] Deus, qui in præclara salutiferæ Crucis Inventione passionis tuæ miracula suscitasti: concede: ut vitalis Ligni pretio æternæ vitæ suffragia consequamur.
+--
+O God, who in the glorious Finding of the saving Cross renewed the wonders of Your Passion: grant that by the price of the life-giving Wood we may obtain the help of eternal life.
+@dv
+# Antiphona et Psalmus 118 | Antiphon and Psalm 118
+A Adoramus * Crucem tuam, et signum de Cruce tua: et qui crucifixus es, virtutem. Hallelujah. | We adore * Your Cross, and the sign of Your Cross: and the power of You who were crucified. Hallelujah.
+@ps 118:25-32
+@gp
+A Adoramus Crucem tuam, et signum de Cruce tua: et qui crucifixus es, virtutem. Hallelujah. | We adore Your Cross, and the sign of Your Cross: and the power of You who were crucified. Hallelujah.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Adesto familiæ tuæ, clementissime Deus: ut in adversis et prosperis preces ejus exaudias, et nefarias adversariorum insidias per vexillum sanctæ Crucis digneris conterere; ut perennis gaudii salutem possit, te protegente, mereri.
+--
+Be present to Your household, most merciful God: hear its prayers in adversity and in prosperity, and deign to crush the wicked snares of its enemies by the standard of the holy Cross; that under Your protection it may deserve the salvation of everlasting joy.
+@dv
+@maghead
+A Chirographum decreti * quod erat contrarium nobis, affigens Cruci, et expolians Principatus et Potestates, traduxit confidenter, palam triumphans illos in semetipso. Hallelujah. | The handwriting of the decree * that was against us He fastened to the Cross, and, despoiling the Principalities and Powers, He made a show of them confidently, openly triumphing over them in Himself. Hallelujah.
+@mag
+@gp
+A Chirographum decreti quod erat contrarium nobis, affigens Cruci, et expolians Principatus et Potestates, traduxit confidenter, palam triumphans illos in semetipso. Hallelujah. | The handwriting of the decree that was against us He fastened to the Cross, and, despoiling the Principalities and Powers, He made a show of them confidently, openly triumphing over them in Himself. Hallelujah.
+@ky
+@dv
+# Oratio III | Prayer III
+[pe] Deus, qui Unigeniti tui Domini nostri Jesu Christi pretioso sanguine humanum genus redimere dignatus es, concede propitius: ut, qui ad adorandam vivificam ejus Crucem adveniunt, a peccatorum suorum nexibus liberentur.
+--
+O God, who deigned to redeem mankind by the precious blood of Your Only-begotten, our Lord Jesus Christ: mercifully grant that those who come to adore His life-giving Cross may be set free from the bonds of their sins.
+@dv
+@use CRUX_PSAL
+@compl B
+@dv
+# Oratio IV | Prayer IV
+[pd] Adesto nobis, Domine, Deus noster: et quos sanctæ Crucis lætari fecisti honore, ejus quoque perpetuis defende subsidiis.
+--
+Be present to us, O Lord our God: and those whom You have made to rejoice in the honour of the holy Cross, defend also by its unfailing help.
+@dv
+@ky
+! Commemoration of St Athanasius, Bishop, Confessor and Doctor, as on 2 May in the Proper of the Saints.
+@tail
+
+= vesp-s0503-2 | In Festo Inventionis Sanctæ Crucis, ad Vesperas II | The Finding of the Holy Cross (3 May), Second Vespers | p. 357 | day
+@base vesp-s0503
+! All as at First Vespers, except what follows.
+@replace Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Nos autem gloriari oportet in Cruce Domini nostri Jesu Christi, in quo est salus, vita et resurrectio nostra: * Per quem salvati et liberati sumus. Hallelujah.
+℣. Tuam Crucem adoramus, Domine, et recolimus tuam gloriosam passionem. * Per quem salvati et liberati sumus. Hallelujah.
+--
+℟. But it behoves us to glory in the Cross of our Lord Jesus Christ, in whom is our salvation, life and resurrection: * By whom we are saved and set free. Hallelujah.
+℣. We adore Your Cross, O Lord, and we recall Your glorious Passion. * By whom we are saved and set free. Hallelujah.
+@dv
+@end
+@replace Oratio_IV Conclusio
+# Oratio IV | Prayer IV
+[pd] Adesto nobis, Domine, Deus noster: et quos sanctæ Crucis lætari fecisti honore, ejus quoque perpetuis defende subsidiis.
+--
+Be present to us, O Lord our God: and those whom You have made to rejoice in the honour of the holy Cross, defend also by its unfailing help.
+@dv
+@ky
+! Commemorations of St Venerius, Bishop and Confessor, and of St Gothard, Bishop and Confessor, as on 4 May in the Proper of the Saints.
+@end

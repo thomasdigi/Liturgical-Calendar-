@@ -31,6 +31,7 @@ export const state = {
   feastDate: params.get('f') || null, // the feast page: the feast of this date
   saint: params.get('s') || '', // a saint's page: its place in web/lives ("12-06#0")
   bookRite: params.get('rite') || store.get('bookRite', ''), // Ambrosian or Sarum, shown as a book (bookrite.js)
+  parvum: params.get('lo') || store.get('parvum', ''), // 'dominican' or 'cistercian': that rite's Little Office (bookrite.js)
   slavonic: store.get('slavonic', 'off') === 'on', // the Roman rite in Slavonic (Rite → Slavonic): see slavonic-day.js
   slvMode: store.get('slvMode', 'native'), // 'slv' | 'latin' | 'native': Slavonic alone, with the Latin, or with the language chosen
   chant: store.get('chant', 'off') === 'on', // Gregorian notation in place of the Latin (Office)
@@ -101,9 +102,12 @@ export const chantAvailable = () => state.view === 'office' && state.office === 
 
 /** Chant shown now: chosen, available, and not comparing. Chanting shows the Latin only. */
 export const chanting = () => state.chant && chantAvailable() && !state.compare && !slavonicOn();
-/** The Dominican and Cistercian texts of this app are in Latin and English only: in another language, the Latin alone. */
+/** The languages of the Dominican Offices of 1954 and 1909 (matched from Divinum Officium, src/opold.ts). */
+const OLD_OP_LANGS = { op1954: ['en', 'it', 'pl', 'fr', 'es', 'pt', 'cs', 'de', 'hu'], op1909: ['en', 'it', 'pl', 'fr', 'es', 'pt'] };
+/** The Dominican and Cistercian texts of this app are in Latin and English only (the old Dominican Offices, in the
+ *  languages above): in another language, the Latin alone. */
 export const cistercianLatinOnly = () =>
-  shownLangId() !== 'en' && (state.version === 'op1962' || (state.view === 'mass' && ['c1951', 'cav'].includes(state.version)));
+  shownLangId() !== 'en' && (state.version === 'op1962' || (OLD_OP_LANGS[state.version] && !OLD_OP_LANGS[state.version].includes(shownLangId())) || (state.view === 'mass' && ['c1951', 'cav'].includes(state.version)));
 export const shownDisplay = () => (slavonicOn() ? (state.slvMode === 'slv' ? 'latin' : 'both') : chanting() || cistercianLatinOnly() ? 'latin' : state.display);
 
 /**
@@ -114,8 +118,9 @@ export const shownDisplay = () => (slavonicOn() ? (state.slvMode === 'slv' ? 'la
  */
 export function rubricsFor(ver = state.version) {
   if (ver === 'op1962') return ['rubrics-op-mass', 'kalendar-op'];
+  if (ver === 'op1954' || ver === 'op1909') return ['kalendar-op'];
   if (ver === 'c1951' || ver === 'cav') return [];
-  if (ver === 'm1963') return ['rubrics-mass', 'rubrics-monastic'];
+  if (ver === 'm1963' || ver === 'm1963b') return ['rubrics-mass', 'rubrics-monastic'];
   // Before 1955 the Mass followed the Rubricae generales Missalis (with the Additiones of 1920 from 1920 on),
   // not the 1960 Code of Rubrics (in force from 1 Jan 1961), so the 1960 Mass rubrics are not offered; the old
   // Missal rubrics are not on the site yet.
@@ -134,7 +139,7 @@ export const showFull = () => state.massMode === 'full' && fullAvailable();
 export const viewName = () => (state.view === 'mass' ? 'the Mass' : 'the Divine Office');
 
 /** The rite of a version: the Dominican and Cistercian have their own; the others are Roman. */
-export const RITE_OF = { op1962: 'dominican', c1951: 'cistercian', cav: 'cistercian' };
+export const RITE_OF = { op1962: 'dominican', op1954: 'dominican', op1909: 'dominican', c1951: 'cistercian', cav: 'cistercian' };
 export const riteOf = (v) => RITE_OF[v] ?? 'roman';
 /** The Roman rite in Slavonic: chosen in the Rite menu, and a Roman version. */
 export const slavonicOn = () => state.slavonic && riteOf(state.version) === 'roman';

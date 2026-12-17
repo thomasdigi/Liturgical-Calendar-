@@ -376,6 +376,8 @@ Each Latin passage with its translation below it	Jeder lateinische Abschnitt mit
 The Latin and the translation in two columns	Latein und Übersetzung in zwei Spalten	Le latin et la traduction en deux colonnes	El latín y la traducción en dos columnas	Textus Latinus et versio duabus columnis	O latim e a tradução em duas colunas
 Tridentine 1570	Tridentinisch 1570	Tridentin 1570	Tridentino 1570	Tridentinum 1570	Tridentino 1570
 Dominican 1962	Dominikanisch 1962	Dominicain 1962	Dominico 1962	Ordo Praedicatorum 1962	Dominicano 1962
+Dominican 1954	Dominikanisch 1954	Dominicain 1954	Dominico 1954	Ordo Praedicatorum 1954	Dominicano 1954
+Dominican 1909	Dominikanisch 1909	Dominicain 1909	Dominico 1909	Ordo Praedicatorum 1909	Dominicano 1909
 Monastic 1963	Monastisch 1963	Monastique 1963	Monástico 1963	Monasticum 1963	Monástico 1963
 Cistercian 1951	Zisterziensisch 1951	Cistercien 1951	Cisterciense 1951	Cisterciense 1951	Cisterciense 1951
 Cistercian (Mariawald)	Zisterziensisch (Mariawald)	Cistercien (Mariawald)	Cisterciense (Mariawald)	Cisterciense (Altovadense)	Cisterciense (Mariawald)
@@ -477,6 +479,8 @@ Epact	Epakte	Épacte	Epacta	Epacta	Epacta
 Feria of the IV class.	Ferialtag der IV. Klasse.	Férie de IVe classe.	Feria de IV clase.	Feria IV classis.	Féria de IV classe.
 For programs: every calendar and text is also published as plain data.	Für Programme: jeder Kalender und jeder Text ist auch als einfache Daten veröffentlicht.	Pour les programmes : chaque calendrier et chaque texte est aussi publié sous forme de données.	Para programas: cada calendario y cada texto también se publica como datos sencillos.	Pro programmatibus: omne calendarium et omnis textus etiam ut data simplicia eduntur.	Para programas: cada calendário e cada texto também é publicado como dados simples.
 For the Pope: the anniversary of his election	Für den Papst: am Jahrestag seiner Wahl	Pour le Pape : l’anniversaire de son élection	Por el Papa: aniversario de su elección	Pro Papa: in anniversario electionis eius	Pelo Papa: aniversário da sua eleição
+For the Bishop: the anniversary of his election or consecration	Für den Bischof: am Jahrestag seiner Wahl oder Weihe	Pour l’Évêque : l’anniversaire de son élection ou de son sacre	Por el Obispo: aniversario de su elección o consagración	In anniversario electionis aut consecrationis Episcopi	Pelo Bispo: aniversário da sua eleição ou sagração
+On the 25th or 50th anniversary of marriage	Am 25. oder 50. Hochzeitstag	Au 25e ou 50e anniversaire de mariage	En el 25.º o 50.º aniversario de matrimonio	In 25° et 50° anniversario a celebratione matrimonii	No 25.º ou 50.º aniversário de matrimónio
 For the Propagation of the Faith	Für die Verbreitung des Glaubens	Pour la propagation de la foi	Por la propagación de la fe	Pro propagatione fidei	Pela propagação da fé
 Funeral Mass	Begräbnismesse	Messe d’obsèques	Misa exequial	Missa exsequialis	Missa exequial
 Golden number	Goldene Zahl	Nombre d’or	Número áureo	Numerus aureus	Número áureo
@@ -827,6 +831,8 @@ Today is already a day of the I class: check the rules of precedence, which may 
 e.g. St Michael	z. B. hl. Michael	p. ex. saint Michel	p. ej. San Miguel	e.g. S. Michael	p. ex. São Miguel
 Votive Masses of the week	Votivmessen der Woche	Messes votives de la semaine	Misas votivas de la semana	Missae votivae per hebdomadam	Missas votivas da semana
 Votive Masses for various needs	Votivmessen für verschiedene Anliegen	Messes votives pour diverses nécessités	Misas votivas por diversas necesidades	Missae votivae pro variis necessitatibus	Missas votivas por diversas necessidades
+Prayers for various needs (Orationes diversae)	Gebete für verschiedene Anliegen (Orationes diversae)	Oraisons pour diverses nécessités (Orationes diversae)	Oraciones por diversas necesidades (Orationes diversae)	Orationes diversae	Orações por diversas necessidades (Orationes diversae)
+Roman Missal, 1962	Römisches Messbuch, 1962	Missel romain, 1962	Misal Romano, 1962	Missale Romanum, 1962	Missal Romano, 1962
 Monday	Montag	Lundi	Lunes	Feria secunda	Segunda-feira
 Tuesday	Dienstag	Mardi	Martes	Feria tertia	Terça-feira
 Wednesday	Mittwoch	Mercredi	Miércoles	Feria quarta	Quarta-feira
@@ -970,3 +976,18 @@ Ambrosian (1954)	Ambrosianisch (1954)	Ambrosien (1954)	Ambrosiano (1954)	Ambrosi
 The Mass of the day is not here yet	Die Messe des Tages ist noch nicht hier	La messe du jour n’est pas encore ici	La misa del día aún no está aquí	Missa diei nondum hic est	A missa do dia ainda não está aqui
 The Mass of this day is not on this site yet: choose another in the Part menu.	Die Messe dieses Tages ist noch nicht auf dieser Seite: wählen Sie im Menü „Teil“ eine andere.	La messe de ce jour n’est pas encore sur ce site : choisissez-en une autre dans le menu Partie.	La misa de este día aún no está en este sitio: elija otra en el menú Parte.	Missa huius diei nondum in hoc situ est: aliam in indice Pars elige.	A missa deste dia ainda não está neste site: escolha outra no menu Parte.
 The date chooses the text; the Part menu chooses another for this date.	Das Datum wählt den Text; das Menü „Teil“ wählt einen anderen für dieses Datum.	La date choisit le texte ; le menu Partie en choisit un autre pour cette date.	La fecha elige el texto; el menú Parte elige otro para esta fecha.	Dies textum eligit; index Pars alium huic diei eligit.	A data escolhe o texto; o menu Parte escolhe outro para esta data.
+Every day	Jeden Tag	Chaque jour	Cada día	Omni die	Todos os dias
+Matins and Lauds only	Nur Matutin und Laudes	Matines et laudes seulement	Solo maitines y laudes	Matutinum et Laudes tantum	Só matinas e laudes
+15th century	15. Jahrhundert	XVe siècle	siglo XV	saeculi XV	século XV
+The Little Office is the same every day: the Part menu chooses the Hour. Where no translation was found, the Latin is repeated.	Das Kleine Offizium ist jeden Tag gleich: Das Menü „Teil“ wählt die Hore. Wo keine Übersetzung gefunden wurde, steht das Latein noch einmal.	Le petit office est le même chaque jour : le menu Partie choisit l’heure. Là où aucune traduction n’a été trouvée, le latin est répété.	El oficio parvo es el mismo cada día: el menú Parte elige la hora. Donde no se halló traducción, se repite el latín.	Officium parvum idem est omni die: index Partium Horam eligit. Ubi nulla versio inventa est, Latina iterantur.	O ofício parvo é o mesmo todos os dias: o menu Parte escolhe a hora. Onde não se achou tradução, repete-se o latim.
+Lines in grey have no translation yet: the Latin is repeated.	Grau gesetzte Zeilen sind noch nicht übersetzt: der lateinische Text wird wiederholt.	Les lignes en gris ne sont pas encore traduites : le latin est répété.	Las líneas en gris aún no están traducidas: se repite el latín.	Versus colore cinereo nondum translati sunt: textus Latinus iteratur.	As linhas em cinza ainda não estão traduzidas: repete-se o latim.
+Monastic 1963 (Le Barroux)	Monastisch 1963 (Le Barroux)	Monastique 1963 (Le Barroux)	Monástico 1963 (Le Barroux)	Monasticum 1963 (Le Barroux)	Monástico 1963 (Le Barroux)
+Monastic	Monastisch	Monastique	Monástico	Monasticum	Monástico
+Carmelite	Karmelitisch	Carmélitain	Carmelita	Carmelitanus	Carmelita
+Carthusian	Kartäusisch	Cartusien	Cartujano	Carthusianus	Cartuxo
+Lyon	Lyon	Lyon	Lyon	Lugdunensis	Lyon
+Premonstratensian	Prämonstratensisch	Prémontré	Premonstratense	Praemonstratensis	Premonstratense
+Carmelite rite	Karmelitischer Ritus	Rite carmélitain	Rito carmelita	Ritus Carmelitanus	Rito carmelita
+Carthusian rite	Kartäuserritus	Rite cartusien	Rito cartujano	Ritus Carthusianus	Rito cartuxo
+Rite of Lyon	Ritus von Lyon	Rite lyonnais	Rito de Lyon	Ritus Lugdunensis	Rito de Lyon
+Premonstratensian rite	Prämonstratenserritus	Rite prémontré	Rito premonstratense	Ritus Praemonstratensis	Rito premonstratense

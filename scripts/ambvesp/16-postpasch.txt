@@ -1,0 +1,669 @@
+// Easter time after Low Sunday (Liber Vesperalis, 1939, pp. 323 ff.).
+// The weekdays are built on the weekday psalter (vesp-1 … vesp-6), with Hallelujah added to the psalm antiphons.
+§ Ad Vesperas tempore Paschali | Vespers of Easter time
+
+@def PF_HYMN
+@use HIC_EST
+@dv
+@enddef
+
+@def PS_O4
+# Oratio IV | Prayer IV
+[pd] Deus, qui nos fecisti paschalia festa celebrare: fac nos, quæsumus, in cælesti regno gaudere.
+--
+O God, who have made us keep the paschal feast, make us, we pray, rejoice in the kingdom of heaven.
+@enddef
+
+@def INCLINA
+# Psallenda I | Psallenda I
+Inclina ad me * aurem tuam, et salva me. Hallelujah, hallelujah, hallelujah.
+@use GPLA
+Inclina ad me aurem tuam, et salva me. Hallelujah, hallelujah, hallelujah.
+--
+Bow down Your ear * to me, and save me. Hallelujah, hallelujah, hallelujah.
+@use GPEN
+Bow down Your ear to me, and save me. Hallelujah, hallelujah, hallelujah.
+@enddef
+
+@def PF_RITU
+! Easter time: Hallelujah is added at the end of each psalm antiphon (“ritu paschali”).
+@enddef
+
+= vesp-pa1-f1 | Feria II hebd. I post Albas | Monday after Low Sunday | pp. 323–325 | day
+@base vesp-1
+@hall Psalmi Oratio_I
+@replace Hymnus
+@use PF_HYMN
+@end
+@replace Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Eructavit cor meum verbum bonum. * Hallelujah.
+℣. Lingua mea calamus scribæ velociter scribentis. * Hallelujah.
+--
+℟. My heart has uttered a good word. * Hallelujah.
+℣. My tongue is the pen of a scrivener that writes swiftly. * Hallelujah.
+@use PF_RITU
+@end
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Præsta, quæsumus, omnipotens Deus: ut hujus paschalis festivitatis mirabile sacramentum et temporalem nobis tranquillitatem tribuat, et vitam conferat sempiternam.
+--
+Grant, we pray, almighty God, that the wonderful mystery of this paschal feast may bestow on us peace in this life and bring us to life everlasting.
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_II
+@maghead
+! The antiphon is sung to the melody of “De Magnificat”.
+A Hallelujah, * hallelujah, hallelujah. | Hallelujah, * hallelujah, hallelujah.
+@mag
+@gp
+A Hallelujah, hallelujah, hallelujah. | Hallelujah, hallelujah, hallelujah.
+@ky
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Perfice, Domine, benignus in nobis paschalium munerum votiva commercia: ut, a terrenis affectibus liberati, ad cæleste desiderium transferamur.
+--
+Kindly complete in us, O Lord, the longed-for exchange of the paschal gifts: that, freed from earthly affections, we may be carried over to heavenly desire.
+@dv
+@end
+@replace Psallenda_(Responsorium_in_Baptisterio)
+# Responsorium in Baptisterio | Responsory at the Baptistery
+℟. Hallelujah. * Hallelujah.
+℣. Propter honorem nominis tui, Domine, libera nos, et propitius esto peccatis nostris. * Hallelujah.
+--
+℟. Hallelujah. * Hallelujah.
+℣. For the honour of Your name, O Lord, deliver us, and forgive us our sins. * Hallelujah.
+@dv
+@end
+@replace Oratio_III
+# Oratio III | Prayer III
+[pd] Da, quæsumus, omnipotens Deus: ut Ecclesia tua, et suorum firmitate membrorum, et nova semper fœcunditate lætetur.
+--
+Grant, we pray, almighty God, that Your Church may rejoice both in the steadfastness of her members and in an ever new fruitfulness.
+@end
+@replace Psalmi_versus_quatuor Oratio_IV
+# Psalmi versus quatuor | Four verses of a psalm
+A Miserere mei, Deus, miserere mei; * quoniam in te confidit anima mea. Hallelujah, hallelujah. | Have mercy on me, O God, have mercy on me: * for my soul trusts in You. Hallelujah, hallelujah.
+# Psalmus 56. | Psalm 56
+Et in umbra alarum tuarum sperabo, * donec transeat iniquitas.
+Clamabo ad Deum altissimum, * Deum, qui benefecit mihi.
+Misit de cælo, et liberavit me: * dedit in opprobrium conculcantes me.
+--
+And in the shadow of Your wings will I hope, * until iniquity pass away.
+I will cry to God the most high, * to God who has done good to me.
+He has sent from heaven and delivered me: * He has made them a reproach that trod upon me.
+@gp
+A Miserere mei, Deus, miserere mei; quoniam in te confidit anima mea. Hallelujah, hallelujah. | Have mercy on me, O God, have mercy on me: for my soul trusts in You. Hallelujah, hallelujah.
+@compl ben
+@dv
+@end
+@replace Oratio_IV
+# Oratio IV | Prayer IV
+[pd] Concede, quæsumus, omnipotens Deus: ut, qui paschalis festivitatis solemnia colimus, in tua semper sanctificatione vivamus.
+--
+Grant, we pray, almighty God, that we who keep the solemn feast of Easter may live ever in Your holiness.
+@dv
+@end
+
+= vesp-pa1-f2 | Feria III hebd. I post Albas | Tuesday after Low Sunday | pp. 326–327 | day
+@base vesp-2
+@hall Psalmi Oratio_I
+@replace Hymnus
+@use PF_HYMN
+@end
+@replace Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Cantate Domino * canticum novum. Hallelujah.
+℣. Cantate Domino, benedicite nomen ejus, bene nuntiate de die in diem. * Hallelujah.
+--
+℟. Sing to the Lord * a new canticle. Hallelujah.
+℣. Sing to the Lord and bless His name: show forth His salvation from day to day. * Hallelujah.
+@use PF_RITU
+@end
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Concede nobis, quæsumus, omnipotens Deus: ut, qui peccatorum nostrorum pondere premimur, a cunctis malis imminentibus per hæc paschalia festa liberemur.
+--
+Grant us, we pray, almighty God, that we who are weighed down by our sins may through this paschal feast be freed from all the evils that threaten us.
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_II
+@maghead
+A Magnificat * anima mea Dominum Deum: hallelujah, hallelujah, hallelujah. | My soul * magnifies the Lord God: hallelujah, hallelujah, hallelujah.
+@mag
+@gp
+A Magnificat anima mea Dominum Deum: hallelujah, hallelujah, hallelujah. | My soul magnifies the Lord God: hallelujah, hallelujah, hallelujah.
+@ky
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Deus, qui conspicis familiam tuam omni humana virtute destitui: paschali interveniente solemnitate, tui eam brachii protectione custodi.
+--
+O God, who see Your household deprived of all human strength: by the help of the paschal feast, guard it with the protection of Your arm.
+@dv
+@end
+@replace Psallenda_(Responsorium_in_Baptisterio)
+# Responsorium in Baptisterio | Responsory at the Baptistery
+℟. Hallelujah. * Hallelujah.
+℣. Laudate Dominum, quoniam bonus est psalmus. * Hallelujah.
+--
+℟. Hallelujah. * Hallelujah.
+℣. Praise the Lord, for a psalm is good. * Hallelujah.
+@dv
+@end
+@replace Oratio_III
+# Oratio III | Prayer III
+[pd] Deus, conditor totius creaturæ, famulos tuos, quos fonte baptismatis renovasti, quosque gratiæ tuæ plenitudine solidasti, in adoptionis tuæ sorte facias dignanter adscribi.
+--
+O God, maker of all creation, graciously grant that Your servants, whom You have renewed in the font of baptism and strengthened with the fulness of Your grace, may be written among Your adopted children.
+@end
+@replace Psalmi_versus_quatuor Oratio_IV
+# Psalmi versus quatuor | Four verses of a psalm
+! As on Easter Monday (p. 297).
+A Lætatus sum * in his quæ dicta sunt mihi: in domum Domini ibimus: hallelujah, hallelujah, hallelujah. | I rejoiced * at the things that were said to me: we shall go into the house of the Lord: hallelujah, hallelujah, hallelujah.
+# Psalmus 121. | Psalm 121 (first 4 verses)
+Lætatus sum in his quæ dicta sunt mihi: * in domum Domini ibimus.
+Stantes erant pedes nostri * in atriis tuis, Jerusalem.
+Jerusalem, quæ ædificatur ut civitas, * cujus participatio ejus in idipsum.
+Illuc enim ascenderunt tribus, tribus Domini, * testimonium Israel ad confitendum nomini Domini.
+--
+I rejoiced at the things that were said to me: * we shall go into the house of the Lord.
+Our feet were standing * in your courts, O Jerusalem.
+Jerusalem, which is built as a city, * which is compact together.
+For thither did the tribes go up, the tribes of the Lord: * the testimony of Israel, to praise the name of the Lord.
+@gp
+A Lætatus sum in his quæ dicta sunt mihi: in domum Domini ibimus: hallelujah, hallelujah, hallelujah. | I rejoiced at the things that were said to me: we shall go into the house of the Lord: hallelujah, hallelujah, hallelujah.
+@compl ben
+@dv
+@end
+@replace Oratio_IV
+# Oratio IV | Prayer IV
+[pd] Tribue, quæsumus, omnipotens Deus: ut illuc tendat christianæ devotionis affectus, ubi tecum est nostra substantia.
+--
+Grant, we pray, almighty God, that the love of Christian devotion may reach out to where our nature is with You.
+@dv
+@end
+
+= vesp-pa1-f3 | Feria IV hebd. I post Albas | Wednesday after Low Sunday | pp. 327–330 | day
+@base vesp-3
+@hall Psalmi Oratio_I
+@replace Hymnus
+@use PF_HYMN
+@end
+@replace Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Laudate Dominum * In chordis et organo. Hallelujah.
+℣. Laudate eum in tympano et choro: laudate eum. * In chordis et organo. Hallelujah.
+--
+℟. Praise the Lord * With strings and organs. Hallelujah.
+℣. Praise Him with timbrel and choir: praise Him. * With strings and organs. Hallelujah.
+@use PF_RITU
+@end
+@replace Oratio_I
+# Oratio I | Prayer I
+[qv] Omnipotens sempiterne Deus, qui resurgens a mortuis, passione cassata, potentiorem te tuis Discipulis reddidisti: concede propitius: ut nos quoque, Majestatis tuæ mysteria celebrantes, præsentiæ divinæ beneficia consequamur.
+--
+Almighty, everlasting God, who, rising from the dead when the Passion was ended, showed Yourself mightier to Your Disciples: mercifully grant that we also, keeping the mysteries of Your Majesty, may obtain the blessings of Your divine presence.
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_II
+@maghead
+A Quia fecit mihi * magna qui potens est: hallelujah. | Because He that is mighty * has done great things to me: hallelujah.
+@mag
+@gp
+A Quia fecit mihi magna qui potens est: hallelujah. | Because He that is mighty has done great things to me: hallelujah.
+@ky
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Deus, qui nos per paschalia festa lætificas: concede propitius: ut ea quæ devote agimus, te adjuvante, fideliter teneamus.
+--
+O God, who gladden us by the paschal feast: mercifully grant that what we devoutly do we may, by Your help, faithfully keep.
+@dv
+@end
+@replace Psallenda_(Responsorium_in_Baptisterio)
+# Responsorium in Baptisterio | Responsory at the Baptistery
+℟. Psallam Deo meo, * quamdiu fuero. Hallelujah, hallelujah.
+℣. Lauda, anima mea, Dominum: laudabo Dominum in vita mea, * quamdiu fuero. Hallelujah, hallelujah.
+--
+℟. I will sing to my God * as long as I shall be. Hallelujah, hallelujah.
+℣. Praise the Lord, O my soul: in my life I will praise the Lord, * as long as I shall be. Hallelujah, hallelujah.
+@dv
+@end
+@replace Oratio_III
+# Oratio III | Prayer III
+[pd] Da nobis, Domine, quæsumus: ut paschalia gaudia, quæ lætanter exequimur, perpetua virtute nos tueantur et salvent.
+--
+Grant us, O Lord, we pray, that the paschal joys which we gladly keep may guard and save us by their lasting power.
+@end
+@replace Psalmi_versus_quatuor Oratio_IV
+# Psalmi versus quatuor | Four verses of a psalm
+A Lauda, anima mea, Dominum: * laudabo Dominum in vita mea: hallelujah, hallelujah. | Praise the Lord, O my soul: * in my life I will praise the Lord: hallelujah, hallelujah.
+# Psalmus 145. | Psalm 145
+Nolite confidere in principibus, * neque in filiis hominum, in quibus non est salus.
+Exibit spiritus ejus, et revertetur in terram suam: * in illa die peribunt omnes cogitationes eorum.
+Beatus, cujus Deus Jacob adjutor ejus, spes ejus in Domino Deo ipsius: * qui fecit cælum et terram, mare et omnia, quæ in eis sunt.
+--
+Put not your trust in princes, * nor in the children of men, in whom there is no salvation.
+His spirit shall go forth, and he shall return into his earth: * in that day all their thoughts shall perish.
+Blessed is he who has the God of Jacob for his helper, whose hope is in the Lord his God: * who made heaven and earth, the sea, and all things that are in them.
+@gp
+A Lauda, anima mea, Dominum: laudabo Dominum in vita mea: hallelujah, hallelujah. | Praise the Lord, O my soul: in my life I will praise the Lord: hallelujah, hallelujah.
+@compl ben
+@dv
+@end
+@replace Oratio_IV
+# Oratio IV | Prayer IV
+[pd] Præsta, quæsumus, omnipotens Deus: ut nova proles Ecclesiæ sempiterna retributione percipiat, quod magnis est mysteriis assecuta.
+--
+Grant, we pray, almighty God, that the new offspring of the Church may receive in everlasting reward what it has gained by great mysteries.
+@dv
+@end
+
+= vesp-pa1-f4 | Feria V hebd. I post Albas | Thursday after Low Sunday | pp. 330–331 | day
+@base vesp-4
+@hall Psalmi Oratio_I
+@replace Hymnus
+@use PF_HYMN
+@end
+@replace Responsorium_in_choro Psalmi
+@copy vesp-pa1-f1 Responsorium_in_choro Psalmi
+@end
+@replace Oratio_I
+# Oratio I | Prayer I
+[qt] Deus, qui ad æternam vitam in Christi resurrectione nos reparas: erige nos ad consedentem ad dexteram tuam nostræ salutis Auctorem: ut, qui propter nos judicandus advenit, pro nobis judicaturus mitis adveniat.
+--
+O God, who in the resurrection of Christ restore us to eternal life: raise us up to the Author of our salvation, who sits at Your right hand: that He who came to be judged for our sake may come gently as our judge.
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_II
+@maghead
+A Recordare, * Domine, misericordiæ tuæ: hallelujah. | Remember, * O Lord, Your mercy: hallelujah.
+@mag
+@gp
+A Recordare, Domine, misericordiæ tuæ: hallelujah. | Remember, O Lord, Your mercy: hallelujah.
+@ky
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Concede, quæsumus, omnipotens Deus: ut festa paschalia, quæ venerando colimus, etiam vivendo teneamus.
+--
+Grant, we pray, almighty God, that the paschal feast which we keep with reverence we may also hold fast in our lives.
+@dv
+@end
+@replace Psallenda_(Responsorium_in_Baptisterio)
+# Responsorium in Baptisterio | Responsory at the Baptistery
+℟. Laudabo Dominum in vita mea: * Psallam Deo meo: hallelujah.
+℣. Suavis sit ei disputatio mea: ego vero delectabor in Domino. * Psallam Deo meo: hallelujah.
+--
+℟. I will praise the Lord in my life: * I will sing to my God: hallelujah.
+℣. Let my speech be acceptable to Him: but I will take delight in the Lord. * I will sing to my God: hallelujah.
+@dv
+@end
+@replace Oratio_III
+# Oratio III | Prayer III
+[pd] Deus, qui credentes in te populos gratiæ tuæ largitate multiplicas, respice propitius ad electionem nostram: ut, qui sacramento Baptismatis sunt renati, regni cælestis mereantur introitum.
+--
+O God, who by the bounty of Your grace multiply the peoples that believe in You, look kindly on those You have chosen: that they who are reborn in the sacrament of Baptism may be found worthy to enter the kingdom of heaven.
+@end
+@replace Psalmi_versus_quatuor Oratio_IV
+# Psalmi versus quatuor | Four verses of a psalm
+! As on Easter Friday (p. 316).
+A Laudate Dominum, * quoniam bonus est psalmus: Deo nostro jucunda sit laudatio. Hallelujah, hallelujah. | Praise the Lord, * because a psalm is good: to our God let praise be pleasant. Hallelujah, hallelujah.
+@ps 146:4
+@gp
+A Laudate Dominum, quoniam bonus est psalmus: Deo nostro jucunda sit laudatio. Hallelujah, hallelujah. | Praise the Lord, because a psalm is good: to our God let praise be pleasant. Hallelujah, hallelujah.
+@compl ben
+@dv
+@end
+@replace Oratio_IV
+# Oratio IV | Prayer IV
+[pd] Clementiam tuam supplices exoramus, omnipotens Deus: ut Ecclesiam tuam, quam sacro Baptismate renovare dignatus es, per hæc paschalia festa ad æternæ vitæ gaudia pervenire concedas.
+--
+We humbly beg Your mercy, almighty God, that You grant Your Church, which You have deigned to renew by holy Baptism, to come through this paschal feast to the joys of eternal life.
+@dv
+@end
+
+= vesp-pa1-f5 | Feria VI hebd. I post Albas | Friday after Low Sunday | pp. 331–332 | day
+@base vesp-5
+@hall Psalmi Oratio_I
+@replace Hymnus
+@use PF_HYMN
+@end
+@replace Responsorium_in_choro Psalmi
+@copy vesp-pa1-f2 Responsorium_in_choro Psalmi
+@end
+@replace Oratio_I
+# Oratio I | Prayer I
+[pd] Adesto, quæsumus, Domine, familiæ tuæ et dignanter impende: ut, quibus fidei gratiam contulisti, et coronam largiaris æternam.
+--
+Be present, we pray, O Lord, to Your household and graciously bestow on it: that to those on whom You have conferred the grace of faith You may also give the eternal crown.
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_II
+@copy vesp-pa1-f1 Canticum_B._M._V._(Luc._1) Oratio_II
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[qt] Deus, qui per Unigenitum tuum æternitatis nobis aditum, devicta morte, reserasti, perfice desiderium nostrum ex tua inspiratione conceptum: ut, in quo renati sumus, in ipso consortium resurrectionis habeamus.
+--
+O God, who through Your Only-begotten, having overcome death, have opened to us the gate of eternity: fulfil the desire You have inspired in us: that in Him in whom we are reborn we may have a share in the resurrection.
+@dv
+@end
+@replace Psallenda_(Responsorium_in_Baptisterio) Oratio_III
+@copy vesp-pa1-f2 Responsorium_in_Baptisterio Oratio_III
+@end
+@replace Oratio_III
+# Oratio III | Prayer III
+[qt] Deus, qui nobis paschalia festa annua celebritate concedis: fac nos unigeniti Filii tui Domini nostri resurrectionis gloriam misericorditer consequi.
+--
+O God, who grant us to keep the paschal feast each year: mercifully let us attain the glory of the resurrection of Your only-begotten Son, our Lord.
+@end
+@replace Psalmi_versus_quatuor Oratio_IV
+# Psalmi versus quatuor | Four verses of a psalm
+! As on Easter Thursday (p. 311).
+A Lauda, Jerusalem, Dominum: * lauda Deum tuum, Sion: hallelujah, hallelujah. | Praise the Lord, O Jerusalem: * praise your God, O Sion: hallelujah, hallelujah.
+@ps 147:4
+@gp
+A Lauda, Jerusalem, Dominum: lauda Deum tuum, Sion: hallelujah, hallelujah. | Praise the Lord, O Jerusalem: praise your God, O Sion: hallelujah, hallelujah.
+@compl ben
+@dv
+@end
+@replace Oratio_IV
+# Oratio IV | Prayer IV
+[qv] Solita, quæsumus, Domine, quos salvasti pietate custodi: ut, qui tua passione sunt redempti, tua resurrectione lætentur.
+--
+Keep, we pray, O Lord, with Your wonted kindness those whom You have saved: that they who were redeemed by Your Passion may rejoice in Your resurrection.
+@dv
+@end
+
+= vesp-pa1-sab | Sabbato ante Dominicam II post Pascha | Saturday before the Second Sunday after Easter | pp. 332–334 | day
+@base vesp-6
+@hall Psalmi Oratio_I
+@replace Hymnus
+@use PF_HYMN
+@end
+@replace Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Hallelujah, * hallelujah, * hallelujah.
+℣. Benedicam Dominum in omni tempore: semper laus ejus in ore meo. * Hallelujah.
+--
+℟. Hallelujah, * hallelujah, * hallelujah.
+℣. I will bless the Lord at all times: His praise shall be always in my mouth. * Hallelujah.
+@use PF_RITU
+@end
+@replace Oratio_I
+# Oratio I | Prayer I
+[pde] Omnipotens sempiterne Deus, quem, docente Spiritu Sancto, paterno nomine invocare præsumimus: effice in nobis filiorum corda fidelium: ut hæreditatem promissam mereamur ingredi per debitam servitutem.
+--
+Almighty, everlasting God, whom, taught by the Holy Spirit, we dare to call upon by the name of Father: make in us the hearts of faithful children: that by the service we owe we may deserve to enter the promised inheritance.
+@dv
+@end
+@replace Canticum_B._M._V._(Luc._1) Oratio_II
+@maghead
+! The antiphon is sung to the melody of “Sanctum Nomen”.
+A Hallelujah, * hallelujah, hallelujah, hallelujah. | Hallelujah, * hallelujah, hallelujah, hallelujah.
+@mag
+@gp
+A Hallelujah, hallelujah, hallelujah, hallelujah. | Hallelujah, hallelujah, hallelujah, hallelujah.
+@ky
+@dv
+@end
+@replace Oratio_II
+# Oratio II | Prayer II
+[pd] Præsta, quæsumus, omnipotens Deus: ut qui paschale sacramentum vera fide et devota mente exequimur, æternæ vitæ gaudia percipere mereamur.
+--
+Grant, we pray, almighty God, that we who keep the paschal mystery with true faith and devout mind may be found worthy to receive the joys of eternal life.
+@dv
+@end
+@replace Psallenda_(Responsorium_in_Baptisterio)
+# Responsorium in Baptisterio | Responsory at the Baptistery
+℟. Hallelujah. * Hallelujah.
+℣. Delectare in Domino, et dabit tibi petitiones cordis tui. * Hallelujah.
+--
+℟. Hallelujah. * Hallelujah.
+℣. Delight in the Lord, and He will give you the requests of your heart. * Hallelujah.
+@dv
+@end
+@replace Oratio_III
+# Oratio III | Prayer III
+[pd] Deus, innocentiæ restitutor et amator, erige ad te tuorum corda famulorum: ut, quos de infidelitatis tenebris liberasti, numquam a veritatis tuæ luce discedant.
+--
+O God, restorer and lover of innocence, raise to You the hearts of Your servants: that those whom You have freed from the darkness of unbelief may never depart from the light of Your truth.
+@end
+@replace Psalmi_versus_quatuor Oratio_IV
+# Psalmi versus quatuor | Four verses of a psalm
+! As on Easter Saturday (p. 319).
+A Exaudiat te Dominus * in die tribulationis: protegat te nomen Dei Jacob. Hallelujah, hallelujah, hallelujah. | May the Lord hear you * in the day of tribulation: may the name of the God of Jacob protect you. Hallelujah, hallelujah, hallelujah.
+@ps 19:4
+@gp
+A Exaudiat te Dominus in die tribulationis: protegat te nomen Dei Jacob. Hallelujah, hallelujah, hallelujah. | May the Lord hear you in the day of tribulation: may the name of the God of Jacob protect you. Hallelujah, hallelujah, hallelujah.
+@compl B
+@dv
+@end
+@replace Oratio_IV
+# Oratio IV | Prayer IV
+[pd] Tribue, quæsumus, Domine: ut, confessione tui nominis et sacro baptismate renovati, sempiternam beatitudinem consequamur.
+--
+Grant, we pray, O Lord, that, renewed by the confession of Your name and by holy baptism, we may attain everlasting happiness.
+@dv
+@end
+! From the Monday after the Second Sunday after Easter until Pentecost, when the Office is of the weekday, Vespers are said as in the week after Low Sunday (p. 337).
+
+= vesp-pa2-dom | Dominica II post Pascha | Second Sunday after Easter | pp. 334–337 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Hallelujah. * Magnificemus resurrectionem Salvatoris nostri. Hallelujah. | Hallelujah. * Let us magnify the resurrection of our Saviour. Hallelujah.
+@use HIC_EST
+@dv
+# Responsorium in choro | Responsory in choir
+! Sung by the notary.
+℟. Hymnum cantate nobis. Hallelujah. Quomodo cantabimus canticum Domini * in terra aliena? Hallelujah, hallelujah.
+℣. In salicibus in medio ejus suspendimus organa nostra; quia illic interrogaverunt nos qui captivos duxerunt nos. * In terra aliena? Hallelujah, hallelujah.
+--
+℟. Sing us a hymn. Hallelujah. How shall we sing the song of the Lord * in a strange land? Hallelujah, hallelujah.
+℣. On the willows in the midst thereof we hung up our instruments; for there they that led us into captivity asked us. * In a strange land? Hallelujah, hallelujah.
+@dv
+! The Sunday psalms “ritu paschali” (p. 3).
+@copy vesp-0 Psalmi Oratio
+@hall Psalmi Oratio_I
+# Oratio I | Prayer I
+[pd] Misericors Domine, fidelium tuorum consolator et doctor, auge in Ecclesia tua desideria quæ dedisti; et de intelligenda altitudine promissionum tuarum, sperantium in te corda confirma: ut omnes adoptionis filii lumen, quod nondum ostendis, fidei oculis incunctanter intueantur, et patienter exspectent.
+--
+Merciful Lord, comforter and teacher of Your faithful, increase in Your Church the desires You have given; and strengthen the hearts of those who hope in You to understand the height of Your promises: that all the children of adoption may look without wavering, with the eyes of faith, on the light You do not yet show, and wait for it with patience.
+@dv
+@maghead
+! The antiphon is sung to the melody of “Magnificemus, honoremus”.
+A Hallelujah, * hallelujah, hallelujah, hallelujah, hallelujah, hallelujah, hallelujah. | Hallelujah, * hallelujah, hallelujah, hallelujah, hallelujah, hallelujah, hallelujah.
+@mag
+@gp
+A Hallelujah, hallelujah, hallelujah, hallelujah, hallelujah, hallelujah, hallelujah. | Hallelujah, hallelujah, hallelujah, hallelujah, hallelujah, hallelujah, hallelujah.
+@ky
+@dv
+# Oratio II | Prayer II
+[pee] Deus, qui in Filii tui humilitate jacentem mundum erexisti, fidelibus tuis perpetuam concede lætitiam: ut, quos a perpetuæ mortis eripuisti casibus, gaudiis facias perfrui sempiternis.
+--
+O God, who by the humility of Your Son raised up a fallen world, grant Your faithful lasting gladness: that those whom You have snatched from the perils of everlasting death You may make to enjoy eternal joys.
+@dv
+@use INCLINA
+@compl A
+@dv
+# Oratio III | Prayer III
+[pd] Præsta, quæsumus, omnipotens Deus, spiritualibus gaudiis nos repleri: ut, quod actu gerimus, mente sectemur.
+--
+Grant, we pray, almighty God, that we may be filled with spiritual joys: that what we do in deed we may follow in mind.
+@dv
+# Psallenda II | Psallenda II
+Joannes præcursor * vidit Dominum et ait: Ecce Agnus Dei, ecce qui tollit peccatum mundi. Hallelujah, hallelujah.
+@use GPLA
+Joannes præcursor vidit Dominum et ait: Ecce Agnus Dei, ecce qui tollit peccatum mundi. Hallelujah, hallelujah.
+--
+John the forerunner * saw the Lord and said: Behold the Lamb of God, behold Him who takes away the sin of the world. Hallelujah, hallelujah.
+@use GPEN
+John the forerunner saw the Lord and said: Behold the Lamb of God, behold Him who takes away the sin of the world. Hallelujah, hallelujah.
+@compl B
+@dv
+@use PS_O4
+@dv
+@ky
+@tail
+
+= vesp-pa3-dom | Dominica III post Pascha | Third Sunday after Easter | pp. 337–338 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Hallelujah. * Meditabor in mandatis tuis, quæ dilexi nimis. Hallelujah. | Hallelujah. * I will meditate on Your commandments, which I have loved exceedingly. Hallelujah.
+@use HIC_EST
+@dv
+# Responsorium in choro | Responsory in choir
+℟. In voce cataractarum tuarum abyssus abyssum invocat. Memor ero tui, Domine, de terra Jordanis, ut desideret te anima mea. * Hallelujah.
+℣. Apud me oratio Deo vitæ meæ. Dicam Deo: Susceptor meus es. * Hallelujah.
+--
+℟. Deep calls on deep at the noise of Your floodgates. I will remember You, O Lord, from the land of Jordan, that my soul may long for You. * Hallelujah.
+℣. With me is prayer to the God of my life. I will say to God: You are my support. * Hallelujah.
+@dv
+! The Sunday psalms “ritu paschali” (p. 3).
+@copy vesp-0 Psalmi Oratio
+@hall Psalmi Oratio_I
+# Oratio I | Prayer I
+[pd] Deus, qui fidelium mentes unius efficis voluntatis, da populis tuis id amare quod præcipis, id desiderare quod promittis: ut inter mundanas varietates ibi nostra fixa sint corda, ubi vera sunt gaudia.
+--
+O God, who make the minds of the faithful to be of one will, grant Your peoples to love what You command and to desire what You promise: that amid the changes of this world our hearts may be fixed where true joys are.
+@dv
+@maghead
+! The antiphon is sung to the melody of “Magnificemus Christum Regem”.
+A Hallelujah, * hallelujah, hallelujah, hallelujah, hallelujah. | Hallelujah, * hallelujah, hallelujah, hallelujah, hallelujah.
+@mag
+@gp
+A Hallelujah, hallelujah, hallelujah, hallelujah, hallelujah. | Hallelujah, hallelujah, hallelujah, hallelujah, hallelujah.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Deus, qui misericordiæ januam fidelibus patere voluisti, respice in nos, et miserere nostri: ut qui voluntatis tuæ viam, te donante, sequimur, a vitæ numquam tramite deviemus.
+--
+O God, who willed the gate of mercy to stand open to the faithful, look on us and have mercy on us: that we who by Your gift follow the way of Your will may never stray from the path of life.
+@dv
+@use INCLINA
+@compl A
+@dv
+# Oratio III | Prayer III
+[pd] Tribue, quæsumus, omnipotens Deus: ut illuc redeat christianæ devotionis affectus, ubi tecum est nostra substantia.
+--
+Grant, we pray, almighty God, that the love of Christian devotion may return to where our nature is with You.
+@dv
+# Psallenda II | Psallenda II
+@use HALL_PSALL
+@compl B
+@dv
+@use PS_O4
+@dv
+@ky
+@tail
+
+= vesp-pa4-dom | Dominica IV post Pascha | Fourth Sunday after Easter | p. 339 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Hallelujah. * Dominus memor fuit nostri, et benedixit nos. Hallelujah, hallelujah. | Hallelujah. * The Lord has been mindful of us, and has blessed us. Hallelujah, hallelujah.
+@use HIC_EST
+@dv
+@copy vesp-pa2-dom Responsorium_in_choro Psalmi
+@copy vesp-0 Psalmi Oratio
+@hall Psalmi Oratio_I
+# Oratio I | Prayer I
+[pd] Deus, qui errantibus ut in viam possint redire justitiæ, veritatis tuæ lumen ostendis: da cunctis qui christiana professione censentur, et illa respuere, quæ huic inimica sunt nomini, et ea quæ sunt apta sectari.
+--
+O God, who show the light of Your truth to those who go astray, that they may return to the way of righteousness: grant to all who are counted Christians to reject what is contrary to that name, and to follow what befits it.
+@dv
+@maghead
+! As at First Vespers of Easter (p. 289), to the melody of “Sanctum Nomen”.
+A Hallelujah, * hallelujah, hallelujah, hallelujah. | Hallelujah, * hallelujah, hallelujah, hallelujah.
+@mag
+@gp
+A Hallelujah, hallelujah, hallelujah, hallelujah. | Hallelujah, hallelujah, hallelujah, hallelujah.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Actiones nostras, quæsumus, Domine, aspirando præveni et adjuvando prosequere: ut cuncta nostra operatio et oratio a te semper incipiat, et per te cœpta finiatur.
+--
+Go before our actions, we pray, O Lord, by Your inspiration, and follow them with Your help: that all our work and prayer may always begin from You, and, so begun, be ended through You.
+@dv
+@use INCLINA
+@compl A
+@dv
+# Oratio III | Prayer III
+[pee] Da, misericors Deus: ut in resurrectione Domini nostri Jesu Christi percipiamus veraciter portionem.
+--
+Grant, merciful God, that we may truly receive a share in the resurrection of our Lord Jesus Christ.
+@dv
+# Psallenda II | Psallenda II
+@use HALL_PSALL
+@compl B
+@dv
+@use PS_O4
+@dv
+@ky
+@tail
+
+= vesp-pa5-dom | Dominica V post Pascha | Fifth Sunday after Easter | pp. 340–341 | day
+@open
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Hallelujah. * Quis Deus magnus sicut Deus noster? Hallelujah. | Hallelujah. * Who is a great God like our God? Hallelujah.
+@use HIC_EST
+@dv
+@copy vesp-pa3-dom Responsorium_in_choro Psalmi
+@copy vesp-0 Psalmi Oratio
+@hall Psalmi Oratio_I
+# Oratio I | Prayer I
+[pd] Deus, qui hoc nobis confers gratia, ut justi ex impiis et beati efficiamur ex miseris, adesto operibus tuis, adesto muneribus: ut, quibus inest fidei justificatio, non desit perseverantiæ fortitudo.
+--
+O God, who by grace grant us to be made just from ungodly and blessed from wretched, stand by Your works, stand by Your gifts: that those who have the justification of faith may not lack the strength of perseverance.
+@dv
+@maghead
+! The antiphon is sung to the melody of “Fac Deus”.
+A Hallelujah, * hallelujah, hallelujah, hallelujah, hallelujah. | Hallelujah, * hallelujah, hallelujah, hallelujah, hallelujah.
+@mag
+@gp
+A Hallelujah, hallelujah, hallelujah, hallelujah, hallelujah. | Hallelujah, hallelujah, hallelujah, hallelujah, hallelujah.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Auxiliare, Domine, temporibus nostris: ut, tua nos ubique dextera protegente, et religionis integritas et christiani nominis securitas reparata consistat.
+--
+Help us, O Lord, in our times: that, Your right hand protecting us everywhere, both the soundness of religion and the safety of the Christian name may be restored and stand firm.
+@dv
+# Psallenda I | Psallenda I
+Qui sequitur me * non ambulat in tenebris, sed habebit lumen vitæ. Hallelujah.
+@use GPLA
+Qui sequitur me non ambulat in tenebris, sed habebit lumen vitæ. Hallelujah.
+--
+He that follows Me * walks not in darkness, but shall have the light of life. Hallelujah.
+@use GPEN
+He that follows Me walks not in darkness, but shall have the light of life. Hallelujah.
+@compl A
+@dv
+# Oratio III | Prayer III
+[pd] Adesto, quæsumus, Domine, familiæ tuæ et dignanter impende: ut, quibus fidei gratiam contulisti, et coronam largiaris æternam.
+--
+Be present, we pray, O Lord, to Your household and graciously bestow on it: that to those on whom You have conferred the grace of faith You may also give the eternal crown.
+@dv
+# Psallenda II | Psallenda II
+! Sung to the melody of “Vigilate”.
+@use HALL_PSALL
+@compl B
+@dv
+@use PS_O4
+@dv
+@ky
+@tail

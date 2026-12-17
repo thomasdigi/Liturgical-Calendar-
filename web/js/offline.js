@@ -13,6 +13,14 @@ let saving = null; // { cancelled }
 export function initOffline() {
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     navigator.serviceWorker.register('sw.js').catch(() => { /* offline use unavailable; the app still works */ });
+    // Once the page is open and the browser idle, the rest of the app is saved for use without a connection
+    // (not on a connection that asks to save data).
+    if (!navigator.connection?.saveData) {
+      navigator.serviceWorker.ready.then((reg) => {
+        const idle = window.requestIdleCallback ?? ((f) => setTimeout(f, 3000));
+        setTimeout(() => idle(() => reg.active?.postMessage('warm'), { timeout: 10000 }), 5000);
+      }).catch(() => {});
+    }
   }
   window.addEventListener('beforeinstallprompt', (e) => {
     e.preventDefault();

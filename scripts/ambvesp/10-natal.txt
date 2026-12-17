@@ -1,0 +1,856 @@
+// The Christmas season: the saints of the octave (Liber Vesperalis, 1939, pp. 99 ff.).
+§ Ad Vesperas tempore Nativitatis | Vespers of the Christmas season
+
+@def STEPH_PSALL
+# Psallenda | Psallenda
+Stephanus * est plenus gratia, et virtute: faciens signa, et prodigia magna in populo.
+@use GPLA
+Stephanus est plenus gratia, et virtute: faciens signa, et prodigia magna in populo.
+--
+Stephen * was full of grace and of power, and did signs and great wonders among the people.
+@use GPEN
+Stephen was full of grace and of power, and did signs and great wonders among the people.
+@enddef
+@def STEPH_OR4
+[qt] Da nobis, quæsumus, Domine, imitari quod colimus: ut discamus inimicos diligere, quia ejus natalitia celebramus, qui novit etiam pro persecutoribus exorare Dominum nostrum Jesum Christum Filium tuum.
+--
+Grant us, we pray, O Lord, to imitate what we honour, that we may learn to love our enemies; for we keep the birthday of him who knew how to pray even for his persecutors to our Lord Jesus Christ, Your Son.
+@enddef
+@def JUSTI
+# Psallenda | Psallenda
+Justi et Sancti * in Domino gaudete; vos elegit Dominus hæreditatem sibi.
+@use GPLA
+Justi et Sancti in Domino gaudete; vos elegit Dominus hæreditatem sibi.
+--
+Rejoice in the Lord, * you just and holy ones; the Lord has chosen you for His inheritance.
+@use GPEN
+Rejoice in the Lord, you just and holy ones; the Lord has chosen you for His inheritance.
+@enddef
+
+@def JOHN_PSALL
+# Psallenda | Psallenda
+Non moriar, * sed vivam, et enarrabo opera Domini.
+@use GPLA
+Non moriar, sed vivam, et enarrabo opera Domini.
+--
+I shall not die, * but live, and shall declare the works of the Lord.
+@use GPEN
+I shall not die, but live, and shall declare the works of the Lord.
+@enddef
+@def JOHN_OR4
+[pd] Beati Evangelistæ Joannis, quæsumus, omnipotens Deus, precibus adjuvemur: ut quod possibilitas nostra non obtinet, ejus nobis intercessione donetur.
+--
+May we be helped, we pray, almighty God, by the prayers of blessed John the Evangelist: that what our own power cannot obtain may be given us by his intercession.
+@enddef
+
+= vesp-s1226 | In Festo S. Stephani Protomartyris | St Stephen, the first Martyr | pp. 99–104 | eve
+@open
+! These Vespers are said on Christmas Day, after the Vespers of Christmas (p. 98).
+@use LUC_EXORTUM
+@dv
+# Antiphona in choro | Antiphon in choir
+A Domine, sine causa tradiderunt morti animam meam, et miserunt super me lapides. | O Lord, without cause they have delivered my soul to death, and have cast stones upon me.
+@dv
+# Hymnus | The Hymn
+Luci cruento Martyrum
+Novum canamus canticum,
+Quod dulce sit psallentibus,
+Opem ferat credentibus.
+Dicamus hymnum supplices,
+Palmas canendo militis,
+Qui primus inter Martyres
+Christi secutus est crucem.
+Aris dicant Apostoli
+Dei probatum laudibus:
+Ut signa mortis conterens
+Ferret coronas nominis.
+O præferenda gloria!
+O nobilis victoria!
+Levita fuso cælicas
+Rigat cruore laureas.
+Sancto repletus Spiritu,
+Vultuque compar Angelis,
+Jesu fidem dum nunciat,
+Emit triumphum sanguine.
+Ut lætus axem suspicit,
+Videt Patrem cum Filio,
+Monstrans in astris vivere,
+Quem plebs volebat perdere.
+At tota saxis durior
+Judæa, saxa conjicit,
+Simul sepulcro et funeri
+Datura Christi militem.
+Levita gaudens vertice
+Ictus furentes excipit:
+Rogansque Numen jugiter,
+Ad astra mittit spiritum.
+@use HYMN_END_LA
+--
+For the blood-red day of the Martyr
+Let us sing a new song,
+That may be sweet to those who sing it
+And bring help to those who believe.
+Let us humbly sing a hymn,
+Singing the palms of the soldier
+Who first among the Martyrs
+Followed the cross of Christ.
+Let the Apostles at the altars tell
+Of him whom God approved with praise:
+How, crushing the tokens of death,
+He bore the crown of his name.
+O glory above all to be sought!
+O noble victory!
+With his blood poured out the Levite
+Waters the laurels of heaven.
+Filled with the Holy Spirit,
+And in his face like the Angels,
+While he proclaims faith in Jesus,
+He buys the triumph with his blood.
+As he looks up gladly to the sky,
+He sees the Father with the Son,
+And shows that He lives among the stars
+Whom the people wished to destroy.
+But all Judea, harder than stones,
+Hurls the stones,
+To give the soldier of Christ
+At once to burial and to death.
+The Levite, rejoicing, takes on his head
+The raging blows,
+And, praying to God without ceasing,
+Sends his spirit to the stars.
+@use HYMN_END_EN
+@dv
+# Responsorium in choro | Responsory in choir
+! Sung by the deacon (“a Diacono”).
+℟. Coronam gloriæ ponam super caput ejus, dicit Dominus: et induam illum stola candida; quia servavit mandata mea: * Et propter nomen meum effusus est sanguis ejus in terra.
+℣. Manus enim mea auxiliabitur ei, et brachium sanctum meum confortabit eum. * Et propter nomen meum effusus est sanguis ejus in terra.
+--
+℟. I will set a crown of glory upon his head, says the Lord, and clothe him in a white robe, because he has kept my commandments: * And for my name's sake his blood was poured out upon the earth.
+℣. For my hand shall help him, and my holy arm shall strengthen him. * And for my name's sake his blood was poured out upon the earth.
+# Psalmi | The Psalms
+A Coronavit te * Dominus corona justitiæ: et dedit tibi nomen sanctum gloriæ. | The Lord * has crowned you with a crown of justice, and has given you a holy name of glory.
+@ps 114
+@ps 133
+@ps 116
+@gp
+A Coronavit te Dominus corona justitiæ: et dedit tibi nomen sanctum gloriæ. | The Lord has crowned you with a crown of justice, and has given you a holy name of glory.
+@ky
+@dv
+# Oratio I | Prayer I
+[qt] Omnipotens, sempiterne Deus, qui primitias Martyrum in sancti Levitæ Stephani sanguine dedicasti: tribue, quæsumus: ut pro nobis intercessor existat, qui pro suis etiam persecutoribus exoravit Dominum nostrum Jesum Christum Filium tuum.
+--
+Almighty, everlasting God, who consecrated the first-fruits of the Martyrs in the blood of the holy Levite Stephen: grant, we pray, that he may stand as intercessor for us, who prayed even for his persecutors to our Lord Jesus Christ, Your Son.
+A Calicem * salutaris accipiam: et nomen Domini invocabo. | I will take * the chalice of salvation, and I will call upon the name of the Lord.
+@ps 115
+@gp
+A Calicem salutaris accipiam: et nomen Domini invocabo. | I will take the chalice of salvation, and I will call upon the name of the Lord.
+@ky
+@dv
+# Oratio II | Prayer II
+[pe] Da, quæsumus, omnipotens Deus: ut beati Protomartyris tui Stephani, post Nativitatem Domini nostri Jesu Christi, solemnia recensentes, et meritis ipsius protegamur, et precibus adjuvemur.
+--
+Grant, we pray, almighty God, that we who keep the feast of Your blessed first Martyr Stephen after the Nativity of our Lord Jesus Christ may be both protected by his merits and helped by his prayers.
+@dv
+@maghead
+A Coronam gloriæ * ponam super caput ejus. | A crown of glory * I will set upon his head.
+@mag
+@gp
+A Coronam gloriæ ponam super caput ejus. | A crown of glory I will set upon his head.
+@ky
+@dv
+# Oratio III | Prayer III
+[pd] Ministrantium tibi, Deus eruditor et rector, qui Ecclesiæ tuæ primordia beati Levitæ Stephani ministerio et pretioso martyrii sanguine decorasti: da, quæsumus: ut, in excessu nostro veniam consequentes, mereamur exemplis ejus imbui, et intercessionibus adjuvari.
+--
+O God, Teacher and Ruler of those who serve You, who adorned the beginnings of Your Church with the ministry of the blessed Levite Stephen and the precious blood of his martyrdom: grant, we pray, that, obtaining pardon for our transgressions, we may be found worthy to be formed by his example and helped by his intercession.
+@dv
+@use STEPH_PSALL
+
+@use SANCTI_TUI
+@dv
+# Oratio IV | Prayer IV
+@use STEPH_OR4
+@dv
+# Commemoratio omnium Sanctorum Martyrum | Commemoration of all the holy Martyrs
+@use JUSTI
+
+@use SANCTI_TUI
+@dv
+# Oratio | Prayer
+[pd] Deus, qui glorificaris in concilio Omnium Sanctorum Martyrum tuorum: respice ad preces humilitatis nostræ: ut, quorum solemnia celebramus, eorum precibus adjuvari mereamur.
+--
+O God, who are glorified in the assembly of all Your holy Martyrs: look upon the prayers of our lowliness, that we may be found worthy to be helped by the prayers of those whose feast we keep.
+@dv
+@ky
+@tail
+
+= vesp-s1227 | In Festo S. Joannis Apost. et Evang. | St John, Apostle and Evangelist | pp. 104–109 | eve
+@open
+! These Vespers are said on 26 December, after the Vespers of Christmas (p. 104).
+@use LUC_EXORTUM
+@dv
+# Antiphona in choro | Antiphon in choir
+A In principio * erat Verbum, et Verbum erat apud Deum, hallelujah; et Deus erat Verbum, hallelujah: hoc erat in principio apud Deum, hallelujah. | In the beginning * was the Word, and the Word was with God, alleluia; and the Word was God, alleluia: the same was in the beginning with God, alleluia.
+@dv
+# Hymnus | The Hymn
+Audi, beata Seraphim,
+Tecumque noster æmulis
+Chorus resultet canticis:
+Hic est, quem Jesus diligit.
+Qui dum Magistri in pectore
+Somno recumbit mystico,
+Quiescit instar Angeli,
+Dei fruens amplexibus.
+Hic discit, ante sæcula
+Natum unde Verbum prodeat,
+Sinumque Matris impleat,
+Sinum Patris non deserens.
+Felix Joannes, conferas
+Nunc clara Thabor culmina
+Cum dulci Jesu pectore,
+Et narra ubi plus gaudeas.
+Jam te Mariæ filium
+In monte Christus noncupat,
+Suoque suetum pectori
+In corde Matris collocat.
+Cui te, Joannes, comparem?
+Divina vox te parturit;
+Ex ore Verbi nasceris
+Alter Mariæ Filius.
+O virgo dignus Virgine!
+Successor alti nominis,
+Custos Mariæ et filius,
+Tanto nec impar muneri.
+Nunc ergo, fili Virginis,
+Mariæ adauge filios;
+Sinusque Jesu conscie,
+Nos conde Christi in pectore.
+@use HYMN_END_LA
+--
+Hear, O blessed Seraphim,
+And let our choir with you
+Resound in songs that vie with yours:
+This is he whom Jesus loves.
+While on the breast of the Master
+He lies in mystic sleep,
+He rests like an Angel,
+Enjoying the embrace of God.
+Here he learns whence the Word
+Was born before the ages,
+And how He fills His Mother's bosom
+Without leaving the bosom of the Father.
+Happy John, compare now
+The bright heights of Thabor
+With the sweet breast of Jesus,
+And tell us where you rejoice the more.
+Now on the mount Christ names you
+The son of Mary,
+And, used to resting on His own breast,
+He places you in His Mother's heart.
+To whom, O John, shall I compare you?
+A divine voice brings you to birth;
+From the mouth of the Word you are born
+A second son of Mary.
+O virgin worthy of the Virgin!
+Heir of a lofty name,
+Guardian and son of Mary,
+And not unequal to so great a charge.
+Now therefore, son of the Virgin,
+Increase the sons of Mary;
+And you who know the heart of Jesus,
+Hide us in the breast of Christ.
+@use HYMN_END_EN
+@dv
+# Responsorium in choro | Responsory in choir
+! Sung by the deacon (“a Diacono”).
+℟. Hic est Discipulus, qui dignus fuit esse inter secreta Dei; ipse solus meruit divina inspiratione dicere: In principio erat Verbum, et Verbum erat apud Deum. * Et Deus erat Verbum.
+℣. Misit Deus Verbum suum: Verbum caro factum est, et habitavit in nobis; et de plenitudine ejus nos omnes accepimus, gratiam pro gratia. * Et Deus erat Verbum.
+--
+℟. This is the Disciple who was found worthy to be among the secrets of God; he alone was found worthy to say by divine inspiration: In the beginning was the Word, and the Word was with God. * And the Word was God.
+℣. God sent His Word: the Word was made flesh, and dwelt among us; and of His fulness we all have received, grace for grace. * And the Word was God.
+# Psalmi | The Psalms
+A Hic est discipulus, * qui dignus fuit esse inter secreta Dei. | This is the disciple * who was found worthy to be among the secrets of God.
+@ps 114
+@ps 133
+@ps 116
+@gp
+A Hic est discipulus, qui dignus fuit esse inter secreta Dei. | This is the disciple who was found worthy to be among the secrets of God.
+@ky
+@dv
+# Oratio I | Prayer I
+[pe] Deus, qui, per os beati Apostoli tui Joannis Evangelistæ, Verbi tui nobis arcana revelasti: præsta, quæsumus: ut, quod ille nostris auribus excellenter infudit, intelligentiæ competentis eruditione capiamus.
+--
+O God, who by the mouth of Your blessed Apostle John the Evangelist have revealed to us the hidden things of Your Word: grant, we pray, that what he so excellently poured into our ears we may grasp with fitting understanding.
+A Principium * verborum tuorum veritas. | The beginning * of Your words is truth.
+@ps 118:153-160
+@gp
+A Principium verborum tuorum veritas. | The beginning of Your words is truth.
+@ky
+@dv
+# Oratio II | Prayer II
+[qdt] Præsta, quæsumus, omnipotens Deus: ut Verbum Caro factum, quod beatus Joannes Evangelista prædicavit, per hoc sui mysterium habitet semper in nobis.
+--
+Grant, we pray, almighty God, that the Word made Flesh, whom blessed John the Evangelist preached, may by this His mystery dwell in us for ever.
+@dv
+@maghead
+A Sic * eum volo manere donec venio. | So * I will have him to remain till I come.
+@mag
+@gp
+A Sic eum volo manere donec venio. | So I will have him to remain till I come.
+@ky
+@dv
+# Oratio III | Prayer III
+[pd] Ecclesiam tuam, quæsumus, Domine, benignus illustra: ut Apostoli tui Joannis Evangelistæ illuminata doctrinis, ad dona perveniat sempiterna.
+--
+In Your kindness, O Lord, we pray, enlighten Your Church: that, taught by the teaching of Your Apostle John the Evangelist, she may come to the everlasting gifts.
+@dv
+@use JOHN_PSALL
+
+@use SANCTI_TUI
+@dv
+# Oratio IV | Prayer IV
+@use JOHN_OR4
+@dv
+# Commemoratio S. Stephani | Commemoration of St Stephen
+@use STEPH_PSALL
+
+@use SANCTI_TUI
+@dv
+# Oratio | Prayer
+@use STEPH_OR4
+@dv
+# Commemoratio omnium Sanctorum Martyrum | Commemoration of all the holy Martyrs
+@use JUSTI
+
+@use SANCTI_TUI
+@dv
+# Oratio | Prayer
+[pd] Præsta, quæsumus, omnipotens Deus: ut non desinant Sancti tui pro nostris tibi supplicare peccatis, a quibus voluisti pro peccatoribus exorari.
+--
+Grant, we pray, almighty God, that Your Saints may never cease to pray to You for our sins, they by whom You have willed to be entreated for sinners.
+@dv
+@ky
+@tail
+
+@def NESCIENS
+# Commemoratio de Nativitate | Commemoration of the Nativity
+# Psallenda | Psallenda
+Nesciens * Mater Virgo virum, peperit sine dolore Salvatorem sæculorum: ipsum Regem Angelorum sola Virgo lactitabat ubera de cælo plena.
+@use GPLA
+Nesciens Mater Virgo virum, peperit sine dolore Salvatorem sæculorum: ipsum Regem Angelorum sola Virgo lactitabat ubera de cælo plena.
+--
+Knowing not man, * the Virgin Mother brought forth without pain the Saviour of the ages: the Virgin alone gave suck to the very King of Angels, from breasts filled by heaven.
+@use GPEN
+Knowing not man, the Virgin Mother brought forth without pain the Saviour of the ages: the Virgin alone gave suck to the very King of Angels, from breasts filled by heaven.
+@compl B
+@dv
+# Oratio | Prayer
+[qt] Omnipotens, sempiterne Deus, qui in Filii tui Domini nostri Jesu Christi Nativitate tribuisti totius religionis initium perfectionemque constare: da nobis, quæsumus, in ejus portione censeri, in quo totius salutis humanæ summa consistit.
+--
+Almighty, everlasting God, who willed that the beginning and the fulness of all religion should stand in the Nativity of Your Son our Lord Jesus Christ: grant us, we pray, to be counted as His portion, in whom the whole sum of man's salvation consists.
+@enddef
+
+= vesp-s1228 | In Natali SS. Innocentum Martyrum | The Holy Innocents, Martyrs | pp. 109–114 | eve
+@open
+! These Vespers are said on 27 December. In the cathedral and in churches that keep notable relics of the Holy Innocents, First and Second Vespers of the Innocents are said (pp. 114–116); they are not given here.
+# Lucernarium | Lucernarium
+℟. In lumine vultus tui, Domine, Sancti tui ambulabunt: * Et in nomine tuo exultabunt.
+℣. Quoniam gloria virtutis eorum tu es. * Et in nomine tuo exultabunt.
+℟. In lumine vultus tui, Domine, Sancti tui ambulabunt: et in nomine tuo exultabunt.
+--
+℟. In the light of Your countenance, O Lord, Your Saints shall walk: * And in Your name they shall rejoice.
+℣. For You are the glory of their strength. * And in Your name they shall rejoice.
+℟. In the light of Your countenance, O Lord, Your Saints shall walk: and in Your name they shall rejoice.
+@dv
+# Antiphona in choro | Antiphon in choir
+A A bimatu * et infra occidit multos pueros Herodes propter Dominum. | From two years old * and under Herod slew many children because of the Lord.
+@dv
+@copy vesp-nat1 Hymnus Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Misit Herodes rex ad perdendum Puerum. * Et non invenerunt eum: quia nuncius Domini apparuit Joseph, dicens: Vade in Ægyptum.
+℣. Ex Ægypto vocavi Filium meum; defuncti sunt enim qui quærebant animam pueri. * Et non invenerunt eum: quia nuncius Domini apparuit Joseph, dicens: Vade in Ægyptum.
+--
+℟. King Herod sent to destroy the Child. * And they found Him not: for the messenger of the Lord appeared to Joseph, saying: Go into Egypt.
+℣. Out of Egypt have I called my Son; for they are dead that sought the life of the child. * And they found Him not: for the messenger of the Lord appeared to Joseph, saying: Go into Egypt.
+# Psalmi | The Psalms
+A Innocentes * et recti adhæserunt mihi, quia sustinui te, Domine. | The innocent * and the upright have adhered to me, because I have waited on You, O Lord.
+@ps 24
+@ps 133
+@ps 116
+@gp
+A Innocentes et recti adhæserunt mihi, quia sustinui te, Domine. | The innocent and the upright have adhered to me, because I have waited on You, O Lord.
+@ky
+@dv
+# Oratio I | Prayer I
+[pd] Lætetur, quæsumus, Domine, Ecclesia tua de tuorum celebritate Infantum, et misericordiæ tuæ jugiter experiatur effectum: quo et fragilitas humana subsistat, et divina supplicantibus redemptio non negetur.
+--
+May Your Church rejoice, we pray, O Lord, in the feast of Your Infants, and ever know the working of Your mercy: by which human frailty may stand firm, and divine redemption may not be denied to those who pray.
+A Sagittæ parvulorum * factæ sunt plagæ eorum. | The arrows of children * are their wounds.
+@ps 63
+@gp
+A Sagittæ parvulorum factæ sunt plagæ eorum. | The arrows of children are their wounds.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Tribue, quæsumus, omnipotens Deus: ut Innocentum sinceritatem possimus imitari, quorum tibi dicatam veneramur infantiam.
+--
+Grant, we pray, almighty God, that we may imitate the guilelessness of the Innocents, whose infancy, given to You, we venerate.
+@dv
+@maghead
+A Maria autem * conservabat omnia verba hæc, conferens in corde suo. | But Mary * kept all these words, pondering them in her heart.
+@mag
+@gp
+A Maria autem conservabat omnia verba hæc, conferens in corde suo. | But Mary kept all these words, pondering them in her heart.
+@ky
+@dv
+# Oratio III | Prayer III
+[qv] Adesto, Domine, supplicationibus nostris: ut populus tuus, qui, te factore, conditus, teque est reparatus auctore, te etiam jugiter operante salvetur.
+--
+Be present, O Lord, to our prayers: that Your people, who were made by You as their Maker and restored by You as their Author, may also be saved by Your unceasing work.
+@dv
+@def VOX_RAMA
+# Psallenda | Psallenda
+Vox in Rama * audita est, fletus et ululatus: Rachel plorans filios suos, noluit consolari, quia non sunt.
+@use GPLA
+Vox in Rama audita est, fletus et ululatus: Rachel plorans filios suos, noluit consolari, quia non sunt.
+--
+A voice in Rama * was heard, weeping and lamentation: Rachel bewailing her children, and would not be comforted, because they are not.
+@use GPEN
+A voice in Rama was heard, weeping and lamentation: Rachel bewailing her children, and would not be comforted, because they are not.
+@enddef
+@use VOX_RAMA
+
+@use SANCTI_TUI
+@dv
+# Oratio IV | Prayer IV
+[pd] Deus, cujus hodierna die præconium Innocentes Martyres, non loquendo, sed moriendo confessi sunt: omnia in nobis vitiorum mala mortifica: ut fidem tuam, quam lingua nostra loquitur, etiam moribus vita fateatur.
+--
+O God, whose praise the Innocent Martyrs this day proclaimed not by speaking but by dying: put to death in us all the evils of vice, that our life may confess by its conduct the faith in You which our tongue speaks.
+@dv
+@use NESCIENS
+@dv
+# Commemoratio S. Joannis Evangelistæ | Commemoration of St John the Evangelist
+@use JOHN_PSALL
+
+@use SANCTI_TUI
+@dv
+# Oratio | Prayer
+@use JOHN_OR4
+@dv
+@ky
+@tail
+
+@def GAUDEAMUS
+# Commemoratio de Nativitate | Commemoration of the Nativity
+# Psallenda | Psallenda
+Gaudeamus * omnes fideles: Salvator noster natus est in mundo; hodie processit proles magnifici germinis, et perseverans pudor virginitatis.
+@use GPLA
+Gaudeamus omnes fideles: Salvator noster natus est in mundo; hodie processit proles magnifici germinis, et perseverans pudor virginitatis.
+--
+Let us all rejoice, * you faithful: our Saviour is born into the world; today has come forth the offspring of a glorious stock, and the purity of virginity remains.
+@use GPEN
+Let us all rejoice, you faithful: our Saviour is born into the world; today has come forth the offspring of a glorious stock, and the purity of virginity remains.
+@compl B
+@dv
+# Oratio | Prayer
+[qt] Deus, qui humanæ substantiæ dignitatis tuæ gratiam contulisti: da nobis Jesu Christi Filii tui divinitatis esse consortes, qui fragilitatis nostræ dignatus est fieri particeps.
+--
+O God, who bestowed on human nature the grace of Your own dignity: grant us to be sharers in the divinity of Jesus Christ Your Son, who deigned to become partaker of our frailty.
+@enddef
+@def ADESTO_OR
+[qv] Adesto, Domine, supplicationibus nostris: ut populus tuus, qui, te factore, conditus, teque est reparatus auctore, te etiam jugiter operante salvetur.
+--
+Be present, O Lord, to our prayers: that Your people, who were made by You as their Maker and restored by You as their Author, may also be saved by Your unceasing work.
+@enddef
+@def OMNIP_NAT_OR
+[qt] Omnipotens, sempiterne Deus, qui in Filii tui Domini nostri Jesu Christi Nativitate tribuisti totius religionis initium perfectionemque constare: da nobis, quæsumus, in ejus portione censeri, in quo totius salutis humanæ summa consistit.
+--
+Almighty, everlasting God, who willed that the beginning and the fulness of all religion should stand in the Nativity of Your Son our Lord Jesus Christ: grant us, we pray, to be counted as His portion, in whom the whole sum of man's salvation consists.
+@enddef
+@def ECCE_SACERDOS
+# Psallenda | Psallenda
+Ecce Sacerdos magnus, * qui in diebus suis placuit Deo, et inventus est justus.
+@use GPLA
+Ecce Sacerdos magnus, qui in diebus suis placuit Deo, et inventus est justus.
+--
+Behold a great Priest, * who in his days pleased God, and was found just.
+@use GPEN
+Behold a great Priest, who in his days pleased God, and was found just.
+@enddef
+@def THOMAS_OR
+[pd] Præsta, quæsumus, omnipotens Deus: ut, qui gloriosum Martyrem tuum Thomam fortem in sua confessione cognovimus, pium apud te in nostra intercessione sentiamus.
+--
+Grant, we pray, almighty God, that we who have known Your glorious Martyr Thomas to be steadfast in his confession may find him loving in his intercession for us with You.
+@enddef
+
+= vesp-s1229 | In Festo S. Thomæ Cantuariensis, Episc. et Mart. | St Thomas of Canterbury, Bishop and Martyr | pp. 116–120 | eve
+@open
+! These Vespers are said on 28 December (p. 116).
+@use LUC_EXORTUM
+@dv
+# Antiphona in choro | Antiphon in choir
+A Lætabitur justus * in Domino, et sperabit in eo, et laudabuntur omnes recti corde. | The just shall rejoice * in the Lord, and shall hope in Him, and all the upright in heart shall be praised.
+@dv
+@copy vesp-nat1 Hymnus Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Verbum misit in Jacob, et auditum est in Israel: * Ecce Dominus noster, quem expectabamus, advenit.
+℣. Dicite pusillanimes: confortamini, et jam nolite timere: * Ecce Dominus noster, quem expectabamus, advenit.
+--
+℟. He sent a word into Jacob, and it was heard in Israel: * Behold, our Lord, for whom we waited, has come.
+℣. Say to the faint-hearted: take courage, and fear no more: * Behold, our Lord, for whom we waited, has come.
+# Psalmi | The Psalms
+A Posuisti, * Domine, in capite ejus coronam de lapide pretioso. | You have set, * O Lord, on his head a crown of precious stones.
+@ps 20
+@ps 133
+@ps 116
+@gp
+A Posuisti, Domine, in capite ejus coronam de lapide pretioso. | You have set, O Lord, on his head a crown of precious stones.
+@ky
+@dv
+# Oratio I | Prayer I
+[pd] Deus, pro cujus Ecclesia gloriosus Pontifex Thomas gladiis impiorum occubuit: præsta, quæsumus: ut omnes, qui ejus implorant auxilium, petitionis suæ salutarem consequantur effectum.
+--
+O God, for whose Church the glorious Bishop Thomas fell by the swords of the wicked: grant, we pray, that all who implore his help may obtain the saving fruit of their petition.
+A Lætabitur justus * in Domino, et sperabit in eo. | The just shall rejoice * in the Lord, and shall hope in Him.
+@ps 63
+@gp
+A Lætabitur justus in Domino, et sperabit in eo. | The just shall rejoice in the Lord, and shall hope in Him.
+@ky
+@dv
+# Oratio II | Prayer II
+@use THOMAS_OR
+@dv
+@use BEATA
+@ky
+@dv
+# Oratio III | Prayer III
+[pe] Deus, qui es mundi creator et rector, da nobis in hac die Incarnationis Verbi et partus sacræ Mariæ Virginis pium celebrare consortium: ut, qui per tuam gratiam sunt redempti, tua sint protectione securi.
+--
+O God, Creator and Ruler of the world, grant us on this day of the Incarnation of the Word and of the child-bearing of the holy Virgin Mary to keep a loving fellowship: that those who have been redeemed by Your grace may be safe under Your protection.
+@dv
+# Psallenda | Psallenda
+Lex Dei ejus * in corde ipsius, et non supplantabuntur gressus ejus.
+@use GPLA
+Lex Dei ejus in corde ipsius, et non supplantabuntur gressus ejus.
+--
+The law of his God * is in his heart, and his steps shall not be supplanted.
+@use GPEN
+The law of his God is in his heart, and his steps shall not be supplanted.
+
+@use SANCTI_TUI
+@dv
+# Oratio IV | Prayer IV
+[pd] Præsta nobis, quæsumus, Domine, Beati Thomæ Pontificis et Martyris tui precibus adjuvari: ut quod præsentibus celebramus officiis, perpetuæ salvationis gaudiis assequamur.
+--
+Grant us, we pray, O Lord, to be helped by the prayers of blessed Thomas, Your Bishop and Martyr: that what we celebrate in this present Office we may attain in the joys of everlasting salvation.
+@dv
+@use GAUDEAMUS
+@dv
+# Commemoratio SS. Innocentum | Commemoration of the Holy Innocents
+@use VOX_RAMA
+
+@use SANCTI_TUI
+@dv
+# Oratio | Prayer
+[pd] Deus, cujus hodierna die præconium Innocentes Martyres, non loquendo, sed moriendo confessi sunt: omnia in nobis vitiorum mala mortifica: ut fidem tuam, quam lingua nostra loquitur, etiam moribus vita fateatur.
+--
+O God, whose praise the Innocent Martyrs this day proclaimed not by speaking but by dying: put to death in us all the evils of vice, that our life may confess by its conduct the faith in You which our tongue speaks.
+@dv
+@ky
+@tail
+
+= vesp-s1230 | In Festo S. Eugenii Episc. et Conf. | St Eugene, Bishop and Confessor | pp. 120–122 | eve
+@open
+! These Vespers are said on 29 December: Vespers of the octave of Christmas and of St Eugene, with a commemoration of St Thomas (p. 120).
+@luc 0
+@dv
+@use LAETAMINI
+@dv
+@copy vesp-nat1 Hymnus Responsorium_in_choro
+@use HODIE
+# Psalmi | The Psalms
+A Pastor magne, * Eugeni sancte, te deprecamur, ora pro nobis. | Great shepherd, * holy Eugene, we beseech you, pray for us.
+@ps 114
+@ps 133
+@ps 116
+@gp
+A Pastor magne, Eugeni sancte, te deprecamur, ora pro nobis. | Great shepherd, holy Eugene, we beseech you, pray for us.
+@ky
+@dv
+# Oratio I | Prayer I
+[pd] Omnium bonorum auctor et conditor, Deus, familiam tuam propitius respice: et per beatum Pontificem atque Confessorem tuum Eugenium ab omni adversitate tuere.
+--
+O God, Author and Maker of all good things, look graciously upon Your household: and through Your blessed Bishop and Confessor Eugene guard it from all adversity.
+A Summe Sacerdos, * Eugeni, Pastor egregie, ora pro nobis Deum. | High Priest, * Eugene, excellent shepherd, pray to God for us.
+@ps 115
+@gp
+A Summe Sacerdos, Eugeni, Pastor egregie, ora pro nobis Deum. | High Priest, Eugene, excellent shepherd, pray to God for us.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Populum tuum intende, misericors Deus: et sancti Sacerdotis et Confessoris tui Eugenii solemnitatem celebrantes perpetua pietate custodi.
+--
+Look upon Your people, merciful God: and keep with unfailing kindness those who celebrate the feast of Your holy Bishop and Confessor Eugene.
+@dv
+@use BEATA
+@ky
+@dv
+# Oratio III | Prayer III
+@use ADESTO_OR
+@dv
+@use JOSEPH
+@compl B
+@dv
+# Oratio IV | Prayer IV
+@use OMNIP_NAT_OR
+@dv
+# Pro S. Eugenio | For St Eugene
+@use ECCE_SACERDOS
+
+@use SANCTI_TUI
+@dv
+# Oratio | Prayer
+[pd] Lætetur populus tuus, quæsumus, omnipotens Deus, de sancti Pontificis et Confessoris tui Eugenii solemnitate: et ejus intercessione, æternæ beatitudinis consors efficiatur.
+--
+May Your people rejoice, we pray, almighty God, in the feast of Your holy Bishop and Confessor Eugene: and by his intercession be made a sharer in everlasting happiness.
+@dv
+# Commemoratio S. Thomæ | Commemoration of St Thomas
+# Psallenda | Psallenda
+Posuit Dominus * animam meam ad vitam: et non dedit commoveri pedes meos.
+@use GPLA
+Posuit Dominus animam meam ad vitam: et non dedit commoveri pedes meos.
+--
+The Lord has set * my soul to live, and has not suffered my feet to be moved.
+@use GPEN
+The Lord has set my soul to live, and has not suffered my feet to be moved.
+
+@use SANCTI_TUI
+@dv
+# Oratio | Prayer
+@use THOMAS_OR
+@dv
+@ky
+! If this day or the next, St Silvester's, falls on a Sunday, the Office is of the Sunday (p. 128), with a commemoration of the octave and of the Saint, taken from the Office of the day (p. 122).
+@tail
+
+= vesp-s1231 | In Festo S. Silvestri Papæ | St Silvester, Pope | pp. 122–123 | eve
+@open
+! These Vespers are said on 30 December: Vespers of the octave of Christmas and of St Silvester (p. 122).
+@luc 0
+@dv
+@use LAETAMINI
+@dv
+@copy vesp-nat1 Hymnus Responsorium_in_choro
+@use HODIE
+# Psalmi | The Psalms
+! The book refers to the antiphons of St Eugene (p. 120); the name of St Silvester is put in place of his (check).
+A Pastor magne, * Silvester sancte, te deprecamur, ora pro nobis. | Great shepherd, * holy Silvester, we beseech you, pray for us.
+@ps 114
+@ps 133
+@ps 116
+@gp
+A Pastor magne, Silvester sancte, te deprecamur, ora pro nobis. | Great shepherd, holy Silvester, we beseech you, pray for us.
+@ky
+@dv
+# Oratio I | Prayer I
+[pd] Da, quæsumus, omnipotens Deus: ut beati Silvestri, Confessoris tui atque Pontificis, veneranda solemnitas et devotionem nobis augeat et salutem.
+--
+Grant, we pray, almighty God, that the venerable feast of blessed Silvester, Your Confessor and Bishop, may increase in us both devotion and salvation.
+A Summe Sacerdos, * Silvester, Pastor egregie, ora pro nobis Deum. | High Priest, * Silvester, excellent shepherd, pray to God for us.
+@ps 115
+@gp
+A Summe Sacerdos, Silvester, Pastor egregie, ora pro nobis Deum. | High Priest, Silvester, excellent shepherd, pray to God for us.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Misericordiam tuam, Deus, nobis, quæsumus, interveniente beato Confessore tuo Silvestro atque Pontifice, clementer impende: et nobis peccatoribus ipsius propitiare suffragiis.
+--
+Through the intercession of Your blessed Confessor and Bishop Silvester, we pray, O God, mercifully grant us Your mercy: and by his prayers be gracious to us sinners.
+@dv
+@use BEATA
+@ky
+@dv
+# Oratio III | Prayer III
+[qt] Deus, qui restaurationem conditionis humanæ mirabiliter operaris: tribue, quæsumus: ut simul perficiatur in nobis quod Verbi tui creavit dignatio, et quod ejus Hominis facti gloriosa Nativitas reformavit.
+--
+O God, who wonderfully work the restoring of man's state: grant, we pray, that there may be perfected in us both what the condescension of Your Word created and what the glorious Nativity of the same Word made Man renewed.
+@dv
+@use JOSEPH
+@compl B
+@dv
+# Oratio IV | Prayer IV
+[qt] Deus, qui humanum genus principaliter sauciatum, Christi tui Nativitate salvare dignatus es: præsta, quæsumus: ut non inhæreamus perditionis auctori, sed ad Redemptoris nostri consortia transferamur.
+--
+O God, who deigned to save by the Nativity of Your Christ the human race wounded from its beginning: grant, we pray, that we may not cling to the author of perdition, but may be brought over to the fellowship of our Redeemer.
+@dv
+# Pro S. Silvestro | For St Silvester
+@use ECCE_SACERDOS
+
+@use SANCTI_TUI
+@dv
+# Oratio | Prayer
+[pd] Beati Pontificis tui Silvestri nos, quæsumus, Domine, gloriosa confessio tueatur: ut, dum ejus pia celebramus merita nobis profutura, ipsius sentiamus auxilium.
+--
+May the glorious confession of Your blessed Bishop Silvester protect us, we pray, O Lord: that, while we devoutly celebrate his merits, which are to profit us, we may feel his help.
+@dv
+@ky
+@tail
+
+@def DEUS_SALUTIS
+[qt] Deus, qui salutis æternæ, Beatæ Mariæ virginitate fœcunda, humano generi præmia præstitisti: tribue, quæsumus: ut ipsam pro nobis intercedere sentiamus, per quam meruimus Auctorem vitæ suscipere Dominum nostrum Jesum Christum Filium tuum.
+--
+O God, who by the fruitful virginity of blessed Mary bestowed on mankind the rewards of eternal salvation: grant, we pray, that we may feel her intercession for us, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, Your Son.
+@enddef
+
+= vesp-s0101 | In Circumcisione Domini | The Circumcision of the Lord | pp. 124–128 | both
+@open
+! First Vespers are said on 31 December; the book says that Second Vespers, on 1 January, are all as here.
+@luc 0
+@dv
+@use LAETAMINI
+@dv
+@copy vesp-nat1 Hymnus Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Domine, libera nos in manu tua; et adjuva non habentes auxilium * Præter te, Deus Israel.
+℣. Quoniam non adoravimus Deum alienum. * Præter te, Deus Israel.
+--
+℟. O Lord, deliver us by Your hand; and help us who have no helper * But You, O God of Israel.
+℣. For we have not worshipped a strange god. * But You, O God of Israel.
+# Psalmi | The Psalms
+A Omnes dii gentium * dæmonia: Deus autem noster cælos fecit. | All the gods of the Gentiles * are devils: but our God made the heavens.
+@ps 95
+@ps 133
+@ps 116
+@gp
+A Omnes dii gentium dæmonia: Deus autem noster cælos fecit. | All the gods of the Gentiles are devils: but our God made the heavens.
+@ky
+@dv
+# Oratio I | Prayer I
+[pd] Omnipotens sempiterne Deus, qui mensæ tuæ participes a diabolico jubes abstinere convivio: da, quæsumus, plebi tuæ: ut, gustu mortiferæ profanitatis abjecto, puris mentibus ad epulas æternæ salutis accedat.
+--
+Almighty, everlasting God, who bid those who share Your table to keep away from the banquet of the devil: grant, we pray, to Your people, that, casting off the taste of deadly profaneness, they may come with pure minds to the feast of eternal salvation.
+A Confundantur omnes * qui adorant idola, qui gloriantur in simulacris suis. | Let them all be confounded * who adore idols, who glory in their images.
+@ps 96
+@gp
+A Confundantur omnes qui adorant idola, qui gloriantur in simulacris suis. | Let them all be confounded who adore idols, who glory in their images.
+@ky
+@dv
+# Oratio II | Prayer II
+[qt] Deus, qui nobis nati Salvatoris diem celebrare concedis octavum: fac nos, quæsumus, ejus perpetua divinitate muniri, cujus carnali sumus commercio reparati.
+--
+O God, who grant us to keep the eighth day of the birth of our Saviour: make us, we pray, to be defended by His everlasting Godhead, by whose sharing of our flesh we have been restored.
+@dv
+@maghead
+A Domine, * in civitate tua imagines ipsorum ad nihilum rediges. | O Lord, * in Your city You shall bring their images to nothing.
+@mag
+@gp
+A Domine, in civitate tua imagines ipsorum ad nihilum rediges. | O Lord, in Your city You shall bring their images to nothing.
+@ky
+@dv
+# Oratio III | Prayer III
+[qt] Omnipotens sempiterne Deus, qui in tuo Unigenito novam creaturam nos tibi esse fecisti: custodi opera misericordiæ tuæ, et ab omnibus nos maculis vetustatis emunda: ut per auxilium gratiæ tuæ, in illius inveniamur forma in quo tecum est nostra substantia.
+--
+Almighty, everlasting God, who in Your Only-begotten made us a new creature for Yourself: keep the works of Your mercy, and cleanse us from every stain of the old life: that by the help of Your grace we may be found in the form of Him in whom our nature is with You.
+@dv
+# Psallenda I | Psallenda I
+Tua est potentia, * tuum regnum, Domine; tu es super omnes deos: libera nos in manu tua.
+@use GPLA
+Tua est potentia, tuum regnum, Domine; tu es super omnes deos: libera nos in manu tua.
+--
+Yours is the power, * Yours the kingdom, O Lord; You are above all gods: deliver us by Your hand.
+@use GPEN
+Yours is the power, Yours the kingdom, O Lord; You are above all gods: deliver us by Your hand.
+@compl A
+@dv
+# Oratio IV | Prayer IV
+@use DEUS_SALUTIS
+
+@dv
+# Psallenda II | Psallenda II
+Virgo hodie fidelis, * etsi Verbum genuit incarnatum, Virgo mansit et post partum. Quem laudantes omnes dicimus: Benedicta tu in mulieribus.
+@use GPLA
+Virgo hodie fidelis, etsi Verbum genuit incarnatum, Virgo mansit et post partum. Quem laudantes omnes dicimus: Benedicta tu in mulieribus.
+--
+Today the faithful Virgin, * though she bore the Word made flesh, remained a virgin even after childbirth. Praising Him, let us all say: Blessed are you among women.
+@use GPEN
+Today the faithful Virgin, though she bore the Word made flesh, remained a virgin even after childbirth. Praising Him, let us all say: Blessed are you among women.
+@compl B
+@dv
+# Oratio V | Prayer V
+[qt] Te deprecamur, omnipotens Deus: ut, cujus Nativitatem hodie celebramus in terris, ipsius misericordia conservemur in cælis.
+--
+We beseech You, almighty God, that we may be kept in heaven by the mercy of Him whose Nativity we celebrate today on earth.
+@dv
+@ky
+@tail
+
+= vesp-natdom | Dominica post Nativitatem | The Sunday after Christmas | pp. 128–131 | day
+@open
+! The book says: the Office of this Sunday is said after the octave, unless it falls on the feast of St Eugene or of St Silvester, as above (check: how this is meant). If the Vigil of the Epiphany falls then, the Vespers of the Vigil are said, without a commemoration of the Sunday.
+@luc 0
+@dv
+# Antiphona in choro | Antiphon in choir
+A Deus misereatur nobis, * et benedicat nos: illuminet vultum suum super nos. | May God have mercy on us, * and bless us: may He cause the light of His countenance to shine upon us.
+@dv
+@copy vesp-nat1 Hymnus Responsorium_in_choro
+# Responsorium in choro | Responsory in choir
+℟. Domine Deus noster, pacem tuam da nobis: omnia enim reddidisti nobis. * Quia præter te alium nescimus.
+℣. Pacem tuam da nobis, et posside nos, Domine: * Quia præter te alium nescimus.
+--
+℟. O Lord our God, give us Your peace: for You have rendered all things to us. * For we know no other but You.
+℣. Give us Your peace, and possess us, O Lord: * For we know no other but You.
+# Psalmi | The Psalms
+A Facta est Judæa * sanctificatio ejus, Israel potestas ejus. | Judea was made * His sanctuary, Israel His dominion.
+@ps 113
+@ps 133
+@ps 116
+@gp
+A Facta est Judæa sanctificatio ejus, Israel potestas ejus. | Judea was made His sanctuary, Israel His dominion.
+@ky
+@dv
+# Oratio I | Prayer I
+[pd] Respice, quæsumus, Domine, populum supplicantem misericordiam tuam, ac dispone præsidiis: ut te in omnibus rectore gratuletur, quia non habet nisi in tua tantum pietate fiduciam.
+--
+Look, we pray, O Lord, on Your people who beg Your mercy, and order them with Your protection: that they may rejoice in You as their ruler in all things, for they have no trust save in Your goodness alone.
+@dv
+@maghead
+A Beatam me dicent * omnes generationes, quia ancillam humilem respexit Deus. | All generations * shall call me blessed, for God has regarded His lowly handmaid.
+@mag
+@gp
+A Beatam me dicent omnes generationes, quia ancillam humilem respexit Deus. | All generations shall call me blessed, for God has regarded His lowly handmaid.
+@ky
+@dv
+# Oratio II | Prayer II
+[pd] Pateant aures misericordiæ tuæ, Domine, precibus supplicantium: et, ut petentibus desiderata concedas, fac eos, quæ tibi sunt placita, postulare.
+--
+Let the ears of Your mercy be open, O Lord, to the prayers of Your suppliants: and, that You may grant their desires to those who ask, make them ask what is pleasing to You.
+@dv
+# Psallenda I | Psallenda I
+Deus autem * Rex noster operatus est salutem in medio terræ.
+@use GPLA
+Deus autem Rex noster operatus est salutem in medio terræ.
+--
+But God * our King has wrought salvation in the midst of the earth.
+@use GPEN
+But God our King has wrought salvation in the midst of the earth.
+@compl A
+@dv
+# Oratio III | Prayer III
+@use OMNIP_NAT_OR
+
+@dv
+# Psallenda II | Psallenda II
+Virgo Verbum concepit, * Virgo permansit, Virgo genuit Regem omnium regum.
+@use GPLA
+Virgo Verbum concepit, Virgo permansit, Virgo genuit Regem omnium regum.
+--
+A Virgin conceived the Word, * a Virgin she remained, a Virgin she bore the King of all kings.
+@use GPEN
+A Virgin conceived the Word, a Virgin she remained, a Virgin she bore the King of all kings.
+@compl B
+@dv
+# Oratio IV | Prayer IV
+@use DEUS_SALUTIS
+
+@dv
+@ky
+@tail

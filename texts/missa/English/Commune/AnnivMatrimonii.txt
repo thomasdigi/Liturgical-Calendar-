@@ -1,0 +1,20 @@
+@Commune/Gratiae
+
+[Officium]
+Votive Mass on the 25th and 50th anniversary of marriage
+
+[Rank]
+On the anniversary of marriage;;Duplex;;3
+
+[Rank] (rubrica 1960)
+On the anniversary of marriage;;Votiva II. classis;;5
+
+[Rule]
+Gloria
+Prefatio=Trinitate
+
+[Oratio]
+!In thanksgiving on the 25th and 50th anniversary of marriage, the Mass of the Most Holy Trinity or of the Blessed Virgin Mary may be said as a votive Mass of the 2nd class, with the prayer "of thanksgiving" added under one conclusion with the first. This votive Mass is forbidden on days of the 1st class and on Sundays. After Mass, the prayers found in the Roman Ritual are said over the couple. Here, the Mass of the Most Holy Trinity.
+Almighty and everlasting God, who have granted to Your servants, in the confession of the true faith, to acknowledge the glory of the eternal Trinity, and in the power of Your majesty to adore the Unity: we beseech You, that by steadfastness in this same faith we may ever be defended from all adversities.
+O God, whose mercies are without number, and whose treasure of goodness is infinite: we give thanks to Your most gracious majesty for the gifts we have received, ever beseeching Your clemency; that, as You grant the petitions of those who ask You, You may not forsake them, but prepare them for the rewards to come.
+$Per Dominum

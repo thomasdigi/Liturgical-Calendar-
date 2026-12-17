@@ -1,0 +1,197 @@
+// The season's own parts of Terce, Sext and None, from the Diurnum Ambrosianum (Milan, 1882), read from the page
+// images (archive.org, diurnumambrosia00unkngoog). Built by scripts/py/ambhorc.py into web/ambrosian/hor-temp.json;
+// the date chooses the set in web/js/rites/ambrosian-day.js (ambrosianHoursSet). The Sundays of Lent and after
+// Pentecost take the psalter's parts ("Ad Horas omn. ut in Psalt.").
+
+= adv1 | 76–78 | the first Sunday of Advent
+// Epistles at the Hours on the Sundays and ferias of Advent, unless of the Saints; the one at Terce changes each Sunday and is said on every feria of the week after.
+@tertia
+E 2 Thess. 2 | Fratres: Gratias agere debemus Deo semper pro vobis, dilecti a Deo, quod elegerit vos Deus primitias in salutem, in sanctificatione spiritus et in fide veritatis.
+R Emitte Agnum, Domine, dominatorem terræ. | De petra deserti ad montem filiæ Sion.
+F Emitte Agnum, Domine, | Dominatorem terræ. | De petra deserti ad montem filiæ Sion.
+C Vox clamantis in deserto: * Parate viam Domini, rectas facite semitas Dei nostri. Hallelúja. || The voice of one crying in the wilderness: * Prepare ye the way of the Lord, make straight the paths of our God.
+@sexta
+E Dan. 7 | Ecce adveniet dominator Dominus, et regnum in manu ejus et potestas et imperium in æternum.
+R Veni ad liberandum nos, Domine, Deus virtutum. | Ostende faciem tuam, et salvi erimus. || Come and deliver us, O Lord God of hosts. | Shew thy face, and we shall be saved.
+F Veni ad liberandum nos, Domine, | Deus virtutum. | Ostende faciem tuam, et salvi erimus. || Come and deliver us, O Lord, | God of hosts. | Shew thy face, and we shall be saved.
+C Ostende nobis, Domine, misericordiam tuam: * Et salutare tuum da nobis. Hallelúja.
+@nona
+E Gen. 49 | Non auferetur sceptrum de Juda, nec dux de fœmoribus ejus, donec veniat qui mittendus est: ipse erit expectatio gentium.
+R Super te, Jerusalem, orietur Dominus. | Et gloria ejus in te videbitur. || Upon thee, O Jerusalem, the Lord shall arise. | And his glory shall be seen upon thee.
+F Super te, Jerusalem, | Orietur Dominus. | Et gloria ejus in te videbitur. || Upon thee, O Jerusalem, | The Lord shall arise. | And his glory shall be seen upon thee.
+C Orietur de terra misericordia Domini: * Quia Salus mundi veniet, Redemptor sæculi. Hallelúja.
+
+// Advent II–VI: only the epistle at Terce is the Sunday's own; the rest is as on the first Sunday; the ferias keep the Sunday's.
+= adv2 < adv1 | 79–81 | the second Sunday of Advent
+@tertia
+E Rom. 15 | Fratres: Deus autem spei repleat vos omni gaudio et pace in credendo; ut abundetis in spe, in virtute Spiritus Sancti.
+
+= adv3 < adv1 | 83 | the third Sunday of Advent
+@tertia
+E Rom. 11 | Veniet ex Sion qui eripiat et avertat impietatem ab Jacob.
+
+= adv4 < adv1 | 86 | the fourth Sunday of Advent
+@tertia
+E Hebr. 10 | Qui venturus est, veniet, et non tardabit: justus autem meus ex fide vivit.
+
+// Advent V: the epistle at Terce is on a page damaged in the scan (p. 88): the first Sunday's is kept here (check).
+= adv5 < adv1 | 88–89 | the fifth Sunday of Advent
+
+= adv6 < adv1 | 93 | the sixth Sunday of Advent
+@tertia
+E Philipp. 4 | Fratres: Gaudete in Domino semper: iterum dico, gaudete. Modestia vestra nota sit omnibus hominibus. Dominus prope est; nihil solliciti sitis.
+
+// Christmas: the same through the octave, on the Sunday after Christmas and on the Vigil of the Epiphany (p. 119).
+= nat | 117–119 | Christmas
+@tertia
+E Isai. 9 | Puer natus est nobis et Filius datus est nobis: et factus est principatus super humerum ejus, et vocabitur nomen ejus: magni consilii Angelus.
+R Puer natus est nobis. | Et Filius datus est nobis. || A Child is born to us. | And a Son is given to us.
+C Hodie in Bethlehem Puer natus est: * Et nomen ejus sanctum et terribile. Hallelúja.
+P Deus, cui cæli et terra non sufficiunt, Virginis viscera ingressus, templum habitationis tibi dedicare dignatus es: oramus supplices majestatem tuam; ut hujus sacramenti mysterio populum tuum pervigili protectione custodias. Qui vivis et regnas cum Deo Patre in unitate Spiritus Sancti Deus, per omnia sæcula sæculorum.
+@sexta
+E Hebr. 1 | Fratres: Multifarie multisque modis olim Deus loquens patribus in Prophetis, novissime diebus istis locutus est nobis in Filio.
+R Hodie in Bethlehem Puer natus est. | Et nomen ejus sanctum et terribile.
+C Misit Deus Verbum suum: * Verbum caro factum est et habitavit in nobis. Hallelúja.
+P Præsta, quæsumus, omnipotens Deus: ut Unigeniti tui Nativitatis diem puro corde et mentibus celebremus illæsis. Per eumdem Dominum.
+@nona
+E Gal. 4 | Fratres: Misit Deus Filium suum factum ex muliere, factum sub lege: ut eos, qui sub lege erant, redimeret, ut adoptionem filiorum reciperemus.
+R Verbum caro factum est. | Et habitavit in nobis.
+C Notum fecit Dominus salutare suum: * Ante conspectum gentium revelavit justitiam suam. Hallelúja.
+P Concede, quæsumus, omnipotens Deus: ut Salutare tuum
+
+= epi | 145–146 | the Epiphany
+@tertia
+E Tit. 2 | Fratres: Apparuit gratia Dei Salvatoris nostri omnibus hominibus, erudiens nos: ut, abnegantes impietatem et sæcularia desideria, sobrie et juste et pie vivamus in hoc sæculo, expectantes beatam spem et adventum gloriæ magni Dei et Salvatoris nostri Jesu Christi.
+R Apparuit gratia Salvatoris nostri. | Et vidimus gloriam Dei.
+C Vidimus stellam ejus in Oriente: * Et venimus adorare eum. Hallelúja.
+@sexta
+E Isai. 60 | Surge, illuminare, Jerusalem; quia venit lumen tuum, et gloria Domini super te orta est.
+R Magi venerunt ab Oriente. | Hierosolymam, dicentes.
+C Adorabunt eum omnes reges terræ: * Omnes gentes servient ei. Hallelúja.
+@nona
+E Isai. 60 | Omnes de Saba venient, aurum et thus deferentes, et laudem Domino annuntiantes.
+R Illuxerunt fulgura tua orbi terræ. | Vidit et commota est terra.
+C Omnis prophetia impleta est hodie: * Creatura exsultat: Christus natus est: venite, adoremus. Hallelúja.
+
+= christoph | 149–150 | the Christophoria, or Return of Christ from Egypt (7 January)
+@tertia
+E Isai. 19 | Ecce Dominus ascendet super nubem levem, et ingredietur Ægyptum: et commovebuntur simulacra Ægypti a facie ejus.
+R Viderunt omnes fines terræ. | Salutare Dei nostri.
+C Jubilate Deo, omnis terra: * Psalmum dicite nomini ejus. Hallelúja. || Shout with joy to God, all the earth: * sing ye a psalm to his name.
+@sexta
+E Isai. 19 | In die illa erit altare Domini in medio terræ Ægypti: et titulus Domini juxta terminum ejus erit in signum et in testimonium Domino exercituum in terra Ægypti.
+R Jubilate Deo, omnis terra. | Psalmum dicite nomini ejus.
+C Ego sum Dominus Deus tuus, * Qui eduxi te de terra Ægypti. Hallelúja.
+@nona
+E Osee 11 | Sicut mane transiit, pertransiit Rex Israel, quia puer Israel, et dilexi eum; et ex Ægypto vocavi Filium meum.
+R Ego sum Dominus Deus tuus. | Qui eduxi te de terra Ægypti.
+C Vade in terram Israel; * Defuncti sunt enim qui quærebant animam Pueri. Hallelúja.
+
+= jesu | 158–160 | the second Sunday after the Epiphany, the Holy Name of Jesus
+@tertia
+E Coloss. 3 | Fratres: Omne quodcumque facitis in verbo aut in opere, omnia in nomine Domini Jesu Christi, gratias agentes Deo et Patri per ipsum.
+R In eo lætabitur cor nostrum. | Et in nomine sancto ejus speravimus.
+C Cantate Domino et benedicite nomini ejus: * Annuntiate de die in diem salutare ejus. Hallelúja.
+@sexta
+E 1 Cor. 6 | Fratres: Abluti estis, sanctificati estis, justificati estis in nomine Domini nostri Jesu Christi et in spiritu Dei nostri.
+R Cantate Domino et benedicite nomini ejus. | Annuntiate de die in diem salutare ejus.
+C Ego autem in tua misericordia speravi, * Et psallam nomini Domini. Hallelúja.
+@nona
+E Ephes. 5 | Fratres: Gratias agite semper pro omnibus in nomine Domini nostri Jesu Christi Deo et Patri, subjecti invicem in timore Christi.
+R Ego autem in tua misericordia speravi. | Et psallam nomini Domini.
+C Omnes gentes quascumque fecisti venient, * Et adorabunt coram te, Domine, et glorificabunt nomen tuum. Hallelúja.
+
+// Easter: the same every day up to Pentecost, except on saints' days, the Invention of the Cross, the Ascension and the Rogation days (p. 252).
+= pasch | 252–253 | Eastertide
+@tertia
+E Rom. 6 | Fratres: Christus, resurgens a mortuis, jam non moritur: mors illi ultra non dominabitur.
+R Resurrexit tamquam dormiens Dominus. | Tamquam potens crapulatus a vino.
+C Cito euntes, dicite discipulis ejus: * Quia surrexit Dominus. Hallelúja.
+P Da, misericors Deus
+@sexta
+E Rom. 14 | Fratres: In hoc Christus mortuus est et resurrexit, ut et vivorum et mortuorum dominetur.
+R Noli flere, Maria. | Resurrexit Dominus.
+C Maria, noli me tangere: * Nondum enim ascendi ad Patrem meum. Hallelúja.
+P Paschalia nobis, Domine, gaudia, quæsumus, futuræ salutis æternitate confirma. Per Dominum.
+@nona
+E Coloss. 3 | Fratres: Cum Christus apparuerit, vita nostra; tunc et vos apparebitis cum illo in gloria.
+R Resurrexit Dominus vere. | Et apparuit Petro.
+C Undecim discipuli in Galilæa, * Videntes Dominum, adoraverunt. Hallelúja.
+P Deus, qui nos fecisti
+
+= asc | 284–286 | the Ascension
+@tertia
+E Act. 1 | Vos eritis mihi testes in Jerusalem et in omni Judæa et Samaria et usque ad ultimum terræ. Et cum hæc dixisset, videntibus illis, elevatus est, et nubes suscepit eum ab oculis eorum.
+R Ascendit Deus in jubilatione. | Et Dominus in voce tubæ.
+C Ascendens in altum, Dominus * Captivam duxit captivitatem, dedit dona hominibus. Hallelúja.
+P Deus, qui Ecclesiam tuam evangelicæ
+@sexta
+E Act. 1 | Viri Galilæi, quid admiramini aspicientes in cælum? Quemadmodum vidistis eum euntem in cælum, ita veniet.
+R Ascendens in altum, captivam duxit captivitatem. | Dedit dona hominibus.
+C Excelsus super omnes gentes Dominus * Et super cælos gloria ejus. Hallelúja.
+P Exaltationem conditionis
+@nona
+E Ephes. 4 | Fratres: Qui descendit, ipse est qui ascendit super omnes cælos, ut impleret omnia.
+R Excelsus super omnes gentes Dominus. | Et super cælos gloria ejus. || The Lord is high above all nations. | And his glory above the heavens.
+C Ascendo ad Patrem meum et Patrem vestrum; * Deum meum et Deum vestrum. Hallelúja.
+P Da, quæsumus
+
+= pent | 290–291 | Pentecost Sunday
+@tertia
+E Ephes. 4 | Fratres: Unicuique nostrum data est gratia secundum mensuram donationis Christi.
+R Emitte Spiritum tuum, et creabuntur. | Et renovabis faciem terræ.
+C Repleti sunt omnes Spiritu Sancto: * Et cœperunt loqui variis linguis. Hallelúja.
+P Deus, qui Discipulis tuis Spiritum Sanctum Paracletum in ignis fervore tui amoris mittere dignatus es, da populis tuis in unitate fidei esse ferventes: ut, in tua semper dilectione permanentes, et in fide inveniantur stabiles, et in opere efficaces. Qui vivis et regnas.
+@sexta
+E Act. 2 | Apparuerunt Apostolis dispertitæ linguæ tamquam ignis: seditque supra singulos eorum Spiritus Sanctus. || There appeared to the Apostles parted tongues as it were of fire: and the Holy Ghost sat upon every one of them.
+R Repleti sunt omnes Spiritu Sancto. | Et cœperunt loqui variis linguis.
+C Loquebantur variis linguis Apostoli * Magnalia Dei. Hallelúja. || The Apostles spoke in divers tongues * the wonderful works of God.
+P Omnipotens, sempiterne Deus, qui paschale sacramentum quinquaginta dierum voluisti mysterio contineri, præsta: ut gentium facta dispersio divisione linguarum, ad unam confessionem tui nominis cælesti munere congregetur. Per Dominum.
+@nona
+E Sap. 1 | Spiritus Domini replevit orbem terrarum: et hoc, quod continet omnia, scientiam habet vocis.
+R Loquebantur variis linguis Apostoli. | Magnalia Dei.
+C Pacem relinquo vobis: * Pacem meam do vobis. Hallelúja.
+P Deus, qui hodierna die corda fidelium Sancti Spiritus illustratione docuisti: da nobis in eodem Spiritu recta sapere, et de ejus semper consolatione gaudere. Per Dominum.
+
+= corp | 302–303 | Corpus Christi
+@tertia
+E 1 Cor. 11 | Fratres: Ego enim accepi a Domino quod et tradidi vobis: quoniam Dominus Jesus, in qua nocte tradebatur, accepit panem, et gratias agens fregit, et dixit: Accipite et manducate.
+R Panem cæli dedit eis. | Panem Angelorum manducavit homo.
+C Hoc est Corpus meum, * Quod pro vobis tradetur: hoc facite in meam commemorationem. Hallelúja.
+@sexta
+E 1 Cor. 11 | Fratres: Quotiescumque manducabitis panem hunc, et calicem bibetis, mortem Domini annuntiabitis, donec veniat.
+R Accipite, et comedite. | Hoc est Corpus meum.
+C Cibavit eos ex adipe frumenti, * Et de petra melle satiavit eos. Hallelúja.
+@nona
+E 1 Cor. 11 | Fratres: Quicumque manducaverit panem hunc, vel biberit calicem Domini indigne, reus erit Corporis et Sanguinis Domini.
+R Cibavit eos ex adipe frumenti. | Et de petra melle satiavit eos.
+C Panis quem ego dabo, * Caro mea est pro mundi vita. Hallelúja.
+
+= cor | 308–309 | the Sacred Heart of Jesus
+@tertia
+E Ephes. 1 | Deus prædestinavit nos in adoptionem filiorum per Jesum Christum in ipsum, secundum propositum voluntatis suæ.
+R Eripuit nos de potestate tenebrarum. | Et transtulit in regnum Filii dilectionis suæ.
+C Consedere fecit in cælestibus * In Christo Jesu. Hallelúja.
+@sexta
+E Ephes. 2 | Deus, qui dives est in misericordia, propter nimiam charitatem suam, qua dilexit nos, et cum essemus mortui peccatis, convivificavit nos in Christo.
+R Consedere fecit in cælestibus. | In Christo Jesu.
+C Ipse enim est pax nostra, * Qui fecit utraque unum. Hallelúja. || For he is our peace, * who hath made both one.
+@nona
+E Coloss. 1 | In ipso complacuit omnem plenitudinem inhabitare, et per eum reconciliare omnia in ipsum, pacificans per sanguinem crucis ejus sive quæ in terris sive quæ in cælis sunt.
+R Ipse est pax nostra. | Qui fecit utraque unum.
+C Majorem hac dilectionem nemo habet, * Ut animam suam ponat quis pro amicis suis. Hallelúja. || Greater love than this no man hath, * that a man lay down his life for his friends.
+
+// The Sunday of the Dedication (pp. 318–319) is missing from the scan: these are from the Common of the Dedication; its None on p. 320 is the same.
+= ded | 590–591 | the Dedication of the Church
+@tertia
+E Apoc. 21 | Vidi sanctam civitatem, Jerusalem novam, descendentem de cælo, a Deo paratam, sicut sponsam ornatam viro suo.
+R Hæc est domus Domini ædificata firmiter. | Fundata enim erat supra petram.
+C Domus enim mea, dicit Dominus, * Domus orationis vocabitur. Hallelúja.
+@sexta
+E Isai. 60 | Aperientur portæ tuæ, Jerusalem, jugiter die ac nocte, et non claudentur; ut non auferatur a te fortitudo gentium, et reges eorum ad te adducantur.
+R Hæc est domus Domini et porta cæli. | Et vocabitur nomen loci hujus: Aula Dei.
+C Templum Domini sanctum est: * Dei cultura est, Dei ædificatio. Hallelúja.
+@nona
+E Baruch 3 | O Israel, quam magna est domus Domini, et ingens locus possessionis ejus! Magnus et non habet consummationem, excelsus et immensus.
+R Beati qui habitant in domo tua, Domine. | In sæcula sæculorum laudabunt te, Domine.
+C Sanctum est templum tuum, Domine, * Mirabile in æquitate. Hallelúja.
