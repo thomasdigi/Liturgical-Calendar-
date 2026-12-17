@@ -36,10 +36,13 @@ MOVABLE = [
     ('Officium de Córpore Christi (in Feriis quintis)', 'free Thursdays'),
 ]
 # The own date of a moved feast where the 1939 calendar does not give one date (check in the 1909 Breviary).
-OWN = {'Annuntiátio B. M. Virg.': ['0325'], 'Impréssio sacrórum Stigmatum S. Catharínæ Senen. Virg. O.P.': ['0401'],
+OWN = {'Annuntiátio B. M. Virg.': ['0325'], 'Impréssio sacrórum Stigmatum S. Catharínæ Senen. Virg. O.P.': ['0403'],
        'Translátio S. Petri Mart. O.P.': ['0604'],   # 0604: from the 1909 Breviary's index
        'S. Thomæ Aquinátis Conf. et Eccl. Doct. O.P.': ['0307'], 'S. Gregórii Magni Papæ, Conf. et Eccl. Doct.': ['0312'],
-       'B. Nicolái Páleæ Conf. O.P.': ['0214']}   # 0604: from the 1909 Breviary's index
+       'B. Nicolái Páleæ Conf. O.P.': ['0214'],
+       # from the 1909 Breviary (vol. 1, calendar, index and the Offices' headings):
+       'B. Aimónis Taparélli Conf. O.P.': ['0221'], 'B. Ambrósii Sansedónii Conf. O.P.': ['0322'],
+       'BB. Petri Sanz Ep. et Sociórum MM. O.P.': ['0527']}   # 0604: from the 1909 Breviary's index
 SEASON = ('Dominica', 'Feria', 'Sabbato', 'Tempus', 'In Vigilia', 'Die infra Oct. Nativit', 'Prima die',
           'Secunda die', 'Tertia die', 'Per Octavam Epiph', 'In Octava Epiph', 'In Nativitate', 'In Circumcisione',
           'In Epiphania', 'In die sancto Paschæ', 'In Ascensione', 'In Festo SS. Trinitatis', 'In Festo Corporis',

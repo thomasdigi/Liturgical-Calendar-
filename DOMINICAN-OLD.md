@@ -104,8 +104,10 @@ the same languages from DO; the commemorations put together for other years (ste
    *Rubricæ generales* (my own code, not anyone else's).
    **First draft done (15 Dec):** `src/op1909rules.ts` (`office1909(date)`: the day's Office, its rank, its
    commemorations, and the date a moved feast came from). Tests: `scripts/op1909check.ts` agrees with the site on
-   368 of 381 days (97%; the 45 days the site marks "in præparatione" are not counted); the misses are moved feasts
-   whose home date is unsure. `scripts/op1909ordo.ts` reads the 1913 Ordo (the scan labelled 1912): its columns are
+   381 of 381 days (100% since 17 Dec; the 45 days the site marks "in præparatione" are not counted). The last
+   misses were four home dates taken from the 1939 calendar, now read in the 1909 Breviary (Bl. Aimo Taparelli
+   21 Feb, Bl. Ambrose Sansedoni 22 Mar, the Stigmata of St Catherine 3 Apr, Bl. Peter Sanz 27 May), and a saint
+   named Maria (Bl. Louis-Marie Grignon) counted as a feast of Our Lady when moved feasts are ordered. `scripts/op1909ordo.ts` reads the 1913 Ordo (the scan labelled 1912): its columns are
    jumbled, so only the named Sundays can be dated; there the Ordo keeps the Sunday over feasts, which is the 1913
    reform, not 1909, so the Ordo cannot test the 1909 Sunday rule. No Ordo of 1915 or earlier is in hand.
    Not yet: concurrence (whose Vespers), preces, suffrages.

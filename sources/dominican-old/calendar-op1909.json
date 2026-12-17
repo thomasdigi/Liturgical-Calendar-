@@ -434,6 +434,13 @@
     "site, moved; date from 1939, check"
    ]
   ],
+  "0221": [
+   [
+    "B. Aimónis Taparélli Conf. O.P.",
+    "Duplex",
+    "site, moved; date from the 1909 Breviary"
+   ]
+  ],
   "0222": [
    [
     "Cáthedra Antiochéna S. Petri",
@@ -582,13 +589,6 @@
     "site"
    ]
   ],
-  "0320": [
-   [
-    "B. Ambrósii Sansedónii Conf. O.P.",
-    "Duplex",
-    "site, moved; date from 1939, check"
-   ]
-  ],
   "0321": [
    [
     "S. Benedícti Abbátis",
@@ -597,6 +597,11 @@
    ]
   ],
   "0322": [
+   [
+    "B. Ambrósii Sansedónii Conf. O.P.",
+    "Duplex",
+    "site, moved; date from the 1909 Breviary"
+   ],
    [
     "B. Isnardi de Chiampo Conf. O. P.",
     "Semiduplex",
@@ -624,18 +629,18 @@
     "1939, check"
    ]
   ],
-  "0401": [
-   [
-    "Impréssio sacrórum Stigmatum S. Catharínæ Senen. Virg. O.P.",
-    "Duplex",
-    "site, moved; date from known, check"
-   ]
-  ],
   "0402": [
    [
     "S. Francísci de Paula Conf.",
     "Duplex",
     "site, moved; date from index 1909, check"
+   ]
+  ],
+  "0403": [
+   [
+    "Impréssio sacrórum Stigmatum S. Catharínæ Senen. Virg. O.P.",
+    "Duplex",
+    "site, moved; date from the 1909 Breviary"
    ]
   ],
   "0404": [
@@ -1035,6 +1040,11 @@
   ],
   "0527": [
    [
+    "BB. Petri Sanz Ep. et Sociórum MM. O.P.",
+    "Duplex",
+    "site, moved; date from the 1909 Breviary"
+   ],
+   [
     "S. Bedæ Venerabilis Conf. et Eccl. Doct.",
     "Duplex",
     "1939, check"
@@ -1100,13 +1110,6 @@
     "SS. Marcellini Presb. et Petri Exorcistæ MM.",
     "Memoria",
     "1939, check"
-   ]
-  ],
-  "0603": [
-   [
-    "BB. Petri Sanz Ep. et Sociórum MM. O.P.",
-    "Duplex",
-    "site, moved; date from 1939, check"
    ]
   ],
   "0604": [
@@ -1790,11 +1793,6 @@
     "S. Agapiti Mart.",
     "Memoria",
     "1939, check"
-   ],
-   [
-    "B. Aimónis Taparélli Conf. O.P.",
-    "Duplex",
-    "site, moved; date from 1939, check"
    ]
   ],
   "0819": [

@@ -177,7 +177,9 @@ function allowed(f: Feast, tp: Temp, inSolemnOctave: boolean): boolean {
 const dignity = (f: Feast) => {
   const p = plain(f.title);
   if (/purificatio|annuntiatio|assumptio|nativitas b|conceptio immaculata/.test(p)) return 4; // the great feasts of Our Lady
-  return /d\. n\. i\. c|domini|christi|cordis iesu|nominis iesu/.test(p) ? 3 : /b\. m\.|mariae/.test(p) ? 2 : /archangel/.test(p) ? 1 : 0;
+  // Of Our Lady: not a saint named Maria (B. Ludovicus Maria Grignon, B. Maria Mancini) nor St Joseph, St Anne, St Joachim.
+  const lady = /b\. m\. v|b\. (m\.|mariae) (virg|v\.|v$)|ad nives/.test(p) && !/sponsi|matris|patris|servorum/.test(p);
+  return /d\. n\. i\. c|domini|christi|cordis iesu|nominis iesu/.test(p) ? 3 : lady ? 2 : /archangel/.test(p) ? 1 : 0;
 };
 
 const cache = new Map<number, Map<string, Office>>();
