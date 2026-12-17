@@ -231,7 +231,7 @@ export async function renderBook() {
       { rubric: { en: `On this day, after ℣. Dominus vobiscum, this prayer is said in place of the Sunday or ferial prayer (Diurnal 1882, pp. ${s.p}):` } },
       { prayer: own }, ...body.slice(at)];
     else if (d && at >= 0) body = [...body.slice(0, at), { h: { la: 'Oratio diei', en: 'The prayer of the day' } },
-      { rubric: { en: `On this day, after ℣. Dominus vobiscum, the prayer of the day is said in place of the Sunday or ferial prayer: here ${d.from}, as the Diurnal (1882) says: at Terce the first prayer of First Vespers, at Sext the second, at None the last (check: on the weekdays of Lent the Diurnal gives Terce and Sext a prayer of their own).` } },
+      { rubric: { en: `On this day, after ℣. Dominus vobiscum, the prayer of the day is said in place of the Sunday or ferial prayer: here ${d.from}, as the Diurnal (1882) says: at Terce the first prayer of First Vespers, at Sext the second, at None the last (check).` } },
       { prayer: d.prayer }, ...body.slice(at)];
   }
   if (fullBook() && !['ordinarium', 'kalendarium', 'rubricae'].includes(part[0])) {

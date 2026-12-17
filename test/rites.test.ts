@@ -330,7 +330,15 @@ describe('the season’s own parts of Terce, Sext and None (web/ambrosian/hor-te
     expect(ambrosianHoursSet('2026-11-15')).toBe('adv1');
     expect(ambrosianHoursSet('2026-11-18')).toBe('adv1'); // a feria keeps the Sunday's
     expect(ambrosianHoursSet('2026-12-20')).toBe('adv6');
-    expect(ambrosianHoursSet('2026-12-24')).toBe('adv6');
+    expect(ambrosianHoursSet('2026-12-24')).toBe('natv'); // the Vigil: its own prayers
+    expect(ambrosianHoursSet('2027-01-08')).toBe('epi'); // within the octave
+    expect(ambrosianHoursSet('2027-01-10')).toBeNull(); // the Sunday within it
+    expect(ambrosianHoursSet('2027-02-19')).toBe('lentfri');
+    expect(ambrosianHoursSet('2027-03-19')).toBe('lentfri');
+    expect(ambrosianHoursSet('2027-03-22')).toBe('hebd2');
+    expect(ambrosianHoursSet('2027-03-24')).toBe('hebd4');
+    expect(ambrosianHoursSet('2027-03-25')).toBeNull(); // Maundy Thursday: check
+    expect(ambrosianHoursSet('2027-05-22')).toBe('pent');
     expect(ambrosianHoursSet('2026-12-25')).toBe('nat');
     expect(ambrosianHoursSet('2027-01-05')).toBe('nat');
     expect(ambrosianHoursSet('2027-01-06')).toBe('epi');
@@ -348,7 +356,7 @@ describe('the season’s own parts of Terce, Sext and None (web/ambrosian/hor-te
   it('has Terce, Sext and None for every set the dates choose', () => {
     for (let t = Date.UTC(2026, 0, 1); t < Date.UTC(2028, 0, 1); t += 864e5) {
       const k = ambrosianHoursSet(new Date(t).toISOString().slice(0, 10));
-      if (k) for (const h of ['tertia', 'sexta', 'nona']) expect(sets[k]?.[h], `${k} ${h}`).toBeTruthy();
+      if (k) for (const h of ['tertia', 'sexta', 'nona']) expect(sets[k]?.[h] ?? (sets[k]?.pr as Record<string, unknown> | undefined)?.[h], `${k} ${h}`).toBeTruthy();
     }
   });
 });

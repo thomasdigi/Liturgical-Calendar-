@@ -6,8 +6,9 @@ short responsory and the chapter. Source: scripts/ambvesp/horae-communia.src; wr
 It also builds the season's own parts (scripts/ambvesp/horae-tempore.src -> web/ambrosian/hor-temp.json), where
     = key < base | pages | name       copies the hours of an earlier set and replaces only the lines given
     F first half | second half | verse  the short responsory of the ferias (without Hallelúja)
-    P prayer, or its first words        the hour's own prayer (English from the site's Vespers or Mass, else grey)
-A chapter that already ends in "Hallelúja." is taken as it stands.
+    P prayer, or its first words [|| English]  the hour's own prayer (English from the site's Vespers or Mass, else
+                                        the English given, else grey)
+A chapter that already ends in "Hallelúja." is taken as it stands; one ending "Laus tibi, Dómine." (Holy Week) has no Hallelúja.
 
 Source lines:  = key | pages | name   then  @tertia / @sexta / @nona, then
     E reference | Latin [|| English]        the short reading
@@ -54,7 +55,7 @@ def prayer(text):
         for f in sorted(glob.glob('web/ambrosian/*.json')):
             def walk(o):
                 if isinstance(o, dict):
-                    if isinstance(o.get('la'), str) and len(o['la']) > 60:
+                    if isinstance(o.get('la'), str) and len(o['la']) > 60 and not o['la'].startswith(('℟', '℣')):
                         PR.append(o)
                     for v in o.values():
                         walk(v)
@@ -119,14 +120,18 @@ def build(src):
                 b['en'] = (f'℟. {ea} * {er2}\n℟. {ea} * {er2}\n℣. {ev}\n℟. {er2}\n'
                            f'℣. Glory be to the Father, and to the Son, and to the Holy Ghost.\n℟. {ea} * {er2}')
         elif kind == 'C':
-            hal = body.endswith(' Hallelúja.')
-            core = body[:-len(' Hallelúja.')] if hal else body
+            end, eend = (' Laus tibi, Dómine.', ' Praise be to thee, O Lord.') if body.endswith(' Laus tibi, Dómine.') \
+                else (' Hallelúja.', ' Hallelujah.')
+            core = body[:-len(end)] if body.endswith(end) else body
             e = en(core, g[0] if g else None)
-            b = {'la': f'Cap. {core} Hallelúja.\n{KY}'}
+            b = {'la': f'Cap. {core}{end}\n{KY}'}
             if e:
-                b['en'] = f'Chapter. {e} Hallelujah.\nLord, have mercy. Lord, have mercy. Lord, have mercy.'
+                b['en'] = f'Chapter. {e}{eend}\nLord, have mercy. Lord, have mercy. Lord, have mercy.'
         elif kind == 'P':
-            cur.setdefault('pr', {})[hn] = prayer(body.strip())
+            pr = prayer(body.strip())
+            if pr.get('nt') and g:  # English given in the source: my own translation
+                pr = {'la': pr['la'], 'en': g[0]}
+            cur.setdefault('pr', {})[hn] = pr
             continue
         else:
             raise ValueError(l)
@@ -144,10 +149,12 @@ def build(src):
             hour.append(new)
     for v in out.values():
         for h in ('tertia', 'sexta', 'nona'):
+            if h in v and not v[h]:
+                del v[h]  # an hour with only its own prayer
             if h in v:
                 blocks = []
                 for x in v[h]:
-                    if x.get('rub'):
+                    if x.get('rub') and any(y['kind'] == 'R' for y in v[h]):
                         blocks.append({'rubric': {'en': x['rub'] + ':'}})
                     blocks.append({'prayer': x['prayer']})
                 v[h] = blocks

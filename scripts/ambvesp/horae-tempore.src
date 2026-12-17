@@ -41,6 +41,16 @@ E Hebr. 10 | Qui venturus est, veniet, et non tardabit: justus autem meus ex fid
 @tertia
 E Philipp. 4 | Fratres: Gaudete in Domino semper: iterum dico, gaudete. Modestia vestra nota sit omnibus hominibus. Dominus prope est; nihil solliciti sitis.
 
+// The Vigil of Christmas (pp. 113–114): Terce has the epistle of the Sunday before, the responsory and chapter of Advent I;
+// Sext and None all as on Advent I; each hour has its own prayer. Kept even if the Vigil falls on a Sunday.
+= natv < adv6 | 113–114 | the Vigil of Christmas
+@tertia
+P Deus, qui hunc diem sacratissimum per Incarnationem Verbi tui, et partum Mariæ Virginis consecrasti, da populis tuis in hac celebritate consortium: ut, qui tua gratia sunt redempti, tua sint protectione securi. Per eumdem.
+@sexta
+P Deus, qui humanæ substantiæ dignitatem mirabiliter condidisti et mirabilius reformasti: da nobis Jesu Christi Filii tui Divinitatis esse consortes, qui humanitatis nostræ dignatus est fieri particeps. Qui tecum.
+@nona
+P Concede, quæsumus, omnipotens Deus: ut Unigeniti tui nova per carnem Nativitas liberet, quos sub peccati jugo vetusta servitus tenet. Qui tecum. || Grant, we beseech thee, almighty God, that the new birth in the flesh of thine only-begotten Son may set free those whom the old bondage holds under the yoke of sin. Who with thee liveth.
+
 // Christmas: the same through the octave, on the Sunday after Christmas and on the Vigil of the Epiphany (p. 119).
 = nat | 117–119 | Christmas
 @tertia
@@ -195,3 +205,44 @@ C Templum Domini sanctum est: * Dei cultura est, Dei ædificatio. Hallelúja.
 E Baruch 3 | O Israel, quam magna est domus Domini, et ingens locus possessionis ejus! Magnus et non habet consummationem, excelsus et immensus.
 R Beati qui habitant in domo tua, Domine. | In sæcula sæculorum laudabunt te, Domine.
 C Sanctum est templum tuum, Domine, * Mirabile in æquitate. Hallelúja.
+
+// The Fridays of Lent (p. 182; the later weeks refer back to the first): a prayer of their own at each hour; the
+// Litanies after Terce are not shown here (check).
+= lentfri | 181–184 | the Fridays of Lent
+@tertia
+P Qua nos, Domine, gratia benedicat: et ad vitam perducat æternam. Per Dominum. || May thy grace, O Lord, bless us, and bring us to life everlasting. Through our Lord.
+@sexta
+P Esto nobis, Domine, auxiliator et rector: ut viam tuam rectis mentibus ambulemus. Per Dominum. || Be thou, O Lord, our helper and guide: that we may walk in thy way with upright minds. Through our Lord.
+@nona
+P Redemptor noster aspice, Deus; et tibi nos jugiter servire concede. Qui vivis. || Look upon us, O God our Redeemer, and grant us ever to serve thee. Who livest.
+
+// Holy Week, Monday (pp. 233–234): its own reading, responsory and chapter at each hour, used again on Tuesday and
+// Wednesday; the same prayer at Terce and Sext, at None the prayer of Vespers.
+= hebd2 | 233–234 | Monday of Holy Week
+@tertia
+E Isai. 50 | Dominus Deus aperuit mihi aurem, ego autem non contradico: retrorsum non abii. Corpus meum dedi percutientibus, et genas meas vellentibus, faciem meam non averti ab increpantibus et conspuentibus in me. || The Lord God hath opened my ear, and I do not resist: I have not gone back. I have given my body to the strikers, and my cheeks to them that plucked them: I have not turned away my face from them that rebuked me, and spit upon me.
+F Ne perdas cum impiis, Deus, | Animam meam. | Et cum viris sanguinum vitam meam. || Destroy not with the wicked, O God, | My soul. | Nor my life with bloody men.
+C Eripe me de inimicis meis, Deus meus: * Et ab insurgentibus in me libera me. Laus tibi, Dómine. || Deliver me from my enemies, O my God: * And defend me from them that rise up against me.
+P Da, quæsumus, omnipotens Deus: ut, qui in tot adversis ex nostra infirmitate deficimus, intercedente pro nobis unigeniti Filii tui Passione, respiremus. Qui tecum vivit. || Grant, we beseech thee, almighty God, that we who in so many adversities fail through our own weakness, may breathe again through the Passion of thine only-begotten Son pleading for us. Who with thee liveth.
+@sexta
+E Jer. 11 | Domine, demonstrasti mihi, et cognovi; tunc ostendisti mihi studia eorum: et ego quasi agnus mansuetus, qui portatur ad victimam. || O Lord, thou hast shewed me, and I have known: then thou shewedst me their doings: and I was as a meek lamb, that is carried to be a victim.
+F Eripe me de inimicis meis, | Deus meus. | Et ab insurgentibus in me. || Deliver me from my enemies, | O my God. | And from them that rise up against me.
+C Custodi me, Domine, de manu peccatoris, * Et a viro iniquo libera me. Laus tibi, Dómine. || Keep me, O Lord, from the hand of the sinner, * And from the unjust man deliver me.
+P Da, quæsumus, omnipotens Deus: ut, qui in tot adversis ex nostra infirmitate deficimus, intercedente pro nobis unigeniti Filii tui Passione, respiremus. Qui tecum vivit. || Grant, we beseech thee, almighty God, that we who in so many adversities fail through our own weakness, may breathe again through the Passion of thine only-begotten Son pleading for us. Who with thee liveth.
+@nona
+E Jer. 11 | Tu autem, Domine Sabaoth, qui judicas juste et probas renes et corda, videam ultionem tuam ex eis: tibi enim revelavi causam meam. || But thou, O Lord of Sabaoth, who judgest justly, and triest the reins and the hearts, let me see thy revenge on them: for to thee I have revealed my cause.
+F Custodi me, Domine, | De manu peccatoris. | Et a viro iniquo libera me. || Keep me, O Lord, | From the hand of the sinner. | And from the unjust man deliver me.
+C Eripe me, Domine, de persequentibus me; * Quoniam prævaluerunt super me. Laus tibi, Dómine. || Deliver me, O Lord, from them that persecute me; * For they have prevailed over me.
+
+// Tuesday and Wednesday of Holy Week (pp. 238, 240): Monday's readings and responsories, a prayer of their own at
+// Terce and Sext.
+= hebd3 < hebd2 | 238 | Tuesday of Holy Week
+@tertia
+P Omnipotens sempiterne Deus, da nobis ita Dominicæ Passionis sacramenta peragere: ut indulgentiam delictorum percipere mereamur. Per eumdem Dominum. || Almighty, everlasting God, grant us so to celebrate the mysteries of the Lord's Passion, that we may be worthy to receive the pardon of our sins. Through the same Lord.
+@sexta
+P Omnipotens sempiterne Deus, da nobis ita Dominicæ Passionis sacramenta peragere: ut indulgentiam delictorum percipere mereamur. Per eumdem Dominum. || Almighty, everlasting God, grant us so to celebrate the mysteries of the Lord's Passion, that we may be worthy to receive the pardon of our sins. Through the same Lord.
+= hebd4 < hebd2 | 240 | Wednesday of Holy Week
+@tertia
+P Præsta, quæsumus, omnipotens Deus: ut, qui nostris excessibus incessanter affligimur, per unigeniti Filii tui Passionem liberemur. Qui tecum. || Grant, we beseech thee, almighty God, that we who are continually afflicted by our excesses, may be set free by the Passion of thine only-begotten Son. Who with thee liveth.
+@sexta
+P Præsta, quæsumus, omnipotens Deus: ut, qui nostris excessibus incessanter affligimur, per unigeniti Filii tui Passionem liberemur. Qui tecum. || Grant, we beseech thee, almighty God, that we who are continually afflicted by our excesses, may be set free by the Passion of thine only-begotten Son. Who with thee liveth.
