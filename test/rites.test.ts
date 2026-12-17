@@ -313,6 +313,18 @@ describe('the Sarum calendar (web/js/rites/sarum-day.js)', async () => {
     expect(sarumMass('2027-01-23').id).toBe('sar-342'); // a Saturday: the service of Our Lady (before the Purification)
     expect(sarumMass('2027-07-10').id).toBe('sar-350'); // with a memory of a feast of three lessons
     expect(sarumMass('2027-06-26').id).toBe('sar-226'); // SS John and Paul prevent it
+    expect(sarumMass('2026-04-20').id).toBe('sar-350'); // St Mark on the Saturday: to the Monday of that week
+    expect(sarumMass('2026-12-05').id).toBe('sar-340'); // Advent: "Rorate"
+    expect(sarumMass('2026-12-19').id).toBe('sar-11'); // not in the third week of Advent
+    expect(sarumMass('2026-02-17').id).toBe('sar-350'); // the Tuesday after Quinquagesima
+    expect(sarumMass('2026-05-16').id).toBe('sar-106'); // not on the Saturday in the octave of the Ascension
+    expect(sarumMass('2029-09-16').note[0]).toMatch(/historia/); // St Edith on the Sunday "Peto Domine" begins
+    expect(sarumMass('2029-09-17').id).toBe('sar-275');
+    expect(sarumMass('2026-09-14').id).toBe('sar-274'); // the Holy Cross (a double) keeps it
+    expect(sarumMass('2026-12-30').id).toBe('sar-22'); // the sixth day after Christmas
+    expect(sarumMass('2027-01-02').id).toBe('sar-19'); // the octave day of St Stephen
+    expect(sarumMass('2027-08-15').note[1]).toMatch(/put off/); // the Assumption on a Sunday puts off one Sunday Mass
+    expect(sarumMass('2027-08-22').id).toBe('sar-262'); // its octave day
   });
   it('names only Masses that are on the site, every day of seven years', () => {
     for (let t = Date.UTC(2024, 0, 1); t < Date.UTC(2031, 0, 1); t += 864e5) {
