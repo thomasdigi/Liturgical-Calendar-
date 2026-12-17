@@ -123,6 +123,9 @@ export async function showLives(day, header) {
   const mine = ++seq;
   line.hidden = false;
   line.innerHTML = `<button type="button" class="lifebtn" id="life-btn" disabled>${esc(t('Life of the saint'))}</button>`;
+  // The lives are looked up once the day's text is drawn (they are not needed before the button is pressed).
+  await new Promise((go) => (window.requestIdleCallback ?? setTimeout)(go, { timeout: 1500 }));
+  if (mine !== seq) return;
   let list = [];
   try { list = await daySaints(day, header); } catch { /* offline: the button stays grey */ }
   if (mine !== seq) return;

@@ -9,10 +9,8 @@ import { initA11y, reducedMotion } from './a11y.js';
 import { RANGE, avail, calendarHas, clampDate, comboBuilt, config, currentPartId, day, maxSizeIndex, params, setAvail, setConfig, setDay, setRANGE, shownLangId, sizeIndex, state, versionHasMass, rubricsFor, riteOf, slavonicOn, DAY_RITES } from './state.js';
 import { render, setPendingScroll } from './text.js';
 import { BOOK_RITES, PARVUM_RITES, bookOn, parvumOn, renderBook, setPlace } from './bookrite.js';
-import { renderSacristan } from './sacristan.js';
 import { renderWheel } from './wheel.js';
 import { initYear, renderYear } from './yearpage.js';
-import { renderFeast } from './feastpage.js';
 import { initSaints, renderSaint, renderSaints } from './saintspage.js';
 import { initOffline, offlineHint, syncNetState } from './offline.js';
 import { scrollToTarget } from './outline.js';
@@ -36,7 +34,6 @@ import { initAnalytics, trackEvent, trackPage } from './analytics.js';
 import { initPsalms } from './psalms.js';
 import { $, isoToday, monthOf, shift, store } from './util.js';
 import { initRuleLinks } from './rulelinks.js';
-import { initTour } from './tour.js';
 import { initPeek } from './peek.js';
 import { initJumpBar } from './jumpbar.js';
 
@@ -274,7 +271,15 @@ export async function init() {
   $('date').onchange = (e) => e.target.value && go(e.target.value);
   $('alt-lang').onchange = (e) => { state.altLang = e.target.value; store.set('altLang', state.altLang); syncControls(); load(); };
   initRuleLinks();
-  initTour();
+  // The tour (web/js/tour.js): its script is loaded only when it is shown (by hand, or once on a first visit).
+  const tour = () => import('./tour.js').then((m) => m.startTour());
+  $('tour-start')?.addEventListener('click', () => { $('settings-panel').close?.(); tour(); });
+  if (!store.get('tourSeen', '') && state.page === 'day') {
+    setTimeout(() => {
+      if (store.get('tourSeen', '') || state.page !== 'day' || document.querySelector('dialog[open]')) return;
+      tour();
+    }, 1800);
+  }
   initPeek();
   initJumpBar();
   $('text').addEventListener('click', (e) => { if (e.target.closest('.info')) openInfo(e.target.closest('.info').dataset.kind); });
@@ -402,11 +407,12 @@ export async function load() {
     return;
   }
   if (state.page === 'search') { syncSearchOptions(); if (!$('q').value.trim()) runFeastSearch(); return; }
-  if (state.page === 'sacristan') { renderWeek(); renderSacristan(); return; }
+  // Pages opened now and then: their scripts are loaded when first opened.
+  if (state.page === 'sacristan') { renderWeek(); import('./sacristan.js').then((m) => m.renderSacristan()); return; }
   if (state.page === 'devotion') { renderDevotion(); return; }
   if (bookOn()) { renderBook(); return; } // the Ambrosian or Sarum rite: no calendar yet
   if (state.page === 'year') { renderYear(openFromYear); return; }
-  if (state.page === 'feast') { renderFeast(); return; }
+  if (state.page === 'feast') { import('./feastpage.js').then((m) => m.renderFeast()); return; }
   if (state.page === 'votive') { renderVotive(); return; }
   if (state.page === 'saints') { renderSaints(); return; }
   if (state.page === 'saint') { renderSaint(); return; }

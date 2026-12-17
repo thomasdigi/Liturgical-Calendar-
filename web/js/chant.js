@@ -1,7 +1,8 @@
 // Gregorian chant: draws the GABC chant notation in a part as musical notation (SVG), using
 // exsurge (MIT License; shipped with Divinum Officium), loaded only when chant is shown.
 
-import { addPlayer, stopChant } from './chantplay.js';
+// The player (web/js/chantplay.js) is loaded with the first chant drawn.
+let player = null;
 import { isGospelCanticle, splitPsalm, versesHtml } from './psalmtext.js';
 import { t } from './ui.js';
 import { store } from './util.js';
@@ -61,12 +62,12 @@ function draw(ex, src, source, target) {
 
 /** Draw every chant inside `root`. Returns false if the notation couldn't be loaded. */
 export async function renderChant(root) {
-  stopChant(); // a new page: stop any chant playing
+  player?.stopChant(); // a new page: stop any chant playing
   const sources = [...root.querySelectorAll('.GABC')];
   if (!sources.length) return true;
   let ex;
   try {
-    ex = await loadExsurge();
+    [ex, player] = await Promise.all([loadExsurge(), player ?? import('./chantplay.js')]);
   } catch {
     return false;
   }
@@ -85,7 +86,7 @@ export async function renderChant(root) {
     try {
       const score = await draw(ex, src, source, target);
       source.hidden = true; // the notation replaces the GABC text
-      addPlayer(source, target, score, {
+      player.addPlayer(source, target, score, {
         play: t('Listen'), stop: t('Stop'), speed: t('Speed'), loop: t('Repeat'), first: t('The first note'),
       });
     } catch {

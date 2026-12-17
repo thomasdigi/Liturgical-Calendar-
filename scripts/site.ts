@@ -100,7 +100,9 @@ await writeFile(resolve(DIST, 'data/config.json'), JSON.stringify(publicConfig()
   const files = outputs.map(([f]) => rel(f)).filter((f) => f.endsWith('.js'));
   const src = (await readFile(sw, 'utf8')).replace(/^\s*'js\/[^']*\.js',\n/gm, '');
   if (!src.includes("'index.html',")) throw new Error('sw.js: shell list not found');
-  await writeFile(sw, src.replace("'index.html',", `'index.html',\n${files.map((f) => `  '${f}',`).join('\n')}`));
+  if (!src.includes("const START_FILES = ['js/main.js'];")) throw new Error('sw.js: start files not found');
+  await writeFile(sw, src.replace("'index.html',", `'index.html',\n${files.map((f) => `  '${f}',`).join('\n')}`)
+    .replace("const START_FILES = ['js/main.js'];", `const START_FILES = ${JSON.stringify([rel(entry[0]), ...preload])};`));
   const kb = outputs.reduce((n, [, o]) => n + o.bytes, 0) / 1024;
   console.log(`Scripts bundled: ${files.length} files, ${kb.toFixed(0)} KB (start: ${preload.length + 1} files).`);
 }
