@@ -1,9 +1,9 @@
 // The Sarum Mass of a date: the seasons of the Sarum year (Advent from the Sunday nearest St Andrew, the Sundays
 // after the octave of the Epiphany, Septuagesima to Pentecost from Easter, the Sundays after Trinity) and the
 // saints of the Sanctorale of the Missal (ed. Dickinson), each at its day in the Sarum calendar.
-// The rules here are a summary: Sundays and the privileged seasons keep their own Mass, other days take the saint;
-// a weekday without a Mass of its own takes the Mass of the Sunday before. Where the Sarum rules (the Ordinale and
-// the Pica) are more detailed, the result says "check".
+// Which gives way, the season or the saint, follows the rubrics printed in the Missal and the ranks of the Breviary's
+// Kalendar (see verdict below); a weekday without a Mass of its own takes the Mass of the Sunday before. Where the
+// Sarum rules (the Ordinale and the Pica) are more detailed, the result says "check".
 
 const DAY = 864e5;
 const utc = (y, m, d) => Date.UTC(y, m - 1, d);
@@ -71,6 +71,22 @@ const SAINTS = {
   '11-17': ['sar-315', 'St Hugh'], '11-18': ['sar-316', 'The octave day of St Martin'], '11-20': ['sar-317', 'St Edmund, king'], '11-22': ['sar-318', 'St Cecilia'],
   '11-23': ['sar-319', 'St Clement'], '11-24': ['sar-320', 'St Chrysogonus'], '11-25': ['sar-321', 'St Katherine'], '11-26': ['sar-322', 'St Linus'],
 };
+// The rank of each feast, from the Kalendar of the Sarum Breviary (Procter and Wordsworth, 1882, fasc. 1):
+// D a double feast (principal, greater, lesser or inferior double), 9 a feast of nine lessons, 3r of three lessons with
+// rulers of the choir, 3 of three lessons, m a memory only, v a vigil. The rest are of three lessons. Not found in the
+// Kalendar's scan text, so guessed (check): St Patrick (3), SS Tiburtius and Valerian (3), St Faith (9), the
+// Translation of St Osmund (9, "non Sarum"), St Michael on Mount Tumba (9).
+const RANK = {
+  ...Object.fromEntries('11-30 12-21 02-02 02-24 03-12 03-25 04-04 04-23 04-25 05-01 05-03 05-26 06-24 06-29 07-02 07-07 07-25 08-06 08-07 08-15 08-24 08-28 09-08 09-14 09-21 09-29 09-30 10-13 10-18 10-28 11-01'.split(' ').map((d) => [d, 'D'])),
+  ...Object.fromEntries('12-04 12-06 12-13 01-19 01-20 01-21 01-22 02-05 02-06 02-22 03-01 03-02 03-18 03-20 03-21 04-03 05-25 06-09 06-11 06-16 06-20 06-22 06-30 07-06 07-11 07-15 07-16 07-20 07-22 07-26 08-03 08-10 08-22 08-29 09-01 09-04 09-16 09-22 10-01 10-06 10-09 10-15 10-16 10-17 10-19 10-25 11-02 11-03 11-06 11-11 11-15 11-16 11-17 11-20 11-22 11-23 11-25'.split(' ').map((d) => [d, '9'])),
+  ...Object.fromEntries('04-28 05-06 05-07 05-19'.split(' ').map((d) => [d, '3r'])),
+  ...Object.fromEntries('08-17 08-18 08-19 09-09 09-11'.split(' ').map((d) => [d, 'm'])),
+  ...Object.fromEntries('11-29 06-23 06-28 08-09 08-14 09-20 10-27'.split(' ').map((d) => [d, 'v'])),
+};
+const rankOf = (md) => RANK[md] ?? '3';
+/** With rulers of the choir: a double, a feast of nine lessons, or one of three lessons so marked. */
+const ruled = (r) => r === 'D' || r === '9' || r === '3r';
+
 // The days whose Mass is in a book with another (the Part menu shows the book's title, which names both).
 const SHARED = new Set(['05-03', '06-23', '06-28', '06-30', '07-11', '08-09', '08-14', '08-22', '08-24', '09-20', '11-02']);
 
@@ -148,21 +164,111 @@ function season(t) {
   return { id, privileged: wd === 0, note: wd === 0 ? more : [...more, 'The Mass of the Sunday, said on the weekdays (check).'] };
 }
 
-/** The plan for a date: { id, note[] } (the shape the Ambrosian calendar gives: see bookrite.js). */
-export function sarumMass(iso) {
-  const [y, m, d] = iso.split('-').map(Number), t = utc(y, m, d), md = mmdd(t);
-  const s = season(t), sa = SAINTS[md], note = [...s.note];
-  // In leap years St Matthias is kept on 25 February.
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const day = (t) => { const d = new Date(t); return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]}`; };
+const iso = (t) => new Date(t).toISOString().slice(0, 10);
+
+/** The saint of a date: [id, name, md] (St Matthias on 25 February in leap years), or null. */
+function saintOf(t) {
+  const y = new Date(t).getUTCFullYear(), md = mmdd(t);
   const leap = (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0;
-  const saint = leap && md === '02-24' ? null : leap && md === '02-25' ? SAINTS['02-24'] : sa;
-  if (!saint) return { id: s.id, note };
-  const [id, name, greater] = saint;
-  const sunday = weekday(t) === 0;
-  const keep = !sunday && (!s.privileged || (greater && !s.strong));
-  if (keep) {
-    const out = [`${name}.`];
-    if (SHARED.has(md)) out.push('Its Mass is in the same section as another feast: look for it in the text.');
-    return { id, note: out };
+  const key = leap && md === '02-24' ? null : leap && md === '02-25' ? '02-24' : md;
+  return key && SAINTS[key] ? [SAINTS[key][0], SAINTS[key][1], key] : null;
+}
+
+/**
+ * What is done with a saint's day, by the rubrics of the Missal (ed. Dickinson: at St Felix, 14 January; at
+ * Septuagesima; at the Annunciation; at St Mark; at All Souls) and the notes of the Breviary's Kalendar:
+ * keep, lent (kept, with the Mass of the fast as well), memory, omit, move (to the next free weekday) or
+ * easter (to the first free weekday after the octave of Easter).
+ */
+function verdict(t, md) {
+  const s = season(t), r = rankOf(md), wd = weekday(t), y = new Date(t).getUTCFullYear();
+  const off = Math.round((t - easter(y)) / DAY);
+  // The Annunciation and All Souls on a Sunday: always to the Monday.
+  if (wd === 0 && (md === '03-25' || md === '11-02')) return 'move';
+  // From Maundy Thursday through Easter week: a double is moved after the octave; nothing else is said.
+  if (off >= -3 && off <= 6) return r === 'D' ? 'easter' : 'omit';
+  // On the octave day of Easter (Low Sunday) a feast "may be moved to the morrow".
+  if (off === 7) return ruled(r) ? 'move' : 'omit';
+  // Whitsun week, as Easter week (St Mark's rubric); doubles are moved here (check).
+  if (off >= 50 && off <= 55) return r === 'D' ? 'move' : 'omit';
+  if (wd === 0) {
+    // Septuagesima to Passion Sunday: every feast is moved, even a double; one of three lessons has a memory only.
+    // The Purification on Septuagesima keeps the Sunday (the Sunday's service is put off): so too on Sexagesima and
+    // Quinquagesima (check).
+    if (off >= -63 && off <= -7) return md === '02-02' && off <= -49 ? 'keep' : ruled(r) ? 'move' : 'memory';
+    // Advent: moved to the Monday (as St Andrew and St Nicholas are).
+    if (t >= advent1(y) && md < '12-24') return ruled(r) ? 'move' : 'memory';
+    if (s.privileged && s.strong) return r === 'D' ? 'move' : 'memory'; // check
+    // Other Sundays: a feast with rulers of the choir takes the Sunday; one of three lessons has a memory only.
+    return ruled(r) ? 'sunday' : 'memory';
   }
-  return { id: s.id, note: [...note, `${name} falls today; the Mass of the ${sunday ? 'Sunday' : 'season'} is said, and the saint is commemorated or moved (check).`] };
+  // The weekdays of Lent (Ash Wednesday to the Wednesday in Holy Week): a feast of nine lessons is kept, and the Mass of
+  // the fast is said as well; of a feast of three lessons nothing is said, not even a memory.
+  if (off >= -46 && off <= -4) return r === 'D' || r === '9' ? 'lent' : 'omit';
+  // The Ember days: a feast of nine lessons has its Mass after Terce, the fast's after None (rubric at St Felix).
+  if (EMBER.has(s.id)) return r === 'D' || r === '9' ? 'fast' : 'memory';
+  if (s.strong) return r === 'D' ? 'move' : 'memory'; // Christmas, Ascension, Corpus Christi (check)
+  return 'keep';
+}
+
+/** May a moved feast be placed on this weekday? */
+function free(t, r) {
+  const s = season(t), y = new Date(t).getUTCFullYear(), off = Math.round((t - easter(y)) / DAY);
+  if (weekday(t) === 0 || s.strong || (off >= -3 && off <= 7) || (off >= 50 && off <= 55)) return false;
+  if (off >= -46 && off <= -4 && !(r === 'D' || r === '9')) return false;
+  const own = saintOf(t);
+  return !own || !(ruled(rankOf(own[2])) || rankOf(own[2]) === 'v') || ['omit', 'memory', 'move', 'easter'].includes(verdict(t, own[2]));
+}
+
+const EMBER = new Set(['sar-9', 'sar-10', 'sar-11', 'sar-149', 'sar-150', 'sar-151']);
+const years = new Map();
+/** The moved feasts of a year: ISO date → { saint, from } and the date each one went to: from ISO → ISO. */
+function moves(y) {
+  if (years.has(y)) return years.get(y);
+  const placed = new Map(), went = new Map();
+  let queue = [];
+  for (let t = utc(y, 1, 1) - 40 * DAY; t <= utc(y, 12, 31); t += DAY) {
+    const q = queue.find((x) => x.after <= t && free(t, rankOf(x.saint[2])));
+    if (q) { queue = queue.filter((x) => x !== q); placed.set(iso(t), q); went.set(q.from, iso(t)); }
+    const own = saintOf(t);
+    const v = own && verdict(t, own[2]);
+    if (v === 'move' || v === 'easter') {
+      const E = easter(new Date(t).getUTCFullYear());
+      queue.push({ saint: own, from: iso(t), after: v === 'easter' ? E + 8 * DAY : t + DAY });
+      queue.sort((a, b) => (rankOf(a.saint[2]) === 'D' ? 0 : 1) - (rankOf(b.saint[2]) === 'D' ? 0 : 1) || a.after - b.after);
+    }
+  }
+  const out = { placed, went };
+  years.set(y, out);
+  return out;
+}
+
+/** The plan for a date: { id, note[] } (the shape the Ambrosian calendar gives: see bookrite.js). */
+export function sarumMass(isoDate) {
+  const [y, m, d] = isoDate.split('-').map(Number), t = utc(y, m, d);
+  const s = season(t), note = [...s.note], own = saintOf(t), mv = moves(y);
+  const shared = (md) => (SHARED.has(md) ? ['Its Mass is in the same section as another feast: look for it in the text.'] : []);
+  const moved = mv.placed.get(isoDate);
+  const ownNote = [];
+  if (own) {
+    const [, name, md] = own, v = verdict(t, md), where = mv.went.get(isoDate);
+    if (!moved && (v === 'keep' || v === 'lent' || v === 'fast' || v === 'sunday')) {
+      const out = [`${name}.`, ...shared(md)];
+      if (v === 'lent') out.push('In Lent the Mass of the fast is said as well, after None, at the high altar (rubric at the Annunciation).');
+      if (v === 'fast') out.push('On an Ember day the Mass of the fast is said as well, after None (rubric at St Felix).');
+      if (v === 'sunday') out.push('A feast with rulers of the choir takes the Sunday; the Sunday’s Mass is said in the chapter house (rubric at St Felix; check).');
+      return { id: own[0], note: out };
+    }
+    const what = moved ? 'memory' : v;
+    ownNote.push(what === 'memory' ? `${name}: a memory only today${md.startsWith('11-29') || rankOf(md) === 'v' ? ' (check)' : ''}.`
+      : what === 'omit' ? `${name}: in this season nothing is said of it.`
+      : `${name}: moved from today to ${where ? day(Date.parse(where)) : 'a later day (check)'}.`);
+  }
+  if (moved) {
+    const [id, name, md] = moved.saint;
+    return { id, note: [`${name}, moved from ${day(Date.parse(moved.from))}.`, ...shared(md), ...ownNote] };
+  }
+  return { id: s.id, note: [...note, ...ownNote] };
 }

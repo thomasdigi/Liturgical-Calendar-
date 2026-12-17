@@ -293,6 +293,17 @@ describe('the Sarum calendar (web/js/rites/sarum-day.js)', async () => {
     expect(sarumMass('2027-06-22').id).toBe('sar-224'); // St Alban
     expect(sarumMass('2027-05-30').id).toBe('sar-119'); // the first Sunday after Trinity
   });
+  it('follows the rubrics for Sundays, Lent and Easter', () => {
+    expect(sarumMass('2027-04-05').id).toBe('sar-193'); // the Annunciation, Maundy Thursday → after the octave of Easter
+    expect(sarumMass('2027-04-06').id).toBe('sar-195'); // St Ambrose, from Low Sunday
+    expect(sarumMass('2027-04-03').id).toBe('sar-94'); // St Richard on Holy Saturday: nothing
+    expect(sarumMass('2027-03-01').id).toBe('sar-184'); // St David, nine lessons, on a weekday of Lent
+    expect(sarumMass('2027-03-17').id).not.toBe('sar-188'); // St Patrick, three lessons, in Lent: nothing
+    expect(sarumMass('2026-12-06').id).toBe('adventus-2'); // St Nicholas on a Sunday of Advent …
+    expect(sarumMass('2026-12-07').id).toBe('sar-158'); // … is kept on the Monday
+    expect(sarumMass('2027-06-20').id).toBe('sar-223'); // a feast of nine lessons takes a Sunday after Trinity
+    expect(sarumMass('2026-11-08').id).not.toBe('sar-309'); // one of three lessons does not
+  });
   it('names only Masses that are on the site, every day of seven years', () => {
     for (let t = Date.UTC(2024, 0, 1); t < Date.UTC(2031, 0, 1); t += 864e5) {
       const r = sarumMass(new Date(t).toISOString().slice(0, 10));
