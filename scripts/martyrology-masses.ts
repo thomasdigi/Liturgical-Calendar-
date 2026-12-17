@@ -111,6 +111,9 @@ const OLD_MARTYROLOGY: Record<string, Common> = {
   '07-30 Julitta': 'wm', '08-29 Sabina': 'wm', '10-12 Domnina': 'wm', '10-30 Eutropia': 'wm', '11-23 Felicita': 'wm',
   '12-25 Anastasia': 'wm',
   '07-02 Monégonde': 'w', '10-15 Hedwig': 'w', '02-27 Procopius': 'c', '11-22 Philemon': 'mm',
+  '03-13 Christina': 'vm', '05-20 Aurea': 'vm', '06-27 Gundenis': 'vm', '09-07 Reine': 'vm', '10-05 Caritina': 'vm',
+  '03-25 Matrona': 'wm', '07-08 Glyceria': 'wm', '08-02 Centola': 'wm', '11-23 Mustiola': 'wm',
+  '05-20 Lydia': 'w', '09-03 Phoebe': 'w', '12-31 Melania': 'w', '04-08 Herodion': 'c',
 };
 /** Groups the 2004 title itself settles: men, none a martyr, all hermits, monks, priests or deacons (Confessors), or
  *  bishops (Confessor Bishops); and for the old Martyrology, Hesychius and companions, bishops and martyrs (11-26 there). */
@@ -133,6 +136,7 @@ const KNOWN: Record<string, Common> = {
   '02-02 Kasper': 'v', '02-02 Mantovani': 'v', '03-03 Verzeri': 'v', '03-02 Guerrero': 'v', '03-25 Filippini': 'v',
   '05-14 Mazzarello': 'v', '06-24 García Zavala': 'v', '07-09 Pauline': 'v', '07-13 Barbieri': 'v', '09-19 Rodat': 'v',
   '02-20 Jacinta': 'v',
+  '07-29 Martha': 'v', '01-26 Timothy': 'mb', '11-16 Léocade': 'c',
   '03-01 Cao Guiying': 'wm', '06-15 Cui Lianshi': 'wm', '06-28 Du Zhaoshi': 'wm', '07-07 Guo Lishi': 'wm',
   '07-16 Zhang Heshi': 'wm', '07-22 Wang Lishi': 'wm', '11-23 Yu So-sa': 'wm', '03-25 Clitherow': 'wm',
   '09-16 Ludmila': 'wm', '08-07 Afra': 'wm', '07-30 Godelieve': 'wm',
