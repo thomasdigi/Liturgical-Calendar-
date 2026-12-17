@@ -96,6 +96,25 @@ export function classify(title: string): Common | null {
   return 'c';
 }
 
+/**
+ * Saints the title leaves uncertain, settled by the Martyrology of the 1962 books (Divinum Officium's Latin text,
+ * horas/Latin/Martyrologium/MM-DD.txt): "virginis et martyris" → a Virgin Martyr; "martyris" only, or a wife,
+ * mother or widow → a Martyr not a Virgin (as the Missal's St Sabina, 29 August); "virginis" only → a Virgin; a
+ * "religiosa femina" or widow, not a martyr → neither; "confessorum" → Confessors; Philemon and Apphia, stoned
+ * together → several Martyrs. Key: "MM-DD Name" (a word of the 2004 title).
+ */
+const OLD_MARTYROLOGY: Record<string, Common> = {
+  '01-18 Prisca': 'vm', '01-23 Emerenziana': 'vm', '01-30 Martina': 'vm', '05-07 Domitilla': 'vm', '06-13 Felicola': 'vm',
+  '08-11 Susanna': 'vm', '09-16 Euphemia': 'vm', '09-22 Emerita': 'vm', '11-23 Lucrecia': 'vm', '11-24 Firmina': 'vm',
+  '12-02 Bibiana': 'vm', '12-25 Eugenia': 'vm', '03-31 Balbina': 'v',
+  '05-04 Antonina': 'wm', '05-28 Heliconis': 'wm', '06-15 Benilde': 'wm', '07-05 Cyrilla': 'wm', '07-13 Myrope': 'wm',
+  '07-30 Julitta': 'wm', '08-29 Sabina': 'wm', '10-12 Domnina': 'wm', '10-30 Eutropia': 'wm', '11-23 Felicita': 'wm',
+  '12-25 Anastasia': 'wm',
+  '07-02 Monégonde': 'w', '10-15 Hedwig': 'w', '02-27 Procopius': 'c', '11-22 Philemon': 'mm',
+};
+const settled = (md: string, title: string): Common | undefined =>
+  Object.entries(OLD_MARTYROLOGY).find(([k]) => k.startsWith(md) && title.includes(k.slice(6)))?.[1];
+
 if (import.meta.url === `file://${process.argv[1]}`) {
   const days: Record<string, string[]> = JSON.parse(readFileSync(SRC, 'utf8'));
   mkdirSync(OUT, { recursive: true });
@@ -107,7 +126,8 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       if (!md.startsWith(`${mm}-`)) continue;
       const list: [string, Common][] = [];
       for (const title of titles) {
-        const c = classify(title);
+        let c = classify(title);
+        if (c === '?') c = settled(md, title) ?? c;
         counts[c ?? 'none'] = (counts[c ?? 'none'] ?? 0) + 1;
         if (c) list.push([title, c]);
       }

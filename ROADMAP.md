@@ -394,6 +394,7 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
 - 17 Dec 2026 — Life of the saint: the button is lit from the day's own saints; the names list and other days' files load only when it is pressed (or when the day has no life of its own).
 - 17 Dec 2026 — Dominican 1909: agreement with the site 373 → 381 of 381 days. Four home dates came from the 1939 calendar and are now read in the 1909 Breviary (Bl. Aimo Taparelli 21 Feb, Bl. Ambrose Sansedoni 22 Mar, the Stigmata of St Catherine 3 Apr, Bl. Peter Sanz 27 May); Bl. Louis-Marie Grignon was ranked as a feast of Our Lady because of "Mariæ" in his name. 1954 still 426/426.
 - 17 Dec 2026 — Sarum calendar: the rules for feasts on Sundays, in Lent, in Holy Week and Easter week, in Whitsun week and on Ember days now follow the rubrics printed in Dickinson's Missal (at St Felix, Septuagesima, the Annunciation, St Mark and All Souls) and the rank of each feast in the Kalendar of the Sarum Breviary (double, nine lessons, three lessons, memory). Moved feasts go to the next free weekday (doubles from Holy Week and Easter week to the first after Low Sunday), and the page names the day. Unsure points marked "check" (to-check point 54).
+- 17 Dec 2026 — Sacristan page, Masses of the Martyrology: 28 of the 111 saints marked "Check the Martyrology" now have their Mass and colour, from the 1962 Martyrology's own words ("virgin and martyr", "martyr", widow, confessors). 83 remain (to-check point 10).
 
 ## To check
 
@@ -409,7 +410,7 @@ Points the app cannot settle yet. Each needs a look at the book named, or a deci
 7. First Friday and First Saturday in the versions before 1960.
 8. The votive notes and the rules of the day for the versions before 1960: removed until each version's own rubrics are read.
 9. Points the 1960 rubrics leave open, where the app shows "?": Masses of the Martyrology on III class ferias of Lent and Advent (Cum sanctissima n. 1); holy days of obligation, which differ by country (n. 406 b); the nuptial Mass in the closed time (n. 378).
-10. Cum sanctissima: the Mass and colour of each saint of the Martyrology are worked out from the entry's title; about 110 saints are marked "Check the Martyrology". A check of the whole list against the 1962 Martyrology.
+10. Cum sanctissima: the Mass and colour of each saint of the Martyrology are worked out from the entry's title; about 110 saints were marked "Check the Martyrology"; on 17 Dec 28 of them were settled from the 1962 Martyrology (Divinum Officium's Latin text), 83 remain: mostly saints canonized recently (founders, the martyrs of China and Korea), mixed groups and couples, and saints the old Martyrology does not have. A woman the old Martyrology calls only "martyr" is given the Common of a Martyr not a Virgin (as St Sabina in the Missal): check.
 11. Palm Sunday: where the Passion ends in each version (Matthew 27:60, or 27:54 after the 1955 reform?).
 
 **Office and calendar**
