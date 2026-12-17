@@ -144,7 +144,7 @@ export function ambrosianHoursSet(iso) {
   if (days === -1) return 'sabb';
   if (days === 39) return 'asc';
   if (days >= 0 && days < 49 && !(days >= 43 && days <= 45)) return 'pasch';
-  if (days >= 49 && days <= 55) return 'pent'; // and through its week (check)
+  if (days >= 49 && days <= 55) return 'pent'; // and through its octave: "ut in die Pentec." (p. 293)
   if (days === 60) return 'corp';
   if (days === 68) return 'cor';
   if (t === sundayFrom(utc(y, 10, 1)) + 14 * DAY) return 'ded';

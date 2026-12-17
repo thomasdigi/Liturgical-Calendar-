@@ -226,7 +226,8 @@ const weight = (x) => (!x ? 0 : /Dom|I cl/.test(x.rank) && !/II cl/.test(x.rank)
  * Ambrosian Ordo of 1864 (Calendarium Ambrosianum, archive.org bub_gb_O2bG_m1eQb4C) applies it day by day, the
  * Liber Vesperalis giving none: a higher feast keeps its Second Vespers, with a commemoration of the morrow; else the
  * morrow's saint has First Vespers, with a commemoration of today's (two Solemnities in a row: the second; two plain
- * feasts in a row: "Vesp. de Ss. Mm. seq."); a feast of no rank has no First Vespers after a Solemnity (check).
+ * feasts in a row: "Vesp. de Ss. Mm. seq."); a feast of no rank has no First Vespers after a Solemnity, and no Second
+ * Vespers of the Common: then the weekday's (checked against August, October and May 1864; check).
  * The weights: see weight() (my reading of the 1954 ranks).
  */
 function saintCommon(t, has, ranked = false) {
@@ -239,7 +240,9 @@ function saintCommon(t, has, ranked = false) {
   // morrow's (vesp-sMMDDa), today's are said (as St Mary Magdalene's before St Apollinaris).
   const tie = weight(next) === weight(today) && today && has(own(today, 2)) && !has(`vesp-s${next?.key}a`);
   const first = can(next, 1) && weight(next) >= weight(today) && !tie && (!ranked || next.rank);
-  const pick = first ? [next, 1, today] : can(today, 2) && (!ranked || today.rank) ? [today, 2, next] : can(next, 1) && (!ranked || next.rank) ? [next, 1, today] : null;
+  // A plain feast (no rank) has no Second Vespers of the Common: the evening is the weekday's (Ordo 1864: "Vesp. de Fer.").
+  const second = can(today, 2) && (today.rank || has(own(today, 2)));
+  const pick = first ? [next, 1, today] : second ? [today, 2, next] : can(next, 1) && (!ranked || next.rank) ? [next, 1, today] : null;
   if (!pick) return null;
   const [s, n, other] = pick, key = s.key, which = n === 1 ? 'First' : 'Second';
   const rule = ` ${other ? `With a commemoration of ${other.title} (its prayer is given before the Conclusion). ` : ''}(Whose Vespers: as the Ambrosian Ordo of 1864 has it: check.)`;
