@@ -330,3 +330,49 @@ P Omnipotens sempiterne Deus, da nobis ita Dominicæ Passionis sacramenta perage
 P Præsta, quæsumus, omnipotens Deus: ut, qui nostris excessibus incessanter affligimur, per unigeniti Filii tui Passionem liberemur. Qui tecum. || Grant, we beseech thee, almighty God, that we who are continually afflicted by our excesses, may be set free by the Passion of thine only-begotten Son. Who with thee liveth.
 @sexta
 P Præsta, quæsumus, omnipotens Deus: ut, qui nostris excessibus incessanter affligimur, per unigeniti Filii tui Passionem liberemur. Qui tecum. || Grant, we beseech thee, almighty God, that we who are continually afflicted by our excesses, may be set free by the Passion of thine only-begotten Son. Who with thee liveth.
+
+// Maundy Thursday (p. 241): Monday's readings and responsories; its own prayer at Terce; at Sext and None the last two
+// prayers of Vespers.
+= hebd5 < hebd2 | 241 | Maundy Thursday
+@tertia
+P Deus, a quo et Judas reatus sui pœnam, et confessionis suæ Latro præmium sumpsit, concede nobis tuæ propitiationis effectum: ut, sicut in Passione sua Jesus Christus Dominus noster diversa utrisque intulit stipendia meritorum, ita nobis, ablato vetustatis errore, Resurrectionis suæ gratiam largiatur. Qui tecum vivit. || O God, from whom Judas received the punishment of his guilt, and the thief the reward of his confession: grant us the effect of thy mercy; that, as our Lord Jesus Christ in his Passion gave to each of them the wages they had earned, so he may take from us the error of our old life and grant us the grace of his Resurrection. Who with thee liveth.
+@sexta
+P -
+
+// Good Friday (pp. 244–245): Terce as on Monday, with its own prayer; from Sext on, the Hours lose their usual openings
+// and endings (to None of Holy Saturday).
+= parasc < hebd2 | 244–245 | Good Friday
+@tertia
+P Respice, quæsumus, Domine, super hanc familiam tuam: pro qua Dominus noster Jesus Christus non dubitavit manibus tradi nocentium, et crucis subire tormentum. Qui tecum. || Look down, we beseech thee, O Lord, upon this thy family, for which our Lord Jesus Christ did not hesitate to be delivered into the hands of the wicked, and to undergo the torment of the cross. Who with thee liveth.
+@sexta
+Y From Sext of Good Friday to None of Holy Saturday (p. 244) the Hours leave out Deus in adjutorium, Gloria Patri (after the psalms too), Gloria tibi, Domine, the verse Præsta, Pater of the hymn, Laus tibi, Domine, the Kyrie and Dominus vobiscum, though they are shown above; in place of Deus in adjutorium and of Dominus vobiscum: ℣. Benedictus Dominus, qui vivit et regnat in sæcula sæculorum. ℟. Amen. (Blessed be the Lord, who liveth and reigneth for ever and ever. Amen.)
+N Eripe me de inimicis meis, | Deus meus. | Ab insurgentibus in me. || Deliver me from my enemies, | O my God. | From them that rise up against me.
+D Custodi me, Domine, de manu peccatoris, * Et a viro iniquo libera me. || Keep me, O Lord, from the hand of the sinner, * And from the unjust man deliver me.
+P Præsta, quæsumus, omnipotens et misericors Deus: ut sicut in condemnatione Filii tui salus omnium fuit piaculum perfidorum, ita per misericordiam tuam communis sit cultus iste credentium. Per eumdem. || Grant, we beseech thee, almighty and merciful God: that as in the condemnation of thy Son the crime of the faithless became the salvation of all, so by thy mercy this worship may be shared by all who believe. Through the same.
+@nona
+Y From Sext of Good Friday to None of Holy Saturday (p. 244) the Hours leave out Deus in adjutorium, Gloria Patri (after the psalms too), Gloria tibi, Domine, the verse Præsta, Pater of the hymn, Laus tibi, Domine, the Kyrie and Dominus vobiscum, though they are shown above; in place of Deus in adjutorium and of Dominus vobiscum: ℣. Benedictus Dominus, qui vivit et regnat in sæcula sæculorum. ℟. Amen. (Blessed be the Lord, who liveth and reigneth for ever and ever. Amen.)
+N Custodi me, Domine, | De manu peccatoris. | Et a viro iniquo libera me. || Keep me, O Lord, | From the hand of the sinner. | And from the unjust man deliver me.
+D Eripe me, Domine, de persequentibus me; * Quoniam prævaluerunt super me. || Deliver me, O Lord, from them that persecute me; * For they have prevailed over me.
+P Largire sensibus nostris, summe Reparator, omnipotens Deus: ut temporalem Filii tui mortem, per opera sancta, vitam perpetuam esse credamus. || Grant to our minds, O almighty God, supreme Restorer, that through holy works we may believe the death in time of thy Son to be life everlasting. Who with thee liveth.
+
+// Holy Saturday (pp. 249–250): its own reading, responsory, chapter and prayer at each hour, without the usual
+// openings and endings.
+= sabb | 249–250 | Holy Saturday
+@tertia
+Y On Holy Saturday the Hours leave out Deus in adjutorium, Gloria Patri (after the psalms too), Gloria tibi, Domine, the verse Præsta, Pater of the hymn, Laus tibi, Domine, the Kyrie and Dominus vobiscum, though they are shown above; in place of Deus in adjutorium and of Dominus vobiscum: ℣. Benedictus Dominus, qui vivit et regnat in sæcula sæculorum. ℟. Amen. (Blessed be the Lord, who liveth and reigneth for ever and ever. Amen.) (p. 244)
+E Isai. 53 | Vere languores nostros ipse tulit, et dolores nostros ipse portavit; et nos putavimus eum quasi leprosum et percussum a Deo et humiliatum. || Surely he hath borne our infirmities, and he hath carried our sorrows: and we have thought him as it were a leper, and as one struck by God and humbled.
+N Sanctum nomen Domini | In cruce exaltatum est. | Confessio ejus super cælum et terram. || The holy name of the Lord | Is exalted on the cross. | The praise of him is above heaven and earth.
+D Velum templi scissum est, * Et omnis terra tremuit: Sanctorum dormientium resurrexerunt corpora. || The veil of the temple was rent, * And all the earth quaked: the bodies of the saints that had slept arose.
+P Reminiscere miserationum tuarum, Domine: et famulos tuos æterna protectione sanctifica, pro quibus Jesus Christus Filius tuus per suum cruorem nobis instituit paschale mysterium. Qui tecum. || Remember thy mercies, O Lord, and sanctify with everlasting protection thy servants, for whom Jesus Christ thy Son by his own blood instituted for us the paschal mystery. Who with thee liveth.
+@sexta
+Y On Holy Saturday the Hours leave out Deus in adjutorium, Gloria Patri, Laus tibi, Domine, the Kyrie and Dominus vobiscum (see Terce).
+E Isai. 53 | Vulneratus est propter peccata nostra, afflictus est propter scelera nostra; sicut ovis ad occisionem ductus est. || He was wounded for our sins, he was afflicted for our iniquities: he was led as a sheep to the slaughter.
+N Inclinato capite, Jesus | Reddidit spiritum. | Et terra tremuit. || Bowing his head, Jesus | Gave up the ghost. | And the earth quaked.
+D Posuerunt super caput ejus causam ipsius scriptam: * Jesus Nazarenus, Rex Judæorum. || They put over his head his cause written: * Jesus of Nazareth, King of the Jews.
+P Omnipotens sempiterne Deus, qui Christi tui beata Passione nos reparas, conserva in nobis opera misericordiæ tuæ: ut, hujus celebritate mysterii, perpetua devotione vivamus. Per eumdem. || Almighty, everlasting God, who restorest us by the blessed Passion of thy Christ, keep in us the works of thy mercy: that by the celebration of this mystery we may live in lasting devotion. Through the same.
+@nona
+Y On Holy Saturday the Hours leave out Deus in adjutorium, Gloria Patri, Laus tibi, Domine, the Kyrie and Dominus vobiscum (see Terce); the Preces with the psalm Miserere, without Gloria Patri (p. 250).
+E Isai. 53 | Cum iniquis reputatus est, et ipse peccata multorum tulit et pro transgressoribus rogavit. || He was reputed with the wicked: and he hath borne the sins of many, and hath prayed for the transgressors.
+N Cum accepisset acetum, | Dixit: Consummatum est. | Et inclinato capite, reddidit spiritum. || When he had taken the vinegar, | He said: It is consummated. | And bowing his head, he gave up the ghost.
+D Exurge, quare obdormis, Domine? * Exurge et ne repellas nos usque in finem. || Arise, why sleepest thou, O Lord? * Arise, and cast us not off to the end.
+P Omnipotens sempiterne Deus, qui vitam humani generis, pro nobis Filio tuo moriente, salvasti, præsta, quæsumus: ut in hac populi tui devotione fructus proveniat gaudiorum. Per eumdem. || Almighty, everlasting God, who by the death of thy Son for us didst save the life of mankind: grant, we beseech thee, that in this devotion of thy people the fruit of joy may come forth. Through the same.

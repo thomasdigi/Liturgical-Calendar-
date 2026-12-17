@@ -340,7 +340,9 @@ describe('the season’s own parts of Terce, Sext and None (web/ambrosian/hor-te
     expect(sets.lentfri3.litania).toBeTruthy();
     expect(ambrosianHoursSet('2027-03-22')).toBe('hebd2');
     expect(ambrosianHoursSet('2027-03-24')).toBe('hebd4');
-    expect(ambrosianHoursSet('2027-03-25')).toBeNull(); // Maundy Thursday: check
+    expect(ambrosianHoursSet('2027-03-25')).toBe('hebd5');
+    expect(ambrosianHoursSet('2027-03-26')).toBe('parasc');
+    expect(ambrosianHoursSet('2027-03-27')).toBe('sabb');
     expect(ambrosianHoursSet('2027-05-22')).toBe('pent');
     expect(ambrosianHoursSet('2026-12-25')).toBe('nat');
     expect(ambrosianHoursSet('2027-01-05')).toBe('nat');
