@@ -269,31 +269,49 @@ function moves(y) {
   return out;
 }
 
+/** The Saturday service of Our Lady ("plenum servitium de sancta Maria"): from the octave of the Epiphany to
+ * Quinquagesima, from the octave of Easter to Whitsunday, and from Trinity to Advent, unless a feast of nine lessons,
+ * one of three with rulers of the choir, the Eleven Thousand Virgins, an Ember day or a vigil prevents it (Breviary:
+ * at the octave of the Epiphany, in Paschaltide and Corpus Christi, and the Rubrica magna de Dominicis). Not in her own
+ * feasts and octaves (the rubric of the Mass). Its Mass: before the Purification "Vultum tuum", after it "Salve". */
+function ladyMass(t, own) {
+  const y = new Date(t).getUTCFullYear(), off = Math.round((t - easter(y)) / DAY), md = iso(t).slice(5);
+  if (weekday(t) !== 6) return null;
+  const time = (md > '01-13' && off <= -50) || (off >= 13 && off <= 47) || (off >= 62 && t < advent1(y));
+  if (!time || EMBER.has(season(t).id) || md === '10-21' || md === '06-26') return null; // SS John and Paul: named at Corpus Christi
+  if ((md >= '08-15' && md <= '08-22') || (md >= '09-08' && md <= '09-15') || md === '03-25' || md === '02-02') return null;
+  if (own && ['D', '9', '3r', 'v'].includes(rankOf(own[2])) && verdict(t, own[2]) === 'keep') return null;
+  return md < '02-02' ? 'sar-342' : 'sar-350';
+}
+
 /** The plan for a date: { id, note[] } (the shape the Ambrosian calendar gives: see bookrite.js). */
 export function sarumMass(isoDate) {
   const [y, m, d] = isoDate.split('-').map(Number), t = utc(y, m, d);
   const s = season(t), note = [...s.note], own = saintOf(t), mv = moves(y);
   const shared = (md) => (SHARED.has(md) ? ['Its Mass is in the same section as another feast: look for it in the text.'] : []);
   const moved = mv.placed.get(isoDate);
-  const ownNote = [];
+  const ownNote = [], lady = !moved && ladyMass(t, own);
   if (own) {
     const [, name, md] = own, v = verdict(t, md), where = mv.went.get(isoDate);
-    if (!moved && (v === 'keep' || v === 'lent' || v === 'fast' || v === 'sunday')) {
+    if (!moved && !lady && (v === 'keep' || v === 'lent' || v === 'fast' || v === 'sunday')) {
       const out = [`${name}.`, ...shared(md)];
       if (v === 'lent') out.push('In Lent the Mass of the fast is said as well, after None, at the high altar (rubric at the Annunciation).');
       if (v === 'fast') out.push('On an Ember day the Mass of the fast is said as well, after None (rubric at St Felix).');
       if (v === 'sunday') out.push('A feast with rulers of the choir takes the Sunday; the Sunday’s Mass is said in the chapter house (rubric at St Felix; Breviary, De Dominicis et Festivitatibus).');
       return { id: own[0], note: out };
     }
-    const what = moved ? 'memory' : v;
+    const what = moved || (lady && v === 'keep') ? 'memory' : v;
     ownNote.push(what === 'vigil' ? `${name}: its Mass is said in the chapter house, with an Alleluia; the Sunday has the high Mass (rubric at St Andrew’s vigil).`
-      : what === 'memory' ? `${name}: a memory only today${rankOf(md) === 'v' ? ' (check)' : ''}.`
+      : what === 'memory' ? `${name}: a memory only today${rankOf(md) === 'v' || lady ? ' (check)' : ''}.`
       : what === 'omit' ? `${name}: in this season nothing is said of it.`
       : `${name}: moved from today to ${where ? day(Date.parse(where)) : 'a later day (check)'}.`);
   }
   if (moved) {
     const [id, name, md] = moved.saint;
     return { id, note: [`${name}, moved from ${day(Date.parse(moved.from))}.`, ...shared(md), ...ownNote] };
+  }
+  if (lady) {
+    return { id: lady, note: ['Saturday: the service of Our Lady, unless a feast of nine lessons, an octave, an Ember day or a vigil prevents it (Breviary, Rubrica magna de Dominicis).', ...ownNote] };
   }
   return { id: s.id, note: [...note, ...ownNote] };
 }

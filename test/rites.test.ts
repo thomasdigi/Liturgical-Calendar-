@@ -309,6 +309,9 @@ describe('the Sarum calendar (web/js/rites/sarum-day.js)', async () => {
     expect(sarumMass('2026-11-29').note[0]).toMatch(/chapter house/); // a vigil on a Sunday
     expect(sarumMass('2016-08-21').id).toBe('sar-259'); // 26 Sundays: one Sunday Mass put off in the Assumption octave
     expect(sarumMass('2016-11-13').id).toBe('sar-147');
+    expect(sarumMass('2027-01-23').id).toBe('sar-342'); // a Saturday: the service of Our Lady (before the Purification)
+    expect(sarumMass('2027-07-10').id).toBe('sar-350'); // with a memory of a feast of three lessons
+    expect(sarumMass('2027-06-26').id).toBe('sar-226'); // SS John and Paul prevent it
   });
   it('names only Masses that are on the site, every day of seven years', () => {
     for (let t = Date.UTC(2024, 0, 1); t < Date.UTC(2031, 0, 1); t += 864e5) {
