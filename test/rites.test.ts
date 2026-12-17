@@ -122,7 +122,8 @@ describe('the Ambrosian Vespers of a date (web/js/rites/ambrosian-office.js)', a
     expect(ambrosianVespers('2026-12-15', has).id).toBe('vesp-adv5-f2');
     expect(ambrosianVespers('2026-12-24', has).id).toBe('vesp-nat1');
     expect(ambrosianVespers('2027-02-03', has).id).toBe('vesp-c-mart2'); // St Blaise: the Common of one Martyr
-    expect(ambrosianVespers('2027-10-13', has)).toEqual({ id: 'vesp-3', note: [] }); // no saint: the psalter
+    expect(ambrosianVespers('2027-10-13', has).id).toBe('vesp-c-mart1'); // no saint today: First Vespers of St Callistus (the 1864 Ordo)
+    expect(ambrosianVespers('2027-06-30', has)).toEqual({ id: 'vesp-3', note: [] }); // no saint here: the psalter
     expect(ambrosianVespers('2026-12-18', has).id).toBe('vesp-adv5-f5'); // Christmas 2026 is a Friday: week V as usual
     expect(ambrosianVespers('2026-12-19', has).id).toBe('vesp-adv5-f6'); // de Incarnatione
     expect(ambrosianVespers('2026-12-20', has).id).toBe('vesp-adv6-dom');
@@ -197,7 +198,7 @@ describe('the Ambrosian Vespers of a date (web/js/rites/ambrosian-office.js)', a
     expect(v('2027-04-03')).toBe('vesp-pasch-sab');
     expect(v('2027-04-04')).toBe('vesp-albis');
     expect(v('2027-04-05')).toBe('vesp-s0325'); // the Annunciation, moved after Low Sunday
-    expect(v('2027-04-07')).toBe('vesp-c-matr1'); // First Vespers of St Frances of Rome
+    expect(v('2027-04-07')).toBe('vesp-c-pont2'); // St Peter Damian (Sol. majus) keeps his Second Vespers over St Frances (Sol.)
     expect(v('2027-04-11')).toBe('vesp-pa2-dom');
     expect(v('2027-04-21')).toBe('vesp-pa1-f3'); // the weekdays repeat the first week
     expect(v('2027-05-02')).toBe('vesp-pa5-dom'); // a Sunday evening keeps its Vespers before the Holy Cross
@@ -218,7 +219,7 @@ describe('the Ambrosian Vespers of a date (web/js/rites/ambrosian-office.js)', a
     expect(v('2027-05-30')).toBe('vesp-pp2');
     expect(v('2027-06-03')).toBe('vesp-cor1');
     expect(v('2027-06-04')).toBe('vesp-cor2');
-    expect(v('2027-06-08')).toBe('vesp-2'); // a weekday after Pentecost: the psalter
+    expect(v('2027-06-08')).toBe('vesp-c-martn1'); // a weekday after Pentecost: First Vespers of SS Primus and Felician (the 1864 Ordo)
     expect(v('2027-08-29')).toBe('vesp-pp15');
     expect(v('2027-09-05')).toBe('vesp-dec1');
     expect(v('2027-09-13')).toBe('vesp-s0914');
