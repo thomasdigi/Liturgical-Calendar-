@@ -397,6 +397,7 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
 - 17 Dec 2026 — Sacristan page, Masses of the Martyrology: 28 of the 111 saints marked "Check the Martyrology" now have their Mass and colour, from the 1962 Martyrology's own words ("virgin and martyr", "martyr", widow, confessors). 83 remain (to-check point 10).
 - 17 Dec 2026 — Sarum calendar, second pass, from the Breviary's Pica and its chapter De Dominicis et Festivitatibus: only doubles are kept from Passion Sunday to Wednesday in Holy Week; the Purification keeps Sexagesima and Quinquagesima Sunday as well; the Sunday before Advent always has the Mass "Excita"; St Faith is a feast of three lessons; four more ranks and three dates confirmed.
 - 17 Dec 2026 — Masses of the Martyrology, second pass: 53 more saints given their Mass and colour (groups by their 2004 title; married women, widows and nuns by what is known of them, marked check). 30 of the first 111 remain (to-check point 10).
+- 17 Dec 2026 — Check before the testers' version: types, 284 tests, translations (0 missing), the site build (dist/, 61 MB) and a browser pass over the day, Sacristan, Sarum, Ambrosian, Slavonic and votive pages (no errors). Fixed: the three Slavonic scripts were missing from the offline list (the Slavonic rite would not open offline); a new test (test/offline.test.ts) now checks that every script is in it.
 
 ## To check
 
