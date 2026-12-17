@@ -227,10 +227,10 @@ Deus, qui per immaculatam Virginis Conceptionem dignum Filio tuo habitaculum pr�
 O God, Who by the Immaculate Conception of the Virgin, prepared a worthy dwelling for Your Son, and Who, by Your Son’s death, foreseen by You, preserved her from all taint, grant, we beseech You, through her intercession, that we too may come to You unstained by sin. Through the same.
 @dv
 # Antiphona et Psalmus 44 | Antiphon and Psalm 44
-A Diffusa est gratia * in Conceptione ejus; et speciosa apparuit inter filias hominum. | ~
+A Diffusa est gratia * in Conceptione ejus; et speciosa apparuit inter filias hominum. | Grace is poured * into her Conception, and she is fairer than the daughters of men.
 @ps 44
 @gp
-A Diffusa est gratia in Conceptione ejus; et speciosa apparuit inter filias hominum. | ~
+A Diffusa est gratia in Conceptione ejus; et speciosa apparuit inter filias hominum. | Grace is poured into her Conception, and she is fairer than the daughters of men.
 @ky
 @dv
 # Oratio II | Prayer II
@@ -239,10 +239,10 @@ Omnipotens sempiterne Deus, qui tantam Mariæ gratiam contulisti ad vincendum ex
 ~
 @dv
 @maghead
-A Tota pulchra es, * Maria: et macula originalis non est in te. Hallelujah. | ~
+A Tota pulchra es, * Maria: et macula originalis non est in te. Hallelujah. | Thou art all fair, * O Mary, and there is no spot of original sin in thee. Hallelujah.
 @mag
 @gp
-A Tota pulchra es, Maria: et macula originalis non est in te. Hallelujah. | ~
+A Tota pulchra es, Maria: et macula originalis non est in te. Hallelujah. | Thou art all fair, O Mary, and there is no spot of original sin in thee. Hallelujah.
 @ky
 @dv
 # Oratio III | Prayer III

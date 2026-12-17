@@ -3739,7 +3739,7 @@ A Respondens Angelus, * dixit ei: Ego sum Gabriel, qui asto ante Deum, et missus
 @open
 @use LUC_QUONIAM
 # Antiphona in choro | Antiphon in choir
-A Beata Mater * et intacta Virgo, gloriosa regina mundi, sentiant omnes tuum juvamen quicumque celebrant tuam Sanctissimi Rosarii Solemnitatem. | ~
+A Beata Mater * et intacta Virgo, gloriosa regina mundi, sentiant omnes tuum juvamen quicumque celebrant tuam Sanctissimi Rosarii Solemnitatem. | Blessed Mother * and inviolate Maiden, glorious Queen of the world, may all that keep the solemn Feast of thy most holy Rosary feel the might of thine assistance.
 @dv
 # Hymnus | Hymn
 Te gestientem gaudiis,

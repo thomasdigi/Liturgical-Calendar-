@@ -300,3 +300,34 @@ describe('the Sarum calendar (web/js/rites/sarum-day.js)', async () => {
     }
   });
 });
+
+describe('the season’s own parts of Terce, Sext and None (web/ambrosian/hor-temp.json)', async () => {
+  // @ts-expect-error plain JavaScript module, no types
+  const { ambrosianHoursSet } = await import('../web/js/rites/ambrosian-day.js');
+  const sets = JSON.parse(readFileSync('web/ambrosian/hor-temp.json', 'utf8')) as Record<string, Record<string, unknown>>;
+  it('chooses the set by the date', () => {
+    expect(ambrosianHoursSet('2026-11-15')).toBe('adv1');
+    expect(ambrosianHoursSet('2026-11-18')).toBe('adv1'); // a feria keeps the Sunday's
+    expect(ambrosianHoursSet('2026-12-20')).toBe('adv6');
+    expect(ambrosianHoursSet('2026-12-24')).toBe('adv6');
+    expect(ambrosianHoursSet('2026-12-25')).toBe('nat');
+    expect(ambrosianHoursSet('2027-01-05')).toBe('nat');
+    expect(ambrosianHoursSet('2027-01-06')).toBe('epi');
+    expect(ambrosianHoursSet('2027-01-07')).toBe('christoph');
+    expect(ambrosianHoursSet('2027-01-17')).toBe('jesu');
+    expect(ambrosianHoursSet('2027-03-28')).toBe('pasch');
+    expect(ambrosianHoursSet('2027-05-06')).toBe('asc');
+    expect(ambrosianHoursSet('2027-05-10')).toBeNull(); // the Rogation days
+    expect(ambrosianHoursSet('2027-05-16')).toBe('pent');
+    expect(ambrosianHoursSet('2027-05-27')).toBe('corp');
+    expect(ambrosianHoursSet('2027-06-04')).toBe('cor');
+    expect(ambrosianHoursSet('2027-10-17')).toBe('ded');
+    expect(ambrosianHoursSet('2027-03-03')).toBeNull(); // Lent: the psalter's parts
+  });
+  it('has Terce, Sext and None for every set the dates choose', () => {
+    for (let t = Date.UTC(2026, 0, 1); t < Date.UTC(2028, 0, 1); t += 864e5) {
+      const k = ambrosianHoursSet(new Date(t).toISOString().slice(0, 10));
+      if (k) for (const h of ['tertia', 'sexta', 'nona']) expect(sets[k]?.[h], `${k} ${h}`).toBeTruthy();
+    }
+  });
+});

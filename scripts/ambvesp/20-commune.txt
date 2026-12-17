@@ -914,10 +914,10 @@ A Pastor magne, N., sancte, te deprecamur: ora pro nobis. | ~
 @dv
 @use PONT_OR1
 # Antiphona et Psalmus 115 | Antiphon and Psalm 115
-A Summe Sacerdos, * N., Pastor egregie, ora pro nobis Deum. | ~
+A Summe Sacerdos, * N., Pastor egregie, ora pro nobis Deum. | High Priest, * N., excellent shepherd, pray to God for us.
 @ps 115
 @gp
-A Summe Sacerdos, N., Pastor egregie, ora pro nobis Deum. | ~
+A Summe Sacerdos, N., Pastor egregie, ora pro nobis Deum. | High Priest, N., excellent shepherd, pray to God for us.
 @ky
 @dv
 @use PONT_OR2
