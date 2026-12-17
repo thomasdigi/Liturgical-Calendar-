@@ -238,12 +238,15 @@ function rules1909(date: string, h: StoredDay['h'], from: string | null): Stored
   return h;
 }
 
-/** A commemoration block (made into the stores): the Sunday's texts from extra.json, else a rubric naming it. */
+/** A commemoration block (made into the stores): the Sunday's texts from extra.json, else the 14 months' texts, else
+ *  those extra.json takes from Divinum Officium, else a rubric naming it. */
 function commemoration(title: string, hour: HourId, v: string): string {
   const la = load<Store>(v, 'la')!, en = load<Store>(v, 'en')!;
   const id = `x-${plainKey(title)}-${hour}`; // one store per version: no clash
   if (la[id]) return id;
-  const extra = (load<{ sundaysAfterEpiphany: Record<string, { la: Record<string, string>; en: Record<string, string> }> }>(v, 'extra'))?.sundaysAfterEpiphany?.[title];
+  type Part = { ant: string; v: string[]; oratio: string };
+  const ex = load<{ sundaysAfterEpiphany: Record<string, { la: Record<string, string>; en: Record<string, string> }>; saints?: Record<string, { la: Record<string, Part>; en: Record<string, Part> }> }>(v, 'extra');
+  const extra = ex?.sundaysAfterEpiphany?.[title], saint = ex?.saints?.[title];
   const rub = (s: string) => `<span class="rubric">${s}</span>`;
   if (extra) {
     const part = (x: Record<string, string>, head: string, pray: string) => [[head, ['', `${rub('Ant.')} ${hour === 'lauds' ? x.benedictus : x.magnificat}`, `${rub('℣.')} ${hour === 'lauds' ? 'Dominus regnavit.' : 'Dirigatur Domine oratio mea.'}`, pray, x.oratio, `${rub('℟.')} Amen.`]]] as Segs;
@@ -252,6 +255,14 @@ function commemoration(title: string, hour: HourId, v: string): string {
   } else if (commemFound(title, hour, v)) {
     const [a, b] = commemFound(title, hour, v)!;
     la[id] = a; en[id] = b;
+  } else if (saint && (hour === 'lauds' || hour === 'vespers')) {
+    // from Divinum Officium (scripts/op1909extra.ts): where the 14 months give no text for this commemoration
+    const part = (x: Record<string, Part>, head: string, pray: string) => {
+      const p = x[hour];
+      return [[head, ['', `${rub('Ant.')} ${p.ant}`, ...p.v.map((l) => l.replace(/^(℣\.|℟\.)/, (m) => rub(m))), pray, p.oratio, `${rub('℟.')} Amen.`]]] as Segs;
+    };
+    la[id] = part(saint.la, 'Commemoratio', 'Orémus.');
+    en[id] = part(saint.en, 'Commemoration', 'Let us pray.');
   } else {
     la[id] = [['Commemoratio', [rub(`Commemoratio: ${title}`)]]];
     en[id] = [['Commemoration', [rub(`Commemoration: ${title} (its antiphon and prayer are not in this app yet)`)]]];
@@ -259,6 +270,13 @@ function commemoration(title: string, hour: HourId, v: string): string {
   return id;
 }
 
+/** The weekly memories (title, words of their block, the feast whose own texts serve if no block is found). */
+const MEMORIA: [RegExp, RegExp, string?][] = [
+  [/^Memoria de B\. Maria/, /subtuumpraesid/],
+  [/^Memoria de S\. P\. N\. Dominico/, /magnepatersanctedominice|patersanctedominice/],
+  [/^Memoria de S\. Thoma/, /othomalaus|collaudeturchristusrex/],
+  [/^Memoria de SS\. Sacramento/, /osacrumconviv|panemdecael/, 'Festum Corporis Christi'],
+];
 const COMMON_WORDS = new Set(['sancti', 'sanct', 'beati', 'virgi', 'martyr', 'confe', 'episc', 'eccle', 'docto', 'papae', 'apost', 'evang', 'abbat', 'vidua', 'matro', 'socio', 'ordin', 'praed', 'transl', 'octav', 'infra', 'comme']);
 /** The distinctive names in a title (first 5 letters of each long word): "SS. Quirici et Julittæ MM." → quiri, julit. */
 const names = (title: string) => (title.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/æ/g, 'ae').match(/[a-z]{5,}/g) ?? [])
@@ -268,6 +286,15 @@ const commIndexes = new Map<string, { hour: string; id: string; text: string }[]
  *  saint; else the antiphon of the Benedictus or Magnificat and the prayer of the saint's own feast day. */
 function commemFound(title: string, hour: HourId, v: string): [Segs, Segs] | null {
   const days = load<Record<string, StoredDay>>(v, 'days')!, la = load<Store>(v, 'la')!, en = load<Store>(v, 'en')!;
+  // the weekly memories of the 1909 rules (suffragia1909): the block the 14 months give them, known by its words
+  const mem = MEMORIA.find(([t]) => t.test(title));
+  if (mem) {
+    for (const hr of [hour, hour === 'lauds' ? 'vespers' : 'lauds'] as const) for (const d of Object.keys(days)) {
+      const id = (days[d].h[hr] ?? []).find((x) => /^(Commemorati|Memoria)/.test(la[x]?.[0]?.[0] ?? '') && mem[1].test(plainKey(la[x][0][1].join(' '))));
+      if (id) return [la[id], en[id] ?? la[id]];
+    }
+    return mem[2] ? ownDay(mem[2], hour, v) : null;
+  }
   if (/^(Dominica|Feria|Sabbato|In Vigilia)/.test(title)) {
     // a day of the season: the commemoration on a day of the 14 months that commemorates the same day
     for (const d of Object.keys(days)) {
@@ -288,7 +315,21 @@ function commemFound(title: string, hour: HourId, v: string): [Segs, Segs] | nul
   const hit = (text: string) => ns.every((n) => text.includes(n.replace(/ae/g, 'e')));
   const c = commIndex.find((x) => x.hour === hour && hit(x.text)) ?? commIndex.find((x) => hit(x.text));
   if (c) return [la[c.id], en[c.id] ?? la[c.id]];
-  return ownDay(title, hour, v);
+  return sameComm(ns, hour, v) ?? ownDay(title, hour, v);
+}
+
+/** The commemoration on a day of the 14 months whose own title list commemorates the same saint (all the names of
+ *  the title found there): the block whose prayer names the saint (the first name is enough), at this hour if it can. */
+function sameComm(ns: string[], hour: HourId, v: string): [Segs, Segs] | null {
+  const days = load<Record<string, StoredDay>>(v, 'days')!, la = load<Store>(v, 'la')!, en = load<Store>(v, 'en')!;
+  const key = (x: string) => plainKey(x).replace(/ae/g, 'e');
+  const first = ns[0].replace(/ae/g, 'e');
+  for (const hr of [hour, hour === 'lauds' ? 'vespers' : 'lauds'] as const) for (const d of Object.keys(days)) {
+    if (!days[d].t.slice(1).some((x) => ns.every((n) => key(x.join(' ')).includes(n.replace(/ae/g, 'e'))))) continue;
+    const id = (days[d].h[hr] ?? []).find((x) => /^Commemorati/.test(la[x]?.[0]?.[0] ?? '') && key(la[x][0][1].join(' ')).includes(first));
+    if (id) return [la[id], en[id] ?? la[id]];
+  }
+  return null;
 }
 
 /** A commemoration made from the day's own Office in the 14 months: the antiphon of the Benedictus (Lauds) or of
