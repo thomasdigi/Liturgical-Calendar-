@@ -7,6 +7,7 @@
 //   npx tsx scripts/op1909extra.ts  → sources/dominican-old/op1909/extra.json (second part: the titles listed in
 //   sources/dominican-old/op1909/commemorations.json)
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { office1909 } from '../src/op1909rules.ts';
 
 const DO = 'vendor/divinum-officium/web/www/horas';
 function sectionsOf(file: string): Record<string, string> {
@@ -109,6 +110,25 @@ const FIXED: Record<string, string> = {
   'Octava S. Stephani Protomartyris': 'Sancti/01-02', 'Septem Dolorum B. Mariæ V.': 'Sancti/09-15',
   'Immaculati Cordis B. Mariæ V.': 'Sancti/08-22',
 };
+const RN: Record<string, number> = { I: 1, II: 2, III: 3, IV: 4, V: 5, VI: 6, VII: 7, VIII: 8, IX: 9, X: 10, XI: 11, XII: 12, XIII: 13, XIV: 14, XV: 15, XVI: 16, XVII: 17, XVIII: 18, XIX: 19, XX: 20, XXI: 21, XXII: 22, XXIII: 23, XXIV: 24 };
+const WD: Record<string, number> = { Dominica: 0, Secunda: 1, Tertia: 2, Quarta: 3, Quinta: 4, Sexta: 5, Sabbato: 6 };
+/** A day of the season's file in Divinum Officium. The Dominican Sunday n after the Octave of Trinity is the Roman
+ *  Sunday n+2 after Pentecost (Trinity, then the Sunday within the Octave of Corpus Christi); a feria takes its
+ *  Sunday's prayer. */
+function temporaFile(t: string): string {
+  const wd = WD[t.match(/^(?:Feria )?(\w+)/)?.[1] ?? ''] ?? -1;
+  let m = t.match(/Hebdomadam (\w+) in Quadragesima/) ?? t.match(/^Dominica (\w+) in Quadragesima/);
+  if (m && wd >= 0) return `Tempora/Quad${RN[m[1]]}-${wd}`;
+  if (/Passionis/.test(t) && wd >= 0) return `Tempora/Quad5-${wd}`;
+  m = t.match(/Hebdomadam (\w+) Adventus/) ?? t.match(/^Dominica (\w+) Adventus/);
+  if (m && wd >= 0) return `Tempora/Adv${RN[m[1]]}-${wd}`;
+  m = t.match(/^Dominica (\w+) post Pascha/);
+  if (m) return `Tempora/Pasc${RN[m[1]]}-0`;
+  if (/^Dominica in Albis/.test(t)) return 'Tempora/Pasc1-0';
+  m = t.match(/(\w+) post Octavam Trinitatis/);
+  if (m && RN[m[1]]) return `Tempora/Pent${String(RN[m[1]] + 2).padStart(2, '0')}-0`;
+  return '';
+}
 const index: [string, string][] = [];
 for (const dir of ['SanctiOP', 'Sancti']) for (const f of readdirSync(`${DO}/Latin/${dir}`)) {
   if (!/^\d\d-\d\d[a-z]*\.txt$/.test(f)) continue;
@@ -126,7 +146,7 @@ const near = (f: string, date: string) => {
 const saints: Record<string, unknown> = {};
 const vr = (lines: string[]) => lines.map((l) => l.replace(/^V\. /, '℣. ').replace(/^R\. /, '℟. '));
 for (const [t, seen] of Object.entries(titles)) {
-  let path = FIXED[t];
+  let path = FIXED[t] ?? temporaFile(t);
   if (!path) {
     const ns = namesOf(t);
     if (!ns.length || /^(Anniversarium|Dies infra|Commemor|In Ecclesiis|Octava Dedic|Festivitas)/.test(t)) continue;
@@ -160,5 +180,27 @@ for (const [t, seen] of Object.entries(titles)) {
   if (!la.lauds.ant || !la.vespers.ant || !la.lauds.oratio || /(^|\W)N\.(\W|$)|@/.test(JSON.stringify(la))) { console.error('incomplete:', t, path); continue; }
   saints[t] = { la, en, source: `Divinum Officium ${path}` };
 }
-writeFileSync('sources/dominican-old/op1909/extra.json', JSON.stringify({ sundaysAfterEpiphany: out, saints }, null, 1) + '\n');
+
+// Third part: the days of the season that no day of the 14 months matches (their Office is built from a day of the same
+// kind, src/opold.ts): their own prayer and the antiphons of the Benedictus and Magnificat, where Divinum Officium has
+// them for that day (a feria after Trinity: the Sunday's prayer only).
+const seasonDays: Record<string, unknown> = {};
+for (let tt = Date.UTC(2027, 11, 1); tt < Date.UTC(2041, 0, 1); tt += 864e5) {
+  const o = office1909(new Date(tt).toISOString().slice(0, 10));
+  if (o.kind === 'feast' || seasonDays[o.title]) continue;
+  const path = temporaFile(o.title);
+  if (!path || !file('Latin', path)) continue;
+  const green = /post Octavam Trinitatis/.test(o.title) && !/^Dominica/.test(o.title);
+  const one = (lang: string) => {
+    const ps = [path.replace(/^Tempora\//, 'TemporaOP/'), path].filter((p) => file(lang, p));
+    const oratio = pick(lang, ps, ['Oratio', 'Oratio 2']).join(' ').trim(); // a feria of Lent: Oratio 2 by day, Oratio 3 at Vespers
+    return { oratio, oratioVesperis: pick(lang, ps, ['Oratio 3']).join(' ').trim() || oratio, benedictus: green ? '' : pick(lang, ps, ['Ant 2']).join(' '), magnificat: green ? '' : pick(lang, ps, ['Ant 3']).join(' ') };
+  };
+  const la = one('Latin'), en = one('English');
+  if (!la.oratio || /@/.test(JSON.stringify(la))) continue;
+  for (const k of ['oratio', 'oratioVesperis', 'benedictus', 'magnificat'] as const) if (!en[k]) en[k] = la[k];
+  seasonDays[o.title] = { la, en, source: `Divinum Officium ${path}` };
+}
+writeFileSync('sources/dominican-old/op1909/extra.json', JSON.stringify({ sundaysAfterEpiphany: out, saints, days: seasonDays }, null, 1) + '\n');
+console.log(Object.keys(seasonDays).length, 'days of the season');
 console.log(Object.keys(saints).length, 'commemorations from Divinum Officium');

@@ -679,6 +679,45 @@
    },
    "source": "Divinum Officium Sancti/06-18"
   },
+  "Dominica I post Octavam Trinitatis": {
+   "la": {
+    "lauds": {
+     "ant": "Quis ex vobis * homo, qui habet centum oves et, si perdíderit unam ex illis, nonne dimíttit nonagínta novem in desérto et vadit ad illam quæ períerat, donec invéniat eam? Allelúja.",
+     "v": [
+      "℣. Tóllite jugum meum super vos et díscite a me.",
+      "℟. Quia mitis sum et húmilis Corde."
+     ],
+     "oratio": "Protéctor in te sperántium, Deus, sine quo nihil est válidum, nihil sanctum; multíplica super nos misericórdiam tuam; ut, te rectóre, te duce, sic transeámus per bona temporália, ut non amittámus ætérna."
+    },
+    "vespers": {
+     "ant": "Quæ múlier * habens drachmas decem, et si perdíderit drachmam unam, nonne accéndit lucérnam et evérrit domum et quærit diligénter, donec invéniat?",
+     "v": [
+      "℣. Memóriam fecit mirabílium suórum miserátor Dóminus.",
+      "℟. Escam dedit timéntibus se."
+     ],
+     "oratio": "Protéctor in te sperántium, Deus, sine quo nihil est válidum, nihil sanctum; multíplica super nos misericórdiam tuam; ut, te rectóre, te duce, sic transeámus per bona temporália, ut non amittámus ætérna."
+    }
+   },
+   "en": {
+    "lauds": {
+     "ant": "What man of you * that hath an hundred sheep, and if he shall lose one of them, doth he not leave the ninety-nine in the desert and go after that which was lost, until he find it? Alleluia.",
+     "v": [
+      "℣. Tóllite jugum meum super vos et díscite a me.",
+      "℟. Quia mitis sum et húmilis Corde."
+     ],
+     "oratio": "Protéctor in te sperántium, Deus, sine quo nihil est válidum, nihil sanctum; multíplica super nos misericórdiam tuam; ut, te rectóre, te duce, sic transeámus per bona temporália, ut non amittámus ætérna."
+    },
+    "vespers": {
+     "ant": "What woman * having ten pieces of silver, if she lose one piece, doth not light a candle, and sweep the house, and seek diligently till she find it?",
+     "v": [
+      "℣. The merciful Lord hath instituted a memorial of his wondrous deeds.",
+      "℟. He hath given Meat unto them that fear him."
+     ],
+     "oratio": "Protéctor in te sperántium, Deus, sine quo nihil est válidum, nihil sanctum; multíplica super nos misericórdiam tuam; ut, te rectóre, te duce, sic transeámus per bona temporália, ut non amittámus ætérna."
+    }
+   },
+   "source": "Divinum Officium Tempora/Pent03-0"
+  },
   "S. Irenæi Ep. et Mart.": {
    "la": {
     "lauds": {
@@ -1341,6 +1380,908 @@
     }
    },
    "source": "Divinum Officium Sancti/05-15"
+  }
+ },
+ "days": {
+  "Dominica II Adventus": {
+   "la": {
+    "oratio": "Excita, Dómine, corda nostra ad præparándas Unigéniti tui vias: ut, per ejus advéntum, purificátis tibi méntibus servíre mereámur:",
+    "oratioVesperis": "Excita, Dómine, corda nostra ad præparándas Unigéniti tui vias: ut, per ejus advéntum, purificátis tibi méntibus servíre mereámur:",
+    "benedictus": "Joánnes autem * cum audísset in vínculis ópera Christi, mittens duos ex discípulis suis, ait illi: Tu es qui ventúrus es, an álium exspectámus?",
+    "magnificat": "Ite, et dicíte Joánni: Cæci vident et surdi áudiunt: claudi ámbulantur, leprósi mundántur."
+   },
+   "en": {
+    "oratio": "Stir up our hearts, O Lord, to make ready the ways of thine Only-begotten Son, that by His coming our minds being purified, we may the more worthily give up ourselves to thy service:",
+    "oratioVesperis": "Stir up our hearts, O Lord, to make ready the ways of thine Only-begotten Son, that by His coming our minds being purified, we may the more worthily give up ourselves to thy service:",
+    "benedictus": "Now when John * had heard in the prison the works of Christ, he sent two of his disciples and said unto Him: Art Thou He That should come, or do we look for another?",
+    "magnificat": "Art thou he that art to come * or look we for another? Go and relate to John what you have seen: the blind see, the dead rise again, to the poor the gospel is preached. Alleluia."
+   },
+   "source": "Divinum Officium Tempora/Adv2-0"
+  },
+  "Dominica III Adventus": {
+   "la": {
+    "oratio": "Aurem tuam, quǽsumus, Dómine, précibus nostris accómmoda: et mentis nostræ ténebras, grátia tuæ visitatiónis illústra:",
+    "oratioVesperis": "Aurem tuam, quǽsumus, Dómine, précibus nostris accómmoda: et mentis nostræ ténebras, grátia tuæ visitatiónis illústra:",
+    "benedictus": "Super sólium * David, et super regnum ejus sedébit in ætérnum, allelúja.",
+    "magnificat": "Beáta es, María, * quæ credidísti Dómino: perficiéntur in te, quæ dicta sunt tibi a Dómino, allelúja."
+   },
+   "en": {
+    "oratio": "O Lord, we beseech thee, mercifully incline thine ears unto our prayers, and lighten the darkness of our minds by the grace of thy heavenly visitation.",
+    "oratioVesperis": "O Lord, we beseech thee, mercifully incline thine ears unto our prayers, and lighten the darkness of our minds by the grace of thy heavenly visitation.",
+    "benedictus": "He shall sit * upon the throne of David, and upon his kingdom for ever. Alleluia.",
+    "magnificat": "Blessed art thou, * O Mary, who hast believed the Lord, for there shall be a performance of those things which were told thee from the Lord. Alleluia."
+   },
+   "source": "Divinum Officium Tempora/Adv3-0"
+  },
+  "Feria Sexta infra Hebdomadam III Adventus": {
+   "la": {
+    "oratio": "Excita, quǽsumus, Dómine, poténtiam tuam, et veni: ut hi, qui in tua pietáte confídunt, ab omni cítius adversitáte liberéntur:",
+    "oratioVesperis": "Excita, quǽsumus, Dómine, poténtiam tuam, et veni: ut hi, qui in tua pietáte confídunt, ab omni cítius adversitáte liberéntur:",
+    "benedictus": "Ex quo facta est * vox salutatiónis tuæ in áuribus meis, exsultávit in gáudio infans in útero meo, allelúja.",
+    "magnificat": "Beáta es, María, * quæ credidísti Dómino: perficiéntur in te, quæ dicta sunt tibi a Dómino, allelúja."
+   },
+   "en": {
+    "oratio": "Stir up, O Lord, we pray thee, thy might, and come among us; that we, trusting only in thy mercy, may by thee be speedily delivered from all adversity.",
+    "oratioVesperis": "Stir up, O Lord, we pray thee, thy might, and come among us; that we, trusting only in thy mercy, may by thee be speedily delivered from all adversity.",
+    "benedictus": "As soon as the voice of thy salutation * sounded in mine ears, the babe leaped in my womb for joy. Alleluia.",
+    "magnificat": "John bare witness of Him, * saying He That cometh after me is preferred before me."
+   },
+   "source": "Divinum Officium Tempora/Adv3-5"
+  },
+  "Dominica IV Adventus": {
+   "la": {
+    "oratio": "Excita, quǽsumus, Dómine, poténtiam tuam, et veni: et magna nobis virtúte succúrre; ut per auxílium grátiæ tuæ, quod nostra peccáta præpédiunt, indulgéntia tuæ propitiatiónis accéleret:",
+    "oratioVesperis": "Excita, quǽsumus, Dómine, poténtiam tuam, et veni: et magna nobis virtúte succúrre; ut per auxílium grátiæ tuæ, quod nostra peccáta præpédiunt, indulgéntia tuæ propitiatiónis accéleret:",
+    "benedictus": "Ave, María, * grátia plena: Dóminus tecum: benedícta tu in muliéribus, allelúja.",
+    "magnificat": ""
+   },
+   "en": {
+    "oratio": "Stir up, we beseech thee, O Lord, thy power, and come; make haste to our aid with thy great might; that, by the help of thy grace, that which is hindered by our sins may be hastened by thy merciful forgiveness.",
+    "oratioVesperis": "Stir up, we beseech thee, O Lord, thy power, and come; make haste to our aid with thy great might; that, by the help of thy grace, that which is hindered by our sins may be hastened by thy merciful forgiveness.",
+    "benedictus": "Hail, Mary, full of grace, * the Lord is with thee; blessed art thou among women. Alleluia.",
+    "magnificat": ""
+   },
+   "source": "Divinum Officium Tempora/Adv4-0"
+  },
+  "Dominica I in Quadragesima": {
+   "la": {
+    "oratio": "Deus, qui Ecclésiam tuam ánnua quadragesimáli observatióne puríficas: præsta famíliæ tuæ; ut, quod a te obtinére abstinéndo nítitur, hoc bonis opéribus exsequátur.",
+    "oratioVesperis": "Deus, qui Ecclésiam tuam ánnua quadragesimáli observatióne puríficas: præsta famíliæ tuæ; ut, quod a te obtinére abstinéndo nítitur, hoc bonis opéribus exsequátur.",
+    "benedictus": "Ductus est Jesus * in desértum a Spíritu, ut tentarétur a diábolo: et cum jejunásset quadragínta diébus et quadragínta nóctibus, póstea esúriit.",
+    "magnificat": "Ecce nunc tempus * acceptábile, ecce nunc dies salútis: in his ergo diébus exhibeámus nosmetípsos sicut Dei minístros in multa patiéntia, in jejúniis, in vigíliis, et in caritáte non ficta."
+   },
+   "en": {
+    "oratio": "O God, Who dost every year purge thy Church by the Fast of Forty Days, grant unto this thy family, that what things soever they strive to obtain at thy hand by abstaining from meats, they may ever turn to profit by good works.",
+    "oratioVesperis": "O God, Who dost every year purge thy Church by the Fast of Forty Days, grant unto this thy family, that what things soever they strive to obtain at thy hand by abstaining from meats, they may ever turn to profit by good works.",
+    "benedictus": "Jesus was led up of the Spirit into the wilderness, * to be tempted of the devil and when He had fasted forty days and forty nights, He was afterward hungry.",
+    "magnificat": "Ecce nunc tempus * acceptábile, ecce nunc dies salútis: in his ergo diébus exhibeámus nosmetípsos sicut Dei minístros in multa patiéntia, in jejúniis, in vigíliis, et in caritáte non ficta."
+   },
+   "source": "Divinum Officium Tempora/Quad1-0"
+  },
+  "Dominica II in Quadragesima": {
+   "la": {
+    "oratio": "Deus, qui cónspicis omni nos virtúte destítui: intérius exteriúsque custódi; ut ab ómnibus adversitátibus muniámur in córpore, et a pravis cogitatiónibus mundémur in mente.",
+    "oratioVesperis": "Deus, qui cónspicis omni nos virtúte destítui: intérius exteriúsque custódi; ut ab ómnibus adversitátibus muniámur in córpore, et a pravis cogitatiónibus mundémur in mente.",
+    "benedictus": "Assúmpsit Jesus * discípulos suos, et ascéndit in montem, et transfigurátus est ante eos.",
+    "magnificat": "Dómine, * bonum est nos hic esse: si vis, faciámus hic tria tabernácula; tibi unum, Móysi unum, et Elíæ unum."
+   },
+   "en": {
+    "oratio": "O God, Who seest that we have no power of ourselves to help ourselves, keep us both outwardly in our bodies, and inwardly in our souls, that we may be defended from all adversities which may happen to the body, and from all evil thoughts which may assault and hurt the soul.",
+    "oratioVesperis": "O God, Who seest that we have no power of ourselves to help ourselves, keep us both outwardly in our bodies, and inwardly in our souls, that we may be defended from all adversities which may happen to the body, and from all evil thoughts which may assault and hurt the soul.",
+    "benedictus": "Jesus took His disciples, * and went up into a mountain, and was transfigured before them.",
+    "magnificat": "Dómine, * bonum est nos hic esse: si vis, faciámus hic tria tabernácula; tibi unum, Móysi unum, et Elíæ unum."
+   },
+   "source": "Divinum Officium Tempora/Quad2-0"
+  },
+  "Feria Quinta infra Hebdomadam II in Quadragesima": {
+   "la": {
+    "oratio": "Præsta nobis, quǽsumus, Dómine, auxílium grátiæ tuæ: ut, jejúniis et oratiónibus conveniénter inténti, liberémur ab hóstibus mentis et córporis.",
+    "oratioVesperis": "Adésto, Dómine, fámulis tuis, et perpétuam benignitátem largíre poscéntibus: ut iis, qui te auctóre et gubernatóre gloriántur, et congregáta restáures et restauráta consérves.",
+    "benedictus": "Pater Abraham, miserére mei, et mitte Lázarum ut intíngat extrémum dígiti sui in aquam, ut refrigeret linguam meam.",
+    "magnificat": "Fili, recordáre, * quia recepísti bona in vita tua, et Lázarus simíliter mala."
+   },
+   "en": {
+    "oratio": "Grant unto us, O Lord, we beseech thee, the help of thy grace, that we, who are now bent on fasting and prayer, may be freed from enemies both of our bodies and of our souls.",
+    "oratioVesperis": "O Lord, help thy servants, and grant unto their prayers this abiding effect of thy mercy that as they do make their boast in thee, that it is Thou which hast created and dost govern them, so Thou wilt renew in them the gifts wherewith Thou didst bountifully endow them, and wilt preserve what Thou hast renewed.",
+    "benedictus": "Son, remember * that thou in thy lifetime receivedst thy good things, and likewise Lazarus evil things.",
+    "magnificat": "That rich man * who had refused Lazarus bread-crumbs, cried for a drop of water."
+   },
+   "source": "Divinum Officium Tempora/Quad2-4"
+  },
+  "Feria Quinta infra Hebdomadam III in Quadragesima": {
+   "la": {
+    "oratio": "Concéde, quæsumus, omnipotens Deus: ut jejuniórum nobis sancta devótio et purificatiónem tribuat, et maiestáti tuæ nos reddat accéptos.",
+    "oratioVesperis": "Subjéctum tibi pópulum, quǽsumus, Dómine, propitiátio cæléstis amplíficet: et tuis semper fáciat servíre mandátis.",
+    "benedictus": "Exíbant autem dæmónia * a multis clamántia, et dicéntia, Quia tu es Christus Fílius Dei: et íncrepans non sinébat ea loqui, quia sciébant ipsum esse Christum.",
+    "magnificat": "Omnes qui habébant infírmos, * ducébant illos ad Jesum, et sanabántur."
+   },
+   "en": {
+    "oratio": "Praise be to thee, O Lord, for the blessed and solemn victory of thine holy servants Cosmas and Damian, whereby Thou, in thine unspeakable Providence, wast pleased to give unto them everlasting glory, and unto us a shield and succour.",
+    "oratioVesperis": "Lord, we beseech thee that thine heavenly Peace-Offering may so effectually work for all thy people, which are now bowing themselves down before thee, that they may ever continue in meek obedience to thy commandments.",
+    "benedictus": "And devils also came out of many, * crying out and saying: Thou art Christ, the Son of God. And He, rebuking them, suffered them not to speak, for they knew that He was Christ.",
+    "magnificat": "All they that had * any sick brought them unto Jesus, and He healed them."
+   },
+   "source": "Divinum Officium Tempora/Quad3-4"
+  },
+  "Dominica IV in Quadragesima": {
+   "la": {
+    "oratio": "Concéde, quǽsumus, omnípotens Deus: ut, qui ex mérito nostræ actiónis afflígimur, tuæ grátiæ consolatióne respirémus.",
+    "oratioVesperis": "Concéde, quǽsumus, omnípotens Deus: ut, qui ex mérito nostræ actiónis afflígimur, tuæ grátiæ consolatióne respirémus.",
+    "benedictus": "Abiit Jesus trans mare Galilǽæ, quod est Tiberíadis: et sequebátur eum multitúdo magna, quia vidébant signa, quæ faciébat super his qui infirmabántur. Súbiit ergo in montem Jesus et ibi sedébat cum discípulis suis. Erat autem próximum Pascha dies festus Judæórum.",
+    "magnificat": "Cum sublevásset óculos * Jesus, et vidísset máximam multitúdinem veniéntem ad se, dixit ad Philíppum: Unde emémus panes, ut mandúcent hi? Hoc autem dicébat tentans eum: ipse enim sciébat quid esset factúrus."
+   },
+   "en": {
+    "oratio": "Grant, we beseech thee, Almighty God, that we who for our evil deeds are worthily punished, may, by the comfort of thy grace, mercifully be relieved.",
+    "oratioVesperis": "Grant, we beseech thee, Almighty God, that we who for our evil deeds are worthily punished, may, by the comfort of thy grace, mercifully be relieved.",
+    "benedictus": "When Jesus lifted up His Eyes, * and saw a great company come unto Him, He saith unto Philip: Whence shall we buy bread that these may eat? And this He said to prove him; for He Himself knew what He would do.",
+    "magnificat": "And Jesus went up into a mountain, * and there He sat with His disciples."
+   },
+   "source": "Divinum Officium Tempora/Quad4-0"
+  },
+  "Feria Tertia infra Hebdomadam IV in Quadragesima": {
+   "la": {
+    "oratio": "Sacræ nobis, quǽsumus, Dómine, observatiónis jejúnia: et piæ conversatiónis augméntum, et tuæ propitiatiónis contínuum præstent auxílium.",
+    "oratioVesperis": "Miserére, Dómine, pópulo tuo: et contínuis tribulatiónibus laborántem propítius respiráre concéde.",
+    "benedictus": "Quid me quǽritis * interfícere, hóminem qui vera locútus sum vobis?",
+    "magnificat": "Unum * opus feci, et omnes admirámini, quia totum hóminem sanum feci in Sábbato."
+   },
+   "en": {
+    "oratio": "O Lord, we beseech thee, that the observance of this holy fast may avail us both to the increase of godliness in our conversation, and the stablishing upon us of the help of thy mercy.",
+    "oratioVesperis": "O Lord, have mercy upon thy people, and be graciously pleased to grant relief unto the same, who are ever toiling amid the storms of diverse tribulations.",
+    "benedictus": "Why go ye about to kill Me, * a Man that hath told you the truth?",
+    "magnificat": "No man laid hands on Him; * because His hour was not yet come."
+   },
+   "source": "Divinum Officium Tempora/Quad4-2"
+  },
+  "Feria Quarta infra Hebdomadam IV in Quadragesima": {
+   "la": {
+    "oratio": "Deus, qui et justis prǽmia meritórum, et peccatóribus per jejúnium véniam præbes: miserére supplícibus tuis; ut reátus nostri conféssio indulgéntiam váleat percípere delictórum.",
+    "oratioVesperis": "Páteant aures misericórdiæ tuæ, Dómine, précibus supplicántium: et, ut peténtibus desideráta concédas, fac eos, quæ tibi sunt plácita, postuláre.",
+    "benedictus": "Rabbi, quid peccávit * homo iste, quod cæcus natus est? Respóndit Jesus, et dixit: Neque hic peccávit, neque paréntes ejus: sed ut manifesténtur ópera Dei in illo.",
+    "magnificat": "Ille homo * qui dícitur Jesus, lutum fecit ex sputo, et linívit óculos meos, et modo vídeo."
+   },
+   "en": {
+    "oratio": "O God, Who by means of fasting dost give unto the righteous the reward of their good works, and unto sinners pardon; have mercy upon us, we beseech thee, and grant that we, humbly confessing our guiltiness, may so be enabled to obtain thy forgiveness.",
+    "oratioVesperis": "Let thy merciful ears, O Lord, be open unto the prayers of all them that entreat thee, and that Thou mayest grant us ever such things as we ask, teach us ever to ask such things as are pleasing in thy sight.",
+    "benedictus": "Rabbi, who did sin, this man, or his parents, * that he was born blind? Jesus answered, and said: Neither hath this man sinned, nor his parents; but that the works of God shall be made manifest in him.",
+    "magnificat": "The Man that is called Jesus * made clay of His Spittle, and anointed mine eyes, and now I do see."
+   },
+   "source": "Divinum Officium Tempora/Quad4-3"
+  },
+  "Feria Quinta infra Hebdomadam IV in Quadragesima": {
+   "la": {
+    "oratio": "Præsta, quǽsumus, omnípotens Deus: ut, quos jejúnia votíva castígant, ipsa quoque devótio sancta lætíficet; ut, terrénis afféctibus mitigátis, facílius cæléstia capiámus.",
+    "oratioVesperis": "Pópuli tui, Deus, institútor et rector: peccáta, quibus impugnátur, expélle; ut semper tibi plácitus, et tuo munímine sit secúrus.",
+    "benedictus": "Accéssit Jesus, * et tétigit lóculum. Hi autem qui portábant, stetérunt. Et ait: Adoléscens, tibi dico, surge. Et resédit qui erat mórtuus, et cœpit loqui.",
+    "magnificat": "Prophéta magnus * surréxit in nobis, et quia Deus visitávit plebem suam."
+   },
+   "en": {
+    "oratio": "O Almighty God, grant, we beseech thee, that we who are chastened by this hallowed fast, may be gladdened by holy earnestness, and that as earthly attractions grow dimmer, things heavenly may grow clearer.",
+    "oratioVesperis": "O God, the Teacher and Shepherd of all thy people, free the same from all sins which do assail them, that so they may ever be pleasing in thy sight and safe under thy shelter.",
+    "benedictus": "Jesus went * into a city that is called Naim: and behold, a dead man was being carried out, the only son of his mother.",
+    "magnificat": "A great Prophet * is risen up among us, and God hath visited His people."
+   },
+   "source": "Divinum Officium Tempora/Quad4-4"
+  },
+  "Sabbato infra Hebdomadam IV in Quadragesima": {
+   "la": {
+    "oratio": "Fiat, Dómine, quǽsumus, per grátiam tuam fructuósus nostræ devotiónis afféctus: quia tunc nobis próderunt suscépta jejúnia, si tuæ sint plácita pietáti.",
+    "oratioVesperis": "Quǽsumus, omnípotens Deus, famíliam tuam propítius réspice: ut, te largiénte, regátur in córpore; et, te servánte, custodiátur in mente.",
+    "benedictus": "Ego sum * lux mundi: qui séquitur me, non ámbulat in ténebris, sed habébit lumen vitæ, dicit Dóminus.",
+    "magnificat": "Ego sum * qui testimónium perhíbeo de meípso: et testimónium pérhibet de me, qui misit me, Pater."
+   },
+   "en": {
+    "oratio": "O Lord, we pray thee, that thy grace may make fruitful the toil of this our godly exercise, since it shall nothing avail us to have fasted, if our Fast be not pleasing in thy most gracious sight.",
+    "oratioVesperis": "We beseech thee, Almighty God, mercifully to look upon this thy family, that by thy great goodness they may be governed and preserved evermore, both in body and soul.",
+    "benedictus": "Thus saith the Lord: * He that followeth Me walketh not in darkness, but shall have the Light of life.",
+    "magnificat": "I am One * That bear witness of Myself, and the Father That sent Me beareth witness of Me. "
+   },
+   "source": "Divinum Officium Tempora/Quad4-6"
+  },
+  "Sabbato infra Hebdomadam Passionis": {
+   "la": {
+    "oratio": "Profíciat, quǽsumus, Dómine, plebs tibi dicáta, piæ devotiónis afféctu: ut sacris actiónibus erudíta, quanto majestáti tuæ fit grátior, tanto donis potióribus augeátur.",
+    "oratioVesperis": "Profíciat, quǽsumus, Dómine, plebs tibi dicáta, piæ devotiónis afféctu: ut sacris actiónibus erudíta, quanto majestáti tuæ fit grátior, tanto donis potióribus augeátur.",
+    "benedictus": "Desidério desiderávi * hoc Pascha manducáre vobíscum, ántequam pátiar.",
+    "magnificat": ""
+   },
+   "en": {
+    "oratio": "Grant, O Lord, that thy people, which are consecrated to thy service may continually increase in all godly affections: that they being duly instructed in all holy learning, may both be made the more acceptable unto thy divine majesty, and prospered more abundantly in the gifts of thy bounty.",
+    "oratioVesperis": "Grant, O Lord, that thy people, which are consecrated to thy service may continually increase in all godly affections: that they being duly instructed in all holy learning, may both be made the more acceptable unto thy divine majesty, and prospered more abundantly in the gifts of thy bounty.",
+    "benedictus": "Father, glorify Thou Me * with thine Own Self, with the glory which I had with thee before the world was.",
+    "magnificat": ""
+   },
+   "source": "Divinum Officium Tempora/Quad5-6"
+  },
+  "Dominica V post Pascha": {
+   "la": {
+    "oratio": "Deus, a quo bona cuncta procédunt, largíre supplícibus tuis: ut cogitémus, te inspiránte, quæ recta sunt; et, te gubernánte, éadem faciámus.",
+    "oratioVesperis": "Deus, a quo bona cuncta procédunt, largíre supplícibus tuis: ut cogitémus, te inspiránte, quæ recta sunt; et, te gubernánte, éadem faciámus.",
+    "benedictus": "Usque modo * non petístis quidquam in nómine meo: pétite, et accipiétis, allelúja.",
+    "magnificat": "Pétite, et accipiétis, * ut gáudium vestrum sit plenum: ipse enim Pater amat vos, quia vos me amástis, et credidístis, allelúja."
+   },
+   "en": {
+    "oratio": "O God, from Whom all good things do come, grant to us thy humble servants that by thy holy inspiration we may think those things that be good, and by thy merciful guiding may perform the same.",
+    "oratioVesperis": "O God, from Whom all good things do come, grant to us thy humble servants that by thy holy inspiration we may think those things that be good, and by thy merciful guiding may perform the same.",
+    "benedictus": "Usque modo * non petístis quidquam in nómine meo: pétite, et accipiétis, allelúja.",
+    "magnificat": "Ask, and ye shall receive, * that your joy may be full; for the Father Himself loveth you, because ye have loved Me, and have believed in Me, alleluia."
+   },
+   "source": "Divinum Officium Tempora/Pasc5-0"
+  },
+  "Feria Sexta infra Hebdomadam XVIII post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Largíre, quǽsumus, Dómine, fidélibus tuis indulgéntiam placátus et pacem: ut páriter ab ómnibus mundéntur offénsis, et secúra tibi mente desérviant.",
+    "oratioVesperis": "Largíre, quǽsumus, Dómine, fidélibus tuis indulgéntiam placátus et pacem: ut páriter ab ómnibus mundéntur offénsis, et secúra tibi mente desérviant.",
+    "benedictus": "",
+    "magnificat": ""
+   },
+   "en": {
+    "oratio": "Grant, we beseech thee, O Lord, to thy faithful people pardon and peace, that they may be cleansed from all their sins, and serve thee with a quiet mind.",
+    "oratioVesperis": "Grant, we beseech thee, O Lord, to thy faithful people pardon and peace, that they may be cleansed from all their sins, and serve thee with a quiet mind.",
+    "benedictus": "",
+    "magnificat": ""
+   },
+   "source": "Divinum Officium Tempora/Pent20-0"
+  },
+  "Feria Tertia infra Hebdomadam XIX post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Famíliam tuam, quǽsumus, Dómine, contínua pietáte custódi: ut a cunctis adversitátibus te protegénte, sit líbera; et in bonis áctibus tuo nómini sit devóta.",
+    "oratioVesperis": "Famíliam tuam, quǽsumus, Dómine, contínua pietáte custódi: ut a cunctis adversitátibus te protegénte, sit líbera; et in bonis áctibus tuo nómini sit devóta.",
+    "benedictus": "",
+    "magnificat": ""
+   },
+   "en": {
+    "oratio": "O Lord, we beseech thee to keep thine household in continual godliness, that, through thy protection, it may be free from all adversities, and devoutly given to serve thee in good works, to the glory of thy Name.",
+    "oratioVesperis": "O Lord, we beseech thee to keep thine household in continual godliness, that, through thy protection, it may be free from all adversities, and devoutly given to serve thee in good works, to the glory of thy Name.",
+    "benedictus": "",
+    "magnificat": ""
+   },
+   "source": "Divinum Officium Tempora/Pent21-0"
+  },
+  "Dominica I Adventus": {
+   "la": {
+    "oratio": "Excita, quǽsumus, Dómine, poténtiam tuam, et veni: ut ab imminéntibus peccatórum nostrórum perículis, te mereámur protegénte éripi, te liberánte salvári:",
+    "oratioVesperis": "Excita, quǽsumus, Dómine, poténtiam tuam, et veni: ut ab imminéntibus peccatórum nostrórum perículis, te mereámur protegénte éripi, te liberánte salvári:",
+    "benedictus": "Spíritus Sanctus * in te descéndet, María: ne tímeas, habébis in útero Fílium Dei, allelúja.",
+    "magnificat": "Ne tímeas, María, * invenísti enim grátiam apud Dóminum: ecce concípies, et páries fílium, allelúja."
+   },
+   "en": {
+    "oratio": "Stir up, O Lord, we pray thee, thy strength, and come among us, that whereas through our sins and wickedness we do justly apprehend thy wrathful judgments hanging over us, thy bountiful grace and mercy may speedily help and deliver us;",
+    "oratioVesperis": "Stir up, O Lord, we pray thee, thy strength, and come among us, that whereas through our sins and wickedness we do justly apprehend thy wrathful judgments hanging over us, thy bountiful grace and mercy may speedily help and deliver us;",
+    "benedictus": "The Holy Ghost shall come upon thee, * O Mary; fear not, thou shalt bear in thy womb the Son of God. Alleluia.",
+    "magnificat": "Fear not, Mary, * for thou hast found grace with the Lord; behold, thou shalt conceive in thy womb, and bring forth a son. Alleluia. "
+   },
+   "source": "Divinum Officium Tempora/Adv1-0"
+  },
+  "Sabbato infra Hebdomadam III Adventus": {
+   "la": {
+    "oratio": "Deus, qui cónspicis, quia ex nostra pravitáte afflígimur: concéde propítius; ut ex tua visitatióne consolémur:",
+    "oratioVesperis": "Deus, qui cónspicis, quia ex nostra pravitáte afflígimur: concéde propítius; ut ex tua visitatióne consolémur:",
+    "benedictus": "Omnis vallis implébitur, et omnis mons et collis humiliábitur: et vidébit omnis caro salutáre Dei.",
+    "magnificat": ""
+   },
+   "en": {
+    "oratio": "O God, Who seest that by reason of our sins we are sorely afflicted, mercifully grant unto us by thy visitation effectually to be comforted.",
+    "oratioVesperis": "O God, Who seest that by reason of our sins we are sorely afflicted, mercifully grant unto us by thy visitation effectually to be comforted.",
+    "benedictus": "O thou Angel of God, * how shall this be, seeing I know not a man? Hear, O Virgin Mary! the Holy Ghost shall come upon thee, and the power of the Highest shall overshadow thee!",
+    "magnificat": ""
+   },
+   "source": "Divinum Officium Tempora/Adv3-6"
+  },
+  "Dominica III in Quadragesima": {
+   "la": {
+    "oratio": "Quǽsumus, omnípotens Deus, vota humílium réspice: atque ad defensiónem nostram, déxteram tuæ majestátis exténde.",
+    "oratioVesperis": "Quǽsumus, omnípotens Deus, vota humílium réspice: atque ad defensiónem nostram, déxteram tuæ majestátis exténde.",
+    "benedictus": "Et cum ejecísset * dæmónium, locútus est mutus, et admirátæ sunt turbæ.",
+    "magnificat": "Extóllens vocem * quædam múlier de turba, dixit: Beátus venter qui te portávit, et úbera quæ suxísti. At Jesus ait illi: Quinímmo beáti, qui áudiunt verbum Dei, et custódiunt illud."
+   },
+   "en": {
+    "oratio": "Quǽsumus, omnípotens Deus, vota humílium réspice: atque ad defensiónem nostram, déxteram tuæ majestátis exténde.",
+    "oratioVesperis": "Quǽsumus, omnípotens Deus, vota humílium réspice: atque ad defensiónem nostram, déxteram tuæ majestátis exténde.",
+    "benedictus": "When a strong man armed keepeth his palace, * his goods are in peace.",
+    "magnificat": "A certain woman of the company lifted up her voice and said: * Blessed is the womb that bare thee, and the paps which Thou hast sucked. But Jesus said unto her: Yea, rather, blessed are they that hear the word of God, and keep it."
+   },
+   "source": "Divinum Officium Tempora/Quad3-0"
+  },
+  "Dominica II post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Da nobis, quǽsumus, Dómine: ut et mundi cursus pacífice nobis tuo órdine dirigátur; et Ecclésia tua tranquílla devotióne lætétur.",
+    "oratioVesperis": "Da nobis, quǽsumus, Dómine: ut et mundi cursus pacífice nobis tuo órdine dirigátur; et Ecclésia tua tranquílla devotióne lætétur.",
+    "benedictus": "Ascéndens Jesus * in navim, et sedens docébat turbas, allelúja.",
+    "magnificat": "Præcéptor, * per totam noctem laborántes nihil cépimus; in verbo autem tuo laxábo rete."
+   },
+   "en": {
+    "oratio": "Grant, O Lord, we beseech thee, that the course of this world may be so peaceably ordered by thy governance, that thy Church may joyfully serve thee in all godly quietness.",
+    "oratioVesperis": "Grant, O Lord, we beseech thee, that the course of this world may be so peaceably ordered by thy governance, that thy Church may joyfully serve thee in all godly quietness.",
+    "benedictus": "Jesus entered into the ship, * and sat down, and taught the people, alleluia.",
+    "magnificat": "Master, we have toiled all night, * and have taken nothing; nevertheless at thy word I will let down the net."
+   },
+   "source": "Divinum Officium Tempora/Pent04-0"
+  },
+  "Dominica V post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Deus, cujus providéntia in sui dispositióne non fállitur: te súpplices exorámus; ut nóxia cuncta submóveas, et ómnia nobis profutúra concédas.",
+    "oratioVesperis": "Deus, cujus providéntia in sui dispositióne non fállitur: te súpplices exorámus; ut nóxia cuncta submóveas, et ómnia nobis profutúra concédas.",
+    "benedictus": "Atténdite * a falsis prophétis, qui véniunt ad vos in vestiméntis óvium, intrínsecus autem sunt lupi rapáces; a frúctibus eórum cognoscétis eos, allelúja.",
+    "magnificat": "Non potest arbor * bona fructus malos fácere, nec arbor mala fructus bonos fácere. Omnis arbor quæ non facit fructum bonum, excidétur, et in ignem mittétur, allelúja."
+   },
+   "en": {
+    "oratio": "O God, Whose never-failing Providence ordereth all things both in heaven and earth, we humbly beseech thee to put away from us all hurtful things, and to give us those things which be profitable for us.",
+    "oratioVesperis": "O God, Whose never-failing Providence ordereth all things both in heaven and earth, we humbly beseech thee to put away from us all hurtful things, and to give us those things which be profitable for us.",
+    "benedictus": "Beware of false prophets, * which come to you in sheep's clothing, but inwardly they are ravening wolves. Ye shall know them by their fruits. Alleluia.",
+    "magnificat": "A good tree cannot bring forth evil fruit, * neither can a corrupt tree bring forth good fruit. Every tree that bringeth not forth good fruit, is hewn down and cast into the fire. Alleluia."
+   },
+   "source": "Divinum Officium Tempora/Pent07-0"
+  },
+  "Dominica XIV post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Tua nos, quǽsumus, Dómine, grátia semper et prævéniat et sequátur: ac bonis opéribus júgiter præstet esse inténtos.",
+    "oratioVesperis": "Tua nos, quǽsumus, Dómine, grátia semper et prævéniat et sequátur: ac bonis opéribus júgiter præstet esse inténtos.",
+    "benedictus": "Cum intráret Jesus * in domum cujúsdam príncipis pharisæórum sábbato manducáre panem, ecce homo quidam hydrópicus erat ante illum: ipse vero apprehénsum sanávit eum, ac dimísit.",
+    "magnificat": "Cum vocátus fúeris * ad núptias, recúmbe in novíssimo loco, ut dicat tibi qui te invitávit: Amíce, ascénde supérius. Et erit tibi glória coram simul discumbéntibus, allelúja."
+   },
+   "en": {
+    "oratio": "Lord, we pray thee, that thy grace may always prevent and follow us, and make us continually to be given to all good works.",
+    "oratioVesperis": "Lord, we pray thee, that thy grace may always prevent and follow us, and make us continually to be given to all good works.",
+    "benedictus": "As Jesus went into the house * of one of the chief Pharisees, to eat bread on the Sabbath Day, behold, there was a certain man before Him which had the dropsy and He took him, and healed him, and let him go.",
+    "magnificat": "When thou art bidden * of any man to a wedding, go and sit down in the lowest room, that he that bade thee may say: Friend, go up higher, then shalt thou have worship in the presence of them that sit at meat with thee, alleluia."
+   },
+   "source": "Divinum Officium Tempora/Pent16-0"
+  },
+  "Feria Quarta infra Hebdomadam XXI post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Absólve, quǽsumus, Dómine, tuórum delícta populórum: ut a peccatórum néxibus, quæ pro nostra fragilitáte contráximus, tua benignitáte liberémur.",
+    "oratioVesperis": "Absólve, quǽsumus, Dómine, tuórum delícta populórum: ut a peccatórum néxibus, quæ pro nostra fragilitáte contráximus, tua benignitáte liberémur.",
+    "benedictus": "",
+    "magnificat": ""
+   },
+   "en": {
+    "oratio": "O Lord, we beseech thee, absolve thy people from their offences, that through thy bountiful goodness we may all be delivered from the bands of those sins, which by our frailty we have committed.",
+    "oratioVesperis": "O Lord, we beseech thee, absolve thy people from their offences, that through thy bountiful goodness we may all be delivered from the bands of those sins, which by our frailty we have committed.",
+    "benedictus": "",
+    "magnificat": ""
+   },
+   "source": "Divinum Officium Tempora/Pent23-0"
+  },
+  "Feria Quarta infra Hebdomadam III Adventus": {
+   "la": {
+    "oratio": "v. Festína, quǽsumus, Dómine, ne tardáveris: et auxílium nobis supérnæ virtútis impénde; ut advéntus tui consolatiónibus sublevéntur, qui in tua pietáte confídunt:",
+    "oratioVesperis": "v. Festína, quǽsumus, Dómine, ne tardáveris: et auxílium nobis supérnæ virtútis impénde; ut advéntus tui consolatiónibus sublevéntur, qui in tua pietáte confídunt:",
+    "benedictus": "Missus est Gábriel * Angelus ad Maríam Vírginem desponsátam Joseph.",
+    "magnificat": "Quómodo fiet istud, Angele Dei, quia virum in concipiéndo non pértuli? Audi, María, Virgo Christi: Spíritus Sanctus supervéniet in te, et virtus Altíssimi obumbrábit tibi."
+   },
+   "en": {
+    "oratio": "Grant, we beseech thee, Almighty God, that the solemn Feast of our redemption, which is now at hand, may both help us in the life which now is, and further us toward the attaining of thine eternal joy in that which is to come.",
+    "oratioVesperis": "Grant, we beseech thee, Almighty God, that the solemn Feast of our redemption, which is now at hand, may both help us in the life which now is, and further us toward the attaining of thine eternal joy in that which is to come.",
+    "benedictus": "The angel Gabriel * was sent to Mary, a virgin espoused to Joseph.",
+    "magnificat": "Behold the handmaid * of the Lord; be it unto me according to thy word."
+   },
+   "source": "Divinum Officium Tempora/Adv3-3"
+  },
+  "Sabbato infra Hebdomadam I in Quadragesima": {
+   "la": {
+    "oratio": "Pópulum tuum, quǽsumus, Dómine, propítius réspice: atque ab eo flagélla tuæ iracúndiæ cleménter avérte.",
+    "oratioVesperis": "Pópulum tuum, quǽsumus, Dómine, propítius réspice: atque ab eo flagélla tuæ iracúndiæ cleménter avérte.",
+    "benedictus": "Assúmpsit Jesus * discípulos suos, et ascéndit in montem, et transfigurátus est ante eos.",
+    "magnificat": ""
+   },
+   "en": {
+    "oratio": "Look down mercifully, O Lord, we beseech thee, upon thy people, and graciously turn away from them the scourges of thy wrath.",
+    "oratioVesperis": "Look down mercifully, O Lord, we beseech thee, upon thy people, and graciously turn away from them the scourges of thy wrath.",
+    "benedictus": "Jesus took His disciples, * and went up into a mountain, and was transfigured before them.",
+    "magnificat": ""
+   },
+   "source": "Divinum Officium Tempora/Quad1-6"
+  },
+  "Feria Quarta infra Hebdomadam III in Quadragesima": {
+   "la": {
+    "oratio": "Præsta nobis, quǽsumus, Dómine: ut salutáribus jejúniis erudíti, a nóxiis quoque vítiis abstinéntes, propitiatiónem tuam facílius impetrémus.",
+    "oratioVesperis": "Concéde, quǽsumus, omnípotens Deus: ut, qui protectiónis tuæ grátiam quǽrimus, liberáti a malis ómnibus, secúra tibi mente serviámus.",
+    "benedictus": "Audíte et intellégite * traditiónes, quas Dóminus dedit nobis.",
+    "magnificat": "Non lotis mánibus * manducáre, non coínquinat hóminem."
+   },
+   "en": {
+    "oratio": "Grant unto us, O Lord, we beseech thee, that we, being purged by healthful Fasting, and mortified to all sinful lusts, may the more speedily obtain of thee forgiveness.",
+    "oratioVesperis": "Grant unto us, we beseech thee, O Almighty God, that we who seek the shelter of thy protection, being defended from all evils, may serve thee in peace and quietness of spirit.",
+    "benedictus": "Hear and understand * the traditions which the Lord hath given unto us.",
+    "magnificat": "To eat * with unwashen hands, defileth not a man."
+   },
+   "source": "Divinum Officium Tempora/Quad3-3"
+  },
+  "Sabbato infra Hebdomadam III in Quadragesima": {
+   "la": {
+    "oratio": "Præsta, quǽsumus, omnípotens Deus: ut, qui se, affligéndo carnem, ab aliméntis ábstinent; sectándo justítiam a culpa jejúnent.",
+    "oratioVesperis": "Præsta, quǽsumus, omnípotens Deus: ut, qui se, affligéndo carnem, ab aliméntis ábstinent; sectándo justítiam a culpa jejúnent.",
+    "benedictus": "Inclinávit se Jesus, * et scribébat in terra: Si quis sine peccáto est, mittat in eam lápidem.",
+    "magnificat": ""
+   },
+   "en": {
+    "oratio": "O Almighty God, grant, we beseech thee, that as many as, to afflict the body, do abstain from meats, may, by following after righteousness, fast from sin.",
+    "oratioVesperis": "O Almighty God, grant, we beseech thee, that as many as, to afflict the body, do abstain from meats, may, by following after righteousness, fast from sin.",
+    "benedictus": "Jesus stooped down, * and wrote on the ground: He that is without sin, let him cast a stone at her.",
+    "magnificat": ""
+   },
+   "source": "Divinum Officium Tempora/Quad3-6"
+  },
+  "Feria Secunda infra Hebdomadam IV in Quadragesima": {
+   "la": {
+    "oratio": "Præsta, quǽsumus, omnípotens Deus: ut observatiónes sacras ánnua devotióne recoléntes, et córpore tibi placeámus, et mente.",
+    "oratioVesperis": "Deprecatiónem nostram, quǽsumus, Dómine, benígnus exáudi: et, quibus supplicándi præstas afféctum, tríbue defensiónis auxílium.",
+    "benedictus": "Auférte ista hinc, * dicit Dóminus: et nolíte fácere domum Patris mei domum negotiatiónis.",
+    "magnificat": "Sólvite templum hoc, * dicit Dóminus; et post tríduum reædificábo illud: hoc autem dicébat de templo córporis sui."
+   },
+   "en": {
+    "oratio": "Grant, we beseech thee, O Almighty God, that we who year by year do prayerfully renew the holy observance of this thy great Fast, may be acceptable in thy sight, as touching both our bodies and our souls.",
+    "oratioVesperis": "O Lord, we beseech thee graciously to hear our supplications, and evermore help and defend all them to whom Thou hast given the mind to pray.",
+    "benedictus": "Thus saith the Lord: * Take these things hence; make not My Father's house an house of merchandise.",
+    "magnificat": "Thus saith the Lord: * Destroy this temple, and in three days I will raise it up. But He spoke of the temple of His Body."
+   },
+   "source": "Divinum Officium Tempora/Quad4-1"
+  },
+  "Feria Secunda infra Hebdomadam Passionis": {
+   "la": {
+    "oratio": "Sanctífica, quǽsumus, Dómine, nostra jejúnia: et cunctárum nobis indulgéntiam propítius largíre culpárum.",
+    "oratioVesperis": "Da, quǽsumus, Dómine, pópulo tuo salútem mentis et córporis: ut bonis opéribus inhæréndo, tua semper mereátur protectióne deféndi.",
+    "benedictus": "In die magno * festivitátis stabat Jesus, et clamábat dicens: Si quis sitit, véniat ad me, et bibat.",
+    "magnificat": "Si quis sitit, * véniat ad me, et bibat: et de ventre ejus fluent aquæ vivæ, dicit Dóminus."
+   },
+   "en": {
+    "oratio": "Hallow, O Lord, we beseech thee, this our Fast, and mercifully grant us forgiveness of all our trespasses.",
+    "oratioVesperis": "Grant unto thy people, we beseech thee, O Lord, health both of mind and body, that they, ever cleaving unto good works, may under thy shadow be ever worthily defended.",
+    "benedictus": "In the last day, that great day of the Feast, * Jesus stood and cried, saying: If any man thirst, let Him come unto Me, and drink.",
+    "magnificat": "If any man thirst, let him come unto Me, * and drink, and out of his belly shall flow living water, saith the Lord."
+   },
+   "source": "Divinum Officium Tempora/Quad5-1"
+  },
+  "Dominica XVII post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Omnípotens et miséricors Deus, univérsa nobis adversántia propitiátus exclúde: ut mente et córpore páriter expedíti, quæ tua sunt, líberis méntibus exsequámur.",
+    "oratioVesperis": "Omnípotens et miséricors Deus, univérsa nobis adversántia propitiátus exclúde: ut mente et córpore páriter expedíti, quæ tua sunt, líberis méntibus exsequámur.",
+    "benedictus": "Dícite invitátis: * Ecce prándium meum parávi, veníte ad núptias, dicit Dóminus.",
+    "magnificat": "Intrávit autem rex * ut vidéret discumbéntes, et vidit ibi hóminem non vestítum veste nuptiáli et ait illi: Amíce, quómodo huc intrásti non habens vestem nuptiálem?"
+   },
+   "en": {
+    "oratio": "O Almighty and most merciful God, of thy bountiful goodness keep us, we beseech thee, from all things that may hurt us; that we, being ready both in body and soul, may cheerfully accomplish those things that Thou wouldest have done.",
+    "oratioVesperis": "O Almighty and most merciful God, of thy bountiful goodness keep us, we beseech thee, from all things that may hurt us; that we, being ready both in body and soul, may cheerfully accomplish those things that Thou wouldest have done.",
+    "benedictus": "Tell them which are bidden: * Behold, I have prepared my dinner; Come unto the marriage. Alleluia.",
+    "magnificat": "And the King came in * to see the guests, and he saw there a man which had not on a wedding garment. And he saith unto him: Friend, how camest thou in hither, not having a wedding garment?"
+   },
+   "source": "Divinum Officium Tempora/Pent19-0"
+  },
+  "Dominica XVIII post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Largíre, quǽsumus, Dómine, fidélibus tuis indulgéntiam placátus et pacem: ut páriter ab ómnibus mundéntur offénsis, et secúra tibi mente desérviant.",
+    "oratioVesperis": "Largíre, quǽsumus, Dómine, fidélibus tuis indulgéntiam placátus et pacem: ut páriter ab ómnibus mundéntur offénsis, et secúra tibi mente desérviant.",
+    "benedictus": "Erat quidam régulus, * cujus fílius infirmabátur Caphárnaum. Hic cum audísset quod Jesus veníret in Galilǽam, rogábat eum ut sanáret fílium ejus.",
+    "magnificat": "Cognóvit autem pater * quia illa hora erat, in qua dixit Jesus: Fílius tuus vivit; et crédidit ipse et domus ejus tota."
+   },
+   "en": {
+    "oratio": "Grant, we beseech thee, O Lord, to thy faithful people pardon and peace, that they may be cleansed from all their sins, and serve thee with a quiet mind.",
+    "oratioVesperis": "Grant, we beseech thee, O Lord, to thy faithful people pardon and peace, that they may be cleansed from all their sins, and serve thee with a quiet mind.",
+    "benedictus": "There was a certain nobleman whose son was sick * at Capernaum. When he heard that Jesus was come into Galilee, he besought Him that He would heal his son.",
+    "magnificat": "So the father knew * that it was at the same hour in which Jesus said “Thy son liveth.” And he himself believed, and his whole house."
+   },
+   "source": "Divinum Officium Tempora/Pent20-0"
+  },
+  "Dominica XX post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Deus, refúgium nostrum et virtus: adésto piis Ecclésiæ tuæ précibus, auctor ipse pietátis, et præsta; ut, quod fidéliter pétimus, efficáciter consequámur.",
+    "oratioVesperis": "Deus, refúgium nostrum et virtus: adésto piis Ecclésiæ tuæ précibus, auctor ipse pietátis, et præsta; ut, quod fidéliter pétimus, efficáciter consequámur.",
+    "benedictus": "Magíster, * scimus quia verax es et viam Dei in veritáte doces, allelúja.",
+    "magnificat": "Réddite ergo * quæ sunt Cǽsaris Cǽsari, et quæ sunt Dei Deo, allelúja."
+   },
+   "en": {
+    "oratio": "O God, our Refuge and Strength, Who art the author of all godliness, be ready, we beseech thee, to hear the devout prayers of thy Church, and grant that those things which we ask faithfully, we may obtain effectually.",
+    "oratioVesperis": "O God, our Refuge and Strength, Who art the author of all godliness, be ready, we beseech thee, to hear the devout prayers of thy Church, and grant that those things which we ask faithfully, we may obtain effectually.",
+    "benedictus": "Master, we know that Thou art true, * and teachest the way of God in truth, alleluia.",
+    "magnificat": "Render therefore unto Caesar the things which are Caesar's, * and unto God the things that are God's, alleluia."
+   },
+   "source": "Divinum Officium Tempora/Pent22-0"
+  },
+  "Feria Tertia infra Hebdomadam Passionis": {
+   "la": {
+    "oratio": "Nostra tibi, Dómine, quǽsumus, sint accépta jejúnia: quæ nos et expiándo, grátia tua dignos effíciant, et ad remédia perdúcant ætérna.",
+    "oratioVesperis": "Da nobis, quǽsumus, Dómine, perseverántem in tua voluntáte famulátum: ut in diébus nostris et mérito et número pópulus tibi sérviens augeátur.",
+    "benedictus": "Tempus meum * nondum advénit, tempus autem vestrum semper est parátum.",
+    "magnificat": "Vos ascéndite * ad diem festum hunc: ego autem non ascéndam, quia tempus meum nondum advénit."
+   },
+   "en": {
+    "oratio": "Lord, we beseech thee, that this our Fast may be acceptable in thy sight, and may, through thy blessing, effectually work in us, making us meet here to receive thy grace and hereafter the everlasting glory which Thou hast promised.",
+    "oratioVesperis": "O Lord, we beseech thee to give us grace to endure to the end in doing of thy will, that in our days thy people which serve thee may have increase, both as touching bettering of their works, and multiplying of their numbers.",
+    "benedictus": "My time is not yet come * but your time is always ready.",
+    "magnificat": "Go ye up unto this Feast; * I go not up (yet) unto this Feast, for My time is not yet full come."
+   },
+   "source": "Divinum Officium Tempora/Quad5-2"
+  },
+  "Feria Secunda infra Hebdomadam XIX post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Famíliam tuam, quǽsumus, Dómine, contínua pietáte custódi: ut a cunctis adversitátibus te protegénte, sit líbera; et in bonis áctibus tuo nómini sit devóta.",
+    "oratioVesperis": "Famíliam tuam, quǽsumus, Dómine, contínua pietáte custódi: ut a cunctis adversitátibus te protegénte, sit líbera; et in bonis áctibus tuo nómini sit devóta.",
+    "benedictus": "",
+    "magnificat": ""
+   },
+   "en": {
+    "oratio": "O Lord, we beseech thee to keep thine household in continual godliness, that, through thy protection, it may be free from all adversities, and devoutly given to serve thee in good works, to the glory of thy Name.",
+    "oratioVesperis": "O Lord, we beseech thee to keep thine household in continual godliness, that, through thy protection, it may be free from all adversities, and devoutly given to serve thee in good works, to the glory of thy Name.",
+    "benedictus": "",
+    "magnificat": ""
+   },
+   "source": "Divinum Officium Tempora/Pent21-0"
+  },
+  "Feria Sexta infra Hebdomadam XIX post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Famíliam tuam, quǽsumus, Dómine, contínua pietáte custódi: ut a cunctis adversitátibus te protegénte, sit líbera; et in bonis áctibus tuo nómini sit devóta.",
+    "oratioVesperis": "Famíliam tuam, quǽsumus, Dómine, contínua pietáte custódi: ut a cunctis adversitátibus te protegénte, sit líbera; et in bonis áctibus tuo nómini sit devóta.",
+    "benedictus": "",
+    "magnificat": ""
+   },
+   "en": {
+    "oratio": "O Lord, we beseech thee to keep thine household in continual godliness, that, through thy protection, it may be free from all adversities, and devoutly given to serve thee in good works, to the glory of thy Name.",
+    "oratioVesperis": "O Lord, we beseech thee to keep thine household in continual godliness, that, through thy protection, it may be free from all adversities, and devoutly given to serve thee in good works, to the glory of thy Name.",
+    "benedictus": "",
+    "magnificat": ""
+   },
+   "source": "Divinum Officium Tempora/Pent21-0"
+  },
+  "Dominica III post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Deus, qui diligéntibus te bona invisibília præparásti: infúnde córdibus nostris tui amóris afféctum; ut te in ómnibus et super ómnia diligéntes, promissiónes tuas, quæ omne desidérium súperant, consequámur.",
+    "oratioVesperis": "Deus, qui diligéntibus te bona invisibília præparásti: infúnde córdibus nostris tui amóris afféctum; ut te in ómnibus et super ómnia diligéntes, promissiónes tuas, quæ omne desidérium súperant, consequámur.",
+    "benedictus": "Audístis * quia dictum est antíquis: Non occídes; qui autem occíderit, reus erit judício.",
+    "magnificat": "Si offers * munus tuum ad altáre et recordátus fúeris quia frater tuus habet áliquid advérsus te, relínque ibi munus tuum ante altáre, et vade prius reconciliári fratri tuo, et tunc véniens ófferes munus tuum, allelúja."
+   },
+   "en": {
+    "oratio": "O God, Who hast prepared for them that love thee such good things as pass man's understanding; pour into our hearts such love toward thee, that we, loving thee in all things and above all things, may obtain thy promises, which exceed all that we can desire.",
+    "oratioVesperis": "O God, Who hast prepared for them that love thee such good things as pass man's understanding; pour into our hearts such love toward thee, that we, loving thee in all things and above all things, may obtain thy promises, which exceed all that we can desire.",
+    "benedictus": "Ye have heard that it was said * by them of old time: Thou shalt not kill; and whosoever shall kill shall be in danger of the judgment.",
+    "magnificat": "If thou bring thy gift to the Altar, * and there rememberest that thy brother hath aught against thee, leave there thy gift before the Altar, and go thy way; first be reconciled to thy brother, and then come and offer thy gift. Alleluia."
+   },
+   "source": "Divinum Officium Tempora/Pent05-0"
+  },
+  "Dominica IV post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Deus virtútum, cujus est totum quod est óptimum: ínsere pectóribus nostris amórem tui nóminis, et præsta in nobis religiónis augméntum; ut, quæ sunt bona, nútrias, ac pietátis stúdio, quæ sunt nutríta, custódias.",
+    "oratioVesperis": "Deus virtútum, cujus est totum quod est óptimum: ínsere pectóribus nostris amórem tui nóminis, et præsta in nobis religiónis augméntum; ut, quæ sunt bona, nútrias, ac pietátis stúdio, quæ sunt nutríta, custódias.",
+    "benedictus": "Miséreor * super turbam, quia ecce jam tríduo sústinent me nec habent quod mandúcent, et, si dimísero eos jejúnos, defícient in via, allelúja.",
+    "magnificat": "Et accípiens * Jesus septem panes, grátias agens, benedíxit, et fregit, et dedit discípulis suis ut appónerent, et apposuérunt turbæ, allelúja."
+   },
+   "en": {
+    "oratio": "Lord of all power and might, Who art the Author and Giver of all good things, graft in our hearts the love of thy Name, increase in us true religion, nourish us with all goodness, and, of thy great mercy, keep us in the same.",
+    "oratioVesperis": "Lord of all power and might, Who art the Author and Giver of all good things, graft in our hearts the love of thy Name, increase in us true religion, nourish us with all goodness, and, of thy great mercy, keep us in the same.",
+    "benedictus": "The multitude being very great, * and having nothing to eat, Jesus called His disciples unto Him, and saith unto them: I have compassion on the multitude, because they have now been with Me three days, and have nothing to eat. Alleluia.",
+    "magnificat": "I have compassion on the multitude, * because they have now been with Me three days, and have nothing to eat; and if I send them away fasting, they will faint by the way. Alleluia."
+   },
+   "source": "Divinum Officium Tempora/Pent06-0"
+  },
+  "Dominica XV post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Da, quǽsumus, Dómine, pópulo tuo diabólica vitáre contágia: et te solum Deum pura mente sectári.",
+    "oratioVesperis": "Da, quǽsumus, Dómine, pópulo tuo diabólica vitáre contágia: et te solum Deum pura mente sectári.",
+    "benedictus": "Magíster, * quod est mandátum magnum in lege? Ait illi Jesus: Díliges Dóminum Deum tuum ex toto corde tuo, allelúja.",
+    "magnificat": "Quid vobis * vidétur de Christo? cujus fílius est? Dicunt ei omnes: David. Dicit eis Jesus: Quómodo David in spíritu vocat eum Dóminum dicens: Dixit Dóminus Dómino meo: Sede a dextris meis?"
+   },
+   "en": {
+    "oratio": "O Lord, we beseech thee, grant thy people grace to withstand the temptations of the devil, and with pure hearts to follow thee the only God.",
+    "oratioVesperis": "O Lord, we beseech thee, grant thy people grace to withstand the temptations of the devil, and with pure hearts to follow thee the only God.",
+    "benedictus": "Master, which is the great commandment * in the law? Jesus said unto him: Thou shalt love the Lord thy God with all thy heart, alleluia.",
+    "magnificat": "What think ye of Christ? Whose Son is He? * They say all unto Him: The Son of David. Jesus saith unto them: How then doth David in spirit call Him Lord, saying: The Lord said unto my Lord, Sit Thou at My right hand?"
+   },
+   "source": "Divinum Officium Tempora/Pent17-0"
+  },
+  "Feria Quarta infra Hebdomadam XX post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Deus, refúgium nostrum et virtus: adésto piis Ecclésiæ tuæ précibus, auctor ipse pietátis, et præsta; ut, quod fidéliter pétimus, efficáciter consequámur.",
+    "oratioVesperis": "Deus, refúgium nostrum et virtus: adésto piis Ecclésiæ tuæ précibus, auctor ipse pietátis, et præsta; ut, quod fidéliter pétimus, efficáciter consequámur.",
+    "benedictus": "",
+    "magnificat": ""
+   },
+   "en": {
+    "oratio": "O God, our Refuge and Strength, Who art the author of all godliness, be ready, we beseech thee, to hear the devout prayers of thy Church, and grant that those things which we ask faithfully, we may obtain effectually.",
+    "oratioVesperis": "O God, our Refuge and Strength, Who art the author of all godliness, be ready, we beseech thee, to hear the devout prayers of thy Church, and grant that those things which we ask faithfully, we may obtain effectually.",
+    "benedictus": "",
+    "magnificat": ""
+   },
+   "source": "Divinum Officium Tempora/Pent22-0"
+  },
+  "Feria Secunda infra Hebdomadam XXI post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Absólve, quǽsumus, Dómine, tuórum delícta populórum: ut a peccatórum néxibus, quæ pro nostra fragilitáte contráximus, tua benignitáte liberémur.",
+    "oratioVesperis": "Absólve, quǽsumus, Dómine, tuórum delícta populórum: ut a peccatórum néxibus, quæ pro nostra fragilitáte contráximus, tua benignitáte liberémur.",
+    "benedictus": "",
+    "magnificat": ""
+   },
+   "en": {
+    "oratio": "O Lord, we beseech thee, absolve thy people from their offences, that through thy bountiful goodness we may all be delivered from the bands of those sins, which by our frailty we have committed.",
+    "oratioVesperis": "O Lord, we beseech thee, absolve thy people from their offences, that through thy bountiful goodness we may all be delivered from the bands of those sins, which by our frailty we have committed.",
+    "benedictus": "",
+    "magnificat": ""
+   },
+   "source": "Divinum Officium Tempora/Pent23-0"
+  },
+  "Dominica XXII post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Excita, quǽsumus, Dómine, tuórum fidélium voluntátes: ut, divíni óperis fructum propénsius exsequéntes; pietátis tuæ remédia majóra percípiant.",
+    "oratioVesperis": "Excita, quǽsumus, Dómine, tuórum fidélium voluntátes: ut, divíni óperis fructum propénsius exsequéntes; pietátis tuæ remédia majóra percípiant.",
+    "benedictus": "Cum vidéritis * abominatiónem desolatiónis quæ dicta est a Daniéle prophéta, stantem in loco sancto: qui legit, intéllegat.",
+    "magnificat": "Amen dico vobis * quia non præteríbit generátio hæc, donec ómnia fiant: cælum et terra transíbunt, verba autem mea non transíbunt, dicit Dóminus."
+   },
+   "en": {
+    "oratio": "Stir up, we beseech thee, Lord, the wills of thy faithful people, that they, plenteously bringing forth the fruit of good works, may of thee be plenteously rewarded.",
+    "oratioVesperis": "Stir up, we beseech thee, Lord, the wills of thy faithful people, that they, plenteously bringing forth the fruit of good works, may of thee be plenteously rewarded.",
+    "benedictus": "When ye shall see the abomination of desolation, * spoken of by Daniel the Prophet, stand in the Holy Place, (whoso readeth, let him understand.)",
+    "magnificat": "Amen, I say unto you, this generation shall not pass till all these things be fulfilled; * heaven and earth shall pass away, but My words shall not pass away, saith the Lord."
+   },
+   "source": "Divinum Officium Tempora/Pent24-0"
+  },
+  "Feria Quinta infra Hebdomadam Passionis": {
+   "la": {
+    "oratio": "Præsta, quǽsumus, omnípotens Deus: ut dígnitas condiciónis humánæ per immoderántiam sauciáta, medicinális parsimóniæ stúdio reformétur.",
+    "oratioVesperis": "Esto, quǽsumus, Dómine, propítius plebi tuæ: ut, quæ tibi non placent, respuéntes, tuórum pótius repleántur delectatiónibus mandatórum.",
+    "benedictus": "Magíster dicit: * Tempus meum prope est, apud te fácio Pascha cum discípulis meis.",
+    "magnificat": "Desidério desiderávi * hoc Pascha manducáre vobíscum, ántequam pátiar."
+   },
+   "en": {
+    "oratio": "Grant, we beseech thee, O Almighty God, that the honour of man's nature, which gluttony hath degraded, may be seasonably renewed by strictness in keeping of this healthful Fast.",
+    "oratioVesperis": "O Lord, we beseech thee deal mercifully with thy people, and fill plentifully with the rich things of thy commandments all them who at this time do, to fulfill thy will, turn away from that which displeaseth thee.",
+    "benedictus": "The Master saith: My time is at hand; * I will keep the Passover at thy house with My disciples.",
+    "magnificat": "With desire I have desired * to eat this Passover with you before I suffer."
+   },
+   "source": "Divinum Officium Tempora/Quad5-4"
+  },
+  "Dominica XII post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Custódi, Dómine, quǽsumus, Ecclésiam tuam propitiatióne perpétua: et quia sine te lábitur humána mortálitas; tuis semper auxíliis et abstrahátur a nóxiis et ad salutária dirigátur.",
+    "oratioVesperis": "Custódi, Dómine, quǽsumus, Ecclésiam tuam propitiatióne perpétua: et quia sine te lábitur humána mortálitas; tuis semper auxíliis et abstrahátur a nóxiis et ad salutária dirigátur.",
+    "benedictus": "Nolíte sollíciti esse * dicéntes: Quid manducábimus aut quid bibémus? scit enim Pater vester quid vobis necésse sit, allelúja.",
+    "magnificat": "Quǽrite primum * regnum Dei et justítiam ejus, et hæc ómnia adiciéntur vobis, allelúja."
+   },
+   "en": {
+    "oratio": "Keep, we beseech thee, O Lord, thy Church with thy perpetual mercy, and because the frailty of man without thee cannot but fall, keep us ever by thy help from all things hurtful, and lead us to all things profitable to our salvation.",
+    "oratioVesperis": "Keep, we beseech thee, O Lord, thy Church with thy perpetual mercy, and because the frailty of man without thee cannot but fall, keep us ever by thy help from all things hurtful, and lead us to all things profitable to our salvation.",
+    "benedictus": "Take no thought, saying: What shall we eat? * or: What shall we drink? For your Father knoweth what things ye have need of, alleluia.",
+    "magnificat": "Seek ye first the kingdom of God * and His righteousness, and all these things shall be added unto you, alleluia."
+   },
+   "source": "Divinum Officium Tempora/Pent14-0"
+  },
+  "Feria Quarta infra Hebdomadam Passionis": {
+   "la": {
+    "oratio": "Sanctificáto hoc jejúnio Deus, tuórum corda fidélium miserátor illústra: et, quibus devotiónis præstas afféctum, præbe supplicántibus pium benígnus audítum.",
+    "oratioVesperis": "Adésto supplicatiónibus nostris, omnípotens Deus: et quibus fidúciam sperándæ pietátis indúlges, consuétæ misericórdiæ tríbue benígnus efféctum.",
+    "benedictus": "Oves meæ * vocem meam áudiunt: et ego Dóminus agnósco eas.",
+    "magnificat": "Multa bona ópera * operátus sum vobis: propter quod opus vultis me occídere?"
+   },
+   "en": {
+    "oratio": "O God, be mercifully pleased, through the hallowing of this Fast, to shed light upon the hearts of thy faithful people, and since Thou hast given them the mind to pray, let thy pitiful ears be opened graciously to hear their supplications.",
+    "oratioVesperis": "Graciously hear our prayers, O Almighty God, and as Thou dost give us to look with confidence for thy favour for which we hope, so grant us, in thy goodness, the manifestation of thine accustomed mercy.",
+    "benedictus": "My sheep hear My voice, * and I, the Lord, know them.",
+    "magnificat": "Many good works have I wrought * among you, and for them ye go about to kill Me?"
+   },
+   "source": "Divinum Officium Tempora/Quad5-3"
+  },
+  "Feria Quarta infra Hebdomadam XIX post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Famíliam tuam, quǽsumus, Dómine, contínua pietáte custódi: ut a cunctis adversitátibus te protegénte, sit líbera; et in bonis áctibus tuo nómini sit devóta.",
+    "oratioVesperis": "Famíliam tuam, quǽsumus, Dómine, contínua pietáte custódi: ut a cunctis adversitátibus te protegénte, sit líbera; et in bonis áctibus tuo nómini sit devóta.",
+    "benedictus": "",
+    "magnificat": ""
+   },
+   "en": {
+    "oratio": "O Lord, we beseech thee to keep thine household in continual godliness, that, through thy protection, it may be free from all adversities, and devoutly given to serve thee in good works, to the glory of thy Name.",
+    "oratioVesperis": "O Lord, we beseech thee to keep thine household in continual godliness, that, through thy protection, it may be free from all adversities, and devoutly given to serve thee in good works, to the glory of thy Name.",
+    "benedictus": "",
+    "magnificat": ""
+   },
+   "source": "Divinum Officium Tempora/Pent21-0"
+  },
+  "Feria Tertia infra Hebdomadam XX post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Deus, refúgium nostrum et virtus: adésto piis Ecclésiæ tuæ précibus, auctor ipse pietátis, et præsta; ut, quod fidéliter pétimus, efficáciter consequámur.",
+    "oratioVesperis": "Deus, refúgium nostrum et virtus: adésto piis Ecclésiæ tuæ précibus, auctor ipse pietátis, et præsta; ut, quod fidéliter pétimus, efficáciter consequámur.",
+    "benedictus": "",
+    "magnificat": ""
+   },
+   "en": {
+    "oratio": "O God, our Refuge and Strength, Who art the author of all godliness, be ready, we beseech thee, to hear the devout prayers of thy Church, and grant that those things which we ask faithfully, we may obtain effectually.",
+    "oratioVesperis": "O God, our Refuge and Strength, Who art the author of all godliness, be ready, we beseech thee, to hear the devout prayers of thy Church, and grant that those things which we ask faithfully, we may obtain effectually.",
+    "benedictus": "",
+    "magnificat": ""
+   },
+   "source": "Divinum Officium Tempora/Pent22-0"
+  },
+  "Dominica II post Pascha": {
+   "la": {
+    "oratio": "Deus, qui in Fílii tui humilitáte jacéntem mundum erexísti: fidélibus tuis perpétuam concéde lætítiam; ut, quos perpétuæ mortis eripuísti cásibus, gáudiis fácias pérfrui sempitérnis.",
+    "oratioVesperis": "Deus, qui in Fílii tui humilitáte jacéntem mundum erexísti: fidélibus tuis perpétuam concéde lætítiam; ut, quos perpétuæ mortis eripuísti cásibus, gáudiis fácias pérfrui sempitérnis.",
+    "benedictus": "Ego sum pastor bonus, * qui pasco oves meas, et pro óvibus meis pono ánimam meam, allelúja.",
+    "magnificat": "Ego sum pastor óvium: * ego sum via, véritas, et vita: ego sum pastor bonus, et cognósco oves meas, et cognóscunt me meæ, allelúja, allelúja."
+   },
+   "en": {
+    "oratio": "O God, Whose Son hath humbled Himself, and Who hast through Him raised up the whole world, grant to thy faithful people everlasting joy; and as Thou hast delivered them from the bitter pains of eternal death, make them to be glad for ever in thy presence.",
+    "oratioVesperis": "O God, Whose Son hath humbled Himself, and Who hast through Him raised up the whole world, grant to thy faithful people everlasting joy; and as Thou hast delivered them from the bitter pains of eternal death, make them to be glad for ever in thy presence.",
+    "benedictus": "Ego sum pastor bonus, * qui pasco oves meas, et pro óvibus meis pono ánimam meam, allelúja.",
+    "magnificat": "I am the Good Shepherd, * Who feed My sheep: and I lay down My life for My sheep. Alleluia."
+   },
+   "source": "Divinum Officium Tempora/Pasc2-0"
+  },
+  "Dominica IV post Pascha": {
+   "la": {
+    "oratio": "Deus, qui fidélium mentes uníus éfficis voluntátis: da pópulis tuis id amáre quod prǽcipis, id desideráre quod promíttis; ut inter mundánas varietátes ibi nostra fixa sint corda, ubi vera sunt gáudia.",
+    "oratioVesperis": "Deus, qui fidélium mentes uníus éfficis voluntátis: da pópulis tuis id amáre quod prǽcipis, id desideráre quod promíttis; ut inter mundánas varietátes ibi nostra fixa sint corda, ubi vera sunt gáudia.",
+    "benedictus": "Vado ad eum * qui misit me: sed quia hæc locútus sum vobis, tristítia implévit cor vestrum, allelúja.",
+    "magnificat": "Ego veritátem dico * vobis: éxpedit vobis ut ego vadam: si enim non abíero, Paráclitus non véniet ad vos, allelúja."
+   },
+   "en": {
+    "oratio": "O God, of Whom it cometh that the minds of thy faithful people be all of one will, grant unto the same thy people that they may love the thing which Thou commandest, and desire that which Thou dost promise, that so, amid the sundry and manifold changes of the world, our hearts may surely there be fixed, where true joys are to be found.",
+    "oratioVesperis": "O God, of Whom it cometh that the minds of thy faithful people be all of one will, grant unto the same thy people that they may love the thing which Thou commandest, and desire that which Thou dost promise, that so, amid the sundry and manifold changes of the world, our hearts may surely there be fixed, where true joys are to be found.",
+    "benedictus": "Vado ad eum * qui misit me: sed quia hæc locútus sum vobis, tristítia implévit cor vestrum, allelúja.",
+    "magnificat": "I go My way to Him That sent Me, * but because I have said this to you, sadness has filled your hearts, alleluia."
+   },
+   "source": "Divinum Officium Tempora/Pasc4-0"
+  },
+  "Dominica VI post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Largíre nobis, quǽsumus, Dómine, semper spíritum cogitándi quæ recta sunt, propítius et agéndi: ut, qui sine te esse non póssumus, secúndum te vívere valeámus.",
+    "oratioVesperis": "Largíre nobis, quǽsumus, Dómine, semper spíritum cogitándi quæ recta sunt, propítius et agéndi: ut, qui sine te esse non póssumus, secúndum te vívere valeámus.",
+    "benedictus": "Dixit dóminus víllico: * Quid hoc áudio de te? redde ratiónem villicatiónis tuæ, allelúja.",
+    "magnificat": "Quid fáciam, * quia dóminus meus aufert a me villicatiónem? Fódere non váleo, mendicáre erubésco. Scio quid fáciam, ut, cum amótus fúero a villicatióne, recípiant me in domos suas."
+   },
+   "en": {
+    "oratio": "Grant to us, Lord, we beseech thee, the spirit to think and do always such things as be rightful, that we, who cannot do anything that is good without thee, may by thee be enabled to live according to thy will.",
+    "oratioVesperis": "Grant to us, Lord, we beseech thee, the spirit to think and do always such things as be rightful, that we, who cannot do anything that is good without thee, may by thee be enabled to live according to thy will.",
+    "benedictus": "The lord said unto his steward: * How is it that I hear this of thee? Give an account of thy stewardship. Alleluia.",
+    "magnificat": "What shall I do? * For my lord taketh away from me the stewardship. I cannot dig, to beg I am ashamed. I am resolved what to do, that, when I am put out of the stewardship, they may receive me into their houses."
+   },
+   "source": "Divinum Officium Tempora/Pent08-0"
+  },
+  "Feria Quarta infra Hebdomadam XXII post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Excita, quǽsumus, Dómine, tuórum fidélium voluntátes: ut, divíni óperis fructum propénsius exsequéntes; pietátis tuæ remédia majóra percípiant.",
+    "oratioVesperis": "Excita, quǽsumus, Dómine, tuórum fidélium voluntátes: ut, divíni óperis fructum propénsius exsequéntes; pietátis tuæ remédia majóra percípiant.",
+    "benedictus": "",
+    "magnificat": ""
+   },
+   "en": {
+    "oratio": "Stir up, we beseech thee, Lord, the wills of thy faithful people, that they, plenteously bringing forth the fruit of good works, may of thee be plenteously rewarded.",
+    "oratioVesperis": "Stir up, we beseech thee, Lord, the wills of thy faithful people, that they, plenteously bringing forth the fruit of good works, may of thee be plenteously rewarded.",
+    "benedictus": "",
+    "magnificat": ""
+   },
+   "source": "Divinum Officium Tempora/Pent24-0"
+  },
+  "Feria Secunda infra Hebdomadam I in Quadragesima": {
+   "la": {
+    "oratio": "Convérte nos, Deus, salutáris noster: et, ut nobis jejúnium quadragesimále profíciat, mentes nostras cæléstibus ínstrue disciplínis.",
+    "oratioVesperis": "Absólve, quǽsumus, Dómine, nostrórum víncula peccatórum: et, quidquid pro eis merémur, propitiátus avérte.",
+    "benedictus": "Veníte, benedícti * Patris mei, percípite regnum, quod vobis parátum est ab orígine mundi.",
+    "magnificat": "Quod uni * ex mínimis meis fecístis, mihi fecístis, dicit Dóminus."
+   },
+   "en": {
+    "oratio": "Turn us, O God of our salvation, and that the Fast of these Forty Days may profit us, do Thou order all our thoughts according to thy heavenly teaching.",
+    "oratioVesperis": "Loose us, O Lord, we beseech thee, from all bonds of our sins, and in thy mercy turn away from us all pains which for the same we do justly deserve.",
+    "benedictus": "Come, ye blessed of My Father, * inherit the kingdom prepared for you from the foundation of the world.",
+    "magnificat": "As long as you did it to one * of these my least brethren, you did it to me, said the Lord."
+   },
+   "source": "Divinum Officium Tempora/Quad1-1"
+  },
+  "Feria Tertia infra Hebdomadam I in Quadragesima": {
+   "la": {
+    "oratio": "Réspice, Dómine, famíliam tuam, et præsta: ut apud te mens nostra tuo desidério fúlgeat, quæ se carnis maceratióne castígat.",
+    "oratioVesperis": "Ascéndant ad te, Dómine, preces nostræ: et ab Ecclésia tua cunctam repélle nequítiam.",
+    "benedictus": "Intrávit Jesus * in templum Dei, et eiciébat omnes vendéntes et eméntes: et mensas nummulariórum, et cáthedras vendéntium colúmbas evértit.",
+    "magnificat": "Scriptum est enim, * quia domus mea, domus oratiónis est cunctis géntibus: vos autem fecístis illam spelúncam latrónum: et erat cotídie docens in templo."
+   },
+   "en": {
+    "oratio": "Look down, O Lord, on this thy family, and grant that our minds, which, by the chastening of the body, we seek to purify, may ever more and more shine in thy sight by strong hungering after thee.",
+    "oratioVesperis": "O Lord, may our prayers come up before thy presence, and do Thou mercifully rid thy Church of all wickedness.",
+    "benedictus": "Jesus went into * the temple of God, * and cast out all them that sold and bought, and overthrew the tables of the money-changers, and the seats of them that sold doves.",
+    "magnificat": "For it is written * that My house is the house of prayer * for all nations but ye have made it a den of thieves and He was daily teaching in the temple."
+   },
+   "source": "Divinum Officium Tempora/Quad1-2"
+  },
+  "Sabbato infra Hebdomadam II in Quadragesima": {
+   "la": {
+    "oratio": "Da, quǽsumus, Dómine, nostris efféctum jejúniis salutárem: ut castigátio carnis assúmpta, ad nostrárum vegetatiónem tránseat animárum.",
+    "oratioVesperis": "Quǽsumus, omnípotens Deus, vota humílium réspice: atque ad defensiónem nostram, déxteram tuæ majestátis exténde.",
+    "benedictus": "Vadam ad Patrem meum * et dicam ei: Pater, fac me sicut unum ex mercenáriis tuis.",
+    "magnificat": "Dixit autem pater * ad servos suos: Cito proférte stolam primam, et indúite illum, et date ánulum in manu ejus, et calceaménta in pédibus ejus."
+   },
+   "en": {
+    "oratio": "Grant, O Lord, we beseech thee, that our Fasts may bring forth their fruit unto salvation, that so the affliction which we lay upon our bodies may quicken our souls unto spiritual increase.",
+    "oratioVesperis": "We beseech thee, almighty God, look upon the hearty desires of thy humble servants, and stretch forth the right hand of thy Majesty to be our defense against all our enemies.",
+    "benedictus": "I will arise and go to my father, * and will say unto him: Make me as one of thine hired servants.",
+    "magnificat": "But the father said * to his servants: Bring forth quickly the first robe, and put it on him, and put a ring on his hand, and shoes on his feet."
+   },
+   "source": "Divinum Officium Tempora/Quad2-6"
+  },
+  "Feria Secunda infra Hebdomadam III in Quadragesima": {
+   "la": {
+    "oratio": "Córdibus nostris, quǽsumus, Dómine, grátiam tuam benígnus infúnde: ut, sicut ab escis carnálibus abstinémus; ita sensus quoque nostros a nóxiis retrahámus excéssibus.",
+    "oratioVesperis": "Subvéniat nobis, Dómine, misericórdia tua: ut ab imminéntibus peccatórum nostrórum perículis te mereámur protegénte éripi, te liberánte salvári.",
+    "benedictus": "Amen dico vobis, * quia nemo prophéta accéptus est in pátria sua.",
+    "magnificat": "Jesus autem, tránsiens * per médium illórum, ibat."
+   },
+   "en": {
+    "oratio": "O Lord, we beseech thee mercifully to shed abroad thy grace into our hearts, that we who are now denying carnal meats to our bodily cravings, may have power likewise to withhold from the same all yielding to the deathful lusts of sin.",
+    "oratioVesperis": "Let our help, O Lord, be in thy mercy, that we over whom thy wrath doth most justly hang because of our sins, may in all dangers worthily be shielded by thy protection and delivered by thy salvation.",
+    "benedictus": "Amen I say unto you, * no Prophet is accepted in his own country.",
+    "magnificat": "But Jesus, * passing through the midst of them, went His way."
+   },
+   "source": "Divinum Officium Tempora/Quad3-1"
+  },
+  "Feria Tertia infra Hebdomadam III in Quadragesima": {
+   "la": {
+    "oratio": "Exáudi nos, omnípotens et miséricors Deus: et continéntiæ salutáris propítius nobis dona concéde.",
+    "oratioVesperis": "Tua nos, Dómine, protectióne defénde: et ab omni semper iniquitáte custódi.",
+    "benedictus": "Si duo ex vobis * consénserint super terram: de omni re quamcúmque petíerint, fiet illis a Patre meo, dicit Dóminus.",
+    "magnificat": "Ubi duo vel tres * congregáti fúerint in nómine meo, in médio eórum sum, dicit Dóminus."
+   },
+   "en": {
+    "oratio": "Graciously hear us, O Almighty and merciful God, and in thy goodness enable us to reap the fruit of this our healthful Fasting.",
+    "oratioVesperis": "O Lord, shield us by thy protection, and keep us ever from all iniquity.",
+    "benedictus": "If two of you shall agree on earth * as touching anything that they shall ask, it shall be done for them of My Father, saith the Lord.",
+    "magnificat": "Where two or three are gathered together in My Name, * there am I in the midst of them, saith the Lord."
+   },
+   "source": "Divinum Officium Tempora/Quad3-2"
+  },
+  "Dominica XI post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Omnípotens sempitérne Deus, da nobis fídei, spei et caritátis augméntum: et, ut mereámur ássequi quod promíttis, fac nos amáre quod prǽcipis.",
+    "oratioVesperis": "Omnípotens sempitérne Deus, da nobis fídei, spei et caritátis augméntum: et, ut mereámur ássequi quod promíttis, fac nos amáre quod prǽcipis.",
+    "benedictus": "Cum transíret ~ Cum ingrederétur ~ Jesus * quoddam castéllum, occurrérunt ei decem viri leprósi, qui stetérunt a longe et levavérunt vocem dicéntes: Jesu præcéptor, miserére nostri.",
+    "magnificat": "Unus autem * ex illis, ut vidit quod mundátus est, regréssus est cum magna voce magníficans Deum, allelúja."
+   },
+   "en": {
+    "oratio": "Almighty and everlasting God, give unto us the increase of faith, hope, and charity, and that we may worthily obtain that which Thou dost promise, make us to love that which Thou dost command.",
+    "oratioVesperis": "Almighty and everlasting God, give unto us the increase of faith, hope, and charity, and that we may worthily obtain that which Thou dost promise, make us to love that which Thou dost command.",
+    "benedictus": "As Jesus passed through * a certain village, there met Him ten men that were lepers, which stood afar off; and they lifted up their voices, and said: “Jesus, Master, have mercy on us.”",
+    "magnificat": "Unus autem * ex illis, ut vidit quod mundátus est, regréssus est cum magna voce magníficans Deum, allelúja."
+   },
+   "source": "Divinum Officium Tempora/Pent13-0"
+  },
+  "Dominica XVI post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Dírigat corda nostra, quǽsumus, Dómine, tuæ miseratiónis operátio: quia tibi sine te placére non póssumus.",
+    "oratioVesperis": "Dírigat corda nostra, quǽsumus, Dómine, tuæ miseratiónis operátio: quia tibi sine te placére non póssumus.",
+    "benedictus": "Dixit Dóminus * paralýtico: Confíde, fili, remittúntur tibi peccáta tua.",
+    "magnificat": "Vidéntes autem turbæ timuérunt, et glorificavérunt Deum, qui dedit potestátem talem hominibus."
+   },
+   "en": {
+    "oratio": "Mercifully grant, O Lord, that thine effectual goodness may in all things direct our hearts, forasmuch as without thee we are not able to please thee.",
+    "oratioVesperis": "Mercifully grant, O Lord, that thine effectual goodness may in all things direct our hearts, forasmuch as without thee we are not able to please thee.",
+    "benedictus": "The Lord said unto the sick * of the palsy: Son, be of good cheer, thy sins be forgiven thee.",
+    "magnificat": "And immediately, he that had been sick of the palsy arose, * and took up his bed whereon he lay, glorifying God and all the people, when they saw it, gave praise to God."
+   },
+   "source": "Divinum Officium Tempora/Pent18-0"
+  },
+  "Dominica XIII post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Ecclésiam tuam, Dómine, miserátio continuáta mundet et múniat: et quia sine te non potest salva consístere; tuo semper múnere gubernétur.",
+    "oratioVesperis": "Ecclésiam tuam, Dómine, miserátio continuáta mundet et múniat: et quia sine te non potest salva consístere; tuo semper múnere gubernétur.",
+    "benedictus": "Ibat Jesus * in civitátem, quæ vocátur Naim: et ecce defúnctus efferebátur fílius únicus matris suæ.",
+    "magnificat": "Prophéta magnus * surréxit in nobis, et quia Deus visitávit plebem suam."
+   },
+   "en": {
+    "oratio": "O Lord, we beseech thee, let thy continual pity cleanse and defend thy Church, and because it cannot continue in safety without thy succour, preserve it evermore by thy help and goodness.",
+    "oratioVesperis": "O Lord, we beseech thee, let thy continual pity cleanse and defend thy Church, and because it cannot continue in safety without thy succour, preserve it evermore by thy help and goodness.",
+    "benedictus": "Jesus went into a city called Nain * and, behold, there was a dead man carried out, the only son of his mother.",
+    "magnificat": "A great prophet is risen up among us * and God hath visited His people."
+   },
+   "source": "Divinum Officium Tempora/Pent15-0"
+  },
+  "Feria Secunda infra Hebdomadam XX post Octavam Trinitatis": {
+   "la": {
+    "oratio": "Deus, refúgium nostrum et virtus: adésto piis Ecclésiæ tuæ précibus, auctor ipse pietátis, et præsta; ut, quod fidéliter pétimus, efficáciter consequámur.",
+    "oratioVesperis": "Deus, refúgium nostrum et virtus: adésto piis Ecclésiæ tuæ précibus, auctor ipse pietátis, et præsta; ut, quod fidéliter pétimus, efficáciter consequámur.",
+    "benedictus": "",
+    "magnificat": ""
+   },
+   "en": {
+    "oratio": "O God, our Refuge and Strength, Who art the author of all godliness, be ready, we beseech thee, to hear the devout prayers of thy Church, and grant that those things which we ask faithfully, we may obtain effectually.",
+    "oratioVesperis": "O God, our Refuge and Strength, Who art the author of all godliness, be ready, we beseech thee, to hear the devout prayers of thy Church, and grant that those things which we ask faithfully, we may obtain effectually.",
+    "benedictus": "",
+    "magnificat": ""
+   },
+   "source": "Divinum Officium Tempora/Pent22-0"
   }
  }
 }

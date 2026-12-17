@@ -95,7 +95,7 @@ const plainKey = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '
  *  the season, its weekday (the psalter follows the weekday). */
 const modelKey = (o: Office, date: string) => plainKey(o.title) + '|' + (o.kind === 'feast' ? '' : new Date(date).getUTCDay());
 const models = new Map<string, Map<string, string>>();
-function modelOf(date: string, v: string): { o: Office; from: string; sunday?: string; own?: boolean } | null {
+function modelOf(date: string, v: string): { o: Office; from: string; sunday?: string; own?: boolean; alike?: boolean } | null {
   const days = load<Record<string, StoredDay>>(v, 'days');
   if (!days) return null;
   const rules = RULES[v];
@@ -115,6 +115,22 @@ function modelOf(date: string, v: string): { o: Office; from: string; sunday?: s
   let from = keysOf(o, date).map((k) => m.get(k)).find(Boolean);
   // Christmas to the Octave of the Epiphany: the days are named alike by date, so the same date of the 14 months
   if (!from && (date.slice(5) >= '12-24' || date.slice(5) <= '01-13')) from = ['2026', '2027'].map((y) => `${y}${date.slice(4)}`).find((d) => days[d]);
+  // 1909, a day of the season no day of the 14 months matches: the nearest day of the same kind (weekday and season);
+  // its own prayer and canticle antiphons are put in afterwards (alike)
+  if (!from && v === 'op1909' && o.kind !== 'feast') {
+    // the season by date (a day "in præparatione" holds the season's weekday Office, whatever the rules name)
+    const season = (d: string) => {
+      const e = easter(+d.slice(0, 4)), y = +d.slice(0, 4), adv = addDays(`${y}-12-03`, -new Date(`${y}-12-03`).getUTCDay());
+      return d >= adv || d <= `${y}-01-13` ? (d >= adv ? 'A' : 'N') : d >= addDays(e, -46) && d < addDays(e, -7) ? 'Q' : d >= addDays(e, -7) && d <= addDays(e, 7) ? 'H'
+        : d > addDays(e, 7) && d <= addDays(e, 56) ? 'P' : d < addDays(e, -46) ? 'E' : 'T';
+    };
+    const kind = (d: string) => `${new Date(d).getUTCDay()}|${season(d)}`;
+    const want = kind(date), doy = (d: string) => (Date.parse(`2000${d.slice(4)}`) / 864e5);
+    const plain = (d: string) => /pr(ae|æ)paratione/.test(days[d].t[0]?.[1] ?? '') || rules(d).kind !== 'feast';
+    const near = Object.keys(days).filter((d) => plain(d) && kind(d) === want)
+      .sort((a, b) => Math.abs(doy(a) - doy(date)) - Math.abs(doy(b) - doy(date)))[0];
+    if (near) return { o, from: near, alike: true };
+  }
   return from ? { o, from, sunday: 'collectFrom' in o && o.collectFrom ? m.get(o.collectFrom) ?? m.get(o.collectFrom.replace('epi|', 'epiN|')) : undefined, own: !!m.get(keysOf(o, date)[0]) } : null;
 }
 const FILLED = new Set<string>();
@@ -149,6 +165,33 @@ function builtDay(date: string, v: string): StoredDay | null {
     for (const hour of Object.keys(h) as HourId[]) {
       const sOr = (sun.h[hour] ?? []).find((id) => /^Oratio/.test(la[id]?.[0]?.[0] ?? ''));
       if (sOr && hour !== 'prime' && hour !== 'compline') h[hour] = h[hour]!.map((id) => (/^Oratio/.test(la[id]?.[0]?.[0] ?? '') ? sOr : id));
+    }
+  }
+  // a day built from another of the same kind (1909): this day's prayer and canticle antiphons (extra.json, from
+  // Divinum Officium), and a line saying so; the lessons of Matins stay the model's (check)
+  if (m.alike) {
+    const la = load<Store>(v, 'la')!, en = load<Store>(v, 'en')!;
+    type Own = { oratio: string; benedictus: string; magnificat: string };
+    const own = load<{ days?: Record<string, { la: Own; en: Own }> }>(v, 'extra')?.days?.[m.o.title];
+    t.push([`(${own ? 'Built from' : 'Taken from'} ${RULES[v](m.from).title}${own ? ', with this day\'s prayer and antiphons from Divinum Officium' : ''}: check)`]);
+    if (own) for (const hour of Object.keys(h) as HourId[]) {
+      if (hour === 'prime' || hour === 'compline') continue;
+      h[hour] = h[hour]!.map((id) => {
+        const head = la[id]?.[0]?.[0] ?? '';
+        const ant = hour === 'lauds' ? own.la.benedictus : hour === 'vespers' ? own.la.magnificat : '';
+        const isOr = /^Oratio/.test(head), isCant = /Benedictus|Magnificat/.test(head) && ant;
+        if (!isOr && !isCant) return id;
+        const nid = `${id}-${plainKey(m.o.title)}`;
+        if (!la[nid]) {
+          const fix = (st: Store, o: Own) => (st[id] ?? la[id]).map(([hd, lines]) => [hd, lines.map((l, i) => {
+            if (isCant && l.startsWith('<span class="rubric">Ant.</span>')) return `<span class="rubric">Ant.</span> ${(hour === 'lauds' ? o.benedictus : o.magnificat).replace(/ \* /, ' ')}`;
+            if (isOr && i > 0 && /initial">[OL]<\/span>(rémus|et us pray)/.test(lines[i - 1])) return `<span class="initial">${o.oratio[0]}</span>${o.oratio.slice(1)} ${st === la ? 'Per Dóminum.' : 'Through our Lord.'}`;
+            return l;
+          })]) as Segs;
+          la[nid] = fix(la, own.la); en[nid] = fix(en, own.en);
+        }
+        return nid;
+      });
     }
   }
   // a model from another season brings that season's end of the Incipit: Allelúia, or (Septuagesima to Holy Saturday) Laus tibi Dómine
