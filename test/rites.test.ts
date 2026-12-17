@@ -305,6 +305,10 @@ describe('the Sarum calendar (web/js/rites/sarum-day.js)', async () => {
     expect(sarumMass('2026-11-08').id).not.toBe('sar-309'); // one of three lessons does not
     expect(sarumMass('2027-03-18').id).not.toBe('sar-190'); // St Edward (nine lessons) in Passion week: nothing
     expect(sarumMass('2027-11-21').id).toBe('sar-148'); // the Sunday before Advent: Excita
+    expect(sarumMass('2018-05-29').note[0]).toMatch(/moved from 26 May/); // Whitsun week: to the Tuesday after Trinity
+    expect(sarumMass('2026-11-29').note[0]).toMatch(/chapter house/); // a vigil on a Sunday
+    expect(sarumMass('2016-08-21').id).toBe('sar-259'); // 26 Sundays: one Sunday Mass put off in the Assumption octave
+    expect(sarumMass('2016-11-13').id).toBe('sar-147');
   });
   it('names only Masses that are on the site, every day of seven years', () => {
     for (let t = Date.UTC(2024, 0, 1); t < Date.UTC(2031, 0, 1); t += 864e5) {
