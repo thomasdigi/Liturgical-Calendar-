@@ -13,7 +13,8 @@
 // of the Lord in this part of the book (Holy Cross, Visitation, Transfiguration, Exaltation of the Cross).
 // The other saints (Kalendarium Ambrosianum, ambrosian-kal.js) take their Common (pp. 443–500) on a weekday with no
 // Vespers of its own: the Common is chosen from the saint's title, and their proper parts are not here yet.
-import { easter } from './ambrosian-day.js';
+import { easter, ambrosianMass } from './ambrosian-day.js';
+import { AMB_DAYS } from './ambrosian-days.js';
 import { KALENDAR_AMB_1954 } from './ambrosian-kal.js';
 
 const DAY = 864e5;
@@ -231,7 +232,10 @@ const weight = (x) => (!x ? 0 : /Dom|I cl/.test(x.rank) && !/II cl/.test(x.rank)
  * The weights: see weight() (my reading of the 1954 ranks).
  */
 function saintCommon(t, has, ranked = false) {
-  const today = saintOf(t), next = saintOf(t + DAY);
+  // A saint below the second class whose day the Mass gives to the season or the Sunday (the feast moved or left
+  // out) has no Vespers that day either; the second class keeps its First Vespers on a Saturday (Ordo 1864, 18 June).
+  const kept = (x, u) => x && (weight(x) >= 4 || keptAtMass(u, x.key)) ? x : null;
+  const today = kept(saintOf(t), t), next = kept(saintOf(t + DAY), t + DAY);
   // A saint with Vespers of their own here (vesp-sMMDD: the book's own parts laid over the Common) takes them on
   // both evenings (or vesp-sMMDDa on the eve, where the book gives two); else the Common.
   const own = (x, n) => (!x ? '' : n === 1 && has(`vesp-s${x.key}a`) ? `vesp-s${x.key}a` : `vesp-s${x.key}`);
@@ -250,6 +254,14 @@ function saintCommon(t, has, ranked = false) {
   if (has(own(s, n))) return { id: own(s, n), orat: key, comm, note: [`${which} Vespers of ${s.title}.${rule}`] };
   const more = FULLER[key] ? ` The book gives more of this saint's own parts (${FULLER[key]}): they are not here yet.` : '';
   return { id: `vesp-c-${s.common}${n}`, orat: key, comm, note: [`${which} Vespers of ${s.title}, from the Common of ${COMMON_NAMES[s.common]}, with the saint's own prayers where the book gives them.${more}${rule}`] };
+}
+
+/** Whether the Mass of the date (time value u) is the calendar's Mass of the saint of MMDD key. */
+function keptAtMass(u, key) {
+  const want = AMB_DAYS[key];
+  if (!want) return true; // no Mass on the site to compare with
+  const m = ambrosianMass(new Date(u).toISOString().slice(0, 10));
+  return Array.isArray(want) ? m.id === want[0] && m.from === want[1] : m.id === want && !m.from;
 }
 
 /** The day St Joseph is kept: 19 March, or the Monday after when it is a Sunday from Septuagesima on, or the

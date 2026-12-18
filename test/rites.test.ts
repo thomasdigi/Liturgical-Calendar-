@@ -90,6 +90,11 @@ describe('the Ambrosian calendar (web/js/rites/ambrosian-day.js)', async () => {
     expect(ambrosianMass('2027-03-12').id).toBeNull(); // no Mass on the Fridays of Lent
     expect(ambrosianMass('2027-03-28').id).toBe('amb-63'); // Easter
     expect(ambrosianMass('2027-10-31').id).toBe('amb-108'); // Christ the King
+    expect(ambrosianMass('2026-12-27').id).toBe('amb-13'); // St John on a Sunday: the Sunday after Christmas is after the octave
+    expect(ambrosianMass('2027-01-03').id).toBe('amb-18'); // the Sunday after Christmas
+    expect(ambrosianMass('2026-12-17').id).toBe('adventus-5'); // de Exceptato only from week VI this year
+    expect(ambrosianMass('2026-12-21').id).toBe('amb-7');
+    expect(ambrosianMass('2029-12-17').id).toBe('amb-7'); // Christmas on a Tuesday: week V
   });
   it('names only Masses that are on the site, every day of seven years', () => {
     for (let t = Date.UTC(2024, 0, 1); t < Date.UTC(2031, 0, 1); t += 864e5) {
@@ -144,6 +149,7 @@ describe('the Ambrosian Vespers of a date (web/js/rites/ambrosian-office.js)', a
     expect(v('2027-01-02')).toBe('vesp-s0102');
     expect(v('2027-01-03')).toBe('vesp-natdom'); // a Sunday
     expect(v('2027-01-04')).toBe('vesp-natfer');
+    expect(v('2026-01-31')).toBe('vesp-s0131'); // no First Vespers of St Cyril, who gives way to the Sunday
     expect(v('2027-01-05')).toBe('vesp-s0106a');
     expect(v('2027-01-06')).toBe('vesp-s0106');
     expect(v('2027-01-07')).toBe('vesp-s0107');

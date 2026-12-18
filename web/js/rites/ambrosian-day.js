@@ -60,13 +60,17 @@ function seasonOf(t) {
   const adv1 = sundayFrom(utc(y, 11, 12));
   // Christmas to the octave of the Epiphany: the calendar has the days.
   if (d >= '1224' || d <= '0113') {
-    if (sunday && d >= '1226' && d <= '1231') return { id: 'amb-18', sunday, priv: false };
+    // The Sunday after Christmas is kept after the octave, on 3 or 4 January (Liber Vesperalis 1939, p. 128; Ordo 1864, 3 Jan.).
+    if (sunday && (d === '0103' || d === '0104')) return { id: 'amb-18', sunday, priv: false, check: true, xmasSun: true };
     if (sunday && d >= '0107' && d <= '0113') return { id: 'amb-145', sunday, priv: false, check: true };
     return { id: null, fixed: true, sunday, priv: d === '1224' || d === '1225' || d === '0101' || d === '0106' };
   }
   if (t >= adv1) {
     const wk = Math.floor((prevSun - adv1) / (7 * DAY)) + 1; // 1–6
-    if (d >= '1217' && !sunday) return { id: 'amb-7', priv: true, note: 'de Exceptato' };
+    // The ferias de Exceptato: week VI, or week V when Christmas is on a Tuesday or Wednesday (Diurnal 1882, p. 85;
+    // Ordo 1864: from Monday 19 December, the Ember days before it having the Sunday's Mass).
+    const xmas = new Date(utc(y, 12, 25)).getUTCDay();
+    if (!sunday && (wk === 6 || wk === (xmas === 2 || xmas === 3 ? 5 : 6))) return { id: 'amb-7', priv: true, note: 'de Exceptato' };
     if (sunday) return { id: wk === 6 ? 'adventus-6' : `adventus-${wk}`, sunday, alt: wk === 6 ? 'adventus-6-maria' : null };
     return { id: `adventus-${wk}`, feria: true, priv: (wk === 4 || wk === 5) && wd >= 5 };
   }
@@ -185,7 +189,8 @@ export function ambrosianMass(iso) {
     else if (s.priv) useSaint = sa.rank >= 3;
     else if (s.sunday) useSaint = sa.rank >= 3;
     else useSaint = true;
-    if (!useSaint && sa.rank >= 0) note.push(s.sunday && !s.priv
+    if (!useSaint && sa.rank >= 0 && s.xmasSun) note.push(`Commemoration: ${sa.name} (check: or moved to another day).`);
+    else if (!useSaint && sa.rank >= 0) note.push(s.sunday && !s.priv
       ? `${sa.name} falls on this Sunday: the feast is moved to Monday (check).`
       : `${sa.name} is not kept today because of the day's privilege (check).`);
   }
