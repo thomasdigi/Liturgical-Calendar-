@@ -120,6 +120,14 @@ function season(t) {
   if (md >= '12-24' || md <= '01-13') {
     if (CHRISTMAS[md]) return { id: CHRISTMAS[md], privileged: true, strong: true, note: md === '12-25' ? ['Christmas has three Masses; the Part menu has the first two.'] : note };
     if (md >= '01-07' && md <= '01-12') return { id: wd === 0 ? 'sar-27' : 'sar-26', privileged: wd === 0, note: wd === 0 ? note : ['A day in the octave of the Epiphany: the Mass of the Epiphany (check).'] };
+    // The sixth day after Christmas (30 December), "sive Dominica fuerit sive non": its Mass is printed after St Thomas's
+    // (the vigil of the Epiphany sends its Communion "Tolle puerum" there).
+    if (md === '12-30') return { id: 'sar-22', privileged: true, note: ['The sixth day after Christmas, Sunday or not: the second Mass in this section, after St Thomas’s (Gradual “Speciosus forma”).'] };
+    // 2–4 January: the octave days of St Stephen, St John and the Holy Innocents (the Missal names the first two at the
+    // Circumcision and the vigil of the Epiphany: a memory of Our Lady from St Stephen's octave; the Preface of the
+    // Apostles on St John's). Their Mass is taken here to be the feast's.
+    const oct = { '01-02': ['sar-19', 'St Stephen'], '01-03': ['sar-20', 'St John'], '01-04': ['sar-21', 'the Holy Innocents'] }[md];
+    if (oct) return { id: oct[0], privileged: false, note: [`The octave day of ${oct[1]}: the Mass of the feast${md === '01-03' ? ', with the Preface of the Apostles' : ''}, and a memory of Our Lady (check).`] };
     return { id: 'sar-18', privileged: false, note: ['A day in the octave of Christmas: the Mass of Christmas Day (check).'] };
   }
   // Septuagesima to the octave of Trinity (Corpus Christi on the Thursday).
@@ -156,14 +164,37 @@ function season(t) {
   // After Trinity, to Advent. The Ember days of September: the Wednesday, Friday and Saturday after Holy Cross day.
   const cross = utc(y, 9, 14), emb = cross + (((3 - weekday(cross)) + 7) % 7 || 7) * DAY, e = Math.round((t - emb) / DAY);
   if (e === 0 || e === 2 || e === 3) return { id: ['sar-149', null, 'sar-150', 'sar-151'][e], privileged: true, strong: true, note };
-  // The Sunday next before Advent always has the Mass "Excita" (the 25th); the others follow on, and when there are
-  // more Sundays than Masses the Office "Dicit Dominus" of the 23rd–25th is repeated (rubric at the 25th Sunday).
+  // The Sunday next before Advent always has the Mass "Excita" (the 25th). With 26 or 27 Sundays after Trinity, one or
+  // two Sunday Masses are put off to the next Sunday, within the octaves of the Assumption and of the Nativity of Our
+  // Lady (Breviary, De Dominicis et Festivitatibus); with fewer than 25, the Masses before "Excita" are left out.
   const lastWeek = t >= advent1(y) - 7 * DAY;
-  const n = lastWeek ? 25 : Math.min(Math.floor((off - 56) / 7), 24);
+  const k = Math.floor((off - 56) / 7), sun = easter(y) + (56 + 7 * k) * DAY, put = putOff(y);
+  const n = lastWeek ? 25 : Math.min(k - put.filter((p) => p <= sun).length, 24);
+  if (put.includes(sun)) {
+    const [id, name] = sun < utc(y, 9, 1) ? ['sar-259', 'the Assumption'] : ['sar-271', 'the Nativity of Our Lady'];
+    if (wd === 0) return { id, privileged: true, note: [`The Sunday within the octave of ${name}: the Mass of the octave; the Sunday’s Mass is put off to the next Sunday (${put.length} put off this year: Breviary, De Dominicis et Festivitatibus; check).`] };
+  }
   const id = TRINITY[n];
   if (wd === 3 && TRINITY_WED[n]) return { id: TRINITY_WED[n], privileged: false, note: PENT_WED_LABEL[TRINITY_WED[n]] ? [] : note };
-  const more = !lastWeek && Math.floor((off - 56) / 7) > 24 ? ['There are more Sundays than the Missal has: the Mass of the 24th Sunday, whose Office “Dicit Dominus” the book has sung on three Sundays (check).'] : [];
+  const more = !lastWeek && k - put.filter((p) => p <= sun).length > 24 ? ['There are more Sundays than the Missal has: the Mass of the 24th Sunday, whose Office “Dicit Dominus” the book has sung on three Sundays (check).'] : [];
   return { id, privileged: wd === 0, note: wd === 0 ? more : [...more, 'The Mass of the Sunday, said on the weekdays (check).'] };
+}
+
+/** The Sundays whose Mass is put off: the Assumption or the Nativity of Our Lady when it falls on a Sunday; and, in a
+ * year with 26 or 27 Sundays after Trinity, the one within the octave of the Assumption (16–22 August), then the one
+ * within the octave of the Nativity of Our Lady (9–14 September), if any. (The octave of the Dedication of Salisbury,
+ * also named, is not in this calendar.) */
+function putOff(y) {
+  const E = easter(y), sundays = [];
+  for (let t = E + 63 * DAY; t < advent1(y); t += 7 * DAY) sundays.push(t);
+  // "Quotienscunque Assumptio vel Nativitas beatae Mariae ... in Dominica contigerit, de necessitate oportet ... ut una
+  // Missa Dominicalis vel duae differantur ..., sive breve fuerit tempus sive prolixum": the feast's own Sunday is one.
+  const forced = [utc(y, 8, 15), utc(y, 9, 8)].filter((t) => weekday(t) === 0);
+  const extra = Math.max(sundays.length - 25, forced.length);
+  if (extra <= 0) return [];
+  const within = (a, b) => sundays.find((t) => t >= a && t <= b), out = [...forced];
+  for (const t of [within(utc(y, 8, 16), utc(y, 8, 22)), within(utc(y, 9, 9), utc(y, 9, 14))]) if (t && out.length < extra && !out.includes(t)) out.push(t);
+  return out.sort((a, b) => a - b);
 }
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -193,9 +224,13 @@ function verdict(t, md) {
   if (off >= -3 && off <= 6) return r === 'D' ? 'easter' : 'omit';
   // On the octave day of Easter (Low Sunday) a feast "may be moved to the morrow".
   if (off === 7) return ruled(r) ? 'move' : 'omit';
-  // Whitsun week, as Easter week (St Mark's rubric); doubles are moved here (check).
-  if (off >= 50 && off <= 55) return r === 'D' ? 'move' : 'omit';
+  // Whitsun week: "nichil de Sanctis ibidem contingentibus"; a double is put off to the Tuesday after Trinity Sunday, as
+  // St Augustine's feast is (the Pica, at Pentecost).
+  if (off >= 50 && off <= 55) return r === 'D' ? 'trinity' : 'omit';
   if (wd === 0) {
+    // A vigil on a Sunday: its Mass is said in the chapter house, and the Sunday has the high Mass ("et hoc in omnibus
+    // Missis propriis de vigiliis quæ in Dominica contingunt": rubric at St Andrew's vigil).
+    if (r === 'v') return 'vigil';
     // Septuagesima to Palm Sunday: every feast of nine lessons is moved to the next free weekday, even a double; one
     // of three lessons has a memory only. The Purification keeps Septuagesima, Sexagesima or Quinquagesima Sunday (the
     // Pica, at Septuagesima).
@@ -203,6 +238,11 @@ function verdict(t, md) {
     // Advent: moved to the Monday (as St Andrew and St Nicholas are).
     if (t >= advent1(y) && md < '12-24') return ruled(r) ? 'move' : 'memory';
     if (s.privileged && s.strong) return r === 'D' ? 'move' : 'memory'; // check
+    // A Sunday on which a new "historia" begins: a feast that is not a double is put off to the morrow, and the Sunday's
+    // Mass is said; but not the Translation of St Edmund, St Barnabas, St Peter's Chains or the Beheading of St John
+    // (rubric at St Felix). The tables of the Breviary keep the Holy Cross, St Michael and St Jerome, and put off the
+    // Finding of St Stephen and St Edith.
+    if (ruled(r) && r !== 'D' && historia(t) && !HISTORIA_KEEP.has(md)) return 'historia';
     // Other Sundays: a feast with rulers of the choir takes the Sunday; one of three lessons has a memory only.
     return ruled(r) ? 'sunday' : 'memory';
   }
@@ -216,13 +256,26 @@ function verdict(t, md) {
   return 'keep';
 }
 
+/** The Sundays on which a new "historia" (the Scripture read at Matins) begins, by the Breviary (De Dominicis et
+ * Festivitatibus, and the tables before each historia): "Deus omnium" the first Sunday after Trinity; "In principio"
+ * the next Sunday after 28 July; "Si bona" after 28 August; "Peto Domine" after 11 September; "Adonay" after 20
+ * September; "Adaperiat" after 27 September; "Vidi Dominum" after 28 October. ("Domine ne in ira", after the octave of
+ * the Epiphany, has its own rules at St Wulstan and SS Fabian and Sebastian: not done.) */
+function historia(t) {
+  const y = new Date(t).getUTCFullYear(), md = mmdd(t);
+  if (Math.round((t - easter(y)) / DAY) === 63) return true;
+  return [['07-29', '08-04'], ['08-29', '09-04'], ['09-12', '09-18'], ['09-21', '09-27'], ['09-28', '10-04'], ['10-29', '11-04']]
+    .some(([a, b]) => md >= a && md <= b);
+}
+const HISTORIA_KEEP = new Set(['06-09', '06-11', '08-01', '08-29']);
+
 /** May a moved feast be placed on this weekday? */
 function free(t, r) {
   const s = season(t), y = new Date(t).getUTCFullYear(), off = Math.round((t - easter(y)) / DAY);
   if (weekday(t) === 0 || s.strong || (off >= -3 && off <= 7) || (off >= 50 && off <= 55)) return false;
   if (off >= -46 && off <= -4 && !(r === 'D' || (r === '9' && off < -14))) return false;
   const own = saintOf(t);
-  return !own || !(ruled(rankOf(own[2])) || rankOf(own[2]) === 'v') || ['omit', 'memory', 'move', 'easter'].includes(verdict(t, own[2]));
+  return !own || !(ruled(rankOf(own[2])) || rankOf(own[2]) === 'v') || ['omit', 'memory', 'move', 'easter', 'trinity', 'vigil', 'historia'].includes(verdict(t, own[2]));
 }
 
 const EMBER = new Set(['sar-9', 'sar-10', 'sar-11', 'sar-149', 'sar-150', 'sar-151']);
@@ -237,9 +290,9 @@ function moves(y) {
     if (q) { queue = queue.filter((x) => x !== q); placed.set(iso(t), q); went.set(q.from, iso(t)); }
     const own = saintOf(t);
     const v = own && verdict(t, own[2]);
-    if (v === 'move' || v === 'easter') {
+    if (v === 'move' || v === 'easter' || v === 'trinity' || v === 'historia') {
       const E = easter(new Date(t).getUTCFullYear());
-      queue.push({ saint: own, from: iso(t), after: v === 'easter' ? E + 8 * DAY : t + DAY });
+      queue.push({ saint: own, from: iso(t), after: v === 'easter' ? E + 8 * DAY : v === 'trinity' ? E + 58 * DAY : t + DAY });
       queue.sort((a, b) => (rankOf(a.saint[2]) === 'D' ? 0 : 1) - (rankOf(b.saint[2]) === 'D' ? 0 : 1) || a.after - b.after);
     }
   }
@@ -248,30 +301,90 @@ function moves(y) {
   return out;
 }
 
+// The weekdays with a Mass of their own: Advent's Wednesdays and Fridays, and those after the Epiphany and Trinity.
+const OWNMASS = new Set(['sar-3', 'sar-4', 'sar-6', 'sar-7', 'sar-13', 'sar-14', 'sar-30', 'sar-35', ...Object.values(TRINITY_WED)]);
+/** The service of Our Lady ("plenum servitium de sancta Maria"), once a week (Breviary, Servitium plenum B. Mariae,
+ * and the Rubrica magna de Dominicis): on Saturday from the octave of the Epiphany to Quinquagesima, from the octave
+ * of Easter to the Rogations and from Trinity to Advent; on the Tuesday after Quinquagesima Sunday (or the Monday, if a
+ * feast is on the Tuesday), the Tuesday of the Rogations and the Friday after the octave of the Ascension, unless a
+ * feast with rulers is kept there; in Advent once a week, but not in the third week, and in the fourth only before
+ * Christmas Eve. A feast of nine lessons, one of three with rulers, a vigil, an Ember day, the Eleven Thousand Virgins,
+ * SS John and Paul, St Hippolytus or St Brice prevents it, and it goes to another weekday of the same week ("in aliqua
+ * feria ipsius ebdomadae ubi convenientius possit celebrari": the first free one here, check). Not in her own feasts
+ * and octaves (the rubric of the Mass). Its Mass: in Advent "Rorate", then "Vultum tuum" to the Purification, then
+ * "Salve". Returns [id, note] or null. */
+function ladyMass(t) {
+  const y = new Date(t).getUTCFullYear(), off = Math.round((t - easter(y)) / DAY), md = mmdd(t), wd = weekday(t);
+  const mass = (n) => [t >= advent1(y) ? 'sar-340' : md < '02-02' ? 'sar-342' : 'sar-350', n];
+  const ATSAT = 'Saturday: the service of Our Lady, unless a feast of nine lessons, an octave, an Ember day or a vigil prevents it (Breviary, Rubrica magna de Dominicis).';
+  const MOVED = 'The service of Our Lady for this week, which the Saturday could not have: it goes to a free weekday of the same week (Breviary, Servitium plenum B. Mariae; which weekday: check).';
+  if (wd === 0) return null;
+  if (off === -48 || off === -47) { // Quinquagesima week
+    const tue = t + (off === -48 ? DAY : 0), feast = (d) => !!saintOf(d) && rankOf(saintOf(d)[2]) !== 'm';
+    const pick = !feast(tue) ? tue : !feast(tue - DAY) ? tue - DAY : null;
+    return pick === t ? mass(`The service of Our Lady on the ${off === -47 ? 'Tuesday' : 'Monday'} after Quinquagesima Sunday (Breviary, Servitium plenum B. Mariae).`) : null;
+  }
+  if (off === 37 || off === 47) {
+    const own = saintOf(t);
+    if (own && ruled(rankOf(own[2]))) return null;
+    if (off === 37) return [null, 'The service of Our Lady is kept today (Breviary, Servitium plenum B. Mariae), and her Mass is said in choir as well (“in capella et in choro quando fit plenum servitium de ea”); the Mass of the Rogations is the Mass of the procession (check).'];
+    return mass('The service of Our Lady on the Friday after the octave of the Ascension (Breviary, Servitium plenum B. Mariae).');
+  }
+  const sat = t + (6 - wd) * DAY, sOff = off + 6 - wd, smd = mmdd(sat), A = advent1(y);
+  let days;
+  if (t >= A) {
+    const w = Math.floor((t - A) / (7 * DAY));
+    if (w === 2 || md >= '12-24') return null;
+    days = [sat, ...[1, 2, 3, 4, 5].map((i) => sat - (6 - i) * DAY)].filter((d) => mmdd(d) < '12-24' && d >= A);
+  } else {
+    const time = (smd > '01-13' && sOff <= -50) || (sOff >= 13 && sOff <= 34) || (sOff >= 62 && sat < A);
+    if (!time) return null;
+    days = [sat, ...[1, 2, 3, 4, 5].map((i) => sat - (6 - i) * DAY)].filter((d) => mmdd(d) > '01-13');
+  }
+  const OWN = (d) => { const m = mmdd(d); return (m >= '08-15' && m <= '08-22') || (m >= '09-08' && m <= '09-15') || m === '03-25' || m === '02-02' || m === '12-08'; };
+  if (OWN(sat)) return null;
+  const blocked = (d) => {
+    const s = season(d), own = saintOf(d), m = mmdd(d);
+    if (OWN(d) || s.privileged || s.strong || EMBER.has(s.id) || ['10-21', '06-26', '08-13', '11-13'].includes(m)) return true;
+    if (OWNMASS.has(s.id)) return true; // a weekday with a Mass of its own (check)
+    if (moves(new Date(d).getUTCFullYear()).placed.has(iso(d))) return true;
+    return !!own && ['D', '9', '3r', 'v'].includes(rankOf(own[2])) && ['keep', 'lent', 'fast', 'sunday'].includes(verdict(d, own[2]));
+  };
+  const pick = days.find((d) => !blocked(d));
+  if (pick !== t) return null;
+  return mass(t === sat ? ATSAT : MOVED);
+}
+
 /** The plan for a date: { id, note[] } (the shape the Ambrosian calendar gives: see bookrite.js). */
 export function sarumMass(isoDate) {
   const [y, m, d] = isoDate.split('-').map(Number), t = utc(y, m, d);
   const s = season(t), note = [...s.note], own = saintOf(t), mv = moves(y);
   const shared = (md) => (SHARED.has(md) ? ['Its Mass is in the same section as another feast: look for it in the text.'] : []);
   const moved = mv.placed.get(isoDate);
-  const ownNote = [];
+  const ownNote = [], lm = moved ? null : ladyMass(t), lady = lm?.[0] ? lm : null;
   if (own) {
     const [, name, md] = own, v = verdict(t, md), where = mv.went.get(isoDate);
-    if (!moved && (v === 'keep' || v === 'lent' || v === 'fast' || v === 'sunday')) {
+    if (!moved && !lady && (v === 'keep' || v === 'lent' || v === 'fast' || v === 'sunday')) {
       const out = [`${name}.`, ...shared(md)];
       if (v === 'lent') out.push('In Lent the Mass of the fast is said as well, after None, at the high altar (rubric at the Annunciation).');
       if (v === 'fast') out.push('On an Ember day the Mass of the fast is said as well, after None (rubric at St Felix).');
-      if (v === 'sunday') out.push('A feast with rulers of the choir takes the Sunday; the Sunday’s Mass is said in the chapter house (rubric at St Felix; Breviary, De Dominicis et Festivitatibus).');
+      if (v === 'sunday') out.push(putOff(y).includes(t) ? 'The feast takes the Sunday, and the Sunday’s Mass is put off to the next Sunday (Breviary, De Dominicis et Festivitatibus).'
+        : 'A feast with rulers of the choir takes the Sunday; the Sunday’s Mass is said in the chapter house (rubric at St Felix; Breviary, De Dominicis et Festivitatibus).');
       return { id: own[0], note: out };
     }
-    const what = moved ? 'memory' : v;
-    ownNote.push(what === 'memory' ? `${name}: a memory only today${md.startsWith('11-29') || rankOf(md) === 'v' ? ' (check)' : ''}.`
+    const what = moved || (lady && v === 'keep') ? 'memory' : v;
+    ownNote.push(what === 'vigil' ? `${name}: its Mass is said in the chapter house, with an Alleluia; the Sunday has the high Mass (rubric at St Andrew’s vigil).`
+      : what === 'memory' ? `${name}: a memory only today${rankOf(md) === 'v' || lady ? ' (check)' : ''}.`
       : what === 'omit' ? `${name}: in this season nothing is said of it.`
+      : what === 'historia' ? `${name}: a new “historia” begins at Matins today, so the feast is moved to ${where ? day(Date.parse(where)) : 'a later day (check)'} and the Sunday’s Mass is said (rubric at St Felix).`
       : `${name}: moved from today to ${where ? day(Date.parse(where)) : 'a later day (check)'}.`);
   }
   if (moved) {
     const [id, name, md] = moved.saint;
     return { id, note: [`${name}, moved from ${day(Date.parse(moved.from))}.`, ...shared(md), ...ownNote] };
   }
-  return { id: s.id, note: [...note, ...ownNote] };
+  if (lady) {
+    return { id: lady[0], note: [lady[1], ...ownNote] };
+  }
+  return { id: s.id, note: [...note, ...(lm && !lm[0] ? [lm[1]] : []), ...ownNote] };
 }

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
-import { office1909 } from '../src/op1909rules.ts';
+import { office1909, vespers1909, suffragia1909, preces1909, addDays } from '../src/op1909rules.ts';
 
 const days = JSON.parse(gunzipSync(readFileSync('sources/dominican-old/op1909/days.json.gz')).toString()) as Record<string, { t: string[][] }>;
 const words = (s: string) => new Set(s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/æ/g, 'ae').replace(/j/g, 'i')
@@ -83,5 +83,21 @@ describe('Dominican 1954 rules and any year', () => {
     const day = buildOldOPDay('2029-10-17', 'general' as never, 'op1954' as never, 'en' as never, 'x');
     expect(day.header.title).toMatch(/XXI post/);
     expect(day.parts.find((p) => p.id === 'lauds')!.sections.find((s) => /^Oratio/.test(s.heading.latin))!.latin).toMatch(/contínua pietáte/);
+  });
+  it('give whose Vespers, the common memories and the Preces as the site has them, mostly', () => {
+    const all = JSON.parse(gunzipSync(readFileSync('sources/dominican-old/op1909/days.json.gz')).toString()) as Record<string, { t: string[][]; h: Record<string, string[]> }>;
+    const la = JSON.parse(gunzipSync(readFileSync('sources/dominican-old/op1909/la.json.gz')).toString()) as Record<string, [string, string[]][]>;
+    const or = (d: string, h: string) => (all[d]?.h[h] ?? []).find((i) => la[i]?.[0]?.[0] === 'Oratio');
+    let ok = 0, n = 0, pOk = 0, pN = 0;
+    for (const d of Object.keys(all)) {
+      const v = or(d, 'vespers'), a = v === or(d, 'lauds'), b = v === or(addDays(d, 1), 'lauds');
+      if (v && all[addDays(d, 1)] && a !== b) { n++; if (a === (vespers1909(d) === 'today')) ok++; }
+      if (/præparatione/.test(all[d].t[0]?.[1] ?? '')) continue;
+      for (const h of ['prime', 'compline']) if (all[d].h[h]) { pN++; if (all[d].h[h].some((i) => la[i]?.some(([hd]) => hd === 'Preces')) === preces1909(d, h)) pOk++; }
+    }
+    expect(ok / n).toBeGreaterThan(0.9); // the rest: two Duplex feasts in a row, where the site differs from the Rubricæ (check)
+    expect(pOk / pN).toBeGreaterThan(0.98);
+    expect(vespers1909('2027-08-03')).toBe('tomorrow'); // St Dominic's first Vespers
+    expect(suffragia1909('2027-03-21', 'lauds')).toContain('Memoria de B. Maria Virgine'); // a Sunday
   });
 });

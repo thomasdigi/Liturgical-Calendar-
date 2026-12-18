@@ -248,3 +248,100 @@ const wdOf = weekday;
 export function office1909(date: string): Office {
   return year(+date.slice(0, 4)).get(date)!;
 }
+
+/**
+ * Whose Vespers are said on the evening of a date (Rubricæ generales § XXV, De concurrentia): 'today' (the day's
+ * second Vespers, with a commemoration of the morrow), 'tomorrow' (the morrow's first Vespers, with a commemoration
+ * of the day) or 'split' (the psalms of the day, from the Chapter of the morrow: "a Capitulo", n. 10).
+ *  - The higher rank has the whole Vespers; a feast of three lessons, an octave or a feria has no first Vespers.
+ *  - A Duplex or more on a Saturday has whole Vespers with a commemoration of the Sunday; one after a Sunday begins
+ *    from the Chapter (n. 12).
+ *  - Two Duplex feasts alike (n. 10): if the first had whole first Vespers, Vespers are split, unless the second will
+ *    lose its own second Vespers (then the second has them whole); if the first lost its first Vespers, it keeps its
+ *    second whole, unless the second will lose its own second Vespers too (then split).
+ *  - Feasts of Our Lady of Totum Duplex keep both Vespers (n. 8); so do feasts of the Apostles before or after a feast of
+ *    the Order (n. 6).
+ */
+export function vespers1909(date: string): 'today' | 'tomorrow' | 'split' {
+  return concur(date, 0);
+}
+/** A feast (or a day of the season ranked as one, as Christmas): Simplex or more. */
+const feastLike = (o: Office) => o.kind !== 'octave' && o.kind !== 'votive' && o.rank !== 'Proprium de Tempore' && level(o.rank) >= 30;
+const isSunday = (o: Office) => o.kind === 'temporal' && o.rank === 'Proprium de Tempore' && /^Dominica/.test(o.title);
+const firstVespers = (o: Office) => feastLike(o) || isSunday(o);
+/** The chief feasts of the Lord, which keep both Vespers whole (as the site has them: check). */
+const CHIEF = /Nativitate Domini|Epiphania Domini|Paschae|Ascensione Domini|Pentecostes|SS\. Trinitatis|Corporis Christi|Omnium Sanctorum|Ómnium Sanctórum/;
+const lev = (o: Office) => (isSunday(o) ? 40 : !feastLike(o) ? 0 : CHIEF.test(o.title) ? 60 : Math.min(level(o.rank), 50));
+const lady = (o: Office) => (/B\. (M|Mar)|Mariæ|Mariae|Deiparæ|Laureta/.test(o.title) && /^Totum Duplex/.test(o.rank) && !/Matris|Sponsi|Patris/.test(o.title));
+const apostle = (o: Office) => /Apóst|Apost/.test(o.title) && !/Convérsio|Conversio|Cáthedra|Cathedra|Víncula|Vincula|Dedicátio|Dedicatio/.test(o.title);
+const order = (o: Office) => /O\. ?P\.|S\. P\. N\.|Domínic|Petri Mart/.test(o.title);
+/** n. 8: the feasts of the Pure Heart of Mary, Our Lady of Mount Carmel and of Ransom give way to Apostles and the Order. */
+const ladyYields = (o: Office) => /Purissimi Cordis|Monte Carmelo|Mercede/.test(o.title);
+function concur(d: string, depth: number): 'today' | 'tomorrow' | 'split' {
+  const a = office1909(d), b = office1909(addDays(d, 1));
+  if (/^In Vigilia/.test(a.title)) return 'tomorrow';
+  if (!firstVespers(b)) return 'today';
+  if (!feastLike(a) && !isSunday(a)) return 'tomorrow';
+  if (isSunday(a)) return lev(b) > 50 ? 'tomorrow' : lev(b) >= 40 ? 'split' : 'today';
+  if (isSunday(b)) return lev(a) >= 30 ? 'today' : 'tomorrow'; // n. 12 (a Simplex too, as the site has it: check)
+  if (lev(a) !== lev(b)) return lev(a) > lev(b) ? 'today' : 'tomorrow';
+  if (lady(a) && !(ladyYields(a) && (apostle(b) || order(b)))) return 'today';
+  if (lady(b) && !(ladyYields(b) && (apostle(a) || order(a)))) return 'tomorrow';
+  if (apostle(a)) return 'today';
+  if (apostle(b)) return 'tomorrow';
+  const c = office1909(addDays(d, 2));
+  const prev = office1909(addDays(d, -1));
+  const firstLost = /Defunct/.test(prev.title) || (depth > 20 ? false : concur(addDays(d, -1), depth + 1) !== 'tomorrow');
+  const secondLost = firstVespers(c) && lev(c) > lev(b);
+  if (firstLost) return secondLost ? 'split' : 'today';
+  return secondLost ? 'tomorrow' : 'split';
+}
+
+/** Doubles and above, and the days in and of solemn octaves: no weekly memories and no daily Preces (§§ XXXII, XXXVIII). */
+function high(o: Office) {
+  return (feastLike(o) && level(o.rank) >= 40) || /Infra Octavam Solemnem|Octava solemnissima|^Solemnis/.test(o.rank) || isSunday(o);
+}
+/**
+ * The common memories ("suffragia") at Lauds and Vespers, in the order said, after the day's own commemorations
+ * (Rubricæ generales § XXXII nn. 7–9 and § XXXIII n. 3): of Our Lady on Saturdays (when her Office is not said), of St
+ * Dominic on Tuesdays, of St Thomas (or a saint of the Order) on Wednesdays, of the Blessed Sacrament on Thursdays —
+ * not on Doubles and above, in solemn octaves, from 2 January to the Octave of the Epiphany, or on All Souls; of the
+ * Cross daily from Low Sunday to the Vigil of the Ascension (and at Vespers in Easter week), not on Doubles and above;
+ * of Our Lady on Sundays when the Office is of the Sunday, last of all, and daily from the Octave of St Stephen to the
+ * Octave of the Epiphany. Vespers take the memories of the morrow's weekday (check).
+ */
+export function suffragia1909(date: string, hour: 'lauds' | 'vespers'): string[] {
+  const d = hour === 'vespers' && vespers1909(date) !== 'today' ? addDays(date, 1) : date;
+  const o = office1909(d), wd = weekday(d), md = d.slice(5), out: string[] = [];
+  const e = easter(+d.slice(0, 4)), off = diff(e, d);
+  const christmas = md >= '01-02' && md <= '01-13';
+  if (!high(o) && !christmas && !/Defunct/.test(o.title)) {
+    if (wd === 6 && !/Mariae Virginis in Sabbato/.test(o.title)) out.push('Memoria de B. Maria Virgine (in Sabbato)');
+    if (wd === 2) out.push('Memoria de S. P. N. Dominico (Feria tertia)');
+    if (wd === 3) out.push('Memoria de S. Thoma Aquinate (Feria quarta)');
+    if (wd === 4 && !/Corpore Christi/.test(o.title)) out.push('Memoria de SS. Sacramento (Feria quinta)');
+  }
+  if (off >= 7 && off < 38 && !(feastLike(o) && level(o.rank) >= 40)) out.push('Memoria de Cruce');
+  // The Sunday memory of Our Lady: not within her simple octave (the Immaculate Conception), nor at first Vespers in
+  // Advent (as the site has it: check). Her daily memory from the Octave of St Stephen is not given here (check).
+  const advent = /Adventus/.test(o.title);
+  if (isSunday(o) && !(md >= '12-09' && md <= '12-15') && !(advent && hour === 'vespers' && d !== date)) out.push('Memoria de B. Maria Virgine');
+  return out;
+}
+
+/** Are the Preces said at this Hour (§ XXXVIII)? At every Hour of a feria; in Paschaltide only at Prime and Compline;
+ *  not at None on a Saturday or the Vigil of a feast of nine lessons (except in Lent); at Prime and Compline daily,
+ *  but not on Sundays, Doubles and above, or in solemn octaves. */
+export function preces1909(date: string, hour: string): boolean {
+  // Compline follows the Vespers: after the first Vespers of the morrow, the morrow's Office decides.
+  const o = office1909(hour === 'compline' && vespers1909(date) !== 'today' ? addDays(date, 1) : date);
+  const e = easter(+date.slice(0, 4)), off = diff(e, date);
+  const paschal = off >= 0 && off < 56, lent = off >= -46 && off < 0;
+  // not in the Triduum, the octaves of Easter and Pentecost, on the Vigils of Christmas and the Epiphany, or on All Souls
+  if ((off >= -3 && off <= 6) || (off >= 49 && off <= 55) || /^In Vigilia (Nativitatis|Epiphani)|Defunct/.test(o.title)) return false;
+  const feria = o.kind === 'temporal' && !isSunday(o) && !feastLike(o);
+  if (hour === 'prime' || hour === 'compline') return !high(o);
+  if (!feria || paschal) return false;
+  if (hour === 'none' && !lent && (weekday(date) === 6 || feastLike(office1909(addDays(date, 1))))) return false;
+  return ['lauds', 'terce', 'sext', 'none', 'vespers'].includes(hour);
+}

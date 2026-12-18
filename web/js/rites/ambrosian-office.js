@@ -21,7 +21,8 @@ const utc = (y, m, d) => Date.UTC(y, m - 1, d);
 const sundayFrom = (t) => t + ((7 - new Date(t).getUTCDay()) % 7) * DAY;
 const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV'];
 
-/** Vespers of an ISO date: { id, note: [English lines] }. has(id) says whether a part is on the site. */
+/** Vespers of an ISO date: { id, note: [English lines], orat?: MMDD of the saint whose prayers are said, comm?: the
+ *  saint commemorated { key, title, common } }. has(id) says whether a part is on the site. */
 export function ambrosianVespers(iso, has = () => true) {
   const [y, m, d] = iso.split('-').map(Number), t = utc(y, m, d), wd = new Date(t).getUTCDay();
   const md = iso.slice(5), weekday = `vesp-${wd}`;
@@ -216,24 +217,39 @@ const saintOf = (t) => {
 /** The saints whose Vespers in the book have more of their own than prayers (antiphons, hymn…): MMDD → pages. */
 const FULLER = {};
 
-/** A weekday with no Vespers of its own: the First Vespers of tomorrow's saint, if kept with some solemnity, or else
- *  the Second Vespers of today's, from the Common (the rules of concurrence are simplified here: check). */
+/** The weight of a saint's rank in the Kalendarium of 1954, for concurrence: a feast of the Lord or of the first
+ *  class, the second class, a greater Solemnity, a Solemnity, then the rest (privileged or plain). */
+const weight = (x) => (!x ? 0 : /Dom|I cl/.test(x.rank) && !/II cl/.test(x.rank) ? 5 : /Dom/.test(x.rank) ? 5 : /II cl/.test(x.rank) ? 4 : /maj/.test(x.rank) ? 3 : /Sol/.test(x.rank) ? 2 : 1);
+
+/**
+ * A weekday with no Vespers of its own: whose Vespers, today's saint's Second or tomorrow's First. The rule as the
+ * Ambrosian Ordo of 1864 (Calendarium Ambrosianum, archive.org bub_gb_O2bG_m1eQb4C) applies it day by day, the
+ * Liber Vesperalis giving none: a higher feast keeps its Second Vespers, with a commemoration of the morrow; else the
+ * morrow's saint has First Vespers, with a commemoration of today's (two Solemnities in a row: the second; two plain
+ * feasts in a row: "Vesp. de Ss. Mm. seq."); a feast of no rank has no First Vespers after a Solemnity, and no Second
+ * Vespers of the Common: then the weekday's (checked against August, October and May 1864; check).
+ * The weights: see weight() (my reading of the 1954 ranks).
+ */
 function saintCommon(t, has, ranked = false) {
   const today = saintOf(t), next = saintOf(t + DAY);
   // A saint with Vespers of their own here (vesp-sMMDD: the book's own parts laid over the Common) takes them on
   // both evenings (or vesp-sMMDDa on the eve, where the book gives two); else the Common.
   const own = (x, n) => (!x ? '' : n === 1 && has(`vesp-s${x.key}a`) ? `vesp-s${x.key}a` : `vesp-s${x.key}`);
   const can = (x, n) => x && (has(own(x, n)) || (x.common && has(`vesp-c-${x.common}${n}`)));
-  // A saint whose own Second Vespers the book gives keeps them, unless tomorrow's saint has First Vespers of their own
-  // too (vesp-sMMDDa: one own office for both evenings yields, as St Apollinaris yields to St Mary Magdalene).
-  const keep = today && has(own(today, 2)) && !(next && has(`vesp-s${next.key}a`));
-  const pick = !keep && can(next, 1) && next.rank ? [next, 1] : can(today, 2) && (!ranked || today.rank) ? [today, 2] : null;
+  // Two feasts alike: where the book prints today's saint's own Second Vespers and no First Vespers of its own for the
+  // morrow's (vesp-sMMDDa), today's are said (as St Mary Magdalene's before St Apollinaris).
+  const tie = weight(next) === weight(today) && today && has(own(today, 2)) && !has(`vesp-s${next?.key}a`);
+  const first = can(next, 1) && weight(next) >= weight(today) && !tie && (!ranked || next.rank);
+  // A plain feast (no rank) has no Second Vespers of the Common: the evening is the weekday's (Ordo 1864: "Vesp. de Fer.").
+  const second = can(today, 2) && (today.rank || has(own(today, 2)));
+  const pick = first ? [next, 1, today] : second ? [today, 2, next] : can(next, 1) && (!ranked || next.rank) ? [next, 1, today] : null;
   if (!pick) return null;
-  const [s, n] = pick, key = s.key, which = n === 1 ? 'First' : 'Second';
-  const simple = ' (Which Vespers are said when two feasts meet is simplified here: check.)';
-  if (has(own(s, n))) return { id: own(s, n), orat: key, note: [`${which} Vespers of ${s.title}.${simple}`] };
+  const [s, n, other] = pick, key = s.key, which = n === 1 ? 'First' : 'Second';
+  const rule = ` ${other ? `With a commemoration of ${other.title} (its prayer is given before the Conclusion). ` : ''}(Whose Vespers: as the Ambrosian Ordo of 1864 has it: check.)`;
+  const comm = other ? { key: other.key, title: other.title, common: other.common } : undefined;
+  if (has(own(s, n))) return { id: own(s, n), orat: key, comm, note: [`${which} Vespers of ${s.title}.${rule}`] };
   const more = FULLER[key] ? ` The book gives more of this saint's own parts (${FULLER[key]}): they are not here yet.` : '';
-  return { id: `vesp-c-${s.common}${n}`, orat: key, note: [`${which} Vespers of ${s.title}, from the Common of ${COMMON_NAMES[s.common]}, with the saint's own prayers where the book gives them.${more}${simple}`] };
+  return { id: `vesp-c-${s.common}${n}`, orat: key, comm, note: [`${which} Vespers of ${s.title}, from the Common of ${COMMON_NAMES[s.common]}, with the saint's own prayers where the book gives them.${more}${rule}`] };
 }
 
 /** The day St Joseph is kept: 19 March, or the Monday after when it is a Sunday from Septuagesima on, or the

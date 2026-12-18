@@ -30,9 +30,9 @@ export const state = {
   votive: params.get('v') || '', // which votive Mass ('' = the list of them; menu → Votive Masses)
   feastDate: params.get('f') || null, // the feast page: the feast of this date
   saint: params.get('s') || '', // a saint's page: its place in web/lives ("12-06#0")
-  bookRite: params.get('rite') || store.get('bookRite', ''), // Ambrosian or Sarum, shown as a book (bookrite.js)
+  bookRite: params.get('rite') === 'slavonic' ? '' : params.get('rite') || store.get('bookRite', ''), // Ambrosian or Sarum, shown as a book (bookrite.js)
   parvum: params.get('lo') || store.get('parvum', ''), // 'dominican' or 'cistercian': that rite's Little Office (bookrite.js)
-  slavonic: store.get('slavonic', 'off') === 'on', // the Roman rite in Slavonic (Rite → Slavonic): see slavonic-day.js
+  slavonic: params.get('rite') ? params.get('rite') === 'slavonic' : store.get('slavonic', 'off') === 'on', // the Roman rite in Slavonic (Rite → Slavonic): see slavonic-day.js
   slvMode: store.get('slvMode', 'native'), // 'slv' | 'latin' | 'native': Slavonic alone, with the Latin, or with the language chosen
   chant: store.get('chant', 'off') === 'on', // Gregorian notation in place of the Latin (Office)
   office: params.get('office') || 'day', // 'day' or a votive office id (dead, parvum, sabbato)

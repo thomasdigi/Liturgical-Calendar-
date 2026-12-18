@@ -121,21 +121,30 @@ function seasonOf(t) {
   return { id, name: id ? null : name, sunday, feria: commonFeria, saturdayBVM: wd === 6 };
 }
 /** The season's own parts of Terce, Sext and None (web/ambrosian/hor-temp.json) for an ISO date, from the Diurnal (1882):
- *  Advent (the Sunday's set, kept on the ferias after it), Christmas to the Vigil of the Epiphany, the Epiphany,
- *  the Christophoria (7 January), the Holy Name (2nd Sunday after the Epiphany), Easter to Pentecost (not on the
- *  Ascension or the Rogation days), the Ascension, Pentecost, Corpus Christi, the Sacred Heart, the Dedication. */
+ *  Advent (the Sunday's set, kept on the ferias after it), the Vigil of Christmas, Christmas to the Vigil of the
+ *  Epiphany, the Epiphany and the weekdays of its octave, the Christophoria (7 January), the Holy Name (2nd Sunday
+ *  after the Epiphany), the Fridays of Lent, Holy Week, Easter to Pentecost (not on the
+ *  Ascension or the Rogation days), the Ascension, Pentecost and its week, Corpus Christi, the Sacred Heart, the
+ *  Dedication. */
 export function ambrosianHoursSet(iso) {
   const [y, m, dd] = iso.split('-').map(Number), t = utc(y, m, dd), d = mmdd(t), wd = new Date(t).getUTCDay();
   if (d >= '1225' || d <= '0105') return 'nat';
   if (d === '0106') return 'epi';
   if (d === '0107') return 'christoph';
+  if (d >= '0108' && d <= '0113' && wd !== 0) return 'epi'; // within the octave, as on the day (p. 152)
+  if (d === '1224') return 'natv';
   const adv1 = sundayFrom(utc(y, 11, 12));
   if (t >= adv1) return `adv${Math.floor((t - wd * DAY - adv1) / (7 * DAY)) + 1}`;
   const E = easter(y), days = Math.round((t - E) / DAY);
   if (days < -63 && wd === 0 && Math.round((t - sundayFrom(utc(y, 1, 7))) / (7 * DAY)) === 1) return 'jesu';
+  const fri = [-37, -30, -23, -16, -9].indexOf(days); // the Litanies after Terce differ: week IV repeats week I's
+  if (fri >= 0) return ['lentfri', 'lentfri2', 'lentfri3', 'lentfri', 'lentfri5'][fri];
+  if (days >= -6 && days <= -3) return `hebd${days + 8}`;
+  if (days === -2) return 'parasc';
+  if (days === -1) return 'sabb';
   if (days === 39) return 'asc';
   if (days >= 0 && days < 49 && !(days >= 43 && days <= 45)) return 'pasch';
-  if (days === 49) return 'pent';
+  if (days >= 49 && days <= 55) return 'pent'; // and through its octave: "ut in die Pentec." (p. 293)
   if (days === 60) return 'corp';
   if (days === 68) return 'cor';
   if (t === sundayFrom(utc(y, 10, 1)) + 14 * DAY) return 'ded';

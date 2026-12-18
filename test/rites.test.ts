@@ -122,7 +122,8 @@ describe('the Ambrosian Vespers of a date (web/js/rites/ambrosian-office.js)', a
     expect(ambrosianVespers('2026-12-15', has).id).toBe('vesp-adv5-f2');
     expect(ambrosianVespers('2026-12-24', has).id).toBe('vesp-nat1');
     expect(ambrosianVespers('2027-02-03', has).id).toBe('vesp-c-mart2'); // St Blaise: the Common of one Martyr
-    expect(ambrosianVespers('2027-10-13', has)).toEqual({ id: 'vesp-3', note: [] }); // no saint: the psalter
+    expect(ambrosianVespers('2027-10-13', has).id).toBe('vesp-c-mart1'); // no saint today: First Vespers of St Callistus (the 1864 Ordo)
+    expect(ambrosianVespers('2027-06-30', has)).toEqual({ id: 'vesp-3', note: [] }); // no saint here: the psalter
     expect(ambrosianVespers('2026-12-18', has).id).toBe('vesp-adv5-f5'); // Christmas 2026 is a Friday: week V as usual
     expect(ambrosianVespers('2026-12-19', has).id).toBe('vesp-adv5-f6'); // de Incarnatione
     expect(ambrosianVespers('2026-12-20', has).id).toBe('vesp-adv6-dom');
@@ -197,7 +198,7 @@ describe('the Ambrosian Vespers of a date (web/js/rites/ambrosian-office.js)', a
     expect(v('2027-04-03')).toBe('vesp-pasch-sab');
     expect(v('2027-04-04')).toBe('vesp-albis');
     expect(v('2027-04-05')).toBe('vesp-s0325'); // the Annunciation, moved after Low Sunday
-    expect(v('2027-04-07')).toBe('vesp-c-matr1'); // First Vespers of St Frances of Rome
+    expect(v('2027-04-07')).toBe('vesp-c-pont2'); // St Peter Damian (Sol. majus) keeps his Second Vespers over St Frances (Sol.)
     expect(v('2027-04-11')).toBe('vesp-pa2-dom');
     expect(v('2027-04-21')).toBe('vesp-pa1-f3'); // the weekdays repeat the first week
     expect(v('2027-05-02')).toBe('vesp-pa5-dom'); // a Sunday evening keeps its Vespers before the Holy Cross
@@ -218,7 +219,7 @@ describe('the Ambrosian Vespers of a date (web/js/rites/ambrosian-office.js)', a
     expect(v('2027-05-30')).toBe('vesp-pp2');
     expect(v('2027-06-03')).toBe('vesp-cor1');
     expect(v('2027-06-04')).toBe('vesp-cor2');
-    expect(v('2027-06-08')).toBe('vesp-2'); // a weekday after Pentecost: the psalter
+    expect(v('2027-06-08')).toBe('vesp-c-martn1'); // a weekday after Pentecost: First Vespers of SS Primus and Felician (the 1864 Ordo)
     expect(v('2027-08-29')).toBe('vesp-pp15');
     expect(v('2027-09-05')).toBe('vesp-dec1');
     expect(v('2027-09-13')).toBe('vesp-s0914');
@@ -305,6 +306,25 @@ describe('the Sarum calendar (web/js/rites/sarum-day.js)', async () => {
     expect(sarumMass('2026-11-08').id).not.toBe('sar-309'); // one of three lessons does not
     expect(sarumMass('2027-03-18').id).not.toBe('sar-190'); // St Edward (nine lessons) in Passion week: nothing
     expect(sarumMass('2027-11-21').id).toBe('sar-148'); // the Sunday before Advent: Excita
+    expect(sarumMass('2018-05-29').note[0]).toMatch(/moved from 26 May/); // Whitsun week: to the Tuesday after Trinity
+    expect(sarumMass('2026-11-29').note[0]).toMatch(/chapter house/); // a vigil on a Sunday
+    expect(sarumMass('2016-08-21').id).toBe('sar-259'); // 26 Sundays: one Sunday Mass put off in the Assumption octave
+    expect(sarumMass('2016-11-13').id).toBe('sar-147');
+    expect(sarumMass('2027-01-23').id).toBe('sar-342'); // a Saturday: the service of Our Lady (before the Purification)
+    expect(sarumMass('2027-07-10').id).toBe('sar-350'); // with a memory of a feast of three lessons
+    expect(sarumMass('2027-06-26').id).toBe('sar-226'); // SS John and Paul prevent it
+    expect(sarumMass('2026-04-20').id).toBe('sar-350'); // St Mark on the Saturday: to the Monday of that week
+    expect(sarumMass('2026-12-05').id).toBe('sar-340'); // Advent: "Rorate"
+    expect(sarumMass('2026-12-19').id).toBe('sar-11'); // not in the third week of Advent
+    expect(sarumMass('2026-02-17').id).toBe('sar-350'); // the Tuesday after Quinquagesima
+    expect(sarumMass('2026-05-16').id).toBe('sar-106'); // not on the Saturday in the octave of the Ascension
+    expect(sarumMass('2029-09-16').note[0]).toMatch(/historia/); // St Edith on the Sunday "Peto Domine" begins
+    expect(sarumMass('2029-09-17').id).toBe('sar-275');
+    expect(sarumMass('2026-09-14').id).toBe('sar-274'); // the Holy Cross (a double) keeps it
+    expect(sarumMass('2026-12-30').id).toBe('sar-22'); // the sixth day after Christmas
+    expect(sarumMass('2027-01-02').id).toBe('sar-19'); // the octave day of St Stephen
+    expect(sarumMass('2027-08-15').note[1]).toMatch(/put off/); // the Assumption on a Sunday puts off one Sunday Mass
+    expect(sarumMass('2027-08-22').id).toBe('sar-262'); // its octave day
   });
   it('names only Masses that are on the site, every day of seven years', () => {
     for (let t = Date.UTC(2024, 0, 1); t < Date.UTC(2031, 0, 1); t += 864e5) {
@@ -322,7 +342,20 @@ describe('the season’s own parts of Terce, Sext and None (web/ambrosian/hor-te
     expect(ambrosianHoursSet('2026-11-15')).toBe('adv1');
     expect(ambrosianHoursSet('2026-11-18')).toBe('adv1'); // a feria keeps the Sunday's
     expect(ambrosianHoursSet('2026-12-20')).toBe('adv6');
-    expect(ambrosianHoursSet('2026-12-24')).toBe('adv6');
+    expect(ambrosianHoursSet('2026-12-24')).toBe('natv'); // the Vigil: its own prayers
+    expect(ambrosianHoursSet('2027-01-08')).toBe('epi'); // within the octave
+    expect(ambrosianHoursSet('2027-01-10')).toBeNull(); // the Sunday within it
+    expect(ambrosianHoursSet('2027-02-19')).toBe('lentfri');
+    expect(ambrosianHoursSet('2027-03-19')).toBe('lentfri5');
+    expect(ambrosianHoursSet('2027-03-12')).toBe('lentfri'); // week IV: as week I
+    expect(ambrosianHoursSet('2027-02-26')).toBe('lentfri2');
+    expect(sets.lentfri3.litania).toBeTruthy();
+    expect(ambrosianHoursSet('2027-03-22')).toBe('hebd2');
+    expect(ambrosianHoursSet('2027-03-24')).toBe('hebd4');
+    expect(ambrosianHoursSet('2027-03-25')).toBe('hebd5');
+    expect(ambrosianHoursSet('2027-03-26')).toBe('parasc');
+    expect(ambrosianHoursSet('2027-03-27')).toBe('sabb');
+    expect(ambrosianHoursSet('2027-05-22')).toBe('pent');
     expect(ambrosianHoursSet('2026-12-25')).toBe('nat');
     expect(ambrosianHoursSet('2027-01-05')).toBe('nat');
     expect(ambrosianHoursSet('2027-01-06')).toBe('epi');
@@ -340,7 +373,7 @@ describe('the season’s own parts of Terce, Sext and None (web/ambrosian/hor-te
   it('has Terce, Sext and None for every set the dates choose', () => {
     for (let t = Date.UTC(2026, 0, 1); t < Date.UTC(2028, 0, 1); t += 864e5) {
       const k = ambrosianHoursSet(new Date(t).toISOString().slice(0, 10));
-      if (k) for (const h of ['tertia', 'sexta', 'nona']) expect(sets[k]?.[h], `${k} ${h}`).toBeTruthy();
+      if (k) for (const h of ['tertia', 'sexta', 'nona']) expect(sets[k]?.[h] ?? (sets[k]?.pr as Record<string, unknown> | undefined)?.[h], `${k} ${h}`).toBeTruthy();
     }
   });
 });

@@ -280,6 +280,7 @@ export function updateUrl() {
   if (state.page !== 'day') p.set('page', state.page);
   if (state.page === 'devotion') p.set('d', state.devotion);
   if (bookOn() && state.bookRite) p.set('rite', state.bookRite);
+  else if (slavonicOn()) p.set('rite', 'slavonic'); // so that a shared link opens the Slavonic Missal
   if (parvumOn()) p.set('lo', parvumOn());
   if (state.page === 'devotion' && (['appendix', 'ritual'].includes(state.devotion) || state.devotion.startsWith('rubrics') || state.devotion.startsWith('rite-') || state.devotion === 'kalendar-op') && state.appendix) p.set('a', state.appendix);
   if (state.page === 'feast' && state.feastDate) p.set('f', state.feastDate);
