@@ -92,6 +92,8 @@ describe('the Ambrosian calendar (web/js/rites/ambrosian-day.js)', async () => {
     expect(ambrosianMass('2027-10-31').id).toBe('amb-108'); // Christ the King
     expect(ambrosianMass('2026-12-27').id).toBe('amb-13'); // St John on a Sunday: the Sunday after Christmas is after the octave
     expect(ambrosianMass('2027-01-03').id).toBe('amb-18'); // the Sunday after Christmas
+    expect(ambrosianMass('2027-01-07').id).toBe('amb-21'); // the Christophoria
+    expect(ambrosianMass('2027-01-09').id).toBe('amb-21-1'); // a day in the octave of the Epiphany
     expect(ambrosianMass('2026-12-17').id).toBe('adventus-5'); // de Exceptato only from week VI this year
     expect(ambrosianMass('2026-12-21').id).toBe('amb-7');
     expect(ambrosianMass('2029-12-17').id).toBe('amb-7'); // Christmas on a Tuesday: week V

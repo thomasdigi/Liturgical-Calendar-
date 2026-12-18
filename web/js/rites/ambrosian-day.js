@@ -180,7 +180,7 @@ export function ambrosianMass(iso) {
     const md = mmdd(t), x = AMB_DAYS[md];
     if (x) return { id: Array.isArray(x) ? x[0] : x, from: Array.isArray(x) ? x[1] : 0, note };
     if (md === '1230') return { id: 'amb-16', from: 0, note };
-    if (md >= '0108' && md <= '0113') return { id: 'amb-21', from: 0, note: [...note, 'A day in the octave of the Epiphany (check).'] };
+    if (md >= '0108' && md <= '0113') return { id: 'amb-21-1', from: 0, note: [...note, 'A day in the octave of the Epiphany (check).'] };
     return { id: null, missing: sa.name, note };
   }
   let useSaint = false;
