@@ -363,7 +363,13 @@ describe('the season’s own parts of Terce, Sext and None (web/ambrosian/hor-te
     expect(ambrosianHoursSet('2027-01-17')).toBe('jesu');
     expect(ambrosianHoursSet('2027-03-28')).toBe('pasch');
     expect(ambrosianHoursSet('2027-05-06')).toBe('asc');
-    expect(ambrosianHoursSet('2027-05-10')).toBeNull(); // the Rogation days
+    expect(ambrosianHoursSet('2027-05-10')).toBe('rog1'); // the Rogation days: only the Litanies after Terce
+    expect(sets.rog1.litania).toBeTruthy();
+    expect(sets.rog1.tertia).toBeUndefined();
+    expect(ambrosianHoursSet('2026-12-21')).toBe('exc2'); // Monday "de Exceptato", week VI
+    expect(ambrosianHoursSet('2029-12-19')).toBe('exc4v'); // Christmas on a Tuesday: week V
+    expect(ambrosianHoursSet('2026-12-24')).toBe('natv');
+    expect(sets.exc3.litania).toBeTruthy();
     expect(ambrosianHoursSet('2027-05-16')).toBe('pent');
     expect(ambrosianHoursSet('2027-05-27')).toBe('corp');
     expect(ambrosianHoursSet('2027-06-04')).toBe('cor');
@@ -373,7 +379,7 @@ describe('the season’s own parts of Terce, Sext and None (web/ambrosian/hor-te
   it('has Terce, Sext and None for every set the dates choose', () => {
     for (let t = Date.UTC(2026, 0, 1); t < Date.UTC(2028, 0, 1); t += 864e5) {
       const k = ambrosianHoursSet(new Date(t).toISOString().slice(0, 10));
-      if (k) for (const h of ['tertia', 'sexta', 'nona']) expect(sets[k]?.[h] ?? (sets[k]?.pr as Record<string, unknown> | undefined)?.[h], `${k} ${h}`).toBeTruthy();
+      if (k && !k.startsWith('rog')) for (const h of ['tertia', 'sexta', 'nona']) expect(sets[k]?.[h] ?? (sets[k]?.pr as Record<string, unknown> | undefined)?.[h], `${k} ${h}`).toBeTruthy();
     }
   });
 });
