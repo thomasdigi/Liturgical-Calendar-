@@ -125,7 +125,7 @@ function seasonOf(t) {
  *  Epiphany, the Epiphany and the weekdays of its octave, the Christophoria (7 January), the Holy Name (2nd Sunday
  *  after the Epiphany), the Fridays of Lent, Holy Week, Easter to Pentecost (not on the
  *  Ascension or the Rogation days), the Ascension, Pentecost and its week, Corpus Christi, the Sacred Heart, the
- *  Dedication. */
+ *  Dedication; the Monday to Wednesday "de Exceptato" and the three days of the Litanies (their Litanies after Terce). */
 export function ambrosianHoursSet(iso) {
   const [y, m, dd] = iso.split('-').map(Number), t = utc(y, m, dd), d = mmdd(t), wd = new Date(t).getUTCDay();
   if (d >= '1225' || d <= '0105') return 'nat';
@@ -134,7 +134,12 @@ export function ambrosianHoursSet(iso) {
   if (d >= '0108' && d <= '0113' && wd !== 0) return 'epi'; // within the octave, as on the day (p. 152)
   if (d === '1224') return 'natv';
   const adv1 = sundayFrom(utc(y, 11, 12));
-  if (t >= adv1) return `adv${Math.floor((t - wd * DAY - adv1) / (7 * DAY)) + 1}`;
+  if (t >= adv1) {
+    const wk = Math.floor((t - wd * DAY - adv1) / (7 * DAY)) + 1, xmas = new Date(utc(y, 12, 25)).getUTCDay();
+    // The Monday, Tuesday and Wednesday "de Exceptato" (week VI, or V when Christmas is on a Tuesday or Wednesday).
+    if (wk === (xmas === 2 || xmas === 3 ? 5 : 6) && wd >= 1 && wd <= 3) return `exc${wd + 1}${wk === 5 ? 'v' : ''}`;
+    return `adv${wk}`;
+  }
   const E = easter(y), days = Math.round((t - E) / DAY);
   if (days < -63 && wd === 0 && Math.round((t - sundayFrom(utc(y, 1, 7))) / (7 * DAY)) === 1) return 'jesu';
   const fri = [-37, -30, -23, -16, -9].indexOf(days); // the Litanies after Terce differ: week IV repeats week I's
@@ -143,6 +148,7 @@ export function ambrosianHoursSet(iso) {
   if (days === -2) return 'parasc';
   if (days === -1) return 'sabb';
   if (days === 39) return 'asc';
+  if (days >= 43 && days <= 45) return `rog${days - 42}`; // the Litanies after the Ascension: only the Litanies after Terce
   if (days >= 0 && days < 49 && !(days >= 43 && days <= 45)) return 'pasch';
   if (days >= 49 && days <= 55) return 'pent'; // and through its octave: "ut in die Pentec." (p. 293)
   if (days === 60) return 'corp';

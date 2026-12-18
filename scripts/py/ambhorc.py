@@ -5,6 +5,7 @@ short responsory and the chapter. Source: scripts/ambvesp/horae-communia.src; wr
 
 It also builds the season's own parts (scripts/ambvesp/horae-tempore.src -> web/ambrosian/hor-temp.json), where
     = key < base | pages | name       copies the hours of an earlier set and replaces only the lines given
+    = key < base:litania | …           copies only the parts named (tertia, sexta, nona, litania, pr)
     F first half | second half | verse  the short responsory of the ferias (without Hallelúja); N the same without
                                         the Gloria Patri, D a chapter without "Laus tibi" and Kyrie (Good Friday)
     P -                                 no prayer of its own at this hour (where the base has one)
@@ -88,11 +89,13 @@ def build(src):
             k, p, t = [x.strip() for x in l[2:].split('|')]
             k, _, base = [x.strip() for x in k.partition('<')]
             cur = out[k] = {'p': p, 't': t}
+            base, _, only = base.partition(':')  # "< base:litania" copies only the parts named
+            keep = only.split(',') if only else ('tertia', 'sexta', 'nona', 'litania', 'pr')
             if base:
                 for h in ('tertia', 'sexta', 'nona', 'litania'):
-                    if h in out[base]:
+                    if h in out[base] and h in keep:
                         cur[h] = [dict(b) for b in out[base][h]]
-                if 'pr' in out[base]:
+                if 'pr' in out[base] and 'pr' in keep:
                     cur['pr'] = dict(out[base]['pr'])
             continue
         if l.startswith('@'):

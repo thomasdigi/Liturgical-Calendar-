@@ -206,6 +206,30 @@ async function dayPrayer(parts, hour) {
   return pick && { from: `${pick[0]} of the Vespers of ${part[1].en}`, prayer: pick[1], common: v.id.match(/^vesp-c-([a-z]+)[12]$/)?.[1].replace(/^apostn$/, 'apost'), feast: /^vesp-s\d/.test(v.id) };
 }
 
+/** From Sext of Good Friday to None of Holy Saturday the Hours leave out Deus in adjutorium, Gloria Patri, the last
+ *  verse of the hymn, Laus tibi, the Kyrie and Dominus vobiscum; "Benedictus Dominus, qui vivit" is said in place of
+ *  Deus in adjutorium and of Dominus vobiscum (Diurnal 1882, pp. 244, 249). */
+const BARE = { parasc: ['sexta', 'nona'], sabb: ['prima', 'tertia', 'sexta', 'nona'] };
+const BENEDICTUS = { la: '℣. Benedíctus Dóminus, qui vivit et regnat in sǽcula sæculórum.\n℟. Amen.', en: '℣. Blessed be the Lord, who liveth and reigneth for ever and ever.\n℟. Amen.' };
+function bare(body) {
+  return body.flatMap((b) => {
+    const la = b.prayer?.la ?? '';
+    if (la.startsWith('℣. Deus, ✠ in adjut')) return [{ prayer: BENEDICTUS }];
+    if (/^(Glória Patri|Kýrie, eléison|Præsta, Pater|Deo Patri sit)/.test(la) || (b.rubric?.en ?? '').startsWith('In Lent, in place of')) return [];
+    if (!la.startsWith('℣. Dóminus vobíscum')) {
+      // Within a responsory or the Preces: the Gloria Patri (with the response repeated after it) and the Kyrie.
+      const L = la.split('\n'), E = (b.prayer?.en ?? '').split('\n');
+      if (!b.prayer || !L.some((l) => /^(℣\. )?Glória Patri|^Kýrie, eléison/.test(l))) return [b];
+      const drop = L.map((l, i) => /^(℣\. )?Glória Patri|^Kýrie, eléison/.test(l) || (/^(℣\. )?Glória Patri/.test(L[i - 1] ?? '') && l.startsWith('℟.')));
+      const keep = (x) => x.filter((_, i) => !drop[i]).join('\n');
+      return [{ ...b, prayer: { ...b.prayer, la: keep(L), en: E.length === L.length ? keep(E) : b.prayer.en } }];
+    }
+    const L = la.split('\n'), E = (b.prayer.en ?? '').split('\n'), keep = L.map((l, i) => i >= 2 && !l.startsWith('Kýrie'));
+    const rest = { la: L.filter((_, i) => keep[i]).join('\n'), en: E.length === L.length ? E.filter((_, i) => keep[i]).join('\n') : undefined };
+    return rest.la ? [{ prayer: BENEDICTUS }, { prayer: rest }] : [{ prayer: BENEDICTUS }];
+  });
+}
+
 /** Draw the rite's part on the day page. */
 export async function renderBook() {
   await loadRites();
@@ -259,6 +283,7 @@ export async function renderBook() {
     // The Fridays of Lent: the Litanies after Terce.
     if (part[0] === 'tertia' && s?.litania) body = [...body, { h: { la: 'Litaniæ', en: 'The Litanies after Terce' } }, ...s.litania];
   }
+  if (m === 'office' && dated(ed) && HOURSET && BARE[HOURSET(state.date)]?.includes(part[0])) body = bare(body);
   if (fullBook() && !['ordinarium', 'kalendarium', 'rubricae'].includes(part[0])) {
     const { fullMass } = await import('./rites/ambrosian-full.js');
     body = fullMass(RITES.ambrosian.mass[0].parts.find(([id]) => id === 'ordinarium')[2], body);
