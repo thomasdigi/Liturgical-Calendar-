@@ -313,6 +313,7 @@ export const AMB_PROPER = [
   ['amb-235', { la: "11 Aug. S. Radegundis Reginae", en: "11 Aug. St Radegund, Queen" }, L('amb-235')],
   ['amb-236', { la: "12 Aug. S. Eusebii Episc. et Conf.", en: "12 Aug. St Eusebius, Bishop and Confessor" }, L('amb-236')],
   ['amb-237', { la: "13 Aug. S. Hippolyti Martyris", en: "13 Aug. St Hippolytus, Martyr" }, L('amb-237')],
+  ['amb-237-1', { la: "14 Aug. In Vigilia Assumptionis B. M. V.", en: "14 Aug. The vigil of the Assumption" }, L('amb-237-1')],
   ['amb-238', { la: "15 Aug. Assumptio B. M. V.", en: "15 Aug. The Assumption" }, L('amb-238')],
   ['amb-239', { la: "16 Aug. S. Simpliciani Episc. et Conf.", en: "16 Aug. St Simplician, Bishop and Confessor" }, L('amb-239')],
   ['amb-239-1', { la: "17 Aug. S. Hyacinthi Sacerd. et Conf.", en: "17 Aug. St Hyacinth, Priest and Confessor" }, L('amb-239-1')],

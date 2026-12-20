@@ -19,6 +19,9 @@ export function easter(y) {
 const sundayFrom = (t) => t + ((7 - new Date(t).getUTCDay()) % 7) * DAY;
 const mmdd = (t) => { const d = new Date(t); return String(d.getUTCMonth() + 1).padStart(2, '0') + String(d.getUTCDate()).padStart(2, '0'); };
 
+// The vigils in the calendar ("Vigilia seq.") that have a Mass of their own in the Missal.
+const VIGIL_MASS = { '0618': 'amb-193', '0623': 'amb-197', '0628': 'amb-200', '0724': 'amb-218-1', '0727': 'amb-221', '0809': 'amb-233-1',
+  '0814': 'amb-237-1', '0823': 'amb-243-1', '0907': 'amb-253', '0920': 'amb-264-2', '1027': 'amb-285', '1031': 'amb-289', '1110': 'amb-296' };
 const SUN_EPI = ['amb-145', 'epiphania-2', 'epiphania-3', 'amb-25', 'amb-26', 'amb-27'];
 const SUN_PENT = [null, 'amb-85', 'amb-86', 'amb-88', 'amb-89', 'amb-90', 'amb-91', 'amb-92', 'amb-93', 'amb-94', 'amb-95', 'amb-95-1', 'amb-96', 'amb-97', 'amb-98', 'amb-98-1'];
 const LENT = [ // weeks 1–6 of Lent, Sunday to Saturday (Friday: no Mass in Ambrosian Lent)
@@ -210,6 +213,12 @@ export function ambrosianMass(iso) {
     return sa.id ? { id: sa.id, from: sa.from, note } : { id: null, missing: sa.name, note };
   }
   commem(sa.rest);
+  // A free weekday that is the vigil of a feast has the vigil's Mass (check: the order against a feast moved from Sunday).
+  const vig = VIGIL_MASS[mmdd(t)];
+  if (vig && s.feria && !sa.name) {
+    note.push('The vigil of the next day’s feast (check).');
+    return { id: vig, from: 0, note };
+  }
   if (s.saturdayBVM && s.feria && !sa.name) {
     note.push('On Saturdays of a common feria the Mass is of Our Lady (§ 4).');
     return { id: 'amb-342', from: 0, note };
