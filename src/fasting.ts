@@ -99,6 +99,16 @@ export function fasting(date: string, isEmberDay: boolean): Fasting {
     : fromEaster === 48 ? 'Vigil of Pentecost'
     : null;
 
+  // The Ember days of Lent, of Pentecost and of Advent fall on the same days in every version (the Wednesday, Friday
+  // and Saturday after the first Sunday of Lent, after Pentecost, after the third Sunday of Advent): counted by the
+  // date as well, for when a feast takes the day and its title does not name the Ember day (Dominican 1909,
+  // 16 Dec 2026). September's differ by version (after Holy Cross day, or after the third Sunday of September
+  // from 1960): those come from the title only.
+  const sundayBefore = (iso: string) => toUTC(iso) - new Date(toUTC(iso)).getUTCDay() * 86_400_000;
+  const advent4 = sundayBefore(`${year}-12-24`); // the fourth Sunday of Advent (24 Dec itself when a Sunday)
+  const fromAdvent3 = Math.round((toUTC(date) - (advent4 - 7 * 86_400_000)) / 86_400_000);
+  if ([-39, -37, -36, 52, 54, 55].includes(fromEaster) || [3, 5, 6].includes(fromAdvent3)) isEmberDay = true;
+
   const reasons: string[] = [];
   let fast = false;
   let abstinence = false;
