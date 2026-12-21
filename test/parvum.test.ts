@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 // @ts-expect-error plain JavaScript module, no types
-import { RITES } from '../web/js/rites/index.js';
+import { loadAllRites } from '../web/js/rites/index.js';
+const RITES = await loadAllRites();
 
 describe('the Little Offices of Our Lady (web/js/rites/parvum-*.js)', () => {
   const all = { dominican: 8, cistercian: 8, ambrosian: 8, sarum: 2 } as const;

@@ -2,7 +2,8 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 // @ts-expect-error plain JavaScript module, no types
-import { RITES } from '../web/js/rites/index.js';
+import { loadAllRites } from '../web/js/rites/index.js';
+const RITES = await loadAllRites();
 
 type Text = { la?: string; en?: string };
 type Block = { h?: Text; rubric?: Text; prayer?: Text };

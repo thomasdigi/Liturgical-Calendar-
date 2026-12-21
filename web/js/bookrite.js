@@ -24,7 +24,9 @@ export const editionLabel = (x) => (x.year ? `${t(x.label)} (${t(x.year)})${x.no
 
 let RITES = null;
 export const loadRites = async () => {
-  RITES ??= (await import('./rites/index.js')).RITES;
+  const idx = await import('./rites/index.js');
+  await Promise.all([bookOn(), state.bookRite].filter(Boolean).map(idx.loadRite));
+  RITES = idx.RITES;
   DAYMASS ??= { ambrosian: (await import('./rites/ambrosian-day.js')).ambrosianMass, sarum: (await import('./rites/sarum-day.js')).sarumMass };
   VESPERS ??= (await import('./rites/ambrosian-office.js')).ambrosianVespers;
   HOURSET ??= (await import('./rites/ambrosian-day.js')).ambrosianHoursSet;
@@ -72,7 +74,7 @@ function current() {
 
 /** The Version menu holds the editions, the Calendar menu says there is none yet, the Part menu the parts. */
 export function syncBookControls() {
-  if (!bookOn() || !RITES) return;
+  if (!bookOn() || !RITES?.[bookOn()]) return;
   const { rite, m, ed, part } = current();
   // The Dominican and Cistercian Little Office: the rite's versions are in the menu beside it.
   const others = parvumOn() ? config.versions.filter((v) => riteOf(v.id) === PARVUM_OF[parvumOn()]).map((v) => `<option value="${v.id}">${esc(t(v.label))}</option>`).join('') : '';
