@@ -113,13 +113,23 @@ const NOT_TEXT = new Set(['A', 'F', 'P', 'A+', 'A−', 'D', 'M', 'S', 'T', 'Y', 
 
 export const allStrings = () => [...new Set([...pageStrings(), ...scriptStrings(), ...DYNAMIC])].filter((s) => !NOT_TEXT.has(s)).sort();
 
+const walkJs = (dir: string): string[] => readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? (e.name === 'ui' ? [] : walkJs(resolve(dir, e.name))) : e.name.endsWith('.js') ? [resolve(dir, e.name)] : []));
+let SOURCE = '';
+const inSource = (k: string) => {
+  SOURCE ||= [...walkJs(resolve(WEB, 'js')), ...readdirSync(resolve(WEB, '../src')).filter((f) => f.endsWith('.ts')).map((f) => resolve(WEB, '../src', f)), resolve(WEB, 'index.html')]
+    .map((f) => readFileSync(f, 'utf8')).join('\n');
+  return [k, JSON.stringify(k).slice(1, -1), k.replace(/'/g, "\\'")].some((x) => SOURCE.includes(x));
+};
+
 if (process.argv[1]?.endsWith('ui-strings.ts')) {
   const all = allStrings();
   console.log(`${all.length} texts.`);
   for (const lang of ['de', 'fr', 'es', 'la', 'pt']) {
     const dict = (await import(resolve(WEB, 'js/ui', `${lang}.js`))).default as Record<string, string>;
     const missing = all.filter((s) => !(s in dict));
-    const extra = Object.keys(dict).filter((k) => !all.includes(k));
+    // A text passed to t() as data (a tour step, a votive Mass, a weekday…) is not found by the scan: it counts as
+    // used when it stands anywhere in the app's code or data.
+    const extra = Object.keys(dict).filter((k) => !all.includes(k) && !inSource(k));
     console.log(`${lang}: ${missing.length} missing, ${extra.length} unused`);
     if (process.argv.includes('--list')) { for (const m of missing) console.log('  -', JSON.stringify(m)); for (const x of extra) console.log('  +', JSON.stringify(x)); }
   }
