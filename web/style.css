@@ -40,6 +40,8 @@ main, .month, .month-list, .mrow, .searchpage, .sacristan, #dayview { min-width:
 body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.55 var(--serif); }
 button, input, select { font: inherit; color: inherit; }
 :focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
+/* The date box: its day, month and year take the focus inside it, so the ring goes on the box. */
+input[type="date"]:focus-within { outline: 2px solid var(--accent-ink); outline-offset: 2px; }
 
 /* ---------- top bar: menu · name · search · settings ---------- */
 .appbar {
@@ -983,7 +985,7 @@ kbd { display: inline-block; min-width: 1.6em; padding: 1px 5px; border: 1px sol
 .saints-filters { display: flex; flex-wrap: wrap; gap: 8px; }
 .saints-filters input { flex: 1 1 100%; font: 16px var(--sans); padding: 9px 12px; border: 1px solid var(--rule); border-radius: 10px; background: var(--paper); color: var(--ink); }
 .saints-filters .select { flex: 1 1 40%; }
-.saints-filters select { width: 100%; }
+.saints-filters select { width: 100%; border: 1px solid var(--rule); background: var(--paper); color: var(--ink); border-radius: 8px; padding: 6px 10px; min-height: 36px; font: inherit; }
 .saints-az { display: flex; flex-wrap: wrap; gap: 2px 10px; margin: 6px 0 4px; font: 14px var(--sans); }
 .saints-az a { color: var(--accent-ink); text-decoration: none; padding: 4px 2px; }
 #saints-list h2 { font-size: 18px; color: var(--accent-ink); margin: 16px 0 4px; border-bottom: 1px solid var(--rule); }

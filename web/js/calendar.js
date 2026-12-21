@@ -123,7 +123,7 @@ export async function renderMonth() {
     const wd = dt.getUTCDay();
     if (dt.getUTCDate() > 7 || (wd !== 5 && wd !== 6)) return '';
     const id = wd === 5 ? 'first-friday' : 'first-saturday';
-    return `<span class="firstmark" role="button" tabindex="0" data-first="${id}">${esc(t(wd === 5 ? '1st Friday' : '1st Saturday'))}</span> `;
+    return `<span class="firstmark" data-first="${id}">${esc(t(wd === 5 ? '1st Friday' : '1st Saturday'))}</span> `;
   };
   $('month-list').innerHTML = data.days.map((s) => {
     const dt = new Date(`${s.date}T12:00:00Z`);
@@ -137,7 +137,7 @@ export async function renderMonth() {
         <span class="md"><b>${dt.getUTCDate()}</b> ${fmtDate(s.date, 'weekdayShort')}</span>
         <span class="mc"><span class="swatch" style="background:${COLORS[s.color]}" title="${t(COLOR_NAMES[s.color] ?? s.color)}"></span></span>
         <span class="mt">${firstMark(dt)}${esc(s.title)}${s.commemorations.length ? `<small><span class="plus" aria-label="${esc(t('Com.'))}">+</span> ${esc(s.commemorations.join(', '))}</small>` : ''}</span>
-        <span class="mr">${rankHtml(s.rank)}</span>
+        <span class="mr">${rankHtml(s.rank, { inButton: true })}</span>
         <span class="mf">${fastMarks(s.fasting, { inButton: true })}</span>
       </button></li>`;
   }).join('');

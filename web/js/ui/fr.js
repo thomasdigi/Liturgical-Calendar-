@@ -991,5 +991,6 @@ export default {
  "Carmelite rite": "Rite carmélitain",
  "Carthusian rite": "Rite cartusien",
  "Rite of Lyon": "Rite lyonnais",
- "Premonstratensian rite": "Rite prémontré"
+ "Premonstratensian rite": "Rite prémontré",
+ "Menu, search and settings": "Menu, recherche et réglages"
 };
