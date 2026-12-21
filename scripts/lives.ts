@@ -377,13 +377,17 @@ for (const x of all) {
 // web/lives/MM-DD.json: the day's saints; index.json: title → "MM-DD#n".
 const index: Record<string, string> = {};
 let files = 0;
+const written: string[] = [];
 for (const [date, saints] of [...byDate].sort()) {
   const keep = saints.filter((x) => hasText(x.roman) || hasText(x.op) || hasText(x.cist) || x.martyrology?.la || x.butler || x.keys.length);
   if (!keep.length) continue;
   keep.forEach((x, i) => { for (const k of x.keys) index[k] ??= `${date}#${i}`; });
   writeFileSync(resolve(OUT, `${date}.json`), JSON.stringify(keep.map(({ keys, ...x }) => x)));
+  written.push(date);
   files++;
 }
+// "#days": the days that have a file, so the app asks only for those (web/js/lives.js).
+index['#days'] = written.join(',');
 writeFileSync(resolve(OUT, 'index.json'), JSON.stringify(index));
 // names.json: each saint's English names (as web/js/lifekey.js's enWords) → "MM-DD#n", for a saint
 // the Sacristan page lists on another day than the one with the life (Pius X: died 20 August, feast 3 September).
