@@ -175,7 +175,8 @@ export function ambrosianMass(iso) {
   const commem = (names) => names.length && note.push(`Commemoration: ${names.join('; ').replace(/\.$/, '')}.`);
   if (s.lentFriday) {
     if (sa.id && sa.rank >= 3 && !s.holyWeek) { commem(sa.rest); return { id: sa.id, from: sa.from, note }; }
-    return { id: null, note: ['On the Fridays of Lent no Mass is said in the Ambrosian rite.'] };
+    const lost = sa.name && sa.rank >= 0 && !s.holyWeek ? [`${sa.name} falls on this Friday and is not kept today (check: moved to another day?).`] : [];
+    return { id: null, note: ['On the Fridays of Lent no Mass is said in the Ambrosian rite.', ...lost] };
   }
   // The calendar decides from Christmas Eve to the octave of the Epiphany; the days of the octaves take the octave's Mass.
   if (s.fixed) {
