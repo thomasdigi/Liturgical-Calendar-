@@ -975,5 +975,7 @@ export default {
  "Carthusian rite": "Rito cartuxo",
  "Rite of Lyon": "Rito de Lyon",
  "Premonstratensian rite": "Rito premonstratense",
- "Menu, search and settings": "Menu, busca e configurações"
+ "Menu, search and settings": "Menu, busca e configurações",
+ "The Martyrology is not read for this day.": "O Martirológio não é lido para este dia.",
+ "You are offline, and this page hasn’t been saved on this device.": "Você está offline, e esta página não está guardada neste dispositivo."
 };

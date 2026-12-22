@@ -114,7 +114,7 @@ export async function renderMonth() {
   if (!data) {
     // A way out: the nearest month that is on the site.
     const near = RANGE ? (month < monthOf(RANGE.first) ? RANGE.first : month > monthOf(RANGE.last) ? RANGE.last : null) : null;
-    $('month-list').innerHTML = `<li class="msg">${t(RANGE ? 'No calendar for this month on this site.' : 'No calendar for this month yet.')}
+    $('month-list').innerHTML = `<li class="msg">${t(!navigator.onLine ? 'You are offline, and this page hasn’t been saved on this device.' : RANGE ? 'No calendar for this month on this site.' : 'No calendar for this month yet.')}
       ${near ? `<p class="empty-actions"><button type="button" class="primary" data-date="${near}" data-month-go="1">${t('Go to {month}', { month: fmtDate(near, 'monthYear') })}</button></p>` : ''}</li>`;
     return;
   }

@@ -397,10 +397,20 @@ function ownDay(title: string, hour: HourId, v: string): [Segs, Segs] | null {
   return [make(la, 'Commemoratio'), make(en, 'Commemoration')];
 }
 
-/** The day's header for the month view; a day outside the stored range has an empty title. */
+const storedOrBuilt = (date: string, version: string) =>
+  load<Record<string, StoredDay>>(version, 'days')?.[date] ?? (RULES[version] ? builtDay(date, version) : null);
+
+/** Whether the Office of the day can be shown (stored, or built from a stored day of another year). */
+export const oldOPHasOffice = (date: string, version: string) => !!storedOrBuilt(date, version);
+
+/** The day's header for the month view. A day whose Office cannot be shown yet still has its feast, from the
+ *  calendar's rules; a version without rules gives an empty title. */
 export function oldOPHeader(date: string, version: string): DayHeader {
-  const day = load<Record<string, StoredDay>>(version, 'days')?.[date] ?? (RULES[version] ? builtDay(date, version) : null);
-  return day ? header(day.t) : { title: '', rank: '', color: 'white', commemorations: [] };
+  const day = storedOrBuilt(date, version);
+  if (day) return header(day.t);
+  if (!RULES[version]) return { title: '', rank: '', color: 'white', commemorations: [] };
+  const o = RULES[version](date);
+  return header([[o.title, o.rank], ...o.commemorations.map((c) => [`Commemoratio: ${c}`])]);
 }
 
 /** The first and last day stored for a version. */

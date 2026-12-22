@@ -975,5 +975,7 @@ export default {
  "Carthusian rite": "Ritus Carthusianus",
  "Rite of Lyon": "Ritus Lugdunensis",
  "Premonstratensian rite": "Ritus Praemonstratensis",
- "Menu, search and settings": "Index, quaerere et optiones"
+ "Menu, search and settings": "Index, quaerere et optiones",
+ "The Martyrology is not read for this day.": "Martyrologium pro hac die non legitur.",
+ "You are offline, and this page hasn’t been saved on this device.": "Sine conexione es, et haec pagina in hoc instrumento servata non est."
 };

@@ -17,6 +17,8 @@ export async function openMartyrology() {
   try {
     const prime = await readPart(langId, 'prime', shift(state.date, -1));
     const sec = prime.find((s) => /^Martyrolog/i.test(s.heading.latin));
+    // Prime is there but without the Martyrology: not read on this day (the Sacred Triduum).
+    if (!sec && prime.length) { body.innerHTML = `<p class="msg">${esc(t('The Martyrology is not read for this day.'))}</p>`; return; }
     if (!sec) throw new Error('none');
     // The section without its heading (the dialog has its own) and without the reader's rubric.
     const clean = (h) => h && h.replace(/<p class="note">\{[^}]*\}<\/p>/g, '');

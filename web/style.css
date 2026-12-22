@@ -852,7 +852,8 @@ body.comparing #layout { display: none; }
   #ordo-print .op-rank { font: 7pt var(--sans); color: #444; white-space: nowrap; }
   #ordo-print .op-mass, #ordo-print .op-office { font-size: 7.5pt; }
   #ordo-print .op-fast { display: inline-block; border: .6pt solid #000; border-radius: 2pt; padding: 0 2pt; margin-right: 1pt; font: 700 6.5pt var(--sans); }
-  #ordo-print footer { margin-top: 6pt; font: 7pt/1.4 var(--sans); color: #444; }
+  /* the key: shown although the page's own footers are hidden in print */
+  body.printing-ordo #ordo-print footer { display: block !important; margin-top: 6pt; font: 7pt/1.4 var(--sans); color: #444; break-inside: avoid; }
 }
 
 /* Settings → Typography: the typeface menu, and a line in the chosen typeface */

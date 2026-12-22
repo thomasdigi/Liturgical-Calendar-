@@ -975,5 +975,7 @@ export default {
  "Carthusian rite": "Rite cartusien",
  "Rite of Lyon": "Rite lyonnais",
  "Premonstratensian rite": "Rite prémontré",
- "Menu, search and settings": "Menu, recherche et réglages"
+ "Menu, search and settings": "Menu, recherche et réglages",
+ "The Martyrology is not read for this day.": "Le Martyrologe n’est pas lu pour ce jour.",
+ "You are offline, and this page hasn’t been saved on this device.": "Vous êtes hors ligne, et cette page n’est pas enregistrée sur cet appareil."
 };
