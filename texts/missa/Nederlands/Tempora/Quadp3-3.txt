@@ -1,0 +1,12 @@
+[Officium]
+Aswoensdag
+
+[Super populum]
+!Daarna zegt de priester zonder meer:
+!Gebed over het volk
+v. Laat ons bidden.
+!Et Diaconus, si in officio Diaconatus serviat versus ad populum, junctis manibus, dicit. Alioquin ipse Sacerdos, stans in eodem loco ante librum, et non vertens se ad populum.
+v. Buigt nederig uw hoofd voor God.
+_
+v. Heer, sla genadig acht op hen, die zich voor uw Majesteit neerbuigen, opdat zij, die door de goddelijke gave zijn verkwikt, altijd met hemelse hulp gevoed mogen worden.
+$Per Dominum

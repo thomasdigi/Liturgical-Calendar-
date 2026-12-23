@@ -1,0 +1,47 @@
+[Ant Vespera]
+Hoy estoy muy afligido, * pero mañana desataré mis cadenas.;;115
+Con los que odiaban la paz * era pacífico: cuando les hablaba, me combatían sin motivo.;;119
+De los hombres * inicuos líbrame, Señor.;;139
+Guárdame * del lazo que me tendieron, y de las trampas de los que obran la iniquidad.;;140
+Miraba * a la derecha, y veía, y no había quien me conociera.;;141
+
+[Oratio Matutinum]
+v. Concédenos, te rogamos, Dios omnipotente, que los que con devota espera nos adelantamos a la resurrección de tu Hijo, alcancemos la gloria de su misma resurrección.
+!Y se concluye en silencio:
+$Per eumdem
+
+[Oratio 2]
+v. Cristo se hizo por nosotros obediente hasta la muerte, y muerte de cruz: por lo cual Dios lo exaltó y le dio un nombre que está sobre todo nombre.
+!en silencio
+$Pater noster
+!un poco más alto
+@:Oratio Matutinum
+
+[Ant 3]
+Los príncipes de los sacerdotes * y los fariseos aseguraron el sepulcro, sellando la piedra, con los guardias.
+
+[Special Completorium]
+!Completorio especial
+_
+!El Completorio lo dicen solamente los que no asisten a la solemne Vigilia pascual.
+_
+$Confiteor
+$Misereatur
+$Indulgentiam
+
+&psalm(4)
+
+(rubrica tridentina) &psalm(30,1,6)
+
+&psalm(90)
+
+&psalm(133)
+
+&psalm(233)
+
+!en silencio
+$Pater noster
+!un poco más alto
+v. Visita, Señor, esta habitación: aleja de ella las insidias del enemigo; que tus ángeles santos habiten en ella y nos guarden en paz; y que tu bendición esté siempre sobre nosotros.
+!Y se concluye en silencio:
+$Per Dominum

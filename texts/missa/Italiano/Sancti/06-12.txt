@@ -1,0 +1,11 @@
+[Introitus]
+@Commune/C5
+
+[Lectio]
+@Commune/C5
+
+[Graduale]
+@Commune/C5
+
+[Evangelium]
+@Commune/C5

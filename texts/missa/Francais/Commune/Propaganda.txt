@@ -1,0 +1,11 @@
+[Oratio]
+Ô Dieu, qui voulez que tous les hommes soient sauvés et parviennent à la connaissance de la vérité : envoyez, nous vous en supplions, des ouvriers dans votre moisson, et donnez-leur d’annoncer votre parole en toute assurance ; afin que votre parole se répande et soit glorifiée, et que toutes les nations vous connaissent, vous, le seul vrai Dieu, et celui que vous avez envoyé, Jésus-Christ, votre Fils, notre Seigneur.
+$Qui tecum
+
+[Secreta]
+Ô Dieu, notre protecteur, regardez et jetez les yeux sur la face de votre Christ, qui s’est donné lui-même en rédemption pour tous : et faites que, du lever du soleil jusqu’à son coucher, votre nom soit glorifié parmi les nations, et qu’en tout lieu soit sacrifiée et offerte à votre nom une oblation pure.
+$Per eundem
+
+[Postcommunio]
+Fortifiés par le don de notre rédemption, nous vous supplions, Seigneur, que, par ce secours du salut éternel, la vraie foi progresse toujours.
+$Per Dominum

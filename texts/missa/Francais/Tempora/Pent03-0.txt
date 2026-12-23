@@ -1,0 +1,11 @@
+[Commemoratio Oratio]
+!Pour l’Octave du Très Sacré-Cœur de Jésus :
+@Tempora/Pent02-5:Oratio
+
+[Commemoratio Secreta]
+!Pour l’Octave du Très Sacré-Cœur de Jésus
+@Tempora/Pent02-5:Secreta
+
+[Commemoratio Postcommunio]
+!Pour l’Octave du Très Sacré-Cœur de Jésus
+@Tempora/Pent02-5:Postcommunio
