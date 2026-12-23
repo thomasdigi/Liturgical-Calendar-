@@ -8,7 +8,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { doSettings, getCalendar, getVersion, type CalendarId, type VersionId } from './config.ts';
 import { DATA_DIR, indexPath } from './day.ts';
-import { fasting, type Fasting } from './fasting.ts';
+import { fasting, MIDNIGHT_VERSIONS, type Fasting } from './fasting.ts';
 import { parsePage, type DayHeader } from './parse.ts';
 import { renderPart } from './render.ts';
 import { oldOPHeader, isOldOP } from './opold.ts';
@@ -61,7 +61,7 @@ export async function buildMonth(calendar: CalendarId, version: VersionId, month
         const [date, i] = job;
         const h = await headerFor(date, calendar, version);
         const ember = EMBER.test(h.title) || EMBER.test(h.tempora ?? '') || h.commemorations.some((c) => EMBER.test(c));
-        days[i] = { date, ...h, fasting: fasting(date, ember) };
+        days[i] = { date, ...h, fasting: fasting(date, ember, { midnight: MIDNIGHT_VERSIONS.has(version) }) };
       }
     }),
   );

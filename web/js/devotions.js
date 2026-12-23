@@ -169,7 +169,7 @@ async function kalendarPage() {
 /**
  * The rubrics (menu → Rubrics): the documents and their chapters, or one chapter (with a button
  * back to the list). Mass: the General Rubrics and those of the Missal; Office: the General
- * Rubrics and those of the Breviary: Divinum Officium's English translation (scripts/rubrics.ts).
+ * Rubrics and those of the Breviary: in English, this site's own translation from the Latin (scripts/rubrics.ts).
  * The Dominican Missal's and the Monastic Breviary's: in Latin, with English headings
  * (scripts/rubrics-latin.ts). Which are offered depends on the version (rubricsFor in state.js).
  */
@@ -187,14 +187,14 @@ async function rubricsPage(id) {
   const doc = docs.find((d) => d.id === docId);
   const ch = doc?.chapters.find((c) => c.id === chId);
   const latin = docs.every((d) => d.lang === 'la');
-  const englishOnly = !latin && uiLang() !== 'en' ? `<p class="hint rb-lang">${esc(t('The rubrics are given in English, the translation in Divinum Officium.'))}</p>` : '';
+  const englishOnly = !latin && uiLang() !== 'en' ? `<p class="hint rb-lang">${esc(t('The rubrics are given in English only.'))}</p>` : '';
   const name = (c) => (c.latin ? `${esc(c.title)}<span class="rb-h-la" lang="la">${esc(c.latin)}</span>` : esc(c.title));
   if (!ch) {
     return `${englishOnly}${docs.map((d) => `<h2 class="rb-doc">${esc(t(d.title))}<i lang="la">${esc(d.latin)}${d.numbers ? ` · ${esc(t('nn. {n}', { n: d.numbers }))}` : ''}</i></h2>
       <ul class="votive-list appendix-list">${d.chapters.map((c) =>
         `<li><button type="button" data-rubric="${d.id}:${c.id}"><span class="ap-name" lang="en">${name(c)}</span><span aria-hidden="true">›</span></button></li>`).join('')}</ul>`).join('')}
       <p class="cnote-foot">${latin ? docs.map((d) => esc(t(d.note))).join(' ')
-        : esc(t('The 1960 rubrics (Code of Rubrics), in the English translation of Divinum Officium (from Seasoltz, The New Liturgy, 1966).'))}</p>`;
+        : esc(t('The 1960 rubrics (Code of Rubrics), in this site’s own English translation from the Latin of the Missal of 1962 and the Acta Apostolicae Sedis of 1960.'))}</p>`;
   }
   const i = doc.chapters.indexOf(ch);
   const nav = (c, label) => (c ? `<button type="button" data-rubric="${doc.id}:${c.id}">${label}</button>` : '<span></span>');

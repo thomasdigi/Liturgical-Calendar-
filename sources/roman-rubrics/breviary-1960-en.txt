@@ -1,0 +1,466 @@
+# General Rubrics of the Roman Breviary (1960), nn. 138–268.
+# Our own translation from the Latin of the Acta Apostolicae Sedis 52 (1960), pp. 659 ff.
+# Format: as general-1960-en.txt.
+
+## I. General norms
+
+138. The canonical Hours of the Roman Breviary are: Matins, Lauds, Prime, Terce, Sext, None, Vespers and Compline. Of these, Matins, Lauds and Vespers are called the greater Hours; Prime, Terce, Sext, None and Compline are called the lesser Hours. Compline, however, is for the most part treated separately by the rubrics.
+
+139. The obligation of saying the Divine Office includes all the canonical Hours of the daily course.
+
+140. The Divine Office is said either in choir, or in common, or alone. It is said in choir if it is said by a community bound to choir by the laws of the Church; in common, if the same is done by a community that is not bound to choir.
+
+141. The norms that follow hold both for saying the Divine Office in choir or in common (even if it is done by only two or three persons) and for saying it alone, unless expressly provided otherwise.
+
+## II. The time for saying the canonical Hours
+
+142. The canonical Hours of the Divine Office are directed, by their make-up, to the sanctifying of the different hours of the natural day. It is therefore better, both for truly sanctifying the day and for saying the Hours themselves with spiritual fruit, that in saying them the time be kept which comes nearest to the true time of each canonical Hour.
+
+143. To satisfy the obligation of reciting the Divine Office, however, it is enough that all the canonical Hours be said within the span of the twenty-four hours of the day.
+
+144. Matins may for a just cause be anticipated in the afternoon of the preceding day, but not before two o'clock in the afternoon.
+
+145. Lauds, since they are the morning prayer, are said in choir and in common early in the morning; this is fittingly kept also when they are said alone.
+
+146. Vespers, even in Lent and Passiontide, are said in choir and in common in the afternoon; this is fittingly kept also when they are said alone.
+
+147. Compline is very fittingly said by all who are bound to the recitation of the Divine Office, and above all in religious families, as the last prayer at the end of the day, even if, for a just cause, Matins of the following day have already been anticipated. In this case the Pater noster, otherwise to be said after the versicle Adiutorium nostrum, is left out, and in its place, in choir and in common, an examination of conscience is made, lasting a reasonable time; then the Confiteor and the rest are said in the usual way. This is fittingly kept also when Compline is said alone.
+
+## III. The calendar to be used in the recitation of the Divine Office
+
+148. The Divine Office is to be said according to one's proper calendar or, failing that, according to the calendar of the universal Church, as is set out in the following numbers.
+
+149. Beneficiaries are bound to follow the calendar of their church (n. 53 b).
+
+150. Diocesan clerics must follow the calendar of the church or oratory to which they are permanently attached (n. 53 b); or, if they are permanently attached to no church or oratory, or if they stay for a longer time outside their diocese, the calendar of their diocese with the feasts of the place where they have their domicile added (n. 44), or the calendar of the place where they are staying.
+
+151. Religious of either sex bound to choir keep the calendar of their house (n. 56 b); or, when they take part in choir in another house of their Order, the calendar of the house where they actually are.
+
+152. Religious who have a proper calendar but are not bound to choir keep the calendar of their house (n. 56 b); or, if they recite the Office in common in another house of their Congregation or Institute, the calendar of the house where they actually are.
+
+153. Religious who have no proper calendar keep the calendar of their church (n. 53 b), with their proper feasts and those granted by indult (n. 46) added.
+
+154. In diocesan seminaries and colleges of clerics entrusted to Religious, for saying the Divine Office in common, whether by the clerics or by the Religious who say the Office in common together with the clerics, the calendar of the place (n. 53 a) is to be used, with the feasts of the church of the seminary or college (n. 45) added; the faculty is moreover given of adding the feasts of the Title and of the holy Founder of the Religious to whom the government of the seminary is entrusted.
+
+155. In interdiocesan, regional, national and international seminaries and colleges of clerics, for saying the Divine Office in common, the calendar of the universal Church is to be used, with these added: the feasts of the principal Patron of the nation, of the region or province, ecclesiastical or civil, of the diocese, and of the town or city; the anniversary of the Dedication of the cathedral church of the diocese, and other feasts actually kept as holidays, if there are any; and the feasts of the church of the seminary or college (n. 45). If the government of such seminaries is entrusted to Religious, the calendar of the universal Church is to be used also by the Religious who say the Office in common together with the clerics; the faculty is, however, given of adding the feasts of the Title of the Order or Congregation and of the holy Founder of the Religious to whom the government of the seminary is entrusted.
+
+156. In interprovincial, national and international colleges and houses of Religious, for saying the Divine Office in choir or in common, the proper calendar of the whole Order or Congregation (n. 55) is to be used, with only the feasts of their own church (n. 45) and the feasts spoken of in n. 57 added.
+
+157. Any diocesan cleric, however, or any religious of either sex, bound to the Divine Office by any title, who takes part in the Office in choir or in common according to another calendar or another rite than his own, satisfies his duty in this way as regards that part of the Office.
+Likewise, when anyone takes part in the votive Vespers of some external solemnity, he satisfies his duty as regards that part of the Office, provided that those Vespers are celebrated whole and with the rubrics kept.
+
+## IV. The arrangement of the Divine Office
+
+### A) The arrangement of the Divine Office in general
+
+158. The extent of the Divine Office for each liturgical day has been spoken of above, namely in nn. 13, 27, 34 and 37.
+
+159. The kind of Divine Office to be said, and the way of taking the several parts of the Hours according to the difference of liturgical days, will be spoken of below, in nn. 165–171.
+
+160. The way of saying each Hour is found in the Ordinary of the Divine Office.
+
+161. Matins with three Nocturns, that is, with nine psalms and nine lessons, are had by:
+a) feasts of the I and II class;
+b) the ferias of the Sacred Triduum;
+c) the octave day of the Nativity of the Lord;
+d) the Commemoration of All the Faithful Departed.
+
+162. Matins with a single Nocturn of nine psalms and three lessons are had by:
+a) all Sundays, except Easter Sunday and Whitsunday;
+b) all ferias, except the ferias of the Sacred Triduum;
+c) all vigils;
+d) feasts of the III class;
+e) the days within the octave of the Nativity of the Lord;
+f) the Office of Saint Mary on Saturday.
+
+163. Matins with a single Nocturn of three psalms and three lessons are had by Easter Sunday and Whitsunday and the days within their octaves.
+
+164. Feasts which have no I Vespers and for any reason acquire them according to the rubrics take everything from II Vespers, except only what may be given as proper for I Vespers.
+
+### B) The Sunday Office
+
+165. The Sunday Office belongs to Sundays on which no feast falls that is preferred to the Sunday. A special arrangement of the Office, however, is had by:
+a) Easter Sunday and Whitsunday;
+b) the Sunday within the octave of the Nativity of the Lord.
+
+166. The Sunday Office is arranged in this way:
+a) At I Vespers: everything as in the Ordinary and the Psalter for the preceding Saturday, except what is assigned as proper.
+b) The Compline that follows: of Saturday.
+c) At Matins: the invitatory and hymn as in the Ordinary or the Psalter; the antiphons, psalms and versicle of the single Nocturn as in the Psalter for Sunday; the absolution Exaudi, the blessings Ille nos, Divinum auxilium, Per evangelica dicta; the first and second lessons, with their responsories, from the Scripture occurring (n. 220 a); the third lesson from the homily on the Gospel of the day (n. 220 b); the hymn Te Deum, which is left out on the Sundays of Advent and from Septuagesima Sunday to the II Sunday of the Passion, in which case the third responsory is said.
+d) At Lauds: the antiphons from the Psalter, unless proper ones are assigned; the psalms from the Psalter for Sunday, from the I or II scheme according to the season (n. 197); the chapter, hymn and versicle as in the Ordinary or the Psalter or the Proper of the Season; the rest as in the Proper of the Season.
+e) At Prime: the antiphon, unless there is a proper one, and the psalms from the Psalter for Sunday; the chapter and the rest as in the Ordinary; the short lesson of the season.
+f) At Terce, Sext and None: everything as in the Ordinary and the Psalter, except what is assigned as proper.
+g) At II Vespers: everything as in the Ordinary and the Psalter, except what is assigned as proper.
+h) Compline: of Sunday.
+
+### C) The festive Office
+
+167. The festive Office belongs to feasts of the I class, and is arranged in this way:
+a) At I Vespers: everything from the Proper or the Common.
+b) The Compline that follows: of Sunday.
+c) At Matins: everything from the Proper or the Common; and the hymn Te Deum is said.
+d) At Lauds: everything from the Proper or the Common, with the psalms of Sunday, first scheme.
+e) At Prime: the first antiphon of Lauds; the psalms 53, 118 i and 118 ii; the chapter and the rest as in the Ordinary; the short lesson of the season.
+f) At Terce, Sext and None: the second, third and fifth antiphons of Lauds, in order; the psalms of Sunday; the rest from the Proper or the Common.
+g) At II Vespers: everything from the Proper or the Common.
+h) Compline: of Sunday.
+
+### D) The semi-festive Office
+
+168. The semi-festive Office belongs to feasts of the II class, and is arranged in this way:
+a) At Matins, Lauds and Vespers: everything as in the festive Office.
+b) At Prime: the antiphon and psalms from the Psalter, of the current day of the week; the chapter and the rest as in the Ordinary; the short lesson of the season.
+c) At Terce, Sext and None: the antiphons and psalms from the Psalter, of the current day of the week; the rest of the feast, as in the Proper or the Common.
+d) Compline: of Sunday.
+
+### E) The ordinary Office
+
+169. The ordinary Office belongs to feasts of the III class and to the Office of Saint Mary on Saturday, and is arranged in this way:
+a) At Matins: the invitatory and hymn from the Proper or the Common; the antiphons, psalms and versicle of the single Nocturn from the Psalter, of the current day of the week, unless proper ones or ones from the Common are assigned (n. 177); the first and second lessons, with their responsories, from Scripture, as set out in n. 221 a; the third lesson of the feast (n. 221 b); and the hymn Te Deum is said.
+b) At Lauds and at Vespers: the antiphons and psalms as in the Psalter, of the current day of the week, unless proper ones or ones from the Common are assigned (n. 177); the rest as in the Proper or the Common.
+c) At Prime: the antiphon and psalms from the Psalter, of the current day of the week; the chapter and the rest as in the Ordinary; the short lesson of the season.
+d) At Terce, Sext and None: the antiphons and psalms as in the Psalter, of the current day of the week; the rest of the feast, as in the Proper or the Common.
+e) Compline: of the current day of the week.
+
+### F) The ferial Office
+
+170. The ferial Office belongs to all ferias and vigils, except:
+a) the Sacred Triduum;
+b) the vigil of the Nativity of the Lord.
+
+171. The ferial Office is arranged in this way:
+a) At Matins: the invitatory and hymn from the Psalter or the Ordinary, according to the season; the antiphons, psalms and versicle of the single Nocturn from the Psalter, of the current day of the week; on ferias, three lessons from the Scripture occurring or from the homily on the Gospel of the day, with their responsories; on vigils, three proper lessons from the homily, with the responsories of the current feria. The hymn Te Deum is said only on the ferias of Christmastide and Paschaltide; at other times the third responsory is said.
+b) At Lauds and at Vespers: everything as in the Psalter, of the current day of the week, and in the Ordinary, according to the season, except what is assigned as proper. On ferias the proper prayer is taken if there is one, otherwise that of the preceding Sunday, unless another is assigned; on vigils, however, the proper prayer is said.
+c) At Prime: the antiphon, unless a proper one is assigned, and the psalms from the Psalter, of the current day of the week; the chapter and the rest as in the Ordinary; the short lesson of the season.
+d) At Terce, Sext and None: the antiphon, unless a proper one is assigned, and the psalms from the Psalter, of the current day of the week; the chapter and the rest as in the Ordinary, according to the season; the prayer as at Lauds.
+e) Compline: of the current day of the week.
+
+### G) Some special points in the arrangement of the Divine Office
+
+172. On Easter Sunday and Whitsunday and the days within their octaves, the psalms of Sunday are said at the lesser Hours; at Prime, however, as on feasts, namely the psalms 53, 118 i and 118 ii.
+
+173. In the Sacred Triduum, on the vigil of the Nativity of the Lord, and in the Offices of the dead, the Office is arranged according to the special rubrics found in their places in the Breviary.
+
+174. On feasts of the Lord of the II class which fall on the Sundays of Septuagesima, Sexagesima or Quinquagesima, the antiphons at the lesser Hours are taken from Lauds, as in the festive Office; at Prime, however, the psalms of Sunday are kept, namely the psalms 117, 118 i and 118 ii.
+
+175. On the days within the octave of the Nativity of the Lord that are free of feasts of Saints, the Office is arranged in this way:
+a) Matins have nine psalms with three lessons. The invitatory, hymn, antiphons and psalms are said as on the feast of the Nativity; the versicle as in the third Nocturn of the feast; the three lessons from the Scripture occurring, with their responsories, as given for each day.
+b) At Lauds: everything as on the feast of the Nativity of the Lord.
+c) At the lesser Hours the antiphons and psalms of the current day are said, as in the Psalter; the rest as on the feast of the Nativity.
+d) At Vespers, except on 31 December, the antiphons and psalms are taken from II Vespers of the day of the Nativity; from the chapter on, the Office is of the octave, as on the feast, unless the Office is to be of the following Sunday or of a following feast of the I class.
+e) Compline: of Sunday.
+
+176. On the Sunday within the octave of the Nativity of the Lord, the Office is arranged in the same way as on the other days within the octave (n. 175), what is proper being kept. As regards the lessons of Matins, the following is to be observed:
+a) if the Sunday falls on 26, 27 or 28 December, the first and second lessons, with their responsories, are taken from the first Nocturn of the day of the Nativity, in the way given in n. 221; the third from the homily on the Gospel of the day (n. 220 b);
+b) if it falls on other days, the first and second lessons are said from the Scripture occurring, and the third from the homily on the Gospel of the day, as in the Sunday Office (n. 220).
+
+177. On feasts of the III class, universal as well as particular, which at certain Hours have either proper antiphons and psalms from the Common, or proper antiphons and specially assigned psalms, the particular rubrics found in their places in the Breviary are to be observed.
+
+## V. The various parts of the Office
+
+### A) The beginning and end of the Hours
+
+178. The canonical Hours, whether in choir, in common or alone, are begun simply, in this way:
+a) Matins with the versicle Domine, labia mea aperies;
+b) Lauds, the lesser Hours and Vespers with the versicle Deus, in adiutorium meum intende;
+c) Compline with the versicle Iube, domne (Domine), benedicere.
+
+179. Likewise the canonical Hours, whether in choir, in common or alone, are ended in this way:
+a) Matins (if separated from Lauds), Lauds, Terce, Sext, None and Vespers: with the versicle Fidelium animae;
+b) Prime: with the blessing Dominus nos benedicat;
+c) Compline: with the blessing Benedicat et custodiat.
+
+180. In the Office of the Sacred Triduum and of the dead, the Hours are begun and ended as noted in the Breviary. Likewise Matins of the feast of the Epiphany of the Lord are begun in a way of their own.
+
+### B) The conclusion of the Office
+
+181. The daily course of the Divine Office is concluded, after Compline, with the antiphon of the Blessed Virgin Mary with its versicle and prayer, and with the versicle Divinum auxilium, except in the Offices of the Sacred Triduum and of the dead.
+
+### C) The invitatory
+
+182. The invitatory with psalm 94, Venite, exsultemus, is said in the way described in the Ordinary at the beginning of Matins of every Office, except the Offices of the Sacred Triduum and of the feast of the Epiphany of the Lord.
+
+183. At the end of the invitatory, in Paschaltide, Alleluia is added, unless it is already there.
+
+184. The way of taking the invitatory, according to the difference of liturgical days, is given above, where the arrangement of the Office is treated (nn. 165–177).
+
+### D) Hymns
+
+185. Hymns are said at every Hour, in the place given in the Ordinary. They are left out, however, at Matins of the Epiphany of the Lord, from Matins of Thursday of the Lord's Supper up to None of Low Saturday, and in the Office of the dead.
+
+186. At the lesser Hours and at Compline the hymns assigned for those Hours in the Ordinary are always said, except at Terce on the feast of Pentecost and within its octave.
+
+187. Proper hymns assigned to certain Hours are never transferred to another Hour.
+
+188. Every hymn is always said with the conclusion assigned to it in the Breviary; any change of the conclusion by reason of a feast or season is excluded.
+
+189. A commemorated Office never brings in its proper doxology at the end of the hymns of the Office of the day.
+
+### E) Antiphons
+
+190. Antiphons are said at all the Hours before and after the psalms and canticles, one or more according to the difference of the Office and of the Hours, as is given in their places. They are left out, however, at the lesser Hours and at Compline in the Sacred Triduum, on Easter Sunday and through its octave, and in the Office of the dead of 2 November.
+
+191. Antiphons are always said whole before and after the psalms and canticles, at all the Hours, greater as well as lesser. The asterisk marked after the first words of an antiphon shows how far the intonation is to be carried.
+
+192. Proper antiphons assigned to certain Hours, if they cannot be said, are not transferred but left out.
+
+193. The antiphon at the Magnificat at I Vespers of the first Sunday of August, September, October and November is the one found in the Breviary before the first Sunday of each month, and corresponds to the book of holy Scripture to be read on the Sunday.
+
+194. At Vespers of Friday in Paschaltide, the antiphon at the Magnificat of II Vespers of the preceding Sunday is taken up again as the antiphon at the Magnificat.
+
+195. At the end of antiphons, in Paschaltide, Alleluia is added, unless it is already there. From Septuagesima up to Holy Saturday, however, an Alleluia that may occur in the antiphons is left out.
+
+### F) Psalms and canticles
+
+196. The psalms at each Hour are taken according to the norms for the arrangement of the Office according to the difference of liturgical days (nn. 165–177).
+
+197. For Matins of Wednesday, and for Lauds of each day of the week, a double scheme of psalms is given in the Psalter. The second scheme of psalms is used:
+a) on the Sundays of Septuagesima, Lent and Passiontide;
+b) on all the ferias of Advent, Septuagesima, Lent and Passiontide, on the Ember days of September, and on vigils of the II and III class outside Paschaltide.
+On the other days the first scheme of psalms is taken.
+
+198. When a psalm or canticle begins with the same words as the antiphon, these words are left out, and the psalm or canticle is begun with the word before which the antiphon ends, provided that Alleluia is not to be added after the antiphon.
+
+199. A psalm that cannot be said at the Hour to which it is specially assigned is not transferred but left out.
+
+200. The canticles Benedictus, Magnificat and Nunc dimittis are said in their place, as given in the Ordinary.
+
+201. At the end of the psalms and canticles, except the canticle Benedicite, Gloria Patri is said; it is left out through the Sacred Triduum. In the Office of the dead, however, the versicle Requiem aeternam is said in place of Gloria Patri, as noted in its place.
+
+202. The asterisk in the verses of psalms and canticles marks a pause in the chant or recitation, to be kept in choir and in common.
+
+### G) The Athanasian Creed
+
+203. The Athanasian Creed is said only on the feast of the Most Holy Trinity, at Prime, when the psalms are finished, before the antiphon is repeated.
+
+### H) Versicles
+
+204. Versicles are said at Matins after the repetition of the antiphon of the last psalm of each Nocturn. At Lauds and at Vespers the versicle is said after the hymn; at the lesser Hours and at Compline, after the short responsory.
+
+205. In the Sacred Triduum a versicle is said only in each Nocturn and at Lauds; on the feast and through the octave of Easter, only in the single Nocturn; in the Office of the dead, in each Nocturn, at Lauds and at Vespers, as noted in their places.
+
+206. In Paschaltide Alleluia is added to versicles, unless it is already there. Excepted are the versicles given in the Ordinary without Alleluia.
+
+207. The way of taking the versicles, according to the difference of Offices and Hours, is given above, where the arrangement of the Divine Office is treated (nn. 165–177).
+
+### I) The absolutions and blessings before the lessons
+
+208. The absolution and blessings are said at Matins before the lessons of each Nocturn, as given in the Ordinary. They are left out in the Offices of the Sacred Triduum and of the dead.
+
+209. At Matins of the Office of Saint Mary on Saturday a proper absolution and proper blessings are given; there are likewise proper blessings in the III Nocturn of Matins of the Nativity of the Lord.
+
+210. Proper, unchanging blessings are had before the short lesson at Prime and at Compline.
+
+### L) The lessons at Matins
+
+#### I. The lessons in general
+
+211. At the end of each Nocturn three lessons are said. Offices with three Nocturns therefore have nine lessons, and Offices with one Nocturn three.
+
+212. By "the Scripture occurring" are meant the lessons of holy Scripture assigned to the first or single Nocturn and arranged in a set order for each day in the Proper of the Season.
+
+213. The lessons from the Scripture occurring, if they cannot be said on the day assigned, are left out, even if they are the beginnings of books; except the beginning of the First Epistle to the Corinthians, which is read on the preceding Saturday when the I Sunday after the Epiphany falls on 13 January.
+
+214. Commemorated Offices have no lesson in the Office of the day.
+
+215. Lessons from Scripture are read with the title of the sacred book from which they are taken, unless expressly noted otherwise; likewise lessons from a sermon, treatise or papal document, with the title and the name of the author; the name of the author is likewise put before lessons from the homily on the Gospel of the day.
+
+216. At the end of each lesson is said Tu autem, Domine, miserere nobis, to which the answer is Deo gratias; this conclusion is left out in the Offices of the Sacred Triduum and of the dead.
+
+#### II. The lessons of the Office of three Nocturns
+
+217. The three lessons of the first Nocturn are from Scripture, namely:
+a) in the festive and semi-festive Office, either proper ones, or ones specially assigned, or from the Common;
+b) in the Offices of the Sacred Triduum, proper ones.
+
+218. The three lessons of the second Nocturn are:
+a) in the festive and semi-festive Office, from the life of the Saint, or from the sermon or treatise assigned to the day, as in the Proper or the Common. If only one or two proper or assigned lessons are had, the number of three is made up with lessons from the Common;
+b) in the Offices of the Sacred Triduum, from the sermon assigned to the day.
+
+219. The three lessons of the third Nocturn are:
+a) in the festive and semi-festive Office, from the homily on the Gospel of the day;
+b) in the Offices of the Sacred Triduum, from the Epistles of blessed Paul the Apostle, as in the Proper.
+
+#### III. The lessons of the Office of one Nocturn
+
+220. In the Sunday Office the order of the three lessons is this:
+a) The first and second lessons are said from the Scripture occurring, as in the Proper. The first lesson of holy Scripture is the one now marked as the first in the Breviary; the second is made from the second and third joined into one, the responsory between them being left out.
+b) The third lesson is said from the homily on the Gospel of the day; the one taken is that now given in the Breviary as the first of the third Nocturn.
+
+221. In the ordinary Office the order of the three lessons is this:
+a) The first and second lessons are said from Scripture, and as a rule from the Scripture occurring, unless proper or specially assigned ones are had. The first lesson of holy Scripture is the one marked as the first in the Breviary; the second is made from the second and third joined into one, the responsory between them being left out.
+b) The third lesson is said of the feast, namely the proper one, formerly commonly called "contracted"; failing which, the proper lessons (formerly of the second Nocturn) are said joined together. But if the feast has no proper lessons, the fourth from the Common is taken for the third lesson.
+
+222. In the ferial Office the order of the three lessons is this:
+a) if the Office is of a vigil or of a feria with a homily, the three lessons are said from the homily on the Gospel of the day;
+b) if the Office is of a feria without a homily, three lessons are read from the Scripture occurring, as they are given in the Breviary.
+
+#### IV. Some special points about the lessons
+
+223. The lessons of the Office of the dead are arranged in a way of their own, as noted in their places.
+
+224. Through the octaves of Easter and Pentecost three lessons are said from the homily on the Gospel of the day.
+
+225. When Septuagesima Sunday comes, the lessons assigned to the Sundays and ferias after the Epiphany which cannot have their place are left out altogether in that year. The same holds of the lessons of the Sundays after Pentecost, and of the lessons of the ferias following those Sundays, that are impeded by the coming of the first Sunday of August; and also of the lessons of August, September, October and November that are impeded by the coming of the first Sunday of the following month, or of the first Sunday of Advent.
+
+### M) The responsories after the lessons of Matins
+
+#### I. Responsories in general
+
+226. After every lesson a responsory is said, except after the last when the hymn Te Deum is to be said.
+
+227. The responsories are so closely joined to the lessons that they are to be taken in the same way as the lessons, unless expressly provided otherwise.
+
+228. Responsories that cannot be said on their day are not transferred but left out.
+
+229. In Paschaltide, at the end of every responsory, before the verse, Alleluia is added, unless it is already there; but Alleluia is not added after the verse.
+
+230. At the end of the last responsory of each Nocturn, after the repetition of the last part of the responsory, Gloria Patri is said, and then the same last part of the responsory is taken up again, unless noted otherwise in its place. In the Office of Passiontide, however, Gloria Patri is left out in the last responsory of each Nocturn, and in its place the whole responsory is taken up again from the beginning up to the verse, exclusive. In the Office of the dead, in place of Gloria Patri, Requiem aeternam is said in the last responsory of each Nocturn.
+
+231. Special points that may occur in saying the responsories are given in their places.
+
+#### II. The responsories in Offices of three Nocturns
+
+232. The responsories of the three Nocturns are arranged in this way:
+a) in the festive and semi-festive Office, proper ones or ones from the Common are said;
+b) in the Offices of the Sacred Triduum, proper ones are said.
+
+#### III. The responsories in Offices of one Nocturn
+
+233. In the Sunday Office the responsories are arranged in this way:
+a) the first is the responsory given after the first lesson;
+b) the second is the responsory formerly found after the third lesson. At the end of this responsory Gloria Patri and the repetition of the last part of the responsory are left out when a third responsory is to be said;
+c) the third, when it has to be said, is the responsory that stood after the third lesson of the homily.
+
+234. In the ordinary Office with lessons from the Scripture occurring, the responsories are arranged in this way:
+a) the first is the responsory given after the first lesson;
+b) the second is the responsory found after the third lesson.
+
+235. In the ordinary Office with proper or specially assigned lessons from Scripture, proper responsories or ones from the Common are said, in the same order as above (n. 234).
+
+236. In the ferial Office, whether of a feria or of a vigil, the responsories of the current feria are said, as given in the Proper of the Season.
+
+### N) The hymn Te Deum
+
+237. The hymn Te Deum is said at Matins after the last lesson, in place of the ninth or third responsory:
+a) on Low Sunday, on Whitsunday, and at Matins of the Sunday of the Resurrection, which is recited by those who did not take part in the Easter Vigil;
+b) on Sundays of the II class, except the Sundays of Septuagesima, Sexagesima and Quinquagesima;
+c) on all feasts;
+d) through the octaves of the Nativity of the Lord, of Easter and of Pentecost;
+e) in the ferial Office of Christmastide and of Paschaltide;
+f) on the vigils of the Ascension and of Pentecost;
+g) in the Office of Saint Mary on Saturday.
+
+238. The hymn Te Deum is left out, however:
+a) in the Offices of the season from the I Sunday of Advent up to and including the vigil of the Nativity of the Lord, and from Septuagesima Sunday up to and including Holy Saturday;
+b) on vigils of the II and III class, except the vigil of the Ascension of the Lord;
+c) on all ferias through the year;
+d) in the Office of the dead.
+
+239. When the hymn Te Deum is left out, the ninth or third responsory is said in its place.
+
+### O) The chapters, and the short lesson at Prime
+
+240. The chapter is said at all the Hours except Matins, when the psalms with their antiphons are finished; at Compline, however, after the hymn. It is left out from Lauds of Thursday of the Lord's Supper up to None of Low Saturday, and in the Office of the dead.
+
+241. At Prime the chapter Regi saeculorum is always said, and at Compline Tu autem in nobis. At the other Hours it is taken from the Ordinary or the Psalter, or from the Proper or the Common, according to the difference of Offices (nn. 165–177).
+
+242. The short lesson at Prime is always of the season, as in the Ordinary.
+
+### P) The short responsories of the lesser Hours
+
+243. Short responsories are said at the lesser Hours and at Compline after the chapter; they are left out, however, from Thursday of the Lord's Supper up to None of Low Saturday, and in the Office of the dead.
+
+244. At Prime, in the responsory Christe, Fili Dei vivi, the verse Qui sedes is changed in those Offices and seasons for which a proper one is assigned; the proper verse of a commemorated feast, however, is never said. The short responsory of Compline is never changed. At Terce, Sext and None the short responsories are taken from the same place as the chapters.
+
+245. How the short responsories are to be said, outside Paschaltide or in Paschaltide, or in the ferial Office of Passiontide, is given in the Ordinary. Outside Paschaltide, although on some feasts two Alleluias are to be added at the end of the short responsory before the verse at Terce, Sext and None, they are not for that reason to be added also at Prime and at Compline.
+
+### Q) The prayers
+
+246. The prayer is said at the end of every Hour, in the place given in the Ordinary. Matins is excepted when it is recited together with Lauds.
+
+247. In recitation in choir or in common, the prayer is preceded by Dominus vobiscum, to which the answer is Et cum spiritu tuo. In recitation alone, and by those who are not in the order of deacon, there is said, unless it has already gone before, Domine, exaudi orationem meam, and the answer is Et clamor meus ad te veniat. Then Oremus is said and the prayer follows. And so in recitation alone, in place of Dominus vobiscum, Domine, exaudi orationem meam is always said, as above.
+
+248. At Prime and at Compline the prayer is never changed, except in the Office of the Commemoration of All the Faithful Departed and, in the Sacred Triduum, at Prime. At the other Hours the prayer given at Lauds is taken; on the ferias of Lent and Passiontide, however, there is a proper prayer at Vespers.
+
+249. The prayer of the Office of the day is always said with its own conclusion, the rule of n. 110 a being kept. The prayers that belong to commemorations are concluded only at the last; Oremus, however, is said before each prayer.
+
+### R) Commemorations
+
+250. Commemorations are made according to the norms given in the general rubrics, nn. 106–114.
+
+251. Commemorations are placed after the prayer of the Office of the day; they are made with the antiphon given at the Benedictus or at the Magnificat respectively in the commemorated Office, with the versicle that precedes it, and with the prayer, the rule of n. 110 c being kept.
+
+252. To make the commemoration of the Office of a Sunday, a feria and the vigil of the Ascension, the antiphon and versicle are taken from the Proper of the Season, the Psalter or the Ordinary, and the prayer from the Proper of the Season; to make the commemoration of the octave of the Nativity or of an Office of Saints, the antiphon, versicle and prayer are taken from the Proper or the Common; to make, lastly, the commemoration of a vigil of the II and III class, the antiphon and versicle are taken from the Psalter, and the prayer from the Proper.
+
+253. In making commemorations, the following is to be noted:
+a) in the same Hour the same antiphon is never to be repeated twice;
+b) in the same commemoration the antiphon and the versicle are never to consist of the same words.
+
+254. If only one commemoration is to be made at Lauds, and the antiphon and versicle are to be taken from the same Common from which they were taken in the Office of the day, the antiphon and versicle of I Vespers are taken for the commemoration.
+
+255. If two commemorations are to be made at Lauds, and their antiphons and versicles are to be taken from the same Common:
+a) for the first commemoration the antiphon and versicle are taken from Lauds;
+b) for the other, the antiphon and versicle from I Vespers.
+
+256. If two commemorations are to be made at Lauds, and their antiphons and versicles are to be taken from the same Common from which they were taken in the Office of the day:
+a) for the first commemoration the antiphon and versicle are taken from I Vespers;
+b) for the other, the antiphon and versicle from II Vespers.
+
+257. Regarding what is given in nn. 253–256, it is to be noted:
+a) if the antiphon is the same at I and II Vespers, the antiphon from Lauds is taken for the other commemoration, or failing that the first antiphon of the third Nocturn;
+b) the text of an antiphon may be used, in the same Hour, as the versicle for the other commemoration to be taken from the same Common;
+c) the antiphon Euge, serve bone, given at Lauds in the Common of a Confessor Bishop, is held to be the same as the like antiphon at Lauds in the Common of a Confessor not a Bishop.
+
+258. Likewise, if the prayer of the feast whose Office is said and that of the feast commemorated are the same, the prayer for the commemoration is changed for another from the same or a like Common.
+
+259. Proper antiphons and versicles, if they cannot be used for a commemoration at one Hour, are not transferred but left out.
+
+### S) The preces
+
+260. The preces are said only in Offices of the season, namely:
+a) at Lauds and Vespers of Wednesday and Friday in Advent, Lent and Passiontide;
+b) at Lauds and Vespers of the Ember Wednesday and Friday of September;
+c) at Lauds of the Ember Saturdays, except the Saturday within the octave of Pentecost.
+
+## VI. The sign of the cross, standing, kneeling and sitting in the recitation of the Divine Office
+
+261. What is said here about the sign of the cross and the posture of the body in the recitation of the Divine Office holds for recitation in choir or in common; it is fitting, however, that those who recite the Divine Office alone conform to what is said about the sign of the cross.
+
+262. Special norms that concern the hebdomadary and the cantors are found in the books of ceremonies; here, therefore, only what concerns the members of the choir in general is given.
+
+263. All sign themselves with the sign of the cross from forehead to breast and from the left shoulder to the right:
+a) at the beginning of all the Hours, when Deus, in adiutorium is said;
+b) at the versicle Adiutorium nostrum;
+c) at the absolution Indulgentiam after the Confiteor at Compline;
+d) at the beginning of the canticles Benedictus, Magnificat and Nunc dimittis;
+e) at the blessing at the end of Prime and of Compline;
+f) at the versicle Divinum auxilium, at the end of the Divine Office.
+
+264. They sign their lips with the sign of the cross at the beginning of Matins, at the words Domine, labia mea aperies.
+
+265. They sign their breast with the sign of the cross at the words Converte nos at Compline.
+
+266. All stand:
+a) at the beginning of each Hour, until the first verse of the first psalm has been begun;
+b) while the hymns and the Gospel canticles are said;
+c) at Matins also at the invitatory with its psalm, and from the end of the last antiphon of each Nocturn up to and including the first blessing before the lessons; and while the text of the Gospel is read before the homily;
+d) at Lauds and at Vespers also from the end of the antiphon after the last psalm until the end, unless they are to kneel at the preces or at the prayer, according to the rubrics;
+e) at Prime, from the end of the antiphon until the end, except at the reading of the Martyrology, unless they are to kneel at the prayers;
+f) at Terce, Sext and None, from the end of the antiphon until the end, unless they are to kneel at the prayer;
+g) at Compline, from the end of the antiphon after the psalms until the end, unless they are to kneel at the prayer;
+h) at the intonation of the antiphons at Matins, Lauds and Vespers when sung, according to custom;
+i) at the final antiphon of the Blessed Virgin Mary after Compline on Saturday and Sunday, even if the Office is not of the Sunday, and throughout Paschaltide.
+
+267. All kneel:
+a) at the words Venite, adoremus et procidamus, etc., in the psalm Venite, exsultemus at the beginning of Matins;
+b) at the verse Te ergo quaesumus in the hymn Te Deum;
+c) at the preces, when they are to be said;
+d) in the ferial Office of Advent, Lent and Passiontide, and of the Ember days of September, and of vigils of the II and III class except the vigil of the Ascension, at all the Hours, at the prayer and at any commemorations that follow; the hebdomadary, however, stands;
+e) at the final antiphon of the Blessed Virgin Mary after Compline, except on Saturday and Sunday and throughout Paschaltide; the hebdomadary, however, stands while he says the prayer;
+f) in certain other special circumstances, noted in their places.
+
+268. All sit:
+a) at every Hour, once the first verse of the first psalm has been begun, until the antiphon of the last psalm has been repeated;
+b) at the lessons with their responsories at Matins, except while the text of the Gospel is read before the homily;
+c) while the Martyrology is read at Prime, unless something else is laid down.

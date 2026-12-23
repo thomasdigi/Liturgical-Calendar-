@@ -56,7 +56,7 @@ export async function openRule(spec) {
   const nums = from === to ? t('n. {n}', { n: from }) : t('nn. {n}', { n: `${from}–${to}` });
   $('rubric-title').textContent = `${t(BOOK[doc])}, ${nums}`;
   $('rubric-text').innerHTML = paras.join('');
-  $('rubric-src').textContent = t('English: Divinum Officium (from Seasoltz, The New Liturgy, 1966).');
+  $('rubric-src').textContent = t('English: this site’s own translation from the Latin.');
   $('rubric-chapter').onclick = () => {
     $('rubric-dlg').close?.();
     window.dispatchEvent(new CustomEvent('open-page', { detail: { page: 'devotion', devotion: doc === 'missal' ? 'rubrics-mass' : 'rubrics-office', appendix: `${doc}:${chapter.id}` } }));

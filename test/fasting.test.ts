@@ -32,6 +32,9 @@ describe('fasting and abstinence (1917 Code)', () => {
     expect(r.fast && r.abstinence).toBe(true);
     expect(r.note).toBe('until noon');
   });
+  it('from 1956 the fast lasts to midnight of Holy Saturday (Maxima redemptionis n. 10)', () => {
+    expect(fasting('2027-03-27', false, { midnight: true }).note).toBe('until midnight');
+  });
   it('Ember days: fast and abstinence', () => expect(f('2026-12-16', true)).toBe('FA'));
   it('Ember days of Lent, Pentecost and Advent by the date, when a feast hides them (Dominican 1909, 16 Dec 2026)', () => {
     expect(f('2026-12-16')).toBe('FA'); // Wednesday after the third Sunday of Advent

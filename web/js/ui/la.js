@@ -536,8 +536,8 @@ export default {
  "General Rubrics of the Roman Breviary (1960)": "Rubricae generales Breviarii Romani (1960)",
  "General Rubrics of the Roman Missal (1960)": "Rubricae generales Missalis Romani (1960)",
  "nn. {n}": "nn. {n}",
- "The rubrics are given in English, the translation in Divinum Officium.": "Rubricae Anglice dantur, ex versione Divini Officii.",
- "The 1960 rubrics (Code of Rubrics), in the English translation of Divinum Officium (from Seasoltz, The New Liturgy, 1966).": "Rubricae anni 1960 (Codex Rubricarum), in versione Anglica Divini Officii (ex Seasoltz, The New Liturgy, 1966).",
+ "The rubrics are given in English only.": "Rubricae Anglice tantum dantur.",
+ "The 1960 rubrics (Code of Rubrics), in this site’s own English translation from the Latin of the Missal of 1962 and the Acta Apostolicae Sedis of 1960.": "Rubricae anni 1960 (Codex Rubricarum), in versione Anglica huius situs propria, ex textu Latino Missalis anni 1962 et Actorum Apostolicae Sedis anni 1960.",
  "Masses of saints (Cum sanctissima)": "Missae de Sanctis (Cum sanctissima)",
  "The feast of the day": "Festum diei",
  "Commemorated today": "Hodie commemorati",
@@ -898,7 +898,7 @@ export default {
  "n. {n}": "n. {n}",
  "The whole chapter": "Totum caput",
  "The rubric for this part": "Rubrica huius partis",
- "English: Divinum Officium (from Seasoltz, The New Liturgy, 1966).": "Anglice: Divinum Officium (ex Seasoltz, The New Liturgy, 1966).",
+ "English: this site’s own translation from the Latin.": "Anglice: versio huius situs propria ex Latino.",
  "Tour": "Circuitus",
  "{n} of {m}": "{n} ex {m}",
  "End tour": "Finire circuitum",
@@ -977,5 +977,6 @@ export default {
  "Premonstratensian rite": "Ritus Praemonstratensis",
  "Menu, search and settings": "Index, quaerere et optiones",
  "The Martyrology is not read for this day.": "Martyrologium pro hac die non legitur.",
- "You are offline, and this page hasn’t been saved on this device.": "Sine conexione es, et haec pagina in hoc instrumento servata non est."
+ "You are offline, and this page hasn’t been saved on this device.": "Sine conexione es, et haec pagina in hoc instrumento servata non est.",
+ "until midnight": "usque ad mediam noctem"
 };

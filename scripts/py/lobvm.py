@@ -381,3 +381,5 @@ def main():
 
 if __name__ == '__main__':
     main()
+    import parvumen  # our own English for the lines still in Latin
+    parvumen.main()

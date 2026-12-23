@@ -20,7 +20,7 @@ export const DYNAMIC = [
   'Office of the Dead', 'Little Office of Our Lady', 'Our Lady on Saturday',
   // fasting (src/fasting.ts)
   'Friday', 'Lent', 'Ash Wednesday', 'Ember day', 'Vigil of Christmas', 'Vigil of the Assumption', 'Vigil of All Saints',
-  'Vigil of Pentecost', 'until noon', 'Day of fasting', 'Day of abstinence', 'Partial abstinence: meat at the principal meal only',
+  'Vigil of Pentecost', 'until noon', 'until midnight', 'Day of fasting', 'Day of abstinence', 'Partial abstinence: meat at the principal meal only',
   // the year wheel (web/js/wheel.js)
   'Advent', 'Christmas', 'Epiphany', 'Septuagesima', 'Eastertide', 'Pentecost', 'Time after Pentecost',
   'Christmastide', 'Time after Epiphany', 'Octave of Pentecost', 'Holy Week', 'Passiontide',

@@ -536,8 +536,8 @@ export default {
  "General Rubrics of the Roman Breviary (1960)": "Rubricas gerais do Breviário Romano (1960)",
  "General Rubrics of the Roman Missal (1960)": "Rubricas gerais do Missal Romano (1960)",
  "nn. {n}": "nn. {n}",
- "The rubrics are given in English, the translation in Divinum Officium.": "As rubricas são dadas em inglês, na tradução do Divinum Officium.",
- "The 1960 rubrics (Code of Rubrics), in the English translation of Divinum Officium (from Seasoltz, The New Liturgy, 1966).": "As rubricas de 1960 (Código de Rubricas), na tradução inglesa do Divinum Officium (de Seasoltz, The New Liturgy, 1966).",
+ "The rubrics are given in English only.": "As rubricas são dadas apenas em inglês.",
+ "The 1960 rubrics (Code of Rubrics), in this site’s own English translation from the Latin of the Missal of 1962 and the Acta Apostolicae Sedis of 1960.": "As rubricas de 1960 (Código de Rubricas), na tradução inglesa própria deste site, feita do latim do Missal de 1962 e das Acta Apostolicae Sedis de 1960.",
  "Masses of saints (Cum sanctissima)": "Missas de santos (Cum sanctissima)",
  "The feast of the day": "A festa do dia",
  "Commemorated today": "Comemorados hoje",
@@ -898,7 +898,7 @@ export default {
  "n. {n}": "n.º {n}",
  "The whole chapter": "O capítulo inteiro",
  "The rubric for this part": "A rubrica desta parte",
- "English: Divinum Officium (from Seasoltz, The New Liturgy, 1966).": "Inglês: Divinum Officium (de Seasoltz, The New Liturgy, 1966).",
+ "English: this site’s own translation from the Latin.": "Inglês: tradução própria deste site, feita do latim.",
  "Tour": "Visita",
  "{n} of {m}": "{n} de {m}",
  "End tour": "Terminar a visita",
@@ -977,5 +977,6 @@ export default {
  "Premonstratensian rite": "Rito premonstratense",
  "Menu, search and settings": "Menu, busca e configurações",
  "The Martyrology is not read for this day.": "O Martirológio não é lido para este dia.",
- "You are offline, and this page hasn’t been saved on this device.": "Você está offline, e esta página não está guardada neste dispositivo."
+ "You are offline, and this page hasn’t been saved on this device.": "Você está offline, e esta página não está guardada neste dispositivo.",
+ "until midnight": "até a meia-noite"
 };

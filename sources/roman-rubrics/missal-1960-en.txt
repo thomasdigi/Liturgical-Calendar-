@@ -1,0 +1,944 @@
+# General Rubrics of the Roman Missal (1960), nn. 269–530.
+# Our own translation from the Latin of the Acta Apostolicae Sedis 52 (1960), pp. 680 ff.
+# Format: as general-1960-en.txt.
+
+## I. General notions and norms
+
+269. The most holy Sacrifice of the Mass, celebrated according to the canons and rubrics, is an act of public worship offered to God in the name of Christ and of the Church. The term "private Mass" is therefore to be avoided.
+
+270. The Mass, together with the Divine Office, is the summit of all Christian worship; the Mass must therefore of itself agree with the Office of the day. There are, however, also Masses outside the order of the Office, namely votive Masses and Masses of the dead.
+
+271. There are two kinds of Mass: the sung Mass and the low Mass. A Mass is called sung if the celebrating priest really sings the parts that he is to sing according to the rubrics; otherwise it is called low. A sung Mass, further, if it is celebrated with the assistance of sacred ministers, is called a solemn Mass; if it is celebrated without sacred ministers, it is called a Missa cantata. A solemn Mass, lastly, that is celebrated by a Bishop or by others who have the faculty, with the solemnities laid down in the liturgical books, is called a pontifical Mass.
+
+272. The Mass by its nature requires that all present take part in it, each in the way proper to him. The various ways in which the faithful can actively take part in the most holy Sacrifice of the Mass must, however, be so governed that the danger of any abuse is removed and the chief end of that participation is gained, namely the fuller worship of God and the edification of the faithful. This active participation of the faithful is treated more fully in the Instruction on sacred Music and the sacred Liturgy given by the Sacred Congregation of Rites on 3 September 1958.
+
+273. The rubrics that follow hold for sung Masses as well as for low Masses, unless expressly provided otherwise.
+
+## II. The calendar to be used in the celebration of Mass
+
+274. Mass is to be said according to the calendar either of the church or oratory in which it is celebrated, or of the place, or of the celebrating priest himself, or of the universal Church, as is set out below.
+
+275. In a church or public oratory every priest, diocesan as well as religious, is bound to celebrate according to the calendar of that church or public oratory. The same is to be kept in the principal semi-public oratory of a seminary, religious house, college, hospital, prison and the like.
+
+276. In the secondary oratories of a seminary, religious house, college, hospital, prison and the like, every priest may follow either the calendar of the oratory or his own.
+
+277. In private oratories, and when he celebrates on a portable altar outside a sacred place, every priest may follow either the calendar of the place (n. 53 a) or his own.
+
+278. On the feasts of the principal Patron of the nation, of the region or province, ecclesiastical or civil, of the diocese, and of the town or city, and also on the anniversary of the Dedication of the cathedral church and on other feasts actually kept as holidays, if there are any, every priest must celebrate the Mass of the feast, even if he could otherwise follow his own calendar.
+
+279. An oratory fixed on board ship is a public oratory, and in it the calendar of the universal Church must be used. When anyone celebrates outside such an oratory, on a portable altar, he may use either the calendar of the universal Church or his own calendar. The same may be done by one who lawfully celebrates while travelling by air, by river or by rail.
+
+280. In diocesan seminaries and colleges of clerics entrusted to Religious, and in interdiocesan, regional, national and international seminaries and colleges of clerics, even when entrusted to Religious, the same calendar is used as is prescribed for the recitation of the Divine Office in common (nn. 154–155).
+
+281. In interprovincial, national and international colleges and houses of Religious, the proper calendar of the whole Order or Congregation (n. 55) is to be used, with only the feasts spoken of in n. 57 added.
+
+282. The diocesan calendar, with the proper feasts of the place and of the church or oratory added, must be used:
+a) in cathedral churches, even if they are entrusted to Religious;
+b) in the churches and oratories proper to the diocesan clergy, even if they have a choir of Religious attached that communicates with the church only through a grille;
+c) in the churches and oratories of Religious of either sex who have no proper calendar, with their proper feasts and those granted by indult added;
+d) in the churches and oratories of Religious which are entrusted to the diocesan clergy, or have a choir of Canons attached; but not if the church or oratory is entrusted to some priest personally;
+e) in the principal church and oratory of a seminary, even if it is entrusted to Religious; the faculty is, however, given of adding the feasts spoken of in n. 154.
+
+283. The religious calendar, with the feasts spoken of in n. 57 and the proper feasts of the church or oratory added, must be used:
+a) in the principal churches and oratories of Religious who have a proper calendar, even if they are parish churches;
+b) in the churches and oratories of the diocesan clergy which are entrusted to Religious, or serve the Religious themselves for the public recitation of the Divine Office, even if they are parish churches; but not if the church or oratory is entrusted to some religious personally;
+c) in the churches and oratories of Tertiaries of either sex, even if they recite only the Little Office of the Blessed Virgin Mary;
+d) in the secondary oratories of a seminary entrusted to Religious, if these oratories serve only the Religious themselves.
+
+284. A priest who celebrates in a church or oratory where a different rite is in force must keep to the calendar of that church or oratory as regards the feasts and their rank, the commemorations and the imperata collect. In arranging the Mass, however, he must take the variable parts proper to that rite, keeping the ceremonies and the Ordinary of his own rite.
+
+## III. The conventual Mass
+
+285. By conventual Mass is understood the Mass which is to be celebrated daily, in connection with the Divine Office, by those who are bound to choir by the laws of the Church.
+
+286. On each day only one conventual Mass is to be said, which must agree with the Office recited in choir, except on the days spoken of below in nn. 289–294. The obligation, however, of celebrating other Masses in choir by reason of pious foundations or another lawful cause remains in force.
+
+287. The conventual Mass is to be said after Terce, unless the superior of the community, for a grave cause, judges that it should be said after Sext or None. On the vigil of Pentecost the conventual Mass is said after None.
+
+288. The conventual Mass of itself ought to be solemn, or at least sung. But where, by particular laws or special indults, a dispensation has been given from the solemnity of the Mass in choir, it is fitting that the members of the choir give direct liturgical participation at the low conventual Mass, at least by reciting the parts of the Ordinary of the Mass. Further, the members of the choir are forbidden to carry on the canonical Hours in choir during the conventual Mass.
+
+289. On all ferias of the IV class, unless otherwise prescribed, in place of the conventual Mass agreeing with the Office there may be said, with a commemoration of the feria occurring:
+a) either the Mass that corresponds to a commemoration that may occur in the Office of the day;
+b) or the Mass of a Mystery, Saint or Blessed whose notice is had on that day in the Martyrology or in its Appendix approved for the respective churches;
+c) or one of the votive Masses arranged in the Missal through the week for the conventual Mass;
+d) or any other Mass which is permitted to be celebrated as a votive Mass.
+
+290. The conventual Mass for deceased priests, benefactors and others, except in Christmastide and Paschaltide:
+a) must be said every month, except November, on the first feria of the IV class;
+b) may be said every week on the first feria of the IV class.
+The "daily" Mass is taken, with the prayer Deus, veniae largitor.
+
+291. On the days of the Litanies, Greater as well as Lesser, where the procession is held or other special supplications are made, the conventual Mass must be the Rogation Mass (nn. 346–347).
+
+292. On the day of the coronation of the Supreme Pontiff, and on the anniversaries of the same Supreme Pontiff and of the diocesan Bishop, in cathedral and collegiate churches, the Mass of these anniversaries is said for the conventual Mass, according to nn. 362–363.
+
+293. On the anniversary of the last deceased Bishop, and on the anniversary celebrated within the eight days after All Souls for the souls of all the deceased Bishops and Canons of the cathedral church, the Mass of these anniversaries is said for the conventual Mass in the cathedral church itself.
+
+294. On the anniversaries of all the deceased of a Chapter, or of an Order or Congregation bound to choir, the Mass of these anniversaries is said for the conventual Mass.
+
+295. On the Commemoration of All the Faithful Departed, the Mass entered first on that day is to be used for the conventual Mass; and the members of the choir are bound to attend that one only.
+
+296. On the feast of the Nativity of the Lord two conventual Masses are said in choir, namely one in the night and the other in the day.
+
+297. When the Bishop celebrates Mass solemnly or assists at it, or when a Mass not agreeing with the Office is sung in choir by reason of some external solemnity, the members of the choir are bound to attend this Mass only, even if it is not applied for the benefactors; the law, however, of applying another Mass by the one to whom it belongs is to be kept.
+
+## IV. The Mass on Sundays and ferias
+
+298. All Sundays, whether of the I or II class, have their own Mass. However, the Sundays after the Epiphany which are transferred between the XXIII and XXIV Sundays after Pentecost take the antiphons at the Introit, Offertory and Communion, and the gradual and Alleluia with its verse, from the XXIII Sunday after Pentecost, keeping their own prayers, Epistle and Gospel.
+
+299. Likewise all the ferias of Lent and Passiontide, and the Ember days of Advent and September, have their own Mass. On the other ferias the Mass of the preceding Sunday is said, from which the prayers are likewise taken whenever the feria is to be commemorated, unless the rubrics provide otherwise.
+
+300. On the Ember Saturdays and on the Saturday "Sitientes", the Mass in which sacred Orders are conferred is to be the Mass of the Saturday, even if a feast of the I or II class falls on it.
+
+## V. Festive Masses
+
+301. By the Mass of a feast, in the proper sense, is understood the Mass of a Mystery, Saint or Blessed which is celebrated according to the order of the Office.
+
+302. In a wider sense the following are also called Masses of a feast:
+a) the Mass of a feast of the III class impeded by another feast of the same rank;
+b) the Mass of a commemoration occurring in the Office of the day;
+c) the Mass of a Mystery, Saint or Blessed whose notice is had on that day in the Martyrology or in its Appendix approved for the respective churches.
+
+303. The festive Masses listed in the preceding number enjoy all liturgical rights, as if the feast were celebrated with a full Office. However:
+a) the Mass of an impeded feast of the III class may be said on its day only if the impeding feast is also of the III class;
+b) the Mass of a commemoration occurring in the Office of the day, and the Mass of a Mystery, Saint or Blessed whose notice is had on that day in the Martyrology or in its Appendix approved for the respective churches, may be said only if a liturgical day of the IV class occurs.
+
+304. The Masses called festive in the wider sense are forbidden in churches that have only one Mass:
+a) whenever the duty of a conventual Mass presses which cannot be satisfied by another priest, unless the Mass can be said as the conventual Mass according to n. 289;
+b) whenever the Rogation Mass is to be said on the days of the Litanies, according to the rubrics.
+
+305. In choosing the formula of a festive Mass, outside the conventual Mass, the following is to be observed:
+a) for feasts found in the Proper of the Saints, the Mass given on its day in the Missal is taken. In place of a Mass from the Common, however, a proper Mass of the same feast, if there is one among the Masses for certain places, may be taken at the choice of the celebrating priest;
+b) for feasts not found in the Proper of the Saints, the Mass from the Common is taken. Whenever there are several formulas in the same Common, the choice is left to the celebrating priest. In each Common, the Epistles and Gospels found either in the Masses themselves or at the end of the whole Common may be taken in any Mass of that same Common.
+
+## VI. Votive Masses
+
+### A) Votive Masses in general
+
+306. By votive Mass is understood a Mass that is said outside the order of the Office or of the commemorations of the current day, or that is not of the Mystery or Saint having a notice in the Martyrology on that day.
+
+307. A votive Mass may be:
+a) of the mysteries of the Lord;
+b) of the Blessed Virgin Mary;
+c) of the Angels;
+d) of the Saints;
+e) for various needs (ad diversa).
+
+308. As votive Masses of the mysteries of the Lord there may be celebrated:
+a) in the universal Church: 1) of the Most Holy Trinity; 2) of the Most Holy Name of Jesus; 3) of the Most Sacred Heart of Jesus; 4) of the Most Precious Blood of our Lord Jesus Christ; 5) of Christ the King; 6) of the Most Holy Sacrament of the Eucharist; 7) of our Lord Jesus Christ, the supreme and eternal Priest; 8) of the holy Cross; 9) of the Passion of the Lord; 10) of the Holy Family of Jesus, Mary and Joseph; 11) of the Holy Spirit;
+b) in individual churches, besides the Masses named above, all Masses of feasts of the Lord entered in particular calendars, and other votive Masses specially granted.
+Masses that refer to the mysteries of the life of the Lord, however, cannot be celebrated as votive Masses.
+
+309. Of the Blessed Virgin Mary there may be celebrated as votive Masses:
+a) in the universal Church, the Masses assigned in the Missal for Saint Mary on Saturday according to the season, and also all Masses of feasts of the Blessed Virgin Mary entered in the universal calendar;
+b) in individual churches, besides the Masses named above, all Masses of feasts of the Blessed Virgin Mary entered in particular calendars, and other votive Masses specially granted.
+The parts that vary with the seasons of the year, if lacking in these Masses, are taken from the Common of feasts of the Blessed Virgin Mary. Masses that refer to the mysteries of the life of the Blessed Virgin Mary, however, cannot be celebrated as votive Masses, except the Mass of her Immaculate Conception.
+
+310. Of the Angels there may be celebrated as votive Masses:
+a) the Masses of each of the feasts of the holy Angels;
+b) the votive Mass of the holy Angels assigned to Tuesday.
+
+311. Of the Saints there may be celebrated as votive Masses the Masses of any canonized Saint who has a notice in the Roman Martyrology or in its Appendix approved for the respective churches.
+
+312. Votive Masses of the Blessed are permitted, by Apostolic Indult, only in the triduum celebrated in their honour within the year of their beatification.
+
+313. Votive Masses "for various needs" are found in the Missal, or in its Appendix approved for some church, to be celebrated for special circumstances or needs.
+
+314. For a votive Mass of the mysteries of the Lord the Mass of the respective feast is taken, unless it is expressly given that another is to be used; or a special votive Mass.
+
+315. For a votive Mass of the Blessed Virgin Mary, of the Angels and of the Saints, the Mass of the respective feast is taken, if it is in the Missal, either in the Proper of the Saints or among the Masses for certain places, unless another Mass is expressly given in the Missal as the votive Mass. But if the feast is not in the Missal, the Mass from the Common is taken. Whenever there are several formulas in the same Common, the choice is left to the celebrating priest. In each Common the Epistles and Gospels found either in the Masses themselves or at the end of the whole Common may be taken in any Mass of the same Common. The rubrics, however, for changing certain parts or words according to the seasons of the year and according to the merely votive character of this Mass are to be kept.
+
+316. For some special need, the proper votive Mass is taken if there is one in the Missal; failing that, the "Mass for any need" is taken, using in place of the prayers of this Mass prayers suited to the need at hand, if they are found among the "Various Prayers".
+
+317. Any votive Mass of the mysteries of the Lord, of the Blessed Virgin Mary or of a Saint is forbidden whenever a liturgical day of the I or II class occurs on which the Office is of the same Person. Then, in place of the votive Mass, the Mass of the Office occurring is to be said. But when a liturgical day of the III or IV class occurs, either the Mass of the Office of the day or the votive Mass may be chosen, without commemoration of the other.
+
+318. The prayer of an impeded votive Mass is added, under a single conclusion, to the prayer of the Mass of the day only if the votive Mass is of the I or II class, and provided that a day listed under nn. 1, 2, 3 and 8 in the table of precedence does not occur. Of an impeded votive Mass of the III class nothing is done in the Mass of the Office occurring.
+
+319. In admitting and arranging prayers in votive Masses, what is laid down below for each class of votive Masses is to be kept (nn. 330 b, 343 b, 386 b, 389 b).
+
+320. The angelic hymn and the Creed in votive Masses are spoken of in their places, where each class of votive Masses is treated, and below in nn. 431–432 and 475–476.
+
+321. The sequence, if there is one, is left out in votive Masses.
+
+322. The preface said is the one proper to each votive Mass; failing that, the preface of the season or the common preface is said, according to the general norms.
+
+323. The colour of the vestments in votive Masses must be the one suited to each Mass; but in low votive Masses of the IV class that are not conventual, the colour of the Office of the day may also be used, violet and black, however, being kept only for the Masses to which they belong of themselves.
+
+324. Unless something else is laid down in particular rubrics, a votive Mass may be either sung or low.
+
+325. Votive Masses are of the I, II, III or IV class; each is treated in the following numbers.
+
+326. Any votive Mass is forbidden in churches that have only one Mass:
+a) whenever the duty of a conventual Mass presses which cannot be satisfied by another priest, except the votive Masses which on certain days may (n. 289) or must (nn. 290–294) be said for the conventual Mass;
+b) on 2 February, if the blessing of candles is held;
+c) on the Greater and Lesser Litanies, if the Rogation Mass is to be said (n. 346).
+
+327. Whenever, in the rubrics or in a special indult, some Mass is given as a votive Mass of some class, it is to be arranged according to the norms and privileges laid down for that class of votive Masses.
+
+### B) Votive Masses of the I class
+
+#### I. Votive Masses of the I class in general
+
+328. By votive Mass of the I class is understood a votive Mass that is permitted to be celebrated on all liturgical days, except only those listed under nn. 1–8 in the table of precedence, the rule of n. 332 being kept.
+
+329. The votive Masses of the I class provided for by the general rubrics are:
+a) the Masses of the Dedication, in the act of the consecration of a church (nn. 331–334);
+b) sung Masses of the Most Holy Sacrament of the Eucharist, in the more solemn celebrations of a Eucharistic Congress (n. 335);
+c) sung Masses of the mysteries of the Lord, of the Blessed Virgin Mary, or of a Saint or Blessed, on the occasion of an extraordinary celebration (n. 340 a).
+
+330. The privileges of votive Masses of the I class are:
+a) they are said with Gloria and Credo;
+b) they exclude all commemorations that are not privileged, and the collect imperata by the local Ordinary;
+c) the prayer of an impeded votive Mass is added under a single conclusion to the prayer of the Mass of the current day, provided that a day listed under nn. 1, 2, 3 and 8 in the table of precedence does not occur;
+d) if they are sung, the solemn tone is used.
+
+#### II. The Masses of the Dedication in the act of the consecration of a church
+
+331. The consecration of churches, although by law it may be done on any day, is more fittingly done on Sundays and feast days. It is forbidden, however, on the vigil and feast of the Nativity of the Lord, on the feasts of the Epiphany and of the Ascension of the Lord and of Corpus Christi, on the days from the II Sunday of the Passion, or Palm Sunday, up to and including the Sunday of the Resurrection, on Whitsunday, and on the day of the Commemoration of All the Faithful Departed.
+
+332. The Mass of the Dedication in the act of the consecration of a church or oratory is part of the whole rite of consecration; it must therefore be celebrated whenever a church or oratory is consecrated, even on days on which the other votive Masses of the I class are forbidden.
+
+333. In the Mass of the Dedication in the act of the consecration of a church, the prayer of the Mystery or Saint in whose honour the church or oratory is consecrated is added under a single conclusion, and no other commemoration is admitted, not even a privileged one.
+
+334. Other Masses celebrated in the church or oratory on the day of consecration, after the rite is finished, may be said of the Dedication, as votive Masses of the I class.
+
+#### III. Masses at Eucharistic Congresses
+
+335. On each day of a diocesan, regional, national or international Eucharistic Congress, the principal Mass, provided it is sung, may be celebrated of the Most Holy Sacrament of the Eucharist, as a votive Mass of the I class.
+
+336. At the other public celebrations of the same Congresses, the Mass of the Most Holy Sacrament of the Eucharist may be celebrated as a votive Mass of the II class.
+
+337. Individual priests taking part in a Eucharistic Congress may celebrate the Mass of the Most Holy Sacrament of the Eucharist as a votive Mass of the III class.
+
+#### IV. Votive Masses at certain extraordinary celebrations
+
+338. The privileges given in this paragraph concern the Masses:
+a) in a triduum or octave celebrated in honour of some Saint or Blessed within the year of the canonization or beatification;
+b) in certain extraordinary celebrations carried on through a triduum or eight days, on the occasion, for example, of a centenary. Extraordinary celebrations in honour of the Blessed, however, are excluded.
+
+339. For holding the celebrations spoken of in the preceding number, a special indult of the Holy See is required.
+
+340. On each day of these celebrations there are permitted:
+a) a single sung Mass of the mystery of the Lord, or of the Blessed Virgin Mary, or of the Saint or Blessed in whose honour the celebrations are held, as a votive Mass of the I class;
+b) all low Masses, as above, as votive Masses of the II class.
+
+### C) Votive Masses of the II class
+
+#### I. Votive Masses of the II class in general
+
+341. By votive Mass of the II class is understood a votive Mass that is permitted to be celebrated on all liturgical days of the II, III and IV class. The Mass for a Bride and Bridegroom and the Mass of thanksgiving on the 25th or 50th anniversary of the celebration of a marriage, however, are forbidden on all Sundays.
+
+342. The votive Masses of the II class provided for by the general rubrics are:
+a) the Mass at the solemn blessing of a church or oratory, and at the consecration of an altar (n. 345);
+b) the Rogation Mass on the Greater as well as the Lesser Litanies (nn. 346–347);
+c) votive Masses on the occasion of the Forty Hours' Prayer or of another exposition of the Most Blessed Sacrament (nn. 348–355);
+d) the Masses of the external solemnity of feasts (nn. 356–361);
+e) the Mass on the day of the coronation of the Supreme Pontiff and on the anniversaries of the Pope and of the diocesan Bishop (nn. 362–365);
+f) the Mass for a grave and at the same time public cause (nn. 366–368);
+g) the Mass "For the spreading of the Faith" (n. 369);
+h) Masses on certain special occasions (nn. 370–372);
+i) votive Masses in shrines (nn. 373–377);
+l) the votive Mass for a Bride and Bridegroom and the Mass of thanksgiving on the 25th and 50th anniversary of the celebration of a marriage (nn. 378–382).
+
+343. The privileges of votive Masses of the II class are:
+a) they are said with Gloria, unless violet vestments are used; but without Credo, unless it is to be said by reason of a Sunday or an octave occurring;
+b) they admit only one commemoration, and exclude the collect imperata by the local Ordinary;
+c) the prayer of an impeded votive Mass is added, under a single conclusion, to the prayer of the Mass of the day, provided that a day listed under nn. 1, 2, 3 and 8 in the table of precedence does not occur, the rule of n. 380 being kept;
+d) if they are sung, the solemn tone is used.
+
+344. Votive Masses of the II class are governed by the general norms given in n. 343; what is proper to each Mass is given below.
+
+#### II. The votive Mass at the solemn blessing of a church or oratory, and at the consecration of an altar
+
+345. At the solemn blessing of a church or oratory, and at the consecration of an altar, after the rite is finished, the Mass of the Mystery or Saint in whose honour the church or oratory has been blessed, or the altar consecrated, is said as a votive Mass of the II class.
+
+#### III. The Rogation Mass on the Greater and Lesser Litanies
+
+346. On the Greater as well as the Lesser Litanies (nn. 80–90), in churches in which the procession is held or, by order of the local Ordinary, special supplications are celebrated (n. 83), the Rogation Mass is said as a votive Mass of the II class (cf. n. 86).
+
+347. The Rogation Mass, or the Mass of the day that takes the place of the impeded votive Mass, is held as part of the whole liturgical action, and is as a rule said after the procession, or the other special supplications, are finished.
+
+#### IV. Votive Masses on the occasion of the Forty Hours' Prayer or of another exposition of the Most Blessed Sacrament
+
+348. For the exposition and reposition of the Most Blessed Sacrament for the Forty Hours' Prayer, whether continuous or interrupted, the Mass of the Most Holy Sacrament of the Eucharist is celebrated, sung, at the altar of exposition itself, as a votive Mass of the II class.
+
+349. On the middle day of the exposition, at an altar where the Most Blessed Sacrament is not exposed, there may be celebrated, sung, as a votive Mass of the II class, either the Mass of the Most Holy Sacrament of the Eucharist or another votive Mass suited to the special needs of the place.
+
+350. On days on which votive Masses of the IV class are permitted by the rubrics, it is fitting that the Masses celebrated in a church in which the Forty Hours' Prayer is being held be of the Most Holy Sacrament of the Eucharist.
+
+351. On the Commemoration of All the Faithful Departed:
+a) the exposition of the Most Blessed Sacrament is to follow, and the reposition to precede, the sung or principal Mass;
+b) during the exposition, the Masses of the Office of the day are said in violet vestments and away from the altar of exposition.
+
+352. On 2 February, on Ash Wednesday and on the II Sunday of the Passion, or Palm Sunday, if the blessing of candles, or of ashes or of palms respectively, is held, the Most Blessed Sacrament exposed for the Forty Hours' adoration is, during the blessing and procession or the imposition of ashes, either moved to another altar at which the adoration can continue without harm to the devotion of the faithful, or put back, the adoration being resumed when the blessing and procession or the imposition of ashes with the Mass are finished. This is fittingly kept also on the Commemoration of All the Faithful Departed, for the principal Mass of the day and the absolution at the tomb that follows.
+
+353. For the exposition of the Most Blessed Sacrament for public adoration lasting through one day, the Mass of the Most Holy Sacrament of the Eucharist may be said as a votive Mass of the II class.
+
+354. But for the exposition of the Most Blessed Sacrament for public adoration lasting only some hours, the Mass of the day is said, without a commemoration of the Most Blessed Sacrament.
+On days, however, on which votive Masses of the IV class are permitted, the Mass of the Most Holy Sacrament of the Eucharist is more fittingly said.
+
+355. In Masses celebrated by indult at the altar of exposition during the adoration, the prayer of the Most Holy Sacrament of the Eucharist is added under a single conclusion, provided that it is not a Sunday and that the Office, Mass or a commemoration is not of Christ the Lord.
+
+#### V. Votive Masses on the external solemnity of feasts
+
+356. By the external solemnity of a feast is understood the celebration of that feast without the Office, for the good of the faithful, either on the day on which the feast is impeded, or on the Sunday when the feast itself falls within the week, or on another appointed day.
+
+357. An external solemnity belongs to a feast either by the law itself or is granted by special indult.
+
+358. An external solemnity belongs by the law itself only to:
+a) the feast of the Most Sacred Heart of Jesus, on the III Sunday after Pentecost;
+b) the feast of the Blessed Virgin Mary of the Rosary, on the first Sunday of October;
+c) feasts of the I or II class that are joined to some special liturgical action, if that liturgical action is transferred to the Sunday with the approval of the Holy See, for that Mass only which is celebrated together with the said liturgical action;
+d) the feast of the principal Patron, duly constituted;
+e) the anniversary of the Dedication of one's own church;
+f) the feast of the Title of one's own church;
+g) the feast of the Title of an Order or Congregation;
+h) the feast of the holy Founder of an Order or Congregation;
+i) feasts of the I and II class that are celebrated with a special gathering of the people, of which the local Ordinary is the judge.
+
+359. An external solemnity, if it belongs by the law itself, and unless something else is laid down above in n. 358 for certain external solemnities, may be held either on the very day on which the feast is impeded, or on the Sunday immediately before or immediately after the impeded Office of the feast, according to the rubrics. If it is granted by special indult, the external solemnity is assigned to a fixed day.
+
+360. Of the feast whose external solemnity is held, one sung Mass and another low Mass, or two low Masses, may be celebrated as votive Masses of the II class, except the case spoken of in n. 358 c.
+
+361. External solemnities already granted by special indult to certain dioceses, churches or religious families remain in force, with this restriction, however: that they are forbidden on liturgical days of the I class, and that never more than two Masses of the same solemnity may be celebrated.
+
+#### VI. The votive Mass on the day of the coronation of the Supreme Pontiff and on the anniversaries of the Pope and of the diocesan Bishop
+
+362. On the day of the coronation of the Supreme Pontiff; on the anniversary of the coronation of the Supreme Pontiff; and on the anniversary of the election, or consecration, or translation of the diocesan Bishop (once, that is, on a day to be chosen by the Bishop himself), the proper votive Mass is said for the conventual Mass in cathedral and collegiate churches, in the manner of a votive Mass of the II class.
+
+363. If this votive Mass is impeded, the following is to be observed:
+a) if the anniversary of the coronation of the Supreme Pontiff is perpetually impeded for the universal Church, or if the anniversary of the Bishop is perpetually impeded for the whole diocese, it is fixedly reassigned to the nearest day that is likewise not impeded. The anniversary of the diocesan Bishop is reassigned in the same way if the day of the coronation of the Supreme Pontiff or its anniversary falls on the same day;
+b) if they are only accidentally impeded by a day listed under nn. 1, 2, 3 and 8 in the table of precedence, they are transferred to the nearest day that is not of the I class.
+
+364. On the same days listed above in n. 362, in all churches and in all Masses except those of the dead, the prayer for the Pope or for the Bishop is added, as given below in n. 449. This prayer, however, is transferred whenever the votive Mass is transferred in cathedral and collegiate churches.
+
+365. One Mass "On the anniversary of the coronation of the Pope" is permitted, with the consent of the local Ordinary, as a votive Mass of the II class, in each church, on the day on which special celebrations are held in honour of the Supreme Pontiff.
+
+#### VII. The votive Mass for a grave and at the same time public cause
+
+366. By votive Mass for a grave and at the same time public cause is understood a Mass which, by order or with the consent of the local Ordinary, is celebrated with a gathering of the people for some grave need or spiritual or temporal benefit that affects the community or a notable part of it.
+
+367. The votive Mass for a grave cause is a single one in each church; the Mass taken is the one suited to the need, or failing that the "Mass for any need", according to what is given above in n. 316.
+
+368. When a grave need or public calamity occurs and there is no time to approach the local Ordinary, the parish priest may appoint the votive Mass, as above in n. 366, in his parish.
+
+#### VIII. The Mass "For the spreading of the Faith"
+
+369. One Mass "For the spreading of the Faith" is permitted to be celebrated, as a votive Mass of the II class, in each church on the day on which special celebrations are held for the Missions, and on the occasion of a missionary Congress.
+
+#### IX. Votive Masses on certain special occasions
+
+370. The Masses treated in this paragraph concern special celebrations proper to certain particular groups or to a part only of the faithful. Such special celebrations are:
+a) for parishes: the beginning and end of a holy Mission to the people; the greater jubilees of the parish, and of the parish priest or of another priest living in the parish; extraordinary solemn celebrations, and the like;
+b) for schools, colleges, seminaries and other institutions of this kind: the beginning and end of the school year; extraordinary jubilees, such as the fiftieth or hundredth anniversary of their foundation;
+c) for religious houses: the solemnities of clothing or profession; the beginning and end of a general or provincial Chapter; the greater jubilees of the institute, the province or the house; the twenty-fifth or fiftieth anniversary of the profession or priestly ordination of members;
+d) for various groups, such as confraternities, pious societies, professional unions and the like: annual general meetings; extraordinary meetings of several groups of the same kind; greater jubilees and the like;
+e) for retreat houses: the beginning and end of a course of retreats or of an extraordinary meeting;
+f) for hospitals, barracks, prisons and similar institutions: extraordinary religious celebrations, and other festivities to be celebrated in an extraordinary way or at an extraordinary time.
+
+371. Such a Mass, a single one for each occasion, is a votive Mass of the II class, and is celebrated by order or with the consent of the respective Ordinary.
+
+372. The Mass to be celebrated on these occasions is to be chosen to suit the difference of the occasions: for example, of the Holy Spirit, for thanksgiving, of some mystery of the Lord, of the Blessed Virgin Mary, or of a Saint, or from among the votive Masses for various needs.
+
+#### X. Votive Masses in shrines
+
+373. By the name of shrine is meant a church or sacred building dedicated to the public exercise of divine worship which, for some special cause of devotion (for example, a sacred image venerated there, a relic laid up there, a miracle that God has worked there, a special indulgence to be gained there), is made by the faithful the goal of pilgrimages, to obtain graces or to fulfil vows.
+
+374. Votive Masses granted, or to be granted, by indult of the Holy See to shrines or other pious places are votive Masses of the II class.
+
+375. At all the altars of the shrine the votive Mass may be celebrated on each day on which votive Masses of the II class are permitted, but only by pilgrim priests, or whenever the Mass is said for the benefit of pilgrims.
+
+376. Likewise, in pious places, the votive Mass may be celebrated as a votive Mass of the II class by priests visiting the pious place.
+
+377. Apart from the cases listed in nn. 375 and 376, the votive Mass may be celebrated only as a votive Mass of the IV class.
+
+#### XI. The votive Mass "For a Bride and Bridegroom", and the Mass of thanksgiving on the 25th and 50th anniversary of the celebration of a marriage
+
+378. The votive Mass "For a Bride and Bridegroom", or at least its prayer in the Mass of the impeding day, is permitted whenever a wedding is celebrated, either outside the closed time, or even in the closed time if the local Ordinary, for a just cause, has permitted the solemn nuptial blessing.
+
+379. Besides the days on which votive Masses of the II class are forbidden, the Mass "For a Bride and Bridegroom" is forbidden also on Sundays, and whenever, according to n. 381 c, the nuptial blessing cannot be given.
+
+380. Whenever the Mass "For a Bride and Bridegroom" is forbidden, but not the nuptial blessing, the Mass of the Office of the day is said, to whose prayer the prayer of the impeded votive Mass is added under a single conclusion, even on those days on which, according to n. 343 c, the commemoration of an impeded votive Mass of the II class is forbidden; and in it the nuptial blessing is given in the usual way. But when both the Mass "For a Bride and Bridegroom" and the nuptial blessing are forbidden, the Mass together with the blessing may be transferred to a more suitable day that is not impeded, after the marriage has been celebrated.
+
+381. As regards the Mass "For a Bride and Bridegroom" and the nuptial blessing, the following is further to be observed:
+a) the nuptial blessing is inseparable from the Mass. It cannot therefore be given outside Mass except by Apostolic Indult, in which case it is to be given according to the formula found in the Roman Ritual, title VIII, chapter III;
+b) the nuptial blessing within Mass must be given by the priest who celebrates the Mass, even if another priest has assisted at the marriage;
+c) the nuptial blessing is left out if the bride and bridegroom are not present, and if both or either of them has already received the blessing; the custom, however, where it is in force, of giving the blessing if only the husband has received it is kept;
+d) on the Commemoration of All the Faithful Departed and in the Sacred Triduum, the votive Mass, its commemoration in the Mass of the day, and the nuptial blessing within Mass are all forbidden.
+
+382. For thanksgiving on the 25th or 50th anniversary of the celebration of a marriage, there may be said, as a votive Mass of the II class, either the Mass of the Most Holy Trinity or that of the Blessed Virgin Mary, with the prayer of thanksgiving added under a single conclusion with the first. When the Mass is finished, the prayers found in the Roman Ritual, title VIII, chapter VII, are said over the husband and wife.
+
+#### XII. Certain other votive Masses of the II class
+
+383. Besides the votive Masses of the II class listed in the preceding numbers, mention must be made of the low votive Masses permitted as votive Masses of the II class at the celebrations of a Eucharistic Congress (n. 336) and at certain extraordinary celebrations (n. 340 b).
+
+### D) Votive Masses of the III class
+
+384. By votive Mass of the III class is understood a votive Mass that may be celebrated on liturgical days of the III and IV class.
+
+385. The votive Masses of the III class provided for by the general rubrics are:
+a) one Mass of our Lord Jesus Christ, the supreme and eternal Priest, on the first Thursday or first Saturday of each month, in churches and oratories in which special exercises of devotion for the sanctification of the clergy are held on that day;
+b) two Masses of the Most Sacred Heart of Jesus, on the first Friday of each month, in churches and oratories in which special exercises of devotion in honour of the same Most Sacred Heart are held on that day;
+c) one Mass of the Immaculate Heart of the Blessed Virgin Mary, on the first Saturday of each month, in churches and oratories in which special exercises of devotion in honour of the same Immaculate Heart of the Blessed Virgin Mary are held on that day.
+To these must be added the Mass of the Most Holy Sacrament of the Eucharist, permitted to individual priests on the days of a Eucharistic Congress (n. 337).
+
+386. Votive Masses of the III class are arranged in this way:
+a) they are said with Gloria, but always without Credo;
+b) they admit two commemorations, or one commemoration and the collect imperata by the local Ordinary;
+c) if they are sung, the solemn tone is used;
+d) whenever they are forbidden, they are not commemorated in the Mass of the day.
+
+### E) Votive Masses of the IV class
+
+387. A votive Mass of the IV class is a votive Mass that may be celebrated only on liturgical days of the IV class.
+
+388. For a votive Mass of the IV class any Mass may be taken that is permitted by the rubrics as a votive Mass. A just cause, however, is required, namely the need, benefit or devotion of the celebrating priest or of the faithful.
+
+389. In arranging a votive Mass of the IV class, the following is to be observed:
+a) Gloria is not said, except in Masses of the Angels, on any day, and in Masses of the Blessed Virgin Mary on Saturday;
+b) besides the prayer of the Mass, two other prayers may be said, among which are to be counted the commemorations of the Office of the day or occurring in the Office of the day, the collect imperata by the local Ordinary, or a votive prayer;
+c) the Credo is always left out;
+d) if they are sung, the ferial tone is used.
+
+## VII. Masses of the dead
+
+### A) Masses of the dead in general
+
+390. The Masses for the dead that are celebrated on the Commemoration of All the Faithful Departed are according to the order of the Office; all other Masses for the dead are outside the order of the Office.
+
+391. In Masses of the dead no commemoration is made of the Office of the current day.
+
+392. Masses of the dead are of the I, II, III or IV class; each is treated in the following numbers.
+
+393. Any Mass of the dead, even a funeral Mass, is forbidden:
+a) in churches and oratories where, for any reason, there is exposition of the Most Blessed Sacrament, for the whole time of the exposition. The Masses on the day of the Commemoration of All the Faithful Departed (n. 352) are excepted;
+b) in churches that have only one Mass, whenever the duty of a conventual Mass presses which cannot be satisfied by another priest, unless the conventual Mass itself must or may be said for the dead;
+c) in churches that have only one Mass, on 2 February and on Ash Wednesday, if the blessing of candles or of ashes respectively is held; and on the Greater and Lesser Litanies, if the Rogation Mass is to be said.
+
+394. The first of the Masses given for the Commemoration of All the Faithful Departed, with the proper prayers assigned in the Missal among the various prayers for the dead, is taken:
+a) for a deceased Supreme Pontiff, Cardinals, Bishops and Priests, in all Masses of the I, II and III class;
+b) on the anniversaries of all the deceased of an Order or clerical Congregation.
+
+395. The Mass entitled "On the day of the death or burial of a deceased person" is said for the dead who are not priests:
+a) at the funeral Mass;
+b) in Masses for the day of death;
+c) in Masses after news of the death has been received;
+d) at the final burial of the deceased;
+e) on the third, seventh and thirtieth day, with the proper prayers, however.
+
+396. The Mass entitled "On the anniversary of the dead" is taken on the anniversaries of the dead who are not priests.
+
+397. The "daily" Mass is taken for all the dead of every order or rank, outside the days listed above.
+
+398. As regards the prayers in Masses of the dead, the following is to be observed:
+a) all Masses of the dead, sung or low, are of themselves said with a single prayer, unless an imperata prayer for the dead must be added according to n. 458, or a votive prayer for the dead may be added according to n. 464;
+b) in Masses of the dead of the IV class, if they are applied for certain dead, the suitable prayer is said, as in the Missal among the various prayers for the dead; if they are applied for the dead in general, or the intention is not known, the prayer Fidelium is said;
+c) in Masses of the dead any prayer that is not for the dead is forbidden.
+
+399. The sequence Dies irae:
+a) must be said only in Masses of the dead of the I class. On the Commemoration of All the Faithful Departed, however, when one celebrates three Masses without a break, he must say the sequence only in the principal Mass, otherwise in the first Mass; in the other Masses, unless they are sung, he may leave it out;
+b) may be left out in Masses of the dead of the II, III and IV class.
+
+400. Any Mass of the dead may be either sung or low.
+
+401. The absolution over the body or over the tomb:
+a) must be made after the funeral Mass;
+b) may be made after the other Masses of the dead;
+c) may be made, for a reasonable cause, even after Masses that are not of the dead.
+
+### B) Masses of the dead of the I class
+
+#### I. Masses of the dead of the I class in general
+
+402. The Masses of the dead of the I class are:
+a) the Masses on the day of the Commemoration of All the Faithful Departed;
+b) the funeral Mass.
+
+#### II. The Masses on the day of the Commemoration of All the Faithful Departed
+
+403. On the day of the Commemoration of All the Faithful Departed every priest may celebrate three Masses, as in the Missal on that day.
+
+404. In saying the Masses of this day, the following is to be observed:
+a) one who celebrates only one Mass uses the first; one who celebrates two, the first and the second;
+b) one who celebrates a sung or conventual Mass uses the first, with leave to anticipate the second and third;
+c) one who celebrates several sung Masses, in different churches, must always use the first;
+d) but if several sung Masses are celebrated in the same church, the first is to be used first, then the second, and lastly the third.
+
+#### III. The funeral Mass
+
+405. By funeral Mass is understood the single Mass for the dead which is directly joined to the funeral rites of some deceased person. This Mass of itself is to be celebrated with the body present; it may, however, for a reasonable cause, be celebrated also when the body is absent or already buried.
+
+406. The funeral Mass is forbidden:
+a) on the days listed under nn. 1, 2, 3, 4, 5 and 6 in the table of precedence;
+b) on feast days of obligation among the feasts included under n. 11 in the table of precedence;
+c) on the anniversary of the Dedication and on the feast of the Title of the church in which the funeral is held;
+d) on the feast of the principal Patron of the town or city;
+e) on the feast of the Title and of the holy Founder of the Order or Congregation to which the church in which the funeral is held belongs.
+
+407. If the Office of some feast spoken of in n. 406 is, according to the rubrics, to be accidentally transferred to another day, the funeral Mass is forbidden on the day on which the feast is impeded and permitted on the day to which the Office is transferred; but if the external solemnity of some feast is held on a Sunday, the funeral Mass is forbidden on the day on which the external solemnity is held, but not on the feast day.
+
+408. Whenever the funeral Mass is forbidden, or for a reasonable cause cannot be celebrated at the time of the funeral itself, it may be transferred to the nearest day that is likewise not impeded.
+
+409. On the Commemoration of All the Faithful Departed, the first Mass of the day is taken for the funeral Mass, with the prayers to be said for the respective deceased person at a funeral Mass. But if the first Mass is celebrated for the Office of the day, the second, or failing that the third, is taken for the funeral Mass.
+
+### C) Masses of the dead of the II class
+
+#### I. Masses of the dead of the II class in general
+
+410. The Masses of the dead of the II class are:
+a) the Masses for the day of death;
+b) the Mass after news of the death has been received;
+c) the Mass at the final burial of the deceased.
+
+411. All Masses of the dead of the II class are said as on the day of death; they are permitted, however, provided that:
+a) they are applied for the deceased person himself;
+b) a liturgical day of the I class or any Sunday does not occur.
+If the Mass for the day of death is said beyond the eighth day from the day of the death or burial of the deceased, the word hodie is left out in the prayer and postcommunion.
+
+#### II. The Masses for the day of death
+
+412. By "Masses for the day of death" are understood the Masses that are celebrated for some deceased person from the day of death until the day of burial:
+a) either in the private oratory of the deceased, provided that the body is physically present in the house;
+b) or in a church or oratory of the place where the deceased died, is buried, or had his domicile;
+c) or in the church or oratory in which the funeral Mass is celebrated, even if separated from the funeral of the deceased.
+
+#### III. The Mass after news of the death has been received
+
+413. By "Mass after news of the death has been received" is understood the single Mass that may be said for some deceased person in any church or oratory, on a more suitable day after news of the death has been received.
+
+#### IV. The Mass at the final burial of the deceased
+
+414. By Mass at the final burial of the deceased is understood the single Mass that may be said in a church or oratory of the place to which the body of the deceased, already buried, is brought for its definitive burial, on the very day of that definitive burial.
+
+### D) Masses of the dead of the III class
+
+#### I. Masses of the dead of the III class in general
+
+415. The Masses of the dead of the III class are:
+a) the Mass on the third, seventh and thirtieth day from the death or burial of the deceased;
+b) the Mass "on the anniversary";
+c) Masses of the dead in the churches and chapels of a cemetery;
+d) Masses of the dead within the eight days after the Commemoration of All the Faithful Departed.
+
+416. Masses of the dead of the III class are forbidden on liturgical days of the I and II class, and the formula given below for each Mass is used, unless, according to n. 394, the first of the Masses given for the Commemoration of All the Faithful Departed is to be taken.
+
+#### II. The Mass on the third, seventh and thirtieth day from death or burial
+
+417. On the third, seventh and thirtieth day, counting from the death or burial of the deceased, a single Mass, as on the day of death, may be said for the deceased person in any church or oratory, with the proper prayers found at the end of this Mass. Whenever this Mass is impeded by the rubrics, it may be transferred to the nearest day that is likewise not impeded. There may be several such Masses on days on which Masses of the dead of the IV class are permitted.
+
+#### III. The Mass "on the anniversary"
+
+418. An anniversary in the strict sense is understood as the yearly return of the day of the death or burial of some deceased person; in the wide sense it is understood either as an anniversary to be celebrated once a year by reason of a foundation, outside the day of death or burial, or as a celebration held for all the deceased of some group, likewise once a year, on a day fixed either by foundation or by the custom of the group, or to be fixed by the group or by the celebrating priest.
+
+419. On these days, in any church or oratory, one Mass is permitted, which is to be said as on an anniversary; and whenever it is forbidden by the rubrics, it may be transferred to the nearest day that is likewise not impeded. There may be several such Masses on days on which Masses of the dead of the IV class are permitted.
+
+#### IV. Masses in the churches and chapels of a cemetery
+
+420. By church or chapel of a cemetery is understood:
+a) the principal church or public oratory of a cemetery in which bodies are actually being buried, provided that such a church or oratory has no choir duty or care of souls attached;
+b) the chapel of some particular burial place duly erected within the bounds of the cemetery.
+
+421. Masses celebrated in these places, provided they are applied for the dead, may be said de requie, using the "daily Mass" with a suitable prayer.
+
+#### V. Masses of the dead within the eight days of the Commemoration of All the Faithful Departed
+
+422. Within the eight days counted from the day of the Commemoration of All the Faithful Departed inclusive, all Masses applied for all or for certain of the dead may be said de requie, using the "daily" Mass with a suitable prayer.
+
+### E) Masses of the dead of the IV class, or "daily" Masses
+
+423. The Masses of the dead of the IV class are the other "daily" Masses of the dead, which may be celebrated in place of the Mass corresponding to the Office of the day, only on ferias of the IV class, outside Christmastide. It is most fitting that these Masses of the dead of the IV class be said only when they are really applied for the dead, either in general or for certain named persons.
+
+## VIII. The various parts of the Mass
+
+### A) The psalm Iudica me, Deus, the confession and the incensing of the altar
+
+424. The psalm Iudica me, Deus with its antiphon, and the confession with the absolution, are said before the steps of the altar in every Mass, sung or low; they are left out, however, together with the following versicles and the prayers Aufer a nobis and Oramus te, Domine, in:
+a) the Mass of the feast of the Purification of the Blessed Virgin Mary that follows the blessing and procession of candles;
+b) the Mass of Ash Wednesday that is said after the blessing and imposition of ashes;
+c) the Mass of the II Sunday of the Passion, or Palm Sunday, that follows the blessing and procession of palms;
+d) the Mass of the Easter Vigil;
+e) the Rogation Mass that follows the procession of the Greater or Lesser Litanies;
+f) certain Masses that follow certain consecrations, according to the rubrics of the Roman Pontifical.
+
+425. The psalm Iudica me, Deus is left out:
+a) in Masses of the season from the I Sunday of the Passion up to Thursday of the Lord's Supper;
+b) in Masses of the dead.
+
+426. The incensings that must be made at a solemn Mass may also be made at all sung Masses.
+
+### B) The antiphon at the Introit, and the Kyrie, eleison
+
+427. At the Introit the antiphon is said with a verse of a psalm and the Gloria Patri; and when these are finished the antiphon is repeated.
+The antiphon at the Introit with psalm and Gloria Patri is lacking, however, in the Mass of the Easter Vigil.
+
+428. The Gloria Patri at the Introit is left out in Masses of the season from the I Sunday of the Passion up to Thursday of the Lord's Supper, and in Masses of the dead.
+
+429. In Paschaltide a double Alleluia is added to the antiphon at the Introit, unless it is already there. On the other hand, in any antiphon at the Introit, the Alleluia is left out whenever the Mass is said outside Paschaltide, unless indicated otherwise in certain Masses.
+
+430. Kyrie, eleison is said nine times after the antiphon at the Introit has been repeated, that is, Kyrie, eleison three times, Christe, eleison three times, and Kyrie, eleison three times.
+
+### C) The hymn Gloria in excelsis
+
+431. The hymn Gloria in excelsis is said:
+a) in Masses that correspond to the Office of the day, whenever the hymn Te Deum has been said at Matins;
+b) in the festive Masses spoken of in n. 302;
+c) in the Masses of Thursday of the Lord's Supper and in the Mass of the Easter Vigil;
+d) in votive Masses of the I, II and III class, unless violet vestments are used;
+e) in votive Masses of the IV class of the Angels, on any day, and of the Blessed Virgin Mary when celebrated on Saturday.
+
+432. The hymn Gloria in excelsis is left out:
+a) in Masses that correspond to the Office of the day, when the hymn Te Deum is left out at Matins;
+b) in all Masses in which violet vestments are used;
+c) in votive Masses of the IV class, except those spoken of in n. 431 e;
+d) in Masses of the dead.
+
+### D) The prayers
+
+#### I. The prayers in general
+
+433. By the prayers of the Mass are to be understood:
+a) the prayer of the Mass being celebrated;
+b) the prayers of a commemorated Office and of any commemoration occurring;
+c) other prayers prescribed by the rubrics (nn. 447–453);
+d) the prayer imperata by the local Ordinary (nn. 454–460);
+e) the votive prayer, which may be said on certain liturgical days at the choice of the celebrating priest (nn. 461–465).
+
+434. In the number of prayers laid down for each liturgical day are included the prayer of the Mass and the commemorations, as well as the other prayers, whether prescribed by the rubrics, or imperata by the Ordinary, or votive. Accordingly, after the prayer of the Mass:
+a) on liturgical days of the I class, in votive Masses of the I class, and in sung Masses that are not conventual, no other prayer is admitted except a prayer to be said under a single conclusion and one privileged commemoration, the rule of n. 333 being kept;
+b) on Sundays of the II class no other prayer is admitted except the commemoration of a feast of the II class, which, however, is left out if a privileged commemoration is to be made;
+c) on other liturgical days of the II class, and in votive Masses of the II class, only one other prayer is admitted, namely either one privileged or one ordinary;
+d) on liturgical days of the III and IV class, and in votive Masses of the III and IV class, only two prayers are admitted.
+
+435. Any prayer that goes beyond the number laid down for each liturgical day is left out; the number of three prayers may certainly not be exceeded on any pretext.
+
+436. The proper prayer of the Mass is always said under its own conclusion, unless another prayer is to be joined to it under the same conclusion, as will be said below in nn. 444–445.
+
+437. Under a second conclusion are always said:
+a) the commemorations to be made;
+b) the prayer imperata by the local Ordinary;
+c) the votive prayer.
+
+438. If two prayers in the first or second part are composed of almost the same words, the later prayer:
+a) if it is of the season, is changed for another from the following Sunday or feria;
+b) if it is of a Saint, is changed for another from the same or a like Common;
+c) if it is an imperata prayer, is left out.
+
+439. In the prayers of a transferred or reassigned Office, the words hanc, or hodiernam, or praesentem diem, or the like, are not to be changed.
+
+440. Whenever the words Flectamus genua, Levate are to be said in the Missal, they are to be spoken by the deacon at a solemn Mass and by the celebrant at other Masses; and after Flectamus genua all, together with the celebrant, pray kneeling in silence for some space of time; when Levate has been said, all rise, and the celebrant says the prayer.
+
+441. As regards the kind and number of prayers in Masses of the dead, what is set out in n. 398 is to be kept.
+
+#### II. The prayers in Masses with several lessons
+
+442. In Masses with several lessons (nn. 467–468), the commemorations and other prayers are placed after the prayer that precedes the last lesson, or epistle; and only this prayer is counted in determining the number of prayers.
+
+443. To commemorate a feria whose Mass has several lessons, the first prayer is taken, namely the one said at Lauds.
+
+#### III. Prayers to be said under a single conclusion with the prayer of the Mass
+
+444. Another prayer is added under a single conclusion to the prayer of the Mass only if it is:
+a) a ritual prayer (n. 447);
+b) the prayer of an impeded votive Mass of the I or II class (nn. 330 c, 343 c);
+c) another prayer expressly given or granted by the rubrics as to be said under a single conclusion with the prayer of the Mass (nn. 110, 355, 449, 451, 453).
+
+445. Under a single conclusion with the prayer of the Mass only one other prayer may be said. If, according to the rubrics, several prayers were to be said under a single conclusion with the prayer of the Mass, only one is kept, according to the order described above in n. 444; the others are left out.
+
+446. A prayer to be said under a single conclusion with the prayer of the Mass is counted as one with it, and is to be said also in sung Masses.
+
+#### IV. Ritual prayers
+
+447. By "ritual prayer" is understood a prayer to be said in a Mass that is joined to the following blessings or consecrations:
+a) the consecration of a Bishop;
+b) the conferring of sacred Orders;
+c) the blessing of an Abbot;
+d) the blessing of an Abbess;
+e) the blessing and consecration of Virgins;
+f) the blessing of a cemetery;
+g) the reconciliation of a church;
+h) the reconciliation of a cemetery.
+These prayers, which are found among the votive Masses for various needs, are always to be added, under a single conclusion, to the prayer of the Mass.
+
+448. In Masses in which a ritual prayer is added, all other prayers are excluded, except privileged commemorations.
+
+#### V. The prayers on the day of the coronation of the Supreme Pontiff and on the anniversaries of the Pope and of the diocesan Bishop
+
+449. On the day of the coronation of the Supreme Pontiff and on its anniversary, and on the anniversary of the election, or consecration, or translation of the diocesan Bishop (once, that is, on a day to be chosen by the Bishop himself), in all Masses except those of the dead, the prayer for the Pope or for the Bishop is added under a single conclusion with the prayer of the Mass, provided that a liturgical day listed under nn. 1, 2, 3 and 8 in the table of precedence does not occur (cf. n. 363).
+
+450. Whenever it is impeded, the prayer for the Pope or for the Bishop is transferred to the nearest day that is likewise not impeded, in the same way as the conventual Mass for these anniversaries is transferred in cathedral and collegiate churches (n. 364).
+
+#### VI. The prayer of the priest for himself on the anniversary of his own priestly Ordination
+
+451. On the anniversary of his own priestly Ordination, any priest may add the prayer for himself to the prayer of the Mass under a single conclusion, provided that a liturgical day listed under nn. 1, 2, 3 and 8 in the table of precedence does not occur.
+
+452. Whenever it is impeded, the prayer of the priest for himself may be transferred to the nearest day that is likewise not impeded.
+
+#### VII. The prayer "For the spreading of the Faith"
+
+453. On the second-to-last Sunday of October, or on another appointed by the local Ordinary "for the Missions", in all Masses the prayer for the spreading of the Faith is added to the prayer of the Mass under a single conclusion, except on the days listed under nn. 1, 2, 3 and 8 in the table of precedence.
+
+#### VIII. The imperata prayer
+
+454. By imperata prayer is understood a prayer which the local Ordinary may order when a grave and public need or calamity occurs.
+
+455. Any prayer may be prescribed as imperata by the local Ordinary from the Masses that are permitted to be celebrated as votive Masses, or from the prayers for various needs, or from the Masses and prayers for the dead.
+
+456. It is most fitting that the local Ordinary should not impose the imperata prayer permanently, but only for a truly grave cause and for a span not exceeding the time of the real need.
+
+457. The imperata prayer:
+a) may be only one;
+b) must be said by all priests offering the Holy Sacrifice in the churches and oratories, even exempt ones, of the diocese;
+c) is never said under a single conclusion with the prayer of the Mass, but after the privileged commemorations;
+d) is forbidden on all liturgical days of the I and II class, in votive Masses of the I and II class, in sung Masses, and whenever the privileged commemorations have filled the number laid down for each liturgical day.
+
+458. An imperata prayer for the dead is said only on ferias of the IV class, and in low votive Masses or Masses of the dead of the IV class.
+
+459. In a public calamity or need which by its nature lasts for a longer time (for example war, pestilence and the like), the local Ordinary may indeed impose a suitable imperata prayer for the whole time of the unhappy event; but this prayer:
+a) is said only on Mondays, Wednesdays and Fridays;
+b) is forbidden on the same days and in the Masses spoken of above in n. 457 d.
+
+460. When a more urgent, grave and public need or calamity occurs and there is no time to approach the local Ordinary, the parish priest may, within the bounds of his parish, even for exempt churches and oratories, appoint a suitable prayer to be said for three consecutive days. This prayer is forbidden on the same days and in the same Masses as the prayer imperata by the local Ordinary (n. 457 d); and that prayer, if it were to be said, is left out.
+
+#### IX. The votive prayer
+
+461. Any priest may add one prayer at his choice in all low Masses that are not conventual on liturgical days of the IV class.
+
+462. The votive prayer may be chosen either from the Masses that are permitted to be celebrated as votive Masses, or from the prayers for various needs, or from the Masses and prayers for the dead.
+
+463. This prayer is put in the last place, after the other prayers; but it must not go beyond the number of three prayers.
+
+464. A votive prayer for the dead may be added in low Masses of the dead of the IV class that are not conventual.
+
+465. In the prayer A cunctis there may be named either the Titular of one's own church, or any principal Patron, or the Founder or Title of an Order or Congregation. For the rest, the rubrics found in the Missal for this prayer are to be kept.
+
+### E) The lessons and the other parts up to the Gospel
+
+466. After the prayers the Epistle is said; when it is finished, the answer is Deo gratias.
+
+467. One lesson is put before the Epistle:
+a) on the Ember Wednesdays;
+b) on the Wednesday of the IV week of Lent;
+c) on Wednesday of Holy Week.
+At the end of this lesson the answer is Deo gratias.
+
+468. Five lessons are put before the Epistle on the Ember Saturdays; and at the end of each lesson, except after the lesson of the prophet Daniel, the answer is Deo gratias.
+In conventual Masses, and in Masses in which sacred Orders are conferred, all the lessons with their prayers and verses must always be said; in other Masses, sung or low, there may be said only the first prayer, which corresponds to the Office, with Flectamus genua if it is to be said, and the first lesson with its verses; then, after Dominus vobiscum, Et cum spiritu tuo and Oremus have been said in the usual way, the second prayer without Flectamus genua, followed by any other commemorations that occur; and, the following lessons with their verses and prayers being left out, the last lesson, or epistle, is added at once, with the tract that follows and, on the Saturday after Pentecost, with the sequence.
+
+469. After the Epistle the gradual and the Alleluia with its verses, or the tract, are said, as given in its place in the Missal.
+
+470. The sequence is said before the last Alleluia or after the tract. It is left out in votive Masses. As regards the sequence Dies irae, the norms set out in n. 399 are to be kept.
+
+471. At the beginning of the Gospel Dominus vobiscum is said, to which the answer is Et cum spiritu tuo; then: Sequentia (or Initium) sancti Evangelii secundum N., to which the answer is Gloria tibi, Domine; and at the end the answer is Laus tibi, Christe.
+
+472. In Holy Week, before the reading of the history of the Passion of the Lord, Dominus vobiscum is not said, nor Sequentia sancti Evangelii, Gloria tibi, Domine, but Passio Domini nostri Iesu Christi secundum N.; and at the end Laus tibi, Christe is not answered.
+
+473. In sung Masses, all the things that the deacon or subdeacon or lector sings or reads by virtue of his own office are left out by the celebrant.
+
+474. After the Gospel, above all on Sundays and feast days of obligation, a short homily to the people is to be given as occasion allows. The homily, if it is given by a priest other than the celebrant, is not to be laid over the celebration of the Mass, hindering the participation of the faithful; in this case, therefore, the celebration of the Mass is to be interrupted, and resumed only when the homily is finished.
+
+### F) The Creed
+
+475. After the Gospel or homily the Creed is said:
+a) on every Sunday, even if its Office gives way to some feast, or a votive Mass of the II class is celebrated;
+b) on feasts of the I class and in votive Masses of the I class;
+c) on feasts of the II class of the Lord and of the Blessed Virgin Mary;
+d) through the octaves of the Nativity of the Lord, of Easter and of Pentecost, also on feasts that occur and in votive Masses;
+e) on the heavenly birthdays of the Apostles and Evangelists, and on the feasts of the Chair of St Peter and of St Barnabas, Apostle.
+
+476. The Creed is not said:
+a) in the Masses of the Chrism and of the Lord's Supper on Thursday of Holy Week, and in the Mass of the Easter Vigil;
+b) on feasts of the II class, except those listed above in n. 475 c and e;
+c) in votive Masses of the II class;
+d) in festive and votive Masses of the III and IV class;
+e) by reason of some commemoration occurring in the Mass;
+f) in Masses of the dead.
+
+### G) The antiphon at the Offertory and the secret prayers
+
+477. After the Creed or, if it is not to be said, after the Gospel or homily, Dominus vobiscum is said, to which the answer is Et cum spiritu tuo, and Oremus; then the antiphon at the Offertory, which is lacking only in the Mass of the Easter Vigil.
+
+478. In Paschaltide Alleluia is added to the antiphon at the Offertory, unless it is already there. An Alleluia that is sometimes found at the end of the antiphon at the Offertory outside Paschaltide is kept, however, except from Septuagesima to Easter.
+
+479. The offering of the host and chalice, and what follows, are done as in the Order of Mass.
+
+480. The "secret" prayer is said silently, without Dominus vobiscum and Oremus. As many secret prayers are said as prayers were said at the beginning of the Mass. They are said in the same order and concluded in the same way as the other prayers.
+
+481. The conclusion of the last secret prayer is said silently as far as the words Per omnia saecula saeculorum, which are spoken aloud.
+
+### H) The preface
+
+482. The preface said is the one proper to each Mass; failing that, the preface of the season is said, otherwise the common preface.
+
+483. No commemoration occurring in the Mass brings in its proper preface.
+
+484. The preface of the Nativity of the Lord is said:
+a) as proper, in the Masses of the Nativity of the Lord and of its octave day, and on the feast of the Purification of the Blessed Virgin Mary;
+b) as of the season, within the octave of the Nativity of the Lord, even in Masses that would otherwise have a proper preface, except those Masses that have a proper preface of the divine mysteries or Persons; and from 2 to 5 January.
+
+485. The preface of the Epiphany of the Lord is said:
+a) as proper, in the Masses of the feast of the Epiphany and of the Commemoration of the Baptism of our Lord Jesus Christ;
+b) as of the season, on the days from 7 to 13 January.
+
+486. The preface of Lent is said:
+a) as proper, in Masses of the season from Ash Wednesday up to the Saturday before the I Sunday of the Passion;
+b) as of the season, in the other Masses celebrated in the same season that have no proper preface.
+
+487. The preface of the holy Cross is said:
+a) as proper, in Masses of the season from the I Sunday of the Passion up to Thursday of the Lord's Supper; in festive as well as votive Masses of the holy Cross, of the Passion of the Lord and of the instruments of the Passion of the Lord, of the Most Precious Blood of our Lord Jesus Christ, and of the Most Holy Redeemer;
+b) as of the season, in all Masses from the I Sunday of the Passion up to Wednesday of Holy Week that have no proper preface.
+
+488. The preface of the Mass of the Chrism is said on Thursday of the Lord's Supper, in its own Mass.
+
+489. The Easter preface is said:
+a) as proper, in Masses of the season from the Mass of the Easter Vigil up to the vigil of the Ascension of the Lord;
+b) as of the season, in the other Masses celebrated in the same season that have no proper preface.
+
+490. The preface of the Ascension of the Lord is said:
+a) as proper, on the feast of the Ascension of the Lord;
+b) as of the season, in all Masses from the Friday after the Ascension up to the Friday before the vigil of Pentecost that have no proper preface.
+
+491. The preface of the Most Sacred Heart of Jesus is said in festive and votive Masses of the Most Sacred Heart of Jesus.
+
+492. The preface of our Lord Jesus Christ the King is said in festive and votive Masses of our Lord Jesus Christ the King.
+
+493. The preface of the Holy Spirit is said:
+a) as proper, in Masses of the season from the vigil of Pentecost up to the following Saturday, and in festive and votive Masses of the Holy Spirit;
+b) as of the season, in the other Masses celebrated in the same season that have no proper preface.
+
+494. The preface of the Most Holy Trinity is said:
+a) as proper, in the Masses of the feast and the votive Masses of the Most Holy Trinity;
+b) as of the season, on the Sundays of Advent and on all Sundays of the II class outside Christmastide and Paschaltide.
+
+495. The preface of the Blessed Virgin Mary is said in festive and votive Masses of the Blessed Virgin Mary, except on the feast of the Purification of the Blessed Virgin Mary.
+
+496. The preface of St Joseph is said in festive and votive Masses of St Joseph.
+
+497. The preface of the Apostles is said in festive and votive Masses of the Apostles and Evangelists.
+
+498. The common preface is said in Masses that have no proper preface and need not take the preface of the season.
+
+499. The preface of the dead is said in Masses of the dead.
+
+### I) The Canon of the Mass and the other parts up to the postcommunion
+
+500. After the preface and Sanctus the Canon of the Mass is said silently, as in the Order of Mass.
+
+501. Whenever the Communicantes, Hanc igitur and Qui pridie within the action happen to vary, this is noted in its place in the proper Masses. Within the octaves of the Nativity of the Lord, of Easter and of Pentecost, the proper Communicantes and Hanc igitur are said also in Masses that are not of the octave, even if they have a proper preface.
+
+502. The proper time for giving holy Communion to the faithful is within the Mass, after the Communion of the celebrating priest, who is himself to give it to those who ask, unless because of the great number of communicants it is fitting that he be helped by another priest or priests. It is altogether unseemly, however, that holy Communion be given by another priest at the same altar at which Mass is actually being celebrated, outside the proper time of Communion. Further, for a reasonable cause it is also permitted to give holy Communion immediately before or after Mass, and even outside Mass; in these cases the form prescribed in the Roman Ritual, title V, chapter II, nn. 1–10, is used.
+
+503. Whenever holy Communion is given within Mass, the celebrant, having received the most sacred Blood, leaving out the confession and absolution, but having said Ecce Agnus Dei and Domine, non sum dignus three times, goes at once to the giving of the holy Eucharist.
+
+504. When the Canon and everything else up to the Communion is finished, the antiphon at the Communion is said; at its end, in Paschaltide, Alleluia is added, unless it is already there. An Alleluia that is sometimes found at the end of this antiphon outside Paschaltide is kept, however, except from Septuagesima to Easter.
+
+505. The prayers after Communion are said in the same number, way and order as the prayers at the beginning of the Mass.
+
+506. In Masses of the ferias of Lent and Passiontide, except the Sacred Triduum, when the last prayer after Communion is finished, the Prayer over the people is added; it is always said under its own conclusion and is preceded by Oremus. Humiliate capita vestra Deo. This prayer is to be said even when three prayers after Communion have already gone before.
+
+### L) The conclusion of the Mass
+
+507. At the end of the Mass Ite, missa est is said, to which the answer is Deo gratias. However:
+a) in the evening Mass of the Lord's Supper, which is followed by the solemn reposition of the Most Blessed Sacrament, and in other Masses followed by some procession, Benedicamus Domino is said, to which the answer is Deo gratias;
+b) within the octave of Easter, in Masses of the season, a double Alleluia is added to Ite, missa est and to the Deo gratias that follows;
+c) in Masses of the dead Requiescant in pace is said, to which the answer is Amen.
+
+508. When the Placeat has been said, the blessing is given; it is left out only when Benedicamus Domino or Requiescant in pace has been said.
+
+509. For the last Gospel, in any Mass, the beginning of the Gospel according to John is taken as a rule. On the II Sunday of the Passion, or Palm Sunday, however, in all Masses that do not follow the blessing and procession of palms, the proper last Gospel is said.
+
+510. The last Gospel is left out altogether:
+a) in Masses in which Benedicamus Domino has been said, according to n. 507 a;
+b) on the feast of the Nativity of the Lord, at the third Mass;
+c) on the II Sunday of the Passion, or Palm Sunday, in the Mass that follows the blessing and procession of palms;
+d) in the Mass of the Easter Vigil;
+e) in Masses of the dead, when the absolution over the tomb follows;
+f) in certain Masses that follow certain consecrations, according to the rubrics of the Roman Pontifical.
+
+## IX. What is to be said aloud and what silently in the Mass
+
+511. At low Mass there are said aloud:
+a) the words In nomine Patris, etc.; the psalm Iudica me, Deus with its antiphon; the confession and what follows, up to and including Oremus; the prayers Aufer a nobis and Oramus te, Domine, however, are said silently;
+b) the antiphon at the Introit with its verse and Gloria Patri, and the Kyrie, eleison;
+c) the hymn Gloria in excelsis;
+d) Dominus vobiscum, Oremus, Flectamus genua – Levate, and the prayers;
+e) the lessons, epistle, gradual, tract, Alleluia with its verse, sequence and Gospel;
+f) the Creed;
+g) Dominus vobiscum, Oremus and the antiphon at the Offertory, and also the words Orate, fratres;
+h) the preface and the Sanctus – Benedictus;
+i) the words Nobis quoque peccatoribus; the Lord's Prayer with its preface; Per omnia saecula saeculorum and Pax Domini sit semper vobiscum; Agnus Dei, etc.; the words Domine, non sum dignus before the Communion of the celebrating priest; the formulas for the Communion of the faithful; the antiphon at the Communion; Dominus vobiscum and the postcommunions; and also the words Humiliate capita vestra Deo and the prayer over the people;
+l) Ite, missa est, or Benedicamus Domino, or Requiescant in pace; the blessing and the last Gospel.
+The rest is said silently.
+
+512. The priest must take the greatest care to speak what is to be said aloud distinctly and fittingly: not very hurriedly, so that he can attend to what he is reading, nor too slowly, so as not to weary the hearers; nor with too loud a voice, if he celebrates at a side altar, so as not to disturb others who may be celebrating in the same church at the time; nor so low that he cannot be heard by those around. What is to be said silently he is to pronounce so that he hears himself, and is not heard by those around.
+
+513. At a solemn Mass the celebrant:
+a) sings Dominus vobiscum whenever it occurs, except in the versicles after the confession; the prayers; Oremus before the antiphon at the Offertory; Per omnia saecula saeculorum with the preface; Per omnia saecula saeculorum with the Pater noster and its preface; Per omnia saecula saeculorum with the Pax Domini;
+b) intones the Gloria and Credo, when they are to be said;
+c) says aloud the formulas for the Communion of the faithful and the words of the blessing at the end of Mass;
+d) says in a suitable voice the parts to which the sacred ministers must answer;
+e) says silently the other things that are said aloud at low Mass;
+f) leaves out what is spoken by the sacred ministers or by the lector.
+
+514. At sung Masses, that is, without sacred ministers, the celebrant is bound to keep what has been said in the preceding number, and is further bound to sing the parts proper to the sacred ministers. The Epistle may be sung by a lector. But if it is not sung by a lector, it will be better that it be read without chant by the celebrant himself, who may, however, sing the epistle in the usual way.
+
+515. The solemn tone is used in the singing of the prayers, the preface and the Lord's Prayer:
+a) on Sundays;
+b) in festive Masses and in the Mass of the Office of Saint Mary on Saturday;
+c) on vigils of the I class;
+d) on Thursday of the Lord's Supper and in the Mass of the Easter Vigil;
+e) through the octaves;
+f) in votive Masses of the I, II and III class.
+
+516. The ferial tone, however, is used:
+a) on ferias;
+b) on vigils of the II and III class;
+c) in votive Masses of the IV class;
+d) in Masses of the dead.
+
+## X. The order of kneeling, sitting and standing at Mass
+
+517. At low Mass the celebrating priest genuflects:
+a) whenever it is noted, either in the Rite to be observed in celebrating Mass, or in the Order of Mass, or in the Proper of each Mass, that he must genuflect;
+b) when the Sacrament appears uncovered on the altar, whenever he comes to the middle of the altar or goes away from the middle.
+
+518. At sung Masses the celebrating priest genuflects:
+a) whenever he must genuflect at low Mass. But at words that are to be sung by others, he does not genuflect while he himself reads those words, but while they are sung by the ministers or by the choir, according to the rubrics;
+b) at the words Et incarnatus est in the Creed, however, the celebrating priest always genuflects when he recites these words; when they are sung, if he is not seated, he genuflects again; but if he is seated, he does not genuflect, but only bows his uncovered head deeply; except in the three Masses of the Nativity of the Lord and in the Mass of the Annunciation of the Blessed Virgin Mary, in which all kneel while these words are sung.
+
+519. The ministers, at sung Masses, always genuflect with the celebrating priest, except the subdeacon holding the book at the Gospel and the acolytes holding the candlesticks, who do not then genuflect. And when the deacon sings words at which a genuflection is to be made, he genuflects towards the book, and the celebrant and all the others towards the altar. At the Consecration, however, the ministers kneel on both knees.
+
+520. In choir, those who are not Prelates kneel at the confession with its psalm and at the blessing of the celebrant at the end of Mass.
+Prelates and Canons, however, bow their heads deeply at the blessing.
+
+521. Further, all, even Prelates, kneel in choir:
+a) at the Consecration;
+b) at the Communion of the faithful;
+c) in Masses of the ferias of Advent, Lent and Passiontide, of the Ember days of September, of vigils of the II and III class outside Paschaltide, and in Masses of the dead: at the prayers before the epistle, once Dominus vobiscum has been said; from the end of the Sanctus up to the Pater noster with its preface, exclusive; and at the prayers after Communion and over the people;
+d) whenever words that require a genuflection are sung by the ministers or by the choir.
+
+522. Likewise in choir all genuflect on one knee:
+a) while the celebrant recites the words of the Creed Et incarnatus est, etc.;
+b) while he says the words of the last Gospel Et Verbum caro factum est.
+
+523. At a solemn Mass the celebrant, between the deacon and subdeacon, may sit at the epistle side, near the altar, while the Kyrie, eleison, the Gloria in excelsis, the sequence and the Credo are sung; at other times he stands at the altar, or genuflects, as above. This holds also for a sung Mass.
+
+524. In choir, those who are actually singing do not sit; the others may sit:
+a) when the celebrant sits;
+b) while the lessons and the Epistle, the gradual, the tract and the Alleluia with its verse, and the sequence are sung;
+c) from the Offertory until the incensing of the choir or, if the choir is not incensed, until the preface;
+d) from the end of the Communion until the Dominus vobiscum before the postcommunion.
+At other times they stand or kneel, as above.
+
+## XI. The preparation of the altar for Mass
+
+525. The altar on which the most holy Sacrifice of the Mass is to be celebrated must be wholly of stone, duly consecrated; or at least it must have a stone table, or altar stone, likewise duly consecrated, large enough to hold the host and the greater part of the chalice; or also, by Apostolic Indult, an antimension, duly blessed.
+
+526. The altar is to be covered with three cloths, duly blessed, one of which is to be long enough to reach the ground at the sides.
+
+527. On the altar, in the middle, there is to be a Cross of fair size with the Crucifix, and the candlesticks required according to the kind of Mass, with lighted candles, on either side of it. The so-called "altar cards" are also to be set out, but only for the time of the Mass; and, at the epistle side, a cushion or stand on which the Missal is to rest.
+
+528. At the epistle side, on a table prepared for the purpose, are to be made ready the cruets of wine and water with a small basin and towel, a small bell, and the paten for the Communion of the faithful.
+
+529. Nothing at all is to be put on the altar that does not belong to the sacrifice of the Mass or to the adornment of the altar itself.
+
+530. The custom of lighting a candle near the altar from the Consecration to the Communion, where it is in force, is to be kept.

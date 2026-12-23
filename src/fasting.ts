@@ -9,7 +9,8 @@
  *  - Fast only: the other weekdays of Lent. On these, meat is allowed at the principal meal
  *    only: partial abstinence.
  *  - Neither on Sundays or holy days of obligation, except in Lent; a vigil that falls
- *    on a Sunday is not moved earlier. On Holy Saturday both end at noon.
+ *    on a Sunday is not moved earlier. On Holy Saturday both end at noon (can. 1252 § 4); from 1956 at
+ *    midnight (S.R.C., decree Maxima redemptionis, 16 Nov 1955, n. 10): the versions of 1955 and later.
  */
 
 export interface Fasting {
@@ -78,7 +79,10 @@ const daysBetween = (a: string, b: string) => Math.round((toUTC(b) - toUTC(a)) /
  * @param isEmberDay whether the day is an Ember day in the calendar being shown
  *   (taken from Divinum Officium's own title or commemorations: "Quattuor Temporum").
  */
-export function fasting(date: string, isEmberDay: boolean): Fasting {
+/** The versions under the Holy Week of 1955, whose Lenten fast lasts to midnight of Holy Saturday. */
+export const MIDNIGHT_VERSIONS = new Set(['1955', '1962', 'op1962', 'm1963', 'm1963b']);
+
+export function fasting(date: string, isEmberDay: boolean, { midnight = false } = {}): Fasting {
   const year = +date.slice(0, 4);
   const md = date.slice(5);
   const weekday = new Date(toUTC(date)).getUTCDay(); // 0 = Sunday
@@ -141,7 +145,7 @@ export function fasting(date: string, isEmberDay: boolean): Fasting {
     abstinence,
     partial: fast && !abstinence,
     reasons,
-    note: holySaturday ? 'until noon' : undefined,
+    note: holySaturday ? (midnight ? 'until midnight' : 'until noon') : undefined,
     required: { fast: fast && now.fast, abstinence: abstinence && now.abstinence },
   };
 }

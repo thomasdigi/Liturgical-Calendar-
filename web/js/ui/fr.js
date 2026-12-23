@@ -536,8 +536,8 @@ export default {
  "General Rubrics of the Roman Breviary (1960)": "Rubriques générales du Bréviaire romain (1960)",
  "General Rubrics of the Roman Missal (1960)": "Rubriques générales du Missel romain (1960)",
  "nn. {n}": "nos {n}",
- "The rubrics are given in English, the translation in Divinum Officium.": "Les rubriques sont données en anglais, dans la traduction de Divinum Officium.",
- "The 1960 rubrics (Code of Rubrics), in the English translation of Divinum Officium (from Seasoltz, The New Liturgy, 1966).": "Les rubriques de 1960 (Code des rubriques), dans la traduction anglaise de Divinum Officium (d’après Seasoltz, The New Liturgy, 1966).",
+ "The rubrics are given in English only.": "Les rubriques ne sont données qu’en anglais.",
+ "The 1960 rubrics (Code of Rubrics), in this site’s own English translation from the Latin of the Missal of 1962 and the Acta Apostolicae Sedis of 1960.": "Les rubriques de 1960 (Code des rubriques), dans la traduction anglaise propre à ce site, faite sur le latin du Missel de 1962 et des Acta Apostolicae Sedis de 1960.",
  "Masses of saints (Cum sanctissima)": "Messes des saints (Cum sanctissima)",
  "The feast of the day": "La fête du jour",
  "Commemorated today": "Commémorés aujourd’hui",
@@ -898,7 +898,7 @@ export default {
  "n. {n}": "n° {n}",
  "The whole chapter": "Le chapitre entier",
  "The rubric for this part": "La rubrique de cette partie",
- "English: Divinum Officium (from Seasoltz, The New Liturgy, 1966).": "Anglais : Divinum Officium (d’après Seasoltz, The New Liturgy, 1966).",
+ "English: this site’s own translation from the Latin.": "Anglais : traduction propre à ce site, faite sur le latin.",
  "Tour": "Visite",
  "{n} of {m}": "{n} sur {m}",
  "End tour": "Terminer la visite",
@@ -977,5 +977,6 @@ export default {
  "Premonstratensian rite": "Rite prémontré",
  "Menu, search and settings": "Menu, recherche et réglages",
  "The Martyrology is not read for this day.": "Le Martyrologe n’est pas lu pour ce jour.",
- "You are offline, and this page hasn’t been saved on this device.": "Vous êtes hors ligne, et cette page n’est pas enregistrée sur cet appareil."
+ "You are offline, and this page hasn’t been saved on this device.": "Vous êtes hors ligne, et cette page n’est pas enregistrée sur cet appareil.",
+ "until midnight": "jusqu’à minuit"
 };
