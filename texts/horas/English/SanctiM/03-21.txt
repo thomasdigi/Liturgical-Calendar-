@@ -1,0 +1,115 @@
+[Ant 2]
+Most holy * Confessor of the Lord, father and leader of monks, Benedict, intercede for our salvation and that of all.
+
+[Ant Laudes]
+There was a man * of venerable life, Benedict by grace and by name, who from his very boyhood had the heart of an old man, going beyond his years in his ways, and gave his mind to no pleasure.
+The blessed man Benedict * sought rather to suffer the ills of the world than its praises; to be wearied with labours for God rather than to be lifted up by the favours of this life.
+The glorious * Confessor of the Lord Benedict, leading the life of an Angel on earth, became a mirror of good works to the world: and therefore he now rejoices with Christ in heaven without end.
+The man of the Lord * Benedict was of peaceful countenance, adorned with angelic ways, and such brightness had grown about him that, though set on earth, he dwelt in heaven.
+The man of the Lord Benedict * was full of the spirit of all the just: may he intercede for all of the monastic profession.
+
+[Capitulum Laudes]
+!Eccl 50:6-7
+v. Behold a great Confessor, as the morning star in the midst of a cloud, and as the moon at the full, he shineth in his days. And as the sun when it shineth, so did he shine in the temple of God.
+$Deo gratias
+
+[Capitulum Nona]
+!Eccl 50:10-11,13-14
+v. As a massy vessel of gold, adorned with every precious stone. As an olive tree budding forth, and a cypress tree rearing itself on high. And about him was the ring of his brethren: as the cedar planted in mount Libanus, and as branches of palm trees, they stood round about him, and all the sons of Aaron in their glory.
+$Deo gratias
+
+[Capitulum Sexta]
+!Eccl 50:3-4
+v. In his days the wells of water flowed out, and they were filled as the sea above measure. He took care of his nation, and delivered it from destruction.
+$Deo gratias
+
+[Ant 1]
+Let all the throng * of the faithful exult for the glory of our kind Father Benedict; let the companies of monks above all rejoice, keeping his feast on earth, in whose company the Saints rejoice together in heaven.
+
+[Ant 3]
+Today * Saint Benedict, his disciples seeing it, went up to heaven by the straight path toward the East: today, with hands raised up, he breathed his last amid the words of prayer; today he was received in glory by the Angels.
+(sed tempore paschali nisi rubrica 1960)
+Saint Benedict, * his disciples seeing it, went up to heaven by the straight path toward the East: and with hands raised up he breathed his last amid the words of prayer: and he was received in glory by the Angels, alleluia.
+
+[Oratio_]
+Almighty, everlasting God, who on this day didst lift up to heaven thy most holy Confessor Benedict, set free from the prison of the flesh: † grant, we beseech thee, to thy servants keeping this feast the pardon of all their sins; * that they who rejoice with glad hearts in his glory may, by his intercession with thee, be joined with him also in merit.
+$Per Dominum
+
+[Responsory Vespera]
+R.br. Holy Father Benedict, * Intercede for us.
+R. Holy Father Benedict, * Intercede for us.
+V. That we may be made worthy of the promises of Christ.
+R. Intercede for us.
+&Gloria
+R. Holy Father Benedict, * Intercede for us.
+
+[Hymnus Laudes]
+v. Among the eternal crowns of the blessed,
+Which they hold, won in the sacred struggle,
+Thou shinest, bright with lofty merits,
+O Benedict!
+_
+A holy old age adorned thee as a boy,
+Pleasure took nothing of thee for itself,
+The flower of the world withered for thee,
+Thy mind lifted on high.
+_
+Hence, fleeing in haste, thou leavest country
+And parents, an eager dweller in the woods;
+Thou tamest the flesh, and, a stern scourger,
+Bringest it under to Christ.
+_
+Lest thou shouldst long keep safe thy hiding-place,
+Thy worthy works of holiness betray thee;
+Thy happy fame is spread through the world
+In swift flight.
+_
+Glory to the Father and to the begotten Son,
+And to thee, equal to them both for ever,
+Kindly Spirit, one God, for all
+The time of the world.
+Amen.
+
+[Hymnus Vespera]
+v. Let the citizens ring out with tuneful praises,
+Let the churches sing solemn hymns:
+On this day Benedict climbs the citadel
+(sed tempore paschali nisi rubrica 1960)
+Benedict in the golden citadel
+Of highest heaven.
+(sed tempore paschali nisi rubrica 1960)
+Of highest heaven rejoices.
+_
+He was passing his flowering years,
+When, a gentle boy, he left
+The home of his fathers, and hid alone,
+Shut in a silent cave.
+_
+Among nettles and stiff briars
+He overcame youth, the nurse of sins:
+Then he wrote down the fair lessons
+Of the blessed life.
+_
+The brazen image of foul Apollo,
+And the grove dedicated to Venus he cast down,
+And on the sacred mountain set up
+A chapel to the Baptist.
+_
+And now, abiding in happy heaven,
+Among the burning hosts of the Seraphim
+He watches, and refreshes with sweet dew
+The hearts of those who trust him.
+_
+Glory to the Father and to the begotten Son,
+And to thee, equal to them both for ever,
+Kindly Spirit, one God, for all
+The time of the world.
+Amen.
+
+[Oratio]
+@:Oratio_
+(sed tempore paschali nisi rubrica 1960 omittitur)
+@:OratioP
+
+[OratioP]
+@:Oratio_:s/on this day //
