@@ -1,0 +1,11 @@
+[Oratio]
+Ó Deus, que Vos dignastes dar à vossa Igreja o bem-aventurado Jerónimo, vosso Confessor, como Doutor máximo na exposição das Sagradas Escrituras: concedei-nos, Vos pedimos, que, pelo auxílio dos seus méritos, possamos com a vossa ajuda praticar o que ele ensinou pela palavra e pelo exemplo.
+$Per Dominum
+
+[Secreta]
+Concedei-nos, Senhor, Vos pedimos, pelos dons celestes, servir-Vos com espírito livre, para que as ofertas que trazemos, pela intercessão do bem-aventurado Jerónimo, vosso Confessor, nos obtenham remédio e glória.
+$Per Dominum
+
+[Postcommunio]
+Saciados com o alimento celeste, Vos pedimos, Senhor, que, pela intercessão do bem-aventurado Jerónimo, vosso Confessor, mereçamos alcançar a graça da vossa misericórdia.
+$Per Dominum
