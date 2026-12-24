@@ -55,7 +55,7 @@ function dropCommemorations(html: string): string {
 /**
  * Votive Masses of the 2nd, 3rd and 4th class have no Creed (1960 rubrics n. 476 c, d): Our Lady on
  * Saturday (4th), the Pope's anniversary (2nd, nn. 362 and 365), the First Friday and First Saturday
- * (3rd). DO's files for them carry "Credo" from its older rubrics. Only the Creed of a votive Mass of the
+ * (3rd); the Pope's and the Bishop's keep it on a Sunday, with a note (n. 475 a). DO's files for them carry "Credo" from its older rubrics. Only the Creed of a votive Mass of the
  * 1st class (n. 475 b), such as the Mass at the consecration of a church, is kept. Other versions are DO's.
  */
 const NO_CREDO_1960 = new Set(['bvm-advent', 'bvm-christmas', 'bvm-lent', 'bvm-easter', 'bvm-pentecost', 'pope', 'bishop', 'wedding-anniversary', 'first-friday', 'first-saturday']);
@@ -74,6 +74,9 @@ const NO_GLORIA_1962 = (id: string) => ['joseph', 'passion', 'propaganda'].inclu
 const OLD_ROMAN = new Set(['1570', '1906', '1939', '1954', '1955']);
 const OLD_PLAIN_VOTIVE = (id: string) => ['joseph', 'passion', 'propaganda'].includes(id) || (/^c\d/.test(id) && id !== 'c8');
 
+/** The Pope's and the Bishop's anniversary (II class) keep the Creed on a Sunday (1960 n. 475 a). */
+const SUNDAY_CREDO = { la: 'Credo dicitur tantum in dominica.', en: 'The Creed is said only on a Sunday.' };
+const SUNDAY_CREDO_IDS = new Set(['pope', 'bishop']);
 const SATURDAY_GLORIA = { la: 'Glória in excélsis dicitur tantum in sabbato.', en: 'The Gloria is said only on Saturday.' };
 
 const FERIA_NOTE = {
@@ -95,7 +98,12 @@ export async function buildVotiveMass(id: VotiveMassId, version: VersionId, lang
     // Gloria except in the Mass of the Angels (1960 rubrics n. 389; General Rubrics 1920, VIII 4 and XI).
     // DO adds both on some days (in Eastertide, or from a feast the Mass is taken from).
     if (m.group === 'week' || m.group === 'needs') page.sections = page.sections.filter((sec) => sec.heading.latin !== 'Credo' && ('gloria' in m || sec.heading.latin !== 'Gloria'));
-    if (version === '1962' && NO_CREDO_1960.has(id)) page.sections = page.sections.filter((sec) => sec.heading.latin !== 'Credo');
+    if (version === '1962' && SUNDAY_CREDO_IDS.has(id)) {
+      for (const sec of page.sections) if (sec.heading.latin === 'Credo') {
+        sec.latin = `<span class="rubric">${SUNDAY_CREDO.la}</span>`;
+        sec.vernacular = `<span class="rubric">${lang === 'en' ? SUNDAY_CREDO.en : SUNDAY_CREDO.la}</span>`;
+      }
+    } else if (version === '1962' && NO_CREDO_1960.has(id)) page.sections = page.sections.filter((sec) => sec.heading.latin !== 'Credo');
     if (version === '1962' && NO_GLORIA_1962(id)) page.sections = page.sections.filter((sec) => sec.heading.latin !== 'Gloria');
     if ((version === '1962' || OLD_ROMAN.has(version)) && id.startsWith('bvm-')) {
       for (const sec of page.sections) if (sec.heading.latin === 'Gloria') {

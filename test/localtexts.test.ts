@@ -4,6 +4,8 @@ import { afterAll, describe, expect, it } from 'vitest';
 import { parsePage } from '../src/parse.ts';
 import { renderPart } from '../src/render.ts';
 import { useLocalTexts } from '../scripts/localtexts.ts';
+import { readdirSync, readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 
 const vernacular = async (date: string, part: Parameters<typeof renderPart>[1], lang: Parameters<typeof renderPart>[3], votive?: string) =>
   parsePage(await renderPart(date, part, '1962', lang, 'general', 1, votive)).sections.map((s) => s.vernacular.replace(/<[^>]+>/g, '')).join(' ');
@@ -12,6 +14,7 @@ const CASES: [string, Parameters<typeof renderPart>[1], Parameters<typeof render
   ['2026-04-22', 'mass', 'es', undefined, 'constituirás príncipes'], // a section DO's file lacks
   ['2026-04-02', 'massFull', 'en', undefined, 'oil of unction'], // DO's English left in Latin
   ['2026-11-30', 'compline', 'fr', 'parvum', 'Créateur de toutes choses'], // with a reference (@Doxologies) inside
+  ['2027-03-26', 'mass', 'pt', undefined, 'destruístes a morte herdada do antigo pecado'], // Good Friday: DO's Portuguese is in English
 ];
 
 describe('our own texts', () => {
@@ -28,5 +31,24 @@ describe('our own texts', () => {
     const after = await vernacular('2026-04-22', 'mass', 'es');
     // Only the Alleluia changed: the Introit before it is the same.
     expect(after.slice(0, 200)).toBe(before.slice(0, 200));
+  });
+});
+
+// LocalTexts.pm reads only files named like Divinum Officium's (….txt), and a header line it
+// can't read is a section that never shows.
+describe('the files of our own texts (texts/)', () => {
+  const root = resolve(import.meta.dirname, '../texts');
+  const files = (readdirSync(root, { recursive: true, withFileTypes: true }) as any[])
+    .filter((d) => d.isFile()).map((d) => resolve(d.parentPath ?? d.path, d.name));
+  it('are all .txt files, as in Divinum Officium', () => {
+    const odd = files.filter((f) => !f.endsWith('.txt') && !f.endsWith('README.md') && !/\.dialog$/.test(f));
+    expect(odd.map((f) => f.slice(root.length + 1))).toEqual([]);
+  });
+  it('have well-formed section headers', () => {
+    const bad: string[] = [];
+    for (const f of files.filter((x) => x.endsWith('.txt')))
+      for (const l of readFileSync(f, 'utf8').split('\n'))
+        if (l.startsWith('[') && !/^\[[^\[\]]+\]\s*(\([^()]*\))?\s*$/.test(l)) bad.push(`${f.slice(root.length + 1)}: ${l}`);
+    expect(bad).toEqual([]);
   });
 });
