@@ -439,6 +439,10 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
   pl 1011; 1906 Office es 95, it 60. Most of the 1906 lines are the Holy Thursday, Good Friday and
   Holy Saturday rites (es, pl in English; fr has Latin in the French column on Holy Saturday);
   most of the 1955 ones are Candlemas.
+- 24 Dec 2026 — Printing (Ctrl+P), checked on 11 kinds of page: the app bar, the first-visit
+  tour, the Life/Martyrology/Rules buttons, "Whole month", "‹ Saints", the Rosary's buttons, beads
+  and reminder, and the month and year arrows no longer print; the month page printed blank and
+  now prints the month. Holy Thursday keeps opening on the Chrism Mass (your choice).
 
 ## To check
 

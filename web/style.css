@@ -573,7 +573,13 @@ body.comparing #layout { display: none; }
   }
   body { background: #fff; color: #000; font-size: 11pt; }
   .top, .week, .view, .massmode, .officebar, .hours, .toolbar, .comparebar, .outline, .fallback,
-  .totop, .info, footer, .month, .searchpage, dialog, .tip { display: none !important; }
+  .totop, .info, footer, .searchpage, dialog, .tip { display: none !important; }
+  /* Controls that mean nothing on paper: the app bar, the tour, links to other pages, the
+     Rosary's buttons and reminder, the month page's arrows. */
+  .appbar, .tour-block, .tour-spot, .tour-card, .lifeline, .weekmore, .feast-back,
+  .dv-langs, .dv-sets, .mercy-nav, .mercy-beads, .angelus-reminder,
+  .month-head button, .month-today, .legend-note, #year-prev, #year-next, #year-svg-save { display: none !important; }
+  .month { max-width: none; }
   main { max-width: none; padding: 0; }
   .day { margin-bottom: 8pt; }
   .day h1 { font-size: 18pt; }
