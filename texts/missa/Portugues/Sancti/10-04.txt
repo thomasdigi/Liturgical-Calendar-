@@ -1,3 +1,7 @@
 [Postcommunio]
 Fazei crescer, Senhor, Vos pedimos, pela graça celeste, a vossa Igreja, que quisestes iluminar com os gloriosos méritos e exemplos do bem-aventurado Francisco, vosso Confessor.
 $Per Dominum
+
+[Oratio]
+Ó Deus, que pelos méritos do bem-aventurado Francisco enriqueceis a vossa Igreja com nova prole: concedei-nos que, imitando-o, desprezemos as coisas terrenas e nos alegremos sempre na participação dos dons celestes.
+$Per Dominum
