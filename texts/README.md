@@ -154,8 +154,11 @@ rest (its German is under copyright and isn't used).
   and the rubrics (Ash Wednesday, Holy Thursday, the Chrism Mass) translated for this app.
 - Spanish (`…/Espanol/…`): Scripture from the Straubinger Bible (Biblia Platense); the
   Martyrology entries translated from Divinum Officium's English; the rest translated for this app.
-  `missa/Espanol/Tempora/Quad6-6*.txt` only puts the reference of the Easter Vigil Epistle on its
-  own line (Divinum Officium's file showed a stray "!").
+  In `missa/Espanol/Tempora/Quad6-4.txt`, `Quad6-5*.txt` and `Quad6-6*.txt` (the Triduum) the
+  long rite sections are Divinum Officium's English: its Spanish there is incomplete or of
+  another form of the rite, which cut the Latin column short. A Spanish translation is to come.
+- Czech (`missa/Bohemice/Tempora/Quad6-4.txt`): the Holy Thursday Collect (before 1955),
+  translated for this app; without it the Mass took the Office prayer and failed.
 - French (`…/Francais/…`): Gospels and Epistles from the Crampon Bible; the rest translated for
   this app (Sirach 24 from the Vulgate). In `missa/Francais/Tempora/Quad6-0.txt` the Palm Sunday
   Passion, which Divinum Officium gave whole in one section, is split where the Latin splits it.

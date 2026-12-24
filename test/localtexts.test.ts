@@ -52,3 +52,22 @@ describe('the files of our own texts (texts/)', () => {
     expect(bad).toEqual([]);
   });
 });
+
+// The Latin column is the same whatever the second language (a short or different translation
+// once cut it short: Spanish Good Friday and Easter Vigil), and the Mass keeps the Office's rank.
+describe('every language shows the whole Latin', () => {
+  const latin = async (date: string, version: Parameters<typeof renderPart>[2], lang: Parameters<typeof renderPart>[3]) =>
+    parsePage(await renderPart(date, 'mass', version, lang)).sections.map((s) => s.latin.replace(/<[^>]+>/g, '')).join(' ').length;
+  it('in the Triduum, 1962 and before 1955', async () => {
+    useLocalTexts();
+    for (const [date, version] of [['2027-03-26', '1962'], ['2027-03-27', '1962'], ['2027-03-26', '1954']] as const) {
+      const en = await latin(date, version, 'en');
+      expect(await latin(date, version, 'es')).toBe(en);
+    }
+    expect(await latin('2027-03-25', '1954', 'cs')).toBe(await latin('2027-03-25', '1954', 'en'));
+  }, 600_000);
+  it('a II class feast of Our Lady on a Sunday gives way to the Sunday in the Mass too', async () => {
+    useLocalTexts();
+    expect(parsePage(await renderPart('2027-08-22', 'mass', '1962', 'en')).header.title).toMatch(/Dominica XIV/);
+  }, 300_000);
+});

@@ -426,6 +426,13 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
 - 24 Dec 2026 — Checks: the 1962 calendar over 2027–2056 (titles, ranks, colours of the great feasts, Advent and Lent Sundays, Good Friday, martyrs): no problems. Accessibility (axe, 11 pages, dark and light): 0 problems. Offline: all 124 script files are in the service worker's list. Speed: pages load in about 1 second. Roman texts vs Divinum Officium: no new differences since 21 Dec except two Martyrology grammar fixes ("Nonis Maji", "Kalendis Octobris"). To check points 1, 2, 3, 6 and 11 answered or narrowed from the 1960 rubrics. Polish Office: Matins lessons and responsories of 36 saints, January to May. Portuguese Mass: the 1962 Palm Sunday Mass (in English in DO; taken from DO's Portuguese of the older Palm Sunday), the Chrism Mass, two prefaces, Propagation of the Faith, St Jerome, St Charles and other prayers, the Ash Wednesday rubrics. Still in English in Portuguese: the Holy Week services before the Mass (palms, Good Friday, Easter Vigil) and Candlemas (about 125,000 characters). Dominican 1954 and 1909 Office: about 11,700 distinct lines (lessons, responsories, hymns of the Dominican Proper) still in Latin in English. Office of 1962, Latin or English still shown (characters): Portuguese 980,000; German 1,460,000 (620,000 of it the Martyrology); Hungarian 1,640,000 (620,000); Vietnamese 1,970,000 (620,000); Danish 2,000,000 (620,000). Mass: Hungarian 460,000; German 810,000; Vietnamese 1,040,000; Danish 1,070,000.
 - 24 Dec 2026 — Portuguese Mass finished for 1962: own Portuguese Preludes for Good Friday (Quad6-5r), the Easter Vigil (Quad6-6r) and Candlemas (02-02, rubrica 1960). The readings, Passion, prayers, Reproaches and hymns are reused from DO's older Portuguese files; the 1955 rubrics and new texts are our own translation from the Latin. Also five small gaps (Ember Monday tract verse, St Paul heading on 22 Feb, Seven Sorrows Gospel, St Francis and St Thomas Becket prayers). Gap scan of the 1962 Portuguese Mass: 0 lines left. The Portuguese Office (about 980,000 characters) is still to do.
 - 24 Dec 2026 — Checks. Point 65 (1): the Pope's and the Bishop's anniversary Mass are votive Masses of the II class (1960 n. 342 e): no Creed on a weekday (n. 476 c) but the Creed on a Sunday (n. 475 a); the page now says "The Creed is said only on a Sunday" in place of the Creed (the Bishop's file was given "Credo" in its rule for this). Point 92: the paragraph numbers cited in our English Rubrics were compared with those in Divinum Officium's English of the same rubrics (numbers only, no text copied): one fix, n. 159 now cites nn. 165–177 (was 165–171, as n. 207 has it); in n. 158 (n. 13) and n. 367 (n. 316) ours fits the sentence and Divinum Officium's number (15, 366) looks like a misprint. Slavonic speed: on the published site the page loads in about 1.1–1.5 seconds; the 6–9 seconds happen only on the local test server, which builds a day the first time. New tests: every file in texts/ is a .txt with well-formed headers; Good Friday in Portuguese; the Creed note of the Pope and the Bishop.
+- 24 Dec 2026 — Calendar and text check. Mass and Office compared every day of 2027–2030 (1962),
+  2027 (USA, 1955) and every 4th day for the other rites. Fixed: the Mass used older ranks for 19
+  days where the Office has the 1960 rank (texts/missa/Latin, [Rank] (rubrica 196)), so e.g. the
+  Immaculate Heart on a Sunday (22 Aug 2027) displaced the Sunday in the Mass only. Spanish
+  Triduum (all rites) showed a different form of the rite and cut the Latin short; now English
+  beside the full Latin. Czech Holy Thursday (before 1955) failed; Collect added. Latin of 1570,
+  1906, 1955 differs from Divinum Officium only by our 18 misprint fixes.
 
 ## To check
 
@@ -539,6 +546,13 @@ Points the app cannot settle yet. Each needs a look at the book named, or a deci
 93. The Little Offices (web/js/rites/parvum-*.js): about 1,000 lines that were left in Latin now have our own English (scripts/py/parvum-en.tsv; psalm verses in Douay-Rheims wording). Check above all the Carthusian and Sarum collects and the Ambrosian psalter, whose Latin differs from the Vulgate in places.
 94. The new English of Monastic 1963 and Roman 1570 (point above, 23 Dec): our own translation of hymns, antiphons and lessons. Check above all the hymns (St Benedict, St Gertrude, St Anselm, St Bernard), which follow the Latin line by line rather than in metre, and the 1570 lessons of 15 Aug ("St Athanasius") and 18 Aug (St John Damascene).
 95. The new texts in other languages (point above, 23 Dec): our own translation, not checked by a native speaker. Check above all the French Holy Week rubrics, the Polish and Dutch prefaces and Chrism Mass, and the Dutch saints' names ("H. …, Belijder", "Martelares").
+96. USA calendar: by the 2020 decree Cum sanctissima a III class saint may be kept on a Lenten
+    weekday. Divinum Officium's Office does so (6, 9, 12 Mar 2027: the calendar shows the saint),
+    its Mass keeps the weekday. Both lawful; check which the app should show.
+97. Spanish and Italian, Easter Vigil before 1955: the last parts of the Mass (Placeat, blessing,
+    Last Gospel) are missing after Vespers; the Italian there is out of step. Check.
+98. Spanish Triduum: translate the 1955/1962 Good Friday and Easter Vigil (about 100,000
+    characters; now English).
 
 ## Possible mistakes in Divinum Officium (for you to check)
 
