@@ -433,6 +433,12 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
   Triduum (all rites) showed a different form of the rite and cut the Latin short; now English
   beside the full Latin. Czech Holy Thursday (before 1955) failed; Collect added. Latin of 1570,
   1906, 1955 differs from Divinum Officium only by our 18 misprint fixes.
+- 24 Dec 2026 — Calendar sweeps 2027–2056: 1955, 1906, 1570 and Monastic 1963 have 0 problems
+  (Dominican 1962 still running). Gap scans (lines still in English or Latin in 2027): 1955 Mass
+  es 47, it 40, fr 62, pl 97; 1955 Office es 10, it 16, fr 11; 1906 Mass es 719, it 146, fr 238,
+  pl 1011; 1906 Office es 95, it 60. Most of the 1906 lines are the Holy Thursday, Good Friday and
+  Holy Saturday rites (es, pl in English; fr has Latin in the French column on Holy Saturday);
+  most of the 1955 ones are Candlemas.
 
 ## To check
 
@@ -553,6 +559,8 @@ Points the app cannot settle yet. Each needs a look at the book named, or a deci
     Last Gospel) are missing after Vespers; the Italian there is out of step. Check.
 98. Spanish Triduum: translate the 1955/1962 Good Friday and Easter Vigil (about 100,000
     characters; now English).
+99. Polish and Spanish Triduum before 1955 (Holy Thursday to Holy Saturday, about 1,000 lines
+    in Polish, 650 in Spanish) and Candlemas in Polish, Spanish, Italian, French: translate.
 
 ## Possible mistakes in Divinum Officium (for you to check)
 
