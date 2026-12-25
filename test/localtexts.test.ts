@@ -78,6 +78,15 @@ describe('every language shows the whole Latin', () => {
       expect(await latin('2027-02-02', v, 'fr')).toBe(c);
     }
   }, 900_000);
+  // 1910 Saturday of Our Lady: the French, Spanish and Italian psalter lacked psalm 91, which
+  // cut the Latin of Matins short.
+  it('in the 1910 Office of Our Lady on Saturday', async () => {
+    useLocalTexts();
+    const l = async (lg: Parameters<typeof renderPart>[3]) =>
+      parsePage(await renderPart('2027-09-04', 'matins', '1906', lg)).sections.map((s) => s.latin.replace(/<[^>]+>/g, '')).join(' ').length;
+    const en = await l('en');
+    for (const lg of ['fr', 'es', 'it'] as const) expect(await l(lg)).toBe(en);
+  }, 600_000);
   it('the USA calendar keeps a Lent saint in the Mass as in the Office', async () => {
     useLocalTexts();
     expect(parsePage(await renderPart('2027-03-06', 'mass', '1962', 'en', 'usa')).header.title).toMatch(/Perpetu/);

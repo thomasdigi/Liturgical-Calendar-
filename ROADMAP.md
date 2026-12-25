@@ -458,6 +458,14 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
   Latin Introit stood beside the English blessing: added. USA calendar: 6, 9 and 12 Mar 2027 (and
   the other Lenten III class saints) now have the saint's Mass, as the Office has (2027 and 2028
   checked). Still English: the Spanish 1955/1962 Good Friday and Easter Vigil (point 98).
+- 25 Dec 2026 — French Office before 1911 (1910 rubrics), our own translation: the old Sacred
+  Heart Office (hymns from DO's French), the octave lessons of St Lawrence, the Nativity and
+  Sorrows of Our Lady and All Souls, St Canute's lessons, the prayers of SS Clement and Damasus,
+  seven Martyrology entries and small rubrics: no English or Latin is left in the French 1910
+  Office (checked over 2027) but one heading DO's engine writes in Latin. French, Spanish and
+  Italian Matins of Our Lady on Saturday (1910) lacked psalm 91 in the psalter, which cut the
+  Latin short: added. Still to do: Polish 1910 Office (about 970,000 characters in English) and
+  the Monastic Office in Spanish, Italian, French and Polish (135,000 to 306,000 each).
 
 ## To check
 
