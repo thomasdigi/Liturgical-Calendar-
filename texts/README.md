@@ -154,9 +154,21 @@ rest (its German is under copyright and isn't used).
   and the rubrics (Ash Wednesday, Holy Thursday, the Chrism Mass) translated for this app.
 - Spanish (`…/Espanol/…`): Scripture from the Straubinger Bible (Biblia Platense); the
   Martyrology entries translated from Divinum Officium's English; the rest translated for this app.
-  In `missa/Espanol/Tempora/Quad6-4.txt`, `Quad6-5*.txt` and `Quad6-6*.txt` (the Triduum) the
-  long rite sections are Divinum Officium's English: its Spanish there is incomplete or of
-  another form of the rite, which cut the Latin column short. A Spanish translation is to come.
+  In `missa/Espanol/Tempora/Quad6-4.txt`, `Quad6-5.txt` and `Quad6-6.txt` (the Triduum before
+  1955) the rite is translated for this app line by line from the Latin; the Passion, the
+  readings and the Mass Ordinary there are Divinum Officium's own Spanish. The three tracts of
+  the Easter Vigil (`Quad6-6.txt`, `[Proph_…]`) are translated for this app. In `Quad6-5r.txt`
+  and `Quad6-6r.txt` (1955 and 1962) the long rite sections are still Divinum Officium's English.
+- Italian (`missa/Italiano/Tempora/Quad6-6.txt`): Divinum Officium's Italian Easter Vigil before
+  1955, with three section breaks added and one reference corrected so that it keeps step with
+  the Latin.
+- Polish (`…/Polski/…`): translated for this app. In `missa/Polski/Tempora/Quad6-4.txt`,
+  `Quad6-5.txt` and `Quad6-6.txt` (the Triduum before 1955) the Passion, most readings, the
+  Exsultet, the Solemn Prayers, the Reproaches and the Mass Ordinary are Divinum Officium's own
+  Polish (from its 1955 rite), the rest translated line by line from the Latin.
+- Candlemas (`missa/<language>/Sancti/02-02.txt`, Latin, Spanish, Italian, French, Polish): the
+  blessing of candles under the 1955 and 1910 rubrics, a copy of the language's own text for the
+  other rubrics; the Latin had none for those two.
 - Czech (`missa/Bohemice/Tempora/Quad6-4.txt`): the Holy Thursday Collect (before 1955),
   translated for this app; without it the Mass took the Office prayer and failed.
 - French (`…/Francais/…`): Gospels and Epistles from the Crampon Bible; the rest translated for

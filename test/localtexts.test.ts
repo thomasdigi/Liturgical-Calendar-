@@ -66,6 +66,22 @@ describe('every language shows the whole Latin', () => {
     }
     expect(await latin('2027-03-25', '1954', 'cs')).toBe(await latin('2027-03-25', '1954', 'en'));
   }, 600_000);
+  // The old Easter Vigil (Spanish and Italian once slipped by three sections), Polish before 1955
+  // (DO has only the 1955 rite), and Candlemas in 1955 and 1910 (the Latin had no candle blessing).
+  it('on Holy Saturday before 1955 and at Candlemas', async () => {
+    useLocalTexts();
+    const en = await latin('2027-03-27', '1954', 'en');
+    for (const lg of ['es', 'it', 'pl'] as const) expect(await latin('2027-03-27', '1954', lg)).toBe(en);
+    for (const v of ['1955', '1906'] as const) {
+      const c = await latin('2027-02-02', v, 'en');
+      expect(c).toBe(await latin('2027-02-02', '1954', 'en'));
+      expect(await latin('2027-02-02', v, 'fr')).toBe(c);
+    }
+  }, 900_000);
+  it('the USA calendar keeps a Lent saint in the Mass as in the Office', async () => {
+    useLocalTexts();
+    expect(parsePage(await renderPart('2027-03-06', 'mass', '1962', 'en', 'usa')).header.title).toMatch(/Perpetu/);
+  }, 300_000);
   it('a II class feast of Our Lady on a Sunday gives way to the Sunday in the Mass too', async () => {
     useLocalTexts();
     expect(parsePage(await renderPart('2027-08-22', 'mass', '1962', 'en')).header.title).toMatch(/Dominica XIV/);

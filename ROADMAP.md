@@ -449,6 +449,15 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
   with the two proper responsories of SS John and Paul. Of the Office text missing in Polish
   (about 232,000 characters), about 159,000 are left: July–December saints, Tempora (the summer
   Sunday responsories), Commune, Psalterium and the Martyrology.
+- 25 Dec 2026 — Holy Week and Candlemas, all languages before 1955 (1570, 1906, 1954 checked:
+  the Latin is whole beside every language). Spanish and Polish Holy Thursday (procession,
+  stripping of the altars, Mandatum), Good Friday and Holy Saturday (fire, Exsultet, twelve
+  prophecies, font blessing, litany, Mass and Vespers) are now in Spanish and Polish, not English;
+  the Polish Holy Thursday Canon prayers too. The Spanish and Italian Easter Vigil no longer slip
+  out of step. Candlemas under the 1955 and 1910 rubrics had no candle blessing in Latin, so the
+  Latin Introit stood beside the English blessing: added. USA calendar: 6, 9 and 12 Mar 2027 (and
+  the other Lenten III class saints) now have the saint's Mass, as the Office has (2027 and 2028
+  checked). Still English: the Spanish 1955/1962 Good Friday and Easter Vigil (point 98).
 
 ## To check
 
@@ -564,13 +573,15 @@ Points the app cannot settle yet. Each needs a look at the book named, or a deci
 95. The new texts in other languages (point above, 23 Dec): our own translation, not checked by a native speaker. Check above all the French Holy Week rubrics, the Polish and Dutch prefaces and Chrism Mass, and the Dutch saints' names ("H. …, Belijder", "Martelares").
 96. USA calendar: by the 2020 decree Cum sanctissima a III class saint may be kept on a Lenten
     weekday. Divinum Officium's Office does so (6, 9, 12 Mar 2027: the calendar shows the saint),
-    its Mass keeps the weekday. Both lawful; check which the app should show.
+    its Mass keeps the weekday. Both lawful; check which the app should show. Done 25 Dec: the
+    Mass now follows the Office (the saint).
 97. Spanish and Italian, Easter Vigil before 1955: the last parts of the Mass (Placeat, blessing,
-    Last Gospel) are missing after Vespers; the Italian there is out of step. Check.
+    Last Gospel) are missing after Vespers; the Italian there is out of step. Done 25 Dec.
 98. Spanish Triduum: translate the 1955/1962 Good Friday and Easter Vigil (about 100,000
     characters; now English).
 99. Polish and Spanish Triduum before 1955 (Holy Thursday to Holy Saturday, about 1,000 lines
     in Polish, 650 in Spanish) and Candlemas in Polish, Spanish, Italian, French: translate.
+    Done 25 Dec (our own translation, to be checked by a native speaker).
 
 ## Possible mistakes in Divinum Officium (for you to check)
 
