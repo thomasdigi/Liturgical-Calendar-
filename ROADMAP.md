@@ -443,6 +443,12 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
   tour, the Life/Martyrology/Rules buttons, "Whole month", "‹ Saints", the Rosary's buttons, beads
   and reminder, and the month and year arrows no longer print; the month page printed blank and
   now prints the month. Holy Thursday keeps opening on the Chrism Mass (your choice).
+- 25 Dec 2026 — Polish Office (1962), our own translation: St Joseph the Worker (1 May: Matins,
+  hymn, invitatory, lessons, responsories, short responsories), the Queenship of Mary (31 May),
+  and the single Matins lesson of the June saints (Angela Merici to the Commemoration of St Paul),
+  with the two proper responsories of SS John and Paul. Of the Office text missing in Polish
+  (about 232,000 characters), about 159,000 are left: July–December saints, Tempora (the summer
+  Sunday responsories), Commune, Psalterium and the Martyrology.
 
 ## To check
 
