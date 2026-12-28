@@ -72,9 +72,9 @@ Missing:
 - The whole Office: no readable source (the 1683 Glagolitic Breviary on archive.org has no usable scan text).
 - Glagolitic and Cyrillic: the script switch exists but is not turned on.
 
-### Sarum: about 45%
-Done: the Ordinary, the whole Proper of the Missal (OCR, not proofread), Compline, and since 15 Dec a calendar (the date chooses the Mass).
-Missing: proofreading against the page images; the Office beyond Compline (Procter and Wordsworth's Breviary, on archive.org).
+### Sarum: about 48%
+Done: the Ordinary, the whole Proper of the Missal (OCR, not proofread), Compline, since 15 Dec a calendar (the date chooses the Mass), and since 28 Dec Vespers of the seven days of the week (Psalter, fasc. II pp. 191–221; made by scripts/py/sarvesp.py into web/js/rites/sarum-vespers.js).
+Missing: proofreading against the page images; the Proper of Vespers (Sunday Magnificat antiphons, feasts, seasons: fasc. I and III); the Preces; Matins, Lauds and the Little Hours (Procter and Wordsworth's Breviary, on archive.org: breviariumadusum01cath to 03cath; the scan text reads well).
 
 ## Open check items
 ROADMAP "To check" points 49 (Ambrosian Masses missing or partial), 50 (Ambrosian Little Hours "check" words), 51 (the 54 new Slavonic saints: look for a wrong prayer, misread first words, and the titles I wrote where the scan was garbled), 52 (Slavonic Commons, votive and Dead Masses), 53 (Ambrosian Christmas Vespers) and 54 (Sarum calendar).

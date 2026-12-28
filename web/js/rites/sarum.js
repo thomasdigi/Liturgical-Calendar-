@@ -7,6 +7,7 @@
 // English of a prayer have the same number of lines.
 
 import { SARUM_PROPER } from './sarum-proper.js';
+import { SARUM_VESPERS } from './sarum-vespers.js';
 const R = (en) => ({ rubric: { en } });
 const P = (la, en) => ({ prayer: { la, en } });
 const H = (la, en) => ({ h: { la, en } });
@@ -543,5 +544,6 @@ const COMPLETORIUM = [
 ];
 
 export const SARUM_OFFICE = [
+  ...SARUM_VESPERS.map(([id, t, parts]) => ['vesperae-' + id, t, parts]),
   ['completorium', { la: 'Ad Completorium', en: 'Compline' }, COMPLETORIUM],
 ];

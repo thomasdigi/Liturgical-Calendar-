@@ -24,7 +24,7 @@ const LOAD = {
     const [{ SARUM_SOURCE, SARUM_MASS, SARUM_OFFICE }, PARVUM_SARUM] = await Promise.all([import('./sarum.js'), imp('./parvum-sarum.js')]);
     return {
       mass: [{ id: '1531', label: 'Missale ad usum Sarum', source: SARUM_SOURCE, parts: SARUM_MASS }],
-      office: [{ id: '1531', label: 'Breviarium ad usum Sarum (1531)', source: 'Breviarium ad usum Sarum, fasc. II (1879, after the edition of 1531), pp. 221–227', parts: SARUM_OFFICE },
+      office: [{ id: '1531', label: 'Breviarium ad usum Sarum (1531)', source: 'Breviarium ad usum Sarum, fasc. II (1879, after the edition of 1531), pp. 191–227', parts: SARUM_OFFICE },
         parvum('15th century', 'A Sarum Book of Hours of the 15th century', PARVUM_SARUM, 'Matins and Lauds only')],
     };
   },
