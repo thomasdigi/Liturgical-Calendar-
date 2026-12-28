@@ -7,7 +7,7 @@ import dotext as D
 
 H = json.load(open(os.path.join(os.path.dirname(__file__), 'heads.json')))
 RUBRIC = H.pop('_rubric')
-ORDER = ['Introitus', 'Oratio', 'Lectio', 'Graduale', 'Tractus', 'Sequentia', 'Evangelium', 'Offertorium', 'Secreta', 'Communio', 'Postcommunio']
+ORDER = ['Introitus', 'Oratio', 'Lectio', 'Graduale', 'Tractus', 'Sequentia', 'Evangelium', 'Offertorium', 'Secreta', 'Communio', 'Postcommunio', 'Super populum']
 BOOKS = r'(?:Bit|Ps|Ekli|Mudr|Iv|Mat|Luk|Mk|Mar|Is|Jer|Dan|Pritč|Ish|Kor|Evr|Tim|Jak|Ap|Apok|Rim|Gal|Ef|Flp|Fil|Kol|Sol|Pet|Paralip|Prem|Pesn|Job|Tob|Jud|Est|Mal|Os|Joil|Zah|Sir|Dej|Djan|Otkr|Mih|Bar|Sof|Ezek|Jez|Abd|Nah|Hab|Ag|Zah|Car|Kralj|Mojs|Lev|Br|Čis|Zak|Jos|Sud|Rut|Ezd|Neh|Mak)'
 REF = r'(?:\b[1-4]\s*)?' + BOOKS + r'\.?\s*\d[\d\s]*(?:[,:]\s*\d+)?(?:[\d\s,;\-–]|\bi\b)*'
 GLORIA = '℣. Slava Otcu, i Sinu, i Duhu Svetomu. ℟. Jakože bě iskoni, i nině, i vsegda, i va věki věkov. Amen.'
@@ -42,8 +42,9 @@ def until_concl(t):
     m = re.search(CONCL, t)
     return t[:m.end()] if m else t
 
-def until_rubric(t):
-    m = re.search(RUBRICS, t)
+def until_rubric(t, reading=False):
+    # In a lesson or gospel "Ašće že" ("but if") is ordinary text, not the start of a rubric.
+    m = re.search(RUBRICS.replace('Ašće že|', '') if reading else RUBRICS, t)
     return t[:m.start()].strip() if m and m.start() > 10 else t
 
 FIX = json.load(open(os.path.join(os.path.dirname(__file__), 'fixes.json')))
@@ -81,6 +82,11 @@ def slv_part0(kind, p, lat):
         verse = tidy(re.sub(r'\s*Slava Otcu.*$', '', t[m.start():]))
         verse = re.sub(r'^(?:tađe|tađ\.|tamže)\s*\d*\s*', '', verse).strip()
         return f'{ant} {verse} {GLORIA} {ant}', [ant, verse]
+    if kind == 'Super populum':
+        t = re.sub(r'^.*?Bogu\.\s*', '', t) if 'Bogu.' in t[:60] else t
+        t = tidy(until_concl(t))
+        body = re.sub(CONCL + r'\s*$', '', t).strip()
+        return f'Pomolim se. Smerite glavi vaše Bogu. {t}', [body]
     if kind in ('Oratio', 'Secreta', 'Postcommunio'):
         t = tidy(until_concl(t))
         body = re.sub(CONCL + r'\s*$', '', t).strip()
@@ -90,7 +96,7 @@ def slv_part0(kind, p, lat):
         title = re.sub(r'^Čtenje\s+kr?i[ri]g', 'Čtenje knig', title)
         title = re.sub(r'^Posledovanje', 'Poslědovanje', title)
         title = re.sub(r'Evangelija', 'Evanǵelija', title)
-        body = tidy(until_rubric(t))
+        body = tidy(until_rubric(t, True))
         body = re.sub(r'^\W*\w{0,3}\s*\d?\s*ono vr[eě]me', 'V ono vrěme', body)
         body = re.sub(r'^\W*\w{0,3}\s*\d?\s*oni dni', 'V oni dni', body)
         return f'{title}\n{body}', [title, body]
@@ -138,6 +144,8 @@ def lat_units(kind, lat):
         return head
     return lat
 
+SP_LAT = lambda lat: re.sub(r'^.*?Deo\.\s*', '', lat)
+
 def build(cut, mp, out):
     os.makedirs(out, exist_ok=True)
     dic, report, menu = {}, [], []
@@ -158,11 +166,12 @@ def build(cut, mp, out):
             h = dict(H[kind]); doc.append({'h': h, 'small': True})
             pr = {'la': got[0] if got else lat, 'lat': lat}
             for l, v in tr.items():
-                if v: pr[l] = v
+                if v and not (l != 'en' and v[:30] == lat[:30]): pr[l] = v
             if got and f'{mid} {kind}' in FIX['notread']: got = None
             if got:
                 a = len(re.sub(r'[^\w]', '', got[0])); b = len(re.sub(r'[^\w]', '', re.sub(CONC_LAT, '', lat)))
-                if kind in ('Oratio', 'Secreta', 'Postcommunio'): a = len(re.sub(r'[^\w]', '', got[1][0]))
+                if kind == 'Super populum': b = len(re.sub(r'[^\w]', '', re.sub(CONC_LAT, '', SP_LAT(lat))))
+                if kind in ('Oratio', 'Secreta', 'Postcommunio', 'Super populum'): a = len(re.sub(r'[^\w]', '', got[1][0]))
                 r = a / max(b, 1)
                 if not 0.6 <= r <= 1.65:
                     report.append(f'{mid} {kind}: length ratio {r:.2f}, dropped: {got[0][:60]}'); got = None
@@ -171,8 +180,9 @@ def build(cut, mp, out):
                 report.append(f'{mid} {kind}: not read')
             else:
                 # dict: the whole part, and its pieces matched to the Latin pieces.
-                body_lat = re.sub(CONC_LAT, '', lat.split('\n')[-1]) if kind in ('Oratio', 'Secreta', 'Postcommunio') else None
-                if kind in ('Oratio', 'Secreta', 'Postcommunio'):
+                body_lat = re.sub(CONC_LAT, '', SP_LAT(lat) if kind == 'Super populum' else lat.split('\n')[-1]) if kind in ('Oratio', 'Secreta', 'Postcommunio', 'Super populum') else None
+                if kind == 'Super populum': dic[key('Humiliáte cápita vestra Deo.')] = 'Smerite glavi vaše Bogu.'
+                if kind in ('Oratio', 'Secreta', 'Postcommunio', 'Super populum'):
                     dic[key(body_lat)] = got[1][0]
                 elif kind in ('Lectio', 'Evangelium'):
                     lt = lat.split('\n', 1)

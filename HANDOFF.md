@@ -62,11 +62,13 @@ Missing:
 - The Office of the Dead (Drive file 1_l_mpaShcq0Qf10CiNuzacQHWtK1ApLY, 67 MB: too big for the Drive tool; needs splitting under 10 MB).
 - The Calendarium ambrosianum 1950 in the Drive is images only (id 13KvhutThLwWSo7otVhWh8sJPZWEVK-oQ).
 
-### Slavonic: about 45%
-Done: the Ordinary, the Prefaces, 166 Masses (Sundays and main feasts, 54 saints, and since 15 Dec the Commons, the Masses of Our Lady, 21 votive Masses and the Masses for the dead). The day page shows Slavonic where it exists (saints of the Commons included) and Latin where it does not.
+### Slavonic: about 50%
+Done: the Ordinary, the Prefaces, 202 Masses (Sundays and main feasts, 54 saints, the Commons, the Masses of Our Lady, 21 votive Masses, the Masses for the dead, and since 28 Dec every Lent weekday from Ash Thursday to Holy Wednesday, with the prayer over the people). The day page shows Slavonic where it exists (saints of the Commons included) and Latin where it does not.
 Missing:
 - About 280 saints' own prayers (the day page now covers many of these days through the Commons).
-- Lent weekdays; the votive Masses of St Joseph and of the Passion.
+- The extra readings of the Ember days and of the two Wednesdays with two lessons (Lent IV, Holy Week); on the day page the Holy Week Passions stay in Latin (DO has the short 1955 form, the Missal the full one).
+- The votive Masses of St Joseph and of the Passion.
+- Tools: scripts/py/slvassign.py now puts back parts the scan text put under the wrong day (by Bible reference, the book's order and a word list learned from the Masses already made). Use it between slvcut.py and slvbuild.py.
 - The whole Office: no readable source (the 1683 Glagolitic Breviary on archive.org has no usable scan text).
 - Glagolitic and Cyrillic: the script switch exists but is not turned on.
 
