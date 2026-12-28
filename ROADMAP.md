@@ -466,6 +466,7 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
   Italian Matins of Our Lady on Saturday (1910) lacked psalm 91 in the psalter, which cut the
   Latin short: added. Still to do: Polish 1910 Office (about 970,000 characters in English) and
   the Monastic Office in Spanish, Italian, French and Polish (135,000 to 306,000 each).
+- 28 Dec 2026 — **French Mass before 1955, and the psalter checked.** (1) Holy Week: about 180 Latin rubric lines of Palm Sunday, Holy Thursday, Good Friday, Holy Saturday and the blessing of the font, left in Latin in Divinum Officium's French, are now in French (my own translation), in 1906, 1910 and 1954, and the few left in 1955. (2) The 1906 French Masses that showed English or Latin: the Assumption, SS Soter and Caius, the Pentecost Vigil (its six prophecies), the octave days of Christmas and the Epiphany, St Damasus, the Passion headings, the Paschal Graduals, St Mark's Rogation prayers, the Vigil of the Immaculate Conception and the Corpus Christi sequence heading. (3) The psalter and Ordinary files of every language were compared with the Latin: swapped ℣/℟ in the Easter Matins verses (English, Italian, Dutch, Polish), and small faults in Czech, Vietnamese and Spanish. (4) Ambrosian Office: a sweep of 2027–2030 found Vespers and Hours on the site for every day; on 33 saints' days the book gives no own prayers, so the Common's prayers keep N. for the name.
 
 ## To check
 

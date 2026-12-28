@@ -87,6 +87,19 @@ describe('every language shows the whole Latin', () => {
     const en = await l('en');
     for (const lg of ['fr', 'es', 'it'] as const) expect(await l(lg)).toBe(en);
   }, 600_000);
+  // French Mass before 1955: the Holy Week rubrics and a few 1906 headings were left in Latin
+  // (or in English) in the French column; they are now French, and the Latin column stays whole.
+  it('in French Holy Week and the 1906 French Masses', async () => {
+    useLocalTexts();
+    const mass = async (d: string, v: Parameters<typeof renderPart>[2]) =>
+      parsePage(await renderPart(d, 'mass', v, 'fr')).sections.map((s) => s.vernacular ?? '').join(' ').replace(/<[^>]+>/g, '');
+    const fontis = await mass('2027-05-15', '1906');
+    expect(fontis).toMatch(/Élevant la voix à la manière de la préface/);
+    expect(fontis).not.toMatch(/Elevans vocem/);
+    expect(await mass('2027-03-26', '1906')).not.toMatch(/Circa finem adorationis/);
+    expect(await mass('2027-12-11', '1906')).toMatch(/Exaucez, Seigneur, nos prières/);
+    expect(await latin('2027-03-27', '1906', 'fr')).toBe(await latin('2027-03-27', '1906', 'en'));
+  }, 900_000);
   it('the USA calendar keeps a Lent saint in the Mass as in the Office', async () => {
     useLocalTexts();
     expect(parsePage(await renderPart('2027-03-06', 'mass', '1962', 'en', 'usa')).header.title).toMatch(/Perpetu/);

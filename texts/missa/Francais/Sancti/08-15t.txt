@@ -1,0 +1,36 @@
+[Introitus]
+@Sancti/07-16
+
+[Oratio]
+Pardonnez, Seigneur, nous vous en prions, les fautes de vos serviteurs, afin que nous, qui ne pouvons vous plaire par nos actions, soyons sauvés par l'intercession de la Mère de votre Fils, notre Seigneur.
+$Qui tecum
+
+[Lectio]
+Lecture du livre de la Sagesse.
+!Si 24:11-13, 15-20
+En toutes choses j'ai cherché le repos, et je demeurerai dans l'héritage du Seigneur. Alors le Créateur de toutes choses m'a donné ses ordres et m'a parlé ; et celui qui m'a créée a reposé dans ma tente, et il m'a dit : Habite en Jacob, prends ton héritage en Israël, et étends tes racines parmi mes élus. Ainsi j'ai été affermie dans Sion, j'ai trouvé de même mon repos dans la cité sainte, et ma puissance est dans Jérusalem. J'ai pris racine au milieu d'un peuple honoré, dont l'héritage est la part de mon Dieu, et j'ai établi ma demeure dans l'assemblée des saints. Je me suis élevée comme le cèdre sur le Liban, et comme le cyprès sur la montagne de Sion. Je me suis élevée comme le palmier de Cadès, et comme les plants de rosiers de Jéricho. Comme un bel olivier dans la campagne, et comme le platane, je me suis élevée près de l'eau sur les places. Comme le cinnamome et le baume odorant, j'ai répandu mon parfum ; comme une myrrhe choisie, j'ai donné une odeur suave.
+
+[Graduale]
+!Ps 44:4, 11-12
+À cause de la vérité, de la douceur et de la justice ; et votre droite vous conduira merveilleusement.
+V. Écoutez, ma fille, voyez et prêtez l'oreille : car le Roi a désiré votre beauté.
+Alléluia, alléluia.
+V. Marie a été élevée au ciel ; l'armée des Anges se réjouit. Alléluia.
+
+[Evangelium]
+@Sancti/07-29
+
+[Offertorium]
+Marie a été élevée au ciel : les Anges se réjouissent ; ils bénissent le Seigneur en le louant ensemble, alléluia.
+
+[Secreta]
+Que la prière de la Mère de Dieu vienne en aide à votre peuple, Seigneur : bien que nous sachions qu'elle a quitté ce monde selon la condition de la chair, faites que nous sentions qu'elle intercède pour nous auprès de vous dans la gloire céleste.
+$Per Dominum
+
+[Communio]
+!Lc 10:42
+Marie a choisi la meilleure part, qui ne lui sera point ôtée pour l'éternité.
+
+[Postcommunio]
+Rendus participants de la table céleste, nous implorons votre clémence, Seigneur notre Dieu : afin que nous, qui célébrons l'Assomption de la Mère de Dieu, soyons délivrés par son intercession de tous les maux qui nous menacent.
+$Per Dominum

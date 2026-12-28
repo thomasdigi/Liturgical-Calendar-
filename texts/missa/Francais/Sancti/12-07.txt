@@ -1,0 +1,14 @@
+[Commemoratio Oratio]
+!Mémoire de la Vigile de l’Immaculée Conception
+Dieu, d’une manière admirable, en la Conception de la Mère de votre Fils unique, vous l’avez préservée de la faute originelle, faites que, protégés par son intercession, nous puissions arriver à célébrer sa fête avec un cœur pur.
+$Per eundem
+
+[Commemoratio Secreta]
+!Mémoire de la Vigile de l’Immaculée Conception
+Seigneur, que notre offrande soit rendue acceptable à votre clémence par la prière de l’Immaculée Mère de Dieu que vous avez préservée de toute tache originelle pour qu’elle méritât de devenir la digne demeure de votre Fils.
+$Qui tecum
+
+[Commemoratio Postcommunio]
+!Mémoire de la Vigile de l’Immaculée Conception
+Prêtez secours, Dieu miséricordieux à notre faiblesse : et comme nous prévenons aujourd’hui la fête de l’Immaculée Conception de la Mère de votre Fils unique, faites que, par les mérites de son intercession, nous puissions nous relever de nos fautes.
+$Per eundem

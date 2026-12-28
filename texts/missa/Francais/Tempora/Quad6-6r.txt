@@ -506,16 +506,16 @@ _
 _
 !! Evangelium
 ! À l’Évangile on ne porte pas de cierges, mais seulement l’encens ; on demande la bénédiction, et le reste se fait comme d’habitude.
-! His finitis, si est Missa sollemnis, Diaconus deponit librum Evangeliorum super medium Altaris, et Celebrans benedicit incensum, ut supra: deinde Diaconus genuflexus ante Altare, manibus junctis, dicit:
+! Cela fait, si c'est une Messe solennelle, le Diacre dépose le livre des Évangiles au milieu de l'autel, et le Célébrant bénit l'encens comme ci-dessus ; puis le Diacre, à genoux devant l'autel, les mains jointes, dit :
 v. Purifiez mon cœur et mes lèvres, Dieu tout-puissant qui avez purifié les lèvres du prophète Isaïe avec un charbon ardent. Daignez par votre miséricordieuse bonté me purifier pour que je sois capable de proclamer dignement votre saint Evangile. Par le Christ notre Seigneur. Ainsi soit-il.
 ! Ensuite il prend le livre sur l’autel et, de nouveau à genoux, il demande la bénédiction au prêtre, en disant :
 D. Père, veuillez me bénir.
 !Le prêtre répond :
 S. Que le Seigneur soit dans ton cœur et sur tes lèvres pour que tu proclames son Evangile d’une manière correcte et digne. Au nom du Père, et du Fils, + et du Saint-Esprit. Ainsi soit-il.
-! Et, accepta benedictione, osculatur manum Celebrantis: et cum aliis Ministris, incenso et luminaribus accedens ad locum Evangelii, stans junctis manibus, dicit:
+! Et, ayant reçu la bénédiction, il baise la main du Célébrant, et, avec les autres Ministres, l'encens et les lumières, s'avançant au lieu de l'Évangile, debout, les mains jointes, il dit :
 V. Le Seigneur soit avec vous.
 R. Et avec votre esprit.
-! Et pronuntians: Sequéntia sancti Evangélii secúndum N., sive Inítium, pollice dexteræ manus signat librum in principio Evangelii, quod est lecturus, deinde seipsum in fronte, ore et pectore: et dum Ministri respondent Glória tibi, Dómine, incensat ter librum, postea prosequitur Evangelium junctis manibus. Quo finito, Subdiaconus defert librum Sacerdoti, qui osculatur Evangelium, dicens:
+! Et, en prononçant : Sequéntia sancti Evangélii secúndum N., ou Inítium, il signe du pouce de la main droite le livre au commencement de l'Évangile qu'il va lire, puis lui-même au front, à la bouche et à la poitrine ; et pendant que les Ministres répondent Glória tibi, Dómine, il encense trois fois le livre, puis continue l'Évangile les mains jointes. L'Évangile fini, le Sous-diacre porte le livre au Prêtre, qui baise l'Évangile, en disant :
 Suite du saint Évangile selon saint Matthieu.
 R. Gloire à vous, Seigneur.
 !Matt, 28. 1-7
@@ -540,9 +540,9 @@ _
 _
 ! Ensuite il prend le calice et l’offre en disant :
 v. Nous vous offrons, Seigneur, le calice du salut, et nous demandons à votre bonté qu’il s’élève en parfum agréable devant votre divine Majesté, pour notre salut et celui du monde entier. Ainsi soit-il.
-! Deinde facit signum crucis cum Calice, et illum ponit super Corporale, et Palla cooperit: tum, junctis manibus super Altare, aliquantulum inclinatus, dicit:
+! Puis il fait le signe de la croix avec le Calice, le pose sur le corporal et le couvre de la pale ; alors, les mains jointes sur l'autel, un peu incliné, il dit :
 v. Voyez l’humilité de nos âmes et le repentir de nos cœurs ; accueillez-nous, Seigneur, et que notre sacrifice s’accomplisse aujourd’hui devant vous de telle manière qu’il vous soit agréable, Seigneur Dieu.
-! Erectus expandit manus, easque in altum porrectas jungens, elevátis ad coelum oculis et statim demissis, dicit:
+! Se redressant, il étend les mains, et les joignant élevées en haut, les yeux levés au ciel et aussitôt baissés, il dit :
 v. Venez, Sanctificateur, Dieu éternel et tout-puissant, (il bénit les dons offerts en poursuivant :) et béni+ssez ce sacrifice préparé pour votre saint Nom
 _
 _
@@ -566,11 +566,11 @@ V. Gloire au Père, et au Fils, et au Saint-Esprit.
 R. Comme il était au commencement, et maintenant, et toujours, et dans les siècles des siècles. Ainsi soit-il.
 _
 _
-! Deinde, aliquantulum inclinatus in medio Altaris, junctis manibus super eo, dicit:
+! Ensuite, un peu incliné au milieu de l'autel, les mains jointes sur celui-ci, il dit :
 v. Recevez, Trinité sainte, cette offrande que nous vous présentons en mémoire de la passion, de la résurrection et de l’ascension de Jésus-Christ notre Seigneur ; en l’honneur aussi de la bienheureuse Marie toujours vierge, de saint Jean-Baptiste, des saints Apôtres Pierre et Paul, des saints dont les reliques sont ici, et de tous les saints ; qu’elle soit pour eux une source d’honneur et pour nous une cause de salut, et qu’ils daignent intercéder pour nous au ciel, eux dont nous célébrons la mémoire sur terre. Par le Christ notre Seigneur. Ainsi soit-il.
 _
 _
-! Postea osculatur Altare, et versus ad populum extendens, et jungens manus, voce paululum elevata, dicit:
+! Ensuite il baise l'autel, et, tourné vers le peuple, étendant et joignant les mains, la voix un peu élevée, il dit :
 S. Priez, mes Frères, pour que mon sacrifice, qui est aussi le vôtre, puisse être agréé par Dieu le Père tout-puissant.
 ! Le servant ou les assistants répondent ; sinon, le prêtre lui-même :
 M. Que le Seigneur reçoive de vos (ou mes) mains le sacrifice, à la louange et à la gloire de son nom, et aussi pour notre bien et celui de toute sa sainte Église.
@@ -625,7 +625,7 @@ _
 _
 !!!CAR CECI EST MON CORPS.
 _
-! Quibus verbis prolatis, statim Hostiam consecratam genuflexus adorat: surgit, ostendit populo, reponit super Corporale, et genuflexus iterum adorat: nec amplius pollices et indices disjungit, nisi quando Hostia tractanda est, usque ad ablutionem digitorum.
+! Ces paroles prononcées, aussitôt, à genoux, il adore l'Hostie consacrée ; il se relève, la montre au peuple, la remet sur le corporal, et, à genoux, l'adore de nouveau ; et désormais il ne disjoint plus les pouces et les index, sinon quand il doit toucher l'Hostie, jusqu'à l'ablution des doigts.
 wait5
 _
 _
@@ -643,7 +643,7 @@ v. Toutes les fois que vous ferez cela, vous le ferez en mémoire de moi.
 ! À genoux, il adore ; il se relève, le montre au peuple, le dépose, le couvre, et à genoux adore de nouveau.
 _
 _
-~(Deinde disjunctis manibus dicit:)
+~(Ensuite, les mains disjointes, il dit :)
 v. C’est pourquoi, en mémoire, Seigneur, de la bienheureuse passion du Christ votre Fils, notre Seigneur, de sa résurrection du séjour des morts et aussi de son ascension dans la gloire des cieux, nous vos serviteurs, et avec nous votre peuple saint, nous présentons à votre glorieuse Majesté, — offrande choisie parmi les biens que vous nous avez donnés, — (il joint les mains et signe trois fois sur l’hostie et le calice en même temps) la victime parfaite, la victime sainte, la victime sans tache, (il signe une fois sur l’hostie en disant :) le pain sacré de la vie éternelle et (et une fois sur le calice en disant :) le calice de l’éternel salut.
 _
 _
@@ -651,7 +651,7 @@ _
 v. Sur ces offrandes, daignez jeter un regard favorable et bienveillant ; acceptez-les comme vous avez bien voulu accepter les présents de votre serviteur Abel le Juste, le sacrifice d’Abraham, le père de notre race, et celui de Melchisédech, votre souverain prêtre, offrande sainte, sacrifice sans tache.
 _
 _
-! Profunde inclinatus, junctis manibus et super Altare positis, dicit:
+! Profondément incliné, les mains jointes et posées sur l'autel, il dit :
 v. Nous vous en supplions, Dieu tout-puissant, faites porter ces offrandes par les mains de votre saint ange, là-haut, sur votre autel, en présence de votre divine Majesté. Et quand nous recevrons, en communiant (ici il baise l’autel), à l’autel, (il joint les mains et signe une fois sur l’hostie et une fois sur le calice), le Corps et le Sang infiniment saints de votre Fils, (il se signe lui-même en disant) puissions-nous tous être comblés des grâces et des bénédictions du ciel. (Il joint les mains) Par le Christ notre Seigneur. Ainsi soit-il.
 _
 _
@@ -664,7 +664,7 @@ v. À nous aussi pécheurs, (les mains étendues comme avant, il poursuit à voi
 _
 _
 v. Par lui, Seigneur, vous ne cessez de créer tous ces biens et vous (il signe trois fois sur l’hostie et le calice en même temps, disant :) les sancti+fiez, vous leur donnez + vie et vous les béni+ssez pour nous en faire don.
-! Discooperit Calicem, genufiectit, accipit Hostiam inter pollicem et indicem manus dexteræ: et tenens sinistra Calicem, cum Hostia signat ter a labio ad labium Calicis, dicens:
+! Il découvre le Calice, fait la génuflexion, prend l'Hostie entre le pouce et l'index de la main droite ; et, tenant le Calice de la gauche, il fait avec l'Hostie trois signes de croix d'un bord à l'autre du Calice, en disant :
 v. Par + lui, avec + lui, en + lui, (Avec la même hostie, il fait deux fois le signe de la croix entre lui et le calice, en disant :) vous soient donnés, + Dieu Père tout-puissant, dans l’unité + du Saint-Esprit, (Élevant un peu le calice avec l’hostie, il dit :)
 ! Élevant un peu le calice avec l’hostie, il dit :
 tout honneur et toute gloire,
@@ -686,7 +686,7 @@ v. Délivrez-nous, Seigneur, de tous les maux passés, présents et à venir, et
 v. Par le même Notre Seigneur Jésus-Christ votre Fils.
 ! Et il pose sur la patène la moitié qu’il tient dans la main droite. Ensuite, de la partie restée dans la main gauche, il détache une parcelle, en disant :
 qui, étant Dieu, vit et règne avec vous en l’unité du Saint-Esprit.
-! Aliam mediam partem, quam in sinistra manu habet, adjungit mediæ super Patenam positæ, et particulam parvam dextera retinens super Calicem, quem sinistra per nodum infra cuppam tenet, dicit intellegibili voce vel cantat:
+! Il joint l'autre moitié, qu'il tient de la main gauche, à celle qui est posée sur la patène, et, retenant la petite parcelle de la main droite au-dessus du Calice, qu'il tient de la gauche par le nœud sous la coupe, il dit d'une voix intelligible ou chante :
 V. dans tous les siècles des siècles.
 R. Amen. 
 ! Avec cette parcelle il fait trois signes de croix sur le calice, en disant :
@@ -717,7 +717,7 @@ _
 _
 ! Ensuite, se signant de la main droite avec l’hostie au-dessus de la patène, il dit :
 v. Que le Corps de notre Seigneur Jésus-Christ garde mon âme pour la vie éternelle. Ainsi soit-il.
-! Et se inclinans, reverenter sumit ambas partes Hostiæ: quibus sumptis, deponit Patenam super Corporale, et erigens se jungit manus, et quiescit aliquantulum in meditatione Sanctissimi Sacramenti.
+! Et, s'inclinant, il consomme avec révérence les deux parties de l'Hostie ; cela fait, il dépose la patène sur le corporal, se redresse, joint les mains et demeure un peu en méditation du très saint Sacrement.
 _
 _
 ! Ensuite il découvre le calice, fait la génuflexion, recueille les fragments, s’il y en a, essuie la patène au-dessus du calice, en disant pendant ce temps :
@@ -791,7 +791,7 @@ R. Rendons grâces à Dieu, alléluia, alléluia.
 
 v. Agréez, Trinité sainte, l’hommage de votre serviteur : ce sacrifice que malgré mon indignité j’ai présenté aux regards de votre Majesté, rendez-le digne de vous plaire et capable, par l’effet de votre miséricorde, d’attirer votre faveur sur moi-même et tous ceux pour qui je l’ai offert. Par le Christ notre Seigneur. Ainsi soit-il.
 
-! Deinde osculatur Altare: et elevatis oculis, extendens, elevans et jungens manus, caputque Cruci inclínans, dicit:
+! Ensuite il baise l'autel, et, levant les yeux, étendant, élevant et joignant les mains, et inclinant la tête vers la croix, il dit :
 v. Que Dieu tout-puissant vous bénisse,
 ! et le verset au peuple, en ne bénissant qu’une seule fois, même aux Messes solennelles ; à la Messe pontificale on bénit trois fois, comme il est indiqué dans le Pontifical. Ensuite il poursuit :
 v. le Père, et le Fils, + et le Saint-Esprit.

@@ -1,0 +1,59 @@
+[Prelude]
+!Au chœur, None étant dite, le Prêtre et les Ministres, revêtus d'ornements de couleur violette, s'approchent de l'autel, et, ayant fait la révérence, le Prêtre le baise au milieu. Puis on lit les Prophéties sans titre, les cierges de l'autel restant éteints jusqu'au commencement de la Messe, comme le Samedi saint. Le Prêtre les lit à voix basse à l'autel, du côté de l'Épître.
+_
+_
+!!Première Prophétie
+@Tempora/Quad6-6:Proph_Gen22
+_`
+!Oraison
+$Oremus
+v. Ô Dieu, qui, par l'action d'Abraham, votre serviteur, avez donné au genre humain des exemples d'obéissance, accordez-nous de briser la perversité de notre volonté et d'accomplir en toutes choses la droiture de vos préceptes.
+$Per Dominum
+_
+_
+!!Deuxième Prophétie
+@Tempora/Quad6-6:Proph_Exodi14
+_`
+!Oraison
+$Oremus
+Ô Dieu, qui avez éclairé de la lumière du Nouveau Testament les miracles accomplis dans les premiers temps, en sorte que la mer Rouge fût la figure de la source sacrée, et que le peuple délivré de la servitude d'Égypte représentât les sacrements du peuple chrétien : faites que toutes les nations, ayant obtenu par le mérite de la foi le privilège d'Israël, soient régénérées par la participation de votre Esprit.
+$Per Dominum eiusdem
+_
+_
+!!Troisième Prophétie
+@Tempora/Quad6-6:Proph_Deut31
+_`
+!Oraison
+$Oremus
+Ô Dieu, gloire des fidèles et vie des justes, qui nous avez instruits nous aussi, par Moïse votre serviteur, au moyen du chant d'un cantique sacré : opérez envers toutes les nations le don de votre miséricorde, en leur donnant la béatitude et en leur ôtant la terreur, afin que ce qui a été annoncé comme châtiment soit changé en un remède éternel.
+$Per Dominum
+_
+_
+!!Quatrième Prophétie
+@Tempora/Quad6-6:Proph_Isa4
+_`
+!Oraison
+$Oremus
+Dieu tout-puissant et éternel, qui, par votre Fils unique, avez montré à votre Église que vous en êtes le vigneron, cultivant avec bonté tout sarment qui porte du fruit dans ce même Christ, la vraie vigne, afin qu'il porte des fruits plus abondants : que les épines des péchés ne prévalent point sur vos fidèles, que vous avez transportés comme une vigne hors d'Égypte par la source du baptême, afin que, fortifiés par la sanctification de votre Esprit, ils soient enrichis d'une récolte perpétuelle.
+$Per eundem
+_
+_
+!!Cinquième Prophétie
+@Tempora/Quad6-6:Proph_Baruch3
+_`
+!Oraison
+$Oremus
+Ô Dieu, qui nous avez prescrit par la bouche des Prophètes de laisser les choses temporelles et de nous hâter vers les éternelles : accordez à vos serviteurs de pouvoir, par une inspiration céleste, accomplir ce que nous savons que vous avez ordonné.
+$Per Dominum
+_
+_
+!!Sixième Prophétie
+@Tempora/Quad6-6:Proph_Ezech37
+_`
+!Oraison
+$Oremus
+Seigneur, Dieu des armées, qui réparez ce qui est tombé et conservez ce qui est réparé, multipliez les peuples qui doivent être renouvelés dans la sanctification de votre nom, afin que tous ceux qui sont lavés par le saint baptême soient toujours dirigés par votre inspiration.
+$Per Dominum
+_
+_
+@Tempora/Quad6-6:Benedictio Fontis

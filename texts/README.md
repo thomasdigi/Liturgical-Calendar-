@@ -179,6 +179,13 @@ rest (its German is under copyright and isn't used).
   translated for this app from the Latin; the Sacred Heart hymns are Divinum Officium's French.
 - `horas/<Francais|Espanol|Italiano>/Psalterium/Psalmi/Psalmi matutinum.txt` `[Daya6]`: Divinum
   Officium's own section with the last line (psalm 91) that it lacked.
+- French Mass, Holy Week (`missa/Francais/Tempora/Quad6-0*.txt`, `Quad6-4.txt`, `Quad6-5.txt`,
+  `Quad6-6*.txt`): Divinum Officium's French sections with their Latin rubric lines translated
+  for this app. Also 1906 Masses (`Sancti/08-15t.txt`, `Sancti/01-01.txt`, `Sancti/12-11.txt`,
+  `Tempora/Pasc6-6.txt` and small sections; `horas/Francais/Commune/C3p.txt` and `C6a-1.txt`):
+  translated for this app, Scripture from Crampon where Divinum Officium's French has it.
+- Easter Matins verses (`horas/<English|Italiano|Nederlands|Polski>/Psalterium/Psalmi/Psalmi
+  matutinum.txt`): Divinum Officium's own sections with ℣ and ℟ put back in the Latin order.
 - German (`…/Deutsch/…`): translated for this app from the Latin (Job and Proverbs from the
   Vulgate; Luke from the Vulgate). The Mass prefaces, the Communicantes and the endings of the
   prayers, the Sunday Masses and the Masses of Our Lady on Saturday are new translations from the
