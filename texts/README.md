@@ -186,6 +186,11 @@ rest (its German is under copyright and isn't used).
   translated for this app, Scripture from Crampon where Divinum Officium's French has it.
 - Easter Matins verses (`horas/<English|Italiano|Nederlands|Polski>/Psalterium/Psalmi/Psalmi
   matutinum.txt`): Divinum Officium's own sections with ℣ and ℟ put back in the Latin order.
+- Advent Sunday Matins (`horas/<Francais|Espanol|Italiano>/Psalterium/Psalmi/Psalmi matutinum.txt`
+  `[Adv0]`) and Monastic Easter Sunday Matins (`horas/Bohemice/…` `[Paschm0]`): Divinum Officium's
+  own lines with the Latin's psalm numbers. `horas/Italiano/Tempora/Pent02-5o.txt`: three antiphons
+  translated for this app. `horas/Francais/Sancti/07-08t.txt`: Divinum Officium's own section with
+  `&Gloire` corrected to `&Gloria`.
 - German (`…/Deutsch/…`): translated for this app from the Latin (Job and Proverbs from the
   Vulgate; Luke from the Vulgate). The Mass prefaces, the Communicantes and the endings of the
   prayers, the Sunday Masses and the Masses of Our Lady on Saturday are new translations from the

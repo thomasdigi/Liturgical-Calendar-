@@ -100,6 +100,21 @@ describe('every language shows the whole Latin', () => {
     expect(await mass('2027-12-11', '1906')).toMatch(/Exaucez, Seigneur, nos prières/);
     expect(await latin('2027-03-27', '1906', 'fr')).toBe(await latin('2027-03-27', '1906', 'en'));
   }, 900_000);
+  // Found by the whole-year scan of the Latin column (Matins): Advent Sundays before 1911 (fr, es, it),
+  // the old Sacred Heart Office (it), St Elizabeth of Portugal (fr; the page failed), and Monastic
+  // Sundays of Eastertide (cs).
+  it('in the Matins the whole-year scan found short', async () => {
+    useLocalTexts();
+    const m = async (d: string, v: Parameters<typeof renderPart>[2], lg: Parameters<typeof renderPart>[3]) =>
+      parsePage(await renderPart(d, 'matins', v, lg)).sections.map((s) => s.latin.replace(/<[^>]+>/g, '')).join(' ').length;
+    const cases: [string, Parameters<typeof renderPart>[2], Parameters<typeof renderPart>[3][]][] = [
+      ['2027-11-28', '1906', ['fr', 'es', 'it']], ['2027-06-04', '1906', ['it']],
+      ['2027-07-08', '1906', ['fr']], ['2027-04-04', 'm1963', ['cs']]];
+    for (const [d, v, lgs] of cases) {
+      const en = await m(d, v, 'en');
+      for (const lg of lgs) expect(await m(d, v, lg), `${d} ${v} ${lg}`).toBe(en);
+    }
+  }, 900_000);
   it('the USA calendar keeps a Lent saint in the Mass as in the Office', async () => {
     useLocalTexts();
     expect(parsePage(await renderPart('2027-03-06', 'mass', '1962', 'en', 'usa')).header.title).toMatch(/Perpetu/);
