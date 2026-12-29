@@ -1,6 +1,8 @@
 import { describe, it, expect } from 'vitest';
 // @ts-ignore
 import { SARUM_VESPERS } from '../web/js/rites/sarum-vespers.js';
+// @ts-ignore
+import { SARUM_HOURS } from '../web/js/rites/sarum-hours.js';
 
 describe('Sarum Vespers of the week', () => {
   it('has the seven days, each with five psalms, a hymn and the Magnificat', () => {
@@ -18,5 +20,18 @@ describe('Sarum Vespers of the week', () => {
         expect(b.prayer.la.split('\n').length, id + ' ' + b.prayer.la.slice(0, 30)).toBe(b.prayer.en.split('\n').length);
         expect(b.prayer.la + b.prayer.en, id).not.toMatch(/\*|\(\d+[a-z]?\)|::/);
       }
+  });
+  it('has Lauds of the seven days and the Little Hours, Latin and English line for line', () => {
+    expect(SARUM_HOURS.map(([id]: [string]) => id)).toEqual(['laudes-dominica', 'laudes-feria2', 'laudes-feria3', 'laudes-feria4', 'laudes-feria5', 'laudes-feria6', 'laudes-sabbato', 'prima-dominica', 'prima-feria', 'tertia', 'sexta', 'nona']);
+    for (const [id, , blocks] of SARUM_HOURS) {
+      expect(blocks.some((b: any) => b.h?.la === 'Hymnus'), id).toBe(true);
+      for (const b of blocks.filter((x: any) => x.prayer)) {
+        expect(b.prayer.la.split('\n').length, id + ' ' + b.prayer.la.slice(0, 30)).toBe(b.prayer.en.split('\n').length);
+        expect(b.prayer.la + b.prayer.en, id).not.toMatch(/\*|::|\(\d+[a-z]?\)/);
+      }
+    }
+    // Lauds: five psalm groups (Ps 62 with 66, 148 with 149 and 150) and the Benedictus.
+    const lauds = SARUM_HOURS[1][2].filter((b: any) => b.h).map((b: any) => b.h.la);
+    expect(lauds.filter((h: string) => /^(Psalmus|Canticum)/.test(h)).length).toBe(9);
   });
 });
