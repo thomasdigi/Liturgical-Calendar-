@@ -10,7 +10,7 @@ export const SARUM_HOURS = [
 [
 {
 "rubric": {
-"en": "Lauds of Sunday as the Psalter gives them: from the day after the octave of the Epiphany to Lent, and from the day after Trinity Sunday to Advent, when the Office is of the Sunday. The Sunday’s own antiphon on the Benedictus and its prayer are in the Proper (not yet in this app)."
+"en": "Lauds of Sunday as the Psalter gives them: from the day after the octave of the Epiphany to Lent, and from the day after Trinity Sunday to Advent, when the Office is of the Sunday. The Sunday’s own antiphon on the Benedictus is in “Sunday antiphons on the Benedictus and the Magnificat” in this menu."
 }
 },
 {
@@ -311,7 +311,7 @@ export const SARUM_HOURS = [
 },
 {
 "rubric": {
-"en": "The antiphon on the Benedictus is the Sunday’s own, from the Proper of the Season (not yet in this app)."
+"en": "The antiphon on the Benedictus is the Sunday’s own, from the Proper of the Season: see “Sunday antiphons on the Benedictus and the Magnificat” in this menu."
 }
 },
 {

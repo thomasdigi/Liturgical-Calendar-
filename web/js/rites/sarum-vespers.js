@@ -249,7 +249,7 @@ export const SARUM_VESPERS = [
 },
 {
 "rubric": {
-"en": "The antiphon on the Magnificat is the Sunday’s own, from the Proper of the Season (not yet in this app)."
+"en": "The antiphon on the Magnificat is the Sunday’s own, from the Proper of the Season: for second Vespers see “Sunday antiphons on the Benedictus and the Magnificat” in this menu."
 }
 },
 {
@@ -1910,7 +1910,7 @@ export const SARUM_VESPERS = [
 },
 {
 "rubric": {
-"en": "The antiphon on the Magnificat is the Sunday’s own, from the Proper of the Season (not yet in this app)."
+"en": "The antiphon on the Magnificat is the Sunday’s own, from the Proper of the Season: for first Vespers see “Sunday antiphons on the Benedictus and the Magnificat” in this menu."
 }
 },
 {

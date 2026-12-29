@@ -238,7 +238,7 @@ def day(key, la, en, psalms, hymn, mag):
     if mag:
         P('Ant. ' + ' '.join(mag[0].split()[:2]).rstrip(':,.') + '…', 'Ant. ' + ' '.join(mag[1].split()[:4]).rstrip(':,.') + '…')
     else:
-        R('The antiphon on the Magnificat is the Sunday’s own, from the Proper of the Season (not yet in this app).')
+        R('The antiphon on the Magnificat is the Sunday’s own, from the Proper of the Season: '+('for first Vespers' if key == 'sabbato' else 'for second Vespers')+' see “Sunday antiphons on the Benedictus and the Magnificat” in this menu.')
     P(*MAGNIFICAT)
     P(*GLORIA)
     if mag: P('Ant. ' + mag[0], 'Ant. ' + mag[1])

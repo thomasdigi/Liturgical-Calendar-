@@ -3,6 +3,8 @@ import { describe, it, expect } from 'vitest';
 import { SARUM_VESPERS } from '../web/js/rites/sarum-vespers.js';
 // @ts-ignore
 import { SARUM_HOURS } from '../web/js/rites/sarum-hours.js';
+// @ts-ignore
+import { SARUM_SUNDAYS } from '../web/js/rites/sarum-sundays.js';
 
 describe('Sarum Vespers of the week', () => {
   it('has the seven days, each with five psalms, a hymn and the Magnificat', () => {
@@ -33,5 +35,16 @@ describe('Sarum Vespers of the week', () => {
     // Lauds: five psalm groups (Ps 62 with 66, 148 with 149 and 150) and the Benedictus.
     const lauds = SARUM_HOURS[1][2].filter((b: any) => b.h).map((b: any) => b.h.la);
     expect(lauds.filter((h: string) => /^(Psalmus|Canticum)/.test(h)).length).toBe(9);
+  });
+  it('has the Sunday antiphons, with no misread letters left', () => {
+    const [, , blocks] = SARUM_SUNDAYS;
+    const heads = blocks.filter((b: any) => b.h && /^Dominica/.test(b.h.la)).length;
+    expect(heads).toBe(49);
+    const ants = blocks.filter((b: any) => b.prayer);
+    expect(ants.length).toBeGreaterThan(110);
+    for (const b of ants) {
+      expect(b.prayer.la, b.prayer.la).toMatch(/^Ant\. [A-ZÆ]/);
+      expect(b.prayer.la + b.prayer.en).not.toMatch(/[|\\{}\[\]¬£■]|\s[,;:]/);
+    }
   });
 });

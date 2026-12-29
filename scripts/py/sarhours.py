@@ -217,7 +217,7 @@ HYMN_RUBRIC = {
 
 def lauds_sunday():
     h = Hour()
-    h.R('Lauds of Sunday as the Psalter gives them: from the day after the octave of the Epiphany to Lent, and from the day after Trinity Sunday to Advent, when the Office is of the Sunday. The Sunday’s own antiphon on the Benedictus and its prayer are in the Proper (not yet in this app).')
+    h.R('Lauds of Sunday as the Psalter gives them: from the day after the octave of the Epiphany to Lent, and from the day after Trinity Sunday to Advent, when the Office is of the Sunday. The Sunday’s own antiphon on the Benedictus is in “Sunday antiphons on the Benedictus and the Magnificat” in this menu.')
     h.R('Lauds follow Matins at once. Before Lauds:')
     h.P('℣. Excelsus super omnes gentes Dominus.\n℟. Et super caelos gloria ejus.', '℣. The Lord is high above all nations.\n℟. And his glory above the heavens.')
     h.opening('')
@@ -241,7 +241,7 @@ def lauds_sunday():
     h.R('In summer, from the day after Trinity Sunday to Advent, on Sundays and weekdays when the Office is of the Sunday or of the weekday, the hymn is:')
     h.P(*HY['ecce'])
     h.H(*CANT[231])
-    h.R('The antiphon on the Benedictus is the Sunday’s own, from the Proper of the Season (not yet in this app).')
+    h.R('The antiphon on the Benedictus is the Sunday’s own, from the Proper of the Season: see “Sunday antiphons on the Benedictus and the Magnificat” in this menu.')
     h.P(*psalm(231))
     h.P(*GLORIA)
     h.R('Then the prayer of the Sunday, as in the Mass (Rite → Sarum → Mass: the collect), and the memorials. The book then prints the psalm for peace, with its prayers (check when it is said):')
