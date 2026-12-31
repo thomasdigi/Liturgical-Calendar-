@@ -166,12 +166,13 @@ async function withOrat(body, key) {
 
 /** A Mass from the Common ({use: id} after the book's pointer): the Common's text, with the day's own sections
  *  (the headings after the pointer, e.g. its own Oratio super populum) in place of the Common's. */
-async function withUse(body, parts) {
+async function withUse(body, parts, inner = false) {
   const at = body.findIndex((b) => b.use);
   if (at < 0) return body;
   const p = parts.find(([id]) => id === body[at].use);
-  const cb = typeof p?.[2] === 'function' ? await p[2]().catch(() => null) : p?.[2];
+  let cb = typeof p?.[2] === 'function' ? await p[2]().catch(() => null) : p?.[2];
   if (!cb) return body.filter((b) => !b.use);
+  cb = await withUse(cb, parts, true); // a Common that itself borrows from another (Doctor and Priest from Doctor and Bishop)
   const own = body.slice(at + 1), sec = (b, i) => { let j = i + 1; while (j < b.length && !b[j].h) j++; return b.slice(i, j); };
   const mine = new Map(own.map((b, i) => [b.h?.la, i]).filter(([k]) => k).map(([k, i]) => [k, sec(own, i)]));
   const out = [];
@@ -180,6 +181,7 @@ async function withUse(body, parts) {
     if (s) { out.push(...s); mine.delete(cb[i].h.la); i += sec(cb, i).length - 1; } else out.push(cb[i]);
   }
   for (const s of mine.values()) out.push(...s);
+  if (inner) return out; // the borrowed Common's own pointer and rubric are not shown twice
   return [...body.slice(0, at), { rubric: { en: `The Mass from the Common follows (N.: the saint’s name)${own.some((b) => b.h) ? ', with this day’s own parts in their places' : ''}:` } }, ...out];
 }
 

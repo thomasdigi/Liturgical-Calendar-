@@ -426,6 +426,7 @@ export const AMB_PROPER = [
   ['amb-328', { la: "Commune: Unius Virginis Martyris", en: "Common: a Virgin and Martyr" }, L('amb-328')],
   ['amb-331', { la: "Commune: Unius Virginis", en: "Common: a Virgin" }, L('amb-331')],
   ['amb-333', { la: "Commune: Unius Matronae", en: "Common: a holy woman" }, L('amb-333')],
+  ['amb-334', { la: "Commune: In Anniversario Dedicationis Ecclesiae", en: "Common: the anniversary of the dedication of a church" }, L('amb-334')],
   ['§', { la: "Missae votivae et orationes diversae", en: "Votive Masses and prayers for various needs" }],
   ['amb-336', { la: "Die ipso Consecrationis Altaris", en: "The day of the consecration of an altar" }, L('amb-336')],
   ['amb-337', { la: "Votiva: Feria II, pro poenitentia et remissione peccatorum", en: "Votive: Monday, for penance and the forgiveness of sins" }, L('amb-337')],
