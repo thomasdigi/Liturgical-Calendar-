@@ -399,6 +399,7 @@ export const AMB_PROPER = [
   ['amb-293-1', { la: "8 Nov. SS. Quatuor Coronatorum Mart.", en: "8 Nov. The Four Crowned Martyrs" }, L('amb-293-1')],
   ['amb-294', { la: "9 Nov. Dedicatio Basilicae Lateranensis", en: "9 Nov. The Dedication of the Lateran Basilica" }, L('amb-294')],
   ['amb-295', { la: "10 Nov. S. Andreae Avellini", en: "10 Nov. St Andrew Avellino" }, L('amb-295')],
+  ['amb-295-1', { la: "10 Nov. In Vigilia S. Martini", en: "10 Nov. Vigil of St Martin" }, L('amb-295-1')],
   ['amb-296', { la: "In Vigilia S. Martini", en: "The vigil of St Martin" }, L('amb-296')],
   ['amb-297', { la: "Pro aliquibus locis", en: "For some places (by indult)" }, L('amb-297')],
   ['amb-298', { la: "31 Jan. S. Joannis Bosco", en: "31 Jan. St John Bosco" }, L('amb-298')],
