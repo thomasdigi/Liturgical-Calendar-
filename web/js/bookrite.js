@@ -164,6 +164,25 @@ async function withOrat(body, key) {
   return body;
 }
 
+/** A Mass from the Common ({use: id} after the book's pointer): the Common's text, with the day's own sections
+ *  (the headings after the pointer, e.g. its own Oratio super populum) in place of the Common's. */
+async function withUse(body, parts) {
+  const at = body.findIndex((b) => b.use);
+  if (at < 0) return body;
+  const p = parts.find(([id]) => id === body[at].use);
+  const cb = typeof p?.[2] === 'function' ? await p[2]().catch(() => null) : p?.[2];
+  if (!cb) return body.filter((b) => !b.use);
+  const own = body.slice(at + 1), sec = (b, i) => { let j = i + 1; while (j < b.length && !b[j].h) j++; return b.slice(i, j); };
+  const mine = new Map(own.map((b, i) => [b.h?.la, i]).filter(([k]) => k).map(([k, i]) => [k, sec(own, i)]));
+  const out = [];
+  for (let i = 0; i < cb.length; i++) {
+    const s = cb[i].h && mine.get(cb[i].h.la);
+    if (s) { out.push(...s); mine.delete(cb[i].h.la); i += sec(cb, i).length - 1; } else out.push(cb[i]);
+  }
+  for (const s of mine.values()) out.push(...s);
+  return [...body.slice(0, at), { rubric: { en: `The Mass from the Common follows (N.: the saint’s name)${own.some((b) => b.h) ? ', with this day’s own parts in their places' : ''}:` } }, ...out];
+}
+
 /** A commemoration at Vespers, before the Conclusion: the saint's own first prayer (vesp-orat.json), else the first
  *  prayer of their Common, with N. for the name (check: the book's Psallenda and verse of the commemoration are not
  *  shown). */
@@ -266,6 +285,7 @@ export async function renderBook() {
   let body = typeof part[2] === 'function'
     ? await part[2]().catch(() => [{ rubric: { en: 'This text could not be loaded. Check your connection.' } }]) : part[2];
   if (plan?.from) body = body.slice(plan.from);
+  body = await withUse(body, ed.parts);
   if (plan?.orat) body = await withOrat(body, plan.orat);
   if (plan?.comm) body = await withComm(body, plan.comm, ed.parts);
   if (m === 'office' && dated(ed) && LITTLE.includes(part[0]) && VESPERS) {
