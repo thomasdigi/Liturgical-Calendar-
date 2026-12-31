@@ -8,7 +8,7 @@
 // the same every day (the date does not choose the part); `note`: shown after the name too.
 const LOBVM = 'A Big Book of Little Offices (lobvm.com, 2025)';
 const parvum = (year, book, parts, note = '') => ({ id: 'parvum', label: 'Little Office of Our Lady', year, note, undated: true,
-  source: `${book}, as given in ${LOBVM}; English from Divinum Officium and the Douay-Rheims Bible, where they have the same Latin`, parts });
+  source: `${book}, as given in ${LOBVM}; English from Divinum Officium and the Douay-Rheims Bible, where they have the same Latin; elsewhere our own translation`, parts });
 
 const imp = (f, k = 'PARVUM') => import(f).then((m) => m[k]);
 const LOAD = {

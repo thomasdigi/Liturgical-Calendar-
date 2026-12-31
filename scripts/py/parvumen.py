@@ -63,7 +63,25 @@ def lookup(t, n, raw=''):
     for la, en in ENDINGS:
         if m.endswith(' ' + la) and m[:-len(la) - 1] in t:
             return f"{t[m[:-len(la) - 1]].rstrip()} {en}{' Amen.' if amen else ''}"
+    # a season or place in front of the antiphon ("Ant. in Adventu Ne timeas…"): the label, then the antiphon
+    for la, en in PREFIXES:
+        if n.startswith(la + ' ') and len(n) > len(la) + 4:
+            e = lookup(t, n[len(la) + 1:])
+            if e:
+                return en + ' ' + re.sub(r'^Ant\. ', '', e)
     return None
+
+
+PREFIXES = [(norm(a), b) for a, b in (
+    ('Ant. in Adventu', 'Ant. (in Advent)'), ('Ant. a Nativitate usque ad Purificationem', 'Ant. (from Christmas to the Purification)'),
+    ('Ant. a Purificatione usque ad Adventum', 'Ant. (from the Purification to Advent)'),
+    ('Tempore Paschali loco praecedentis: Ant.', 'In Paschaltide, in place of the above: Ant.'), ('Tempore Paschali Ant.', 'In Paschaltide: Ant.'),
+    ('In Adventu, ad Benedictus Ant.', 'In Advent, at the Benedictus: Ant.'), ('Ad Benedictus Ant.', 'At the Benedictus: Ant.'),
+    ('Ad Bened. Ant.', 'At the Benedictus: Ant.'), ('Ad Magnificat. Ant. 8. G.', 'At the Magnificat: Ant. (mode 8 G)'),
+    ('Ad Magnificat Ant.', 'At the Magnificat: Ant.'), ('Ad Magnif. Ant.', 'At the Magnificat: Ant.'),
+    ('Ad Nunc dimittis Ant.', 'At the Nunc dimittis: Ant.'), ('Ant. (Hic accipimus veniam.)', 'Ant. (Here we take the pardon.)'),
+    ('Invitatorium', 'Invitatory:'), ('Responsorium breve', 'Short responsory:'), ('Hymnus', 'Hymn:'), ('Oratio', 'Prayer:'),
+    ('Capitulum', 'Chapter:'), ('Ant.', 'Ant.'))]
 
 
 # Misprints in the book's Latin (each checked by eye against its context), per Office: (office, wrong, right).
@@ -109,6 +127,28 @@ LATIN_FIX = [
     ('praem', 'plauisit', 'placuisti'), ('praem', 'Santa Dei', 'Sancta Dei'), ('praem', 'Sicut lactantium', 'Sicut laetantium'),
     ('praem', 'et frequente nobis dicitlica', 'frequentate nobis dulcia'), ('praem', 'Ajuvant', 'Adjuvent'),
     ('praem', 'omittur', 'omittitur'), ('praem', 'tempore comuni', 'tempore communi'),
+    # 31 Dec, the word check against Divinum Officium's Latin
+    ('amb', 'voce tubae comeae', 'voce tubae corneae'), ('amb', 'dicat nune Israel', 'dicat nunc Israel'),
+    ('amb', 'Sicut ablactus super', 'Sicut ablactatus super'), ('amb', 'Declinantes autem ad obligationem', 'Declinantes autem in obligationes'),
+    ('praem', 'exsolus usque ad Off. Epiph. Abivero Epiph.', 'exclusive usque ad Off. Epiph. Ab Off. vero Epiph.'),
+    ('praem', 'qua pro veriente temporia signatur', 'quae pro variante tempore signatur'), ('cart', 'Ad Intriot. vero', 'Ad Introit. vero'),
+    # 31 Dec, second reading
+    ('op', 'Famulum tuorum', 'Famulorum tuorum'), ('lyon', 'Famulatorum tuorum', 'Famulorum tuorum'),
+    ('cist', 'Nixa est puerpéra', 'Enixa est puerpera'), ('cist', '\n℣. O Lord, hear my prayer.\n℟. And let my cry come unto Thee.', ''),
+    ('cist', '\n℣. O Lord, hear my prayer.\n℟. And let my cry come unto thee.', ''),
+    ('mon', '\n℣. O Lord, hear my prayer.\n℟. And let my cry come unto Thee.', ''),
+    ('mon', '\n℣. O Lord, hear my prayer.\n℟. And let my cry come unto thee.', ''),
+    ('cart', 'red[', '['), ('cart', 'Ad Domo tua', 'A domo tua'),
+    ('praem', 'Que nunc flagitant', 'Te nunc flagitant'), ('praem', 'Que sola', 'Quae sola'), ('praem', 'Nostra et pura', 'Nostra ut pura'),
+    ('praem', 'perpetuae mentis', 'perpetua mentis'), ('praem', 'sempiternus Deus maestorum', 'sempiterne Deus, maestorum'),
+    ('praem', 'Supadditae', 'Superadditae'), ('praem', 'secunda Lectiones', 'secundae Lectiones'),
+    ('praem', 'non commovebuntur', 'non commovebitur'), ('praem', 'nostrum et habitatio in te', 'nostrum habitatio est in te'),
+    ('praem', 'Qui te creavit pro vide', 'Qui te creavit provide'), ('praem', 'Eradicavi in populo', 'Et radicavi in populo'),
+    ('praem', 'in parte Dei, mei haereditas', 'in parte Dei mei haereditas'), ('praem', 'in parte mentis mea', 'in parte Dei mei'),
+    ('praem', 'praesta suppliciis tuis', 'praesta supplicibus tuis'), ('praem', 'per cunctum Dominum', 'Per eundem Dominum'),
+    ('praem', 'Verbum factum Angelus nuntiavit', 'Verbum tuum, Angelo nuntiante,'),
+    ('praem', 'beatae Mariae Virginis utero voluisti hominum generi praemia praestitisti', 'beatae Mariae virginitate fecunda, humano generi praemia praestitisti'),
+    ('praem', 'et gloriae beatae Mariae semper Virginis intercedente, et praesentis liberati tristitiae, et futurae aeternae laetitiae', 'et gloriosa beatae Mariae semper Virginis intercessione, a praesenti liberari tristitia, et aeterna perfrui laetitia'),
 ]
 
 
@@ -128,6 +168,8 @@ def clean_en(la, en):
     """The psalm marks of Divinum Officium's English (* + † ‡ and verse numbers like (5), (4a)) where the Latin has none."""
     en = en.replace('++', '✠')  # Divinum Officium's sign of the cross
     en = en.replace('/:(genuflect):/', '(Here all kneel.)')  # and its other marks
+    if not re.search(r'\d', la):  # Douay-Rheims verse numbers where the Latin has none
+        en = re.sub(r'(^|(?<=[\s:;,.]))\d{1,3} (?=[A-Z(])', '', en)
     en = re.sub(r' [\^=] ', ' ', en)
     if re.search(r'[*†‡]', la):
         return en
@@ -160,6 +202,25 @@ def mark(la, en):
     return (m.group(1) + en) if m and not en.startswith(('℣', '℟', 'Ant.')) else en
 
 
+
+SUFFRAGIA_NOTE = "How these memorials were used: they are not all said every day. A Book of Hours gave the owner a list to choose from: each memorial (an antiphon, a versicle and a prayer) asks the help of one saint or mystery. The first ones (the Holy Ghost, the Trinity, the Cross, St Michael, St John the Baptist, Sts Peter and Paul) and All Saints and Peace stand in nearly every Sarum Book of Hours; the others changed from book to book, as the owner chose: the saint of his name, his trade, his parish or his part of England (St William of York, St John of Beverley, St Etheldreda of Ely, St Edmund). A layman could say as many as his devotion and time allowed; many said the usual ones and the memorial of a saint on or near that saint's feast (check). In the Sarum Breviary itself, the clergy said a shorter set of memorials after Lauds and Vespers on ordinary days, and left them out on feasts and in the great seasons (check)."
+
+
+def suffragia_note(office, parts):
+    """The Sarum Lauds memorials: a note on how they were used, after the heading Suffragia."""
+    if office != 'sarum':
+        return
+    for p in parts:
+        bl = p[2]
+        for i, b in enumerate(bl):
+            if b.get('h', {}).get('la') == 'Suffragia':
+                if not (i + 1 < len(bl) and 'rubric' in bl[i + 1]):
+                    bl.insert(i + 1, {'rubric': {'en': SUFFRAGIA_NOTE}})
+                else:
+                    bl[i + 1] = {'rubric': {'en': SUFFRAGIA_NOTE}}
+                return
+
+
 def main():
     t = table()
     for f in sorted(os.listdir(os.path.join(ROOT, 'web/js/rites'))):
@@ -170,6 +231,7 @@ def main():
         head, body = src.split('export const PARVUM = ', 1)
         parts = json.loads(body.rstrip().rstrip(';'))
         office = f[len('parvum-'):-3]
+        suffragia_note(office, parts)
         n = left = 0
 
         def walk(o):

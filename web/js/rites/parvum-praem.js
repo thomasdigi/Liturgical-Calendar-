@@ -132,8 +132,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℟. Gaude Maria Virgo cunctas haereses sola interemisti quae Gabrielis Archangeli dictis credidit, Dum virgo Deum et hominem genuit Et post partum Virgo inviolata permansit.\n℣. Gabrielem Archangelum scimus divinitus te esse affatum, uterum tuum de Spiritu Sancto credimus impregnatum; erubescat Judas infelix, qui dicit Christum ex Joseph femine esse natum Dum Virgo Deum.\nGloria Patri. Et post partum Virgo.",
-"nt": true,
-"en": "℟. Gaude Maria Virgo cunctas haereses sola interemisti quae Gabrielis Archangeli dictis credidit, Dum virgo Deum et hominem genuit Et post partum Virgo inviolata permansit.\n℣. Gabrielem Archangelum scimus divinitus te esse affatum, uterum tuum de Spiritu Sancto credimus impregnatum; erubescat Judas infelix, qui dicit Christum ex Joseph femine esse natum Dum Virgo Deum.\nGloria Patri. Et post partum Virgo."
+"en": "℟. Rejoice, O Virgin Mary, thou alone hast destroyed all heresies, who didst believe the words of the Archangel Gabriel, while as a virgin thou didst bear God and man, and after childbirth, O Virgin, didst remain inviolate.\n℣. We know that the Archangel Gabriel spoke to thee from God; we believe that thy womb conceived of the Holy Ghost; let the unhappy Jew be ashamed who says that Christ was born of Joseph's seed. Dum Virgo Deum.\nGlory be to the Father. Et post partum Virgo."
 }
 },
 {
@@ -144,9 +143,8 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Inviolata, integra, et casta es Maria,\nQua es effecta fulgida caeli porta:\nO Mater alma Christi charissima,\nSuscipe pia laudem praeconia.\nNostra et pura pectora sint et corpora,\nQue nunc flagitant devota corda et ora,\nTua per precata dulcisona,\nNobis concedas veniam per saecula,\nO benigna, O benigna, O benigna;\nQue sola inviolata permansisti.",
-"nt": true,
-"en": "Inviolata, integra, et casta es Maria,\nQua es effecta fulgida caeli porta:\nO Mater alma Christi charissima,\nSuscipe pia laudem praeconia.\nNostra et pura pectora sint et corpora,\nQue nunc flagitant devota corda et ora,\nTua per precata dulcisona,\nNobis concedas veniam per saecula,\nO benigna, O benigna, O benigna;\nQue sola inviolata permansisti."
+"la": "Inviolata, integra, et casta es Maria,\nQua es effecta fulgida caeli porta:\nO Mater alma Christi charissima,\nSuscipe pia laudem praeconia.\nNostra ut pura pectora sint et corpora,\nTe nunc flagitant devota corda et ora,\nTua per precata dulcisona,\nNobis concedas veniam per saecula,\nO benigna, O benigna, O benigna;\nQuae sola inviolata permansisti.",
+"en": "Inviolate, spotless and chaste art thou, O Mary,\nwho art become the shining gate of heaven:\nO loving Mother of Christ, most dear,\nloving one, receive our songs of praise.\nthat our hearts and bodies may be pure,\nNow devout hearts and voices implore thee,\nthrough thy sweet-sounding prayers,\ngrant us pardon for ever,\nO kind one, O kind one, O kind one;\nwho alone didst remain inviolate."
 }
 },
 {
@@ -217,9 +215,8 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Concede nos famulos tuos, quaesumus Domine Deus, perpetuae mentis et corporis sanitate gaudere; et gloriae beatae Mariae semper Virginis intercedente, et praesentis liberati tristitiae, et futurae aeternae laetitiae. Per Dominum.",
-"nt": true,
-"en": "Concede nos famulos tuos, quaesumus Domine Deus, perpetuae mentis et corporis sanitate gaudere; et gloriae beatae Mariae semper Virginis intercedente, et praesentis liberati tristitiae, et futurae aeternae laetitiae. Per Dominum."
+"la": "Concede nos famulos tuos, quaesumus Domine Deus, perpetua mentis et corporis sanitate gaudere; et gloriosa beatae Mariae semper Virginis intercessione, a praesenti liberari tristitia, et aeterna perfrui laetitia. Per Dominum.",
+"en": "Grant us thy servants, we beseech thee, O Lord God, to enjoy lasting health of mind and body: and by the glorious intercession of blessed Mary ever Virgin, to be delivered from present sorrow and to enjoy everlasting gladness. Through our Lord."
 }
 },
 {
@@ -248,9 +245,8 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Deus, qui de beatae Mariae Virginis utero Verbum factum Angelus nuntiavit, carnem suscipere voluisti, praesta suppliciis tuis; ut qui vere eam Dei genitricem credimus, ejus apud te intercessionibus adjuvemur per cunctum Dominum.",
-"nt": true,
-"en": "Deus, qui de beatae Mariae Virginis utero Verbum factum Angelus nuntiavit, carnem suscipere voluisti, praesta suppliciis tuis; ut qui vere eam Dei genitricem credimus, ejus apud te intercessionibus adjuvemur per cunctum Dominum."
+"la": "Deus, qui de beatae Mariae Virginis utero Verbum tuum, Angelo nuntiante,, carnem suscipere voluisti, praesta supplicibus tuis; ut qui vere eam Dei genitricem credimus, ejus apud te intercessionibus adjuvemur Per eundem Dominum.",
+"en": "O God, who didst will that thy Word should take flesh, at the message of an Angel, in the womb of the blessed Virgin Mary: grant to thy suppliants that we who believe her to be truly the Mother of God may be helped by her intercession with thee. Through the same Lord."
 }
 },
 {
@@ -268,8 +264,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Nesciens mater Virgo virum, peperit sine dolore Salvatorem saeculorum, ipsum Regem Angelorum sola Virgo lactabat ubere de caelo pleno.",
-"nt": true,
-"en": "Ant. Nesciens mater Virgo virum, peperit sine dolore Salvatorem saeculorum, ipsum Regem Angelorum sola Virgo lactabat ubere de caelo pleno."
+"en": "Ant. The Virgin Mother, knowing not man, brought forth without pain the Saviour of the ages; the Virgin alone fed the King of Angels himself at a breast filled from heaven."
 }
 },
 {
@@ -280,9 +275,8 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Deus, qui salutis aeternae beatae Mariae Virginis utero voluisti hominum generi praemia praestitisti, tribue quaesumus, ut ipsam pro nobis intercedere sentiamus, per quam meruimus auctorem vitae suscipere, Dominum nostrum Jesum Christum Filium tuum, Qui tecum vivit et regnat, etc.",
-"nt": true,
-"en": "Deus, qui salutis aeternae beatae Mariae Virginis utero voluisti hominum generi praemia praestitisti, tribue quaesumus, ut ipsam pro nobis intercedere sentiamus, per quam meruimus auctorem vitae suscipere, Dominum nostrum Jesum Christum Filium tuum, Qui tecum vivit et regnat, etc."
+"la": "Deus, qui salutis aeternae beatae Mariae virginitate fecunda, humano generi praemia praestitisti, tribue quaesumus, ut ipsam pro nobis intercedere sentiamus, per quam meruimus auctorem vitae suscipere, Dominum nostrum Jesum Christum Filium tuum, Qui tecum vivit et regnat, etc.",
+"en": "O God, who by the fruitful virginity of blessed Mary hast given mankind the rewards of eternal salvation: grant, we beseech thee, that we may feel her intercession for us, through whom we were worthy to receive the Author of life, our Lord Jesus Christ thy Son, who liveth and reigneth with thee, etc."
 }
 },
 {
@@ -306,7 +300,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Ecce Dominus veniet et omnes Sancti ejus cum eo, et erit in die illa lux magna, allelúia.\n℣. Laetamini in Domino, et exultate justi.\n℟. Et gloriamini omnes recti corde.",
-"en": "Ant. 3 Behold the Lord will come, and all his Saints with him: and in that day there shall be a great light, alleluia.\n℣. Be glad in the Lord, and rejoice, ye just,\n℟. and glory, all ye right of heart."
+"en": "Ant. Behold the Lord will come, and all his Saints with him: and in that day there shall be a great light, alleluia.\n℣. Be glad in the Lord, and rejoice, ye just,\n℟. and glory, all ye right of heart."
 }
 },
 {
@@ -318,8 +312,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Conscientias nostras quaesumus Domine, visitando purifica: ut veniens Jesus Christus Filius tuus Dominus noster cum omnibus Sanctis, paratum sibi in nobis inveniat mansionem.",
-"nt": true,
-"en": "Conscientias nostras quaesumus Domine, visitando purifica: ut veniens Jesus Christus Filius tuus Dominus noster cum omnibus Sanctis, paratum sibi in nobis inveniat mansionem."
+"en": "Cleanse our consciences, we beseech thee, O Lord, by thy visitation: that Jesus Christ thy Son our Lord, coming with all the Saints, may find in us a dwelling made ready for him."
 }
 },
 {
@@ -331,7 +324,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Sancti tui Domine florebunt sicut lilium, * allelúia, et sicut odor balsami erunt ante te, allelúia.\n℣. Gaudete justi in Domino, allelúia.\n℟. Rectos decet collaudatio, allelúia.",
-"en": "Ant. Your saints, O Lord, * flourish like lilies, alleluia: and like the smell of balsam are before you, alleluia.\nRejoice in the Lord, ye just: praise becometh the upright, alleluia.\n"
+"en": "Ant. Your saints, O Lord, * flourish like lilies, alleluia: and like the smell of balsam are before you, alleluia.\n℣. Rejoice in the Lord, ye just, alleluia.\n℟. Praise becometh the upright, alleluia."
 }
 },
 {
@@ -343,8 +336,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Laetetur Ecclesia, ut supra.",
-"nt": true,
-"en": "Laetetur Ecclesia, ut supra."
+"en": "Laetetur Ecclesia, as above."
 }
 },
 {
@@ -416,22 +408,19 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Exaudi nos Deus salutaris noster, et Apostolorum tuorum Petri et Pauli, et omnium Apostolorum tuorum nos tuere praesidiis quorum nos fideles esse docuisti. Qui vivis et regnas in saecula saeculorum.",
-"nt": true,
-"en": "Exaudi nos Deus salutaris noster, et Apostolorum tuorum Petri et Pauli, et omnium Apostolorum tuorum nos tuere praesidiis quorum nos fideles esse docuisti. Qui vivis et regnas in saecula saeculorum."
+"en": "Hear us, O God our Saviour, and guard us by the protection of thy Apostles Peter and Paul and of all thy Apostles, by whose teaching thou hast made us faithful. Who livest and reignest for ever and ever."
 }
 },
 {
 "prayer": {
 "la": "In Vigilia SS. Apostolorum Petri et Pauli, infra eum Oct. et in singulis festis eorumdem, quando dicuntur Suffragia loco antiphonae Gloriosi dicuntur sequens Suffragium pro Apostolis. Antiphona. In patientia vestra possidebitis animas vestras.",
-"nt": true,
-"en": "In Vigilia SS. Apostolorum Petri et Pauli, infra eum Oct. et in singulis festis eorumdem, quando dicuntur Suffragia loco antiphonae Gloriosi dicuntur sequens Suffragium pro Apostolis. Antiphona. In patientia vestra possidebitis animas vestras."
+"en": "On the Vigil of the holy Apostles Peter and Paul, within their octave, and on each of their feasts, when the Suffrages are said, in place of the antiphon Gloriosi the following Suffrage for the Apostles is said. Antiphon. In your patience you shall possess your souls."
 }
 },
 {
 "prayer": {
 "la": "Ant. In omnem terram. etc.",
-"nt": true,
-"en": "Ant. In omnem terram. etc."
+"en": "Ant. Their sound hath gone forth into all the earth, etc."
 }
 },
 {
@@ -443,8 +432,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Exaudi nos Deus salutaris noster, et omnium Apostolorum tuorum nos tuere praesidiis quorum donasti fideles esse doctrinis. Qui vivis et regnas in saecula saeculorum.",
-"nt": true,
-"en": "Exaudi nos Deus salutaris noster, et omnium Apostolorum tuorum nos tuere praesidiis quorum donasti fideles esse doctrinis. Qui vivis et regnas in saecula saeculorum."
+"en": "Hear us, O God our Saviour, and guard us by the protection of all thy Apostles, by whose teaching thou hast given us to be faithful. Who livest and reignest for ever and ever."
 }
 },
 {
@@ -462,8 +450,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. O per omnia laudabilem virum, cuius meritis ab omni clade liberantur qui ex toto corde venerantur illum.",
-"nt": true,
-"en": "Ant. O per omnia laudabilem virum, cuius meritis ab omni clade liberantur qui ex toto corde venerantur illum."
+"en": "Ant. O man worthy of praise in all things, by whose merits they who honour him with all their heart are delivered from every harm."
 }
 },
 {
@@ -481,8 +468,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Deus, qui B. Nicolai Pontificem tuum in meritis decorasti miraculosis; tribue quaesumus, ut ejus meritis et precibus a gehennæ incendiis liberemur. Per Christum.",
-"nt": true,
-"en": "Deus, qui B. Nicolai Pontificem tuum in meritis decorasti miraculosis; tribue quaesumus, ut ejus meritis et precibus a gehennæ incendiis liberemur. Per Christum."
+"en": "O God, who didst adorn blessed Nicholas thy Bishop with wonderful merits: grant, we beseech thee, that by his merits and prayers we may be delivered from the fires of hell. Through Christ."
 }
 },
 {
@@ -500,15 +486,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Hae sunt quae non nubunt, neque nubentur: sed sunt sicut Angeli Dei in caelo.",
-"nt": true,
-"en": "Ant. Hae sunt quae non nubunt, neque nubentur: sed sunt sicut Angeli Dei in caelo."
+"en": "Ant. These are they who neither marry nor are given in marriage, but are as the Angels of God in heaven."
 }
 },
 {
 "prayer": {
 "la": "℣. Gloriosus Deus in Sanctis suis.\n℟. Mirabilis in majestate sua.",
-"nt": true,
-"en": "℣. Gloriosus Deus in Sanctis suis.\n℟. Mirabilis in majestate sua."
+"en": "℣. God is glorious in his Saints.\n℟. Wonderful in his majesty."
 }
 },
 {
@@ -520,8 +504,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Adjuvent nos, quaesumus Domine, merita et intercessiones sanctorum Ursulae et sociarum virginum, martyrum tuarum; et quia earum memoriam votivo colimus honore, earum suffragio ab omnibus malis erui mereamur. Per Christum.",
-"nt": true,
-"en": "Adjuvent nos, quaesumus Domine, merita et intercessiones sanctorum Ursulae et sociarum virginum, martyrum tuarum; et quia earum memoriam votivo colimus honore, earum suffragio ab omnibus malis erui mereamur. Per Christum."
+"en": "May the merits and intercessions of Saint Ursula and her companion virgins, thy martyrs, help us, we beseech thee, O Lord; and since we keep their memory with willing honour, may we by their prayers be delivered from all evils. Through Christ."
 }
 },
 {
@@ -563,8 +546,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Laetetur Ecclesia tua Deus, omnium Sanctorum tuorum confisa suffragiis; atque eorum precibus gloriosis, et devota permaneat, et secura consistat. Per Dominum.",
-"nt": true,
-"en": "Laetetur Ecclesia tua Deus, omnium Sanctorum tuorum confisa suffragiis; atque eorum precibus gloriosis, et devota permaneat, et secura consistat. Per Dominum."
+"en": "Let thy Church, O God, rejoice, trusting in the prayers of all thy Saints; and by their glorious prayers may it remain devout and stand secure. Through our Lord."
 }
 },
 {
@@ -605,9 +587,8 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Omnipotens sempiternus Deus maestorum consolatio, laborantium fortitudo, perveniant ad te preces de quacumque tribulatione clamantium: ut omnes sibi in necessitatibus suis misericordiam tuam gaudeant affuisse. Et animae omnium filiorum defunctorum requiescant in pace. Per Christum.",
-"nt": true,
-"en": "Omnipotens sempiternus Deus maestorum consolatio, laborantium fortitudo, perveniant ad te preces de quacumque tribulatione clamantium: ut omnes sibi in necessitatibus suis misericordiam tuam gaudeant affuisse. Et animae omnium filiorum defunctorum requiescant in pace. Per Christum."
+"la": "Omnipotens sempiterne Deus, maestorum consolatio, laborantium fortitudo, perveniant ad te preces de quacumque tribulatione clamantium: ut omnes sibi in necessitatibus suis misericordiam tuam gaudeant affuisse. Et animae omnium filiorum defunctorum requiescant in pace. Per Christum.",
+"en": "Almighty, everlasting God, comfort of the sorrowful, strength of those who toil, let the prayers of those who cry to thee in any trouble come before thee: that all may rejoice that thy mercy was with them in their need. And may the souls of all the faithful departed rest in peace. Through Christ."
 }
 },
 {
@@ -618,9 +599,8 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Supadditae commemorationes, cum Psalm. Deus misereatur, omissus fuerit singulis Festis Dupl. et supra, et quibusdam aliis diebus in Officio Canonico notatis. In Festis tamen Dupl. et Majoribus Dupl. per annum.\nOratio Concede nos. et Laetetur, sub uno Per Dominum. dicuntur, praesertim in Adventu et ab Off. Epiph. usque ad Purificationem; in Adventu enim dicitur Oratio Deus qui de Beatae et Conscientias, et ab Off. Epiph. usque ad Purificat. Oratio. Deus qui salutis et Laetetur, ut supra. deinde ℣. Dominus vobiscum. ℟. Benedicamus Domino. Postea subjungitur.",
-"nt": true,
-"en": "Supadditae commemorationes, cum Psalm. Deus misereatur, omissus fuerit singulis Festis Dupl. et supra, et quibusdam aliis diebus in Officio Canonico notatis. In Festis tamen Dupl. et Majoribus Dupl. per annum.\nOratio Concede nos. et Laetetur, sub uno Per Dominum. dicuntur, praesertim in Adventu et ab Off. Epiph. usque ad Purificationem; in Adventu enim dicitur Oratio Deus qui de Beatae et Conscientias, et ab Off. Epiph. usque ad Purificat. Oratio. Deus qui salutis et Laetetur, ut supra. deinde ℣. Dominus vobiscum. ℟. Benedicamus Domino. Postea subjungitur."
+"la": "Superadditae commemorationes, cum Psalm. Deus misereatur, omissus fuerit singulis Festis Dupl. et supra, et quibusdam aliis diebus in Officio Canonico notatis. In Festis tamen Dupl. et Majoribus Dupl. per annum.\nOratio Concede nos. et Laetetur, sub uno Per Dominum. dicuntur, praesertim in Adventu et ab Off. Epiph. usque ad Purificationem; in Adventu enim dicitur Oratio Deus qui de Beatae et Conscientias, et ab Off. Epiph. usque ad Purificat. Oratio. Deus qui salutis et Laetetur, ut supra. deinde ℣. Dominus vobiscum. ℟. Benedicamus Domino. Postea subjungitur.",
+"en": "Commemorations added, with the psalm Deus misereatur; it is left out on every Double feast and above, and on some other days noted in the canonical Office. On Double and Greater Double feasts through the year, however (check).\nThe prayers Concede nos and Laetetur are said under one ending, Per Dominum, except in Advent and from the Office of the Epiphany to the Purification: for in Advent the prayers Deus qui de beatae and Conscientias are said, and from the Office of the Epiphany to the Purification the prayers Deus qui salutis and Laetetur, as above. Then ℣. The Lord be with you. ℟. Let us bless the Lord. Then is added:"
 }
 },
 {
@@ -641,8 +621,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Ave Maria gratia plena, etc.\n℣. Converte nos Deus etc.\n℣. Deus in adjutorium etc.",
-"nt": true,
-"en": "℣. Hail Mary, full of grace, etc.\n℣. Converte nos Deus etc.\n℣. O God, come to my assistance, etc."
+"en": "℣. Hail Mary, full of grace, etc.\n℣. Convert us, O God, etc.\n℣. O God, come to my assistance, etc."
 }
 },
 {
@@ -672,7 +651,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Judica me, Deus, et discerne causam meam de gente non sancta: ab homine iniquo et doloso erue me.\nQuia tu es, Deus, fortitudo mea: quare me repulisti? et quare tristis incedo, dum affligit me inimicus?\nEmitte lucem tuam et veritatem tuam: ipsa me deduxerunt, et adduxerunt in montem sanctum tuum, et in tabernacula tua.\nEt introibo ad altare Dei, ad Deum qui laetificat juventutem meam. Confitebor tibi in cithara, Deus, Deus meus.\nQuare tristis es, anima mea? et quare conturbas me? Spera in Deo, quoniam adhuc confitebor illi, salutare vultus mei, et Deus meus.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "Judge me, O God, and distinguish my cause from the nation that is not holy: deliver me from the unjust and deceitful man.\nFor thou art God my strength: why hast thou cast me off? and why do I go sorrowful whilst the enemy afflicteth me?\nSend forth thy light and thy truth: they have conducted me, and brought me unto thy holy hill, and into thy tabernacles.\nAnd I will go in to the altar of God: to God who giveth joy to my youth.\nWhy art thou cast down, O my soul? and why dost thou disquiet me? Hope thou in God, for I will still give praise to him: the salvation of my countenance, and my God.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
+"en": "Judge me, O God, and distinguish my cause from the nation that is not holy: deliver me from the unjust and deceitful man.\nFor thou art God my strength: why hast thou cast me off? and why do I go sorrowful whilst the enemy afflicteth me?\nSend forth thy light and thy truth: they have conducted me, and brought me unto thy holy hill, and into thy tabernacles.\nAnd I will go in to the altar of God: to God who giveth joy to my youth. To thee, O God my God, I will give praise upon the harp.\nWhy art thou cast down, O my soul? and why dost thou disquiet me? Hope thou in God, for I will still give praise to him: the salvation of my countenance, and my God.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -708,7 +687,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Sicut cinnamomum et balsamum aromatizans odorem dedi, quasi myrrha electa dedi suavitatem odoris.",
-"en": "20 I gave a sweet smell like cinnamon. and aromatical balm: I yielded a sweet odour like the best myrrh:"
+"en": "I gave a sweet smell like cinnamon. and aromatical balm: I yielded a sweet odour like the best myrrh:"
 }
 },
 {
@@ -726,8 +705,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Maria mater gratiae,\nMater misericordiae;\nTu nos ab hoste protege,\nEt hora mortis suscipe.",
-"nt": true,
-"en": "Mary, Mother of grace,\nMother of mercy,\nprotect us from the enemy,\nEt hora mortis suscipe."
+"en": "Mary, Mother of grace,\nMother of mercy,\nprotect us from the enemy,\nAnd receive us at the hour of death."
 }
 },
 {
@@ -781,8 +759,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Sancta Dei genitrix Virgo semper Maria, intercede pro nobis ad Dominum Jesum Christum.",
-"nt": true,
-"en": "Sancta Dei genitrix Virgo semper Maria, intercede pro nobis ad Dominum Jesum Christum."
+"en": "Holy Mother of God, Mary ever Virgin, intercede for us with the Lord Jesus Christ."
 }
 },
 {
@@ -812,14 +789,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Omnes sancti tui, quaesumus Domine, nos ubique adjuvent: ut dum eorum merita recolimus, patrocinium sentiamus. Per eundem Dominum nostrum.",
-"nt": true,
-"en": "Omnes sancti tui, quaesumus Domine, nos ubique adjuvent: ut dum eorum merita recolimus, patrocinium sentiamus. Per eundem Dominum nostrum."
+"en": "May all thy Saints, we beseech thee, O Lord, everywhere help us: that while we recall their merits we may feel their patronage. Through the same Lord."
 }
 },
 {
 "rubric": {
-"la": "A Nativitate Domini usque ad Purificat. dicitur Orat. Deus qui salutis, ut supra in Vesp. exsolus usque ad Off. Epiph. Abivero Epiph. usque ad Purificat. dicitur cum Orat. Omnes sancti, ut hic sup, sub uno Per eundem Dominum.",
-"en": "From Christmas to the Purification the prayer Deus, qui salutis is said, as above at Vespers; from the Epiphany to the Purification it is said with the prayer Omnes sancti, as above, under one conclusion Per eundem Dominum (check: the book's text is unclear here)."
+"la": "A Nativitate Domini usque ad Purificat. dicitur Orat. Deus qui salutis, ut supra in Vesp. exclusive usque ad Off. Epiph. Ab Off. vero Epiph. usque ad Purificat. dicitur cum Orat. Omnes sancti, ut hic sup, sub uno Per eundem Dominum.",
+"en": "From Christmas to the Purification the prayer Deus, qui salutis is said, as above at Vespers: alone until the Office of the Epiphany; from the Office of the Epiphany to the Purification it is said with the prayer Omnes sancti, as above here, under one conclusion, Per eundem Dominum."
 }
 },
 {
@@ -837,8 +813,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Famulorum tuorum, quaesumus Domine, delictis ignosce: ut qui tibi placere de actibus nostris non valemus, genitricis Filii tui Domini nostri Jesu Christi intercessione salvemur.",
-"nt": true,
-"en": "Famulorum tuorum, quaesumus Domine, delictis ignosce: ut qui tibi placere de actibus nostris non valemus, genitricis Filii tui Domini nostri Jesu Christi intercessione salvemur."
+"en": "Forgive, O Lord, we beseech thee, the sins of thy servants: that we who cannot please thee by our own deeds may be saved by the intercession of the Mother of thy Son, our Lord Jesus Christ."
 }
 },
 {
@@ -850,8 +825,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Omnes sancti tui, quaesumus Domine, nos ubique adjuvent: ut dum eorum merita recolimus, patrocinia sentiamus. Per eundem Dominum nostrum.",
-"nt": true,
-"en": "Omnes sancti tui, quaesumus Domine, nos ubique adjuvent: ut dum eorum merita recolimus, patrocinia sentiamus. Per eundem Dominum nostrum."
+"en": "May all thy Saints, we beseech thee, O Lord, everywhere help us: that while we recall their merits we may feel their patronage. Through the same Lord."
 }
 },
 {
@@ -862,7 +836,7 @@ export const PARVUM = [
 },
 {
 "rubric": {
-"la": "Post Completorium Antiphona dicitur qua pro veriente temporia signatur supra in Psalt. 135.",
+"la": "Post Completorium Antiphona dicitur quae pro variante tempore signatur supra in Psalt. 135.",
 "en": "After Compline the antiphon for the season is said, as given above (check)."
 }
 }
@@ -980,8 +954,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Ante thorum hujus Virginis frequentate nobis dulcia cantica dramatis.",
-"nt": true,
-"en": "Ant. Ante thorum hujus Virginis frequentate nobis dulcia cantica dramatis."
+"en": "Ant. Before the couch of this Virgin sing often to us sweet songs of the drama (check)."
 }
 },
 {
@@ -1004,9 +977,8 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Pater noster, secreto et secreto ad ℣. Et ne nos.\nSequuntur secunda Lectiones cum ℟. ij, et correlatique ut infra.",
-"nt": true,
-"en": "Pater noster, secreto et secreto ad ℣. Et ne nos.\nSequuntur secunda Lectiones cum ℟. ij, et correlatique ut infra."
+"la": "Pater noster, secreto et secreto ad ℣. Et ne nos.\nSequuntur secundae Lectiones cum ℟. ij, et correlatique ut infra.",
+"en": "Our Father, in silence, as far as ℣. And lead us not.\nThe second lessons follow, with two responsories, and the rest, as below (check)."
 }
 },
 {
@@ -1035,9 +1007,8 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Ant. Adjuvabit eam Deus et vultu suo Deus in medio ejus non commovebuntur.",
-"nt": true,
-"en": "Ant. Adjuvabit eam Deus et vultu suo Deus in medio ejus non commovebuntur."
+"la": "Ant. Adjuvabit eam Deus et vultu suo Deus in medio ejus non commovebitur.",
+"en": "Ant. God will help her with his countenance: God is in the midst of her, she shall not be moved."
 }
 },
 {
@@ -1054,9 +1025,8 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Ant. Sicut laetantium omnium nostrum et habitatio in te, sancta Dei genitrix.",
-"nt": true,
-"en": "Ant. Sicut laetantium omnium nostrum et habitatio in te, sancta Dei genitrix."
+"la": "Ant. Sicut laetantium omnium nostrum habitatio est in te, sancta Dei genitrix.",
+"en": "Ant. The dwelling in thee, O holy Mother of God, is as of all of us rejoicing."
 }
 },
 {
@@ -1152,8 +1122,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Diffusa est gratia.",
-"nt": true,
-"en": "Ant. Diffusa est gratia."
+"en": "Ant. Grace is poured abroad…"
 }
 },
 {
@@ -1195,7 +1164,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Missus est Angelus Gabriel a Deo in civitatem Galilaeae, cui nomen Nazareth, ad Virginem desponsatam viro, cui nomen erat Joseph, de domo David et nomen virginis Maria. Et ingressus Angelus ad eam dixit: Ave gratia plena Dóminus tecum, benedicta tu in mulieribus.\nTu autem, etc.",
-"en": "26 And in the sixth month, the angel Gabriel was sent from God into a city of Galilee, called Nazareth, 27 To a virgin espoused to a man whose name was Joseph, of the house of David; and the virgin's name was Mary. 28 And the angel being come in, said unto her: Hail, full of grace, the Lord is with thee: blessed art thou among women.\nBut thou, etc."
+"en": "And in the sixth month, the angel Gabriel was sent from God into a city of Galilee, called Nazareth, To a virgin espoused to a man whose name was Joseph, of the house of David; and the virgin's name was Mary. And the angel being come in, said unto her: Hail, full of grace, the Lord is with thee: blessed art thou among women.\nBut thou, etc."
 }
 },
 {
@@ -1219,8 +1188,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Qua cum audiret turbata est in sermone ejus, et cogitabat qualis esset ista salutatio. Et ait Angelus ei: Ne timeas Maria: invenisti enim gratiam apud Deum. Ecce concipies in utero, et paries filium, et vocabis nomen ejus Jesum. Hic erit magnus, et filius Altissimi vocabitur, et dabit illi Dominus Deus sedem David patris ejus, et regnabit in domo Jacob in aeternum, et regni ejus non erit finis.\nTu autem, etc.",
-"nt": true,
-"en": "Qua cum audiret turbata est in sermone ejus, et cogitabat qualis esset ista salutatio. Et ait Angelus ei: Ne timeas Maria: invenisti enim gratiam apud Deum. Ecce concipies in utero, et paries filium, et vocabis nomen ejus Jesum. Hic erit magnus, et filius Altissimi vocabitur, et dabit illi Dominus Deus sedem David patris ejus, et regnabit in domo Jacob in aeternum, et regni ejus non erit finis.\nBut thou, etc."
+"en": "Who having heard was troubled at his saying, and thought with herself what manner of salutation this should be. And the Angel said to her: Fear not, Mary, for thou hast found grace with God. Behold thou shalt conceive in thy womb, and shalt bring forth a son; and thou shalt call his name Jesus. He shall be great, and shall be called the Son of the Most High; and the Lord God shall give unto him the throne of David his father; and he shall reign in the house of Jacob for ever, and of his kingdom there shall be no end.\nBut thou, etc."
 }
 },
 {
@@ -1232,8 +1200,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Quomodo fiet istud, quoniam virum non cognosco? Et respondit Angelus, dicens ei: Spiritus sanctus",
-"nt": true,
-"en": "℣. Quomodo fiet istud, quoniam virum non cognosco? Et respondit Angelus, dicens ei: Spiritus sanctus"
+"en": "℣. How shall this be done, because I know not man? And the Angel answering said to her: The Holy Ghost"
 }
 },
 {
@@ -1245,14 +1212,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dixit autem Maria ad Angelum: Quomodo fiet istud, quoniam virum non cognosco? Et respondens Angelus, dixit ei: Spiritus sanctus superveniet in te et virtus Altissimi obumbrabit tibi: ideoque et quod nascetur ex te sanctum, vocabitur filius Dei. Et ecce Elisabeth, cognata tua, et ipsa concipiet filium in senectute sua; et hic mensis sextus illi, quae vocatur sterilis quia non erit impossibile apud Deum omne verbum. Dixit autem Maria: Ecce ancilla Domini, fiat mihi secundum verbum tuum.\nTu autem, etc.",
-"en": "And Mary said to the angel: How shall this be done, because I know not man?\nBut thou, etc."
+"en": "And Mary said to the Angel: How shall this be done, because I know not man? And the Angel answering said to her: The Holy Ghost shall come upon thee, and the power of the Most High shall overshadow thee. And therefore also the Holy which shall be born of thee shall be called the Son of God. And behold thy cousin Elizabeth, she also hath conceived a son in her old age; and this is the sixth month with her that is called barren: because no word shall be impossible with God. And Mary said: Behold the handmaid of the Lord; be it done to me according to thy word.\nBut thou, etc."
 }
 },
 {
 "prayer": {
 "la": "℟. Suscipe verbum virgo Maria, quod tibi a Domino per Angelum transmissum est, concipies et paries Deum pariter et hominem: Ut benedicta dicaris inter omnes mulieres.\n℣. Paries quidem filium et virginitas non patieris detrimentum: efficieris gravida, et eris mater semper intacta. Ut benedicta. Gloria Patri. Ut Benedicta.",
-"nt": true,
-"en": "℟. Receive, O Virgin Mary, the word which is sent to thee from the Lord by the Angel: thou shalt conceive and bring forth one who is God and man alike, That thou mayest be called blessed among all women.\n℣. Paries quidem filium et virginitas non patieris detrimentum: efficieris gravida, et eris mater semper intacta. Ut benedicta. Gloria Patri. Ut Benedicta."
+"en": "℟. Receive, O Virgin Mary, the word which is sent to thee from the Lord by the Angel: thou shalt conceive and bring forth one who is God and man alike, That thou mayest be called blessed among all women.\n℣. Thou shalt indeed bear a son and suffer no loss of virginity: thou shalt be with child, and be a mother ever untouched. Ut benedicta. Glory be to the Father. Ut benedicta."
 }
 },
 {
@@ -1276,7 +1242,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "In omnibus requiem quaesivi, et in hereditate Domini morabor. Tunc praecepit, et dixit mihi Creator omnium: qui creavit me requievi in tabernaculo meo, et dixit mihi: in Jacob inhabita, et in Israël hereditare, et in electis meis mitte radices.\nTu autem, Dómine. etc.",
-"en": "11 And by my power I have trodden under my feet the hearts of all the high and low: and in all these I sought rest, and I shall abide in the inheritance of the Lord. 12 Then the creator of all things commanded, and said to me: and he that made me, rested in my tabernacle, 13 And he said to me: Let thy dwelling be in Jacob, and thy inheritance in Israel, and take root in my elect.\nBut thou, O Lord, etc."
+"en": "In all these I sought rest, and I shall abide in the inheritance of the Lord. Then the Creator of all things commanded, and said to me: and he that made me rested in my tabernacle, and he said to me: Let thy dwelling be in Jacob, and thy inheritance in Israel, and take root in my elect.\nBut thou, O Lord, etc."
 }
 },
 {
@@ -1287,16 +1253,14 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Et hic in Sion firmata sum, et in civitate sanctificata similiter requievi: et in Jerusalem potestas mea. Et radicavi in populo honorifico et in parte mentis mea.\nTu autem, etc.",
-"nt": true,
-"en": "Et hic in Sion firmata sum, et in civitate sanctificata similiter requievi: et in Jerusalem potestas mea. Et radicavi in populo honorifico et in parte mentis mea.\nBut thou, etc."
+"la": "Et hic in Sion firmata sum, et in civitate sanctificata similiter requievi: et in Jerusalem potestas mea. Et radicavi in populo honorifico et in parte Dei mei.\nTu autem, etc.",
+"en": "And so was I established in Sion, and in the holy city likewise I rested, and my power was in Jerusalem. And I took root in an honourable people, and in the portion of my God.\nBut thou, etc."
 }
 },
 {
 "prayer": {
 "la": "℟. Beata es Virgo Maria, quae Dominum portasti Creatorem mundi: Genuit qui te fecit et in aeternum permanes Virgo.\n℣. Ave Maria, gratia plena, Dominus tecum: Genuit.",
-"nt": true,
-"en": "℟. Beata es Virgo Maria, quae Dominum portasti Creatorem mundi: Genuit qui te fecit et in aeternum permanes Virgo.\n℣. Ave Maria, gratia plena, Dominus tecum: Genuit."
+"en": "℟. Blessed art thou, O Virgin Mary, who didst bear the Lord, the Creator of the world: thou didst bring forth him who made thee, and thou remainest a virgin for ever.\n℣. Hail, Mary, full of grace, the Lord is with thee: Genuit."
 }
 },
 {
@@ -1308,7 +1272,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Quasi cedrus exaltata sum in Libano, et quasi cypressus in monte Sion. Quasi palma exaltata sum in Cades, et quasi plantatio rosae in Jericho. Quasi oliva speciosa in campis, et quasi plantatus exaltata sum juxta aquas in arborem.",
-"en": "I was exalted like a cedar in Libanus, and as a cypress tree on mount Sion."
+"en": "I was exalted like a cedar in Libanus, and as a cypress tree on mount Sion. I was exalted like a palm tree in Cades, and as a rose plant in Jericho: as a fair olive tree in the plains, and as a plane tree by the waters was I exalted."
 }
 },
 {
@@ -1326,8 +1290,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Sacerdotalis, Ave Maria gratia plena etc.",
-"nt": true,
-"en": "℣. Sacerdotalis, Ave Maria gratia plena etc."
+"en": "℣. Sacerdotalis: Hail Mary, full of grace, etc."
 }
 },
 {
@@ -1366,7 +1329,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Missus est Gabriel Angelus ad Mariam Virginem desponsatam Joseph.",
-"en": "Rejoice greatly O daughter of Jerusalem behold, thy King cometh into thee, O Zion; fear not, for thy salvation cometh quickly."
+"en": "The Angel Gabriel was sent to Mary, a Virgin espoused to Joseph."
 }
 },
 {
@@ -1521,16 +1484,14 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "O Gloriosa Domina,\nExcelsa supra sidera,\nQui te creavit pro vide,\nLactasti sacro ubere.",
-"nt": true,
-"en": "O glorious Lady,\nExcelsa supra sidera,\nQui te creavit pro vide,\nthou didst feed at thy holy breast."
+"la": "O Gloriosa Domina,\nExcelsa supra sidera,\nQui te creavit provide,\nLactasti sacro ubere.",
+"en": "O glorious Lady,\nraised high above the stars,\nhim who wisely made thee\nthou didst feed at thy holy breast."
 }
 },
 {
 "prayer": {
 "la": "Quod Eva tristis abstulit,\nTu reddis almo germini.\nIntrent ut astra flebiles.\nCaeli fenestra facta es.",
-"nt": true,
-"en": "What sorrowing Eve took away\nTu reddis almo germini.\nthat those who mourn may enter the stars,\nthou art become the window of heaven."
+"en": "What sorrowing Eve took away\nthou givest back through thy loving offspring.\nthat those who mourn may enter the stars,\nthou art become the window of heaven."
 }
 },
 {
@@ -1554,8 +1515,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "In Adventu, ad Benedictus Ant. Angelus Domini nuntiavit Mariae, et concepit de Spiritu sancto, alleluia.",
-"nt": true,
-"en": "In Adventu, ad Benedictus Ant. Angelus Domini nuntiavit Mariae, et concepit de Spiritu sancto, alleluia."
+"en": "In Advent, at the Benedictus: Ant. The Angel of the Lord declared unto Mary, and she conceived of the Holy Ghost, alleluia."
 }
 },
 {
@@ -1579,15 +1539,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Deus qui de Beatae... usque supra in Vesp..",
-"nt": true,
-"en": "Deus qui de Beatae... usque supra in Vesp.."
+"en": "Deus qui de beatae…, as above at Vespers."
 }
 },
 {
 "prayer": {
 "la": "Ant. Virgo verbo concepit, Virgo permansit, Virgo peperit Regem omnium regum.",
-"nt": true,
-"en": "Ant. Virgo verbo concepit, Virgo permansit, Virgo peperit Regem omnium regum."
+"en": "Ant. By a word the Virgin conceived; a Virgin she remained; a Virgin she brought forth the King of all kings."
 }
 },
 {
@@ -1599,8 +1557,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Deus qui salutis, usque supra in Vesp.",
-"nt": true,
-"en": "Deus qui salutis, usque supra in Vesp."
+"en": "Deus qui salutis, as above at Vespers."
 }
 },
 {
@@ -1612,8 +1569,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Beata Dei genitrix Maria, virgo perpetua, templum Domini sacrarium Spiritus sancti: sola sine exemplo placuisti Regina Jesu Christo: ora pro populo, interveni pro clero, intercede pro devoto femineo sexu.",
-"nt": true,
-"en": "Beata Dei genitrix Maria, virgo perpetua, templum Domini sacrarium Spiritus sancti: sola sine exemplo placuisti Regina Jesu Christo: ora pro populo, interveni pro clero, intercede pro devoto femineo sexu."
+"en": "Blessed Mother of God, Mary, Virgin for ever, temple of the Lord, shrine of the Holy Ghost: thou alone without example didst please, O Queen, Jesus Christ: pray for the people, plead for the clergy, intercede for all devout women."
 }
 },
 {
@@ -1625,15 +1581,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Concede nos, usque supra in Vesperis.",
-"nt": true,
-"en": "Concede nos, usque supra in Vesperis."
+"en": "Concede nos, as above at Vespers."
 }
 },
 {
 "prayer": {
 "la": "In Adventu post Orat. dicitur Suffragium solum de omnibus sanctis.\nEcce Dominus venit cum suis Vesperis et Oratione, usque supra in Vesp.",
-"nt": true,
-"en": "In Adventu post Orat. dicitur Suffragium solum de omnibus sanctis.\nEcce Dominus venit cum suis Vesperis et Oratione, usque supra in Vesp."
+"en": "In Advent, after the prayer, only the Suffrage of All Saints is said.\nEcce Dominus venit, with its Vespers and prayer, as above at Vespers."
 }
 },
 {
@@ -1645,15 +1599,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Sancti et justi in Domino gaudete alleluia, Vos elegit Deus in hereditatem sibi, alleluia, Vos elegit Deus in hereditatem sibi, alleluia.",
-"nt": true,
-"en": "Sancti et justi in Domino gaudete alleluia, Vos elegit Deus in hereditatem sibi, alleluia, Vos elegit Deus in hereditatem sibi, alleluia."
+"en": "Ye holy and just, rejoice in the Lord, alleluia; God hath chosen you for his inheritance, alleluia; God hath chosen you for his inheritance, alleluia."
 }
 },
 {
 "prayer": {
 "la": "Vers. et Orat. ut sup. in Vesp.",
-"nt": true,
-"en": "Vers. et Orat. ut sup. in Vesp."
+"en": "Versicle and prayer as above at Vespers."
 }
 },
 {
@@ -1686,8 +1638,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Memento salutis, usque supra ad Completorium.",
-"nt": true,
-"en": "Memento salutis, usque supra ad Completorium."
+"en": "Memento salutis, as above at Compline."
 }
 },
 {
@@ -1699,7 +1650,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Missus est Gabriel Angelus ad Mariam Virginem desponsatam Joseph.",
-"en": "Rejoice greatly O daughter of Jerusalem behold, thy King cometh into thee, O Zion; fear not, for thy salvation cometh quickly."
+"en": "The Angel Gabriel was sent to Mary, a Virgin espoused to Joseph."
 }
 },
 {
@@ -1789,8 +1740,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ut in Compl.",
-"nt": true,
-"en": "Ut in Compl."
+"en": "As at Compline."
 }
 }
 ]
@@ -1817,8 +1767,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Memento salutis auctor ut supra.",
-"nt": true,
-"en": "Memento salutis auctor ut supra."
+"en": "Memento, salutis auctor, as above."
 }
 },
 {
@@ -1890,7 +1839,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "In omnibus requiem quaesivi, et in hereditate Domini morabor.",
-"en": "11 And by my power I have trodden under my feet the hearts of all the high and low: and in all these I sought rest, and I shall abide in the inheritance of the Lord."
+"en": "In all these I sought rest, and I shall abide in the inheritance of the Lord."
 }
 },
 {
@@ -1908,8 +1857,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Orationes usque supra ad Completorium.",
-"nt": true,
-"en": "Orationes usque supra ad Completorium."
+"en": "The prayers as above at Compline."
 }
 }
 ]
@@ -1936,8 +1884,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Memento salutis auctor ut supra.",
-"nt": true,
-"en": "Memento salutis auctor ut supra."
+"en": "Memento, salutis auctor, as above."
 }
 },
 {
@@ -2003,8 +1950,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ego in Sion firma sum et in civitate sanctificata similiter requievi et in Jerusalem potestas mea.",
-"nt": true,
-"en": "Ego in Sion firma sum et in civitate sanctificata similiter requievi et in Jerusalem potestas mea."
+"en": "I was established in Sion, and in the holy city likewise I rested, and my power was in Jerusalem."
 }
 },
 {
@@ -2016,8 +1962,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dignare me laudare te. Virgo sacra. Dignare.\n℣. Da mihi virtutem contra hostes tuos. Virgo. Gloria Patri. Dignare.",
-"nt": true,
-"en": "Dignare me laudare te. Virgo sacra. Dignare.\n℣. Da mihi virtutem contra hostes tuos. Virgo. Gloria Patri. Dignare."
+"en": "Make me worthy to praise thee. O holy Virgin. Dignare.\n℣. Give me strength against thine enemies. Virgo. Glory be to the Father. Dignare."
 }
 },
 {
@@ -2047,8 +1992,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Orationes usque supra ad Completorium.",
-"nt": true,
-"en": "Orationes usque supra ad Completorium."
+"en": "The prayers as above at Compline."
 }
 }
 ]
@@ -2075,8 +2019,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Memento salutis auctor ut supra.",
-"nt": true,
-"en": "Memento salutis auctor ut supra."
+"en": "Memento, salutis auctor, as above."
 }
 },
 {
@@ -2112,7 +2055,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "In convertendo Dominus captivitatem Sion, facti sumus sicut consolati.\nTunc repletum est gaudio os nostrum, et lingua nostra exsultatione. Tunc dicent inter gentes: Magnificavit Dominus facere cum eis.\nMagnificavit Dominus facere nobiscum; facti sumus laetantes.\nConverte, Domine, captivitatem nostram, sicut torrens in austro.\nQui seminant in lacrimis, in exsultatione metent.\nEuntes ibant et flebant, mittentes semina sua. Venientes autem venient cum exsultatione, portantes manipulos suos.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "When the Lord brought back the captivity of Sion, we became like men comforted.\nThen was our mouth filled with gladness; and our tongue with joy. Then shall they say among the Gentiles: The Lord hath done great things for them.\nThe Lord hath done great things for us: we are become joyful.\nTurn again our captivity, O Lord, as a stream in the south.\nThey that sow in tears shall reap in joy.\nGoing they went and wept, casting their seeds.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
+"en": "When the Lord brought back the captivity of Sion, we became like men comforted.\nThen was our mouth filled with gladness; and our tongue with joy. Then shall they say among the Gentiles: The Lord hath done great things for them.\nThe Lord hath done great things for us: we are become joyful.\nTurn again our captivity, O Lord, as a stream in the south.\nThey that sow in tears shall reap in joy.\nGoing they went and wept, casting their seeds. But coming they shall come with joyfulness, carrying their sheaves.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -2147,9 +2090,8 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Eradicavi in populo honorifico, et in parte Dei, mei haereditas illius, et in plenitudine sanctorum detentio mea.",
-"nt": true,
-"en": "Eradicavi in populo honorifico, et in parte Dei, mei haereditas illius, et in plenitudine sanctorum detentio mea."
+"la": "Et radicavi in populo honorifico, et in parte Dei mei haereditas illius, et in plenitudine sanctorum detentio mea.",
+"en": "And I took root in an honourable people, and in the portion of my God his inheritance, and my abode is in the full assembly of the saints."
 }
 },
 {
@@ -2179,8 +2121,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Deus qui de beatae Mariae, usque supra in Vesp., cum Orat.",
-"nt": true,
-"en": "Deus qui de beatae Mariae, usque supra in Vesp., cum Orat."
+"en": "Deus qui de beatae Mariae, as above at Vespers, with the prayer."
 }
 },
 {
@@ -2210,8 +2151,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Orationes usque supra ad Completorium.",
-"nt": true,
-"en": "Orationes usque supra ad Completorium."
+"en": "The prayers as above at Compline."
 }
 }
 ]

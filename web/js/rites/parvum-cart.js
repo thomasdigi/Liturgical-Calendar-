@@ -54,8 +54,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Mysterium Ecclesiae Hymnum\nChristo referimus\nQuem genuit puerpera\nVerbum Patris in Filium.",
-"nt": true,
-"en": "Mysterium Ecclesiae Hymnum\nChristo referimus\nwhom the Virgin Mother bore,\nthe Word of the Father, made Son."
+"en": "Mysterium Ecclesiae, the hymn\nwe give back to Christ\nwhom the Virgin Mother bore,\nthe Word of the Father, made Son."
 }
 },
 {
@@ -67,15 +66,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Vates antiqui temporis\nPraedixerant quod factum est:\nQuia Virgo conciperet,\nEt pareret Emmanuël.",
-"nt": true,
-"en": "The prophet of olden time\nPraedixerant quod factum est:\nthat a Virgin should conceive\nand bring forth Emmanuel."
+"en": "The prophet of olden time\nhad foretold what has come to pass:\nthat a Virgin should conceive\nand bring forth Emmanuel."
 }
 },
 {
 "prayer": {
 "la": "Mysterium hoc magnum est,\nMariae quod concessum est,\nUt Deum per quem omnia\nEx se prodire cerneret.",
-"nt": true,
-"en": "Great is this mystery,\nthe gift granted to Mary,\nthat God, through whom are all things,\nEx se prodire cerneret."
+"en": "Great is this mystery,\nthe gift granted to Mary,\nthat God, through whom are all things,\nsaw come forth from her."
 }
 },
 {
@@ -153,8 +150,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Homo.",
-"nt": true,
-"en": "Ant. Homo."
+"en": "Ant. A man…"
 }
 },
 {
@@ -166,7 +162,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Eructavit cor meum verbum bonum: dico ego opera mea Regi.\nLingua mea calamus scribae: velociter scribentis. Speciosus forma prae filiis hominum: diffusa est gratia in labiis tuis: propterea benedixit te Deus in aeternum. Accingere gladio tuo: super femur tuum potentissime. Specie tua et pulchritudine tua intende: prosperè procede, et regna.\nPropter veritatem, et mansuetudinem, et justitiam: et deducet te mirabiliter dextera tua.\nSagittae tuae acutae: (populi sub te cadent) in corde inimicorum Regis.\nSedes tua Deus in seculum seculi: virga directionis, virga regni tui.\nDilexisti justitiam, et odisti iniquitatem: propterea unxit te Deus, Deus tuus oleo laetitiae prae consortibus tuis. Myrrha, et gutta, et casia a vestimentis tuis, a domibus eburneis: ex quibus delectaverunt te filiae regum in honore tuo.\nAstitit Regina a dextris tuis in vestitu deaurato: circumdata varietate.\nAudi filia, et vide, et inclina aurem tuam: et obliviscere populum tuum, et domum patris tui.\nEt concupiscet rex decorem tuum: quoniam ipse est Dominus Deus tuus, et adorabunt eum.\nEt filiae Tyri in muneribus vultum tuum deprecabuntur: omnes divites plebis.\nOmnis gloria ejus filiae Regis ab intus: in fimbriis aureis circumamicta varietatibus.\nAdducentur Regi virgines post eam: proximae ejus afferentur tibi.\nAfferentur in laetitia et exultatione: adducentur in templum Regis.\nPro patribus tuis nati sunt tibi filii: constitues eos principes super omnem terram.\nMemores erunt nominis tui: in omni generatione, et generationem.\nPropterea populi confitebuntur tibi in aeternum: et in seculum seculi.\nGloria Patri, et Filio: et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper: et in secula seculorum. Amen.",
-"en": "My heart hath uttered a good word; I speak my works to the King.\nMy tongue is the pen of a scrivener that writeth swiftly. Thou art beautiful above the sons of men: grace is poured abroad in thy lips; therefore hath God blessed thee for ever. Gird thy sword upon thy thigh, O thou most mighty. With thy comeliness and thy beauty set out, proceed prosperously, and reign.\nBecause of truth and meekness and justice: and thy right hand shall conduct thee wonderfully.\nThy arrows are sharp: under thee shall people fall, into the hearts of the king's enemies.\nThy throne, O God, is for ever and ever: the sceptre of thy kingdom is a sceptre of uprightness.\nThou hast loved justice, and hated iniquity: therefore God, thy God, hath anointed thee with the oil of gladness above thy fellows.\nThe queen stood on thy right hand, in gilded clothing; surrounded with variety.\nHearken, O daughter, and see, and incline thy ear: and forget thy people and thy father’s house.\nAnd the king shall greatly desire thy beauty; for he is the Lord thy God, and him they shall adore.\nAnd the daughters of Tyre with gifts, yea, all the rich among the people, shall entreat thy countenance.\nAll the glory of the king’s daughter is within, in golden borders, clothed round about with varieties.\nAfter her shall virgins be brought to the king: her neighbours shall be brought to thee.\nThey shall be brought with gladness and rejoicing: they shall be brought into the temple of the king.\nInstead of thy fathers, sons are born to thee: thou shalt make them princes over all the earth.\nThey shall remember thy name throughout all generations.\nTherefore shall people praise thee for ever; yea, for ever and ever.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
+"en": "My heart hath uttered a good word; I speak my works to the King.\nMy tongue is the pen of a scrivener that writeth swiftly. Thou art beautiful above the sons of men: grace is poured abroad in thy lips; therefore hath God blessed thee for ever. Gird thy sword upon thy thigh, O thou most mighty. With thy comeliness and thy beauty set out, proceed prosperously, and reign.\nBecause of truth and meekness and justice: and thy right hand shall conduct thee wonderfully.\nThy arrows are sharp: under thee shall people fall, into the hearts of the king's enemies.\nThy throne, O God, is for ever and ever: the sceptre of thy kingdom is a sceptre of uprightness.\nThou hast loved justice, and hated iniquity: therefore God, thy God, hath anointed thee with the oil of gladness above thy fellows. Myrrh and stacte and cassia perfume thy garments, from the ivory houses: out of which the daughters of kings have delighted thee in thy glory.\nThe queen stood on thy right hand, in gilded clothing; surrounded with variety.\nHearken, O daughter, and see, and incline thy ear: and forget thy people and thy father’s house.\nAnd the king shall greatly desire thy beauty; for he is the Lord thy God, and him they shall adore.\nAnd the daughters of Tyre with gifts, yea, all the rich among the people, shall entreat thy countenance.\nAll the glory of the king’s daughter is within, in golden borders, clothed round about with varieties.\nAfter her shall virgins be brought to the king: her neighbours shall be brought to thee.\nThey shall be brought with gladness and rejoicing: they shall be brought into the temple of the king.\nInstead of thy fathers, sons are born to thee: thou shalt make them princes over all the earth.\nThey shall remember thy name throughout all generations.\nTherefore shall people praise thee for ever; yea, for ever and ever.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -286,8 +282,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Castitatem mentis et corporis tribuat nobis Filius Virginis. Amen.",
-"nt": true,
-"en": "Castitatem mentis et corporis tribuat nobis Filius Virginis. Amen."
+"en": "May the Son of the Virgin grant us chastity of mind and body. Amen."
 }
 },
 {
@@ -311,7 +306,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℟. Vidi speciosam sicut columbam, ascendentem desuper rivos aquarum, cujus inaestimabilis odor erat nimis in vestimentis ejus. Et sicut dies verni circumdabant eam flores rosarum, et lilia convallium.\n℣. Viderunt illam filiae Sion, beatissimam praedicaverunt, et reginae laudaverunt eam. Et sicut dies verni circumdabant eam flores rosarum, et lilia convallium.",
-"en": "I saw her, when, fair like a dove, she winged her flight above the rivers of waters. The priceless savour of her perfumes hung heavy in her garments. And about her it was as the flower of roses in the spring of the year, and lilies of the valleys. Who is this that cometh out of the wilderness like a pillar of smoke, perfumed with myrrh and frankincense? And about her it was as the flower of roses in the spring of the year, and lilies of the valleys.\n"
+"en": "℟. I saw her, fair as a dove, rising above the streams of water; the priceless fragrance of her garments was exceeding great. And as on a day of spring, flowers of roses and lilies of the valleys were round about her.\n℣. The daughters of Sion saw her and declared her most blessed, and queens praised her. And as on a day of spring, flowers of roses and lilies of the valleys were round about her."
 }
 },
 {
@@ -323,7 +318,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dixit autem Maria ad Angelum. Quomodo fiet istud, quoniam virum non cognosco? Et respondens Angelus\ndixit ei. Spiritus Sanctus superveniet in te: et virtus Altissimi obumbrabit tibi. Ideoque et quod nascetur ex te Sanctum vocabitur Filius Dei. Et ecce Elizabeth cognata tua, et ipsa concepit filium in senectute sua. Et hic mensis sextus est illi, quae vocatur sterilis: quia non erit impossibile apud Deum omne verbum. Dixit autem Maria. Ecce ancilla Domini, fiat mihi secundum verbum tuum.\n℣. Tu autem, Domine, miserere nostri.\n℟. Deo gratias.\n℣. Quae est ista quae ascendit per desertum sicut virgula fumi ex aromatibus myrrhae, et thuris. Et universi pulveris pigmentarii.\n℟. Mel et lac sub lingua tua, et odor vestimentorum tuorum sicut odor thuris. Et universi pulveris pigmentarii.",
-"en": "And Mary said to the angel: How shall this be done, because I know not man?\nAnd the angel answering, said to her: The Holy Ghost shall come upon thee, and the power of the most High shall overshadow thee. And therefore also the Holy which shall be born of thee shall be called the Son of God. And behold thy cousin Elizabeth, she also hath conceived a son in her old age; and this is the sixth month with her that is called barren: because no word shall be impossible with God. And Mary said: Behold the handmaid of the Lord; be it done to me according to thy word.\n℣. But thou, O Lord, have mercy on us.\n℟. Thanks be to God.\n℣. Who is she that goeth up by the desert, as a pillar of smoke of aromatical spices, of myrrh, and frankincense, and of all the powders of the perfumer?\n℟. Honey and milk are under thy tongue, and the smell of thy garments is as the smell of frankincense, and of every powder of the perfumer."
+"en": "And Mary said to the Angel: How shall this be done, because I know not man? And the Angel answering\nAnd the angel answering, said to her: The Holy Ghost shall come upon thee, and the power of the most High shall overshadow thee. And therefore also the Holy which shall be born of thee shall be called the Son of God. And behold thy cousin Elizabeth, she also hath conceived a son in her old age; and this is the sixth month with her that is called barren: because no word shall be impossible with God. And Mary said: Behold the handmaid of the Lord; be it done to me according to thy word.\n℣. But thou, O Lord, have mercy on us.\n℟. Thanks be to God.\n℣. Who is she that goeth up by the desert, as a pillar of smoke of aromatical spices, of myrrh, and frankincense, and of all the powders of the perfumer?\n℟. Honey and milk are under thy tongue, and the smell of thy garments is as the smell of frankincense, and of every powder of the perfumer."
 }
 },
 {
@@ -335,7 +330,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Exurgens Maria, abiit in montana cum festinatione in civitatem Juda et intravit in domum Zachariae: et\nsalutavit Elizabeth. Et factum est ut audivit saluationem Mariae Elizabeth, exultavit infans in utero ejus: et repleta est Spiritu Sancto Elizabeth: et exclamavit voce magna, et dixit. Benedicta tu inter mulieres, et benedictus fructus ventris tui. Et unde hoc mihi, ut veniat Mater Domini mei ad me? Ecce enim ut facta est vox salutationis tuae in auribus meis: exultavit in gaudio infans in utero meo. Et beata, quae credidisti: quoniam perficientur ea quae dicta sunt tibi a Domino.\n℣. Tu autem, Domine, miserere nostri.\n℟. Deo gratias.\n℣. Beatam me dicent omnes generationes: Quia fecit mihi Dominus magna qui potens est, et sanctum nomen ejus.\n℟. Magnificat anima mea Dominum, et exultavit spiritus meus in Deo salutari meo. Quia fecit mihi Dominus magna qui potens est, et sanctum nomen ejus.\n℣. Gloria Patri, et Filio, et Spiritui Sancto. Et sanctum nomen ejus.",
-"en": "And Mary rising up went into the hill country with haste into a city of Juda. And she entered into the house of Zachary, and\nsaluted Elizabeth. And it came to pass, that when Elizabeth heard the salutation of Mary, the infant leaped in her womb. And Elizabeth was filled with the Holy Ghost: and she cried out with a loud voice, and said: Blessed art thou among women, and blessed is the fruit of thy womb. And whence is this to me, that the mother of my Lord should come to me? For behold as soon as the voice of thy salutation sounded in my ears, the infant in my womb leaped for joy. And blessed art thou that hast believed, because those things shall be accomplished that were spoken to thee by the Lord.\n℣. But thou, O Lord, have mercy on us.\n℟. Thanks be to God.\nAll generations shall call me blessed. For He That is Mighty, even the Lord, hath done to me great things; and Holy is His Name. My soul doth magnify the Lord. And my spirit hath rejoiced in God my Saviour. For He That is Mighty, even the Lord, hath done to me great things; and Holy is His Name.\n\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost. And holy is his name."
+"en": "And Mary rising up went into the hill country with haste into a city of Juda. And she entered into the house of Zachary, and\nsaluted Elizabeth. And it came to pass, that when Elizabeth heard the salutation of Mary, the infant leaped in her womb. And Elizabeth was filled with the Holy Ghost: and she cried out with a loud voice, and said: Blessed art thou among women, and blessed is the fruit of thy womb. And whence is this to me, that the mother of my Lord should come to me? For behold as soon as the voice of thy salutation sounded in my ears, the infant in my womb leaped for joy. And blessed art thou that hast believed, because those things shall be accomplished that were spoken to thee by the Lord.\n℣. But thou, O Lord, have mercy on us.\n℟. Thanks be to God.\n℣. All generations shall call me blessed: for the Lord, who is mighty, hath done great things to me, and holy is his name.\n℟. My soul doth magnify the Lord, and my spirit hath rejoiced in God my Saviour. For the Lord, who is mighty, hath done great things to me, and holy is his name.\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost. And holy is his name."
 }
 },
 {
@@ -374,8 +369,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Ecce tu.",
-"nt": true,
-"en": "Ant. Ecce tu."
+"en": "Ant. Behold, thou…"
 }
 },
 {
@@ -447,7 +441,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Laudate Dominum de caelis: laudate eum in excelsis.\nLaudate eum omnes Angeli ejus: laudate eum omnes Virtutes ejus.\nLaudate eum sol et luna: laudate eum omnes stellae et lumen. Laudate eum caeli caelorum: et aquae omnes quae super caelos sunt, laudent nomen Domini.\nQuia ipse dixit et facta sunt: ipse mandavit, et creata sunt. Statuit ea in aeternum, et in seculum seculi: praeceptum posuit, et non praeteribit.\nLaudate Dominum de terra: dracones et omnes abyssi.\nIgnis, grando, nix, glacies, spiritus procellarum: quae faciunt verbum ejus.\nMontes et omnes colles: ligna fructifera, et omnes cedri.\nBestiae et universa pecora: serpentes, et volucres pennatae. Reges terrae, et omnes populi: principes, et omnes judices terrae.\nJuvenes, et virgines, senes cum junioribus, laudent nomen Domini: quia exaltatum est nomen ejus solius.\nConfessio ejus super caelum et terram: et exaltavit cornu populi sui.\nHymnus omnibus sanctis ejus: filiis Israël, populo appropinquanti sibi.",
-"en": "Praise ye the Lord from the heavens praise ye him in the high places.\nPraise ye him, all his angels: praise ye him, all his hosts.\nPraise ye him, O sun and moon: praise him, all ye stars and light. Praise him, ye heavens of heavens: and let all the waters that are above the heavens praise the name of the Lord.\nFor he spoke, and they were made: he commanded, and they were created. He hath established them for ever, and for ages of ages: he hath made a decree, and it shall not pass away.\nPraise the Lord from the earth, ye dragons, and all ye deeps:\nFire, hail, snow, ice, stormy winds which fulfill his word:\nMountains and all hills, fruitful trees and all cedars:\nBeasts and all cattle: serpents and feathered fowls:\nYoung men and maidens: let the old with the younger, praise the name of the Lord: For his name alone is exalted.\nThe praise of him is above heaven and earth: and he hath exalted the horn of his people.\nA hymn to all his saints: to the children of Israel, a people approaching him."
+"en": "Praise ye the Lord from the heavens praise ye him in the high places.\nPraise ye him, all his angels: praise ye him, all his hosts.\nPraise ye him, O sun and moon: praise him, all ye stars and light. Praise him, ye heavens of heavens: and let all the waters that are above the heavens praise the name of the Lord.\nFor he spoke, and they were made: he commanded, and they were created. He hath established them for ever, and for ages of ages: he hath made a decree, and it shall not pass away.\nPraise the Lord from the earth, ye dragons, and all ye deeps:\nFire, hail, snow, ice, stormy winds which fulfill his word:\nMountains and all hills, fruitful trees and all cedars:\nBeasts and all cattle: serpents and feathered fowls: kings of the earth and all people: princes and all judges of the earth.\nYoung men and maidens: let the old with the younger, praise the name of the Lord: For his name alone is exalted.\nThe praise of him is above heaven and earth: and he hath exalted the horn of his people.\nA hymn to all his saints: to the children of Israel, a people approaching him."
 }
 },
 {
@@ -477,7 +471,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Ecce tu pulchra es amica mea, ecce tu pulchra, oculi tui columbarum.",
-"en": "Ant. 14 Behold thou art fair, O my love, behold thou art fair, thy eyes are as those of doves."
+"en": "Ant. Behold thou art fair, O my love, behold thou art fair, thy eyes are as those of doves."
 }
 },
 {
@@ -501,22 +495,19 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Vere gratia plena es,\nEt gloriosa permanes:\nQuia ex te nobis natus est Christus,\nper quem sunt omnia.",
-"nt": true,
-"en": "Truly thou art full of grace,\nand remainest glorious,\nQuia ex te nobis natus est Christus,\nper quem sunt omnia."
+"en": "Truly thou art full of grace,\nand remainest glorious,\nfor of thee is Christ born to us,\nthrough whom are all things."
 }
 },
 {
 "prayer": {
 "la": "Pastores qui audierunt,\nGloriam Deo cantarunt,\nConcurrerunt in Bethlehem\nNatum videre Dominum.",
-"nt": true,
-"en": "Pastores qui audierunt,\nGloriam Deo cantarunt,\nConcurrerunt in Bethlehem\nto see the Lord new-born."
+"en": "the shepherds who heard,\nsang glory to God,\nran together to Bethlehem\nto see the Lord new-born."
 }
 },
 {
 "prayer": {
 "la": "Sic Magi ab ortu solis\nPropter stellae indicium\nPortantes typum Gentium,\nPrimi offerunt munera.",
-"nt": true,
-"en": "So the Magi from the rising of the sun,\nPropter stellae indicium\nbearing the figure of the Gentiles,\nPrimi offerunt munera."
+"en": "So the Magi from the rising of the sun,\nled by the sign of the star\nbearing the figure of the Gentiles,\nare the first to offer gifts."
 }
 },
 {
@@ -540,8 +531,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Hortus.",
-"nt": true,
-"en": "Ant. Hortus."
+"en": "Ant. A garden enclosed…"
 }
 },
 {
@@ -559,7 +549,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Hortus conclusus es, soror mea, hortus conclusus es, fons signatus.",
-"en": "Ant. 12 My sister, my spouse, is a garden enclosed, a garden enclosed, a fountain sealed up."
+"en": "Ant. My sister, my spouse, is a garden enclosed, a garden enclosed, a fountain sealed up."
 }
 },
 {
@@ -589,7 +579,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Deus venerunt gentes in haereditatem tuam: polluerunt templum sanctum tuum: posuerunt Jerusalem in\npomorum custodiam.\nPosuerunt morticina servorum tuorum escas volatilibus caeli: carnes sanctorum tuorum bestiis terrae.\nEffuderunt sanguinem eorum tamquam aquam in circuitu Jerusalem: et non erat qui sepeliret.\nFacti sumus opprobrium vicinis nostris: subsannatio et illusio his qui in circuitu nostro sunt.\nUsquequo Domine irasceris in finem: accendetur velut ignis zelus tuus?\nEffunde iram tuam in gentes quae non noverunt: et in regna quae nomen tuum non invocaverunt.\nQuia comederunt Jacob: et locum ejus desolaverunt.\nNe memineris iniquitatum nostrarum antiquarum: cito anticipent nos misericordiae tuae: quia pauperes facti sumus nimis.\nAdjuva nos Deus salutaris noster: et propter gloriam nominis tui Domine libera nos: et propitius esto peccatis nostris propter nomen tuum.\nNe fortè dicant in gentibus, Ubi est Deus eorum? Et innotescat in nationibus coram oculis nostris.\nUltio sanguinis servorum tuorum qui effusus est: introëat in conspectu tuo gemitus compeditorum.\nSecundum magnitudinem brachii tui: posside filios mortificatorum.\nEt redde vicinis nostris septuplum in sinu eorum:\nimproperium ipsorum quod exprobraverunt tibi Domine.\nNos autem populus tuus, et oves pascuae tuae: confitebimur tibi in seculum.\nIn generationem et generationem: annuntiabimus laudem tuam.\nGloria Patri, et Filio: et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper: et in secula seculorum. Amen.",
-"en": "O God, the heathens are come into thy inheritance, they have defiled thy holy temple: they have made Jerusalem as a place to keep fruit.\n\nThey have given the dead bodies of thy servants to be meat for the fowls of the air: the flesh of thy saints for the beasts of the earth.\nThey have poured out their blood as water, round about Jerusalem, and there was none to bury them.\nWe are become a reproach to our neighbours: a scorn and derision to them that are round about us.\nHow long, O Lord, wilt thou be angry for ever: shall thy zeal be kindled like a fire?\nPour out thy wrath upon the nations that have not known thee: and upon the kingdoms that have not called upon thy name.\nBecause they have devoured Jacob; and have laid waste his place.\nRemember not our former iniquities: let thy mercies speedily prevent us, for we are become exceeding poor.\nHelp us, O God, our saviour: and for the glory of thy name, O Lord, deliver us: and forgive us our sins for thy name’s sake:\nLest they should say among the Gentiles: Where is their God? And let him be made known among the nations before our eyes,\nBy the revenging the blood of thy servants, which hath been shed: let the sighing of the prisoners come in before thee.\nAccording to the greatness of thy arm, take possession of the children of them that have been put to death.\nAnd render to our neighbours sevenfold in their bosom:\nthe reproach wherewith they have reproached thee, O Lord.\nBut we thy people, and the sheep of thy pasture, will give thanks to thee for ever.\nWe will shew forth thy praise, unto generation and generation.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
+"en": "O God, the heathens are come into thy inheritance, they have defiled thy holy temple: they have made Jerusalem\nas a place to keep fruit.\nThey have given the dead bodies of thy servants to be meat for the fowls of the air: the flesh of thy saints for the beasts of the earth.\nThey have poured out their blood as water, round about Jerusalem, and there was none to bury them.\nWe are become a reproach to our neighbours: a scorn and derision to them that are round about us.\nHow long, O Lord, wilt thou be angry for ever: shall thy zeal be kindled like a fire?\nPour out thy wrath upon the nations that have not known thee: and upon the kingdoms that have not called upon thy name.\nBecause they have devoured Jacob; and have laid waste his place.\nRemember not our former iniquities: let thy mercies speedily prevent us, for we are become exceeding poor.\nHelp us, O God, our saviour: and for the glory of thy name, O Lord, deliver us: and forgive us our sins for thy name’s sake:\nLest they should say among the Gentiles: Where is their God? And let him be made known among the nations before our eyes,\nBy the revenging the blood of thy servants, which hath been shed: let the sighing of the prisoners come in before thee.\nAccording to the greatness of thy arm, take possession of the children of them that have been put to death.\nAnd render to our neighbours sevenfold in their bosom:\nthe reproach wherewith they have reproached thee, O Lord.\nBut we thy people, and the sheep of thy pasture, will give thanks to thee for ever.\nWe will shew forth thy praise, unto generation and generation.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -613,8 +603,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Pater noster. Ave Maria.",
-"nt": true,
-"en": "Pater noster. Ave Maria."
+"en": "Our Father. Hail Mary."
 }
 },
 {
@@ -638,7 +627,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ecclesiae tuae Domine, preces placatus admitte: ut destructis adversitatibus et erroribus universis, secura\ntibi serviat libertate.",
-"en": "Mercifully hear the prayers of thy Church, we beseech thee, O Lord, that all adversities and errors being overcome, she may serve thee in security and freedom.\n"
+"en": "Mercifully receive, O Lord, the prayers of thy Church: that, all adversities and errors being overcome, she may serve thee in security\nand freedom."
 }
 },
 {
@@ -650,21 +639,19 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Deus, a quo sancta desideria, recta consilia, et justa sunt opera: da servis tuis illam quam mundus dare non\npotest pacem, ut et corda nostra mandatis tuis dedita, et hostium sublata formidine, tempora sint tua protectione tranquilla.",
-"en": "O God, from whom all holy desires, all good counsels, and all just works do proceed; Give unto thy servants that peace which the world cannot give; so that, with our hearts set to obey thy commandments, and freed from the fear of the enemy, we may pass our lives in peace under thy protection.\n"
+"en": "O God, from whom are holy desires, right counsels and just works: give to thy servants that peace which the world cannot\ngive: that our hearts may be given to thy commandments, and, the fear of enemies being taken away, our times by thy protection may be peaceful."
 }
 },
 {
 "prayer": {
-"la": "red[A die Paschae usque ad diem Pentecostes dicitur pro Prioribus venientibus ad Capitulum generale, et inde recedentibus.\nOratio.\nAdesto Domine supplicationibus nostris, et vias famulorum tuorum in salutis tuae prosperitate dispone:\nut inter omnes viae et vitae hujus varietates, tuo semper protegantur auxilio.]",
-"nt": true,
-"en": "red[A die Paschae usque ad diem Pentecostes dicitur pro Prioribus venientibus ad Capitulum generale, et inde recedentibus.\nOratio.\nAdesto Domine supplicationibus nostris, et vias famulorum tuorum in salutis tuae prosperitate dispone:\nut inter omnes viae et vitae hujus varietates, tuo semper protegantur auxilio.]"
+"la": "[A die Paschae usque ad diem Pentecostes dicitur pro Prioribus venientibus ad Capitulum generale, et inde recedentibus.\nOratio.\nAdesto Domine supplicationibus nostris, et vias famulorum tuorum in salutis tuae prosperitate dispone:\nut inter omnes viae et vitae hujus varietates, tuo semper protegantur auxilio.]",
+"en": "[Said from Easter Day to Pentecost for the Priors coming to the General Chapter and going home from it.\nPrayer.\nBe near, O Lord, to our prayers, and order the ways of thy servants in the prosperity of thy salvation:\nthat amid all the changes of their way and of this life they may ever be guarded by thy help.]"
 }
 },
 {
 "prayer": {
-"la": "red[Ab Annuntiatione Dominica usque ad festum Sancti Michaëlis dicitur.\nOratio.\nAd Domo tua, quaesumus Domine, spirituales nequitiae repellantur: et aërearum discedat malignitas\ntempestatum.]",
-"nt": true,
-"en": "red[Ab Annuntiatione Dominica usque ad festum Sancti Michaëlis dicitur.\nOratio.\nAd Domo tua, quaesumus Domine, spirituales nequitiae repellantur: et aërearum discedat malignitas\ntempestatum.]"
+"la": "[Ab Annuntiatione Dominica usque ad festum Sancti Michaëlis dicitur.\nOratio.\nA domo tua, quaesumus Domine, spirituales nequitiae repellantur: et aërearum discedat malignitas\ntempestatum.]",
+"en": "[Said from the Annunciation of the Lord to the feast of St Michael.\nPrayer.\nFrom thy house, we beseech thee, O Lord, let the spirits of wickedness be driven away, and may the malice\nof storms.]"
 }
 },
 {
@@ -676,7 +663,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Fidelium Deus omnium Conditor, et Redemptor, animabus famulorum famularumque tuarum remissionem\ncunctorum tribue peccatorum: ut indulgentiam, quam semper optaverunt, piis supplicationibus consequantur.",
-"en": "O God, who art thyself at once the Maker and the Redeemer of all thy faithful ones, grant unto the souls of thy servants and handmaids remission of all their sins, making of our entreaties unto our great Father a mean whereby they may have that forgiveness which they have ever hoped for.\n"
+"en": "O God, the Creator and Redeemer of all the faithful, grant to the souls of thy servants and handmaids the remission\nof all their sins: that by loving prayers they may obtain the pardon which they have always desired."
 }
 },
 {
@@ -700,8 +687,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Salve Regina misericordiae, vitae dulcedo, et spes nostra salve: ad te clamamus exules filii Hevae, ad te\nsuspiramus, gementes et flentes, in hac lacrymarum valle. Eia ergo advocata nostra, illos tuos misericordes oculos ad nos converte. Et Jesum benedictum fructum ventris tui nobis post hoc exilium ostende benignum. O clemens, o pia, o dulcis Maria.",
-"nt": true,
-"en": "Ant. Salve Regina misericordiae, vitae dulcedo, et spes nostra salve: ad te clamamus exules filii Hevae, ad te\nsuspiramus, gementes et flentes, in hac lacrymarum valle. Eia ergo advocata nostra, illos tuos misericordes oculos ad nos converte. Et Jesum benedictum fructum ventris tui nobis post hoc exilium ostende benignum. O clemens, o pia, o dulcis Maria."
+"en": "Ant. Hail, Queen of mercy, our life, our sweetness and our hope, hail. To thee do we cry, poor banished children of Eve; to thee\ndo we send up our sighs, mourning and weeping in this valley of tears. Turn then, our advocate, those merciful eyes of thine towards us; and after this our exile show unto us, in kindness, Jesus, the blessed fruit of thy womb. O clement, O loving, O sweet Mary."
 }
 },
 {
@@ -725,7 +711,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ecclesiae tuae Domine, preces placatus admitte: ut destructis adversitatibus et erroribus universis, secura\ntibi serviat libertate.",
-"en": "Mercifully hear the prayers of thy Church, we beseech thee, O Lord, that all adversities and errors being overcome, she may serve thee in security and freedom.\n"
+"en": "Mercifully receive, O Lord, the prayers of thy Church: that, all adversities and errors being overcome, she may serve thee in security\nand freedom."
 }
 },
 {
@@ -776,22 +762,19 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Maria Mater gratiae,\nMater misericordiae,\nTu nos ab hoste protege,\nEt hora mortis suscipe.",
-"nt": true,
-"en": "Mary, Mother of grace,\nMother of mercy,\nprotect us from the enemy,\nEt hora mortis suscipe."
+"en": "Mary, Mother of grace,\nMother of mercy,\nprotect us from the enemy,\nAnd receive us at the hour of death."
 }
 },
 {
 "prayer": {
 "la": "Maria Mater Domini\nAeterni Patris Filii,\nFer opem nobis omnibus\nAd te confugientibus.",
-"nt": true,
-"en": "Maria Mater Domini\nAeterni Patris Filii,\nFer opem nobis omnibus\nAd te confugientibus."
+"en": "Mary, Mother of the Lord,\nof the eternal Father's Son,\nbring help to all of us\nwho flee to thee for refuge."
 }
 },
 {
 "prayer": {
 "la": "Per tuum Virgo Filium,\nPer Patrem, per Paracletum,\nAdsis praesens ad obitum,\nNostrumque muni exitum.",
-"nt": true,
-"en": "Per tuum Virgo Filium,\nPer Patrem, per Paracletum,\nAdsis praesens ad obitum,\nNostrumque muni exitum."
+"en": "through thy Son, O Virgin,\nthrough the Father, through the Paraclete,\nbe with us at our death,\nand guard our going forth."
 }
 },
 {
@@ -857,7 +840,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ego mater pulchrae dilectionis, et timoris, et agnitionis, et sanctae spei: in me gratia omnis viae et veritatis: in me omnis spes vitae et virtutis.\n℟. Deo gratias.",
-"en": "I am the mother of fair love, and of fear, and of knowledge, and of holy hope.\n℟. Thanks be to God."
+"en": "I am the mother of fair love, and of fear, and of knowledge, and of holy hope. In me is all grace of the way and of the truth, in me is all hope of life and of virtue.\n℟. Thanks be to God."
 }
 },
 {
@@ -886,7 +869,7 @@ export const PARVUM = [
 },
 {
 "rubric": {
-"la": "Sequitur Missa B. Virginis Mariae, omni tempore, praeterquam in Adventu. Et dicitur semper post Primam, vel Tertiam ejusdem. Ad Intriot. vero sumimus veniam.",
+"la": "Sequitur Missa B. Virginis Mariae, omni tempore, praeterquam in Adventu. Et dicitur semper post Primam, vel Tertiam ejusdem. Ad Introit. vero sumimus veniam.",
 "en": "The Mass of the Blessed Virgin Mary follows, at all times except in Advent. It is always said after Prime, or Terce, of the same Office. At the Introit we prostrate."
 }
 }
@@ -920,22 +903,19 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Maria Mater gratiae,\nMater misericordiae,\nTu nos ab hoste protege,\nEt hora mortis suscipe.",
-"nt": true,
-"en": "Mary, Mother of grace,\nMother of mercy,\nprotect us from the enemy,\nEt hora mortis suscipe."
+"en": "Mary, Mother of grace,\nMother of mercy,\nprotect us from the enemy,\nAnd receive us at the hour of death."
 }
 },
 {
 "prayer": {
 "la": "Maria Mater Domini\nAeterni Patris Filii,\nFer opem nobis omnibus\nAd te confugientibus.",
-"nt": true,
-"en": "Maria Mater Domini\nAeterni Patris Filii,\nFer opem nobis omnibus\nAd te confugientibus."
+"en": "Mary, Mother of the Lord,\nof the eternal Father's Son,\nbring help to all of us\nwho flee to thee for refuge."
 }
 },
 {
 "prayer": {
 "la": "Per tuum Virgo Filium,\nPer Patrem, per Paracletum,\nAdsis praesens ad obitum,\nNostrumque muni exitum.",
-"nt": true,
-"en": "Per tuum Virgo Filium,\nPer Patrem, per Paracletum,\nAdsis praesens ad obitum,\nNostrumque muni exitum."
+"en": "through thy Son, O Virgin,\nthrough the Father, through the Paraclete,\nbe with us at our death,\nand guard our going forth."
 }
 },
 {
@@ -1001,7 +981,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "In omnibus requiem quaesivi: et in haereditate Domini morabor: tunc praecepit, et dixit mihi Creator omnium: et qui creavit me, requievit in tabernaculo meo.\n℟. Deo gratias.",
-"en": "In all these I sought rest, and I will abide in the inheritance of the Lord. So the Creator of all things gave me a commandment and said, (and He That made me rested in my tabernacle)\n℟. Thanks be to God."
+"en": "In all these I sought rest, and I shall abide in the inheritance of the Lord. Then the Creator of all things commanded, and said to me: and he that made me rested in my tabernacle.\n℟. Thanks be to God."
 }
 },
 {
@@ -1037,8 +1017,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Salve Regina misericordiae, vitae dulcedo, et spes nostra salve: ad te clamamus exules filii Hevae, ad te suspiramus, gementes et flentes in hac lacrymarum valle. Eia ergo advocata nostra, illos tuos misericordes oculos ad nos converte. Et Jesum benedictum fructum ventris tui nobis post hoc exilium ostende benignum. O clemens, o pia, o dulcis Maria.",
-"nt": true,
-"en": "Ant. Salve Regina misericordiae, vitae dulcedo, et spes nostra salve: ad te clamamus exules filii Hevae, ad te suspiramus, gementes et flentes in hac lacrymarum valle. Eia ergo advocata nostra, illos tuos misericordes oculos ad nos converte. Et Jesum benedictum fructum ventris tui nobis post hoc exilium ostende benignum. O clemens, o pia, o dulcis Maria."
+"en": "Ant. Hail, Queen of mercy, our life, our sweetness and our hope, hail. To thee do we cry, poor banished children of Eve; to thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, our advocate, those merciful eyes of thine towards us; and after this our exile show unto us, in kindness, Jesus, the blessed fruit of thy womb. O clement, O loving, O sweet Mary."
 }
 },
 {
@@ -1050,7 +1029,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Oremus,\nFamulorum tuorum, Domine, delictis ignosce, ut qui tibi placere de actibus nostris non valemus, genetricis Filii\ntui Domini Dei nostri intercessione salvemur.",
-"en": "Let us pray.\nO Lord, we beseech thee, forgive the transgressions of thy servants, and, forasmuch as by our own deeds we cannot please thee, may we find safety through the prayers of the Mother of thy Son and our Lord.\n"
+"en": "Let us pray.\nForgive, O Lord, the sins of thy servants: that we who cannot please thee by our own deeds may be saved by the intercession of the Mother of thy Son,\nour Lord and God."
 }
 },
 {
@@ -1113,22 +1092,19 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Maria Mater gratiae,\nMater misericordiae,\nTu nos ab hoste protege,\nEt hora mortis suscipe.",
-"nt": true,
-"en": "Mary, Mother of grace,\nMother of mercy,\nprotect us from the enemy,\nEt hora mortis suscipe."
+"en": "Mary, Mother of grace,\nMother of mercy,\nprotect us from the enemy,\nAnd receive us at the hour of death."
 }
 },
 {
 "prayer": {
 "la": "Maria Mater Domini\nAeterni Patris Filii,\nFer opem nobis omnibus\nAd te confugientibus.",
-"nt": true,
-"en": "Maria Mater Domini\nAeterni Patris Filii,\nFer opem nobis omnibus\nAd te confugientibus."
+"en": "Mary, Mother of the Lord,\nof the eternal Father's Son,\nbring help to all of us\nwho flee to thee for refuge."
 }
 },
 {
 "prayer": {
 "la": "Per tuum Virgo Filium,\nPer Patrem, per Paracletum,\nAdsis praesens ad obitum,\nNostrumque muni exitum.",
-"nt": true,
-"en": "Per tuum Virgo Filium,\nPer Patrem, per Paracletum,\nAdsis praesens ad obitum,\nNostrumque muni exitum."
+"en": "through thy Son, O Virgin,\nthrough the Father, through the Paraclete,\nbe with us at our death,\nand guard our going forth."
 }
 },
 {
@@ -1188,13 +1164,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Et sic in Sion firmata sum, et in civitate sanctificata similiter requievi: et in Jerusalem potestas mea.\n℟. Deo gratias.",
-"en": "15 And so was I established in Sion, and in the holy city likewise I rested, and my power was in Jerusalem.\n℟. Thanks be to God."
+"en": "And so was I established in Sion, and in the holy city likewise I rested, and my power was in Jerusalem.\n℟. Thanks be to God."
 }
 },
 {
 "prayer": {
 "la": "℟. Diffusa est gratia in labiis tuis. Diffusa est gratia in labiis tuis.\n℣. Propterea benedixit te Deus in aeternum. Diffusa est gratia in labiis tuis.\n℣. Gloria Patri, et Filio, et Spiritui Sancto. Diffusa est gratia in labiis tuis.",
-"en": "℟. Grace is poured abroad in thy lips. Grace is poured abroad in thy lips.\nTherefore God hath blessed thee for ever. Grace is poured into thy lips; plead for us with the Lord our God. Therefore God hath blessed thee for ever.\n"
+"en": "℟. Grace is poured abroad in thy lips. Grace is poured abroad in thy lips.\n℣. Therefore hath God blessed thee for ever. Grace is poured abroad in thy lips.\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost. Grace is poured abroad in thy lips."
 }
 },
 {
@@ -1224,8 +1200,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Salve Regina misericordiae, vitae dulcedo, et spes nostra salve: ad te clamamus exules filii Hevae, ad te suspiramus, gementes et flentes in hac lacrymarum valle. Eia ergo advocata nostra, illos tuos misericordes oculos ad nos converte. Et Jesum benedictum fructum ventris tui nobis post hoc exilium ostende benignum. O clemens, o pia, o dulcis Maria.",
-"nt": true,
-"en": "Ant. Salve Regina misericordiae, vitae dulcedo, et spes nostra salve: ad te clamamus exules filii Hevae, ad te suspiramus, gementes et flentes in hac lacrymarum valle. Eia ergo advocata nostra, illos tuos misericordes oculos ad nos converte. Et Jesum benedictum fructum ventris tui nobis post hoc exilium ostende benignum. O clemens, o pia, o dulcis Maria."
+"en": "Ant. Hail, Queen of mercy, our life, our sweetness and our hope, hail. To thee do we cry, poor banished children of Eve; to thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, our advocate, those merciful eyes of thine towards us; and after this our exile show unto us, in kindness, Jesus, the blessed fruit of thy womb. O clement, O loving, O sweet Mary."
 }
 },
 {
@@ -1300,22 +1275,19 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Maria Mater gratiae,\nMater misericordiae,\nTu nos ab hoste protege,\nEt hora mortis suscipe.",
-"nt": true,
-"en": "Mary, Mother of grace,\nMother of mercy,\nprotect us from the enemy,\nEt hora mortis suscipe."
+"en": "Mary, Mother of grace,\nMother of mercy,\nprotect us from the enemy,\nAnd receive us at the hour of death."
 }
 },
 {
 "prayer": {
 "la": "Maria Mater Domini\nAeterni Patris Filii,\nFer opem nobis omnibus\nAd te confugientibus.",
-"nt": true,
-"en": "Maria Mater Domini\nAeterni Patris Filii,\nFer opem nobis omnibus\nAd te confugientibus."
+"en": "Mary, Mother of the Lord,\nof the eternal Father's Son,\nbring help to all of us\nwho flee to thee for refuge."
 }
 },
 {
 "prayer": {
 "la": "Per tuum Virgo Filium,\nPer Patrem, per Paracletum,\nAdsis praesens ad obitum,\nNostrumque muni exitum.",
-"nt": true,
-"en": "Per tuum Virgo Filium,\nPer Patrem, per Paracletum,\nAdsis praesens ad obitum,\nNostrumque muni exitum."
+"en": "through thy Son, O Virgin,\nthrough the Father, through the Paraclete,\nbe with us at our death,\nand guard our going forth."
 }
 },
 {
@@ -1381,8 +1353,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℟. Specie tua et pulchritudine tua. Specie tua et pulchritudine tua.\n℣. Intende prosperè, procede, et regna. Specie tua et pulchritudine tua.\n℣. Gloria Patri, et Filio, et Spiritui Sancto. Specie tua et pulchritudine tua.",
-"nt": true,
-"en": "℟. Specie tua et pulchritudine tua. Specie tua et pulchritudine tua.\n℣. Intende prosperè, procede, et regna. Specie tua et pulchritudine tua.\n℣. Gloria Patri, et Filio, et Spiritui Sancto. Specie tua et pulchritudine tua."
+"en": "℟. In thy comeliness and thy beauty. In thy comeliness and thy beauty.\n℣. Set out, proceed prosperously, and reign. In thy comeliness and thy beauty.\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost. In thy comeliness and thy beauty."
 }
 },
 {
@@ -1412,8 +1383,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Salve Regina misericordiae, vitae dulcedo, et spes nostra salve: ad te clamamus exules filii Hevae, ad te suspiramus, gementes et flentes in hac lacrymarum valle. Eia ergo advocata nostra, illos tuos misericordes oculos ad nos converte. Et Jesum benedictum fructum ventris tui nobis post hoc exilium ostende benignum. O clemens, o pia, o dulcis Maria.",
-"nt": true,
-"en": "Ant. Salve Regina misericordiae, vitae dulcedo, et spes nostra salve: ad te clamamus exules filii Hevae, ad te suspiramus, gementes et flentes in hac lacrymarum valle. Eia ergo advocata nostra, illos tuos misericordes oculos ad nos converte. Et Jesum benedictum fructum ventris tui nobis post hoc exilium ostende benignum. O clemens, o pia, o dulcis Maria."
+"en": "Ant. Hail, Queen of mercy, our life, our sweetness and our hope, hail. To thee do we cry, poor banished children of Eve; to thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, our advocate, those merciful eyes of thine towards us; and after this our exile show unto us, in kindness, Jesus, the blessed fruit of thy womb. O clement, O loving, O sweet Mary."
 }
 },
 {
@@ -1542,7 +1512,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Sicut lilium inter spinas, sic amica mea inter filias.",
-"en": "Ant. 2 As the lily among thorns, so is my love among the daughters."
+"en": "Ant. As the lily among thorns, so is my love among the daughters."
 }
 },
 {
@@ -1614,8 +1584,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Tota pulchra es.",
-"nt": true,
-"en": "Ant. Tota pulchra es."
+"en": "Ant. Thou art all fair…"
 }
 },
 {
@@ -1633,7 +1602,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Tota pulchra es amica mea, et macula non est in te.",
-"en": "Ant. 7 Thou art all fair, O my love, and there is not a spot in thee."
+"en": "Ant. Thou art all fair, O my love, and there is not a spot in thee."
 }
 },
 {
@@ -1657,8 +1626,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Salve Regina misericordiae, vitae dulcedo, et spes nostra salve: ad te clamamus exules filii Hevae, ad te suspiramus, gementes et flentes in hac lacrymarum valle. Eia ergo advocata nostra, illos tuos misericordes oculos ad nos converte. Et Jesum benedictum fructum ventris tui nobis post hoc exilium ostende benignum. O clemens, o pia, o dulcis Maria.",
-"nt": true,
-"en": "Ant. Salve Regina misericordiae, vitae dulcedo, et spes nostra salve: ad te clamamus exules filii Hevae, ad te suspiramus, gementes et flentes in hac lacrymarum valle. Eia ergo advocata nostra, illos tuos misericordes oculos ad nos converte. Et Jesum benedictum fructum ventris tui nobis post hoc exilium ostende benignum. O clemens, o pia, o dulcis Maria."
+"en": "Ant. Hail, Queen of mercy, our life, our sweetness and our hope, hail. To thee do we cry, poor banished children of Eve; to thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, our advocate, those merciful eyes of thine towards us; and after this our exile show unto us, in kindness, Jesus, the blessed fruit of thy womb. O clement, O loving, O sweet Mary."
 }
 },
 {
@@ -1775,22 +1743,19 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Maria Mater gratiae,\nMater misericordiae,\nTu nos ab hoste protege,\nEt hora mortis suscipe.",
-"nt": true,
-"en": "Mary, Mother of grace,\nMother of mercy,\nprotect us from the enemy,\nEt hora mortis suscipe."
+"en": "Mary, Mother of grace,\nMother of mercy,\nprotect us from the enemy,\nAnd receive us at the hour of death."
 }
 },
 {
 "prayer": {
 "la": "Maria Mater Domini\nAeterni Patris Filii,\nFer opem nobis omnibus\nAd te confugientibus.",
-"nt": true,
-"en": "Maria Mater Domini\nAeterni Patris Filii,\nFer opem nobis omnibus\nAd te confugientibus."
+"en": "Mary, Mother of the Lord,\nof the eternal Father's Son,\nbring help to all of us\nwho flee to thee for refuge."
 }
 },
 {
 "prayer": {
 "la": "Per tuum Virgo Filium,\nPer Patrem, per Paracletum,\nAdsis praesens ad obitum,\nNostrumque muni exitum.",
-"nt": true,
-"en": "Per tuum Virgo Filium,\nPer Patrem, per Paracletum,\nAdsis praesens ad obitum,\nNostrumque muni exitum."
+"en": "through thy Son, O Virgin,\nthrough the Father, through the Paraclete,\nbe with us at our death,\nand guard our going forth."
 }
 },
 {
@@ -1808,7 +1773,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Sicut cinnamomum et balsamum aromatizans odorem dedi: quasi myrrha electa dedi suavitatem odoris.\n℟. Deo gratias.",
-"en": "20 I gave a sweet smell like cinnamon. and aromatical balm: I yielded a sweet odour like the best myrrh:\n℟. Thanks be to God."
+"en": "I gave a sweet smell like cinnamon. and aromatical balm: I yielded a sweet odour like the best myrrh:\n℟. Thanks be to God."
 }
 },
 {
@@ -1862,8 +1827,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. (Hic accipimus veniam.) Sancta Maria succurre miseris, juva pusillanimes, refove flebiles, ora pro populo, interveni pro Clero, intercede pro devoto foemineo sexu: sentiant omnes tuum juvamen, quicumque celebrant tuam sanctam commemorationem.",
-"nt": true,
-"en": "Ant. (Hic accipimus veniam.) Sancta Maria succurre miseris, juva pusillanimes, refove flebiles, ora pro populo, interveni pro Clero, intercede pro devoto foemineo sexu: sentiant omnes tuum juvamen, quicumque celebrant tuam sanctam commemorationem."
+"en": "Ant. (Here we take the pardon.) Holy Mary, help the wretched, strengthen the faint-hearted, comfort the sorrowful, pray for the people, plead for the clergy, intercede for all devout women: may all feel thy help who keep thy holy commemoration."
 }
 },
 {
@@ -1881,8 +1845,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Pater noster. Ave Maria. (ter)",
-"nt": true,
-"en": "Pater noster. Ave Maria. (ter)"
+"en": "Our Father. Hail Mary. (three times)"
 }
 },
 {
@@ -1894,7 +1857,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Initium sancti Evangelii secundum Joannem. – Joann. 1.\n℟. Gloria tibi Domine.\nIn principio erat Verbum, et Verbum erat apud Deum: et Deus erat Verbum. Hoc erat in principio apud Deum.\nOmnia per ipsum facta sunt: et sine ipso factum est nihil. Quod factum est, in ipso vita erat, et vita erat lux hominum, et lux in tenebris lucet: et tenebrae eam non comprehenderunt.\nFuit homo missus a Deo, cui nomen erat Joannes. Hic venit in testimonium, ut testimonium perhiberet de lumine, ut omnes crederent per illum.\nNon erat ille lux, sed ut testimonium perhiberet de lumine.\nErat lux vera, quae illuminat omnem hominem venientem in hunc mundum. In mundo erat, et mundus per ipsum factus est: et mundus eum non cognovit.\nIn propria venit: et sui eum non receperunt.\nQuotquot autem receperunt eum, dedit eis potestatem filios Dei fieri, his qui credunt in nomine ejus.\nQui non ex sanguinibus, neque ex voluntate carnis, neque ex voluntate viri: sed ex Deo nati sunt.",
-"en": "The beginning of the holy Gospel according to John. – John 1.\n℟. Glory be to thee, O Lord,\nIn the beginning was the Word: and the Word was with God: and the Word was God.\nAll things were made by him: and without him was made nothing that was made.\nThere was a man sent from God, whose name was John. This man came for a witness, to give testimony of the light, that all men might believe through him.\nHe was not the light, but was to give testimony of the light.\nThat was the true light, which enlighteneth every man that cometh into this world.\nHe came unto his own: and his own received him not.\nBut as many as received him, he gave them power to be made the sons of God, to them that believe in his name.\nWho are born, not of blood, nor of the will of the flesh, nor of the will of man, but of God."
+"en": "The beginning of the holy Gospel according to John. – John 1.\n℟. Glory be to thee, O Lord,\nIn the beginning was the Word, and the Word was with God, and the Word was God. The same was in the beginning with God.\nAll things were made by him: and without him was made nothing that was made. In him was life, and the life was the light of men. And the light shineth in darkness, and the darkness did not comprehend it.\nThere was a man sent from God, whose name was John. This man came for a witness, to give testimony of the light, that all men might believe through him.\nHe was not the light, but was to give testimony of the light.\nThat was the true light, which enlighteneth every man that cometh into this world. He was in the world, and the world was made by him, and the world knew him not.\nHe came unto his own: and his own received him not.\nBut as many as received him, he gave them power to be made the sons of God, to them that believe in his name.\nWho are born, not of blood, nor of the will of the flesh, nor of the will of man, but of God."
 }
 },
 {
@@ -1936,8 +1899,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Deus illuminator omnium gentium, da populis tuis perpetua pace gaudere: et illud lumen splendidum infunde cordibus nostris: quod trium Magorum mentibus aspirasti Dominum nostrum Jesum Christum Filium tuum.",
-"nt": true,
-"en": "Deus illuminator omnium gentium, da populis tuis perpetua pace gaudere: et illud lumen splendidum infunde cordibus nostris: quod trium Magorum mentibus aspirasti Dominum nostrum Jesum Christum Filium tuum."
+"en": "O God, the enlightener of all nations, grant thy peoples to rejoice in lasting peace, and pour into our hearts that bright light which thou didst breathe into the minds of the three Magi, our Lord Jesus Christ thy Son."
 }
 },
 {
@@ -1961,8 +1923,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Salve Regina misericordiae, vitae dulcedo, et spes nostra salve: ad te clamamus exules filii Hevae, ad te suspiramus, gementes et flentes, in hac lacrymarum valle. Eia ergo advocata nostra, illos tuos misericordes oculos ad nos converte. Et Jesum benedictum fructum ventris tui nobis post hoc exilium ostende benignum. O clemens, o pia, o dulcis Maria.",
-"nt": true,
-"en": "Ant. Salve Regina misericordiae, vitae dulcedo, et spes nostra salve: ad te clamamus exules filii Hevae, ad te suspiramus, gementes et flentes, in hac lacrymarum valle. Eia ergo advocata nostra, illos tuos misericordes oculos ad nos converte. Et Jesum benedictum fructum ventris tui nobis post hoc exilium ostende benignum. O clemens, o pia, o dulcis Maria."
+"en": "Ant. Hail, Queen of mercy, our life, our sweetness and our hope, hail. To thee do we cry, poor banished children of Eve; to thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, our advocate, those merciful eyes of thine towards us; and after this our exile show unto us, in kindness, Jesus, the blessed fruit of thy womb. O clement, O loving, O sweet Mary."
 }
 },
 {
@@ -2010,8 +1971,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Missae Siccae B. Virginis Mariae",
-"nt": true,
-"en": "Missae Siccae B. Virginis Mariae"
+"en": "Dry Masses of the Blessed Virgin Mary"
 }
 },
 {
@@ -2059,8 +2019,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Lectio libri Ecclesiastici.",
-"nt": true,
-"en": "Lectio libri Ecclesiastici."
+"en": "A lesson from the book of Ecclesiasticus."
 }
 },
 {
@@ -2138,8 +2097,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Diaconus, vel Sacerdos dicunt, ℣. Dominus vobiscum, solus non respondet, Et cum spiritu tuo.\nAlii dicunt, ℣. Domine exaudi orationem meam. ℟. Et clamor meus ad te veniat.",
-"nt": true,
-"en": "Diaconus, vel Sacerdos dicunt, ℣. Dominus vobiscum, solus non respondet, Et cum spiritu tuo.\nAlii dicunt, ℣. Domine exaudi orationem meam. ℟. Et clamor meus ad te veniat."
+"en": "The deacon or priest says ℣. The Lord be with you; one alone does not answer And with thy spirit (check).\nOthers say ℣. O Lord, hear my prayer. ℟. And let my cry come unto thee."
 }
 },
 {
@@ -2229,7 +2187,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "In principio erat Verbum, et Verbum erat apud Deum: et Deus erat Verbum. Hoc erat in principio apud Deum. Omnia per ipsum facta sunt: et sine ipso factum est nihil. Quod factum est, in ipso vita erat, et vita erat lux hominum, et lux in tenebris lucet: et tenebrae eam non\ncomprehenderunt. Fuit homo missus a Deo, cui nomen erat Joannes. Hic venit in testimonium, ut testimonium perhiberet de lumine, ut omnes crederent per illum. Non erat ille lux, sed ut testimonium perhiberet de lumine. Erat lux vera, quae illuminat omnem hominem venientem in hunc mundum. In mundo erat, et mundus per ipsum factus est: et mundus eum non cognovit. In propria venit: et sui eum non receperunt. Quotquot autem receperunt eum, dedit eis potestatem filios\nDei fieri, his qui credunt in nomine ejus. Qui non ex sanguinibus, neque ex voluntate carnis, neque ex voluntate viri: sed ex Deo nati sunt. Hic accipimus veniam. Et Verbum caro factum est, et habitavit in nobis. Et vidimus gloriam ejus, gloriam quasi Unigeniti a Patre plenum gratiae et veritatis.\n℟. Amen.",
-"en": "In the beginning was the Word: and the Word was with God: and the Word was God.\nThe same was in the beginning with God. All things were made by him: and without him was made nothing that was made. In him was life, and the life was the light of men. And the light shineth in darkness, and the darkness did not comprehend it. There was a man sent from God, whose name was John. This man came for a witness, to give testimony of the light, that all men might believe through him. He was not the light, but was to give testimony of the light. That was the true light, which enlighteneth every man that cometh into this world. He was in the world, and the world was made by him, and the world knew him not. He came unto his own, and his own received him not. But as many as received him, he gave them power to be made the sons\nof God, to them that believe in his name. Who are born, not of blood, nor of the will of the flesh, nor of the will of man, but of God. (Here we make the prostration.) And the Word was made flesh, and dwelt among us, and we saw his glory, the glory as it were of the only begotten of the Father, full of grace and truth.\n℟. Amen."
+"en": "In the beginning was the Word, and the Word was with God, and the Word was God. The same was in the beginning with God. All things were made by him: and without him was made nothing that was made. In him was life, and the life was the light of men. And the light shineth in darkness, and the darkness did not\nThe same was in the beginning with God. All things were made by him: and without him was made nothing that was made. In him was life, and the life was the light of men. And the light shineth in darkness, and the darkness did not comprehend it. There was a man sent from God, whose name was John. This man came for a witness, to give testimony of the light, that all men might believe through him. He was not the light, but was to give testimony of the light. That was the true light, which enlighteneth every man that cometh into this world. He was in the world, and the world was made by him, and the world knew him not. He came unto his own, and his own received him not. But as many as received him, he gave them power to be made the sons\nof God, to them that believe in his name. Who are born, not of blood, nor of the will of the flesh, nor of the will of man, but of God. (Here we make the prostration.) And the Word was made flesh, and dwelt among us, and we saw his glory, the glory as it were of the only begotten of the Father, full of grace and truth.\n℟. Amen."
 }
 },
 {
@@ -2241,7 +2199,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Oremus,\nConcede quaesumus omnipotens Deus, ut nos Unigeniti tui nova per carnem nativitas liberet: quos sub peccati jugo\nvetusta servitus tenet.",
-"en": "Let us pray.\nGrant, we beseech thee, almighty God, that the new birth of thy Only-begotten Son as man may set us free, who are held by the old bondage under the yoke of sin.\n"
+"en": "Let us pray.\nGrant, we beseech thee, almighty God, that the new birth in the flesh of thine Only-begotten may set us free, whom under the yoke of sin\nthe old bondage holds."
 }
 },
 {
@@ -2265,8 +2223,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Salve Regina misericordiae, vitae dulcedo, et spes nostra salve: ad te clamamus exules filii Hevae, ad te suspiramus, gementes et flentes, in hac lacrymarum valle. Eia ergo advocata nostra, illos tuos misericordes oculos ad nos converte. Et Jesum benedictum fructum ventris tui nobis post hoc exilium ostende benignum. O clemens, o pia, o dulcis Maria.",
-"nt": true,
-"en": "Ant. Salve Regina misericordiae, vitae dulcedo, et spes nostra salve: ad te clamamus exules filii Hevae, ad te suspiramus, gementes et flentes, in hac lacrymarum valle. Eia ergo advocata nostra, illos tuos misericordes oculos ad nos converte. Et Jesum benedictum fructum ventris tui nobis post hoc exilium ostende benignum. O clemens, o pia, o dulcis Maria."
+"en": "Ant. Hail, Queen of mercy, our life, our sweetness and our hope, hail. To thee do we cry, poor banished children of Eve; to thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, our advocate, those merciful eyes of thine towards us; and after this our exile show unto us, in kindness, Jesus, the blessed fruit of thy womb. O clement, O loving, O sweet Mary."
 }
 },
 {
@@ -2290,7 +2247,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ecclesiae tuae Domine, preces placatus admitte: ut destructis adversitatibus et erroribus universis, secura\ntibi serviat libertate.",
-"en": "Mercifully hear the prayers of thy Church, we beseech thee, O Lord, that all adversities and errors being overcome, she may serve thee in security and freedom.\n"
+"en": "Mercifully receive, O Lord, the prayers of thy Church: that, all adversities and errors being overcome, she may serve thee in security\nand freedom."
 }
 },
 {
@@ -2308,8 +2265,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Tempus Adventus",
-"nt": true,
-"en": "Tempus Adventus"
+"en": "Advent"
 }
 },
 {
@@ -2321,7 +2277,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Rorate caeli desuper, et nubes pluant justum: aperiantur terra, et germinet Salvatorem.\nPsalm. Caeli enarrant gloriam Dei: et opera manuum ejus annuntiat firmamentum.\n℟. Gloria Patri, et Filio, et Spiritui Sancto. Sicut erat in principio, et nunc, et semper, et in secula seculorum. Amen.\nRorate caeli desuper, et nubes pluant justum: aperiantur terra, et germinet Salvatorem.",
-"en": "Drop down dew, ye heavens, from above, and let the clouds rain the just: let the earth be opened, and bud forth a saviour: and let justice spring up together: I the Lord have created him.\nPsalm. The heavens shew forth the glory of God, and the firmament declareth the work of his hands.\n℟. Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen.\nDrop down dew, ye heavens, from above, and let the clouds rain the just: let the earth be opened, and bud forth a saviour: and let justice spring up together: I the Lord have created him."
+"en": "Drop down dew, ye heavens, from above, and let the clouds rain the just: let the earth be opened, and bud forth a Saviour.\nPsalm. The heavens shew forth the glory of God, and the firmament declareth the work of his hands.\n℟. Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen.\nDrop down dew, ye heavens, from above, and let the clouds rain the just: let the earth be opened, and bud forth a Saviour."
 }
 },
 {
@@ -2465,7 +2421,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℟. Gloria tibi Domine.\nIn principio erat Verbum, et Verbum erat apud Deum: et Deus erat Verbum. Hoc erat in principio apud Deum. Omnia per ipsum facta sunt: et sine ipso factum est nihil. Quod factum est, in ipso vita erat, et vita erat lux hominum, et lux in tenebris lucet: et tenebrae eam non\ncomprehenderunt. Fuit homo missus a Deo, cui nomen erat Joannes. Hic venit in testimonium, ut testimonium perhiberet de lumine, ut omnes crederent per illum. Non erat ille lux, sed ut testimonium perhiberet de lumine. Erat lux vera, quae illuminat omnem hominem venientem in hunc mundum. In mundo erat, et mundus per ipsum factus est: et mundus eum non cognovit. In propria venit: et sui eum non receperunt. Quotquot autem receperunt eum, dedit eis potestatem filios\nDei fieri, his qui credunt in nomine ejus. Qui non ex sanguinibus, neque ex voluntate carnis, neque ex voluntate viri: sed ex Deo nati sunt. Hic accipimus veniam. Et Verbum caro factum est, et habitavit in nobis. Et vidimus gloriam ejus, gloriam quasi Unigeniti a Patre plenum gratiae et veritatis.\n℟. Amen.",
-"en": "℟. Glory be to thee, O Lord,\nIn the beginning was the Word: and the Word was with God: and the Word was God.\nThe same was in the beginning with God. All things were made by him: and without him was made nothing that was made. In him was life, and the life was the light of men. And the light shineth in darkness, and the darkness did not comprehend it. There was a man sent from God, whose name was John. This man came for a witness, to give testimony of the light, that all men might believe through him. He was not the light, but was to give testimony of the light. That was the true light, which enlighteneth every man that cometh into this world. He was in the world, and the world was made by him, and the world knew him not. He came unto his own, and his own received him not. But as many as received him, he gave them power to be made the sons\nof God, to them that believe in his name. Who are born, not of blood, nor of the will of the flesh, nor of the will of man, but of God. (Here we make the prostration.) And the Word was made flesh, and dwelt among us, and we saw his glory, the glory as it were of the only begotten of the Father, full of grace and truth.\n℟. Amen."
+"en": "℟. Glory be to thee, O Lord,\nIn the beginning was the Word, and the Word was with God, and the Word was God. The same was in the beginning with God. All things were made by him: and without him was made nothing that was made. In him was life, and the life was the light of men. And the light shineth in darkness, and the darkness did not\nThe same was in the beginning with God. All things were made by him: and without him was made nothing that was made. In him was life, and the life was the light of men. And the light shineth in darkness, and the darkness did not comprehend it. There was a man sent from God, whose name was John. This man came for a witness, to give testimony of the light, that all men might believe through him. He was not the light, but was to give testimony of the light. That was the true light, which enlighteneth every man that cometh into this world. He was in the world, and the world was made by him, and the world knew him not. He came unto his own, and his own received him not. But as many as received him, he gave them power to be made the sons\nof God, to them that believe in his name. Who are born, not of blood, nor of the will of the flesh, nor of the will of man, but of God. (Here we make the prostration.) And the Word was made flesh, and dwelt among us, and we saw his glory, the glory as it were of the only begotten of the Father, full of grace and truth.\n℟. Amen."
 }
 },
 {
@@ -2477,7 +2433,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Oremus,\nConcede quaesumus omnipotens Deus, ut nos Unigeniti tui nova per carnem nativitas liberet: quos sub peccati jugo\nvetusta servitus tenet.",
-"en": "Let us pray.\nGrant, we beseech thee, almighty God, that the new birth of thy Only-begotten Son as man may set us free, who are held by the old bondage under the yoke of sin.\n"
+"en": "Let us pray.\nGrant, we beseech thee, almighty God, that the new birth in the flesh of thine Only-begotten may set us free, whom under the yoke of sin\nthe old bondage holds."
 }
 },
 {
@@ -2513,8 +2469,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Salve Regina misericordiae, vitae dulcedo, et spes nostra salve: ad te clamamus exules filii Hevae, ad te suspiramus, gementes et flentes, in hac lacrymarum valle. Eia ergo advocata nostra, illos tuos misericordes oculos ad nos converte. Et Jesum benedictum fructum ventris tui nobis post hoc exilium ostende benignum. O clemens, o pia, o dulcis Maria.",
-"nt": true,
-"en": "Ant. Salve Regina misericordiae, vitae dulcedo, et spes nostra salve: ad te clamamus exules filii Hevae, ad te suspiramus, gementes et flentes, in hac lacrymarum valle. Eia ergo advocata nostra, illos tuos misericordes oculos ad nos converte. Et Jesum benedictum fructum ventris tui nobis post hoc exilium ostende benignum. O clemens, o pia, o dulcis Maria."
+"en": "Ant. Hail, Queen of mercy, our life, our sweetness and our hope, hail. To thee do we cry, poor banished children of Eve; to thee do we send up our sighs, mourning and weeping in this valley of tears. Turn then, our advocate, those merciful eyes of thine towards us; and after this our exile show unto us, in kindness, Jesus, the blessed fruit of thy womb. O clement, O loving, O sweet Mary."
 }
 },
 {
@@ -2538,7 +2493,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ecclesiae tuae Domine, preces placatus admitte: ut destructis adversitatibus et erroribus universis, secura\ntibi serviat libertate.",
-"en": "Mercifully hear the prayers of thy Church, we beseech thee, O Lord, that all adversities and errors being overcome, she may serve thee in security and freedom.\n"
+"en": "Mercifully receive, O Lord, the prayers of thy Church: that, all adversities and errors being overcome, she may serve thee in security\nand freedom."
 }
 },
 {

@@ -396,7 +396,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Hortus conclusus Dei Genitrix: hortus conclusus et fons signatus.",
-"en": "Ant. 12 My sister, my spouse, is a garden enclosed, a garden enclosed, a fountain sealed up."
+"en": "Ant. My sister, my spouse, is a garden enclosed, a garden enclosed, a fountain sealed up."
 }
 },
 {
@@ -545,7 +545,7 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Cantate Domino canticum novum; quia mirabilia fecit Dominus.\nSalvavit eum dextera ejus, et brachium sanctum ejus.\nNotum fecit Dominus Salutare suum: ante conspectum gentium revelavit justitiam suam.\nMemor fuit misericordiae suae Jacob et veritatis suae domui Israel.\nViderunt omnes fines terrae Salutare Dei nostri; jubilate Deo, omnis terra; cantate, et exsultate, et psallite.\nPsallite Domino in cithara in cithara et in voce psalmi.\nIn tuba abietum, et voce tubae comeae, jubilate in conspectu Regis Domini.\nMoveatur mare et plenitudo ejus; orbis terrarum et universi, qui habitant in ea.\nFlumina plaudent manibus in idipsum; montes exsultabunt ante faciem Domini, quoniam venit, quoniam venit judicare terram.\nJudicabit orbem terrae in justitia, et populos in aequitate.\nGloria Patri, et Filio, et Spiritui Sancto, Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen",
+"la": "Cantate Domino canticum novum; quia mirabilia fecit Dominus.\nSalvavit eum dextera ejus, et brachium sanctum ejus.\nNotum fecit Dominus Salutare suum: ante conspectum gentium revelavit justitiam suam.\nMemor fuit misericordiae suae Jacob et veritatis suae domui Israel.\nViderunt omnes fines terrae Salutare Dei nostri; jubilate Deo, omnis terra; cantate, et exsultate, et psallite.\nPsallite Domino in cithara in cithara et in voce psalmi.\nIn tuba abietum, et voce tubae corneae, jubilate in conspectu Regis Domini.\nMoveatur mare et plenitudo ejus; orbis terrarum et universi, qui habitant in ea.\nFlumina plaudent manibus in idipsum; montes exsultabunt ante faciem Domini, quoniam venit, quoniam venit judicare terram.\nJudicabit orbem terrae in justitia, et populos in aequitate.\nGloria Patri, et Filio, et Spiritui Sancto, Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen",
 "en": "Sing ye to the Lord a new canticle: because the Lord hath done wonderful things.\nHis right hand hath wrought for him salvation, and his arm is holy.\nThe Lord hath made known his salvation: he hath revealed his justice in the sight of the Gentiles.\nHe hath remembered his mercy to Jacob, and his truth toward the house of Israel.\nAll the ends of the earth have seen the salvation of our God. Sing joyfully to God, all the earth; make melody, rejoice and sing.\nSing praise to the Lord on the harp, on the harp, and with the voice of a psalm:\nWith trumpets of fir, and sound of cornet, make a joyful noise before the Lord our king.\nLet the sea be moved and the fullness thereof: the world and they that dwell therein.\nThe rivers shall clap their hands together, the mountains shall rejoice before the face of the Lord: because he cometh, because he cometh to judge the earth.\nHe shall judge the world with justice, and the people with equity.\nGlory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
@@ -582,7 +582,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ego quasi vitis fructificavi suavitatem odoris: et flores mei, fructus honoris et honestatis. Ego mater pulchrae dilectionis et timoris et agnitionis et sanctae spei. In me omnis gratia viae et veritatis: in me omnis spes vitae et virtutis.\nTu autem Domine, nostri miserere.\n℟. Deo gratias.",
-"en": "As the vine I have brought forth a pleasant odour: and my flowers are the fruit of honour and riches.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+"en": "As the vine I have brought forth a pleasant odour: and my flowers are the fruit of honour and riches. I am the mother of fair love, and of fear, and of knowledge, and of holy hope. In me is all grace of the way and of the truth, in me is all hope of life and of virtue.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
 }
 },
 {
@@ -1239,7 +1239,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Sicut cinnamomum, et balsamum aromatizans odorem dedi: quasi myrrha electa dedi suavitatem odoris.\nR. Deo gratias.",
-"en": "20 I gave a sweet smell like cinnamon. and aromatical balm: I yielded a sweet odour like the best myrrh:\nThanks be to God."
+"en": "I gave a sweet smell like cinnamon. and aromatical balm: I yielded a sweet odour like the best myrrh:\nThanks be to God."
 }
 },
 {
@@ -1355,7 +1355,7 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Nisi quod Dominus erat in nobis, dicat nune Israel nisi quod Dominus erat in nobis;\nCum insurgerent homines in nos, forsitan vivos deglutissent nos:\nCum irasceretur animus eorum adversum nos, forsitan ut aquam absorbuissent nos.\nTorrentem pertransivit anima nostra:forsitan pertransisset anima nostra aquam immensam.\nBenedictus Dominus qui non dedit nos in capturam dentibus eorum.\nAnima nostra sicut passer erepta est de laqueo venantium:\nLaqueus contritus est, et nos liberati sumus.\nAdjutorium nostrum in nomine Domini, qui fecit caelum et terram.",
+"la": "Nisi quod Dominus erat in nobis, dicat nunc Israel nisi quod Dominus erat in nobis;\nCum insurgerent homines in nos, forsitan vivos deglutissent nos:\nCum irasceretur animus eorum adversum nos, forsitan ut aquam absorbuissent nos.\nTorrentem pertransivit anima nostra:forsitan pertransisset anima nostra aquam immensam.\nBenedictus Dominus qui non dedit nos in capturam dentibus eorum.\nAnima nostra sicut passer erepta est de laqueo venantium:\nLaqueus contritus est, et nos liberati sumus.\nAdjutorium nostrum in nomine Domini, qui fecit caelum et terram.",
 "en": "If it had not been that the Lord was with us, let Israel now say: if it had not been that the Lord was with us,\nwhen men rose up against us, perhaps they had swallowed us up alive.\nWhen their fury was enkindled against us, perhaps they had swallowed us up like water.\nOur soul hath passed through a torrent: perhaps our soul had passed through a water insupportable.\nBlessed be the Lord, who hath not given us to be a prey to their teeth.\nOur soul hath been delivered as a sparrow out of the snare of the fowlers.\nThe snare is broken, and we are delivered.\nOur help is in the name of the Lord, who made heaven and earth."
 }
 },
@@ -1367,7 +1367,7 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Qui confidunt in Domino, sicut mons Sion; non commovebitur in aeternum, qui habitat in Jerusalem.\nMontes in circuitu ejus, et Dominus in circuitu populi sui, ex hoc nunc et usque in saeculum.\nQuia non remittet Dominus virgam peccatorum super sortem justorum;\nUt non extendant justi ad iniquitatem manus suas: benefac, Domine, bonis et rectis corde.\nDeclinantes autem ad obligationem adducet Dominus cum operantibus iniquitatem: pax super Israel.\nGloria Patri, et Filio, et Spiritui Sancto, Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. Alleluia.",
+"la": "Qui confidunt in Domino, sicut mons Sion; non commovebitur in aeternum, qui habitat in Jerusalem.\nMontes in circuitu ejus, et Dominus in circuitu populi sui, ex hoc nunc et usque in saeculum.\nQuia non remittet Dominus virgam peccatorum super sortem justorum;\nUt non extendant justi ad iniquitatem manus suas: benefac, Domine, bonis et rectis corde.\nDeclinantes autem in obligationes adducet Dominus cum operantibus iniquitatem: pax super Israel.\nGloria Patri, et Filio, et Spiritui Sancto, Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. Alleluia.",
 "en": "They who trust in the Lord are like Mount Sinai, which is immovable; which forever stands.\nMountains are round about it: so the Lord is round about his people from henceforth now and for ever.\nFor the Lord will not leave the rod of sinners upon the lot of the just:\nthat the just may not stretch forth their hands to iniquity. Do good, O Lord, to those that are good, and to the upright of heart.\nBut such as turn aside into bonds, the Lord shall lead out with the workers of iniquity: peace upon Israel.\nGlory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
@@ -1380,7 +1380,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "In omnibus requiem quaesivi et in haereditate Domini morabor. Tunc praecepit, et dixit mihi Creator omnium: et qui creavit me, requievit in tabernaculo meo.\n℟. Deo gratias.",
-"en": "In all these I sought rest, and I will abide in the inheritance of the Lord. So the Creator of all things gave me a commandment and said, (and He That made me rested in my tabernacle)\n℟. Thanks be to God."
+"en": "In all these I sought rest, and I shall abide in the inheritance of the Lord. Then the Creator of all things commanded, and said to me: and he that made me rested in my tabernacle.\n℟. Thanks be to God."
 }
 },
 {
@@ -1892,7 +1892,7 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Domine, non est exaltatum cor meum, neque elati sunt oculi mei;\nNeque ambulavi in magnis, neque in mirabilibus super me.\nSi non humiliter sentiebam; sed exaltavi animam meam:\nSicut ablactus super matrem suam; ita retribues in anima mea.\nSperet Israel in Domino, ex hoc nunc et usque in saeculum.\nGloria Patri, et Filio, et Spiritui Sancto, Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. Alleluia.",
+"la": "Domine, non est exaltatum cor meum, neque elati sunt oculi mei;\nNeque ambulavi in magnis, neque in mirabilibus super me.\nSi non humiliter sentiebam; sed exaltavi animam meam:\nSicut ablactatus super matrem suam; ita retribues in anima mea.\nSperet Israel in Domino, ex hoc nunc et usque in saeculum.\nGloria Patri, et Filio, et Spiritui Sancto, Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. Alleluia.",
 "en": "O Lord, my heart is not exalted: nor are my eyes lofty.\nNeither have I walked in great matters, nor in wonderful things above me.\nIf I was not humbly minded, but exalted my soul:\nAs a child that is weaned is towards his mother, so thou wilt reward my soul.\nLet Israel hope in the Lord, from henceforth now and for ever.\nGlory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },

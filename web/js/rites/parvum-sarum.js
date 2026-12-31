@@ -553,6 +553,11 @@ export const PARVUM = [
 }
 },
 {
+"rubric": {
+"en": "How these memorials were used: they are not all said every day. A Book of Hours gave the owner a list to choose from: each memorial (an antiphon, a versicle and a prayer) asks the help of one saint or mystery. The first ones (the Holy Ghost, the Trinity, the Cross, St Michael, St John the Baptist, Sts Peter and Paul) and All Saints and Peace stand in nearly every Sarum Book of Hours; the others changed from book to book, as the owner chose: the saint of his name, his trade, his parish or his part of England (St William of York, St John of Beverley, St Etheldreda of Ely, St Edmund). A layman could say as many as his devotion and time allowed; many said the usual ones and the memorial of a saint on or near that saint's feast (check). In the Sarum Breviary itself, the clergy said a shorter set of memorials after Lauds and Vespers on ordinary days, and left them out on feasts and in the great seasons (check)."
+}
+},
+{
 "h": {
 "la": "De Sancto Spiritu",
 "en": "Of the Holy Ghost"

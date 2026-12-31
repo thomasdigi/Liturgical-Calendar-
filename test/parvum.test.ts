@@ -25,7 +25,7 @@ describe('the Little Offices of Our Lady (web/js/rites/parvum-*.js)', () => {
   it('Sarum says it has Matins and Lauds only', () => {
     expect(RITES.sarum.office.find((x: any) => x.id === 'parvum').note).toBe('Matins and Lauds only');
   });
-  it('the Ambrosian one is in English throughout, and no Office has psalm marks, colour codes or known misprints', async () => {
+  it('every one is in English throughout, with no psalm marks, colour codes, doubled headings or known misprints', async () => {
     const fs = await import('node:fs');
     const dir = new URL('../web/js/rites/', import.meta.url);
     for (const f of fs.readdirSync(dir).filter((x: string) => x.startsWith('parvum-'))) {
@@ -33,14 +33,19 @@ describe('the Little Offices of Our Lady (web/js/rites/parvum-*.js)', () => {
       const found: any[] = [];
       const walk = (o: any) => { if (Array.isArray(o)) o.forEach(walk); else if (o && typeof o === 'object') { if (o.prayer) found.push(o); else Object.values(o).forEach(walk); } };
       walk(PARVUM);
+      const heads = (o: any): void => { if (!Array.isArray(o)) { if (o && typeof o === 'object') Object.values(o).forEach(heads); return; } o.forEach((x: any, i: number) => { if (i && x?.h && o[i - 1]?.h) expect(x.h.la, f).not.toBe(o[i - 1].h.la); heads(x); }); };
+      heads(PARVUM);
+      expect(JSON.stringify(PARVUM), f).not.toMatch(/Of St (Spiritu|Cruce|Michaele|Nicholao)/);
       {
         for (const b of found) {
           const p = b.prayer;
-          if (!p || p.en === undefined) { if (f === 'parvum-amb.js') expect(p?.nt, f).toBeFalsy(); continue; }
+          if (!p || p.en === undefined) { expect(p?.nt, f).toBeFalsy(); continue; }
           const la = p.la.split('\n'), en = p.en.split('\n');
           la.forEach((l: string, i: number) => {
             if (!/[*†‡]/.test(l)) expect(en[i], `${f}: ${l}`).not.toMatch(/(^|\s)[*+†‡](\s|$)|\(\d+[a-z]?\)/);
-            if (f === 'parvum-amb.js' && /[a-z]{3}/.test(l) && !/^(℟\. )?(Amen|Alleluia|Kyrie,? eleison)\.?$/i.test(l)) expect(en[i], l).not.toBe(l);
+            if (/[a-z]{3}/.test(l) && !/^(℟\. )?(Amen|Alleluia|Kyrie,? eleison)\.?$/i.test(l)) expect(en[i], `${f}: ${l}`).not.toBe(l);
+            if (l.trim()) expect((en[i] ?? '').trim(), `${f}: ${l}`).not.toBe('');
+            expect(en[i] ?? '', `${f}: ${l}`).not.toMatch(/\/:|\s[\^=]\s/);
           });
           expect(p.la, f).not.toMatch(/textcolor|\bred[A-Z℟℣]|\beet\b|\brnea\b|misricodriae|\b[BMN] (enedictus|agnificat|unc)\b/);
         }
