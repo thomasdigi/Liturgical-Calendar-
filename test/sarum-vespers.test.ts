@@ -83,10 +83,11 @@ describe('Sarum Matins of the week', () => {
 
 describe('Sarum Matins lessons of the Proper of the Season', () => {
   it('has the ten seasons, each with offices, lessons and English for many of them', () => {
-    expect(SARUM_TEMPO.map(([id]: [string]) => id)).toEqual(['adventus', 'nativitas', 'epiphania', 'septuagesima', 'quadragesima',
-      'hebdomada-sancta', 'pascha', 'ascensio', 'historiae', 'dedicatio'].map((k) => `sar-mat-${k}`));
+    const seasons = ['adventus', 'nativitas', 'epiphania', 'septuagesima', 'quadragesima',
+      'hebdomada-sancta', 'pascha', 'ascensio', 'historiae', 'dedicatio'];
+    expect(SARUM_TEMPO.map(([id]: [string]) => id)).toEqual([...seasons.map((k) => `sar-mat-${k}`), ...seasons.map((k) => `sar-lv-${k}`)]);
     let lessons = 0, english = 0;
-    for (const [id] of SARUM_TEMPO) {
+    for (const [id] of SARUM_TEMPO.filter(([id]: [string]) => id.startsWith('sar-mat-'))) {
       const body = JSON.parse(readFileSync(`web/sarum/${id}.json`, 'utf8'));
       const heads = body.filter((b: any) => b.h);
       expect(heads.length, id).toBeGreaterThan(3);
@@ -101,5 +102,22 @@ describe('Sarum Matins lessons of the Proper of the Season', () => {
     }
     expect(lessons).toBeGreaterThan(1000);
     expect(english).toBeGreaterThan(500);
+  });
+});
+
+describe('Sarum Lauds and Vespers propers of the Proper of the Season', () => {
+  it('has sections in every season, with Latin and English of the same length', () => {
+    let prayers = 0;
+    for (const [id] of SARUM_TEMPO.filter(([id]: [string]) => id.startsWith('sar-lv-'))) {
+      const body = JSON.parse(readFileSync(`web/sarum/${id}.json`, 'utf8'));
+      expect(body.filter((b: any) => b.h).length, id).toBeGreaterThan(1);
+      for (const b of body) {
+        if (!b.prayer) continue;
+        prayers++;
+        expect(b.prayer.en, id).toBeTruthy();
+        expect(b.prayer.la.split('\n').length, id).toBe(b.prayer.en.split('\n').length);
+      }
+    }
+    expect(prayers).toBeGreaterThan(600);
   });
 });

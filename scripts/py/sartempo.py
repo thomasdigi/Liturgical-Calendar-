@@ -2,8 +2,11 @@
 Wordsworth's Breviarium ad usum Sarum, fasc. I (1882; archive.org scan text, not proofread).
 Reads scripts/py/sartempo-data.json (made once from the scan: lessons found by their numbers, responsories
 after them). English: scripture lessons from Douay-Rheims (the Vulgate verses that match the Latin), homilies
-and responsories from Divinum Officium where its Latin is the same text; the rest is Latin only for now.
-Writes web/sarum/sar-mat-<season>.json (loaded when opened) and web/js/rites/sarum-tempo.js (the menu).
+and responsories from Divinum Officium where its Latin is the same text; the rest is our own translation.
+Also reads scripts/py/sarlv-data.json: the proper antiphons, chapters, hymns, versicles and collects of Lauds and
+Vespers, from the same scan (sections found by their headings, office names from the page heads). English: Divinum
+Officium where its Latin is the same text, Douay-Rheims wording for scripture, our own translation for the rest.
+Writes web/sarum/sar-mat-<season>.json and sar-lv-<season>.json (loaded when opened) and web/js/rites/sarum-tempo.js (the menu).
 Usage: python3 -I -B scripts/py/sartempo.py"""
 import json, os
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -11,9 +14,17 @@ NOTE = {'rubric': {'en': 'The lessons and responsories of Matins in the Proper o
                    '(Procter and Wordsworth, fasc. I, 1882), not yet proofread: check numbers, names and gaps against the book. '
                    'Where an office shows only some lessons, the others were not found in the scan. English: Douay-Rheims for '
                    'the scripture lessons (the matching verses: check where a lesson starts or ends inside a verse), Divinum '
-                   'Officium for homilies and responsories with the same Latin; the grey texts are Latin only. '
+                   'Officium for homilies and responsories with the same Latin, our own translation for the rest. Where the scan '
+                   'was garbled, the Latin was mended from the Vulgate or the Father\'s own text: check against the page images. '
                    'The psalms and the rest of Matins: see “In Dominicis diebus ad Matutinas” and the weekdays in this menu.'}}
 
+LVNOTE = {'rubric': {'en': 'The proper antiphons, chapters, hymns, versicles and collects of Lauds and Vespers in the Proper of '
+                     'the Season, from the scan of the 1531 Breviary (Procter and Wordsworth, fasc. I, 1882), not yet proofread. '
+                     'The office names come from the page heads of the book, so a heading can name the page rather than the day: '
+                     'check against the page images. Psalms, and texts the book gives by first words only, are listed in English '
+                     'notes: see the Psalter (“Ad Vesperas” and “Ad Laudes” in this menu) or the place named. Latin rubrics are left '
+                     'out. English: Divinum Officium where its Latin is the same text, Douay-Rheims for most chapters, our own '
+                     'translation for the rest (hymns in plain prose).'}}
 def main():
     data = json.load(open(f'{ROOT}/scripts/py/sartempo-data.json', encoding='utf-8'))
     menu = []
@@ -26,12 +37,22 @@ def main():
         with open(f'{ROOT}/web/sarum/{pid}.json', 'w', encoding='utf-8') as f:
             json.dump(body, f, ensure_ascii=False, separators=(',', ':'))
         menu.append(f"  ['{pid}', {json.dumps({'la': s['la'], 'en': s['en']}, ensure_ascii=False)}, L('{pid}')],")
-    js = ('// The Matins lessons and responsories of the Sarum Proper of the Season: see scripts/py/sartempo.py.\n'
+    lv = json.load(open(f'{ROOT}/scripts/py/sarlv-data.json', encoding='utf-8'))
+    for s in lv:
+        body = [LVNOTE]
+        for o in s['sections']:
+            body.append({'h': {'la': o['la'], 'en': o['en']}})
+            body.extend(o['blocks'])
+        pid = f"sar-lv-{s['key']}"
+        with open(f'{ROOT}/web/sarum/{pid}.json', 'w', encoding='utf-8') as f:
+            json.dump(body, f, ensure_ascii=False, separators=(',', ':'))
+        menu.append(f"  ['{pid}', {json.dumps({'la': s['la'], 'en': s['en']}, ensure_ascii=False)}, L('{pid}')],")
+    js = ('// The Matins lessons and responsories, and the Lauds and Vespers propers, of the Sarum Proper of the Season: see scripts/py/sartempo.py.\n'
           '// Each season is in web/sarum/<id>.json and is loaded when it is opened. Generated file: do not edit by hand.\n'
           "const L = (id) => () => fetch(`sarum/${id}.json`).then((r) => r.json());\n"
           'export const SARUM_TEMPO = [\n' + '\n'.join(menu) + '\n];\n')
     open(f'{ROOT}/web/js/rites/sarum-tempo.js', 'w', encoding='utf-8').write(js)
-    print(len(menu), 'seasons', sum(len(s['offices']) for s in data), 'offices')
+    print(len(data), 'seasons', sum(len(s['offices']) for s in data), 'offices;', sum(len(s['sections']) for s in lv), 'Lauds and Vespers sections')
 
 if __name__ == '__main__':
     main()
