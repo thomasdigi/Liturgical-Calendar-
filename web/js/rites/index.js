@@ -57,7 +57,7 @@ const loading = {};
 /** Load one rite (cached); a name that is not a rite gives undefined. */
 export async function loadRite(name) {
   if (!LOAD[name]) return undefined;
-  loading[name] ??= LOAD[name]().then((r) => (RITES[name] = r));
+  loading[name] ??= LOAD[name]().then((r) => (RITES[name] = r), (e) => { delete loading[name]; throw e; }); // a failed load is tried again next time
   return loading[name];
 }
 /** Every rite (the tests). */

@@ -237,7 +237,15 @@ function bare(body) {
 
 /** Draw the rite's part on the day page. */
 export async function renderBook() {
-  await loadRites();
+  try { await loadRites(); } catch {
+    // A file of the rite could not be read (offline, or a saved copy out of step): say so, not an empty menu.
+    $('bookbar').hidden = true;
+    $('weekday').textContent = t(NAMES[state.bookRite] ?? '');
+    for (const id of ['title', 'rank', 'comm', 'mass-from', 'vespers-note', 'tenebrae-note']) $(id).textContent = '';
+    $('text').innerHTML = `<p class="msg">${esc(t('This part could not be loaded.'))}</p>`;
+    return;
+  }
+  $('bookbar').hidden = false;
   syncBookControls();
   const { m, ed, part, plan } = current();
   const L = lang(state.lang) ?? lang('en');
