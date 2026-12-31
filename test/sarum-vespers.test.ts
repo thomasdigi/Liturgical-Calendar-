@@ -26,9 +26,9 @@ describe('Sarum Vespers of the week', () => {
       }
   });
   it('has Lauds of the seven days and the Little Hours, Latin and English line for line', () => {
-    expect(SARUM_HOURS.map(([id]: [string]) => id)).toEqual(['laudes-dominica', 'laudes-feria2', 'laudes-feria3', 'laudes-feria4', 'laudes-feria5', 'laudes-feria6', 'laudes-sabbato', 'prima-dominica', 'prima-feria', 'tertia', 'sexta', 'nona']);
+    expect(SARUM_HOURS.map(([id]: [string]) => id)).toEqual(['laudes-dominica', 'laudes-feria2', 'laudes-feria3', 'laudes-feria4', 'laudes-feria5', 'laudes-feria6', 'laudes-sabbato', 'prima-dominica', 'prima-feria', 'tertia', 'sexta', 'nona', 'memoriae']);
     for (const [id, , blocks] of SARUM_HOURS) {
-      expect(blocks.some((b: any) => b.h?.la === 'Hymnus'), id).toBe(true);
+      if (id !== 'memoriae') expect(blocks.some((b: any) => b.h?.la === 'Hymnus'), id).toBe(true);
       for (const b of blocks.filter((x: any) => x.prayer)) {
         expect(b.prayer.la.split('\n').length, id + ' ' + b.prayer.la.slice(0, 30)).toBe(b.prayer.en.split('\n').length);
         expect(b.prayer.la + b.prayer.en, id).not.toMatch(/\*|::|\(\d+[a-z]?\)/);
