@@ -53,14 +53,14 @@ Order: "## Progress log" (just before "## To check"), "## To check" (points 1-54
 - The scripts that built the Commons, votive and Dead Masses (15 Dec) are kept in `scripts/py/` (slvcut.py cuts the OCR, domatch.py matches to DO files, dotext.py reads DO, slvbuild.py builds the JSON, word list and menu, slvfix2.py fixes lost first letters; commap/votmap/defmap.json are the matches). The OCR is the djvu text of archive.org `rimski_misal_staroslavenski_1927` (Commons: lines 78594–82246; Our Lady and votive: 82246–86917; Dead: 88116–88905). The older scripts are gone. To redo them: OCR of Vajs's 1927 Missal (archive.org scan), find each Mass by its date heading ("V dan 29 Sektebra") or by the Epistle and Gospel references, cut the sections (Introit, Collect, Epistle, Gradual, Gospel, Offertory, Secret, Communion, Postcommunion), and match each to the Divinum Officium Latin of the same part.
 
 ## State of the work (15 Dec 2026)
-### Ambrosian: about 82%
+### Ambrosian: about 86%
 The full plan, step by step, is in AMBROSIAN-PLAN.md (follow its order). From 21 Dec use its section "A cheaper way of working": scripts read and draft, images only for marked words, English matched from Divinum Officium first. Do not merge into main until the Ambrosian rite is finished.
 Done: all Vespers and Little Hours texts in English (own English in scripts/py/amben-own.json since 31 Dec), the whole Mass Proper (1954 Missal), Full Mass (the Ordinary with the day's parts, `web/js/rites/ambrosian-full.js`), the date picks the Mass on about 90% of days, Prime to None (Diurnum 1882), weekday Vespers, Christmas Vespers (Liber Vesperalis 1939), Compline.
 Missing:
 - Matins and Lauds: no source.
 - The Vespers of the other feasts and seasons: Liber Vesperalis on archive.org (see above), the same way as Christmas. Next step.
 - The local Propers (amb-300 to 308) and Votive Masses (amb-336 to 339) still have scan debris; the Commons were cleaned on 31 Dec (ROADMAP 118).
-- The feast Masses and Sundays now all have their text (31 Dec). Still to look at: the Lent weekday Masses that start at the Cantus (probably right: the book gives only the day's own parts), and Masses whose second half the scan mixed (Quinquagesima was one; look for others the same way).
+- The feast Masses and Sundays now all have their text (31 Dec). Holy Week, Easter Day, Easter week (one file per Mass now), the Ascension and Pentecost were rebuilt from the pages on 31 Dec, and about 170 mangled first words repaired. Still to do: Holy Thursday's proper Canon (second half of amb-60) is still raw scan text; about 25 openings need the page (ROADMAP 121); the Lent weekday Masses that start at the Cantus are probably right (the book gives only the day's own parts).
 - The Office of the Dead (Drive file 1_l_mpaShcq0Qf10CiNuzacQHWtK1ApLY, 67 MB: too big for the Drive tool; needs splitting under 10 MB).
 - The Calendarium ambrosianum 1950 in the Drive is images only (id 13KvhutThLwWSo7otVhWh8sJPZWEVK-oQ).
 
