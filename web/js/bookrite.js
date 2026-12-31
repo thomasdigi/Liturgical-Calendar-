@@ -173,7 +173,9 @@ async function withUse(body, parts, inner = false) {
   let cb = typeof p?.[2] === 'function' ? await p[2]().catch(() => null) : p?.[2];
   if (!cb) return body.filter((b) => !b.use);
   cb = await withUse(cb, parts, true); // a Common that itself borrows from another (Doctor and Priest from Doctor and Bishop)
-  const own = body.slice(at + 1), sec = (b, i) => { let j = i + 1; while (j < b.length && !b[j].h) j++; return b.slice(i, j); };
+  // A commemorated saint's prayers (after a 'Commemoratio' heading) are not merged: they follow the Common Mass.
+  const rest = body.slice(at + 1), cm = rest.findIndex((b) => /^Commem/.test(b.h?.la ?? ''));
+  const own = cm < 0 ? rest : rest.slice(0, cm), after = cm < 0 ? [] : rest.slice(cm), sec = (b, i) => { let j = i + 1; while (j < b.length && !b[j].h) j++; return b.slice(i, j); };
   const mine = new Map(own.map((b, i) => [b.h?.la, i]).filter(([k]) => k).map(([k, i]) => [k, sec(own, i)]));
   const out = [];
   for (let i = 0; i < cb.length; i++) {
@@ -181,6 +183,7 @@ async function withUse(body, parts, inner = false) {
     if (s) { out.push(...s); mine.delete(cb[i].h.la); i += sec(cb, i).length - 1; } else out.push(cb[i]);
   }
   for (const s of mine.values()) out.push(...s);
+  out.push(...after);
   if (inner) return out; // the borrowed Common's own pointer and rubric are not shown twice
   return [...body.slice(0, at), { rubric: { en: `The Mass from the Common follows (N.: the saint’s name)${own.some((b) => b.h) ? ', with this day’s own parts in their places' : ''}:` } }, ...out];
 }
