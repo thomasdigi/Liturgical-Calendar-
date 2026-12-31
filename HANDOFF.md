@@ -60,7 +60,7 @@ Missing:
 - Matins and Lauds: no source.
 - The Vespers of the other feasts and seasons: Liber Vesperalis on archive.org (see above), the same way as Christmas. Next step.
 - The local Propers (amb-300 to 308) and Votive Masses (amb-336 to 339) still have scan debris; the Commons were cleaned on 31 Dec (ROADMAP 118).
-- The feast Masses and Sundays now all have their text (31 Dec). Holy Week, Easter Day, Easter week (one file per Mass now), the Ascension and Pentecost were rebuilt from the pages on 31 Dec, and about 170 mangled first words repaired. Still to do: Holy Thursday's proper Canon (second half of amb-60) is still raw scan text; about 25 openings need the page (ROADMAP 121); the Lent weekday Masses that start at the Cantus are probably right (the book gives only the day's own parts).
+- The feast Masses and Sundays now all have their text (31 Dec). Holy Week, Easter Day, Easter week (one file per Mass now), the Ascension and Pentecost were rebuilt from the pages on 31 Dec, and about 170 mangled first words repaired. Holy Thursday's proper Canon parts are done too. Still to do: about 25 openings need the page (ROADMAP 121); the Lent weekday Masses that start at the Cantus are probably right (the book gives only the day's own parts).
 - The Office of the Dead (Drive file 1_l_mpaShcq0Qf10CiNuzacQHWtK1ApLY, 67 MB: too big for the Drive tool; needs splitting under 10 MB).
 - The Calendarium ambrosianum 1950 in the Drive is images only (id 13KvhutThLwWSo7otVhWh8sJPZWEVK-oQ).
 
