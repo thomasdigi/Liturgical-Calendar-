@@ -85,7 +85,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Gloria tibi, Domine,\nQui natus es de Virgine,\nCum Patre et Sancto Spiritu,\nIn sempiterna saecula. Amen.",
-"en": "Glory be to thee, O Lord,\nwho wast born of the Virgin,\nAll glory, as is ever meet,\nfor everlasting ages. Amen."
+"en": "Glory be to thee, O Lord,\nwho wast born of the Virgin,\nwith the Father and the Holy Ghost,\nfor everlasting ages. Amen."
 }
 },
 {
@@ -238,7 +238,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Te Deum laudamus, te Dominum confitemur.\nTe aeternum Patrem omnis terra veneratur.\nTibi omnes Angeli, tibi Caeli, et universae Potestates.\nTibi Cherubim et Seraphim incessabili voce proclamant:\nSanctus, Sanctus, Sanctus Dominus Deus Sabaoth.\nPleni sunt caeli et terra majestatis gloriae tuae.\nTe gloriosus Apostolorum chorus.\nTe Prophetarum laudabilis numerus.\nTe Martyrum candidatus laudat exercitus.\nTe per orbem terrarum sancta confitetur Ecclesia:\nPatrem immensae majestatis.\nVenerandum tuum verum et unicum Filium.\nSanctum quoque Paraclitum Spiritum.\nTu Rex gloriae, Christe.\nTu Patris sempiternus es Filius.\nTu ad liberandum suscepturus hominem, non horruisti Virginis uterum.\nTu devicto mortis aculeo, aperuisti credentibus regna caelorum.\nTu ad dexteram Dei sedes in gloria Patris.\nJudex crederis esse venturus.\nTe ergo quaesumus, tuis famulis subveni, quos pretioso sanguine redemisti.\nAeterna fac cum sanctis tuis in gloria numerari.\nSalvum fac populum tuum, Domine, et benedic hereditati tuae.\nEt rege eos, et extolle illos usque in aeternum.\nPer singulos dies benedicimus te.\nEt laudamus nomen tuum in saeculum, et in saeculum saeculi.\nDignare, Domine, die isto sine peccato nos custodire.\nMiserere nostri, Domine, miserere nostri.\nFiat misericordia tua, Domine, super nos, quemadmodum speravimus in te.\nIn te, Domine, speravi: non confundar in aeternum.",
-"en": "We praise thee, O God we acknowledge thee to be the Lord.\nAll the earth doth worship thee the Father everlasting.\nTo thee all Angels cry aloud the Heavens, and all the Powers therein.\nTo thee Cherubim and Seraphim continually do cry,\nHoly, Holy, Holy, Lord God of Sabaoth;\nHeaven and earth are full of the Majesty of thy glory.\nThe glorious company of the Apostles praise thee.\nThe goodly fellowship of the Prophets praise thee.\nThe noble army of Martyrs praise thee.\nThe holy Church throughout all the world doth acknowledge thee;\nThe Father, of an infinite Majesty;\nThine honourable, true, and only Son;\nAlso the Holy Ghost, the Comforter.\nThou art the King of Glory, O Christ.\nThou art the everlasting Son of the Father.\nWhen thou tookest upon thee to deliver man, thou didst not abhor the Virgin's womb.\nWhen thou hadst overcome the sharpness of death, thou didst open the Kingdom of Heaven to all believers.\nThou sittest at the right hand of God, in the glory of the Father.\nWe believe that thou shalt come to be our Judge.\nWe therefore pray thee, help thy servants. Whom thou hast redeemed with thy precious blood.\nWe therefore pray thee, help thy servants whom thou hast redeemed with thy precious blood.\nSave, O Lord, thy people, and bless thy inheritance:\nGovern them, and lift them up for ever.\nDay by day we bless thee.\nAnd we worship thy Name ever, world without end.\nVouchsafe, O Lord, to keep us this day without sin.\nHave mercy on us, O Lord, have mercy on us:\nLet thy mercy, O Lord, be upon us, as we have hoped in thee.\nIn thee, O Lord, have I hoped, let me never be confounded:"
+"en": "We praise thee, O God we acknowledge thee to be the Lord.\nAll the earth doth worship thee the Father everlasting.\nTo thee all Angels cry aloud the Heavens, and all the Powers therein.\nTo thee Cherubim and Seraphim continually do cry,\nHoly, Holy, Holy, Lord God of Sabaoth;\nHeaven and earth are full of the Majesty of thy glory.\nThe glorious company of the Apostles praise thee.\nThe goodly fellowship of the Prophets praise thee.\nThe noble army of Martyrs praise thee.\nThe holy Church throughout all the world doth acknowledge thee;\nThe Father, of an infinite Majesty;\nThine honourable, true, and only Son;\nAlso the Holy Ghost, the Comforter.\nThou art the King of Glory, O Christ.\nThou art the everlasting Son of the Father.\nWhen thou tookest upon thee to deliver man, thou didst not abhor the Virgin's womb.\nWhen thou hadst overcome the sharpness of death, thou didst open the Kingdom of Heaven to all believers.\nThou sittest at the right hand of God, in the glory of the Father.\nWe believe that thou shalt come to be our Judge.\nWe therefore pray thee, help thy servants. Whom thou hast redeemed with thy precious blood.\nMake them to be numbered with thy Saints in glory everlasting.\nSave, O Lord, thy people, and bless thy inheritance:\nGovern them, and lift them up for ever.\nDay by day we bless thee.\nAnd we worship thy Name ever, world without end.\nVouchsafe, O Lord, to keep us this day without sin.\nHave mercy on us, O Lord, have mercy on us:\nLet thy mercy, O Lord, be upon us, as we have hoped in thee.\nIn thee, O Lord, have I hoped, let me never be confounded:"
 }
 },
 {
@@ -392,19 +392,19 @@ export const PARVUM = [
 "prayer": {
 "la": "O gloriosa Domina,\nExcelsa supra sidera,\nQui te creavit provide,\nLactasti sacro ubere.",
 "nt": true,
-"en": "O gloriosa Domina,\nExcelsa supra sidera,\nQui te creavit provide,\nLactasti sacro ubere."
+"en": "O glorious Lady,\nExcelsa supra sidera,\nhim who wisely made thee\nthou didst feed at thy holy breast."
 }
 },
 {
 "prayer": {
 "la": "Quod Heva tristis abstulit,\nTu reddis almo germine:\nIntrent ut astra flebiles,\nCaeli fenestra facta es.",
-"en": "Through thy sweet offspring we receive\nThe bliss once lost through hapless Eve;\nAnd heaven to mortals open lies\nThou art become the window of heaven."
+"en": "Through thy sweet offspring we receive\nthou givest back through thy loving offspring;\nthat those who mourn may enter the stars,\nthou art become the window of heaven."
 }
 },
 {
 "prayer": {
 "la": "Tu Regis alti janua,\nEt porta lucis fulgida:\nVitam datam per Virginem,\nGentes redemptae plaudite.",
-"en": "Thou art the door of heaven's high King,\nAnd the shining gate of light:\nLife through a Virgin is restored;\nYe ransomed nations, praise the Lord!"
+"en": "Thou art the door of heaven's high King,\nAnd the shining gate of light:\nfor the life given through the Virgin,\nye redeemed nations, give applause."
 }
 },
 {
@@ -417,7 +417,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Gloria tibi, Domine,\nQui natus es de Virgine,\nCum Patre et Sancto Spiritu,\nIn sempiterna saecula. Amen.",
-"en": "Glory be to thee, O Lord,\nwho wast born of the Virgin,\nAll glory, as is ever meet,\nfor everlasting ages. Amen."
+"en": "Glory be to thee, O Lord,\nwho wast born of the Virgin,\nwith the Father and the Holy Ghost,\nfor everlasting ages. Amen."
 }
 },
 {
@@ -703,7 +703,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Gloria tibi, Domine,\nQui natus es de Virgine,\nCum Patre et Sancto Spiritu,\nIn sempiterna saecula. Amen.",
-"en": "Glory be to thee, O Lord,\nwho wast born of the Virgin,\nAll glory, as is ever meet,\nfor everlasting ages. Amen."
+"en": "Glory be to thee, O Lord,\nwho wast born of the Virgin,\nwith the Father and the Holy Ghost,\nfor everlasting ages. Amen."
 }
 },
 {

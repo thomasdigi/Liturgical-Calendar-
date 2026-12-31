@@ -306,7 +306,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Ecce Dominus veniet et omnes Sancti ejus cum eo, et erit in die illa lux magna, allelúia.\n℣. Laetamini in Domino, et exultate justi.\n℟. Et gloriamini omnes recti corde.",
-"en": "Ant. 3 = Behold the Lord will come, and all his Saints with him: and in that day there shall be a great light, alleluia.\n℣. Be glad in the Lord, and rejoice, ye just,\n℟. and glory, all ye right of heart."
+"en": "Ant. 3 Behold the Lord will come, and all his Saints with him: and in that day there shall be a great light, alleluia.\n℣. Be glad in the Lord, and rejoice, ye just,\n℟. and glory, all ye right of heart."
 }
 },
 {
@@ -545,8 +545,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Sancti Dei omnes intercedite pro nostra omniumque salute.",
-"nt": true,
-"en": "Ant. Sancti Dei omnes intercedite pro nostra omniumque salute."
+"en": "Ant. All ye Saints of God, intercede for our salvation and that of all."
 }
 },
 {
@@ -734,7 +733,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Gloria tibi Domine,\nQui natus es de Virgine,\nCum Patre et sancto Spiritu,\nIn sempiterna saecula.\nAmen.",
-"en": "Glory be to thee, O Lord,\nwho wast born of the Virgin,\nAll glory, as is ever meet,\nfor everlasting ages.\nAmen."
+"en": "Glory be to thee, O Lord,\nwho wast born of the Virgin,\nwith the Father and the Holy Ghost,\nfor everlasting ages.\nAmen."
 }
 },
 {
@@ -897,7 +896,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Venite, exsultemus Domino, jubilemus Deo, salutari nostro: praeoccupemus faciem ejus in confessione, et in psalmis jubilemus ei.\nAve Maria, gratia plena, Dominus tecum. (Alleluja)\nQuoniam Deus magnus Dominus, et Rex magnus super omnes deos, quoniam non repellet Dominus plebem suam: quia in manu ejus sunt omnes fines terrae, et altitudines montium ipse conspicit.\nDominus tecum. (Alleluja)\nQuoniam ipsius est mare, et ipse fecit illud, et aridam fundaverunt manus ejus (genuflectitur) venite, adoremus, et procidamus ante Deum: ploremus coram Domino, qui fecit nos, quia ipse est Dominus, Deus noster; nos autem populus ejus, et oves pascuae ejus.\nAve Maria, gratia plena, Dominus tecum. (Alleluja)\nHodie, si vocem ejus audieritis, nolite obdurare corda vestra, sicut in exacerbatione secundum diem tentationis in deserto: ubi tentaverunt me patres vestri, probaverunt et viderunt opera mea.\nDominus tecum. (Alleluja)\nQuadraginta annis proximus fui generationi huic, et dixi; Semper hi errant corde, ipsi vero non cognoverunt vias meas: quibus juravi in ira mea; Si introibunt in requiem meam.\nAve Maria, gratia plena, Dominus tecum.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.\nAnt. Dominus tecum. (Alleluja)\nAnt. Ave Maria, gratia plena, Dominus tecum. (Alleluja)",
-"en": "Come let us praise the Lord with joy: let us joyfully sing to God our saviour. Let us come before his presence with thanksgiving; and make a joyful noise to him with psalms.\nHail, Mary, full of grace the Lord is with thee. (Alleluia.)\nFor the Lord is a great God, and a great King above all gods. = For the Lord will not cast off his people: for in his hand are all the ends of the earth, and the heights of the mountains are his.\nThe Lord is with thee. (Alleluia.)\nFor the sea is his, and he made it: and his hands formed the dry land. /:(genuflect):/ Come let us adore and fall down: and weep before the Lord that made us: For he is the Lord our God: and we are the people of his pasture and the sheep of his hand.\nHail, Mary, full of grace the Lord is with thee. (Alleluia.)\nToday if you shall hear his voice, harden not your hearts: ^ As in the provocation, according to the day of temptation in the wilderness: where your fathers tempted me, they proved me, and saw my works.\nThe Lord is with thee. (Alleluia.)\nForty years long was I offended with that generation, and I said: These always err in heart. And these men have not known my ways: so I swore in my wrath that they shall not enter into my rest.\nHail, Mary, full of grace, the Lord is with thee.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.\nAnt. The Lord is with thee. (Alleluia.)\nAnt. Hail, Mary, full of grace the Lord is with thee. (Alleluia.)"
+"en": "Come let us praise the Lord with joy: let us joyfully sing to God our saviour. Let us come before his presence with thanksgiving; and make a joyful noise to him with psalms.\nHail, Mary, full of grace the Lord is with thee. (Alleluia.)\nFor the Lord is a great God, and a great King above all gods. For the Lord will not cast off his people: for in his hand are all the ends of the earth, and the heights of the mountains are his.\nThe Lord is with thee. (Alleluia.)\nFor the sea is his, and he made it: and his hands formed the dry land. (Here all kneel.) Come let us adore and fall down: and weep before the Lord that made us: For he is the Lord our God: and we are the people of his pasture and the sheep of his hand.\nHail, Mary, full of grace the Lord is with thee. (Alleluia.)\nToday if you shall hear his voice, harden not your hearts: As in the provocation, according to the day of temptation in the wilderness: where your fathers tempted me, they proved me, and saw my works.\nThe Lord is with thee. (Alleluia.)\nForty years long was I offended with that generation, and I said: These always err in heart. And these men have not known my ways: so I swore in my wrath that they shall not enter into my rest.\nHail, Mary, full of grace, the Lord is with thee.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.\nAnt. The Lord is with thee. (Alleluia.)\nAnt. Hail, Mary, full of grace the Lord is with thee. (Alleluia.)"
 }
 },
 {
@@ -933,7 +932,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Gloria tibi, Domine,\nQui natus es de Virgine,\nCum Patre, et Sancto Spiritu,\nIn sempiterna saecula.\nAmen.",
-"en": "Glory be to thee, O Lord,\nwho wast born of the Virgin,\nAll glory, as is ever meet,\nfor everlasting ages.\nAmen."
+"en": "Glory be to thee, O Lord,\nwho wast born of the Virgin,\nwith the Father and the Holy Ghost,\nfor everlasting ages.\nAmen."
 }
 },
 {
@@ -1315,7 +1314,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℟. Felix namque es sacra Virgo Maria, et omni laude dignissima.\n℣. Quia ex te ortus est sol justitiae Christus Deus noster.",
-"en": "℟. O Holy Virgin Mary, happy indeed art thou, and right worthy of all praise\n℣. For out of thee rose the Sun of righteousness, even Christ our God."
+"en": "℟. O Holy Virgin Mary, happy indeed art thou, and right worthy of all praise\n℣. for from thee arose the Sun of justice, Christ our God."
 }
 },
 {
@@ -1524,26 +1523,26 @@ export const PARVUM = [
 "prayer": {
 "la": "O Gloriosa Domina,\nExcelsa supra sidera,\nQui te creavit pro vide,\nLactasti sacro ubere.",
 "nt": true,
-"en": "O Gloriosa Domina,\nExcelsa supra sidera,\nQui te creavit pro vide,\nLactasti sacro ubere."
+"en": "O glorious Lady,\nExcelsa supra sidera,\nQui te creavit pro vide,\nthou didst feed at thy holy breast."
 }
 },
 {
 "prayer": {
 "la": "Quod Eva tristis abstulit,\nTu reddis almo germini.\nIntrent ut astra flebiles.\nCaeli fenestra facta es.",
 "nt": true,
-"en": "What sorrowing Eve took away\nTu reddis almo germini.\nIntrent ut astra flebiles.\nThou art become the window of heaven."
+"en": "What sorrowing Eve took away\nTu reddis almo germini.\nthat those who mourn may enter the stars,\nthou art become the window of heaven."
 }
 },
 {
 "prayer": {
 "la": "Tu Regis alti janua,\nEt porta lucis fulgida,\nVitam datam per virginem,\nGentes redemptae plaudite.",
-"en": "Thou art the door of heaven's high King,\nAnd the shining gate of light:\nLife through a Virgin is restored;\nYe ransomed nations, praise the Lord!"
+"en": "Thou art the door of heaven's high King,\nAnd the shining gate of light:\nfor the life given through the Virgin,\nye redeemed nations, give applause."
 }
 },
 {
 "prayer": {
 "la": "Gloria tibi Domine,\nQui natus es de Virgine,\nCum Patre et sancto Spiritu,\nIn sempiterna saecula.\nAmen.",
-"en": "Glory be to thee, O Lord,\nwho wast born of the Virgin,\nAll glory, as is ever meet,\nfor everlasting ages.\nAmen."
+"en": "Glory be to thee, O Lord,\nwho wast born of the Virgin,\nwith the Father and the Holy Ghost,\nfor everlasting ages.\nAmen."
 }
 },
 {

@@ -42,7 +42,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Venite, exsultemus Domino, iubilemus Deo salutari nostro.\nPraeoccupemus faciem eius in confessione, et in psalmis iubilemus ei.\nAve Maria\nQuoniam Deus magnus Dominus, et rex magnus super omnes deos, quoniam non repellit Dominus plebem suam, quia in manu eius sunt omnes fines terrae, et altitudines montium ipse conspicit.\nDominus tecum.\nQuoniam ipsius est mare, et ipse fecit illud, et aridam fundaverunt manus eius. Venite, adoremus et procidamus ante Deum, ploremus coram Domino qui fecit nos, quia ipse est Dominus Deus noster; nos autem populus eius, et oves pascuae eius.\nAve Maria.\nHodie, si vocem eius audieritis, nolite obdurare corda vestra, sicut in exacerbatione, secundum diem tentationis in deserto, ubi tentaverunt me patres vestri, probaverunt et viderunt opera mea.\nDominus tecum.\nQuadraginta annis proximus fui generationi huic, et dixi: Semper hi errant corde. Ipsi vero non cognoverunt vias meas, quibus iuravi in ira mea: Si introibunt in requiem meam.\nAve Maria, gratia plena, Dominus tecum.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat.\nDominus tecum.\nAve Maria, gratia plena, Dominus tecum.",
-"en": "Come let us praise the Lord with joy: let us joyfully sing to God our saviour.\nLet us come before his presence with thanksgiving; and make a joyful noise to him with psalms.\nHail Mary\nFor the Lord is a great God, and a great King above all gods. = For the Lord will not cast off his people: for in his hand are all the ends of the earth, and the heights of the mountains are his.\nThe Lord is with thee.\nFor the sea is his, and he made it: and his hands formed the dry land. /:(genuflect):/ Come let us adore and fall down: and weep before the Lord that made us: For he is the Lord our God: and we are the people of his pasture and the sheep of his hand.\nHail Mary\nToday if you shall hear his voice, harden not your hearts: ^ As in the provocation, according to the day of temptation in the wilderness: where your fathers tempted me, they proved me, and saw my works.\nThe Lord is with thee.\nForty years long was I offended with that generation, and I said: These always err in heart. And these men have not known my ways: so I swore in my wrath that they shall not enter into my rest.\nHail, Mary, full of grace, the Lord is with thee.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was.\nThe Lord is with thee.\nHail, Mary, full of grace, the Lord is with thee."
+"en": "Come let us praise the Lord with joy: let us joyfully sing to God our saviour.\nLet us come before his presence with thanksgiving; and make a joyful noise to him with psalms.\nHail Mary\nFor the Lord is a great God, and a great King above all gods. For the Lord will not cast off his people: for in his hand are all the ends of the earth, and the heights of the mountains are his.\nThe Lord is with thee.\nFor the sea is his, and he made it: and his hands formed the dry land. (Here all kneel.) Come let us adore and fall down: and weep before the Lord that made us: For he is the Lord our God: and we are the people of his pasture and the sheep of his hand.\nHail Mary\nToday if you shall hear his voice, harden not your hearts: As in the provocation, according to the day of temptation in the wilderness: where your fathers tempted me, they proved me, and saw my works.\nThe Lord is with thee.\nForty years long was I offended with that generation, and I said: These always err in heart. And these men have not known my ways: so I swore in my wrath that they shall not enter into my rest.\nHail, Mary, full of grace, the Lord is with thee.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was.\nThe Lord is with thee.\nHail, Mary, full of grace, the Lord is with thee."
 }
 },
 {
@@ -72,7 +72,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Gloria tibi, Domine,\nqui natus es de Virgine,\ncum Patre et Sancto Spiritu\nin sempiterna saecula. Amen.",
-"en": "Glory be to thee, O Lord,\nwho wast born of the Virgin,\nAll glory, as is ever meet,\nfor everlasting ages. Amen."
+"en": "Glory be to thee, O Lord,\nwho wast born of the Virgin,\nwith the Father and the Holy Ghost,\nfor everlasting ages. Amen."
 }
 },
 {
@@ -150,8 +150,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Alma Virgo virginum, intercede pro nobis ad Dominum.",
-"nt": true,
-"en": "Alma Virgo virginum, intercede pro nobis ad Dominum."
+"en": "Loving Virgin of virgins, intercede for us with the Lord."
 }
 },
 {
@@ -175,7 +174,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Sancta et immaculata virginitas,\nquibus te laudibus referam nescio.\nQuia quem caeli capere non poterant,\ntuo gremio contulisti.",
-"en": "O how holy and how spotless is thy virginity; I am too dull to praise thee:\n\nFor thou hast borne in thy breast Him Whom the heavens cannot contain.\n"
+"en": "Holy and spotless virginity,\nwith what praises to extol thee I know not:\nfor him whom the heavens could not contain\nthou didst bear in thy lap."
 }
 },
 {
@@ -205,8 +204,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ora mente pia pro nobis, Virgo Maria. Amen.",
-"nt": true,
-"en": "Ora mente pia pro nobis, Virgo Maria. Amen."
+"en": "Pray for us with loving heart, O Virgin Mary. Amen."
 }
 },
 {
@@ -218,8 +216,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Sancta Maria, piarum piissima,\nintercede pro nobis, sanctarum sanctissima,\nut per te, Virgo, nostra sumat precamina\nqui pro nobis ex te natus regnat super aethera,\nut sua caritate nostra deleantur peccamina.\nTu autem, Domine, et cetera.",
-"nt": true,
-"en": "Sancta Maria, piarum piissima,\nintercede pro nobis, sanctarum sanctissima,\nut per te, Virgo, nostra sumat precamina\nqui pro nobis ex te natus regnat super aethera,\nut sua caritate nostra deleantur peccamina.\nTu autem, Domine, et cetera."
+"en": "Holy Mary, most loving of the loving,\nintercede for us, most holy of the holy,\nthat through thee, O Virgin, he may receive our prayers\nwho, born of thee for us, reigns above the heavens,\nthat by his love our sins may be blotted out.\nBut thou, O Lord, etc."
 }
 },
 {
@@ -231,7 +228,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Beata es, Virgo Maria,\nquae Dominum portasti creatorem mundi.\nGenuisti qui te fecit,\net in aeternum permanes virgo.\nAve Maria, gratia plena, Dominus tecum.\nGenuisti.",
-"en": "Blessed art thou, O Virgin Mary, who hast carried the Lord, the Maker of the world.\n\nThou hast borne Him Who created thee, and thou abidest a virgin for ever.\n\nHail, Mary, full of grace, the Lord is with thee.\nThou didst bring him forth"
+"en": "Blessed art thou, O Virgin Mary,\nwho didst bear the Lord, the Creator of the world.\nThou didst bring forth him who made thee,\nand thou remainest a virgin for ever.\nHail, Mary, full of grace, the Lord is with thee.\nThou didst bring forth…"
 }
 },
 {
@@ -249,8 +246,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Sancta Dei Genetrix sit nobis auxiliatrix. Amen.",
-"nt": true,
-"en": "Sancta Dei Genetrix sit nobis auxiliatrix. Amen."
+"en": "May the holy Mother of God be our helper. Amen."
 }
 },
 {
@@ -274,7 +270,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Felix namque es sacra Virgo Maria,\net omni laude dignissima,\nquia ex te ortus est sol iustitiae, Christus Deus noster.",
-"en": "O Holy Virgin Mary, happy indeed art thou, and right worthy of all praise\n\nFor out of thee rose the Sun of righteousness, even Christ our God."
+"en": "For happy art thou, O holy Virgin Mary,\nand most worthy of all praise,\nfor from thee arose the Sun of justice, Christ our God."
 }
 },
 {
@@ -304,7 +300,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Te Deum laudamus: te Dominum confitemur.\nTe aeternum Patrem omnis terra veneratur.\nTibi omnes Angeli, tibi caeli et universae potestates.\nTibi Cherubim et Seraphim incessabili voce proclamant:\nSanctus, Sanctus, Sanctus Dominus Deus Sabaoth.\nPleni sunt caeli et terra maiestatis gloriae tuae.\nTe gloriosus Apostolorum chorus,\nTe Prophetarum laudabilis numerus,\nTe Martyrum candidatus laudat exercitus.\nTe per orbem terrarum sancta confitetur Ecclesia,\nPatrem immensae maiestatis,\nVenerandum tuum verum et unicum Filium,\nSanctum quoque Paraclitum Spiritum.\nTu Rex gloriae Christe.\nTu Patris sempiternus es Filius.\nTu ad liberandum suscepturus hominem non horruisti Virginis uterum.\nTu devicto mortis aculeo, aperuisti credentibus regna caelorum.\nTu ad dexteram Dei sedes, in gloria Patris.\nJudex crederis esse venturus.\nTe ergo quaesumus tuis famulis subveni, quos pretioso sanguine redemisti.\nAeterna fac cum sanctis tuis in gloria numerari.\nSalvum fac populum tuum Domine: et benedic hereditati tuae.\nEt rege eos, et extolle illos usque in aeternum.\nPer singulos dies benedicimus te.\nEt laudamus nomen tuum in saeculum, et in saeculum saeculi.\nDignare Domine die isto sine peccato nos custodire.\nMiserere nostri Domine, miserere nostri.\nFiat misericordia tua Domine super nos: quemadmodum speravimus in te.\nIn te Domine speravi: non confundar in aeternum.",
-"en": "We praise thee, O God we acknowledge thee to be the Lord.\nAll the earth doth worship thee the Father everlasting.\nTo thee all Angels cry aloud the Heavens, and all the Powers therein.\nTo thee Cherubim and Seraphim continually do cry,\nHoly, Holy, Holy, Lord God of Sabaoth;\nHeaven and earth are full of the Majesty of thy glory.\nThe glorious company of the Apostles praise thee.\nThe goodly fellowship of the Prophets praise thee.\nThe noble army of Martyrs praise thee.\nThe holy Church throughout all the world doth acknowledge thee;\nThe Father, of an infinite Majesty;\nThine honourable, true, and only Son;\nAlso the Holy Ghost, the Comforter.\nThou art the King of Glory, O Christ.\nThou art the everlasting Son of the Father.\nWhen thou tookest upon thee to deliver man, thou didst not abhor the Virgin's womb.\nWhen thou hadst overcome the sharpness of death, thou didst open the Kingdom of Heaven to all believers.\nThou sittest at the right hand of God, in the glory of the Father.\nWe believe that thou shalt come to be our Judge.\nWe therefore pray thee, help thy servants. Whom thou hast redeemed with thy precious blood.\nWe therefore pray thee, help thy servants whom thou hast redeemed with thy precious blood.\nSave, O Lord, thy people, and bless thy inheritance:\nGovern them, and lift them up for ever.\nDay by day we bless thee.\nAnd we worship thy Name ever, world without end.\nVouchsafe, O Lord, to keep us this day without sin.\nHave mercy on us, O Lord, have mercy on us:\nLet thy mercy, O Lord, be upon us, as we have hoped in thee.\nIn thee, O Lord, have I hoped, let me never be confounded:"
+"en": "We praise thee, O God we acknowledge thee to be the Lord.\nAll the earth doth worship thee the Father everlasting.\nTo thee all Angels cry aloud the Heavens, and all the Powers therein.\nTo thee Cherubim and Seraphim continually do cry,\nHoly, Holy, Holy, Lord God of Sabaoth;\nHeaven and earth are full of the Majesty of thy glory.\nThe glorious company of the Apostles praise thee.\nThe goodly fellowship of the Prophets praise thee.\nThe noble army of Martyrs praise thee.\nThe holy Church throughout all the world doth acknowledge thee;\nThe Father, of an infinite Majesty;\nThine honourable, true, and only Son;\nAlso the Holy Ghost, the Comforter.\nThou art the King of Glory, O Christ.\nThou art the everlasting Son of the Father.\nWhen thou tookest upon thee to deliver man, thou didst not abhor the Virgin's womb.\nWhen thou hadst overcome the sharpness of death, thou didst open the Kingdom of Heaven to all believers.\nThou sittest at the right hand of God, in the glory of the Father.\nWe believe that thou shalt come to be our Judge.\nWe therefore pray thee, help thy servants. Whom thou hast redeemed with thy precious blood.\nMake them to be numbered with thy Saints in glory everlasting.\nSave, O Lord, thy people, and bless thy inheritance:\nGovern them, and lift them up for ever.\nDay by day we bless thee.\nAnd we worship thy Name ever, world without end.\nVouchsafe, O Lord, to keep us this day without sin.\nHave mercy on us, O Lord, have mercy on us:\nLet thy mercy, O Lord, be upon us, as we have hoped in thee.\nIn thee, O Lord, have I hoped, let me never be confounded:"
 }
 },
 {
@@ -337,8 +333,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. O admirabile.",
-"nt": true,
-"en": "Ant. O admirabile."
+"en": "Ant. O wondrous exchange…"
 }
 },
 {
@@ -440,7 +435,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. O admirabile commercium: Creator generis humani animatum corpus sumens de Virgine nasci dignatus est,\net procedens homo sine semine, largitus est nobis suam deitatem.",
-"en": "O wondrous interchange! the Creator of mankind, taking upon him a living body, vouchsafed to be born of a pure Virgin: and by his Humanity, which was begotten in no earthly wise, hath made us partakers of his Divinity.\n"
+"en": "Ant. O wondrous exchange! the Creator of mankind, taking a living body, vouchsafed to be born of a Virgin:\nand coming forth as man without seed, he has bestowed on us his Godhead."
 }
 },
 {
@@ -464,26 +459,25 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "O gloriosa domina\nexcelsa supra sydera,\nqui te creavit provide\nlactasti sacro ubere.",
-"nt": true,
-"en": "O gloriosa domina\nexcelsa supra sydera,\nqui te creavit provide\nlactasti sacro ubere."
+"en": "O glorious Lady,\nraised high above the stars,\nhim who wisely made thee\nthou didst feed at thy holy breast."
 }
 },
 {
 "prayer": {
 "la": "Quod Eva tristis abstulit\ntu reddis almo germine,\nintrent ut astra flebiles,\ncaeli fenestra facta es.",
-"en": "What sorrowing Eve took away\nThe bliss once lost through hapless Eve;\nAnd heaven to mortals open lies\nThou art become the window of heaven."
+"en": "What sorrowing Eve took away\nthou givest back through thy loving offspring;\nthat those who mourn may enter the stars,\nthou art become the window of heaven."
 }
 },
 {
 "prayer": {
 "la": "Tu regis alti ianua et\nporta lucis fulgida,\nvitam datam per Virginem,\ngentes redemptae plaudite.",
-"en": "Thou art the gate of the high King and\nthe shining door of light,\nLife through a Virgin is restored;\nYe ransomed nations, praise the Lord!"
+"en": "Thou art the gate of the high King\nand the shining door of light;\nfor the life given through the Virgin,\nye redeemed nations, give applause."
 }
 },
 {
 "prayer": {
 "la": "Gloria tibi, Domine,\nqui natus es de Virgine,\ncum Patre et Sancto Spiritu\nin sempiterna saecula. Amen.",
-"en": "Glory be to thee, O Lord,\nwho wast born of the Virgin,\nAll glory, as is ever meet,\nfor everlasting ages. Amen."
+"en": "Glory be to thee, O Lord,\nwho wast born of the Virgin,\nwith the Father and the Holy Ghost,\nfor everlasting ages. Amen."
 }
 },
 {
@@ -513,14 +507,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. O gloriosa Dei Genitrix.",
-"nt": true,
-"en": "Ant. O gloriosa Dei Genitrix."
-}
-},
-{
-"h": {
-"la": "Canticum Zachariae (Luc. 1)",
-"en": "Canticle of Zachary (Luke 1)"
+"en": "Ant. O glorious Mother of God…"
 }
 },
 {
@@ -538,8 +525,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. O gloriosa Dei Genitrix, Virgo semper Maria, quae Dominum omnium meruisti portare,\nRegem Angelorum sola Virgo lactare; nostri, quaesumus, pia, memorare,\net pro nobis Christum deprecare: ut tuis suffulti patrociniis ad caelestia regna mereamur pervenire.",
-"nt": true,
-"en": "Ant. O gloriosa Dei Genitrix, Virgo semper Maria, quae Dominum omnium meruisti portare,\nRegem Angelorum sola Virgo lactare; nostri, quaesumus, pia, memorare,\net pro nobis Christum deprecare: ut tuis suffulti patrociniis ad caelestia regna mereamur pervenire."
+"en": "Ant. O glorious Mother of God, Mary ever Virgin, who wast found worthy to bear the Lord of all,\nand, Virgin alone, to nurse the King of Angels: be mindful of us, we beseech thee, O loving one,\nand pray Christ for us: that, upheld by thy patronage, we may be found worthy to come to the heavenly kingdom."
 }
 },
 {
@@ -569,7 +555,7 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancto Spiritu",
-"en": "Of St Spiritu"
+"en": "Of the Holy Ghost"
 }
 },
 {
@@ -593,7 +579,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Oremus,\nDeus, qui corda fidelium Sancti Spiritus illustratione docuisti,\nda nobis in eodem Spiritu recta sapere, et de eius semper consolatione gaudere. Per.",
-"en": "Let us pray.\nO God, unto Whom each heart is open, to Whom each desire speaks and from Whom no secret lies hidden, cleanse the thoughts of our hearts by the infusion of the Holy Spirit, that we may be found worthy to perfectly love and fittingly praise You.\n"
+"en": "Let us pray.\nO God, who didst teach the hearts of the faithful by the light of the Holy Spirit,\ngrant us by the same Spirit to relish what is right, and evermore to rejoice in his consolation. Through."
 }
 },
 {
@@ -629,13 +615,13 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancta Cruce",
-"en": "Of St Cruce"
+"en": "Of the Holy Cross"
 }
 },
 {
 "prayer": {
 "la": "Nos autem gloriari oportet in cruce Domini nostri Iesu Christi.",
-"en": "But us it behoveth to glory in the Cross of our Lord Jesus Christ. (Alleluia.)"
+"en": "But it behoves us to glory in the Cross of our Lord Jesus Christ."
 }
 },
 {
@@ -659,7 +645,7 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancto Michaele Archangelo",
-"en": "Of St Michaele Archangelo"
+"en": "Of St Michael the Archangel"
 }
 },
 {
@@ -701,7 +687,7 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancto Ioanne Baptista",
-"en": "Of St Ioanne Baptista"
+"en": "Of St John the Baptist"
 }
 },
 {
@@ -731,7 +717,7 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancto Petro Apostolo",
-"en": "Of St Petro Apostolo"
+"en": "Of St Peter the Apostle"
 }
 },
 {
@@ -761,7 +747,7 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancto Paulo Apostolo",
-"en": "Of St Paulo Apostolo"
+"en": "Of St Paul the Apostle"
 }
 },
 {
@@ -791,7 +777,7 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancto Andrea Apostolo",
-"en": "Of St Andrea Apostolo"
+"en": "Of St Andrew the Apostle"
 }
 },
 {
@@ -809,8 +795,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dilexit Andream Dominus.",
-"nt": true,
-"en": "Dilexit Andream Dominus."
+"en": "The Lord loved Andrew."
 }
 },
 {
@@ -822,8 +807,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "In odorem suavitatis.",
-"nt": true,
-"en": "In odorem suavitatis."
+"en": "For an odour of sweetness."
 }
 },
 {
@@ -835,7 +819,7 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancto Ioanne Apostolo et Evangelista",
-"en": "Of St Ioanne Apostolo et Evangelista"
+"en": "Of St John the Apostle and Evangelist"
 }
 },
 {
@@ -853,8 +837,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Valde honorandus est beatus Ioannes Evangelista, qui supra pectus Domini in coena recubuit.",
-"nt": true,
-"en": "Valde honorandus est beatus Ioannes Evangelista, qui supra pectus Domini in coena recubuit."
+"en": "Greatly to be honoured is blessed John the Evangelist, who leaned on the Lord's breast at the supper."
 }
 },
 {
@@ -866,7 +849,7 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancto Iacobo Apostolo",
-"en": "Of St Iacobo Apostolo"
+"en": "Of St James the Apostle"
 }
 },
 {
@@ -908,14 +891,13 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancto Bartholomaeo Apostolo",
-"en": "Of St Bartholomaeo Apostolo"
+"en": "Of St Bartholomew the Apostle"
 }
 },
 {
 "prayer": {
 "la": "Ant. Vox sancti Bartholomaei Apostoli quasi tuba vehemens est; ambulant cum eo Angeli Dei.",
-"nt": true,
-"en": "Ant. Vox sancti Bartholomaei Apostoli quasi tuba vehemens est; ambulant cum eo Angeli Dei."
+"en": "Ant. The voice of the holy Apostle Bartholomew is like a mighty trumpet; the Angels of God walk with him."
 }
 },
 {
@@ -981,14 +963,13 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancto Stephano",
-"en": "Of St Stephano"
+"en": "Of St Stephen"
 }
 },
 {
 "prayer": {
 "la": "Ant. Stephanus vidit caelos apertos, vidit et introivit: beatus homo cui caeli patebunt.",
-"nt": true,
-"en": "Ant. Stephanus vidit caelos apertos, vidit et introivit: beatus homo cui caeli patebunt."
+"en": "Ant. Stephen saw the heavens opened, he saw and entered in: blessed is the man to whom the heavens lie open."
 }
 },
 {
@@ -1012,7 +993,7 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancto Laurentio",
-"en": "Of St Laurentio"
+"en": "Of St Lawrence"
 }
 },
 {
@@ -1054,14 +1035,13 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancto Thoma Cantuariensi",
-"en": "Of St Thoma Cantuariensi"
+"en": "Of St Thomas of Canterbury"
 }
 },
 {
 "prayer": {
 "la": "Tu per Thomae sanguinem, quem pro te impendit, fac nos, Christe, scandere quo Thomas ascendit.",
-"nt": true,
-"en": "Tu per Thomae sanguinem, quem pro te impendit, fac nos, Christe, scandere quo Thomas ascendit."
+"en": "By the blood of Thomas, which he shed for thee, make us, O Christ, to climb where Thomas has ascended."
 }
 },
 {
@@ -1085,14 +1065,13 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancto Blasio",
-"en": "Of St Blasio"
+"en": "Of St Blaise"
 }
 },
 {
 "prayer": {
 "la": "Iste est qui pro lege Dei sui morti se tradidit, et non dubitavit mori;\nab iniquis interfectus est, et in aeternum vivit cum Christo: Agnum secutus est et invenit palmam.",
-"nt": true,
-"en": "Iste est qui pro lege Dei sui morti se tradidit, et non dubitavit mori;\nab iniquis interfectus est, et in aeternum vivit cum Christo: Agnum secutus est et invenit palmam."
+"en": "This is he who for the law of his God gave himself up to death, and did not fear to die;\nhe was slain by the wicked, and lives for ever with Christ: he followed the Lamb and found the palm."
 }
 },
 {
@@ -1116,14 +1095,13 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancto Christoforo",
-"en": "Of St Christoforo"
+"en": "Of St Christopher"
 }
 },
 {
 "prayer": {
 "la": "Ant. Duodenis cubitis similis gigas; corde tamen humilis,\nsequitur infantes: facie terribilis terruit malignos, intus amicabilis allexit benignos.",
-"nt": true,
-"en": "Ant. Duodenis cubitis similis gigas; corde tamen humilis,\nsequitur infantes: facie terribilis terruit malignos, intus amicabilis allexit benignos."
+"en": "Ant. Like a giant twelve cubits tall, yet humble of heart,\nhe follows the little ones: fearsome of face, he frightened the wicked; kindly within, he drew the good to him."
 }
 },
 {
@@ -1135,8 +1113,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Gloriosus animus beati Christofori.",
-"nt": true,
-"en": "Gloriosus animus beati Christofori."
+"en": "Glorious is the spirit of blessed Christopher."
 }
 },
 {
@@ -1148,8 +1125,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Se noluit subicere nisi meliori.",
-"nt": true,
-"en": "Se noluit subicere nisi meliori."
+"en": "He would serve none but the greater."
 }
 },
 {
@@ -1161,14 +1137,13 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancto Edmundo",
-"en": "Of St Edmundo"
+"en": "Of St Edmund"
 }
 },
 {
 "prayer": {
 "la": "Ant. Ave Rex gentis Anglorum, miles Regis Angelorum;\no Edmunde, flos Martyrum, velut rosa vel lilium,\nfunde preces ad Dominum pro salute fidelium.",
-"nt": true,
-"en": "Ant. Ave Rex gentis Anglorum, miles Regis Angelorum;\no Edmunde, flos Martyrum, velut rosa vel lilium,\nfunde preces ad Dominum pro salute fidelium."
+"en": "Ant. Hail, King of the English people, soldier of the King of Angels;\nO Edmund, flower of Martyrs, like the rose or the lily,\npour forth prayers to the Lord for the salvation of the faithful."
 }
 },
 {
@@ -1192,14 +1167,13 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancto Georgio",
-"en": "Of St Georgio"
+"en": "Of St George"
 }
 },
 {
 "prayer": {
 "la": "Ant. Qui vult venire post me, dicit Dominus, abneget semetipsum, et tollat crucem suam, et sequatur me.",
-"nt": true,
-"en": "Ant. Qui vult venire post me, dicit Dominus, abneget semetipsum, et tollat crucem suam, et sequatur me."
+"en": "Ant. If any man will come after me, says the Lord, let him deny himself, and take up his cross, and follow me."
 }
 },
 {
@@ -1217,7 +1191,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Oremus,\nDeus, qui nos beati Georgii Martyris tui meritis et intercessione laetificas,\nconcede propitius, ut cuius beneficia poscimus, dono tuae gratiae consequamur. Per Christum.",
-"en": "Let us pray.\nO God, Who dost gladden us through the worthy deeds and prayers of thy blessed martyr George, mercifully grant that all they which seek thy mercy through him may effectually obtain the gift of thy grace.\n"
+"en": "Let us pray.\nO God, who gladdenest us by the merits and intercession of blessed George thy Martyr,\nmercifully grant that we who seek thy benefits through him may obtain them by the gift of thy grace. Through Christ."
 }
 },
 {
@@ -1229,8 +1203,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Martyres Dei Domino benedicite in aeternum.",
-"nt": true,
-"en": "Ant. Martyres Dei Domino benedicite in aeternum."
+"en": "Ant. Ye Martyrs of God, bless the Lord for ever."
 }
 },
 {
@@ -1242,27 +1215,25 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Exultent iusti in conspectu Dei, et delectentur in laetitia.",
-"nt": true,
-"en": "Exultent iusti in conspectu Dei, et delectentur in laetitia."
+"en": "Let the just rejoice in the sight of God, and be delighted with gladness."
 }
 },
 {
 "prayer": {
 "la": "Oremus,\nPraesta, quaesumus, omnipotens Deus, ut qui gloriosos Martyres tuos fortes in sua confessione cognovimus,\nipsos pios apud te in nostra intercessione sentiamus. Per.",
-"en": "Let us pray.\nGrant, we beseech thee, O Almighty God, that we who know thy glorious witnesses to have been in their testifying leal toward thee, may feel, now that they are with thee, that they are in their prayers pitiful towards us.\n"
+"en": "Let us pray.\nGrant, we beseech thee, almighty God, that we who have known thy glorious Martyrs to be steadfast in confessing thee,\nmay feel them kindly pleading for us before thee. Through."
 }
 },
 {
 "h": {
 "la": "De Sancto Germano",
-"en": "Of St Germano"
+"en": "Of St Germanus"
 }
 },
 {
 "prayer": {
 "la": "Ant. Sancte Germane, Christi Confessor, audi rogantes servulos,\net impetratam nobis caelitus tu defer indulgentiam.",
-"nt": true,
-"en": "Ant. Sancte Germane, Christi Confessor, audi rogantes servulos,\nAnd bring us the pardon thou hast won from heaven."
+"en": "Ant. Saint Germanus, Confessor of Christ, hear thy servants who pray to thee,\nAnd bring us the pardon thou hast won from heaven."
 }
 },
 {
@@ -1286,14 +1257,13 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancto Nicholao",
-"en": "Of St Nicholao"
+"en": "Of St Nicholas"
 }
 },
 {
 "prayer": {
 "la": "Beatus Nicholaus adhuc puerulus multo ieiunio macerabat corpus.",
-"nt": true,
-"en": "Beatus Nicholaus adhuc puerulus multo ieiunio macerabat corpus."
+"en": "Blessed Nicholas, while still a little boy, subdued his body with much fasting."
 }
 },
 {
@@ -1305,8 +1275,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ora pro nobis, beate Nicholae.\nUt digni efficiamur.",
-"nt": true,
-"en": "Ora pro nobis, beate Nicholae.\nUt digni efficiamur."
+"en": "Pray for us, blessed Nicholas.\nThat we may be made worthy."
 }
 },
 {
@@ -1318,14 +1287,13 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancto Martino",
-"en": "Of St Martino"
+"en": "Of St Martin"
 }
 },
 {
 "prayer": {
 "la": "Ant. O Martine, o pie, quam pium est gaudere de te!\nO Martine, Prophetis compar, Apostolis consortus,\nPresulum gemma fide et meritis, egregie pietate, misericordia et caritate ineffabilis:\nsuccurre nobis nunc et ante Deum.",
-"nt": true,
-"en": "Ant. O Martine, o pie, quam pium est gaudere de te!\nO Martine, Prophetis compar, Apostolis consortus,\nPresulum gemma fide et meritis, egregie pietate, misericordia et caritate ineffabilis:\nsuccurre nobis nunc et ante Deum."
+"en": "Ant. O Martin, O loving one, how holy a thing it is to rejoice in thee!\nO Martin, equal of the Prophets, companion of the Apostles,\njewel of bishops in faith and merits, excellent in kindness, beyond words in mercy and charity:\nhelp us now and before God."
 }
 },
 {
@@ -1349,14 +1317,13 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancto Ioanne Beverlacensi",
-"en": "Of St Ioanne Beverlacensi"
+"en": "Of St John of Beverley"
 }
 },
 {
 "prayer": {
 "la": "Ant. Inclite doctor, ave; praeceptor idonee, salve.\nTu lumen caecis, tu das vestigia claudis, solamen mestis;\nprecibus pia vota rependis. O Presul pie Ioannes, nobis miserere.",
-"nt": true,
-"en": "Ant. Inclite doctor, ave; praeceptor idonee, salve.\nTu lumen caecis, tu das vestigia claudis, solamen mestis;\nprecibus pia vota rependis. O Presul pie Ioannes, nobis miserere."
+"en": "Ant. Hail, renowned teacher; hail, worthy master.\nThou art light to the blind, thou givest steps to the lame, comfort to the sorrowful;\nthou answerest loving vows with thy prayers. O loving Bishop John, have mercy on us."
 }
 },
 {
@@ -1380,14 +1347,13 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancto Willelmo",
-"en": "Of St Willelmo"
+"en": "Of St William"
 }
 },
 {
 "prayer": {
 "la": "Ant. O Willelme, Pastor bone, cleri Pater et Patrone mundi,\nnobis in agone confer opem, et depone vitae sordes,\net corona caelestis da gaudia.",
-"nt": true,
-"en": "Ant. O Willelme, Pastor bone, cleri Pater et Patrone mundi,\nnobis in agone confer opem, et depone vitae sordes,\net corona caelestis da gaudia."
+"en": "Ant. O William, good Shepherd, Father of the clergy and patron of the world,\nbring us help in our struggle, and take away the stains of our life,\nand give us the joys of the heavenly crown."
 }
 },
 {
@@ -1399,8 +1365,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Magnificavit eum in conspectu regum,\net dedit illi coronam gloriae.",
-"nt": true,
-"en": "Magnificavit eum in conspectu regum,\net dedit illi coronam gloriae."
+"en": "He magnified him in the sight of kings,\nand gave him a crown of glory."
 }
 },
 {
@@ -1412,14 +1377,13 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancto Leonardo",
-"en": "Of St Leonardo"
+"en": "Of St Leonard"
 }
 },
 {
 "prayer": {
 "la": "Ant. O vir misericordiae, Leonarde sanctissime,\nassis nobis per omnia, optinendo salubria.",
-"nt": true,
-"en": "Ant. O vir misericordiae, Leonarde sanctissime,\nassis nobis per omnia, optinendo salubria."
+"en": "Ant. O man of mercy, most holy Leonard,\nstand by us in all things, obtaining for us what is for our good."
 }
 },
 {
@@ -1449,8 +1413,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Sint lumbi nostri praecincti, et lucernae ardentes in manibus nostris.",
-"nt": true,
-"en": "Sint lumbi nostri praecincti, et lucernae ardentes in manibus nostris."
+"en": "Let our loins be girt, and lamps burning in our hands."
 }
 },
 {
@@ -1474,14 +1437,13 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancta Anna",
-"en": "Of St Anna"
+"en": "Of St Anne"
 }
 },
 {
 "prayer": {
 "la": "Ant. Anna, parens sublimis Domini, quae est Mater misericordiae,\ngemma nitens caelestis curiae, te laudamus amore filiae.",
-"nt": true,
-"en": "Ant. Anna, parens sublimis Domini, quae est Mater misericordiae,\ngemma nitens caelestis curiae, te laudamus amore filiae."
+"en": "Ant. Anne, exalted forebear of the Lord, who art a mother of mercy,\nshining jewel of the heavenly court, we praise thee for love of thy daughter."
 }
 },
 {
@@ -1493,8 +1455,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ora pro nobis, beata Anna.\nUt digni efficiamur.",
-"nt": true,
-"en": "Ora pro nobis, beata Anna.\nUt digni efficiamur."
+"en": "Pray for us, blessed Anne.\nThat we may be made worthy."
 }
 },
 {
@@ -1506,14 +1467,13 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancta Maria Magdalena",
-"en": "Of St Maria Magdalena"
+"en": "Of St Mary Magdalen"
 }
 },
 {
 "prayer": {
 "la": "Ant. Maria Magdalena unxit pedes Iesu,\net extersit capillis suis, et domus impleta est ex odore unguenti.",
-"nt": true,
-"en": "Ant. Maria Magdalena unxit pedes Iesu,\net extersit capillis suis, et domus impleta est ex odore unguenti."
+"en": "Ant. Mary Magdalen anointed the feet of Jesus,\nand wiped them with her hair; and the house was filled with the odour of the ointment."
 }
 },
 {
@@ -1525,8 +1485,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dimissa sunt ei peccata multa,\nquoniam dilexit multum.",
-"nt": true,
-"en": "Dimissa sunt ei peccata multa,\nquoniam dilexit multum."
+"en": "Many sins are forgiven her,\nbecause she hath loved much."
 }
 },
 {
@@ -1538,14 +1497,13 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancta Katherina",
-"en": "Of St Katherina"
+"en": "Of St Katherine"
 }
 },
 {
 "prayer": {
 "la": "Ant. Virgo sancta Katherina, Graeciae gemma, urbe Alexandria, et costi regis erat filia.",
-"nt": true,
-"en": "Ant. Virgo sancta Katherina, Graeciae gemma, urbe Alexandria, et costi regis erat filia."
+"en": "Ant. The holy Virgin Katherine, jewel of Greece, of the city of Alexandria, was the daughter of King Costus."
 }
 },
 {
@@ -1581,14 +1539,13 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancta Margareta",
-"en": "Of St Margareta"
+"en": "Of St Margaret"
 }
 },
 {
 "prayer": {
 "la": "Ant. Erat autem Margareta annorum quindecim, cum ab impio Olibrio tradebatur in carcerem.",
-"nt": true,
-"en": "Ant. Erat autem Margareta annorum quindecim, cum ab impio Olibrio tradebatur in carcerem."
+"en": "Ant. Margaret was fifteen years old when she was cast into prison by the wicked Olibrius."
 }
 },
 {
@@ -1630,8 +1587,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Ave gemma pretiosa, Virgo decens et formosa, Etheldreda Deo digna,\npia Mater et benigna, fac ut haec digne familia tua canat praeconia.",
-"nt": true,
-"en": "Ant. Ave gemma pretiosa, Virgo decens et formosa, Etheldreda Deo digna,\npia Mater et benigna, fac ut haec digne familia tua canat praeconia."
+"en": "Ant. Hail, precious jewel, comely and fair Virgin, Etheldreda, worthy of God,\nloving and kind Mother, grant that this thy household may worthily sing thy praises."
 }
 },
 {
@@ -1655,14 +1611,13 @@ export const PARVUM = [
 {
 "h": {
 "la": "De Sancta Fide",
-"en": "Of St Fide"
+"en": "Of St Faith"
 }
 },
 {
 "prayer": {
 "la": "Ant. Pulcra facie, sed pulcrior fide, in sanctitate fulgida et plena felicitate complevit dies suos alma Virgo Fides.",
-"nt": true,
-"en": "Ant. Pulcra facie, sed pulcrior fide, in sanctitate fulgida et plena felicitate complevit dies suos alma Virgo Fides."
+"en": "Ant. Fair of face, but fairer in faith, shining in holiness and full of happiness, the loving Virgin Faith completed her days."
 }
 },
 {
@@ -1692,8 +1647,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Virgines sanctae Dei, orate pro nobis, ut scelerum veniam per vos accipere mereamur.",
-"nt": true,
-"en": "Ant. Virgines sanctae Dei, orate pro nobis, ut scelerum veniam per vos accipere mereamur."
+"en": "Ant. Holy Virgins of God, pray for us, that through you we may be worthy to receive pardon for our sins."
 }
 },
 {
@@ -1723,8 +1677,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Sancti Dei omnes, intercedite pro nostra omniumque salute.",
-"nt": true,
-"en": "Ant. Sancti Dei omnes, intercedite pro nostra omniumque salute."
+"en": "Ant. All ye Saints of God, intercede for our salvation and that of all."
 }
 },
 {

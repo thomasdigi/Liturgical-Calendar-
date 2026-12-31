@@ -127,6 +127,8 @@ def fix_latin(office, s):
 def clean_en(la, en):
     """The psalm marks of Divinum Officium's English (* + † ‡ and verse numbers like (5), (4a)) where the Latin has none."""
     en = en.replace('++', '✠')  # Divinum Officium's sign of the cross
+    en = en.replace('/:(genuflect):/', '(Here all kneel.)')  # and its other marks
+    en = re.sub(r' [\^=] ', ' ', en)
     if re.search(r'[*†‡]', la):
         return en
     en = re.sub(r'^\* ', '', en)
@@ -173,6 +175,8 @@ def main():
         def walk(o):
             nonlocal n, left
             if isinstance(o, list):
+                # the book's two heading lines can name the same thing: one heading
+                o[:] = [x for i, x in enumerate(o) if not (i and isinstance(x, dict) and 'h' in x and isinstance(o[i - 1], dict) and o[i - 1].get('h') == x['h'])]
                 for x in o:
                     walk(x)
             elif isinstance(o, dict):
