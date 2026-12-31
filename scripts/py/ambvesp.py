@@ -22,9 +22,12 @@
 #   @def NAME ... @enddef, @use NAME               a named group of lines, used anywhere (in any source file)
 #   ~ as the English (of a prayer, after "--", or of an antiphon, after "|"): no English yet (the middle way,
 #     AMBROSIAN-PLAN.md): English only where Divinum Officium or Douay-Rheims give it; else the Latin, marked
-# English: Douay-Rheims for Scripture (adjusted where the Latin differs), the rest my own.
+# English: Douay-Rheims for Scripture (adjusted where the Latin differs), the rest my own; texts marked ~ get our own
+# English from scripts/py/amben-own.json (amben.fill_own) when it has them.
 # Run: python3 -I scripts/py/ambvesp.py .
-import glob, json, re, sys, unicodedata
+import glob, json, os, re, sys, unicodedata
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import amben
 
 root = sys.argv[1]
 AMB = f'{root}/web/ambrosian'
@@ -268,7 +271,7 @@ if __name__ == '__main__':
         based = any(x.strip().startswith('@base ') for x in lines)
         d = fill_names(oid, hall((build_based if based else build)([x for x in lines[1:] if not x.startswith('@hall ')], f'{f}: {oid}'), lines))
         d.insert(2 if d[:2] == v0[:2] else 0, r(f'{la}: Liber Vesperalis (Milan, 1939), {pages}.'))
-        open(f'{AMB}/{oid}.json', 'w').write(json.dumps(d, ensure_ascii=False, separators=(',', ':')))
+        open(f'{AMB}/{oid}.json', 'w').write(json.dumps(amben.fill_own(d), ensure_ascii=False, separators=(',', ':')))
     def meta(v):
         f = [x.strip() for x in v[0][0][2:].split('|')] + ['day']
         return [f[1], f[2], f[4]]
@@ -298,5 +301,5 @@ if __name__ == '__main__':
         num, end, la, en = m.groups()
         if end: la, en = la + '\n' + END[end][0], (en + '\n' + END[end][1] if en != '~' else en)
         cur[num] = {'la': la, 'en': en} if en != '~' else {'la': la, 'nt': True}
-    json.dump(orat, open(f'{AMB}/vesp-orat.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    json.dump(amben.fill_own(orat), open(f'{AMB}/vesp-orat.json', 'w'), ensure_ascii=False, separators=(',', ':'))
     print('built', len(OFFICES), 'and the prayers of', len(orat), 'saints')

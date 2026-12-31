@@ -197,7 +197,7 @@ if __name__ == '__main__':
     amben.setup()
     for src, dst in (('communia', 'comm'), ('tempore', 'temp')):
       data = build(f'scripts/ambvesp/horae-{src}.src')
-      json.dump(data, open(f'web/ambrosian/hor-{dst}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+      json.dump(amben.fill_own(data), open(f'web/ambrosian/hor-{dst}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
       for k, v in data.items():
         nt = sum(b.get('prayer', {}).get('nt', False) for h in ('tertia', 'sexta', 'nona', 'litania') for b in v.get(h, []))
         print(dst, k, 'untranslated:', nt)

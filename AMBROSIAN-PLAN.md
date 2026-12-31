@@ -113,6 +113,9 @@ draft, and I fix only what a script marks.
   differs); otherwise the source has `~` as the English, and the app repeats the Latin in grey, with the note “Lines
   in grey have no translation yet: the Latin is repeated.” A responsory with any line not found is left whole in
   Latin. The texts translated earlier keep their English.
+  31 Dec 2026: the texts left with `~` (about 1000 in the Vespers and Little Hours) now have our own English, kept
+  in `scripts/py/amben-own.json` (Latin → English) and filled in by `amben.fill_own` when ambvesp.py and ambhorc.py
+  write their files. New `~` texts stay in grey until they are added there.
 
 ### Order of work
 1. Week 1, day 1: write `ambtext.py` and `amben.py`; test them on pages already done (Christ the King, pp. 425–433),

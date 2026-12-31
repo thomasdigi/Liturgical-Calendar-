@@ -17,6 +17,27 @@ def english(la):
     return lobvm.english(la.replace('*', '').strip())
 
 
+OWN = None
+
+
+def fill_own(o):
+    """Our own English (scripts/py/amben-own.json, Latin → English) for texts the sources left without English (nt)."""
+    global OWN
+    if OWN is None:
+        import json
+        OWN = json.load(open(os.path.join(os.path.dirname(__file__), 'amben-own.json'), encoding='utf-8'))
+    if isinstance(o, dict):
+        if o.get('nt') and o.get('la') in OWN:
+            del o['nt']
+            o['en'] = OWN[o['la']]
+        for v in o.values():
+            fill_own(v)
+    elif isinstance(o, list):
+        for v in o:
+            fill_own(v)
+    return o
+
+
 def test():
     """Texts translated by hand in scripts/ambvesp/: antiphons ("A Latin | English") and prayers ("[x] Latin" with
     the English after "--"). Counts how many DO or Douay-Rheims would have given."""
