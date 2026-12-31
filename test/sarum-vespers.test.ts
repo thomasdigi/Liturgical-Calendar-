@@ -67,6 +67,8 @@ describe('Sarum Matins of the week', () => {
       expect(heads, id).toContain('Invitatorium.');
       expect(heads, id).toContain('Hymnus.');
       if (id === 'matutinae-dominica') expect(heads).toContain('Canticum Ambrosii et Augustini.');
+      expect(heads.filter((h: string) => h.startsWith('Lectio')).length, id).toBe(id === 'matutinae-dominica' ? 9 : 3);
+      expect(blocks.filter((b: any) => b.prayer && b.prayer.la.startsWith('℟. ')).length, id).toBe(id === 'matutinae-dominica' ? 9 : 3);
       for (const b of blocks.filter((b: any) => b.prayer)) {
         expect(b.prayer.en, id).toBeTruthy();
         expect(b.prayer.la.split('\n').length, id + ': ' + b.prayer.la.slice(0, 30)).toBe(b.prayer.en.split('\n').length);

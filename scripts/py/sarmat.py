@@ -289,6 +289,32 @@ SUN = [
           ('Exaltare, Domine, in virtute tua.', 'Cantabimus et psallemus virtutes tuas.', 'Be exalted, O Lord, in your strength.', 'We will sing and praise your mighty deeds.')))]),
 ]
 
+LESSONS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sarmat-lessons.json'), encoding='utf-8'))
+ROMAN_N = ['i', 'ii', 'iii', 'iiii', 'v', 'vi', 'vii', 'viii', 'ix']
+
+
+def readings(h, day, first, last):
+    """Lessons first..last (1-based) of the first week after the octave of the Epiphany (fasc. I), each with its responsory."""
+    if first == 1:
+        h.R('The lessons and responsories below are those of the first week after the octave of the Epiphany (fasc. I, cols. ccccvii–ccccxxxiv), when the Epistle to the Romans is begun. In the following weeks the Epistles of Paul are read on in order; those weeks and the other seasons are not yet in this app. English of the lessons: Douay-Rheims where Divinum Officium has it, otherwise our own; of the responsories: Divinum Officium where the Roman Breviary has the same responsory, otherwise our own.')
+    h.R('The Lord’s Prayer; the reader asks the blessing (Jube, domne, benedicere) and receives it before each lesson (the absolution and blessings are not printed here; check).')
+    items = LESSONS[day]
+    lessons = [x for x in items if 'n' in x]
+    for les in lessons[first - 1:last]:
+        k = items.index(les)
+        h.H(f'Lectio {ROMAN_N[les["n"] - 1]}.', f'Lesson {les["n"]}')
+        h.P(les['la'] + '\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.', les['en'] + '\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God.')
+        r = items[k + 1] if k + 1 < len(items) and 'r' in items[k + 1] else None
+        if r:
+            fe, ve, re_, ge = r['en']
+            la = f'℟. {r["r"]}\n℣. {r["v"]}\n℟. {r["rep"]}'
+            en = f'℟. {fe}\n℣. {ve}\n℟. {re_}'
+            if r['g']:
+                la += f'\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. {r["g"]}'
+                en += f'\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost.\n℟. {ge}'
+            h.P(la, en)
+
+
 SEASONS = ('In Advent', 'From the octave of the Epiphany to Passiontide', 'In summer (from Trinity to Advent)')
 
 
@@ -301,7 +327,7 @@ def sunday():
     h.hymn(PRIMO[0], PRIMO[1], 'From the history Domine ne in ira (after the octave of the Epiphany) to Lent:', summer=False)
     h.R('From the history Deus omnium (after Trinity) to Advent, on Sundays and weekdays, the hymn is:')
     h.P(*NOCTE)
-    for hla, hen, groups in SUN:
+    for noct, (hla, hen, groups) in enumerate(SUN):
         h.H(hla, hen)
         for ps, adv, win, sumr, vv in groups:
             h.R('The antiphon is begun before the psalms and sung whole after them.')
@@ -312,7 +338,7 @@ def sunday():
                 adv_v, other = vv
                 h.P(f'℣. {adv_v[0]}\n℟. {adv_v[1]}', f'℣. (In Advent) {adv_v[2]}\n℟. {adv_v[3]}')
                 h.P(f'℣. {other[0]}\n℟. {other[1]}', f'℣. (At other times) {other[2]}\n℟. {other[3]}')
-        h.R('Then the Lord’s Prayer, the absolution, and three lessons with their responsories, from the Proper of the Sunday (fasc. I; not yet in this app).')
+        readings(h, 'dominica', 3 * noct + 1, 3 * noct + 3)
     h.H('Canticum Ambrosii et Augustini.', 'The Song of Ambrose and Augustine (Te Deum)')
     h.R('The Te Deum is said after the last responsory, except in Advent and from Septuagesima to Easter (check).')
     h.P(*tedeum())
@@ -334,7 +360,7 @@ def feria(key, la, en, inv, half, hymn, groups, vers, note):
         h.psalms(ps)
         h.P(f'Ant. {a}', f'Ant. {e}')
     h.P(f'℣. {vers[0]}\n℟. {vers[1]}', f'℣. {vers[2]}\n℟. {vers[3]}')
-    h.R('Then the Lord’s Prayer, the absolution, and three lessons with their responsories of the weekday, from the Proper of the season (fasc. I; not yet in this app).')
+    readings(h, key, 1, 3)
     h.R('Before Lauds, on the weekdays from the history Domine ne in ira to Lent and from Deus omnium to Advent:')
     h.P('℣. Fiat misericordia tua, Domine, super nos.\n℟. Quemadmodum speravimus in te.', '℣. Let your mercy, O Lord, be upon us.\n℟. As we have hoped in you.')
     return ['matutinae-' + key, {'la': la, 'en': en}, h.o]
