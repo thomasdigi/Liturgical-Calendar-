@@ -191,7 +191,6 @@ export const AMB_PROPER = [
   ['amb-152-2', { la: "14 Feb. S. Joannis de Matha Sacerd. et Conf.", en: "14 Feb. St John of Matha, Priest and Confessor" }, L('amb-152-2')],
   ['amb-153-0', { la: "12 Feb. S. Romualdi Abbatis", en: "12 Feb. St Romuald, Abbot" }, L('amb-153-0')],
   ['amb-153', { la: "13 Feb. S. Francisci Salesii Episc., Conf. et Doct.", en: "13 Feb. St Francis de Sales, Bishop, Confessor and Doctor" }, L('amb-153')],
-  ['amb-154', { la: "14 Feb. S. Joannis de Matha", en: "14 Feb. St John of Matha" }, L('amb-154')],
   ['amb-155', { la: "22 Feb. Cathedra S. Petri Antiochiae", en: "22 Feb. St Peter’s Chair at Antioch" }, L('amb-155')],
   ['amb-156', { la: "19 Mart. S. Joseph Sponsi B. M. V.", en: "19 Mar. St Joseph, Spouse of the Blessed Virgin" }, L('amb-156')],
   ['amb-157', { la: "2 Apr. S. Francisci de Paula Conf.", en: "2 Apr. St Francis of Paola, Confessor" }, L('amb-157')],
