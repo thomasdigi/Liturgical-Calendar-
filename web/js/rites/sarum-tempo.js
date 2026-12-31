@@ -24,5 +24,6 @@ export const SARUM_TEMPO = [
   ['sar-lv-dedicatio', {"la": "Laudes et Vesperæ: Dedicatio ecclesiæ", "en": "Lauds and Vespers: the Dedication of a church"}, L('sar-lv-dedicatio')],
 ];
 export const SARUM_SANCT = [
+  ['sar-sanct-lessons', {la: 'Lectiones Sanctorum ad Matutinas', en: 'Matins lessons of the saints (Latin)'}, L('sar-sanct-lessons')],
   ['sar-sanct-collects', {la: 'Orationes Sanctorum', en: 'Collects of the saints'}, L('sar-sanct-collects')],
 ];

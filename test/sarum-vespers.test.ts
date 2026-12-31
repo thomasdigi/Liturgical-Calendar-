@@ -124,7 +124,9 @@ describe('Sarum Lauds and Vespers propers of the Proper of the Season', () => {
 
 describe('Sarum collects of the saints', () => {
   it('has about two hundred collects, each under a saint, with English', () => {
-    expect(SARUM_SANCT.map(([id]: [string]) => id)).toEqual(['sar-sanct-collects']);
+    expect(SARUM_SANCT.map(([id]: [string]) => id)).toEqual(['sar-sanct-lessons', 'sar-sanct-collects']);
+    const les = JSON.parse(readFileSync('web/sarum/sar-sanct-lessons.json', 'utf8'));
+    expect(les.filter((b: any) => b.prayer).length).toBeGreaterThan(900);
     const body = JSON.parse(readFileSync('web/sarum/sar-sanct-collects.json', 'utf8'));
     const pr = body.filter((b: any) => b.prayer);
     expect(pr.length).toBeGreaterThan(190);
