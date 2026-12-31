@@ -15,7 +15,7 @@ describe('the Little Offices of Our Lady (web/js/rites/parvum-*.js)', () => {
         expect(name.la).toMatch(/^Ad /);
         for (const b of blocks) {
           if (!b.prayer) continue;
-          if (b.prayer.nt) { expect(b.prayer.en).toBeUndefined(); continue; } // no English found: the Latin, in grey
+          if (b.prayer.nt && b.prayer.en === undefined) continue; // no English found: the Latin, in grey
           expect(b.prayer.la.split('\n')).toHaveLength(b.prayer.en.split('\n').length); // the English beside each line
           expect(b.prayer.la + b.prayer.en).not.toMatch(/\\[a-z]|\\$|\\\n|[{}]|\u0002/); // no LaTeX left
         }
@@ -24,5 +24,27 @@ describe('the Little Offices of Our Lady (web/js/rites/parvum-*.js)', () => {
   }
   it('Sarum says it has Matins and Lauds only', () => {
     expect(RITES.sarum.office.find((x: any) => x.id === 'parvum').note).toBe('Matins and Lauds only');
+  });
+  it('the Ambrosian one is in English throughout, and no Office has psalm marks, colour codes or known misprints', async () => {
+    const fs = await import('node:fs');
+    const dir = new URL('../web/js/rites/', import.meta.url);
+    for (const f of fs.readdirSync(dir).filter((x: string) => x.startsWith('parvum-'))) {
+      const { PARVUM } = await import(new URL(f, dir).href);
+      const found: any[] = [];
+      const walk = (o: any) => { if (Array.isArray(o)) o.forEach(walk); else if (o && typeof o === 'object') { if (o.prayer) found.push(o); else Object.values(o).forEach(walk); } };
+      walk(PARVUM);
+      {
+        for (const b of found) {
+          const p = b.prayer;
+          if (!p || p.en === undefined) { if (f === 'parvum-amb.js') expect(p?.nt, f).toBeFalsy(); continue; }
+          const la = p.la.split('\n'), en = p.en.split('\n');
+          la.forEach((l: string, i: number) => {
+            if (!/[*†‡]/.test(l)) expect(en[i], `${f}: ${l}`).not.toMatch(/(^|\s)[*+†‡](\s|$)|\(\d+[a-z]?\)/);
+            if (f === 'parvum-amb.js' && /[a-z]{3}/.test(l) && !/^(℟\. )?(Amen|Alleluia|Kyrie,? eleison)\.?$/i.test(l)) expect(en[i], l).not.toBe(l);
+          });
+          expect(p.la, f).not.toMatch(/textcolor|\bred[A-Z℟℣]|\beet\b|\brnea\b|misricodriae|\b[BMN] (enedictus|agnificat|unc)\b/);
+        }
+      }
+    }
   });
 });

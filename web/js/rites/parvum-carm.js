@@ -19,7 +19,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣.Ave Maria, gratia plena; Dominus tecum.\n℟.Benedicta tu in mulieribus, et benedictus fructus ventris tui.\n℣. Domine, labia ✠ ea aperies.\n℟. Et os meum annuntiabit laudem tuam.\n℣. Deus ✠ in adjutorium meum intende.\n℟. Domine, ad adjuvandum me festina.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae.",
-"en": "℣. Hail, Mary, full of grace, the Lord is with thee.\n℟. Blessed art thou among women, * and blessed is the fruit of thy womb.\n℣. O Lord, ✠ open thou my lips.\n℟. and my mouth shall declare thy praise.\n℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. As it was in the beginning, is now, * and ever shall be, world without end. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae."
+"en": "℣. Hail, Mary, full of grace, the Lord is with thee.\n℟. Blessed art thou among women, and blessed is the fruit of thy womb.\n℣. O Lord, ✠ open thou my lips.\n℟. and my mouth shall declare thy praise.\n℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost.\n℟. As it was in the beginning, is now, and ever shall be, world without end. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae."
 }
 },
 {
@@ -31,13 +31,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Ave Maria, gratia plena, Dominus tecum. (Alleluja)",
-"en": "Ant. Hail, Mary, full of grace * the Lord is with thee. (Alleluia.)"
+"en": "Ant. Hail, Mary, full of grace the Lord is with thee. (Alleluia.)"
 }
 },
 {
 "prayer": {
 "la": "Ant. Ave Maria, gratia plena, Dominus tecum.(Alleluja)",
-"en": "Ant. Hail, Mary, full of grace * the Lord is with thee. (Alleluia.)"
+"en": "Ant. Hail, Mary, full of grace the Lord is with thee. (Alleluia.)"
 }
 },
 {
@@ -49,7 +49,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Venite, exsultemus Domino, jubilemus Deo, salutari nostro: praeoccupemus faciem ejus in confessione, et in psalmis jubilemus ei.\nAve Maria, gratia plena, Dominus tecum. (Alleluja)\nQuoniam Deus magnus Dominus, et Rex magnus super omnes deos, quoniam non repellet Dominus plebem suam: quia in manu ejus sunt omnes fines terrae, et altitudines montium ipse conspicit.\nDominus tecum. (Alleluja)\nQuoniam ipsius est mare, et ipse fecit illud, et aridam fundaverunt manus ejus (genuflectitur) venite, adoremus, et procidamus ante Deum: ploremus coram Domino, qui fecit nos, quia ipse est Dominus, Deus noster; nos autem populus ejus, et oves pascuae ejus.\nAve Maria, gratia plena, Dominus tecum. (Alleluja)\nHodie, si vocem ejus audieritis, nolite obdurare corda vestra, sicut in exacerbatione secundum diem tentationis in deserto: ubi tentaverunt me patres vestri, probaverunt et viderunt opera mea.\nDominus tecum. (Alleluja)\nQuadraginta annis proximus fui generationi huic, et dixi; Semper hi errant corde, ipsi vero non cognoverunt vias meas: quibus juravi in ira mea; Si introibunt in requiem meam.\nAve Maria, gratia plena, Dominus tecum.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.\nAnt. Dominus tecum. (Alleluja)\nAnt. Ave Maria, gratia plena, Dominus tecum. (Alleluja)",
-"en": "Come let us praise the Lord with joy: + let us joyfully sing to God our saviour. *  Let us come before his presence with thanksgiving; and make a joyful noise to him with psalms.\nHail, Mary, full of grace * the Lord is with thee. (Alleluia.)\nFor the Lord is a great God, and a great King above all gods. = For the Lord will not cast off his people: for in his hand are all the ends of the earth, and the heights of the mountains are his.\nThe Lord is with thee. (Alleluia.)\nFor the sea is his, and he made it: and his hands formed the dry land. /:(genuflect):/ Come let us adore and fall down: and weep before the Lord that made us:  For he is the Lord our God: and we are the people of his pasture and the sheep of his hand.\nHail, Mary, full of grace * the Lord is with thee. (Alleluia.)\nToday if you shall hear his voice, harden not your hearts: ^ As in the provocation, according to the day of temptation in the wilderness: where your fathers tempted me, they proved me, and saw my works.\nThe Lord is with thee. (Alleluia.)\nForty years long was I offended with that generation, and I said:  These always err in heart.  And these men have not known my ways: so I swore in my wrath that they shall not enter into my rest.\nHail, Mary, full of grace, the Lord is with thee.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen.\nAnt. The Lord is with thee. (Alleluia.)\nAnt. Hail, Mary, full of grace * the Lord is with thee. (Alleluia.)"
+"en": "Come let us praise the Lord with joy: let us joyfully sing to God our saviour. Let us come before his presence with thanksgiving; and make a joyful noise to him with psalms.\nHail, Mary, full of grace the Lord is with thee. (Alleluia.)\nFor the Lord is a great God, and a great King above all gods. = For the Lord will not cast off his people: for in his hand are all the ends of the earth, and the heights of the mountains are his.\nThe Lord is with thee. (Alleluia.)\nFor the sea is his, and he made it: and his hands formed the dry land. /:(genuflect):/ Come let us adore and fall down: and weep before the Lord that made us: For he is the Lord our God: and we are the people of his pasture and the sheep of his hand.\nHail, Mary, full of grace the Lord is with thee. (Alleluia.)\nToday if you shall hear his voice, harden not your hearts: ^ As in the provocation, according to the day of temptation in the wilderness: where your fathers tempted me, they proved me, and saw my works.\nThe Lord is with thee. (Alleluia.)\nForty years long was I offended with that generation, and I said: These always err in heart. And these men have not known my ways: so I swore in my wrath that they shall not enter into my rest.\nHail, Mary, full of grace, the Lord is with thee.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen.\nAnt. The Lord is with thee. (Alleluia.)\nAnt. Hail, Mary, full of grace the Lord is with thee. (Alleluia.)"
 }
 },
 {
@@ -85,7 +85,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Gloria tibi, Domine,\nQui natus es de Virgine,\nCum Patre, et Sancto Spiritu,\nIn sempiterna saecula.\nAmen.",
-"en": "All honour, praise and glory be,\nO Jesu, Virgin-Born, to thee;\nAll glory, as is ever meet,\nAnd Holy Ghost, for evermore.\nAmen."
+"en": "Glory be to thee, O Lord,\nwho wast born of the Virgin,\nAll glory, as is ever meet,\nfor everlasting ages.\nAmen."
 }
 },
 {
@@ -127,7 +127,8 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora.",
-"nt": true
+"nt": true,
+"en": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora."
 }
 },
 {
@@ -151,7 +152,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Domine, Dominus noster, quam admirabile est nomen tuum in universa terra!\nQuoniam elevata est magnificentia tua, super caelos.\nEx ore infantium et lactentium perfecisti laudem propter inimicos tuos, ut destruas inimicum et ultorem.\nQuoniam videbo caelos tuos, opera digitorum tuorum: lunam et stellas, quae tu fundasti.\nQuid est homo quod memor es ejus? aut filius hominis, quoniam visitas eum?\nMinuisti eum paulo minus ab angelis, gloria et honore coronasti eum: et constituisti eum super opera manuum tuarum.\nomnia subjecisti sub pedibus ejus, oves et boves universas: insuper et pecora campi.\nVolucres caeli, et pisces maris, qui perambulant semitas maris.\nDomine, Dominus noster, quam admirabile est nomen tuum in universa terra!\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "O Lord our Lord, * how admirable is thy name in the whole earth!\nFor thy magnificence is elevated * above the heavens.\nOut of the mouth of infants and of sucklings thou hast perfected praise, because of thy enemies, * that thou mayst destroy the enemy and the avenger.\nFor I will behold thy heavens, the works of thy fingers: * the moon and the stars which thou hast founded.\nWhat is man that thou art mindful of him? * or the son of man that thou visitest him?\nThou hast made him a little less than the angels, † thou hast crowned him with glory and honour: * (7) and hast set him over the works of thy hands.\nThou hast subjected all things under his feet, * all sheep and oxen: moreover the beasts also of the fields.\nThe birds of the air, and the fishes of the sea, * that pass through the paths of the sea.\nO Lord our Lord, * how admirable is thy name in the whole earth!\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "O Lord our Lord, how admirable is thy name in the whole earth!\nFor thy magnificence is elevated above the heavens.\nOut of the mouth of infants and of sucklings thou hast perfected praise, because of thy enemies, that thou mayst destroy the enemy and the avenger.\nFor I will behold thy heavens, the works of thy fingers: the moon and the stars which thou hast founded.\nWhat is man that thou art mindful of him? or the son of man that thou visitest him?\nThou hast made him a little less than the angels, thou hast crowned him with glory and honour: and hast set him over the works of thy hands.\nThou hast subjected all things under his feet, all sheep and oxen: moreover the beasts also of the fields.\nThe birds of the air, and the fishes of the sea, that pass through the paths of the sea.\nO Lord our Lord, how admirable is thy name in the whole earth!\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -163,7 +164,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Caeli enarrant gloriam Dei: et opera manuum ejus annuntiat firmamentum.\nDies diei eructat verbum, et nox nocti indicat scientiam.\nNon sunt loquelae, neque sermones, quorum non audiantur voces eorum.\nIn omnem terram exivit sonus eorum: et in fines orbis terrae verba eorum.\nIn sole posuit tabernaculum suum: et ipse tamquam sponsus procedens de thalamo suo:\nExsultavit ut gigas ad currendam viam, a summo caelo egressio ejus:\nEt occursus ejus usque ad summum ejus: nec est qui se abscondat a calore ejus.\nLex Domini immaculata, convertens animas: testimonium Domini fidele, sapientiam praestans parvulis.\nJustitiae Domini rectae, laetificantes corda: praeceptum Domini lucidum, illuminans oculos.\nTimor Domini sanctus, permanens in saeculum saeculi: judicia Domini vera, justificata in semetipsa.\nDesiderabilia super aurum et lapidem pretiosum multum: et dulciora super mel et favum.\netenim servus tuus custodit ea, in custodiendis illis retributio multa.\nDelicta quis intellegit? ab occultis meis munda me: et ab alienis parce servo tuo.\nSi mei non fuerint dominati, tunc immaculatus ero: et emundabor a delicto maximo.\nEt erunt ut complaceant eloquia oris mei: et meditatio cordis mei in conspectu tuo semper.\nDomine, adjutor meus, et redemptor meus.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "The heavens shew forth the glory of God, * and the firmament declareth the work of his hands.\nDay to day uttereth speech, * and night to night sheweth knowledge.\nThere are no speeches nor languages, * where their voices are not heard.\nTheir sound hath gone forth into all the earth: * and their words unto the ends of the world.\nHe hath set his tabernacle in the sun: * and he, as a bridegroom coming out of his bride chamber,\nHe rejoiceth as a giant to run his course, his going-forth is from the end of the heavens.\nAnd his circuit even to the end thereof: * and there is no one that can hide himself from his heat.\nThe law of the Lord is unspotted, converting souls: * the testimony of the Lord is faithful, giving wisdom to little ones.\nThe justices of the Lord are right, rejoicing hearts: * the commandment of the Lord is lightsome, enlightening the eyes.\nThe fear of the Lord is holy, enduring for ever and ever: * the judgments of the Lord are true, justified in themselves.\nMore to be desired than gold and many precious stones: * and sweeter than honey and the honeycomb.\nFor thy servant keepeth them, * and in keeping them there is a great reward.\nWho can understand sins? † from my secret ones cleanse me, O Lord: * (14a) and from those of others spare thy servant.\nIf they shall have no dominion over me, then shall I be without spot: * and I shall be cleansed from the greatest sin.\nAnd the words of my mouth shall be such as may please: * and the meditation of my heart always in thy sight.\nO Lord, my helper, * and my redeemer.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "The heavens shew forth the glory of God, and the firmament declareth the work of his hands.\nDay to day uttereth speech, and night to night sheweth knowledge.\nThere are no speeches nor languages, where their voices are not heard.\nTheir sound hath gone forth into all the earth: and their words unto the ends of the world.\nHe hath set his tabernacle in the sun: and he, as a bridegroom coming out of his bride chamber,\nHe rejoiceth as a giant to run his course, his going-forth is from the end of the heavens.\nAnd his circuit even to the end thereof: and there is no one that can hide himself from his heat.\nThe law of the Lord is unspotted, converting souls: the testimony of the Lord is faithful, giving wisdom to little ones.\nThe justices of the Lord are right, rejoicing hearts: the commandment of the Lord is lightsome, enlightening the eyes.\nThe fear of the Lord is holy, enduring for ever and ever: the judgments of the Lord are true, justified in themselves.\nMore to be desired than gold and many precious stones: and sweeter than honey and the honeycomb.\nFor thy servant keepeth them, and in keeping them there is a great reward.\nWho can understand sins? from my secret ones cleanse me, O Lord: and from those of others spare thy servant.\nIf they shall have no dominion over me, then shall I be without spot: and I shall be cleansed from the greatest sin.\nAnd the words of my mouth shall be such as may please: and the meditation of my heart always in thy sight.\nO Lord, my helper, and my redeemer.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -175,19 +176,20 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Domini est terra, et plenitudo ejus: orbis terrarum, et universi qui habitant in eo.\nQuia ipse super maria fundavit eum: et super flumina praeparavit eum.\nQuis ascendet in montem Domini? aut quis stabit in loco sancto ejus?\ninnocens manibus et mundo corde, qui non accepit in vano animam suam, nec juravit in dolo proximo suo.\nHic accipiet benedictionem a Domino: et misericordiam a Deo, salutari suo.\nHaec est generatio quaerentium eum, quaerentium faciem Dei Jacob.\nAttollite portas, principes, vestras, et elevamini, portae aeternales: et introibit Rex gloriae.\nQuis est iste Rex gloriae? Dominus fortis et potens: Dominus potens in praelio.\nAttollite portas, principes, vestras, et elevamini, portae aeternales: et introibit Rex gloriae.\nQuis est iste Rex gloriae? Dominus virtutum ipse est Rex gloriae.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "The earth is the Lord’s and the fulness thereof: * the world, and all they that dwell therein.\nFor he hath founded it upon the seas; * and hath prepared it upon the rivers.\nWho shall ascend into the mountain of the Lord: * or who shall stand in his holy place?\nThe innocent in hands, and clean of heart, * who hath not taken his soul in vain, nor sworn deceitfully to his neighbour.\nHe shall receive a blessing from the Lord, * and mercy from God his Saviour.\nThis is the generation of them that seek him, * of them that seek the face of the God of Jacob.\nLift up your gates, O ye princes, and be ye lifted up, O eternal gates: * and the King of Glory shall enter in.\nWho is this King of Glory? * the Lord who is strong and mighty: the Lord mighty in battle.\nLift up your gates, O ye princes, and be ye lifted up, O eternal gates: * and the King of Glory shall enter in.\nWho is this King of Glory? * the Lord of hosts, he is the King of Glory.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "The earth is the Lord’s and the fulness thereof: the world, and all they that dwell therein.\nFor he hath founded it upon the seas; and hath prepared it upon the rivers.\nWho shall ascend into the mountain of the Lord: or who shall stand in his holy place?\nThe innocent in hands, and clean of heart, who hath not taken his soul in vain, nor sworn deceitfully to his neighbour.\nHe shall receive a blessing from the Lord, and mercy from God his Saviour.\nThis is the generation of them that seek him, of them that seek the face of the God of Jacob.\nLift up your gates, O ye princes, and be ye lifted up, O eternal gates: and the King of Glory shall enter in.\nWho is this King of Glory? the Lord who is strong and mighty: the Lord mighty in battle.\nLift up your gates, O ye princes, and be ye lifted up, O eternal gates: and the King of Glory shall enter in.\nWho is this King of Glory? the Lord of hosts, he is the King of Glory.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
 "prayer": {
 "la": "Ant. Benedicta tu in mulieribus, et benedictus fructus ventris tui. (Alleluja).",
-"en": "Ant. Blessed art thou among women, * and blessed is the fruit of thy womb. (Alleluia.)"
+"en": "Ant. Blessed art thou among women, and blessed is the fruit of thy womb. (Alleluia.)"
 }
 },
 {
 "prayer": {
 "la": "℣. Sancta Dei Genitrix, Virgo Semper Maria.\n℟. Intercede pro nobis, ad Dominum, Deum nostrum. (Alleluja).",
-"nt": true
+"nt": true,
+"en": "℣. Holy Mother of God, Mary ever Virgin,\n℟. Intercede pro nobis, ad Dominum, Deum nostrum. (Alleluja)."
 }
 },
 {
@@ -211,7 +213,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Eructavit cor meum verbum bonum: dico ego opera mea Regi.\nLingua mea calamus scribae: velociter scribentis.\nSpeciosus forma prae filiis hominum, diffusa est gratia in labiis tuis: propterea benedixit te Deus in aeternum.\nAccingere gladio tuo super femur tuum, potentissime.\nSpecie tua et pulchritudine tua: intende, prospere procede, et regna.\nPropter veritatem, et mansuetudinem, et justitiam: et deducet te mirabiliter dextera tua.\nSagittae tuae acutae, populi sub te cadent: in corda inimicorum Regis.\nSedes tua, Deus, in saeculum saeculi: virga directionis virga regni tui.\nDilexisti justitiam, et odisti iniquitatem: propterea unxit te Deus, Deus tuus, oleo laetitiae prae consortibus tuis.\nMyrrha, et gutta, et casia a vestimentis tuis, a domibus eburneis: ex quibus delectaverunt te filiae regum in honore tuo.\nastitit regina a dextris tuis in vestitu deaurato: circumdata varietate.\nAudi filia, et vide, et inclina aurem tuam: et obliviscere populum tuum et domum patris tui.\nEt concupiscet Rex decorem tuum: quoniam ipse est Dominus Deus tuus, et adorabunt eum.\nEt filiae Tyri in muneribus vultum tuum deprecabuntur: omnes divites plebis.\nOmnis gloria ejus filiae Regis ab intus, in fimbriis aureis circumamicta varietatibus.\nAdducentur Regi virgines post eam: proximae ejus afferentur tibi.\nAfferentur in laetitia et exsultatione: adducentur in templum Regis.\nPro patribus tuis nati sunt tibi filii: constitues eos principes super omnem terram.\nMemores erunt nominis tui: in omni generatione et generationem.\nPropterea populi confitebuntur tibi in aeternum: et in saeculum saeculi.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "My heart hath uttered a good word; * I speak my works to the King.\nMy tongue is the pen of a scrivener * that writeth swiftly.\nThou art beautiful above the sons of men: † grace is poured abroad in thy lips; * therefore hath God blessed thee for ever.\nGird thy sword upon thy thigh, * O thou most mighty.\nWith thy comeliness and thy beauty * set out, proceed prosperously, and reign.\nBecause of truth and meekness and justice: * and thy right hand shall conduct thee wonderfully.\nThy arrows are sharp: under thee shall people fall, * into the hearts of the king’s enemies.\nThy throne, O God, is for ever and ever: * the sceptre of thy kingdom is a sceptre of uprightness.\nThou hast loved justice, and hated iniquity: * therefore God, thy God, hath anointed thee with the oil of gladness above thy fellows.\nthy garments smell of myrrh, and aloes, and cassia, out of the ivory palaces whereby kings' daughters among thy honourable women have made thee glad.\nThe queen stood on thy right hand, in gilded clothing; * surrounded with variety.\nHearken, O daughter, and see, and incline thy ear: * and forget thy people and thy father’s house.\nAnd the king shall greatly desire thy beauty; * for he is the Lord thy God, and him they shall adore.\nAnd the daughters of Tyre with gifts, * yea, all the rich among the people, shall entreat thy countenance.\nAll the glory of the king’s daughter is within, * in golden borders, (15a) clothed round about with varieties.\nAfter her shall virgins be brought to the king: * her neighbours shall be brought to thee.\nThey shall be brought with gladness and rejoicing: * they shall be brought into the temple of the king.\nInstead of thy fathers, sons are born to thee: * thou shalt make them princes over all the earth.\nThey shall remember thy name * throughout all generations.\nTherefore shall people praise thee for ever; yea, * for ever and ever.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "My heart hath uttered a good word; I speak my works to the King.\nMy tongue is the pen of a scrivener that writeth swiftly.\nThou art beautiful above the sons of men: grace is poured abroad in thy lips; therefore hath God blessed thee for ever.\nGird thy sword upon thy thigh, O thou most mighty.\nWith thy comeliness and thy beauty set out, proceed prosperously, and reign.\nBecause of truth and meekness and justice: and thy right hand shall conduct thee wonderfully.\nThy arrows are sharp: under thee shall people fall, into the hearts of the king’s enemies.\nThy throne, O God, is for ever and ever: the sceptre of thy kingdom is a sceptre of uprightness.\nThou hast loved justice, and hated iniquity: therefore God, thy God, hath anointed thee with the oil of gladness above thy fellows.\nthy garments smell of myrrh, and aloes, and cassia, out of the ivory palaces whereby kings' daughters among thy honourable women have made thee glad.\nThe queen stood on thy right hand, in gilded clothing; surrounded with variety.\nHearken, O daughter, and see, and incline thy ear: and forget thy people and thy father’s house.\nAnd the king shall greatly desire thy beauty; for he is the Lord thy God, and him they shall adore.\nAnd the daughters of Tyre with gifts, yea, all the rich among the people, shall entreat thy countenance.\nAll the glory of the king’s daughter is within, in golden borders, clothed round about with varieties.\nAfter her shall virgins be brought to the king: her neighbours shall be brought to thee.\nThey shall be brought with gladness and rejoicing: they shall be brought into the temple of the king.\nInstead of thy fathers, sons are born to thee: thou shalt make them princes over all the earth.\nThey shall remember thy name throughout all generations.\nTherefore shall people praise thee for ever; yea, for ever and ever.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -223,7 +225,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Deus noster refugium, et virtus: adjutor in tribulationibus, quae invenerunt nos nimis.\nPropterea non timebimus dum turbabitur terra: et transferentur montes in cor maris.\nSonuerunt, et turbatae sunt aquae eorum: conturbati sunt montes in fortitudine ejus.\nFluminis impetus laetificat civitatem Dei: sanctificavit tabernaculum suum Altissimus.\nDeus in medio ejus, non commovebitur: adjuvabit eam Deus mane diluculo.\nConturbatae sunt gentes, et inclinata sunt regna: dedit vocem suam, mota est terra.\nDominus virtutum nobiscum: susceptor noster Deus Jacob.\nVenite, et videte opera Domini, quae posuit prodigia super terram: auferens bella usque ad finem terrae.\nArcum conteret, et confringet arma: et scuta comburet igni.\nVacate, et videte quoniam ego sum Deus: exaltabor in gentibus, et exaltabor in terra.\nDominus virtutum nobiscum: susceptor noster Deus Jacob.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "Our God is our refuge and strength: * a helper in troubles, which have found us exceedingly.\nTherefore we will not fear, when the earth shall be troubled; * and the mountains shall be removed into the heart of the sea.\nTheir waters roared and were troubled: * the mountains were troubled with his strength.\nThe stream of the river maketh the city of God joyful: * the most High hath sanctified his own tabernacle.\nGod is in the midst thereof, it shall not be moved: * God will help it in the morning early.\nNations were troubled, and kingdoms were bowed down: * he uttered his voice, the earth trembled.\nThe Lord of armies is with us: * the God of Jacob is our protector.\nCome and behold ye the works of the Lord: what wonders he hath done upon earth, * making wars to cease even to the end of the earth.\nHe shall destroy the bow, and break the weapons: * and the shield he shall burn in the fire.\nBe still and see that I am God; * I will be exalted among the nations, and I will be exalted in the earth.\nThe Lord of armies is with us: * the God of Jacob is our protector.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "Our God is our refuge and strength: a helper in troubles, which have found us exceedingly.\nTherefore we will not fear, when the earth shall be troubled; and the mountains shall be removed into the heart of the sea.\nTheir waters roared and were troubled: the mountains were troubled with his strength.\nThe stream of the river maketh the city of God joyful: the most High hath sanctified his own tabernacle.\nGod is in the midst thereof, it shall not be moved: God will help it in the morning early.\nNations were troubled, and kingdoms were bowed down: he uttered his voice, the earth trembled.\nThe Lord of armies is with us: the God of Jacob is our protector.\nCome and behold ye the works of the Lord: what wonders he hath done upon earth, making wars to cease even to the end of the earth.\nHe shall destroy the bow, and break the weapons: and the shield he shall burn in the fire.\nBe still and see that I am God; I will be exalted among the nations, and I will be exalted in the earth.\nThe Lord of armies is with us: the God of Jacob is our protector.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -235,7 +237,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Fundamenta ejus in montibus sanctis: diligit Dominus portas Sion super omnia tabernacula Jacob.\nGloriosa dicta sunt de te, civitas Dei.\nMemor ero Rahab, et Babylonis scientium me.\nEcce, alienigenae, et Tyrus, et populus aethiopum, hi fuerunt illic.\nNumquid Sion dicet: Homo, et homo natus est in ea: et ipse fundavit eam Altissimus?\nDominus narrabit in scripturis populorum, et principum: horum, qui fuerunt in ea.\nSicut laetantium omnium habitatio est in te.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "The foundations thereof are in the holy mountains: * The Lord loveth the gates of Sion above all the tabernacles of Jacob.\nGlorious things are said of thee, * O city of God.\nI will be mindful of Rahab and of Babylon * knowing me.\nBehold the foreigners, and Tyre, and the people of the Ethiopians, * these were there.\nShall not Sion say: This man and that man is born in her? * and the Highest himself hath founded her.\nThe Lord shall tell in his writings of peoples and of princes, * of them that have been in her.\nThe dwelling in thee * is as it were of all rejoicing.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "The foundations thereof are in the holy mountains: The Lord loveth the gates of Sion above all the tabernacles of Jacob.\nGlorious things are said of thee, O city of God.\nI will be mindful of Rahab and of Babylon knowing me.\nBehold the foreigners, and Tyre, and the people of the Ethiopians, these were there.\nShall not Sion say: This man and that man is born in her? and the Highest himself hath founded her.\nThe Lord shall tell in his writings of peoples and of princes, of them that have been in her.\nThe dwelling in thee is as it were of all rejoicing.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -271,7 +273,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Cantate Domino canticum novum: cantate Domino, omnis terra.\nCantate Domino, et benedicite nomini ejus: annuntiate de die in diem salutare ejus.\nAnnuntiate inter gentes gloriam ejus, in omnibus populis mirabilia ejus.\nQuoniam magnus Dominus, et laudabilis nimis: terribilis est super omnes deos.\nQuoniam omnes dii gentium daemonia: Dominus autem caelos fecit.\nConfessio, et pulchritudo in conspectu ejus: sanctimonia et magnificentia in sanctificatione ejus.\nAfferte Domino, patriae gentium, afferte Domino gloriam et honorem: afferte Domino gloriam nomini ejus.\nTollite hostias, et introite in atria ejus: adorate Dominum in atrio sancto ejus.\nCommoveatur a facie ejus universa terra: dicite in gentibus quia Dominus regnavit.\netenim correxit orbem terrae qui non commovebitur: judicabit populos in aequitate.\nLaetentur caeli, et exsultet terra: commoveatur mare, et plenitudo ejus: gaudebunt campi, et omnia quae in eis sunt.\nTunc exsultabunt omnia ligna silvarum a facie Domini, quia venit: quoniam venit judicare terram.\nJudicabit orbem terrae in aequitate, et populos in veritate sua.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "Sing ye to the Lord a new canticle: * sing to the Lord, all the earth.\nSing ye to the Lord and bless his name: * shew forth his salvation from day to day.\nDeclare his glory among the Gentiles: * his wonders among all people.\nFor the Lord is great, and exceedingly to be praised: * he is to be feared above all gods.\nFor all the gods of the Gentiles are devils: * but the Lord made the heavens.\nPraise and beauty are before him: * holiness and majesty in his sanctuary.\nBring ye to the Lord, O ye kindreds of the Gentiles, bring ye to the Lord glory and honour: * bring to the Lord glory unto his name.\nBring up sacrifices, and come into his courts: * adore ye the Lord in his holy court.\nLet all the earth be moved at his presence. * Say ye among the Gentiles, the Lord hath reigned.\nFor he hath corrected the world, which shall not be moved: * he will judge the people with justice.\nLet the heavens rejoice, and let the earth be glad, let the sea be moved, and the fulness thereof: * the fields and all things that are in them shall be joyful.\nThen shall all the trees of the woods rejoice before the face of the Lord, because he cometh: * because he cometh to judge the earth.\nHe shall judge the world with justice, * and the people with his truth.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "Sing ye to the Lord a new canticle: sing to the Lord, all the earth.\nSing ye to the Lord and bless his name: shew forth his salvation from day to day.\nDeclare his glory among the Gentiles: his wonders among all people.\nFor the Lord is great, and exceedingly to be praised: he is to be feared above all gods.\nFor all the gods of the Gentiles are devils: but the Lord made the heavens.\nPraise and beauty are before him: holiness and majesty in his sanctuary.\nBring ye to the Lord, O ye kindreds of the Gentiles, bring ye to the Lord glory and honour: bring to the Lord glory unto his name.\nBring up sacrifices, and come into his courts: adore ye the Lord in his holy court.\nLet all the earth be moved at his presence. Say ye among the Gentiles, the Lord hath reigned.\nFor he hath corrected the world, which shall not be moved: he will judge the people with justice.\nLet the heavens rejoice, and let the earth be glad, let the sea be moved, and the fulness thereof: the fields and all things that are in them shall be joyful.\nThen shall all the trees of the woods rejoice before the face of the Lord, because he cometh: because he cometh to judge the earth.\nHe shall judge the world with justice, and the people with his truth.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -283,7 +285,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dominus regnavit, exsultet terra: laetentur insulae multae.\nNubes, et caligo in circuitu ejus: justitia, et judicium correctio sedis ejus.\nIgnis ante ipsum praecedet, et inflammabit in circuitu inimicos ejus.\nIlluxerunt fulgura ejus orbi terrae: vidit, et commota est terra.\nMontes, sicut cera fluxerunt a facie Domini: a facie Domini omnis terra.\nAnnuntiaverunt caeli justitiam ejus: et viderunt omnes populi gloriam ejus.\nConfundantur omnes, qui adorant sculptilia: et qui gloriantur in simulacris suis.\nAdorate eum, omnes angeli ejus: audivit, et laetata est Sion.\nEt exsultaverunt filiae Judae, propter judicia tua, Domine:\nQuoniam tu Dominus Altissimus super omnem terram: nimis exaltatus es super omnes deos.\nQui diligitis Dominum, odite malum: custodit Dominus animas sanctorum suorum, de manu peccatoris liberabit eos.\nLux orta est justo, et rectis corde laetitia.\nLaetamini, justi, in Domino: et confitemini memoriae sanctificationis ejus.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "The Lord hath reigned, let the earth rejoice: * let many islands be glad.\nClouds and darkness are round about him: * justice and judgment are the establishment of his throne.\nA fire shall go before him, * and shall burn his enemies round about.\nHis lightnings have shone forth to the world: * the earth saw and trembled.\nThe mountains melted like wax, at the presence of the Lord: * at the presence of the Lord of all the earth.\nThe heavens declared his justice: * and all people saw his glory.\nLet them be all confounded that adore graven things, * and that glory in their idols.\nAdore him, all you his angels: * Sion heard, and was glad.\nAnd the daughters of Juda rejoiced, * because of thy judgments, O Lord.\nFor thou art the most high Lord over all the earth: * thou art exalted exceedingly above all gods.\nYou that love the Lord, hate evil: * the Lord preserveth the souls of his saints, he will deliver them out of the hand of the sinner.\nLight is risen to the just, * and joy to the right of heart.\nRejoice, ye just, in the Lord: * and give praise to the remembrance of his holiness.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "The Lord hath reigned, let the earth rejoice: let many islands be glad.\nClouds and darkness are round about him: justice and judgment are the establishment of his throne.\nA fire shall go before him, and shall burn his enemies round about.\nHis lightnings have shone forth to the world: the earth saw and trembled.\nThe mountains melted like wax, at the presence of the Lord: at the presence of the Lord of all the earth.\nThe heavens declared his justice: and all people saw his glory.\nLet them be all confounded that adore graven things, and that glory in their idols.\nAdore him, all you his angels: Sion heard, and was glad.\nAnd the daughters of Juda rejoiced, because of thy judgments, O Lord.\nFor thou art the most high Lord over all the earth: thou art exalted exceedingly above all gods.\nYou that love the Lord, hate evil: the Lord preserveth the souls of his saints, he will deliver them out of the hand of the sinner.\nLight is risen to the just, and joy to the right of heart.\nRejoice, ye just, in the Lord: and give praise to the remembrance of his holiness.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -295,13 +297,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Cantate Domino canticum novum: quia mirabilia fecit.\nSalvavit sibi dextera ejus: et bracchium sanctum ejus.\nNotum fecit Dominus salutare suum: in conspectu gentium revelavit justitiam suam.\nRecordatus est misericordiae suae, et veritatis suae domui Israel.\nViderunt omnes termini terrae salutare Dei nostri.\nJubilate Deo, omnis terra: cantate, et exsultate, et psallite.\nPsallite Domino in cithara, in cithara et voce psalmi: in tubis ductilibus, et voce tubae corneae.\nJubilate in conspectu regis Domini: moveatur mare, et plenitudo ejus: orbis terrarum, et qui habitant in eo.\nFlumina plaudent manu, simul montes exsultabunt a conspectu Domini: quoniam venit judicare terram.\nJudicabit orbem terrarum in justitia, et populos in aequitate.tionis ejus\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "Sing ye to the Lord a new canticle: * because he hath done wonderful things.\nHis right hand hath wrought for him salvation, * and his arm is holy.\nThe Lord hath made known his salvation: * he hath revealed his justice in the sight of the Gentiles.\nHe hath remembered his mercy * and his truth toward the house of Israel.\nAll the ends of the earth have seen * the salvation of our God.\nSing joyfully to God, all the earth; * make melody, rejoice and sing.\nSing praise to the Lord on the harp, on the harp, and with the voice of a psalm: * with long trumpets, and sound of cornet.\nMake a joyful noise before the Lord our king: * let the sea be moved and the fulness thereof: the world and they that dwell therein.\nThe rivers shall clap their hands, the mountains shall rejoice together at the presence of the Lord: * because he cometh to judge the earth.\nHe shall judge the world with justice, * and the people with equity.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "Sing ye to the Lord a new canticle: because he hath done wonderful things.\nHis right hand hath wrought for him salvation, and his arm is holy.\nThe Lord hath made known his salvation: he hath revealed his justice in the sight of the Gentiles.\nHe hath remembered his mercy and his truth toward the house of Israel.\nAll the ends of the earth have seen the salvation of our God.\nSing joyfully to God, all the earth; make melody, rejoice and sing.\nSing praise to the Lord on the harp, on the harp, and with the voice of a psalm: with long trumpets, and sound of cornet.\nMake a joyful noise before the Lord our king: let the sea be moved and the fulness thereof: the world and they that dwell therein.\nThe rivers shall clap their hands, the mountains shall rejoice together at the presence of the Lord: because he cometh to judge the earth.\nHe shall judge the world with justice, and the people with equity.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
 "prayer": {
 "la": "Ant. Gaude, Maria Virgo: cunctas haereses sola interemisti in universo mundo.",
-"en": "Ant. Joy to thee, * O Virgin Mary, thou hast trampled down all the heresies in the whole world."
+"en": "Ant. Joy to thee, O Virgin Mary, thou hast trampled down all the heresies in the whole world."
 }
 },
 {
@@ -313,7 +315,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Pater noster... (secreto)",
-"nt": true
+"en": "Our Father, silently."
 }
 },
 {
@@ -343,7 +345,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Sancta et immaculata virginitas, quibus te laudibus efferam, nescio: Quia quem caeli capere non poterant, tuo gremio contulisti. (Alleluia).\n℣. Benedicta tu in mulieribus, et benedictus fructus ventris tui. Quia.\n℣. Jube, domne, benedicere.\nBenedictio Nos cum prole pia benedicat Virgo Maria. ℟. Amen.",
-"en": "℣. Holy and spotless virginity, I know not with what praises to extol thee: * For thou hast borne in thy breast him whom the heavens could not contain. (Alleluia.)\n℣. Blessed art thou among women, and blessed is the fruit of thy womb. * For thou hast borne.\n℣. Pray, sir, a blessing.\nBlessing. May the Virgin Mary with her loving Child bless us. ℟. Amen."
+"en": "℣. Holy and spotless virginity, I know not with what praises to extol thee: For thou hast borne in thy breast him whom the heavens could not contain. (Alleluia.)\n℣. Blessed art thou among women, and blessed is the fruit of thy womb. For thou hast borne.\n℣. Pray, sir, a blessing.\nBlessing. May the Virgin Mary with her loving Child bless us. ℟. Amen."
 }
 },
 {
@@ -360,8 +362,8 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Ego quasi terebinthus extendi ramos meos: et rami mei honoris et gratiae. Ego quasi vitis fructificavi suavitatem odoris, et flores mei fructus honoris et honestatis. Ego mater pulchrae dilectionis, et timoris, et agnitionis, et sanctae spei. In me gratia omnis viae et veritatis, in me omnis spes vitae et virtutis.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.\n℣. Beata es, Virgo Maria, quae Dominum portasti, Creatorem mundi: Genusisti qui te fecit, et in aeternum permanes Virgo. (Alleluia).\n℣. Ave, Maria, gratia plena; Dominus tecum. Genusisti.\n℣. Jube, domne, benedicere.\nBenedictio Sancta Dei Genetrix sit nobis auxiliatrix.\ntextcolorred℟. Amen.",
-"en": "I have stretched out my branches as the turpentine tree, and my branches are of honour and grace.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God.\n℣. Blessed art thou, O Virgin Mary, who didst bear the Creator of all things, thou didst bring forth Him who made thee, and remainest a virgin forever. (Alleluia.)\n℣. Hail, Mary, full of grace, the Lord is with thee. * Thou hast borne.\n℣. Pray, sir, a blessing.\nBlessing. May the holy Mother of God be our helper.\n℟. Amen."
+"la": "Ego quasi terebinthus extendi ramos meos: et rami mei honoris et gratiae. Ego quasi vitis fructificavi suavitatem odoris, et flores mei fructus honoris et honestatis. Ego mater pulchrae dilectionis, et timoris, et agnitionis, et sanctae spei. In me gratia omnis viae et veritatis, in me omnis spes vitae et virtutis.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.\n℣. Beata es, Virgo Maria, quae Dominum portasti, Creatorem mundi: Genuisti qui te fecit, et in aeternum permanes Virgo. (Alleluia).\n℣. Ave, Maria, gratia plena; Dominus tecum. Genuisti.\n℣. Jube, domne, benedicere.\nBenedictio Sancta Dei Genetrix sit nobis auxiliatrix.\n℟. Amen.",
+"en": "I have stretched out my branches as the turpentine tree, and my branches are of honour and grace.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God.\n℣. Blessed art thou, O Virgin Mary, who didst bear the Creator of all things, thou didst bring forth Him who made thee, and remainest a virgin forever. (Alleluia.)\n℣. Hail, Mary, full of grace, the Lord is with thee. Thou hast borne.\n℣. Pray, sir, a blessing.\nBlessing. May the holy Mother of God be our helper.\n℟. Amen."
 }
 },
 {
@@ -415,7 +417,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Te ergo quaesumus, tuis famulis subveni, quos pretioso sanguine redemisti.\naeterna fac cum Sanctis tuis in gloria numerari.\nSalvum fac populum tuum, Domine, et benedic hereditati tuae.\nEt rege eos, et extolle illos usque in aeternum.\nPer singulos dies benedicimus te.\nEt laudamus nomen tuum in saeculum, et in saeculum saeculi.\nDignare, Domine, die isto sine peccato nos custodire.\nMiserere nostri, Domine, miserere nostri.\nFiat misericordia tua, Domine, super nos, quemadmodum speravimus in te.\nIn te, Domine, speravi: non confundar in aeternum.",
-"en": "We therefore pray thee, help thy servants. Whom thou hast redeemed with thy precious blood.\nWe therefore pray thee, help thy servants whom thou hast redeemed with thy precious blood.\nSave, O Lord, thy people, and bless thy inheritance:\nand rule them and exalt them for ever.\nGovern them and lift them up for ever.\nAnd we worship thy Name ever, world without end.\nVouchsafe, O Lord, to keep us this day without sin.\nHave mercy on us, O Lord, have mercy on us:\nLet thy mercy, O Lord, be upon us, * as we have hoped in thee.\nIn thee, O Lord, have I hoped, let me never be confounded:"
+"en": "We therefore pray thee, help thy servants. Whom thou hast redeemed with thy precious blood.\nWe therefore pray thee, help thy servants whom thou hast redeemed with thy precious blood.\nSave, O Lord, thy people, and bless thy inheritance:\nGovern them, and lift them up for ever.\nDay by day we bless thee.\nAnd we worship thy Name ever, world without end.\nVouchsafe, O Lord, to keep us this day without sin.\nHave mercy on us, O Lord, have mercy on us:\nLet thy mercy, O Lord, be upon us, as we have hoped in thee.\nIn thee, O Lord, have I hoped, let me never be confounded:"
 }
 },
 {
@@ -442,13 +444,14 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Deus ✠ in adjutorium meum intende.\n℟. Domine, ad adjuvandum me festina.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae.",
-"en": "℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. As it was in the beginning, is now, * and ever shall be, world without end. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae."
+"en": "℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost.\n℟. As it was in the beginning, is now, and ever shall be, world without end. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae."
 }
 },
 {
 "prayer": {
 "la": "Ant. Assumpta est Maria.",
-"nt": true
+"nt": true,
+"en": "Ant. Assumpta est Maria."
 }
 },
 {
@@ -460,7 +463,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dominus regnavit, decorem indutus est: indutus est Dominus fortitudinem, et praecinxit se.\netenim firmavit orbem terrae, qui non commovebitur.\nParata sedes tua ex tunc: a saeculo tu es.\nElevaverunt flumina, Domine: elevaverunt flumina vocem suam.\nElevaverunt flumina fluctus suos, a vocibus aquarum multarum.\nMirabiles elationes maris: mirabilis in altis Dominus.\nTestimonia tua credibilia facta sunt nimis: domum tuam decet sanctitudo, Domine, in longitudinem dierum.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "The Lord hath reigned, he is clothed with beauty: * the Lord is clothed with strength, and hath girded himself.\nFor he hath established the world * which shall not be moved.\nThy throne is prepared from of old: * thou art from everlasting.\nThe floods have lifted up, O Lord: * the floods have lifted up their voice.\nThe floods have lifted up their waves, * (4a) with the noise of many waters.\nWonderful are the surges of the sea: * wonderful is the Lord on high.\nThy testimonies are become exceedingly credible: * holiness becometh thy house, O Lord, unto length of days.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "The Lord hath reigned, he is clothed with beauty: the Lord is clothed with strength, and hath girded himself.\nFor he hath established the world which shall not be moved.\nThy throne is prepared from of old: thou art from everlasting.\nThe floods have lifted up, O Lord: the floods have lifted up their voice.\nThe floods have lifted up their waves, with the noise of many waters.\nWonderful are the surges of the sea: wonderful is the Lord on high.\nThy testimonies are become exceedingly credible: holiness becometh thy house, O Lord, unto length of days.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -472,7 +475,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Jubilate Deo, omnis terra: servite Domino in laetitia.\nIntroite in conspectu ejus, in exsultatione.\nScitote quoniam Dominus ipse est Deus: ipse fecit nos, et non ipsi nos.\nPopulus ejus, et oves pascuae ejus: introite portas ejus in confessione, atria ejus in hymnis: confitemini illi.\nLaudate nomen ejus: quoniam suavis est Dominus, in aeternum misericordia ejus, et usque in generationem et generationem veritas ejus.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "Sing joyfully to God, all the earth: * serve ye the Lord with gladness.\nCome in before his presence * with exceeding great joy.\nKnow ye that the Lord he is God: * he made us, and not we ourselves.\nWe are his people and the sheep of his pasture. ‡ (4a) Go ye into his gates with praise, * into his courts with hymns: and give glory to him.\nPraise ye his name: (5) for the Lord is sweet, † his mercy endureth for ever, * and his truth to generation and generation.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "Sing joyfully to God, all the earth: serve ye the Lord with gladness.\nCome in before his presence with exceeding great joy.\nKnow ye that the Lord he is God: he made us, and not we ourselves.\nWe are his people and the sheep of his pasture. Go ye into his gates with praise, into his courts with hymns: and give glory to him.\nPraise ye his name: for the Lord is sweet, his mercy endureth for ever, and his truth to generation and generation.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -484,7 +487,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Deus, Deus meus, ad te de luce vigilo.\nSitivit in te anima mea, quam multipliciter tibi caro mea.\nIn terra deserta, et invia, et inaquosa: sic in sancto apparui tibi, ut viderem virtutem tuam, et gloriam tuam.\nQuoniam melior est misericordia tua super vitas: labia mea laudabunt te.\nSic benedicam te in vita mea: et in nomine tuo levabo manus meas.\nSicut adipe et pinguedine repleatur anima mea: et labiis exsultationis laudabit os meum.\nSi memor fui tui super stratum meum, in matutinis meditabor in te: quia fuisti adjutor meus.\nEt in velamento alarum tuarum exsultabo, adhaesit anima mea post te: me suscepit dextera tua.\nIpsi vero in vanum quaesierunt animam meam, introibunt in inferiora terrae: tradentur in manus gladii, partes vulpium erunt.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "O God, my God, * to thee do I watch at break of day.\nFor thee my soul hath thirsted; * for thee my flesh, O how many ways!\nIn a desert land, and where there is no way, and no water: ‡ so in the sanctuary have I come before thee, * to see thy power and thy glory.\nFor thy mercy is better than lives: * thee my lips shall praise.\nThus will I bless thee all my life long: * and in thy name I will lift up my hands.\nLet my soul be filled as with marrow and fatness: * and my mouth shall praise thee with joyful lips.\nIf I have remembered thee upon my bed, † I will meditate on thee in the morning: * (8a) because thou hast been my helper.\nAnd I will rejoice under the covert of thy wings: † my soul hath stuck close to thee: * (9) thy right hand hath received me.\nBut they have sought my soul in vain, † they shall go into the lower parts of the earth: * (11) they shall be delivered into the hands of the sword, they shall be the portions of foxes.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "O God, my God, to thee do I watch at break of day.\nFor thee my soul hath thirsted; for thee my flesh, O how many ways!\nIn a desert land, and where there is no way, and no water: so in the sanctuary have I come before thee, to see thy power and thy glory.\nFor thy mercy is better than lives: thee my lips shall praise.\nThus will I bless thee all my life long: and in thy name I will lift up my hands.\nLet my soul be filled as with marrow and fatness: and my mouth shall praise thee with joyful lips.\nIf I have remembered thee upon my bed, I will meditate on thee in the morning: because thou hast been my helper.\nAnd I will rejoice under the covert of thy wings: my soul hath stuck close to thee: thy right hand hath received me.\nBut they have sought my soul in vain, they shall go into the lower parts of the earth: they shall be delivered into the hands of the sword, they shall be the portions of foxes.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -496,7 +499,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Benedicite, omnia opera Domini, Domino: laudate et superexaltate eum in saecula.\nBenedicite, angeli Domini, Domino: benedicite, caeli, Domino.\nBenedicite, aquae omnes, quae super caelos sunt, Domino: benedicite, omnes virtutes Domini, Domino.\nBenedicite, sol et luna, Domino: benedicite, stellae caeli, Domino.\nBenedicite, omnis imber et ros, Domino: benedicite, omnes spiritus Dei, Domino.\nBenedicite, ignis et aestus, Domino: benedicite, frigus et aestus, Domino.\nBenedicite, rores et pruina, Domino: benedicite, gelu et frigus, Domino.\nBenedicite, glacies et nives, Domino: benedicite, noctes et dies, Domino.\nBenedicite, lux et tenebrae, Domino: benedicite, fulgura et nubes, Domino.\nBenedicat terra Dominum: laudet et superexaltet eum in saecula.\nBenedicite, montes et colles, Domino: benedicite, universa germinantia in terra, Domino.\nBenedicite, fontes, Domino: benedicite, maria et flumina, Domino.\nBenedicite, cete, et omnia, quae moventur in aquis, Domino: benedicite, omnes volucres caeli, Domino.\nBenedicite, omnes bestiae et pecora, Domino: benedicite, filii hominum, Domino.\nBenedicat Israel Dominum: laudet et superexaltet eum in saecula.\nBenedicite, sacerdotes Domini, Domino: benedicite, servi Domini, Domino.\nBenedicite, Anania, Azaria, Misael, Domino: laudate et superexaltate eum in saecula.\nBenedicamus Patrem et Filium cum Sancto Spiritu: laudemus et superexaltemus eum in saecula.\nBenedictus es, Domine, in firmamento caeli: et laudabilis, et gloriosus, et superexaltatus in saecula.",
-"en": "All ye works of the Lord, bless the Lord: * praise and exalt him above all for ever.\nO ye angels of the Lord, bless the Lord: * O ye heavens, bless the Lord:\nO all ye waters that are above the heavens, bless the Lord: * O all ye powers of the Lord, bless the Lord.\nO ye sun and moon, bless the Lord: * O ye stars of heaven, bless the Lord.\nO every shower and dew, bless ye the Lord: * O all ye spirits of God, bless the Lord.\nO ye fire and heat, bless the Lord: * O ye cold and heat, bless the Lord.\nO ye dews and hoar frosts, bless the Lord: * O ye frost and cold, bless the Lord.\nO ye ice and snow, bless the Lord: * O ye nights and days, bless the Lord.\nO ye light and darkness, bless the Lord: * O ye lightnings and clouds, bless the Lord.\nO let the earth bless the Lord: * let it praise and exalt him above all for ever.\nO ye mountains and hills, bless the Lord: * O all ye things that spring up in the earth, bless the Lord.\nO ye fountains, bless the Lord: * O ye seas and rivers, bless the Lord.\nO ye whales, and all that move in the waters, bless the Lord: * O all ye fowls of the air, bless the Lord.\nO all ye beasts and cattle, bless the Lord: * O ye sons of men, bless the Lord.\nO let Israel bless the Lord: * let them praise and exalt him above all for ever.\nO ye priests of the Lord, bless the Lord: * O ye servants of the Lord, bless the Lord.\nO Ananias, Azarias, and Misael, bless ye the Lord: * praise and exalt him above all for ever.\nBless we the Father, and the Son, and the Holy Ghost. Let us praise Him and exalt Him above all for ever.\nBlessed art thou, O Lord, in the firmament of heaven: * and worthy of praise, and glorious for ever."
+"en": "All ye works of the Lord, bless the Lord: praise and exalt him above all for ever.\nO ye angels of the Lord, bless the Lord: O ye heavens, bless the Lord:\nO all ye waters that are above the heavens, bless the Lord: O all ye powers of the Lord, bless the Lord.\nO ye sun and moon, bless the Lord: O ye stars of heaven, bless the Lord.\nO every shower and dew, bless ye the Lord: O all ye spirits of God, bless the Lord.\nO ye fire and heat, bless the Lord: O ye cold and heat, bless the Lord.\nO ye dews and hoar frosts, bless the Lord: O ye frost and cold, bless the Lord.\nO ye ice and snow, bless the Lord: O ye nights and days, bless the Lord.\nO ye light and darkness, bless the Lord: O ye lightnings and clouds, bless the Lord.\nO let the earth bless the Lord: let it praise and exalt him above all for ever.\nO ye mountains and hills, bless the Lord: O all ye things that spring up in the earth, bless the Lord.\nO ye fountains, bless the Lord: O ye seas and rivers, bless the Lord.\nO ye whales, and all that move in the waters, bless the Lord: O all ye fowls of the air, bless the Lord.\nO all ye beasts and cattle, bless the Lord: O ye sons of men, bless the Lord.\nO let Israel bless the Lord: let them praise and exalt him above all for ever.\nO ye priests of the Lord, bless the Lord: O ye servants of the Lord, bless the Lord.\nO Ananias, Azarias, and Misael, bless ye the Lord: praise and exalt him above all for ever.\nBless we the Father, and the Son, and the Holy Ghost. Let us praise Him and exalt Him above all for ever.\nBlessed art thou, O Lord, in the firmament of heaven: and worthy of praise, and glorious for ever."
 }
 },
 {
@@ -508,13 +511,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Laudate Dominum de caelis: laudate eum in excelsis.\nLaudate eum, omnes angeli ejus: laudate eum, omnes virtutes ejus.\nLaudate eum, sol et luna: laudate eum, omnes stellae et lumen.\nLaudate eum, caeli caelorum: et aquae omnes, quae super caelos sunt, laudent nomen Domini.\nQuia ipse dixit, et facta sunt: ipse mandavit, et creata sunt.\nStatuit ea in aeternum, et in saeculum saeculi: praeceptum posuit, et non praeteribit.\nLaudate Dominum de terra, dracones, et omnes abyssi.\nIgnis, grando, nix, glacies, spiritus procellarum: quae faciunt verbum ejus:\nMontes, et omnes colles: ligna fructifera, et omnes cedri.\nBestiae, et universa pecora: serpentes, et volucres pennatae:\nReges terrae, et omnes populi: principes, et omnes judices terrae.\nJuvenes, et virgines: senes cum junioribus laudent nomen Domini: quia exaltatum est nomen ejus solius.\nConfessio ejus super caelum et terram: et exaltavit cornu populi sui.\nHymnus omnibus sanctis ejus: filiis Israel, populo appropinquanti sibi.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "Praise ye the Lord from the heavens * praise ye him in the high places.\nPraise ye him, all his angels: * praise ye him, all his hosts.\nPraise ye him, O sun and moon: * praise him, all ye stars and light.\nPraise him, ye heavens of heavens: * and let all the waters that are above the heavens, praise the name of the Lord.\nFor he spoke, and they were made: * he commanded, and they were created.\nHe hath established them for ever, and for ages of ages: * he hath made a decree, and it shall not pass away.\nPraise the Lord from the earth, * ye dragons, and all ye deeps:\nFire, hail, snow, ice, stormy winds * which fulfill his word:\nMountains and all hills, * fruitful trees and all cedars:\nBeasts and all cattle: * serpents and feathered fowls:\nKings of the earth and all people: * princes and all judges of the earth:\nYoung men and maidens: † let the old with the younger, praise the name of the Lord: * (13) For his name alone is exalted.\nThe praise of him is above heaven and earth: * and he hath exalted the horn of his people.\nA hymn to all his saints: to the children of Israel, a people approaching him.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "Praise ye the Lord from the heavens praise ye him in the high places.\nPraise ye him, all his angels: praise ye him, all his hosts.\nPraise ye him, O sun and moon: praise him, all ye stars and light.\nPraise him, ye heavens of heavens: and let all the waters that are above the heavens, praise the name of the Lord.\nFor he spoke, and they were made: he commanded, and they were created.\nHe hath established them for ever, and for ages of ages: he hath made a decree, and it shall not pass away.\nPraise the Lord from the earth, ye dragons, and all ye deeps:\nFire, hail, snow, ice, stormy winds which fulfill his word:\nMountains and all hills, fruitful trees and all cedars:\nBeasts and all cattle: serpents and feathered fowls:\nKings of the earth and all people: princes and all judges of the earth:\nYoung men and maidens: let the old with the younger, praise the name of the Lord: For his name alone is exalted.\nThe praise of him is above heaven and earth: and he hath exalted the horn of his people.\nA hymn to all his saints: to the children of Israel, a people approaching him.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
 "prayer": {
 "la": "Ant. Assumpta est Maria in caelum: gaudent Angeli, laudantes benedicunt Dominum. (Alleluia).",
-"en": "Ant. Mary hath been taken to heaven. * The angels rejoice; they praise and bless the Lord. Alleluia."
+"en": "Ant. Mary hath been taken to heaven. The angels rejoice; they praise and bless the Lord. Alleluia."
 }
 },
 {
@@ -538,7 +541,8 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "O gloriosa Domina,\nExcelsa super sidera,\nQui te creavit, provide\nLactasti sacro ubere.",
-"nt": true
+"nt": true,
+"en": "O gloriosa Domina,\nExcelsa super sidera,\nQui te creavit, provide\nLactasti sacro ubere."
 }
 },
 {
@@ -556,7 +560,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Gloria tibi, Domine,\nQui natus es de Virgine,\nCum Patre, et Sancto Spiritu,\nIn sempiterna saecula.\nAmen.",
-"en": "All honour, praise and glory be,\nO Jesu, Virgin-Born, to thee;\nAll glory, as is ever meet,\nAnd Holy Ghost, for evermore.\nAmen."
+"en": "Glory be to thee, O Lord,\nwho wast born of the Virgin,\nAll glory, as is ever meet,\nfor everlasting ages.\nAmen."
 }
 },
 {
@@ -598,7 +602,8 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora.",
-"nt": true
+"nt": true,
+"en": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora."
 }
 },
 {
@@ -610,7 +615,8 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ad Bened. Ant. O gloriosa Dei Genitrix.",
-"nt": true
+"nt": true,
+"en": "Ad Bened. Ant. O gloriosa Dei Genitrix."
 }
 },
 {
@@ -627,14 +633,15 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "B enedictus ✠ Dominus, Deus Israel: quia visitavit, et fecit redemptionem plebis suae:\nEt erexit cornu salutis nobis: in domo David, pueri sui.\nSicut locutus est per os sanctorum, qui a saeculo sunt, prophetarum ejus:\nSalutem ex inimicis nostris, et de manu omnium, qui oderunt nos.\nAd faciendam misericordiam cum patribus nostris: et memorari testamenti sui sancti.\nJusjurandum, quod juravit ad abraham patrem nostrum, daturum se nobis:\nUt sine timore, de manu inimicorum nostrorum liberati, serviamus illi.\nIn sanctitate, et justitia coram ipso, omnibus diebus nostris.\nEt tu, puer, Propheta Altissimi vocaberis: praeibis enim ante faciem Domini, parare vias ejus:\nAd dandam scientiam salutis plebi ejus: in remissionem peccatorum eorum:\nPer viscera misericordiae Dei nostri: in quibus visitavit nos, oriens ex alto:\nIlluminare his, qui in tenebris, et in umbra mortis sedent: ad dirigendos pedes nostros in viam pacis.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "Blessed be the Lord + God of Israel; * because he hath visited and wrought the redemption of his people:\nAnd hath raised up an horn of salvation to us, * in the house of David his servant:\nAs he spoke by the mouth of his holy Prophets, * who are from the beginning:\nSalvation from our enemies, * and from the hand of all that hate us:\nTo perform mercy to our fathers, * and to remember his holy testament,\nThe oath, which he swore to Abraham our father, * that he would grant to us,\nThat being delivered from the hand of our enemies, * we may serve him without fear,\nIn holiness and justice before him, * all our days.\nAnd thou, child, shalt be called the prophet of the Highest: * for thou shalt go before the face of the Lord to prepare his ways:\nTo give knowledge of salvation to his people, * unto the remission of their sins:\nThrough the bowels of the mercy of our God, * in which the Orient from on high hath visited us:\nTo enlighten them that sit in darkness, and in the shadow of death: * to direct our feet into the way of peace.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"la": "Benedictus ✠ Dominus, Deus Israel: quia visitavit, et fecit redemptionem plebis suae:\nEt erexit cornu salutis nobis: in domo David, pueri sui.\nSicut locutus est per os sanctorum, qui a saeculo sunt, prophetarum ejus:\nSalutem ex inimicis nostris, et de manu omnium, qui oderunt nos.\nAd faciendam misericordiam cum patribus nostris: et memorari testamenti sui sancti.\nJusjurandum, quod juravit ad abraham patrem nostrum, daturum se nobis:\nUt sine timore, de manu inimicorum nostrorum liberati, serviamus illi.\nIn sanctitate, et justitia coram ipso, omnibus diebus nostris.\nEt tu, puer, Propheta Altissimi vocaberis: praeibis enim ante faciem Domini, parare vias ejus:\nAd dandam scientiam salutis plebi ejus: in remissionem peccatorum eorum:\nPer viscera misericordiae Dei nostri: in quibus visitavit nos, oriens ex alto:\nIlluminare his, qui in tenebris, et in umbra mortis sedent: ad dirigendos pedes nostros in viam pacis.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
+"en": "Blessed be the Lord God of Israel; because he hath visited and wrought the redemption of his people:\nAnd hath raised up an horn of salvation to us, in the house of David his servant:\nAs he spoke by the mouth of his holy Prophets, who are from the beginning:\nSalvation from our enemies, and from the hand of all that hate us:\nTo perform mercy to our fathers, and to remember his holy testament,\nThe oath, which he swore to Abraham our father, that he would grant to us,\nThat being delivered from the hand of our enemies, we may serve him without fear,\nIn holiness and justice before him, all our days.\nAnd thou, child, shalt be called the prophet of the Highest: for thou shalt go before the face of the Lord to prepare his ways:\nTo give knowledge of salvation to his people, unto the remission of their sins:\nThrough the bowels of the mercy of our God, in which the Orient from on high hath visited us:\nTo enlighten them that sit in darkness, and in the shadow of death: to direct our feet into the way of peace.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
 "prayer": {
 "la": "Ant. O gloriosa Dei Genitrix, Virgo semper Maria, quae Dominum omnium meruisti portare, et Regem Angelorum sola Virgo lactare: nostri, quaesumus, pia memorare et pro nobis semper Christum deprecare: ut, tuis fulti patrociniis, ad caelestia regna mereamur pervenire.",
-"nt": true
+"nt": true,
+"en": "Ant. O gloriosa Dei Genitrix, Virgo semper Maria, quae Dominum omnium meruisti portare, et Regem Angelorum sola Virgo lactare: nostri, quaesumus, pia memorare et pro nobis semper Christum deprecare: ut, tuis fulti patrociniis, ad caelestia regna mereamur pervenire."
 }
 },
 {
@@ -646,7 +653,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Regina caeli, laetare, alleluia; quia quem meruisti portare, alleluia, resurrexit, sicut dixit, alleluia: ora pro nobis Deum, alleluia.",
-"en": "Ant. O Queen of heaven, * rejoice! alleluia: For He whom thou didst merit to bear, alleluia, Hath arisen as he said, alleluia. Pray for us to God, alleluia."
+"en": "Ant. O Queen of heaven, rejoice! alleluia: For He whom thou didst merit to bear, alleluia, Hath arisen as he said, alleluia. Pray for us to God, alleluia."
 }
 },
 {
@@ -697,7 +704,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣.Ave Maria, gratia plena; Dominus tecum.\n℟.Benedicta tu in mulieribus, et benedictus fructus ventris tui.\n℣. Deus ✠ in adjutorium meum intende.\n℟. Domine, ad adjuvandum me festina.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae.",
-"en": "℣. Hail, Mary, full of grace, the Lord is with thee.\n℟. Blessed art thou among women, * and blessed is the fruit of thy womb.\n℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. As it was in the beginning, is now, * and ever shall be, world without end. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae."
+"en": "℣. Hail, Mary, full of grace, the Lord is with thee.\n℟. Blessed art thou among women, and blessed is the fruit of thy womb.\n℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost.\n℟. As it was in the beginning, is now, and ever shall be, world without end. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae."
 }
 },
 {
@@ -709,19 +716,20 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Memento, salutis Auctor,\nQuod nostri quondam corporis,\nEx illibata Virgine\nNascendo, formam sumpseris.",
-"en": "Remember, Author of salvation,\nThat once, of our body,\nFrom a spotless Virgin\nThou in man’s flesh becam’st a Child."
+"en": "Remember, Author of salvation,\nthat once, being born\nof a spotless Virgin,\nthou didst take the form of our body."
 }
 },
 {
 "prayer": {
 "la": "Maria, Mater gratiae,\nMater misericordiae,\nTu nos ab hoste protege\nEt hora mortis suscipe.",
-"nt": true
+"nt": true,
+"en": "Mary, Mother of grace,\nMother of mercy,\nprotect us from the enemy,\nEt hora mortis suscipe."
 }
 },
 {
 "prayer": {
 "la": "Gloria tibi, Domine,\nQui natus es de Virgine,\nCum Patre, et Sancto Spiritu,\nIn sempiterna saecula.\nAmen.",
-"en": "All honour, praise and glory be,\nO Jesu, Virgin-Born, to thee;\nAll glory, as is ever meet,\nAnd Holy Ghost, for evermore.\nAmen."
+"en": "Glory be to thee, O Lord,\nwho wast born of the Virgin,\nAll glory, as is ever meet,\nfor everlasting ages.\nAmen."
 }
 },
 {
@@ -763,13 +771,15 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora.",
-"nt": true
+"nt": true,
+"en": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora."
 }
 },
 {
 "prayer": {
 "la": "Ant. Assumpta est Maria.",
-"nt": true
+"nt": true,
+"en": "Ant. Assumpta est Maria."
 }
 },
 {
@@ -781,7 +791,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Deus, in nomine tuo salvum me fac: et in virtute tua iudica me.\nDeus, exaudi orationem meam: auribus percipe verba oris mei.\nQuoniam alieni insurrexerunt adversum me, et fortes quaesierunt animam meam: et non proposuerunt Deum ante conspectum suum.\nEcce enim, Deus adiuvat me: et Dominus susceptor est animae meae.\nAverte mala inimicis meis: et in veritate tua disperde illos.\nVoluntarie sacrificabo tibi, et confitebor nomini tuo, Domine: quoniam bonum est:\nQuoniam ex omni tribulatione eripuisti me: et super inimicos meos despexit oculus meus.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "Save me, O God, by thy name, * and judge me in thy strength.\nO God, hear my prayer: * give ear to the words of my mouth.\nFor strangers have risen up against me; and the mighty have sought after my soul: * and they have not set God before their eyes.\nFor behold God is my helper: * and the Lord is the protector of my soul.\nTurn back the evils upon my enemies; * and cut them off in thy truth.\nI will freely sacrifice to thee, * and will give praise, O God, to thy name: because it is good:\nFor thou hast delivered me out of all trouble: * and my eye hath looked down upon my enemies.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "Save me, O God, by thy name, and judge me in thy strength.\nO God, hear my prayer: give ear to the words of my mouth.\nFor strangers have risen up against me; and the mighty have sought after my soul: and they have not set God before their eyes.\nFor behold God is my helper: and the Lord is the protector of my soul.\nTurn back the evils upon my enemies; and cut them off in thy truth.\nI will freely sacrifice to thee, and will give praise, O God, to thy name: because it is good:\nFor thou hast delivered me out of all trouble: and my eye hath looked down upon my enemies.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -793,7 +803,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Laudate Dominum, omnes gentes: laudate eum, omnes populi:\nQuoniam confirmata est super nos misericordia eius: et veritas Domini manet in aeternum.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "O Praise the Lord, all ye nations: * praise him, all ye people.\nFor his mercy is confirmed upon us: * and the truth of the Lord remaineth for ever.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "O Praise the Lord, all ye nations: praise him, all ye people.\nFor his mercy is confirmed upon us: and the truth of the Lord remaineth for ever.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -805,13 +815,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Confitemini Domino quoniam bonus: quoniam in saeculum misericordia ejus.\nDicat nunc Israel quoniam bonus: quoniam in saeculum misericordia ejus.\nDicat nunc domus Aaron: quoniam in saeculum misericordia ejus.\nDicant nunc qui timent Dominum: quoniam in saeculum misericordia ejus.\nDe tribulatione invocavi Dominum: et exaudivit me in latitudine Dominus.\nDominus mihi adjutor: non timebo quid faciat mihi homo.\nDominus mihi adjutor: et ego despiciam inimicos meos.\nBonum est confidere in Domino: quam confidere in homine.\nBonum est sperare in Domino: quam sperare in principibus.\nOmnes gentes circuiérunt me: et in nomine Domini quia ultus sum in eos.\nCircumdantes circumdederunt me: et in nomine Domini quia ultus sum in eos.\nCircumdederunt me sicut apes, et exarserunt sicut ignis in spinis: et in nomine Domini quia ultus sum in eos.\nImpulsus eversus sum ut caderem: et Dominus suscepit me.\nFortitudo mea, et laus mea Dominus: et factus est mihi in salutem.\nVox exsultationis, et salutis in tabernaculis justorum.\nDextera Domini fecit virtutem: dextera Domini exaltavit me, dextera Domini fecit virtutem.\nNon moriar, sed vivam: et narrabo opera Domini.\nCastigans castigavit me Dominus: et morti non tradidit me.\nAperite mihi portas justitiae, ingressus in eas confitebor Domino: haec porta Domini, justi intrabunt in eam.\nConfitebor tibi quoniam exaudisti me: et factus es mihi in salutem.\nLapidem, quem reprobaverunt aedificantes: hic factus est in caput anguli.\nA Domino factum est istud: et est mirabile in oculis nostris.\nHaec est dies, quam fecit Dominus: exsultemus, et laetemur in ea.\nO Domine, salvum me fac, o Domine, bene prosperare: benedictus qui venit in nomine Domini.\nBenediximus vobis de domo Domini: Deus Dominus, et illuxit nobis.\nConstituite diem solemnem in condensis, usque ad cornu altaris.\nDeus meus es tu, et confitebor tibi: Deus meus es tu, et exaltabo te.\nConfitebor tibi, quoniam exaudisti me: et factus es mihi in salutem.\nConfitemini Domino quoniam bonus: quoniam in saeculum misericordia ejus.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "Give glory to the Lord, for he is good: * for his mercy endureth for ever.\nLet Israel now say, that he is good: * that his mercy endureth for ever.\nLet the house of Aaron now say, * that his mercy endureth for ever.\nLet them that fear the Lord now say, * that his mercy endureth for ever.\nIn my trouble I called upon the Lord: * and the Lord heard me, and enlarged me.\nThe Lord is my helper: * I will not fear what man can do unto me.\nThe Lord is my helper: * and I will look over my enemies.\nIt is good to confide in the Lord, * rather than to have confidence in man.\nIt is good to trust in the Lord, * rather than to trust in princes.\nAll nations compassed me about; * and in the name of the Lord I have been revenged on them.\nSurrounding me they compassed me about: * and in the name of the Lord I have been revenged on them.\nThey surrounded me like bees, † and they burned like fire among thorns: * and in the name of the Lord I was revenged on them.\nBeing pushed I was overturned that I might fall: * but the Lord supported me.\nThe Lord is my strength and my praise: * and he is become my salvation.\nThe voice of rejoicing and of salvation * is in the tabernacles of the just.\nThe right hand of the Lord hath wrought strength: † the right hand of the Lord hath exalted me: * the right hand of the Lord hath wrought strength.\nI shall not die, but live: * and shall declare the works of the Lord.\nThe Lord chastising hath chastised me: * but he hath not delivered me over to death.\nOpen ye to me the gates of justice: † I will go in to them, and give praise to the Lord. * (20) This is the gate of the Lord, the just shall enter into it.\nI will give glory to thee because thou hast heard me: * and art become my salvation.\nThe stone which the builders rejected; * the same is become the head of the corner.\nThis is the Lord’s doing: * and it is wonderful in our eyes.\nThis is the day which the Lord hath made: * let us be glad and rejoice therein.\nO Lord, save me: † O Lord, give good success: * (26a) Blessed be he that cometh in the name of the Lord.\nWe have blessed you out of the house of the Lord: * (27a) The Lord is God, and he hath shone upon us.\nAppoint a solemn day, with shady boughs, * even to the horn of the altar.\nThou art my God, and I will praise thee: * thou art my God, and I will exalt thee.\nI will give glory to thee because thou hast heard me: * and art become my salvation.\nGive glory to the Lord, for he is good: * for his mercy endureth for ever.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "Give glory to the Lord, for he is good: for his mercy endureth for ever.\nLet Israel now say, that he is good: that his mercy endureth for ever.\nLet the house of Aaron now say, that his mercy endureth for ever.\nLet them that fear the Lord now say, that his mercy endureth for ever.\nIn my trouble I called upon the Lord: and the Lord heard me, and enlarged me.\nThe Lord is my helper: I will not fear what man can do unto me.\nThe Lord is my helper: and I will look over my enemies.\nIt is good to confide in the Lord, rather than to have confidence in man.\nIt is good to trust in the Lord, rather than to trust in princes.\nAll nations compassed me about; and in the name of the Lord I have been revenged on them.\nSurrounding me they compassed me about: and in the name of the Lord I have been revenged on them.\nThey surrounded me like bees, and they burned like fire among thorns: and in the name of the Lord I was revenged on them.\nBeing pushed I was overturned that I might fall: but the Lord supported me.\nThe Lord is my strength and my praise: and he is become my salvation.\nThe voice of rejoicing and of salvation is in the tabernacles of the just.\nThe right hand of the Lord hath wrought strength: the right hand of the Lord hath exalted me: the right hand of the Lord hath wrought strength.\nI shall not die, but live: and shall declare the works of the Lord.\nThe Lord chastising hath chastised me: but he hath not delivered me over to death.\nOpen ye to me the gates of justice: I will go in to them, and give praise to the Lord. This is the gate of the Lord, the just shall enter into it.\nI will give glory to thee because thou hast heard me: and art become my salvation.\nThe stone which the builders rejected; the same is become the head of the corner.\nThis is the Lord’s doing: and it is wonderful in our eyes.\nThis is the day which the Lord hath made: let us be glad and rejoice therein.\nO Lord, save me: O Lord, give good success: Blessed be he that cometh in the name of the Lord.\nWe have blessed you out of the house of the Lord: The Lord is God, and he hath shone upon us.\nAppoint a solemn day, with shady boughs, even to the horn of the altar.\nThou art my God, and I will praise thee: thou art my God, and I will exalt thee.\nI will give glory to thee because thou hast heard me: and art become my salvation.\nGive glory to the Lord, for he is good: for his mercy endureth for ever.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
 "prayer": {
 "la": "Ant. Assumpta est Maria in caelum: gaudent Angeli, laudantes benedicunt Dominum. (Alleluia).",
-"en": "Ant. Mary hath been taken to heaven. * The angels rejoice; they praise and bless the Lord. Alleluia."
+"en": "Ant. Mary hath been taken to heaven. The angels rejoice; they praise and bless the Lord. Alleluia."
 }
 },
 {
@@ -829,7 +839,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Sancta Maria, Mater Christi, Audi rogantes servulos.\n℟. Sancta.\n℣. Et impetratam nobis caelitus tu defer indulgentiam.\n℟. Audi.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Sancta.",
-"en": "℣. Holy Mary, Mother of Christ, * Hear thy servants who pray to thee.\n℟. Holy Mary.\n℣. And bring us the pardon thou hast won from heaven.\n℟. Hear thy servants.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. Holy Mary."
+"en": "℣. Holy Mary, Mother of Christ, Hear thy servants who pray to thee.\n℟. Holy Mary.\n℣. And bring us the pardon thou hast won from heaven.\n℟. Hear thy servants.\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost.\n℟. Holy Mary."
 }
 },
 {
@@ -847,13 +857,14 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Sancta Maria, Mater Christi, audi rogantes servulos, Alleluja, alleluja.\n℟. Sancta.\nEt impetratam nobis caelitus tu defer indulgentiam.\n℟. Alleluja, alleluja.\n℣. Gloria Patri.\n℟. Sancta.\n℣. Sancta Dei Genitrix, Virgo semper Maria.",
-"en": "℣. Holy Mary, Mother of Christ, * Hear thy servants who pray to thee. Alleluia, alleluia.\n℟. Holy Mary.\nAnd bring us the pardon thou hast won from heaven.\n℟. Alleluia * alleluia.\n℣. Glory be to the Father.\n℟. Holy Mary.\n℣. Holy Mother of God, Mary ever Virgin,"
+"en": "℣. Holy Mary, Mother of Christ, Hear thy servants who pray to thee. Alleluia, alleluia.\n℟. Holy Mary.\nAnd bring us the pardon thou hast won from heaven.\n℟. Alleluia alleluia.\n℣. Glory be to the Father.\n℟. Holy Mary.\n℣. Holy Mother of God, Mary ever Virgin,"
 }
 },
 {
 "prayer": {
 "la": "℟. Intercede pro nobis ad Dominum, Deum nostrum, alleluja.",
-"nt": true
+"nt": true,
+"en": "℟. Intercede pro nobis ad Dominum, Deum nostrum, alleluja."
 }
 },
 {
@@ -883,7 +894,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Virgo Maria, non est tibi similis orta in mundo inter mulieres: florens ut rosa, fragrans sicut lilium: ora pro nobis, sancta Dei Génitrix. (Alleluja).",
-"nt": true
+"en": "Ant. O Virgin Mary, none like thee has been born in the world among women: blooming as the rose, fragrant as the lily: pray for us, O holy Mother of God. (Alleluia.)"
 }
 },
 {
@@ -910,7 +921,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣.Ave Maria, gratia plena; Dominus tecum.\n℟.Benedicta tu in mulieribus, et benedictus fructus ventris tui.\n℣. Deus ✠ in adjutorium meum intende.\n℟. Domine, ad adjuvandum me festina.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae.",
-"en": "℣. Hail, Mary, full of grace, the Lord is with thee.\n℟. Blessed art thou among women, * and blessed is the fruit of thy womb.\n℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. As it was in the beginning, is now, * and ever shall be, world without end. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae."
+"en": "℣. Hail, Mary, full of grace, the Lord is with thee.\n℟. Blessed art thou among women, and blessed is the fruit of thy womb.\n℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost.\n℟. As it was in the beginning, is now, and ever shall be, world without end. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae."
 }
 },
 {
@@ -922,19 +933,21 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Memento, salutis Auctor,\nQuod nostri quondam corporis,\nEx illibata Virgine Nascendo,\nformam sumpseris.",
-"nt": true
+"nt": true,
+"en": "Remember, Author of salvation,\nthat once, being born\nEx illibata Virgine Nascendo,\nformam sumpseris."
 }
 },
 {
 "prayer": {
 "la": "Maria, Mater gratiae,\nMater misericordiae,\nTu nos ab hoste protege\nEt hora mortis suscipe.",
-"nt": true
+"nt": true,
+"en": "Mary, Mother of grace,\nMother of mercy,\nprotect us from the enemy,\nEt hora mortis suscipe."
 }
 },
 {
 "prayer": {
 "la": "Gloria tibi, Domine,\nQui natus es de Virgine,\nCum Patre, et Sancto Spiritu,\nIn sempiterna saecula.\nAmen.",
-"en": "All honour, praise and glory be,\nO Jesu, Virgin-Born, to thee;\nAll glory, as is ever meet,\nAnd Holy Ghost, for evermore.\nAmen."
+"en": "Glory be to thee, O Lord,\nwho wast born of the Virgin,\nAll glory, as is ever meet,\nfor everlasting ages.\nAmen."
 }
 },
 {
@@ -976,13 +989,15 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora.",
-"nt": true
+"nt": true,
+"en": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora."
 }
 },
 {
 "prayer": {
 "la": "Ant. Maria Virgo.",
-"nt": true
+"nt": true,
+"en": "Ant. Maria Virgo."
 }
 },
 {
@@ -994,7 +1009,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ad Dominum cum tribularer clamavi: et exaudivit me.\nDomine, libera animam meam a labiis iniquis, et a lingua dolosa.\nQuid detur tibi, aut quid apponatur tibi ad linguam dolosam?\nSagittae potentis acutae, cum carbonibus desolatoriis.\nHeu mihi, quia incolatus meus prolongatus est: habitavi cum habitantibus Cedar: multum incola fuit anima mea.\nCum his, qui oderunt pacem, eram pacificus: cum loquebar illis, impugnabant me gratis.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "In my trouble I cried to the Lord: * and he heard me.\nO Lord, deliver my soul from wicked lips, * and a deceitful tongue.\nWhat shall be given to thee, or what shall be added to thee, * to a deceitful tongue?\nThe sharp arrows of the mighty, * with coals that lay waste.\nWoe is me, that my sojourning is prolonged! † I have dwelt with the inhabitants of Cedar: * (6) my soul hath been long a sojourner.\nWith them that hated peace I was peaceable: * when I spoke to them they fought against me without cause.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "In my trouble I cried to the Lord: and he heard me.\nO Lord, deliver my soul from wicked lips, and a deceitful tongue.\nWhat shall be given to thee, or what shall be added to thee, to a deceitful tongue?\nThe sharp arrows of the mighty, with coals that lay waste.\nWoe is me, that my sojourning is prolonged! I have dwelt with the inhabitants of Cedar: my soul hath been long a sojourner.\nWith them that hated peace I was peaceable: when I spoke to them they fought against me without cause.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -1006,7 +1021,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Levavi oculos meos in montes, unde veniet auxilium mihi.\nAuxilium meum a Domino, qui fecit caelum et terram.\nNon det in commotionem pedem tuum: neque dormitet qui custodit te.\nEcce, non dormitabit neque dormiet, qui custodit Israel.\nDominus custodit te, Dominus protectio tua, super manum dexteram tuam.\nPer diem sol non uret te: neque luna per noctem.\nDominus custodit te ab omni malo: custodiat animam tuam Dominus.\nDominus custodiat introitum tuum, et exitum tuum: ex hoc nunc, et usque in saeculum.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "I have lifted up my eyes to the mountains, * from whence help shall come to me.\nMy help is from the Lord, * who made heaven and earth.\nMay he not suffer thy foot to be moved: * neither let him slumber that keepeth thee.\nBehold he shall neither slumber nor sleep, * that keepeth Israel.\nThe Lord is thy keeper, the Lord is thy protection * upon thy right hand.\nThe sun shall not burn thee by day: * nor the moon by night.\nThe Lord keepeth thee from all evil: * may the Lord keep thy soul.\nMay the Lord keep thy coming in and thy going out; * from henceforth now and for ever.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "I have lifted up my eyes to the mountains, from whence help shall come to me.\nMy help is from the Lord, who made heaven and earth.\nMay he not suffer thy foot to be moved: neither let him slumber that keepeth thee.\nBehold he shall neither slumber nor sleep, that keepeth Israel.\nThe Lord is thy keeper, the Lord is thy protection upon thy right hand.\nThe sun shall not burn thee by day: nor the moon by night.\nThe Lord keepeth thee from all evil: may the Lord keep thy soul.\nMay the Lord keep thy coming in and thy going out; from henceforth now and for ever.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -1018,13 +1033,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Laetatus sum in his, quae dicta sunt mihi: In domum Domini ibimus.\nStantes erant pedes nostri, in atriis tuis, Ierusalem.\nIerusalem, quae aedificatur ut civitas: cuius participatio eius in idipsum.\nIlluc enim ascenderunt tribus, tribus Domini: testimonium Israel ad confitendum nomini Domini.\nQuia illic sederunt sedes in iudicio, sedes super domum David.\nRogate quae ad pacem sunt Ierusalem: et abundantia diligentibus te:\nFiat pax in virtute tua: et abundantia in turribus tuis.\nPropter fratres meos, et proximos meos, loquebar pacem de te:\nPropter domum Domini, Dei nostri, quaesivi bona tibi.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "I rejoiced at the things that were said to me: * We shall go into the house of the Lord.\nOur feet were standing * in thy courts, O Jerusalem.\nJerusalem, which is built as a city, * which is compact together.\nFor thither did the tribes go up, the tribes of the Lord: * the testimony of Israel, to praise the name of the Lord.\nBecause their seats have sat in judgment, * seats upon the house of David.\nPray ye for the things that are for the peace of Jerusalem: * and abundance for them that love thee.\nLet peace be in thy strength: * and abundance in thy towers.\nFor the sake of my brethren, and of my neighbours, * I spoke peace of thee.\nBecause of the house of the Lord our God, * I have sought good things for thee.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "I rejoiced at the things that were said to me: We shall go into the house of the Lord.\nOur feet were standing in thy courts, O Jerusalem.\nJerusalem, which is built as a city, which is compact together.\nFor thither did the tribes go up, the tribes of the Lord: the testimony of Israel, to praise the name of the Lord.\nBecause their seats have sat in judgment, seats upon the house of David.\nPray ye for the things that are for the peace of Jerusalem: and abundance for them that love thee.\nLet peace be in thy strength: and abundance in thy towers.\nFor the sake of my brethren, and of my neighbours, I spoke peace of thee.\nBecause of the house of the Lord our God, I have sought good things for thee.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
 "prayer": {
 "la": "Ant.. Maria Virgo assumpta est ad aethereum thalamum, in quo Rex regum stellato sedet solio. (Alleluja).",
-"en": "Ant. The Virgin Mary hath been taken into the chamber on high, * where the King of kings sitteth on a throne amid the stars."
+"en": "Ant. The Virgin Mary hath been taken into the chamber on high, where the King of kings sitteth on a throne amid the stars."
 }
 },
 {
@@ -1042,7 +1057,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℟. Sancta Dei Genitrix, Virgo semper Maria. Sancta.\n℣. Intercede pro nobis ad Dominum, Deum nostrum. Virgo. Gloria Patri, et Filio, et Spiritui Sancto. Sancta.\n℣. Post partum, Virgo, inviolata permansisti.\n℟. Dei Genitrix, intercede pro nobis.",
-"en": "℟. Holy Mother of God, Mary ever Virgin. * Holy Mother.\n℣. Pray for us to the Lord our God. * Mary ever Virgin. Glory be to the Father, and to the Son, and to the Holy Ghost. * Holy Mother.\n℣. After childbirth thou didst remain a virgin.\n℟. Mother of God, pray for us."
+"en": "℟. Holy Mother of God, Mary ever Virgin. Holy Mother.\n℣. Pray for us to the Lord our God. Mary ever Virgin. Glory be to the Father, and to the Son, and to the Holy Ghost. Holy Mother.\n℣. After childbirth thou didst remain a virgin.\n℟. Mother of God, pray for us."
 }
 },
 {
@@ -1054,7 +1069,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℟. Sancta Dei Genitrix, Virgo semper Maria, Alleluja, alleluja. Sancta.\n℣. Intercede pro nobis ad Dominum, Deum nostrum. Alleluja, alleluja. Gloria Patri. Sancta.\n℣. Post partum, Virgo, inviolata permansisti.\n℟. Dei Genitrix, intercede pro nobis, alleluja.",
-"en": "℟. Holy Mother of God, Mary ever Virgin, alleluia, alleluia. * Holy Mother.\n℣. Pray for us to the Lord our God. Alleluia, alleluia. Glory be to the Father. * Holy Mother.\n℣. After childbirth thou didst remain a virgin.\n℟. Mother of God, pray for us. Alleluia."
+"en": "℟. Holy Mother of God, Mary ever Virgin, alleluia, alleluia. Holy Mother.\n℣. Pray for us to the Lord our God. Alleluia, alleluia. Glory be to the Father. Holy Mother.\n℣. After childbirth thou didst remain a virgin.\n℟. Mother of God, pray for us. Alleluia."
 }
 },
 {
@@ -1084,7 +1099,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Virgo Maria, non est tibi similis orta in mundo inter mulieres: florens ut rosa, fragrans sicut lilium: ora pro nobis, sancta Dei Genitrix. (Alleluja).",
-"nt": true
+"en": "Ant. O Virgin Mary, none like thee has been born in the world among women: blooming as the rose, fragrant as the lily: pray for us, O holy Mother of God. (Alleluia.)"
 }
 },
 {
@@ -1111,7 +1126,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣.Ave Maria, gratia plena; Dominus tecum.\n℟.Benedicta tu in mulieribus, et benedictus fructus ventris tui.\n℣. Deus ✠ in adjutorium meum intende.\n℟. Domine, ad adjuvandum me festina.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae.",
-"en": "℣. Hail, Mary, full of grace, the Lord is with thee.\n℟. Blessed art thou among women, * and blessed is the fruit of thy womb.\n℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. As it was in the beginning, is now, * and ever shall be, world without end. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae."
+"en": "℣. Hail, Mary, full of grace, the Lord is with thee.\n℟. Blessed art thou among women, and blessed is the fruit of thy womb.\n℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost.\n℟. As it was in the beginning, is now, and ever shall be, world without end. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae."
 }
 },
 {
@@ -1123,19 +1138,20 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Memento, salutis Auctor,\nQuod nostri quondam corporis,\nEx illibata Virgine\nNascendo, formam sumpseris.",
-"en": "Remember, Author of salvation,\nThat once, of our body,\nFrom a spotless Virgin\nThou in man’s flesh becam’st a Child."
+"en": "Remember, Author of salvation,\nthat once, being born\nof a spotless Virgin,\nthou didst take the form of our body."
 }
 },
 {
 "prayer": {
 "la": "Maria, Mater gratiae,\nMater misericordiae,\nTu nos ab hoste protege\nEt hora mortis suscipe.",
-"nt": true
+"nt": true,
+"en": "Mary, Mother of grace,\nMother of mercy,\nprotect us from the enemy,\nEt hora mortis suscipe."
 }
 },
 {
 "prayer": {
 "la": "Gloria tibi, Domine,\nQui natus es de Virgine,\nCum Patre, et Sancto Spiritu,\nIn sempiterno saecula.\nAmen.",
-"en": "All honour, praise and glory be,\nO Jesu, Virgin-Born, to thee;\nAll glory, as is ever meet,\nThrough everlasting ages.\nAmen."
+"en": "Glory be to thee, O Lord,\nwho wast born of the Virgin,\nAll glory, as is ever meet,\nThrough everlasting ages.\nAmen."
 }
 },
 {
@@ -1177,7 +1193,8 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora.",
-"nt": true
+"nt": true,
+"en": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora."
 }
 },
 {
@@ -1195,7 +1212,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ad te levavi oculos meos, qui habitas in caelis.\nEcce, sicut oculi servorum in manibus dominorum suorum,\nSicut oculi ancillae in manibus dominae suae: ita oculi nostri ad Dominum, Deum nostrum, donec misereatur nostri.\nMiserere nostri, Domine, miserere nostri: quia multum repleti sumus despectione:\nQuia multum repleta est anima nostra: opprobrium abundantibus, et despectio superbis.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "To thee have I lifted up my eyes, * who dwellest in heaven.\nBehold as the eyes of servants * are on the hands of their masters,\nAs the eyes of the handmaid are on the hands of her mistress: * so are our eyes unto the Lord our God, until he have mercy on us.\nHave mercy on us, O Lord, have mercy on us: * for we are greatly filled with contempt.\nFor our soul is greatly filled: * we are a reproach to the rich, and contempt to the proud.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "To thee have I lifted up my eyes, who dwellest in heaven.\nBehold as the eyes of servants are on the hands of their masters,\nAs the eyes of the handmaid are on the hands of her mistress: so are our eyes unto the Lord our God, until he have mercy on us.\nHave mercy on us, O Lord, have mercy on us: for we are greatly filled with contempt.\nFor our soul is greatly filled: we are a reproach to the rich, and contempt to the proud.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -1207,7 +1224,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Nisi quia Dominus erat in nobis, dicat nunc Israel: nisi quia Dominus erat in nobis,\nCum exsurgerent homines in nos, forte vivos deglutissent nos:\nCum irasceretur furor eorum in nos, forsitan aqua absorbuisset nos.\nTorrentem pertransivit anima nostra: forsitan pertransisset anima nostra aquam intolerabilem.\nBenedictus Dominus qui non dedit nos in captionem dentibus eorum.\nanima nostra sicut passer erepta est de laqueo venantium:\nLaqueus contritus est, et nos liberati sumus.\nAdjutorium nostrum in nomine Domini, qui fecit caelum et terram.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "If it had not been that the Lord was with us, let Israel now say: * (2a) If it had not been that the Lord was with us,\nWhen men rose up against us, * (3a) perhaps they had swallowed us up alive.\nWhen their fury was enkindled against us, * (4) perhaps the waters had swallowed us up.\nOur soul hath passed through a torrent: * perhaps our soul had passed through a water insupportable.\nBlessed be the Lord, * who hath not given us to be a prey to their teeth.\nOur soul hath been delivered as a sparrow * out of the snare of the fowlers.\nThe snare is broken, * and we are delivered.\nOur help is in the name of the Lord, * who made heaven and earth.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "If it had not been that the Lord was with us, let Israel now say: If it had not been that the Lord was with us,\nWhen men rose up against us, perhaps they had swallowed us up alive.\nWhen their fury was enkindled against us, perhaps the waters had swallowed us up.\nOur soul hath passed through a torrent: perhaps our soul had passed through a water insupportable.\nBlessed be the Lord, who hath not given us to be a prey to their teeth.\nOur soul hath been delivered as a sparrow out of the snare of the fowlers.\nThe snare is broken, and we are delivered.\nOur help is in the name of the Lord, who made heaven and earth.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -1219,13 +1236,14 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Qui confidunt in Domino, sicut mons Sion: non commovebitur in aeternum, qui habitat in Jerusalem.\nMontes in circuitu ejus: et Dominus in circuitu populi sui, ex hoc nunc et usque in saeculum.\nQuia non relinquet Dominus virgam peccatorum super sortem justorum: ut non extendant justi ad iniquitatem manus suas.\nBenefac, Domine, bonis, et rectis corde.\nDeclinantes autem in obligationes adducet Dominus cum operantibus iniquitatem: pax super Israel.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "They who trust in the Lord are like Mount Sinai, which is immovable; which forever stands.\nMountains are round about it: ‡ so the Lord is round about his people * from henceforth now and for ever.\nFor the Lord will not leave the rod of sinners upon the lot of the just: * that the just may not stretch forth their hands to iniquity.\nDo good, O Lord, to those that are good, * and to the upright of heart.\nBut such as turn aside into bonds, the Lord shall lead out with the workers of iniquity: * peace upon Israel.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "They who trust in the Lord are like Mount Sinai, which is immovable; which forever stands.\nMountains are round about it: so the Lord is round about his people from henceforth now and for ever.\nFor the Lord will not leave the rod of sinners upon the lot of the just: that the just may not stretch forth their hands to iniquity.\nDo good, O Lord, to those that are good, and to the upright of heart.\nBut such as turn aside into bonds, the Lord shall lead out with the workers of iniquity: peace upon Israel.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
 "prayer": {
-"la": "Ant. In ordorem unguentorum tuorum curiumus: adolescentulae dilexerunt te nimis. (Alleluia).",
-"nt": true
+"la": "Ant. In odorem unguentorum tuorum currimus: adolescentulae dilexerunt te nimis. (Alleluia).",
+"nt": true,
+"en": "Ant. In odorem unguentorum tuorum currimus: adolescentulae dilexerunt te nimis. (Alleluia)."
 }
 },
 {
@@ -1243,7 +1261,8 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℟. Post partum, Virgo, Inviolata permansisti. Post.\n℟. Dei Genitrix, intercede pro nobis. Inviolata. Gloria Patri, et Filio, et Spiritui Sancto. Post.",
-"nt": true
+"nt": true,
+"en": "℟. Post partum, Virgo, Inviolata permansisti. Post.\n℟. Dei Genitrix, intercede pro nobis. Inviolata. Gloria Patri, et Filio, et Spiritui Sancto. Post."
 }
 },
 {
@@ -1255,7 +1274,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Tempore Paschali:\n℟. Post partum, Virgo, inviolata permansisti, Alleluia, alleluia. Post.\n℣. Dei Genitrix, intercede pro nobis. Alleluia, alleluia. Gloria Patri. Post.\n℣. Speciosa facta es et suavis.\n℟. In deliciis tuis, sancta Dei Genitrix, alleluia.",
-"en": "In Paschaltide:\n℟. After childbirth thou didst remain a virgin undefiled, alleluia, alleluia. * After childbirth.\n℣. Mother of God, pray for us. Alleluia, alleluia. Glory be to the Father. * After childbirth.\n℣. O holy Mother of God.\n℟. In thy delights, O holy Mother of God. Alleluia."
+"en": "In Paschaltide:\n℟. After childbirth thou didst remain a virgin undefiled, alleluia, alleluia. After childbirth.\n℣. Mother of God, pray for us. Alleluia, alleluia. Glory be to the Father. After childbirth.\n℣. O holy Mother of God.\n℟. In thy delights, O holy Mother of God. Alleluia."
 }
 },
 {
@@ -1266,7 +1285,7 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Oremus,\nDeus, qui virginalem aulam beatae Mariae Virginis, in qua habitare, eligere dignatus es: da, quaesumus; ut sua nos defensione muniamus, jucundos suae facias interesse commemorationi: Qui vivis et regnas cum Deo Patre in unitate Spiritus Sancti Deus: per omnia saecula saeculorum.\n℟. Amen.",
+"la": "Oremus,\nDeus, qui virginalem aulam beatae Mariae Virginis, in qua habitare, eligere dignatus es: da, quaesumus; ut sua nos defensione munitos, jucundos suae facias interesse commemorationi: Qui vivis et regnas cum Deo Patre in unitate Spiritus Sancti Deus: per omnia saecula saeculorum.\n℟. Amen.",
 "en": "Let us pray.\nO God, who didst vouchsafe to choose the virginal dwelling of the blessed Virgin Mary to dwell therein: grant, we beseech thee, that, guarded by her defence, we may take part with joy in her commemoration: Who livest and reignest with God the Father in the unity of the Holy Ghost, God, world without end.\n℟. Amen."
 }
 },
@@ -1279,7 +1298,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Virgo Maria, non est tibi similis orta in mundo inter mulieres: florens ut rosa, fragrans sicut lilium: ora pro nobis, sancta Dei Genitrix. (Alleluia).",
-"nt": true
+"en": "Ant. O Virgin Mary, none like thee has been born in the world among women: blooming as the rose, fragrant as the lily: pray for us, O holy Mother of God. (Alleluia.)"
 }
 },
 {
@@ -1306,7 +1325,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣.Ave Maria, gratia plena; Dominus tecum.\n℟.Benedicta tu in mulieribus, et benedictus fructus ventris tui.\n℣. Deus ✠ in adjutorium meum intende.\n℟. Domine, ad adjuvandum me festina.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae.",
-"en": "℣. Hail, Mary, full of grace, the Lord is with thee.\n℟. Blessed art thou among women, * and blessed is the fruit of thy womb.\n℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. As it was in the beginning, is now, * and ever shall be, world without end. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae."
+"en": "℣. Hail, Mary, full of grace, the Lord is with thee.\n℟. Blessed art thou among women, and blessed is the fruit of thy womb.\n℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost.\n℟. As it was in the beginning, is now, and ever shall be, world without end. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae."
 }
 },
 {
@@ -1318,19 +1337,20 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Memento, salutis Auctor,\nQuod nostri quondam corporis,\nEx illibata Virgine\nNascendo, formam sumpseris.",
-"en": "Remember, Author of salvation,\nThat once, of our body,\nFrom a spotless Virgin\nThou in man’s flesh becam’st a Child."
+"en": "Remember, Author of salvation,\nthat once, being born\nof a spotless Virgin,\nthou didst take the form of our body."
 }
 },
 {
 "prayer": {
 "la": "Maria, Mater gratiae,\nMater misericordiae,\nTu nos ab hoste protege\nEt hora mortis suscipe.",
-"nt": true
+"nt": true,
+"en": "Mary, Mother of grace,\nMother of mercy,\nprotect us from the enemy,\nEt hora mortis suscipe."
 }
 },
 {
 "prayer": {
 "la": "Gloria tibi, Domine,\nQui natus es de Virgine,\nCum Patre, et Sancto Spiritu,\nIn sempiterno saecula.\nAmen.",
-"en": "All honour, praise and glory be,\nO Jesu, Virgin-Born, to thee;\nAll glory, as is ever meet,\nThrough everlasting ages.\nAmen."
+"en": "Glory be to thee, O Lord,\nwho wast born of the Virgin,\nAll glory, as is ever meet,\nThrough everlasting ages.\nAmen."
 }
 },
 {
@@ -1372,7 +1392,8 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora.",
-"nt": true
+"nt": true,
+"en": "Dudum sacrata pectora\nTua replesti gratia:\nDimitte nostra crimina,\nEt da quieta tempora."
 }
 },
 {
@@ -1390,7 +1411,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "In convertendo Dominus captivitatem Sion: facti sumus sicut consolati:\nTunc repletum est gaudio os nostrum: et lingua nostra exsultatione.\nTunc dicent inter gentes: Magnificavit Dominus facere cum eis.\nMagnificavit Dominus facere nobiscum: facti sumus laetantes.\nConverte, Domine, captivitatem nostram, sicut torrens in Austro.\nQui seminant in lacrimis, in exsultatione metent.\nEuntes ibant et flebant, mittentes semina sua.\nVenientes autem venient cum exsultatione, portantes manipulos suos.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "When the Lord brought back the captivity of Sion, * we became like men comforted.\nThen was our mouth filled with gladness; * and our tongue with joy.\nThen shall they say among the Gentiles: * The Lord hath done great things for them.\nThe Lord hath done great things for us: * we are become joyful.\nTurn again our captivity, O Lord, * as a stream in the south.\nThey that sow in tears * shall reap in joy.\nGoing they went and wept, * casting their seeds.\nBut coming they shall come with joyfulness, * carrying their sheaves.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "When the Lord brought back the captivity of Sion, we became like men comforted.\nThen was our mouth filled with gladness; and our tongue with joy.\nThen shall they say among the Gentiles: The Lord hath done great things for them.\nThe Lord hath done great things for us: we are become joyful.\nTurn again our captivity, O Lord, as a stream in the south.\nThey that sow in tears shall reap in joy.\nGoing they went and wept, casting their seeds.\nBut coming they shall come with joyfulness, carrying their sheaves.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -1402,7 +1423,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Nisi Dominus aedificaverit domum, in vanum laboraverunt qui aedificant eam.\nNisi Dominus custodierit civitatem, frustra vigilat qui custodit eam.\nVanum est vobis ante lucem surgere: surgite postquam sederitis, qui manducatis panem doloris.\nCum dederit dilectis suis somnum: ecce hereditas Domini filii: merces, fructus ventris.\nSicut sagittae in manu potentis: ita filii excussorum.\nBeatus vir, qui implevit desiderium suum ex ipsis: non confundetur cum loquetur inimicis suis in porta.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "Unless the Lord build the house, * they labour in vain that build it.\nUnless the Lord keep the city, * he watcheth in vain that keepeth it.\nIt is vain for you to rise before light, * rise ye after you have sitten, you that eat the bread of sorrow.\nWhen he shall give sleep to his beloved, * (3) behold the inheritance of the Lord are children: the reward, the fruit of the womb.\nAs arrows in the hand of the mighty, * so the children of them that have been shaken.\nBlessed is the man that hath filled the desire with them; * he shall not be confounded when he shall speak to his enemies in the gate.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "Unless the Lord build the house, they labour in vain that build it.\nUnless the Lord keep the city, he watcheth in vain that keepeth it.\nIt is vain for you to rise before light, rise ye after you have sitten, you that eat the bread of sorrow.\nWhen he shall give sleep to his beloved, behold the inheritance of the Lord are children: the reward, the fruit of the womb.\nAs arrows in the hand of the mighty, so the children of them that have been shaken.\nBlessed is the man that hath filled the desire with them; he shall not be confounded when he shall speak to his enemies in the gate.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -1414,13 +1435,14 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Beati, omnes, qui timent Dominum, qui ambulant in viis ejus.\nLabores manuum tuarum quia manducabis: beatus es, et bene tibi erit.\nUxor tua sicut vitis abundans, in lateribus domus tuae.\nFilii tui sicut novellae olivarum, in circuitu mensae tuae.\nEcce, sic benedicetur homo, qui timet Dominum.\nBenedicat tibi Dominus ex Sion: et videas bona Jerusalem omnibus diebus vitae tuae.\nEt videas filios filiorum tuorum, pacem super Israel.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "Blessed are all they that fear the Lord: * that walk in his ways.\nFor thou shalt eat the labours of thy hands: * blessed art thou, and it shall be well with thee.\nThy wife as a fruitful vine, * on the sides of thy house.\nThy children as olive plants, * round about thy table.\nBehold, thus shall the man be blessed * that feareth the Lord.\nMay the Lord bless thee out of Sion: * and mayst thou see the good things of Jerusalem all the days of thy life.\nAnd mayst thou see thy children’s children, * peace upon Israel.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "Blessed are all they that fear the Lord: that walk in his ways.\nFor thou shalt eat the labours of thy hands: blessed art thou, and it shall be well with thee.\nThy wife as a fruitful vine, on the sides of thy house.\nThy children as olive plants, round about thy table.\nBehold, thus shall the man be blessed that feareth the Lord.\nMay the Lord bless thee out of Sion: and mayst thou see the good things of Jerusalem all the days of thy life.\nAnd mayst thou see thy children’s children, peace upon Israel.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
 "prayer": {
-"la": "Ant. Pulchra es Pulchra es et decora, filia Jerusaelem, terribilis ut castrorum acies ordinata. (Alleluja).",
-"nt": true
+"la": "Ant. Pulchra es Pulchra es et decora, filia Jerusalem, terribilis ut castrorum acies ordinata. (Alleluja).",
+"nt": true,
+"en": "Ant. Pulchra es Pulchra es et decora, filia Jerusalem, terribilis ut castrorum acies ordinata. (Alleluja)."
 }
 },
 {
@@ -1450,7 +1472,8 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Speciosa facta es et suavis, Alleluja, alleluja.\n℟. In deliciis tuis, sancta Dei Genitrix. Alleluja, alleluja. Gloria Patri. Speciosa.\n℣. Eligit eam Deus, et praelegit eam.\n℟. Et habitare eam facit in tabernaculo suo, alleluja.",
-"nt": true
+"nt": true,
+"en": "℣. Speciosa facta es et suavis, Alleluja, alleluja.\n℟. In deliciis tuis, sancta Dei Genitrix. Alleluja, alleluja. Gloria Patri. Speciosa.\n℣. God hath chosen her, and fore-chosen her.\n℟. And hath made her to dwell in his tabernacle. Alleluia."
 }
 },
 {
@@ -1461,7 +1484,7 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Oremus,\nAmulorum tuorum, quaesumus, Domine, delictis ignosce: ut, qui placere de actibus nostris vellemus, Genitricis Filii tui intercessione salvemur. Qui tecum vivit et regnat in unitate Spiritus Sancti Deus: per omnia saecula saeculorum.\n℟. Amen.",
+"la": "Oremus,\nFamulorum tuorum, quaesumus, Domine, delictis ignosce: ut, qui placere de actibus nostris non valemus, Genitricis Filii tui intercessione salvemur. Qui tecum vivit et regnat in unitate Spiritus Sancti Deus: per omnia saecula saeculorum.\n℟. Amen.",
 "en": "Let us pray.\nPardon, we beseech thee, O Lord, the sins of thy servants: that we, who would please thee by our deeds, may be saved by the intercession of the Mother of thy Son. Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.\n℟. Amen."
 }
 },
@@ -1474,7 +1497,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Benedicamus Domino. (Alleluja).\n℟. Deo gratias. (Alleluja).",
-"nt": true
+"en": "℣. Let us bless the Lord. (Alleluia.)\n℟. Thanks be to God. (Alleluia.)"
 }
 },
 {
@@ -1501,7 +1524,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣.Ave Maria, gratia plena; Dominus tecum.\n℟.Benedicta tu in mulieribus, et benedictus fructus ventris tui.\n℣. Deus ✠ in adjutorium meum intende.\n℟. Domine, ad adjuvandum me festina.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae.",
-"en": "℣. Hail, Mary, full of grace, the Lord is with thee.\n℟. Blessed art thou among women, * and blessed is the fruit of thy womb.\n℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. As it was in the beginning, is now, * and ever shall be, world without end. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae."
+"en": "℣. Hail, Mary, full of grace, the Lord is with thee.\n℟. Blessed art thou among women, and blessed is the fruit of thy womb.\n℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost.\n℟. As it was in the beginning, is now, and ever shall be, world without end. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae."
 }
 },
 {
@@ -1519,7 +1542,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dixit Dominus Domino meo: Sede a dextris meis:\nDonec ponam inimicos tuos, scabellum pedum tuorum.\nVirgam virtutis tuae emittet Dominus ex Sion: dominare in medio inimicorum tuorum.\nTecum principium in die virtutis tuae in splendoribus sanctorum: ex utero ante luciferum genui te.\nJuravit Dominus, et non pœnitebit eum: Tu es sacerdos in aeternum secundum ordinem Melchisedech.\nDominus a dextris tuis, confregit in die irae suae reges.\nJudicabit in nationibus, implebit ruinas: conquassabit capita in terra multorum.\nDe torrente in via bibet: propterea exaltabit caput.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "The Lord said to my Lord: * Sit thou at my right hand:\nUntil I make thy enemies * thy footstool.\nThe Lord will send forth the sceptre of thy power out of Sion: * rule thou in the midst of thy enemies.\nWith thee is the principality in the day of thy strength: in the brightness of the saints: * from the womb before the day star I begot thee.\nThe Lord hath sworn, and he will not repent: * Thou art a priest for ever according to the order of Melchisedech.\nThe Lord at thy right hand * hath broken kings in the day of his wrath.\nHe shall judge among nations, he shall fill ruins: * he shall crush the heads in the land of many.\nHe shall drink of the torrent in the way: * therefore shall he lift up the head.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "The Lord said to my Lord: Sit thou at my right hand:\nUntil I make thy enemies thy footstool.\nThe Lord will send forth the sceptre of thy power out of Sion: rule thou in the midst of thy enemies.\nWith thee is the principality in the day of thy strength: in the brightness of the saints: from the womb before the day star I begot thee.\nThe Lord hath sworn, and he will not repent: Thou art a priest for ever according to the order of Melchisedech.\nThe Lord at thy right hand hath broken kings in the day of his wrath.\nHe shall judge among nations, he shall fill ruins: he shall crush the heads in the land of many.\nHe shall drink of the torrent in the way: therefore shall he lift up the head.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -1531,7 +1554,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Laudate, pueri, Dominum: laudate nomen Domini.\nSit nomen Domini benedictum, ex hoc nunc, et usque in saeculum.\nA solis ortu usque ad occasum, laudabile nomen Domini.\nExcelsus super omnes gentes Dominus, et super caelos gloria ejus.\nQuis sicut Dominus, Deus noster, qui in altis habitat, et humilia respicit in caelo et in terra?\nSuscitans a terra inopem, et de stercore erigens pauperem:\nUt collocet eum cum principibus, cum principibus populi sui.\nQui habitare facit sterilem in domo, matrem filiorum laetantem.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "Praise the Lord, ye children: * praise ye the name of the Lord.\nBlessed be the Name of the Lord. From henceforth, now, and for ever.\nFrom the rising of the sun unto the going down of the same, * the name of the Lord is worthy of praise.\nThe Lord is high above all nations; * and his glory above the heavens.\nWho is as the Lord our God, who dwelleth on high: * (6) and looketh down on the low things in heaven and in earth?\nRaising up the needy from the earth, * and lifting up the poor out of the dunghill:\nThat he may place him with princes, * with the princes of his people.\nWho maketh a barren woman to dwell in a house, * the joyful mother of children.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "Praise the Lord, ye children: praise ye the name of the Lord.\nBlessed be the Name of the Lord. From henceforth, now, and for ever.\nFrom the rising of the sun unto the going down of the same, the name of the Lord is worthy of praise.\nThe Lord is high above all nations; and his glory above the heavens.\nWho is as the Lord our God, who dwelleth on high: and looketh down on the low things in heaven and in earth?\nRaising up the needy from the earth, and lifting up the poor out of the dunghill:\nThat he may place him with princes, with the princes of his people.\nWho maketh a barren woman to dwell in a house, the joyful mother of children.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -1543,7 +1566,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Laetatus sum in his, quae dicta sunt mihi: In domum Domini ibimus.\nStantes erant pedes nostri, in atriis tuis, Jerusalem.\nJerusalem, quae aedificatur ut civitas: cujus participatio ejus in idipsum.\nIlluc enim ascenderunt tribus, tribus Domini: testimonium Israel ad confitendum nomini Domini.\nQuia illic sederunt sedes in judicio, sedes super domum David.\nRogate quae ad pacem sunt Jerusalem: et abundantia diligentibus te:\nFiat pax in virtute tua: et abundantia in turribus tuis.\nPropter fratres meos, et proximos meos, loquebar pacem de te:\nPropter domum Domini, Dei nostri, quaesivi bona tibi.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "I rejoiced at the things that were said to me: * We shall go into the house of the Lord.\nOur feet were standing * in thy courts, O Jerusalem.\nJerusalem, which is built as a city, * which is compact together.\nFor thither did the tribes go up, the tribes of the Lord: * the testimony of Israel, to praise the name of the Lord.\nBecause their seats have sat in judgment, * seats upon the house of David.\nPray ye for the things that are for the peace of Jerusalem: * and abundance for them that love thee.\nLet peace be in thy strength: * and abundance in thy towers.\nFor the sake of my brethren, and of my neighbours, * I spoke peace of thee.\nBecause of the house of the Lord our God, * I have sought good things for thee.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "I rejoiced at the things that were said to me: We shall go into the house of the Lord.\nOur feet were standing in thy courts, O Jerusalem.\nJerusalem, which is built as a city, which is compact together.\nFor thither did the tribes go up, the tribes of the Lord: the testimony of Israel, to praise the name of the Lord.\nBecause their seats have sat in judgment, seats upon the house of David.\nPray ye for the things that are for the peace of Jerusalem: and abundance for them that love thee.\nLet peace be in thy strength: and abundance in thy towers.\nFor the sake of my brethren, and of my neighbours, I spoke peace of thee.\nBecause of the house of the Lord our God, I have sought good things for thee.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -1555,7 +1578,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Nisi Dominus aedificaverit domum, in vanum laboraverunt qui aedificant eam.\nNisi Dominus custodierit civitatem, frustra vigilat qui custodit eam.\nVanum est vobis ante lucem surgere: surgite postquam sederitis, qui manducatis panem doloris.\nCum dederit dilectis suis somnum: ecce hereditas Domini filii: merces, fructus ventris.\nSicut sagittae in manu potentis: ita filii excussorum.\nBeatus vir, qui implevit desiderium suum ex ipsis: non confundetur cum loquetur inimicis suis in porta.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "Unless the Lord build the house, * they labour in vain that build it.\nUnless the Lord keep the city, * he watcheth in vain that keepeth it.\nIt is vain for you to rise before light, * rise ye after you have sitten, you that eat the bread of sorrow.\nWhen he shall give sleep to his beloved, * (3) behold the inheritance of the Lord are children: the reward, the fruit of the womb.\nAs arrows in the hand of the mighty, * so the children of them that have been shaken.\nBlessed is the man that hath filled the desire with them; * he shall not be confounded when he shall speak to his enemies in the gate.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "Unless the Lord build the house, they labour in vain that build it.\nUnless the Lord keep the city, he watcheth in vain that keepeth it.\nIt is vain for you to rise before light, rise ye after you have sitten, you that eat the bread of sorrow.\nWhen he shall give sleep to his beloved, behold the inheritance of the Lord are children: the reward, the fruit of the womb.\nAs arrows in the hand of the mighty, so the children of them that have been shaken.\nBlessed is the man that hath filled the desire with them; he shall not be confounded when he shall speak to his enemies in the gate.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -1567,13 +1590,13 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Lauda, Jerusalem, Dominum: lauda Deum tuum, Sion.\nQuoniam confortavit seras portarum tuarum: benedixit filiis tuis in te.\nQui posuit fines tuos pacem: et adipe frumenti satiat te.\nQui emittit eloquium suum terrae: velociter currit sermo ejus.\nQui dat nivem sicut lanam: nebulam sicut cinerem spargit.\nMittit crystallum suam sicut buccellas: ante faciem frigoris ejus quis sustinebit?\nEmittet verbum suum, et liquefaciet ea: flabit spiritus ejus, et fluent aquae.\nQui annuntiat verbum suum Jacob: justitias, et judicia sua Israel.\nNon fecit taliter omni nationi: et judicia sua non manifestavit eis.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "Praise the Lord, O Jerusalem: * praise thy God, O Sion.\nBecause he hath strengthened the bolts of thy gates * he hath blessed thy children within thee.\nWho hath placed peace in thy borders: * and filleth thee with the fat of corn.\nWho sendeth forth his speech to the earth: * his word runneth swiftly.\nWho giveth snow like wool: * scattereth mists like ashes.\nHe sendeth his crystal like morsels: * who shall stand before the face of his cold?\nHe shall send out his word, and shall melt them: * his wind shall blow, and the waters shall run.\nWho declareth his word to Jacob: * his justices and his judgments to Israel.\nHe hath not done in like manner to every nation: * and his judgments he hath not made manifest to them.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "Praise the Lord, O Jerusalem: praise thy God, O Sion.\nBecause he hath strengthened the bolts of thy gates he hath blessed thy children within thee.\nWho hath placed peace in thy borders: and filleth thee with the fat of corn.\nWho sendeth forth his speech to the earth: his word runneth swiftly.\nWho giveth snow like wool: scattereth mists like ashes.\nHe sendeth his crystal like morsels: who shall stand before the face of his cold?\nHe shall send out his word, and shall melt them: his wind shall blow, and the waters shall run.\nWho declareth his word to Jacob: his justices and his judgments to Israel.\nHe hath not done in like manner to every nation: and his judgments he hath not made manifest to them.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
 "prayer": {
 "la": "Ant. Beata Mater et intacta Virgo, gloriosa Regina mundi, intercede pro nobis ad Dominum. (Alleluja).",
-"en": "Ant. Blessed Mother and inviolate Maiden! * Glorious Queen of the world! Plead for us with the Lord!"
+"en": "Ant. Blessed Mother and inviolate Maiden! Glorious Queen of the world! Plead for us with the Lord!"
 }
 },
 {
@@ -1626,7 +1649,7 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Vitram praesta puram,\nIter para tutum,\nUt, videntes Jesum,\nSemper collaetemur.",
+"la": "Vitam praesta puram,\nIter para tutum,\nUt, videntes Jesum,\nSemper collaetemur.",
 "en": "Grant a pure life,\nAid our weak endeavour,\nTill we gaze on Jesus\nAnd rejoice forever."
 }
 },
@@ -1645,7 +1668,8 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ad Magnificat Ant. Sancta Maria.\nTempore Paschali Ant. Regina Caeli.",
-"nt": true
+"nt": true,
+"en": "Ad Magnificat Ant. Sancta Maria.\nTempore Paschali Ant. Regina Caeli."
 }
 },
 {
@@ -1656,20 +1680,22 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "M agnificat ✠ anima mea Dominum.\nEt exsultavit spiritus meus: in Deo, salutari meo.\nQuia respexit humilitatem ancillae suae: ecce enim ex hoc beatam me dicent omnes generationes.\nQuia fecit mihi magna qui potens est: et sanctum nomen ejus.\nEt misericordia ejus, a progenie in progenies: timentibus eum.\nFecit potentiam in bracchio suo: dispersit superbos mente cordis sui.\nDeposuit potentes de sede: et exaltavit humiles.\nEsurientes implevit bonis: et divites dimisit inanes.\nSuscepit Israel puerum suum: recordatus misericordiae suae.\nSicut locutus est ad patres nostros: abraham, et semini ejus in saecula.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "My soul + * doth magnify the Lord.\nAnd my spirit hath rejoiced * in God my Saviour.\nBecause he hath regarded the humility of his handmaid; * for behold from henceforth all generations shall call me blessed.\nBecause he that is mighty, hath done great things to me; * and holy is his name.\nAnd his mercy is from generation unto generations, * to them that fear him.\nHe hath shewed might in his arm: * he hath scattered the proud in the conceit of their heart.\nHe hath put down the mighty from their seat, * and hath exalted the humble.\nHe hath filled the hungry with good things; * and the rich he hath sent empty away.\nHe hath received Israel his servant, * being mindful of his mercy:\nAs he spoke to our fathers, * to Abraham and to his seed for ever.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"la": "Magnificat ✠ anima mea Dominum.\nEt exsultavit spiritus meus: in Deo, salutari meo.\nQuia respexit humilitatem ancillae suae: ecce enim ex hoc beatam me dicent omnes generationes.\nQuia fecit mihi magna qui potens est: et sanctum nomen ejus.\nEt misericordia ejus, a progenie in progenies: timentibus eum.\nFecit potentiam in bracchio suo: dispersit superbos mente cordis sui.\nDeposuit potentes de sede: et exaltavit humiles.\nEsurientes implevit bonis: et divites dimisit inanes.\nSuscepit Israel puerum suum: recordatus misericordiae suae.\nSicut locutus est ad patres nostros: abraham, et semini ejus in saecula.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
+"en": "My soul doth magnify the Lord.\nAnd my spirit hath rejoiced in God my Saviour.\nBecause he hath regarded the humility of his handmaid; for behold from henceforth all generations shall call me blessed.\nBecause he that is mighty, hath done great things to me; and holy is his name.\nAnd his mercy is from generation unto generations, to them that fear him.\nHe hath shewed might in his arm: he hath scattered the proud in the conceit of their heart.\nHe hath put down the mighty from their seat, and hath exalted the humble.\nHe hath filled the hungry with good things; and the rich he hath sent empty away.\nHe hath received Israel his servant, being mindful of his mercy:\nAs he spoke to our fathers, to Abraham and to his seed for ever.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
 "prayer": {
 "la": "Ant. Sancta Maria, succurre miseris, juva pusillanimes, refove flebiles, ora pro populo, interveni pro clero, intercede pro devoto femineo sexu.",
-"nt": true
+"nt": true,
+"en": "Ant. Sancta Maria, succurre miseris, juva pusillanimes, refove flebiles, ora pro populo, interveni pro clero, intercede pro devoto femineo sexu."
 }
 },
 {
 "prayer": {
 "la": "Tempore Paschali Ant. Regina caeli, laetare, alleluja; quia quem meruisti portare, alleluja, resurrexit, sicut dixit, alleluja: ora pro nobis Deum, alleluja.",
-"nt": true
+"nt": true,
+"en": "Tempore Paschali Ant. Regina caeli, laetare, alleluja; quia quem meruisti portare, alleluja, resurrexit, sicut dixit, alleluja: ora pro nobis Deum, alleluja."
 }
 },
 {
@@ -1680,7 +1706,7 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Oremus,\nConcede nos famulos tuos, quaesumus, Domine Deus, perpetua mentis et corporis sanitate gaudere: et, gloriosa beatae Mariae semper Virginis intercessione, a praesentii liberari tristitia et aeterna perfrui laetitia. Per Dominum nostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate Spiritus Sancti Deus: per omnia saecula saeculorum.\n℟. Amen.",
+"la": "Oremus,\nConcede nos famulos tuos, quaesumus, Domine Deus, perpetua mentis et corporis sanitate gaudere: et, gloriosa beatae Mariae semper Virginis intercessione, a praesenti liberari tristitia et aeterna perfrui laetitia. Per Dominum nostrum Jesum Christum, Filium tuum: Qui tecum vivit et regnat in unitate Spiritus Sancti Deus: per omnia saecula saeculorum.\n℟. Amen.",
 "en": "Let us pray.\nGrant us thy servants, we beseech thee, O Lord God, to enjoy lasting health of mind and body: and by the glorious intercession of blessed Mary ever Virgin, to be delivered from present sorrow and to enjoy everlasting gladness. Through our Lord Jesus Christ, thy Son, who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.\n℟. Amen."
 }
 },
@@ -1693,7 +1719,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ant. Virgo Maria, non est tibi similis orta in mundo inter mulieres: florens ut rosa, fragrans sicut lilium: ora pro nobis, sancta Dei Genitrix. (Alleluja).",
-"nt": true
+"en": "Ant. O Virgin Mary, none like thee has been born in the world among women: blooming as the rose, fragrant as the lily: pray for us, O holy Mother of God. (Alleluia.)"
 }
 },
 {
@@ -1720,7 +1746,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣.Ave Maria, gratia plena; Dominus tecum.\n℟.Benedicta tu in mulieribus, et benedictus fructus ventris tui.\n℣. Converte nos, Deus salutaris noster.\n℟. Et averte iram tuam a nobis.\n℣. Deus ✠ in adjutorium meum intende.\n℟. Domine, ad adjuvandum me festina.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Sicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae.",
-"en": "℣. Hail, Mary, full of grace, the Lord is with thee.\n℟. Blessed art thou among women, * and blessed is the fruit of thy womb.\n℣. Convert us, O God our saviour:\n℟. and turn off thy anger from us.\n℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, * and to the Holy Ghost.\n℟. As it was in the beginning, is now, * and ever shall be, world without end. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae."
+"en": "℣. Hail, Mary, full of grace, the Lord is with thee.\n℟. Blessed art thou among women, and blessed is the fruit of thy womb.\n℣. Convert us, O God our saviour:\n℟. and turn off thy anger from us.\n℣. O God, come to my assistance;\n℟. O Lord, make haste to help me.\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost.\n℟. As it was in the beginning, is now, and ever shall be, world without end. Amen. (extra Quadragesimam:) Alleluia. (a Septuagesima usque ad Sabbatum sanctum:) Laus tibi, Domine, Rex aeternae gloriae."
 }
 },
 {
@@ -1738,7 +1764,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Usquequo Domine, oblivisceris me in finem? Usquequo avertis faciem tuam a me?\nQuamdiu ponam consilia in anima mea, dolorem in corde meo per diem?\nUsquequo exaltabitur inimicus meus super me? Respice, et exaudi me, Domine Deus meus.\nIllumina oculos meos ne umquam obdormiam in morte: nequando dicat inimicus meus: Praevalui adversus eum.\nQui tribulant me, exsultabunt si motus fuero: ego autem in misericordia tua speravi.\nExsultabit cor meum in salutari tuo: cantabo Domino qui bona tribuit mihi: et psallam nomini Domini altissimi.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "How long, O Lord, wilt thou forget me unto the end? * how long dost thou turn away thy face from me?\nHow long shall I take counsels in my soul, * sorrow in my heart all the day?\nHow long shall mine enemy be exalted over me? Consider and hear me, O Lord my God!\nGive light to my eyes that I may not sleep in death lest my enemy say, I have overcome him.\nThose that trouble me will rejoice when I am moved but I have trusted in thy mercy.\nMy heart shall rejoice in thy salvation: † I will sing to the Lord, who giveth me good things: * yea, I will sing to the name of the Lord the most High.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "How long, O Lord, wilt thou forget me unto the end? how long dost thou turn away thy face from me?\nHow long shall I take counsels in my soul, sorrow in my heart all the day?\nHow long shall mine enemy be exalted over me? Consider and hear me, O Lord my God!\nGive light to my eyes that I may not sleep in death lest my enemy say, I have overcome him.\nThose that trouble me will rejoice when I am moved but I have trusted in thy mercy.\nMy heart shall rejoice in thy salvation: I will sing to the Lord, who giveth me good things: yea, I will sing to the name of the Lord the most High.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -1750,7 +1776,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Judica me, Deus, et discerne causam meam de gente non sancta, ab homine iniquo, et doloso erue me.\nQuia tu es, Deus, fortitudo mea: quare me repulisti? et quare tristis incedo, dum affligit me inimicus?\nEmitte lucem tuam et veritatem tuam: ipsa me deduxerunt, et adduxerunt in montem sanctum tuum, et in tabernacula tua.\nEt introibo ad altare Dei: ad Deum, qui laetificat juventutem meam.\nConfitebor tibi in cithara Deus, Deus meus: quare tristis es anima mea? et quare conturbas me?\nSpera in Deo, quoniam adhuc confitebor illi: salutare vultus mei, et Deus meus.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "Judge me, O God, and distinguish my cause from the nation that is not holy: * deliver me from the unjust and deceitful man.\nFor thou art God my strength: * why hast thou cast me off? and why do I go sorrowful whilst the enemy afflicteth me?\nSend forth thy light and thy truth: * they have conducted me, and brought me unto thy holy hill, and into thy tabernacles.\nAnd I will go in to the altar of God: * to God who giveth joy to my youth.\nTo thee, O God my God, I will give praise upon the harp: * why art thou sad, O my soul? and why dost thou disquiet me?\nHope in God, for I will still give praise to him: * the salvation of my countenance, and my God.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "Judge me, O God, and distinguish my cause from the nation that is not holy: deliver me from the unjust and deceitful man.\nFor thou art God my strength: why hast thou cast me off? and why do I go sorrowful whilst the enemy afflicteth me?\nSend forth thy light and thy truth: they have conducted me, and brought me unto thy holy hill, and into thy tabernacles.\nAnd I will go in to the altar of God: to God who giveth joy to my youth.\nTo thee, O God my God, I will give praise upon the harp: why art thou sad, O my soul? and why dost thou disquiet me?\nHope in God, for I will still give praise to him: the salvation of my countenance, and my God.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -1762,7 +1788,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Saepe expugnaverunt me a juventute mea, dicat nunc Israel.\nSaepe expugnaverunt me a juventute mea: etenim non potuerunt mihi.\nSupra dorsum meum fabricaverunt peccatores: prolongaverunt iniquitatem suam.\nDominus justus concidit cervices peccatorum.\nConfundantur, et convertantur retrorsum omnes qui oderunt Sion.\nFiant sicut fenum tectorum: quod priusquam evellatur exaruit.\nDe quo non implevit manum suam qui metit, et sinum suum qui manipulos colligit.\nEt non dixerunt qui praeteribant: Benedictio Domini super vos: benediximus vobis in nomine Domini.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "Often have they fought against me from my youth, * let Israel now say.\nOften have they fought against me from my youth: * but they could not prevail over me.\nThe wicked have wrought upon my back: * they have lengthened their iniquity.\nThe Lord who is just will cut the necks of sinners:\n(5) let them all be confounded and turned back that hate Sion.\nLet them be as grass upon the tops of houses: * which withereth before it be plucked up.\nWherewith the mower filleth not his hand: * nor he that gathereth sheaves his bosom.\nAnd they that passed by have not said: The blessing of the Lord be upon you: * we have blessed you in the name of the Lord.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "Often have they fought against me from my youth, let Israel now say.\nOften have they fought against me from my youth: but they could not prevail over me.\nThe wicked have wrought upon my back: they have lengthened their iniquity.\nThe Lord who is just will cut the necks of sinners:\nlet them all be confounded and turned back that hate Sion.\nLet them be as grass upon the tops of houses: which withereth before it be plucked up.\nWherewith the mower filleth not his hand: nor he that gathereth sheaves his bosom.\nAnd they that passed by have not said: The blessing of the Lord be upon you: we have blessed you in the name of the Lord.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
@@ -1774,13 +1800,14 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Domine, non est exaltatum cor meum: neque elati sunt oculi mei.\nNeque ambulavi in magnis, neque in mirabilibus super me.\nSi non humiliter sentiebam: sed exaltavi animam meam.\nSicut ablactatus est super matre sua, ita retributio in anima mea.\nSperet Israel in Domino, ex hoc nunc et usque in saeculum.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "O Lord, my heart is not exalted: * nor are my eyes lofty.\nNeither have I walked in great matters, * nor in wonderful things above me.\nIf I was not humbly minded, * but exalted my soul:\nAs a child that is weaned is towards his mother, * so reward in my soul.\nLet Israel hope in the Lord, * from henceforth now and for ever.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"en": "O Lord, my heart is not exalted: nor are my eyes lofty.\nNeither have I walked in great matters, nor in wonderful things above me.\nIf I was not humbly minded, but exalted my soul:\nAs a child that is weaned is towards his mother, so reward in my soul.\nLet Israel hope in the Lord, from henceforth now and for ever.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
 "prayer": {
 "la": "Ant. Cum jocunditate memoriam beatae Mariae celebremus, ut ipsa pro nobis intercedat ad Dominum Jesum Christum. (Alleluja).",
-"nt": true
+"nt": true,
+"en": "Ant. Cum jocunditate memoriam beatae Mariae celebremus, ut ipsa pro nobis intercedat ad Dominum Jesum Christum. (Alleluja)."
 }
 },
 {
@@ -1839,14 +1866,15 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "N unc dimittis ✠ servum tuum, Domine, secundum verbum tuum in pace:\nQuia viderunt oculi mei salutare tuum,\nQuod parasti ante faciem omnium populorum,\nLumen ad revelationem gentium, et gloriam plebis tuae Israel.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
-"en": "Now + thou dost dismiss thy servant, O Lord, * according to thy word in peace;\nBecause my eyes have seen * thy salvation,\nWhich thou hast prepared * before the face of all peoples:\nA light to the revelation of the Gentiles, * and the glory of thy people Israel.\nGlory be to the Father, and to the Son, * and to the Holy Ghost.\nAs it was in the beginning, is now, * and ever shall be, world without end. Amen."
+"la": "Nunc dimittis ✠ servum tuum, Domine, secundum verbum tuum in pace:\nQuia viderunt oculi mei salutare tuum,\nQuod parasti ante faciem omnium populorum,\nLumen ad revelationem gentium, et gloriam plebis tuae Israel.\nGloria Patri, et Filio, et Spiritui Sancto.\nSicut erat in principio, et nunc, et semper, et in saecula saeculorum. Amen.",
+"en": "Now thou dost dismiss thy servant, O Lord, according to thy word in peace;\nBecause my eyes have seen thy salvation,\nWhich thou hast prepared before the face of all peoples:\nA light to the revelation of the Gentiles, and the glory of thy people Israel.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\nAs it was in the beginning, is now, and ever shall be, world without end. Amen."
 }
 },
 {
 "prayer": {
 "la": "Ant. Sub tuum praesidium confugimus, sancta Dei Genitrix: nostras deprecationes ne despicias in necessitatibus nostris, sed a periculis cunctis libera nos semper, Virgo gloriosa et benedicta. (Alleluja).",
-"nt": true
+"nt": true,
+"en": "Ant. Sub tuum praesidium confugimus, sancta Dei Genitrix: nostras deprecationes ne despicias in necessitatibus nostris, sed a periculis cunctis libera nos semper, Virgo gloriosa et benedicta. (Alleluja)."
 }
 },
 {
@@ -1881,8 +1909,9 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "redOmnia dicuntur ut supra\nPer Annum notantur, praeter sequenta:",
-"nt": true
+"la": "Omnia dicuntur ut supra\nPer Annum notantur, praeter sequentia:",
+"nt": true,
+"en": "Omnia dicuntur ut supra\nPer Annum notantur, praeter sequentia:"
 }
 }
 ]
@@ -1915,14 +1944,15 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Issus est Angelus Gabriel a Deo in civitatem Galilaeae, cui nomen Nazareth, ad Virginem desponsatam viro, cui nomen erat Joseph, de domo David, et nomen Virginis Maria. Et, ingressus Angelus ad eam, dixit: Ave, gratia plena; Dominus tecum: Benedicta tu in mulieribus. Tu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"la": "Missus est Angelus Gabriel a Deo in civitatem Galilaeae, cui nomen Nazareth, ad Virginem desponsatam viro, cui nomen erat Joseph, de domo David, et nomen Virginis Maria. Et, ingressus Angelus ad eam, dixit: Ave, gratia plena; Dominus tecum: Benedicta tu in mulieribus. Tu autem, Domine, miserere nostri.\n℟. Deo gratias.",
 "en": "The angel Gabriel was sent from God into a city of Galilee, called Nazareth, to a virgin espoused to a man whose name was Joseph, of the house of David; and the virgin's name was Mary. And the angel being come in, said unto her: Hail, full of grace, the Lord is with thee: blessed art thou among women. But thou, O Lord, have mercy on us.\n℟. Thanks be to God."
 }
 },
 {
 "prayer": {
 "la": "℟. Missus est Angelus Gabriel ad Mariam Virginem desponsatam Joseph, nuntians ei verbum; et expavescit Virgo de lumine: ne timeas, Maria; invenisti enim gratiam apud Deum:\n℣. Ecce, concipies et paries, et Filius Altissimi vocabitur.\n℟. Dabit illi Dominus Deus sedem David, patris ejus; et regnabit in domo Jacob in aeternum. Ecce.",
-"nt": true
+"nt": true,
+"en": "℟. Missus est Angelus Gabriel ad Mariam Virginem desponsatam Joseph, nuntians ei verbum; et expavescit Virgo de lumine: ne timeas, Maria; invenisti enim gratiam apud Deum:\n℣. Ecce, concipies et paries, et Filius Altissimi vocabitur.\n℟. Dabit illi Dominus Deus sedem David, patris ejus; et regnabit in domo Jacob in aeternum. Ecce."
 }
 },
 {
@@ -1946,12 +1976,12 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℟. Ave, Maria, gratia plena; Dominus tecum:\n℣. Spiritus Sanctus superveniet in te, et virtus Altissimi obumbrabit tibi: ideoque et quod nascetur ex te Sanctum, vocabitur Filius Dei.\n℟. Quomodo fiet istud, quoniam virum non cognosco? Et respondens Angelus, dixit ei: Spiritus Sanctus.",
-"en": "℟. Hail, Mary, full of grace, the Lord is with thee.\n℣. * The Holy Ghost shall come upon thee, and the power of the Highest shall overshadow thee therefore also that Holy Thing Which shall be born of thee shall be called the Son of God. (Alleluia.)\n℟. How shall this be, seeing I know not a man? And the Angel answered and said unto her,"
+"en": "℟. Hail, Mary, full of grace, the Lord is with thee.\n℣. The Holy Ghost shall come upon thee, and the power of the Highest shall overshadow thee therefore also that Holy Thing Which shall be born of thee shall be called the Son of God. (Alleluia.)\n℟. How shall this be, seeing I know not a man? And the Angel answered and said unto her,"
 }
 },
 {
 "prayer": {
-"la": "℣. Jube, Domine, benedicere.\nBenedictio Sancta Dei Genitrix sit nobis auxilatrix.\n℟. Amen.",
+"la": "℣. Jube, Domine, benedicere.\nBenedictio Sancta Dei Genitrix sit nobis auxiliatrix.\n℟. Amen.",
 "en": "℣. Pray, Lord, a blessing.\nBlessing. May the holy Mother of God be our helper.\n℟. Amen."
 }
 },
@@ -1964,7 +1994,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Dixit autem Maria ad Angelum: Quomodo fiet istud, quoniam virum non cognosco? Et respondens Angelus dixit ei: Spiritus Sanctus superveniet in te, et virtus Altissimi obumbrabit tibi: ideoque et quod nascetur ex te Sanctum, vocabitur Filius Dei. Et ecce, Elisabeth, cognata tua, et ipsa concepit filium in senectute sua, et hic mensis sextus est illi, quae vocatur sterilis; quia non erit impossibile apud Deum omne verbum. Dixit autem Maria: Ecce ancilla Domini: fiat mihi secundum verbum tuum.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.\n℣. Suscipe verbum, Virgo Maria, quod tibi a Domino per Angelum transmissum est: con.",
-"en": "34 And Mary said to the angel: How shall this be done, because I know not man? 35 And the angel answering, said to her: The Holy Ghost shall come upon thee, and the power of the most High shall overshadow thee. And therefore also the Holy which shall be born of thee shall be called the Son of God. 36 And behold thy cousin Elizabeth, she also hath conceived a son in her old age; and this is the sixth month with her that is called barren: 37 Because no word shall be impossible with God. 38 And Mary said: Behold the handmaid of the Lord; be it done to me according to thy word. And the angel departed from her.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God.\n℣. Receive, O Virgin Mary, the word which is sent to thee from the Lord by the Angel: * thou shalt conceive."
+"en": "34 And Mary said to the angel: How shall this be done, because I know not man? 35 And the angel answering, said to her: The Holy Ghost shall come upon thee, and the power of the most High shall overshadow thee. And therefore also the Holy which shall be born of thee shall be called the Son of God. 36 And behold thy cousin Elizabeth, she also hath conceived a son in her old age; and this is the sixth month with her that is called barren: 37 Because no word shall be impossible with God. 38 And Mary said: Behold the handmaid of the Lord; be it done to me according to thy word. And the angel departed from her.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God.\n℣. Receive, O Virgin Mary, the word which is sent to thee from the Lord by the Angel: thou shalt conceive."
 }
 },
 {
@@ -1976,7 +2006,8 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "℣. Suscipe verbum.",
-"nt": true
+"nt": true,
+"en": "℣. Suscipe verbum."
 }
 },
 {
@@ -2021,7 +2052,7 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Spiritus Sanctus in te descendet, Maria: ne timeas, habebis in utero Filium Dei, alleluja.",
-"en": "The Holy Ghost shall come upon thee, * O Mary; fear not, thou shalt bear in thy womb the Son of God. Alleluia."
+"en": "The Holy Ghost shall come upon thee, O Mary; fear not, thou shalt bear in thy womb the Son of God. Alleluia."
 }
 },
 {
@@ -2047,7 +2078,7 @@ export const PARVUM = [
 [
 {
 "prayer": {
-"la": "Ant. Prophetae praedicerunt * nasci Salvatorem de Virgine Maria.",
+"la": "Ant. Prophetae praedixerunt * nasci Salvatorem de Virgine Maria.",
 "en": "Ant. The Prophets foretold * that the Saviour should be born of the Virgin Mary."
 }
 },
@@ -2059,7 +2090,7 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "Orate, caeli, desuper, et nubes pluant justum: aperiat terra, et germinet Salvatorem: et justitia oriatum simul. Ego Dominus creavi eum.\n℟. Deo gratias.",
+"la": "Orate, caeli, desuper, et nubes pluant justum: aperiat terra, et germinet Salvatorem: et justitia oriatur simul. Ego Dominus creavi eum.\n℟. Deo gratias.",
 "en": "Drop down dew, ye heavens, from above, and let the clouds rain the just: let the earth be opened, and bud forth a saviour: and let justice spring up together: I the Lord have created him.\n℟. Thanks be to God."
 }
 }
@@ -2155,7 +2186,7 @@ export const PARVUM = [
 [
 {
 "prayer": {
-"la": "Ant. Prophetae praedicerunt * nasci Salvatorem de Virgine Maria.",
+"la": "Ant. Prophetae praedixerunt * nasci Salvatorem de Virgine Maria.",
 "en": "Ant. The Prophets foretold * that the Saviour should be born of the Virgin Mary."
 }
 },
@@ -2185,8 +2216,9 @@ export const PARVUM = [
 },
 {
 "prayer": {
-"la": "redOmnia dicuntur ut supra\nPer Annum notantur, praeter sequenta:",
-"nt": true
+"la": "Omnia dicuntur ut supra\nPer Annum notantur, praeter sequentia:",
+"nt": true,
+"en": "Omnia dicuntur ut supra\nPer Annum notantur, praeter sequentia:"
 }
 }
 ]
@@ -2220,7 +2252,8 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Virgo verbo concepit, * Virgo permansit, Virgo peperit Regem omnium regum.",
-"nt": true
+"nt": true,
+"en": "Virgo verbo concepit, * Virgo permansit, Virgo peperit Regem omnium regum."
 }
 },
 {
@@ -2261,7 +2294,7 @@ export const PARVUM = [
 [
 {
 "prayer": {
-"la": "Ant. Quando natus es * ineffabiliter ex Virgine, tunc implcts sunt Scripturae: sicut pluvia in vellus descendisti, ut salvum faceres genus humanum: te laudamus, Deus noster.",
+"la": "Ant. Quando natus es * ineffabiliter ex Virgine, tunc impletae sunt Scripturae: sicut pluvia in vellus descendisti, ut salvum faceres genus humanum: te laudamus, Deus noster.",
 "en": "Ant. When thou wast born * all ineffably of a Virgin, then were the Scriptures fulfilled; thou camest down like the dew upon the fleece of wool, to bring salvation unto all mankind; we praise thee, O our God."
 }
 }
@@ -2276,8 +2309,9 @@ export const PARVUM = [
 [
 {
 "prayer": {
-"la": "Ant. Rubum, quern viderat Moyses * incombustum, conservatam agnovimus tuam laudabilem virginitatem: Dei Genitrix, intercede pro nobis.",
-"nt": true
+"la": "Ant. Rubum, quem viderat Moyses * incombustum, conservatam agnovimus tuam laudabilem virginitatem: Dei Genitrix, intercede pro nobis.",
+"nt": true,
+"en": "Ant. Rubum, quem viderat Moyses * incombustum, conservatam agnovimus tuam laudabilem virginitatem: Dei Genitrix, intercede pro nobis."
 }
 }
 ]
@@ -2291,7 +2325,7 @@ export const PARVUM = [
 [
 {
 "prayer": {
-"la": "Ant. Ecce, Maria genuit * nobis Salvatorem, quern Joannes videns exclamavit, dicens: Ecce Agnus Dei: ecce qui tollit peccata mundi, alleluja.",
+"la": "Ant. Ecce, Maria genuit * nobis Salvatorem, quem Joannes videns exclamavit, dicens: Ecce Agnus Dei: ecce qui tollit peccata mundi, alleluja.",
 "en": "Ant. Lo, Mary hath brought forth * the Saviour of whom when John saw him, he did proclaim: Behold the Lamb of God that taketh away the sins of the world, alleluia."
 }
 },
@@ -2319,7 +2353,8 @@ export const PARVUM = [
 {
 "prayer": {
 "la": "Ad Magnif. Ant. Nesciens mater Virgo * virum, peperit sine dolore Salvatorem saeculorum: ipsum Regem Angelorum sola Virgo lactabat ubere de caelo pleno.",
-"nt": true
+"nt": true,
+"en": "Ad Magnif. Ant. Nesciens mater Virgo * virum, peperit sine dolore Salvatorem saeculorum: ipsum Regem Angelorum sola Virgo lactabat ubere de caelo pleno."
 }
 }
 ]
