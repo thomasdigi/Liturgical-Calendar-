@@ -372,7 +372,7 @@ export const AMB_PROPER = [
   ['amb-275-1', { la: "8 Oct. S. Pelagiæ Virg. et Mart.", en: "8 Oct. St Pelagia, Virgin and Martyr" }, L('amb-275-1')],
   ['amb-275', { la: "9 Oct. SS. Dionysii, Rustici, Eleutherii et Domnini Mart.", en: "9 Oct. Ss Denis, Rusticus, Eleutherius and Domninus, Martyrs" }, L('amb-275')],
   ['amb-276', { la: "10 Oct. S. Casimiri Regis", en: "10 Oct. St Casimir, King" }, L('amb-276')],
-  ['amb-277', { la: "12 Oct. (check title)", en: "12 Oct. (check title)" }, L('amb-277')],
+  ['amb-277', { la: "12 Oct. S. Monae Episc. et Conf.", en: "12 Oct. St Mona, Bishop and Confessor" }, L('amb-277')],
   ['amb-278-0', { la: "14 Oct. S. Callisti Papæ et Mart.", en: "14 Oct. St Callistus, Pope and Martyr" }, L('amb-278-0')],
   ['amb-278', { la: "15 Oct. S. Teresiæ Virg.", en: "15 Oct. St Teresa, Virgin" }, L('amb-278')],
   ['amb-278-1', { la: "16 Oct. S. Galli Abbatis", en: "16 Oct. St Gall, Abbot" }, L('amb-278-1')],
