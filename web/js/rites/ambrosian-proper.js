@@ -440,6 +440,7 @@ export const AMB_PROPER = [
   ['amb-339', { la: "Votiva: Feria V, ad postulandam caritatem", en: "Votive: Thursday, to ask for charity" }, L('amb-339')],
   ['amb-340', { la: "Votiva: Feria V, de Spiritu sancto", en: "Votive: Thursday, of the Holy Spirit" }, L('amb-340')],
   ['amb-341', { la: "Votiva: Feria VI, de Cruce", en: "Votive: Friday, of the Cross" }, L('amb-341')],
+  ['amb-341-1', { la: "Votiva: Feria VI, de Passione Domini et quinque Plagis", en: "Votive: Friday, of the Passion and the Five Wounds" }, L('amb-341-1')],
   ['amb-342', { la: "Votiva: Sabbato, de sancta Maria", en: "Votive: Saturday, of Holy Mary" }, L('amb-342')],
   ['amb-343', { la: "Votiva: de Annunciatione B. M. V.", en: "Votive: of the Annunciation" }, L('amb-343')],
   ['amb-344', { la: "Votiva: de B. M. V. (check title)", en: "Votive: of Our Lady (check title)" }, L('amb-344')],
