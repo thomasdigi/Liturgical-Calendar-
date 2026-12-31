@@ -1,0 +1,15 @@
+// The Matins lessons and responsories of the Sarum Proper of the Season: see scripts/py/sartempo.py.
+// Each season is in web/sarum/<id>.json and is loaded when it is opened. Generated file: do not edit by hand.
+const L = (id) => () => fetch(`sarum/${id}.json`).then((r) => r.json());
+export const SARUM_TEMPO = [
+  ['sar-mat-adventus', {"la": "Matutinæ lectiones: Adventus", "en": "Matins lessons: Advent"}, L('sar-mat-adventus')],
+  ['sar-mat-nativitas', {"la": "Matutinæ lectiones: a Nativitate ad octavam Epiphaniæ", "en": "Matins lessons: Christmas to the octave of the Epiphany"}, L('sar-mat-nativitas')],
+  ['sar-mat-epiphania', {"la": "Matutinæ lectiones: post octavam Epiphaniæ", "en": "Matins lessons: after the octave of the Epiphany"}, L('sar-mat-epiphania')],
+  ['sar-mat-septuagesima', {"la": "Matutinæ lectiones: a Septuagesima ad Quadragesimam", "en": "Matins lessons: Septuagesima to the first Sunday of Lent"}, L('sar-mat-septuagesima')],
+  ['sar-mat-quadragesima', {"la": "Matutinæ lectiones: Quadragesima", "en": "Matins lessons: Lent"}, L('sar-mat-quadragesima')],
+  ['sar-mat-hebdomada-sancta', {"la": "Matutinæ lectiones: Hebdomada sancta", "en": "Matins lessons: Holy Week"}, L('sar-mat-hebdomada-sancta')],
+  ['sar-mat-pascha', {"la": "Matutinæ lectiones: tempus paschale", "en": "Matins lessons: Easter to the Ascension"}, L('sar-mat-pascha')],
+  ['sar-mat-ascensio', {"la": "Matutinæ lectiones: ab Ascensione ad octavam Corporis Christi", "en": "Matins lessons: Ascension, Pentecost, Trinity, Corpus Christi"}, L('sar-mat-ascensio')],
+  ['sar-mat-historiae', {"la": "Matutinæ lectiones: post Trinitatem (historiæ)", "en": "Matins lessons: after Trinity (the histories)"}, L('sar-mat-historiae')],
+  ['sar-mat-dedicatio', {"la": "Matutinæ lectiones: Dedicatio ecclesiæ", "en": "Matins lessons: the Dedication of a church"}, L('sar-mat-dedicatio')],
+];

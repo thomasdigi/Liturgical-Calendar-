@@ -7,6 +7,9 @@ import { SARUM_HOURS } from '../web/js/rites/sarum-hours.js';
 import { SARUM_MATINS } from '../web/js/rites/sarum-matins.js';
 // @ts-ignore
 import { SARUM_SUNDAYS, SARUM_O } from '../web/js/rites/sarum-sundays.js';
+// @ts-ignore
+import { SARUM_TEMPO } from '../web/js/rites/sarum-tempo.js';
+import { readFileSync } from 'node:fs';
 
 describe('Sarum Vespers of the week', () => {
   it('has the seven days, each with five psalms, a hymn and the Magnificat', () => {
@@ -75,5 +78,28 @@ describe('Sarum Matins of the week', () => {
         expect(b.prayer.en, id).not.toMatch(/\/:|\s[*+^=_~]\s/);
       }
     }
+  });
+});
+
+describe('Sarum Matins lessons of the Proper of the Season', () => {
+  it('has the ten seasons, each with offices, lessons and English for many of them', () => {
+    expect(SARUM_TEMPO.map(([id]: [string]) => id)).toEqual(['adventus', 'nativitas', 'epiphania', 'septuagesima', 'quadragesima',
+      'hebdomada-sancta', 'pascha', 'ascensio', 'historiae', 'dedicatio'].map((k) => `sar-mat-${k}`));
+    let lessons = 0, english = 0;
+    for (const [id] of SARUM_TEMPO) {
+      const body = JSON.parse(readFileSync(`web/sarum/${id}.json`, 'utf8'));
+      const heads = body.filter((b: any) => b.h);
+      expect(heads.length, id).toBeGreaterThan(3);
+      for (const h of heads) expect(h.h.en, id).toBeTruthy();
+      body.forEach((b: any, i: number) => {
+        if (!b.h?.la?.startsWith('Lectio')) return;
+        lessons++;
+        const p = body[i + 1].prayer;
+        expect(p.la, id).toMatch(/Tu autem, Domine, miserere nostri\.\n℟\. Deo gratias\.$/);
+        if (p.en) english++;
+      });
+    }
+    expect(lessons).toBeGreaterThan(1000);
+    expect(english).toBeGreaterThan(500);
   });
 });
