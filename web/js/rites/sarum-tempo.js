@@ -23,3 +23,6 @@ export const SARUM_TEMPO = [
   ['sar-lv-historiae', {"la": "Laudes et Vesperæ: post Trinitatem", "en": "Lauds and Vespers: after Trinity"}, L('sar-lv-historiae')],
   ['sar-lv-dedicatio', {"la": "Laudes et Vesperæ: Dedicatio ecclesiæ", "en": "Lauds and Vespers: the Dedication of a church"}, L('sar-lv-dedicatio')],
 ];
+export const SARUM_SANCT = [
+  ['sar-sanct-collects', {la: 'Orationes Sanctorum', en: 'Collects of the saints'}, L('sar-sanct-collects')],
+];

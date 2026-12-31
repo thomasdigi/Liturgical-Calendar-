@@ -8,7 +8,7 @@ import { SARUM_MATINS } from '../web/js/rites/sarum-matins.js';
 // @ts-ignore
 import { SARUM_SUNDAYS, SARUM_O } from '../web/js/rites/sarum-sundays.js';
 // @ts-ignore
-import { SARUM_TEMPO } from '../web/js/rites/sarum-tempo.js';
+import { SARUM_TEMPO, SARUM_SANCT } from '../web/js/rites/sarum-tempo.js';
 import { readFileSync } from 'node:fs';
 
 describe('Sarum Vespers of the week', () => {
@@ -119,5 +119,19 @@ describe('Sarum Lauds and Vespers propers of the Proper of the Season', () => {
       }
     }
     expect(prayers).toBeGreaterThan(600);
+  });
+});
+
+describe('Sarum collects of the saints', () => {
+  it('has about two hundred collects, each under a saint, with English', () => {
+    expect(SARUM_SANCT.map(([id]: [string]) => id)).toEqual(['sar-sanct-collects']);
+    const body = JSON.parse(readFileSync('web/sarum/sar-sanct-collects.json', 'utf8'));
+    const pr = body.filter((b: any) => b.prayer);
+    expect(pr.length).toBeGreaterThan(190);
+    expect(body.filter((b: any) => b.h).length).toBe(pr.length);
+    for (const b of pr) {
+      expect(b.prayer.la).toMatch(/^Oratio\. .*(Per|Qui)\b/);
+      expect(b.prayer.en).toMatch(/^Collect\. ./);
+    }
   });
 });
