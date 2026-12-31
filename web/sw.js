@@ -101,6 +101,7 @@ const SHELL_FILES = [
   'js/rites/sarum.js',
   'js/rites/sarum-vespers.js',
   'js/rites/sarum-hours.js',
+  'js/rites/sarum-matins.js',
   'js/rites/sarum-sundays.js',
   'js/rites/sarum-day.js',
   'js/rites/ambrosian-full.js',

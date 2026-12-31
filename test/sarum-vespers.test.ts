@@ -4,6 +4,8 @@ import { SARUM_VESPERS } from '../web/js/rites/sarum-vespers.js';
 // @ts-ignore
 import { SARUM_HOURS } from '../web/js/rites/sarum-hours.js';
 // @ts-ignore
+import { SARUM_MATINS } from '../web/js/rites/sarum-matins.js';
+// @ts-ignore
 import { SARUM_SUNDAYS, SARUM_O } from '../web/js/rites/sarum-sundays.js';
 
 describe('Sarum Vespers of the week', () => {
@@ -52,5 +54,24 @@ describe('Sarum Vespers of the week', () => {
     expect(ants.length).toBe(9);
     expect(ants[0].prayer.la).toMatch(/^Ant\. O Sapientia/);
     expect(ants[8].prayer.la).toMatch(/^Ant\. O Thoma/);
+  });
+});
+
+describe('Sarum Matins of the week', () => {
+  it('has Sunday with three nocturns and the Te Deum, and six weekdays of twelve psalms, all in English', () => {
+    expect(SARUM_MATINS.map(([id]: [string]) => id)).toEqual(['matutinae-dominica', 'matutinae-feria2', 'matutinae-feria3', 'matutinae-feria4', 'matutinae-feria5', 'matutinae-feria6', 'matutinae-sabbato']);
+    for (const [id, , blocks] of SARUM_MATINS) {
+      const heads = blocks.filter((b: any) => b.h).map((b: any) => b.h.la);
+      const ps = heads.filter((h: string) => h.startsWith('Psalmus') && h !== 'Psalmus xciiij.').length;
+      expect(ps, id).toBe(id === 'matutinae-dominica' ? 18 : 12);
+      expect(heads, id).toContain('Invitatorium.');
+      expect(heads, id).toContain('Hymnus.');
+      if (id === 'matutinae-dominica') expect(heads).toContain('Canticum Ambrosii et Augustini.');
+      for (const b of blocks.filter((b: any) => b.prayer)) {
+        expect(b.prayer.en, id).toBeTruthy();
+        expect(b.prayer.la.split('\n').length, id + ': ' + b.prayer.la.slice(0, 30)).toBe(b.prayer.en.split('\n').length);
+        expect(b.prayer.en, id).not.toMatch(/\/:|\s[*+^=_~]\s/);
+      }
+    }
   });
 });
