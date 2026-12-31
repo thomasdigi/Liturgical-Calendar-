@@ -101,3 +101,21 @@ describe('Dominican 1954 rules and any year', () => {
     expect(suffragia1909('2027-03-21', 'lauds')).toContain('Memoria de B. Maria Virgine'); // a Sunday
   });
 });
+
+describe('the 1909 and 1954 Dominican rules over thirty years', async () => {
+  const { office1954 } = await import('../src/op1954rules.ts');
+  it('name an Office for every day of 2026–2055, and keep each feast once a year', () => {
+    for (const fn of [office1909, office1954]) {
+      for (let y = 2026; y < 2056; y++) {
+        const seen = new Map<string, string>();
+        for (let t = Date.UTC(y, 0, 1); t < Date.UTC(y + 1, 0, 1); t += 864e5) {
+          const d = new Date(t).toISOString().slice(0, 10), o = fn(d);
+          expect(o.title, d).toBeTruthy();
+          if (o.kind !== 'feast' || /Octava|Vigilia|Sabbato|Officium/i.test(o.title)) continue;
+          expect(seen.get(o.title), `${o.title} on ${seen.get(o.title)} and ${d}`).toBeUndefined();
+          seen.set(o.title, d);
+        }
+      }
+    }
+  });
+});

@@ -47,6 +47,7 @@ Order: "## Progress log" (just before "## To check"), "## To check" (points 1-54
 ## Where things are
 - Ambrosian: `web/js/rites/ambrosian*.js` (Mass, Vespers, Compline, Little Hours, calendar `ambrosian-day.js` and `ambrosian-days.js`). Christmas Vespers in `web/ambrosian/vesp-nat1.json` and `vesp-nat2.json` (made by `scripts/py/ambnat.py`). The book pages are in `web/js/bookrite.js`. Ambrosian and Sarum use the normal day page; the date chooses the Mass.
 - Sarum: `web/js/rites/sarum*.js`; the calendar is `sarum-day.js` (date → Mass).
+- Little Offices of Our Lady (nine): `web/js/rites/parvum-*.js`. Built by `scripts/py/lobvm.py <big.tex>` (the .tex of lobvm.com's Big Book), which then runs `scripts/py/parvumen.py`. Do not rebuild from the .tex without need: parvumen.py works on the files as they are and is safe to run again. parvumen.py holds LATIN_FIX (misprints, per office), PREFIXES (season labels before antiphons) and the Sarum suffrages note; the English table is `scripts/py/parvum-en.tsv` (a row starting with "=" replaces a match). Since 31 Dec every line of all nine has English (test/parvum.test.ts checks it).
 - Liber Vesperalis 1939 on archive.org: `liber-vesperalis-ambrosiano_202603`; page images `https://archive.org/download/liber-vesperalis-ambrosiano_202603/page/nN.jpg`, book page P is image n(P+14). Its scan text is good for hymns and prayers, broken into syllables for chant: read chant from the images.
 - Slavonic: `web/js/rites/slavonic*.js`, Masses in `web/slavonic/slv-*.json`, the word list for the day page in `web/slavonic/dict.json` (3013 texts), matching in `web/js/slavonic-day.js`.
 - The scripts that built the Commons, votive and Dead Masses (15 Dec) are kept in `scripts/py/` (slvcut.py cuts the OCR, domatch.py matches to DO files, dotext.py reads DO, slvbuild.py builds the JSON, word list and menu, slvfix2.py fixes lost first letters; commap/votmap/defmap.json are the matches). The OCR is the djvu text of archive.org `rimski_misal_staroslavenski_1927` (Commons: lines 78594–82246; Our Lady and votive: 82246–86917; Dead: 88116–88905). The older scripts are gone. To redo them: OCR of Vajs's 1927 Missal (archive.org scan), find each Mass by its date heading ("V dan 29 Sektebra") or by the Epistle and Gospel references, cut the sections (Introit, Collect, Epistle, Gradual, Gospel, Offertory, Secret, Communion, Postcommunion), and match each to the Divinum Officium Latin of the same part.
@@ -62,17 +63,19 @@ Missing:
 - The Office of the Dead (Drive file 1_l_mpaShcq0Qf10CiNuzacQHWtK1ApLY, 67 MB: too big for the Drive tool; needs splitting under 10 MB).
 - The Calendarium ambrosianum 1950 in the Drive is images only (id 13KvhutThLwWSo7otVhWh8sJPZWEVK-oQ).
 
-### Slavonic: about 45%
-Done: the Ordinary, the Prefaces, 166 Masses (Sundays and main feasts, 54 saints, and since 15 Dec the Commons, the Masses of Our Lady, 21 votive Masses and the Masses for the dead). The day page shows Slavonic where it exists (saints of the Commons included) and Latin where it does not.
+### Slavonic: about 50%
+Done: the Ordinary, the Prefaces, 202 Masses (Sundays and main feasts, 54 saints, the Commons, the Masses of Our Lady, 21 votive Masses, the Masses for the dead, and since 28 Dec every Lent weekday from Ash Thursday to Holy Wednesday, with the prayer over the people). The day page shows Slavonic where it exists (saints of the Commons included) and Latin where it does not.
 Missing:
 - About 280 saints' own prayers (the day page now covers many of these days through the Commons).
-- Lent weekdays; the votive Masses of St Joseph and of the Passion.
+- The extra readings of the Ember days and of the two Wednesdays with two lessons (Lent IV, Holy Week); on the day page the Holy Week Passions stay in Latin (DO has the short 1955 form, the Missal the full one).
+- The votive Masses of St Joseph and of the Passion.
+- Tools: scripts/py/slvassign.py now puts back parts the scan text put under the wrong day (by Bible reference, the book's order and a word list learned from the Masses already made). Use it between slvcut.py and slvbuild.py.
 - The whole Office: no readable source (the 1683 Glagolitic Breviary on archive.org has no usable scan text).
 - Glagolitic and Cyrillic: the script switch exists but is not turned on.
 
-### Sarum: about 45%
-Done: the Ordinary, the whole Proper of the Missal (OCR, not proofread), Compline, and since 15 Dec a calendar (the date chooses the Mass).
-Missing: proofreading against the page images; the Office beyond Compline (Procter and Wordsworth's Breviary, on archive.org).
+### Sarum: about 63%
+Done: the Ordinary, the whole Proper of the Missal (OCR, not proofread), a calendar (the date chooses the Mass), and from the Breviary's Psalter (fasc. II) the Office of ordinary days: since 28 Dec Vespers of the seven days (scripts/py/sarvesp.py → web/js/rites/sarum-vespers.js), and since 29 Dec Lauds of the seven days, Prime (Sunday and weekday), Terce, Sext and None (scripts/py/sarhours.py → web/js/rites/sarum-hours.js); and Compline; since 31 Dec Matins of the seven days without the lessons (scripts/py/sarmat.py → web/js/rites/sarum-matins.js). Since 29 Dec also the Sunday antiphons on the Benedictus and Magnificat for 49 Sundays, from fasc. I (scripts/py/sarsun.py → web/js/rites/sarum-sundays.js), and the O antiphons of Advent with O Thoma Didime (same script).
+Missing: proofreading against the page images; Matins; the rest of the Proper of the Office (the Saturday antiphons of the historiae, the seasons' own Hours, feasts: fasc. I and III); the memorials after Lauds and Vespers (fasc. II pp. 89–95); Compline's Preces and Confiteor. Source: Procter and Wordsworth's Breviary on archive.org, breviariumadusum01cath to 03cath; the scan text reads well.
 
 ## Open check items
 ROADMAP "To check" points 49 (Ambrosian Masses missing or partial), 50 (Ambrosian Little Hours "check" words), 51 (the 54 new Slavonic saints: look for a wrong prayer, misread first words, and the titles I wrote where the scan was garbled), 52 (Slavonic Commons, votive and Dead Masses), 53 (Ambrosian Christmas Vespers) and 54 (Sarum calendar).

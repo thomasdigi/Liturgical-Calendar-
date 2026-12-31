@@ -38,6 +38,14 @@ describe('votive Masses through the year', () => {
     expect((gradual(read('pope.pasc')).match(/allelúia/gi) || []).length).toBe(4);
   }, 120_000);
 
+  it('the Pope and the Bishop (II class): the Creed only on a Sunday, as a note (1960 nn. 475 a, 476 c)', async () => {
+    await buildVotiveMass('bishop', '1962', 'en', { refresh: true });
+    for (const id of ['pope', 'bishop']) {
+      const credo = read(id).sections.find((s: { heading: { latin: string } }) => s.heading.latin === 'Credo');
+      expect(credo?.vernacular, id).toMatch(/only on a Sunday/);
+    }
+  }, 120_000);
+
   it('First Saturday: the Immaculate Heart without the martyrs of 22 August', async () => {
     await buildVotiveMass('first-saturday', '1962', 'en', { refresh: true });
     const d = read('first-saturday');
@@ -69,10 +77,10 @@ describe('votive Masses through the year', () => {
     expect(plain(pas.sections[0].latin)).not.toMatch(/moretemm|susper/);
   }, 120_000);
 
-  it('no Creed in votive Masses of the 2nd to 4th class (1960 rubrics n. 476)', async () => {
+  it('no Creed in votive Masses of the 2nd to 4th class (1960 rubrics n. 476; the Pope on a Sunday: see above)', async () => {
     for (const id of ['bvm-advent', 'bvm-pentecost', 'pope', 'first-friday', 'first-saturday', 'c8'] as const) await buildVotiveMass(id, '1962', 'en', { refresh: true });
     const has = (id: string) => read(id).sections.some((s: { heading: { latin: string } }) => s.heading.latin === 'Credo');
-    for (const id of ['bvm-advent', 'bvm-pentecost', 'pope', 'first-friday', 'first-saturday']) expect(has(id), id).toBe(false);
+    for (const id of ['bvm-advent', 'bvm-pentecost', 'first-friday', 'first-saturday']) expect(has(id), id).toBe(false);
     expect(has('c8')).toBe(true); // the dedication of a church: a feast of the 1st class
   }, 120_000);
 

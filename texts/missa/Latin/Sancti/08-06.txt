@@ -1,2 +1,5 @@
 [Rank] (rubrica tridentina)
 In Transfiguratione Domini Nostri Jesu Christi;;Duplex majus;;4.1;;
+
+[Rank] (rubrica 196)
+In Transfiguratione Domini Nostri Jesu Christi;;Duplex II classis;;5;;

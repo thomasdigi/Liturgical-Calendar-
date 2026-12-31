@@ -1,0 +1,77 @@
+import { describe, it, expect } from 'vitest';
+// @ts-ignore
+import { SARUM_VESPERS } from '../web/js/rites/sarum-vespers.js';
+// @ts-ignore
+import { SARUM_HOURS } from '../web/js/rites/sarum-hours.js';
+// @ts-ignore
+import { SARUM_MATINS } from '../web/js/rites/sarum-matins.js';
+// @ts-ignore
+import { SARUM_SUNDAYS, SARUM_O } from '../web/js/rites/sarum-sundays.js';
+
+describe('Sarum Vespers of the week', () => {
+  it('has the seven days, each with five psalms, a hymn and the Magnificat', () => {
+    expect(SARUM_VESPERS.map(([id]: [string]) => id)).toEqual(['dominica', 'feria2', 'feria3', 'feria4', 'feria5', 'feria6', 'sabbato']);
+    for (const [id, , blocks] of SARUM_VESPERS) {
+      const heads = blocks.filter((b: any) => b.h).map((b: any) => b.h.la);
+      expect(heads.filter((h: string) => h.startsWith('Psalmus')).length, id).toBe(5);
+      expect(heads, id).toContain('Hymnus');
+      expect(blocks.some((b: any) => b.prayer?.la.startsWith('Magnificat: anima mea')), id).toBe(true);
+    }
+  });
+  it('gives Latin and English line for line, with no verse marks left', () => {
+    for (const [id, , blocks] of SARUM_VESPERS)
+      for (const b of blocks.filter((x: any) => x.prayer)) {
+        expect(b.prayer.la.split('\n').length, id + ' ' + b.prayer.la.slice(0, 30)).toBe(b.prayer.en.split('\n').length);
+        expect(b.prayer.la + b.prayer.en, id).not.toMatch(/\*|\(\d+[a-z]?\)|::/);
+      }
+  });
+  it('has Lauds of the seven days and the Little Hours, Latin and English line for line', () => {
+    expect(SARUM_HOURS.map(([id]: [string]) => id)).toEqual(['laudes-dominica', 'laudes-feria2', 'laudes-feria3', 'laudes-feria4', 'laudes-feria5', 'laudes-feria6', 'laudes-sabbato', 'prima-dominica', 'prima-feria', 'tertia', 'sexta', 'nona']);
+    for (const [id, , blocks] of SARUM_HOURS) {
+      expect(blocks.some((b: any) => b.h?.la === 'Hymnus'), id).toBe(true);
+      for (const b of blocks.filter((x: any) => x.prayer)) {
+        expect(b.prayer.la.split('\n').length, id + ' ' + b.prayer.la.slice(0, 30)).toBe(b.prayer.en.split('\n').length);
+        expect(b.prayer.la + b.prayer.en, id).not.toMatch(/\*|::|\(\d+[a-z]?\)/);
+      }
+    }
+    // Lauds: five psalm groups (Ps 62 with 66, 148 with 149 and 150) and the Benedictus.
+    const lauds = SARUM_HOURS[1][2].filter((b: any) => b.h).map((b: any) => b.h.la);
+    expect(lauds.filter((h: string) => /^(Psalmus|Canticum)/.test(h)).length).toBe(9);
+  });
+  it('has the Sunday antiphons, with no misread letters left', () => {
+    const [, , blocks] = SARUM_SUNDAYS;
+    const heads = blocks.filter((b: any) => b.h && /^Dominica/.test(b.h.la)).length;
+    expect(heads).toBe(49);
+    const ants = blocks.filter((b: any) => b.prayer);
+    expect(ants.length).toBeGreaterThan(110);
+    for (const b of ants) {
+      expect(b.prayer.la, b.prayer.la).toMatch(/^Ant\. [A-ZÆ]/);
+      expect(b.prayer.la + b.prayer.en).not.toMatch(/[|\\{}\[\]¬£■]|\s[,;:]/);
+    }
+  });
+  it('has the nine O antiphons of Advent and O Thoma', () => {
+    const ants = SARUM_O[2].filter((b: any) => b.prayer && b.prayer.la.startsWith('Ant. O '));
+    expect(ants.length).toBe(9);
+    expect(ants[0].prayer.la).toMatch(/^Ant\. O Sapientia/);
+    expect(ants[8].prayer.la).toMatch(/^Ant\. O Thoma/);
+  });
+});
+
+describe('Sarum Matins of the week', () => {
+  it('has Sunday with three nocturns and the Te Deum, and six weekdays of twelve psalms, all in English', () => {
+    expect(SARUM_MATINS.map(([id]: [string]) => id)).toEqual(['matutinae-dominica', 'matutinae-feria2', 'matutinae-feria3', 'matutinae-feria4', 'matutinae-feria5', 'matutinae-feria6', 'matutinae-sabbato']);
+    for (const [id, , blocks] of SARUM_MATINS) {
+      const heads = blocks.filter((b: any) => b.h).map((b: any) => b.h.la);
+      const ps = heads.filter((h: string) => h.startsWith('Psalmus') && h !== 'Psalmus xciiij.').length;
+      expect(ps, id).toBe(id === 'matutinae-dominica' ? 18 : 12);
+      expect(heads, id).toContain('Invitatorium.');
+      expect(heads, id).toContain('Hymnus.');
+      if (id === 'matutinae-dominica') expect(heads).toContain('Canticum Ambrosii et Augustini.');
+      for (const b of blocks.filter((b: any) => b.prayer)) {
+        expect(b.prayer.en, id).toBeTruthy();
+        expect(b.prayer.la.split('\n').length, id + ': ' + b.prayer.la.slice(0, 30)).toBe(b.prayer.en.split('\n').length);
+        expect(b.prayer.en, id).not.toMatch(/\/:|\s[*+^=_~]\s/);
+      }
+    }
+  });
+});

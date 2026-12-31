@@ -9,6 +9,7 @@ In anniversario Episcopi;;Duplex Ii. classis;;5
 
 [Rule]
 Gloria
+Credo
 
 [Introitus]
 !Ps 131:9-10

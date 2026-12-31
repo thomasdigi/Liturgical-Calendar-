@@ -26,8 +26,9 @@ const MEANINGS = {
 };
 
 /** The rank as shown: a tappable word when we can say what it means. */
-export function rankHtml(rank) {
-  return MEANINGS[rank] ? `<span class="rankbtn" role="button" tabindex="0" data-rank="${esc(rank)}">${esc(rank)}</span>` : esc(rank ?? '');
+/** inButton: inside another button (the month list), where a second control may not be nested: the mouse still opens it. */
+export function rankHtml(rank, { inButton = false } = {}) {
+  return MEANINGS[rank] ? `<span class="rankbtn"${inButton ? '' : ' role="button" tabindex="0"'} data-rank="${esc(rank)}">${esc(rank)}</span>` : esc(rank ?? '');
 }
 
 export function initRankTips() {

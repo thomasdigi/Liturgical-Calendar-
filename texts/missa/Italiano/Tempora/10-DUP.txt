@@ -1,0 +1,11 @@
+[Commemoratio Oratio] (rubrica divino aut rubrica 196)
+!Per la propagazione della fede
+@Commune/Propaganda:Oratio
+
+[Commemoratio Secreta] (rubrica divino aut rubrica 196)
+!Per la propagazione della fede
+@Commune/Propaganda:Secreta
+
+[Commemoratio Postcommunio] (rubrica divino aut rubrica 196)
+!Per la propagazione della fede
+@Commune/Propaganda:Postcommunio

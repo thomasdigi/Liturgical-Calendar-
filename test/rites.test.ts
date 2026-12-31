@@ -2,7 +2,8 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 // @ts-expect-error plain JavaScript module, no types
-import { RITES } from '../web/js/rites/index.js';
+import { loadAllRites } from '../web/js/rites/index.js';
+const RITES = await loadAllRites();
 
 type Text = { la?: string; en?: string };
 type Block = { h?: Text; rubric?: Text; prayer?: Text };
@@ -64,7 +65,7 @@ describe('other rites', () => {
           if (b.rubric) expect(b.rubric.en, `${name} ${id}`).toBeTruthy();
           const x = b.prayer ?? b.h;
           if (!x) continue;
-          if ((x as { nt?: boolean }).nt) { expect(x.la && !x.en, `${name} ${id}`).toBeTruthy(); continue; } // no English yet (Ambrosian middle way)
+          if ((x as { nt?: boolean }).nt && !x.en) { expect(x.la, `${name} ${id}`).toBeTruthy(); continue; } // no English yet (Ambrosian middle way); a part partly translated has en
           expect(x.la && x.en, `${name} ${id}`).toBeTruthy();
           expect(x.la!.split('\n').length, `${name} ${id}: ${x.la!.slice(0, 40)}`).toBe(x.en!.split('\n').length);
           expect(`${x.la} ${x.en}`, `${name} ${id}`).not.toMatch(/undefined|ă/);
@@ -92,12 +93,19 @@ describe('the Ambrosian calendar (web/js/rites/ambrosian-day.js)', async () => {
     expect(ambrosianMass('2027-10-31').id).toBe('amb-108'); // Christ the King
     expect(ambrosianMass('2026-12-27').id).toBe('amb-13'); // St John on a Sunday: the Sunday after Christmas is after the octave
     expect(ambrosianMass('2027-01-03').id).toBe('amb-18'); // the Sunday after Christmas
+    expect(ambrosianMass('2027-01-07').id).toBe('amb-21'); // the Christophoria
+    expect(ambrosianMass('2027-01-09').id).toBe('amb-21-1'); // a day in the octave of the Epiphany
+    // A saint on a Friday of Lent: no Mass, and the note names the saint (2028: St Peter Damian, 7 April).
+    expect(ambrosianMass('2028-04-07').id).toBe(null);
+    expect(ambrosianMass('2028-04-07').note.join(' ')).toContain('Damiani');
+    expect(ambrosianMass('2026-08-14').id).toBe('amb-237-1'); // the vigil of the Assumption on a free Friday
+    expect(ambrosianMass('2028-06-28').id).toBe('amb-200'); // the vigil of Ss Peter and Paul
     expect(ambrosianMass('2026-12-17').id).toBe('adventus-5'); // de Exceptato only from week VI this year
     expect(ambrosianMass('2026-12-21').id).toBe('amb-7');
     expect(ambrosianMass('2029-12-17').id).toBe('amb-7'); // Christmas on a Tuesday: week V
   });
-  it('names only Masses that are on the site, every day of seven years', () => {
-    for (let t = Date.UTC(2024, 0, 1); t < Date.UTC(2031, 0, 1); t += 864e5) {
+  it('names only Masses that are on the site, every day of thirty years', () => {
+    for (let t = Date.UTC(2026, 0, 1); t < Date.UTC(2056, 0, 1); t += 864e5) {
       const r = ambrosianMass(new Date(t).toISOString().slice(0, 10));
       if (r.id) expect(ids.has(r.id), r.id).toBe(true);
     }
@@ -238,8 +246,8 @@ describe('the Ambrosian Vespers of a date (web/js/rites/ambrosian-office.js)', a
     expect(v('2027-11-07')).toBe('vesp-pded3');
     expect(v('2027-11-13')).toBe('vesp-adv1-sab');
   });
-  it('names only Vespers that are on the site, every day of seven years', () => {
-    for (let t = Date.UTC(2024, 0, 1); t < Date.UTC(2031, 0, 1); t += 864e5) {
+  it('names only Vespers that are on the site, every day of thirty years', () => {
+    for (let t = Date.UTC(2026, 0, 1); t < Date.UTC(2056, 0, 1); t += 864e5) {
       const r = ambrosianVespers(new Date(t).toISOString().slice(0, 10), has);
       expect(ids.has(r.id), r.id).toBe(true);
     }
@@ -332,8 +340,8 @@ describe('the Sarum calendar (web/js/rites/sarum-day.js)', async () => {
     expect(sarumMass('2027-08-15').note[1]).toMatch(/put off/); // the Assumption on a Sunday puts off one Sunday Mass
     expect(sarumMass('2027-08-22').id).toBe('sar-262'); // its octave day
   });
-  it('names only Masses that are on the site, every day of seven years', () => {
-    for (let t = Date.UTC(2024, 0, 1); t < Date.UTC(2031, 0, 1); t += 864e5) {
+  it('names only Masses that are on the site, every day of thirty years', () => {
+    for (let t = Date.UTC(2026, 0, 1); t < Date.UTC(2056, 0, 1); t += 864e5) {
       const r = sarumMass(new Date(t).toISOString().slice(0, 10));
       expect(ids.has(r.id), `${new Date(t).toISOString().slice(0, 10)} ${r.id}`).toBe(true);
     }

@@ -1,0 +1,21 @@
+[Lectio]
+Lecture de l’Épître de saint Paul Apôtre aux Galates.
+!Gal 4:1-7
+Frères, aussi longtemps que l’héritier est enfant, il ne diffère en rien d’un esclave, quoiqu’il soit le maître de tout ; mais il est soumis à des tuteurs et à des curateurs jusqu’au temps marqué par le père. De même, nous aussi, quand nous étions enfants, nous étions sous l’esclavage des rudiments du monde. Mais lorsque est venue la plénitude des temps, Dieu a envoyé son Fils, formé d’une femme, né sous la Loi, pour affranchir ceux qui sont sous la Loi, afin de nous conférer l’adoption. Et parce que vous êtes fils, Dieu a envoyé dans vos cœurs l’Esprit de son Fils, lequel crie : Abba ! Père ! Ainsi tu n’es plus esclave, tu es fils ; et si tu es fils, tu es aussi héritier grâce à Dieu.
+
+[Commemoratio Oratio] (nisi rubrica 1960)
+!Pour l’Octave de la Nativité
+@Sancti/12-25m3:Oratio
+
+[Evangelium]
+Suite ++ du saint Évangile selon saint Luc.
+!Luc 2:33-40
+En ce temps-là, Joseph et Marie, la Mère de Jésus, étaient dans l’étonnement pour les choses que l’on disait de Lui. Et Siméon les bénit, et il dit à Marie, sa mère : « Voici qu’il est placé pour la chute et le relèvement d’un grand nombre en Israël, et pour être un signe en butte à la contradiction, — et vous-même, un glaive transpercera votre âme, — afin que soient révélées les pensées d’un grand nombre de cœurs. » Il y avait aussi une prophétesse, Anne, fille de Phanouel, de la tribu d’Aser ; elle était fort avancée en âge, ayant vécu, depuis sa virginité, sept ans avec son mari, et veuve jusqu’à quatre-vingt-quatre ans. Elle ne quittait point le temple, servant Dieu nuit et jour par des jeûnes et des prières. Survenant à cette heure, elle se mit à louer Dieu et à parler de l’enfant à tous ceux qui attendaient la délivrance de Jérusalem. Et lorsqu’ils eurent accompli tout ce qui était selon la loi du Seigneur, ils retournèrent en Galilée, à Nazareth, leur ville. L’enfant croissait et se fortifiait, étant rempli de sagesse, et la grâce de Dieu était sur lui.
+
+[Commemoratio Secreta] (nisi rubrica 1960)
+!Pour l’Octave de la Nativité
+@Sancti/12-25m3:Secreta
+
+[Commemoratio Postcommunio] (nisi rubrica 1960)
+!Pour l’Octave de la Nativité
+@Sancti/12-25m3:Postcommunio

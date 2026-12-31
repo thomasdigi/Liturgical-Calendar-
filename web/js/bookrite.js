@@ -24,7 +24,9 @@ export const editionLabel = (x) => (x.year ? `${t(x.label)} (${t(x.year)})${x.no
 
 let RITES = null;
 export const loadRites = async () => {
-  RITES ??= (await import('./rites/index.js')).RITES;
+  const idx = await import('./rites/index.js');
+  await Promise.all([bookOn(), state.bookRite].filter(Boolean).map(idx.loadRite));
+  RITES = idx.RITES;
   DAYMASS ??= { ambrosian: (await import('./rites/ambrosian-day.js')).ambrosianMass, sarum: (await import('./rites/sarum-day.js')).sarumMass };
   VESPERS ??= (await import('./rites/ambrosian-office.js')).ambrosianVespers;
   HOURSET ??= (await import('./rites/ambrosian-day.js')).ambrosianHoursSet;
@@ -72,7 +74,7 @@ function current() {
 
 /** The Version menu holds the editions, the Calendar menu says there is none yet, the Part menu the parts. */
 export function syncBookControls() {
-  if (!bookOn() || !RITES) return;
+  if (!bookOn() || !RITES?.[bookOn()]) return;
   const { rite, m, ed, part } = current();
   // The Dominican and Cistercian Little Office: the rite's versions are in the menu beside it.
   const others = parvumOn() ? config.versions.filter((v) => riteOf(v.id) === PARVUM_OF[parvumOn()]).map((v) => `<option value="${v.id}">${esc(t(v.label))}</option>`).join('') : '';
@@ -98,7 +100,8 @@ export function syncBookControls() {
 
 /* ---------- the text, as sections like the day's texts ---------- */
 
-const lines = (s) => esc(s).split('\n').map((l) => l.replace(/^(℣\.|℟\.)\s*/, '<span class="rubric">$1</span> ').replace(/✠/g, '<span class="rubric cross">✠</span>'));
+// ℣. ℟. Ant. and the Ambrosian labels (Psallenda, Completorium, Iter…) are cues, not words to say: in red.
+const lines = (s) => esc(s).split('\n').map((l) => l.replace(/^(℣\.|℟\.|Ant\.|Completorium(?: I{1,3}| IV)?\.|Psallenda\.|Iter\.|Again:|(?:Antiphona|Responsorium) in choro\.|Responsorium post hymnum\.|(?:Antiphon|Responsory) in choir\.|Responsory after the hymn\.)\s*/, '<span class="rubric">$1</span> ').replace(/✠/g, '<span class="rubric cross">✠</span>'));
 
 /** The blocks of a part as sections: each heading starts one; prayers are its lines, Latin beside the translation. */
 function sections(list, L) {
@@ -128,6 +131,8 @@ function sections(list, L) {
       if (a.length !== v.length) { a = [a.join(' ')]; v = [v.join(' ')]; }
       // no translation yet: the Latin again, in grey
       if (noTr || (b.prayer.nt && !b.prayer[L.id] && L.id !== 'la')) v = v.map((x) => `<span class="untr">${x}</span>`);
+      // a part only partly translated: only the lines still in Latin are grey
+      else if (b.prayer.nt && L.id !== 'la' && a.length === v.length) v = v.map((x, i) => (x === a[i] ? `<span class="untr">${x}</span>` : x));
       s.la.push(...a); s.vn.push(...v);
     } else if (b.rubric) {
       // The instructions are in the translation only: in red in both columns, so they show whichever is chosen.

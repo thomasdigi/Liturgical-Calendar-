@@ -1,0 +1,14 @@
+[Officium]
+H. Stephanus, Eerste Martelaar
+
+[Commemoratio Oratio]
+!Voor het Octaaf van Kerstmis.
+@Sancti/12-25m3:Oratio
+
+[Commemoratio Secreta]
+!Voor het Octaaf van Kerstmis:
+@Sancti/12-25m3:Secreta
+
+[Commemoratio Postcommunio]
+!Voor het Octaaf van Kerstmis.
+@Sancti/12-25m3:Postcommunio

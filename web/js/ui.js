@@ -100,7 +100,12 @@ function translateKeep(en) {
 export function recordPage(root = document.body) {
   const walker = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
     acceptNode(n) {
-      if (n.nodeType === 1) return n.matches(SKIP) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT;
+      if (n.nodeType === 1 && n.matches(SKIP)) {
+        // what fills it is skipped, but its own label (aria-label…) is the page's text
+        if (n.id || n.classList.contains('flagmenu-list')) for (const a of ATTRS) if (n.hasAttribute(a) && /\p{L}/u.test(n.getAttribute(a))) recorded.push([n, a, n.getAttribute(a)]);
+        return NodeFilter.FILTER_REJECT;
+      }
+      if (n.nodeType === 1) return NodeFilter.FILTER_ACCEPT;
       return /\p{L}/u.test(n.data) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP;
     },
   });

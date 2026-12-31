@@ -154,11 +154,43 @@ rest (its German is under copyright and isn't used).
   and the rubrics (Ash Wednesday, Holy Thursday, the Chrism Mass) translated for this app.
 - Spanish (`…/Espanol/…`): Scripture from the Straubinger Bible (Biblia Platense); the
   Martyrology entries translated from Divinum Officium's English; the rest translated for this app.
-  `missa/Espanol/Tempora/Quad6-6*.txt` only puts the reference of the Easter Vigil Epistle on its
-  own line (Divinum Officium's file showed a stray "!").
+  In `missa/Espanol/Tempora/Quad6-4.txt`, `Quad6-5.txt` and `Quad6-6.txt` (the Triduum before
+  1955) the rite is translated for this app line by line from the Latin; the Passion, the
+  readings and the Mass Ordinary there are Divinum Officium's own Spanish. The three tracts of
+  the Easter Vigil (`Quad6-6.txt`, `[Proph_…]`) are translated for this app. In `Quad6-5r.txt`
+  and `Quad6-6r.txt` (1955 and 1962) the long rite sections are still Divinum Officium's English.
+- Italian (`missa/Italiano/Tempora/Quad6-6.txt`): Divinum Officium's Italian Easter Vigil before
+  1955, with three section breaks added and one reference corrected so that it keeps step with
+  the Latin.
+- Polish (`…/Polski/…`): translated for this app. In `missa/Polski/Tempora/Quad6-4.txt`,
+  `Quad6-5.txt` and `Quad6-6.txt` (the Triduum before 1955) the Passion, most readings, the
+  Exsultet, the Solemn Prayers, the Reproaches and the Mass Ordinary are Divinum Officium's own
+  Polish (from its 1955 rite), the rest translated line by line from the Latin.
+- Candlemas (`missa/<language>/Sancti/02-02.txt`, Latin, Spanish, Italian, French, Polish): the
+  blessing of candles under the 1955 and 1910 rubrics, a copy of the language's own text for the
+  other rubrics; the Latin had none for those two.
+- Czech (`missa/Bohemice/Tempora/Quad6-4.txt`): the Holy Thursday Collect (before 1955),
+  translated for this app; without it the Mass took the Office prayer and failed.
 - French (`…/Francais/…`): Gospels and Epistles from the Crampon Bible; the rest translated for
   this app (Sirach 24 from the Vulgate). In `missa/Francais/Tempora/Quad6-0.txt` the Palm Sunday
   Passion, which Divinum Officium gave whole in one section, is split where the Latin splits it.
+- French Office before 1911 (`horas/Francais/Tempora/Pent02-5o.txt`, `Sancti/*oct.txt`,
+  `Sancti/09-*bmv.txt`, `Sancti/09-15t.txt`, `Sancti/01-19o.txt` and small sections elsewhere):
+  translated for this app from the Latin; the Sacred Heart hymns are Divinum Officium's French.
+- `horas/<Francais|Espanol|Italiano>/Psalterium/Psalmi/Psalmi matutinum.txt` `[Daya6]`: Divinum
+  Officium's own section with the last line (psalm 91) that it lacked.
+- French Mass, Holy Week (`missa/Francais/Tempora/Quad6-0*.txt`, `Quad6-4.txt`, `Quad6-5.txt`,
+  `Quad6-6*.txt`): Divinum Officium's French sections with their Latin rubric lines translated
+  for this app. Also 1906 Masses (`Sancti/08-15t.txt`, `Sancti/01-01.txt`, `Sancti/12-11.txt`,
+  `Tempora/Pasc6-6.txt` and small sections; `horas/Francais/Commune/C3p.txt` and `C6a-1.txt`):
+  translated for this app, Scripture from Crampon where Divinum Officium's French has it.
+- Easter Matins verses (`horas/<English|Italiano|Nederlands|Polski>/Psalterium/Psalmi/Psalmi
+  matutinum.txt`): Divinum Officium's own sections with ℣ and ℟ put back in the Latin order.
+- Advent Sunday Matins (`horas/<Francais|Espanol|Italiano>/Psalterium/Psalmi/Psalmi matutinum.txt`
+  `[Adv0]`) and Monastic Easter Sunday Matins (`horas/Bohemice/…` `[Paschm0]`): Divinum Officium's
+  own lines with the Latin's psalm numbers. `horas/Italiano/Tempora/Pent02-5o.txt`: three antiphons
+  translated for this app. `horas/Francais/Sancti/07-08t.txt`: Divinum Officium's own section with
+  `&Gloire` corrected to `&Gloria`.
 - German (`…/Deutsch/…`): translated for this app from the Latin (Job and Proverbs from the
   Vulgate; Luke from the Vulgate). The Mass prefaces, the Communicantes and the endings of the
   prayers, the Sunday Masses and the Masses of Our Lady on Saturday are new translations from the

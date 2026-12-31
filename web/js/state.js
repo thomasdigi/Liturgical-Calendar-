@@ -28,7 +28,7 @@ export const state = {
   devotion: params.get('d') || 'rosary', // which devotion page (from the menu)
   appendix: params.get('a') || '', // the Breviary appendix: one of its parts ('' = the list)
   votive: params.get('v') || '', // which votive Mass ('' = the list of them; menu → Votive Masses)
-  feastDate: params.get('f') || null, // the feast page: the feast of this date
+  feastDate: params.get('f') ? soundDate(params.get('f')) : null, // the feast page: the feast of this date
   saint: params.get('s') || '', // a saint's page: its place in web/lives ("12-06#0")
   bookRite: params.get('rite') === 'slavonic' ? '' : params.get('rite') || store.get('bookRite', ''), // Ambrosian or Sarum, shown as a book (bookrite.js)
   parvum: params.get('lo') || store.get('parvum', ''), // 'dominican' or 'cistercian': that rite's Little Office (bookrite.js)
@@ -55,7 +55,17 @@ export function maxSizeIndex() {
 }
 export const sizeIndex = () => Math.min(maxSizeIndex(), Math.max(0, 2 + state.size));
 
+/** A date from the address made sound: "2027-3-5" → 2027-03-05; a day past the month's end → its last day
+ *  (2027-02-29 → 2027-02-28); anything else that isn't a date → today. */
+export function soundDate(d) {
+  const m = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(String(d ?? '').trim());
+  if (!m || +m[2] < 1 || +m[2] > 12 || +m[3] < 1) return isoToday();
+  const last = new Date(Date.UTC(+m[1], +m[2], 0)).getUTCDate();
+  return `${m[1]}-${m[2].padStart(2, '0')}-${String(Math.min(+m[3], last)).padStart(2, '0')}`;
+}
+
 export function clampDate(d) {
+  d = soundDate(d);
   if (!RANGE) return d;
   return d < RANGE.first ? RANGE.first : d > RANGE.last ? RANGE.last : d;
 }

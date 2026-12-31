@@ -1,0 +1,23 @@
+[Commemoratio Oratio] (rubrica tridentina)
+!Pour saint Étienne, Protomartyr
+@Sancti/08-03:Oratio
+!Pour saint Jean l'Évangéliste
+@Sancti/12-27:Oratio
+!Pour les saints Innocents
+@Sancti/12-28:Oratio
+
+[Commemoratio Secreta] (rubrica tridentina)
+!Pour saint Étienne, Protomartyr
+@Sancti/08-03:Secreta
+!Pour saint Jean l'Évangéliste
+@Sancti/12-27:Secreta
+!Pour les saints Innocents
+@Sancti/12-28:Secreta
+
+[Commemoratio Postcommunio] (rubrica tridentina)
+!Pour saint Étienne, Protomartyr
+@Sancti/08-03:Postcommunio
+!Pour saint Jean l'Évangéliste
+@Commune/C5:Postcommunio
+!Pour les saints Innocents
+@Sancti/12-28:Postcommunio

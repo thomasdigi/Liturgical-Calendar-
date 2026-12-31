@@ -9,7 +9,8 @@
  *  - Fast only: the other weekdays of Lent. On these, meat is allowed at the principal meal
  *    only: partial abstinence.
  *  - Neither on Sundays or holy days of obligation, except in Lent; a vigil that falls
- *    on a Sunday is not moved earlier. On Holy Saturday both end at noon.
+ *    on a Sunday is not moved earlier. On Holy Saturday both end at noon (can. 1252 § 4); from 1956 at
+ *    midnight (S.R.C., decree Maxima redemptionis, 16 Nov 1955, n. 10): the versions of 1955 and later.
  */
 
 export interface Fasting {
@@ -78,7 +79,10 @@ const daysBetween = (a: string, b: string) => Math.round((toUTC(b) - toUTC(a)) /
  * @param isEmberDay whether the day is an Ember day in the calendar being shown
  *   (taken from Divinum Officium's own title or commemorations: "Quattuor Temporum").
  */
-export function fasting(date: string, isEmberDay: boolean): Fasting {
+/** The versions under the Holy Week of 1955, whose Lenten fast lasts to midnight of Holy Saturday. */
+export const MIDNIGHT_VERSIONS = new Set(['1955', '1962', 'op1962', 'm1963', 'm1963b']);
+
+export function fasting(date: string, isEmberDay: boolean, { midnight = false } = {}): Fasting {
   const year = +date.slice(0, 4);
   const md = date.slice(5);
   const weekday = new Date(toUTC(date)).getUTCDay(); // 0 = Sunday
@@ -98,6 +102,16 @@ export function fasting(date: string, isEmberDay: boolean): Fasting {
     : md === '10-31' ? 'Vigil of All Saints'
     : fromEaster === 48 ? 'Vigil of Pentecost'
     : null;
+
+  // The Ember days of Lent, of Pentecost and of Advent fall on the same days in every version (the Wednesday, Friday
+  // and Saturday after the first Sunday of Lent, after Pentecost, after the third Sunday of Advent): counted by the
+  // date as well, for when a feast takes the day and its title does not name the Ember day (Dominican 1909,
+  // 16 Dec 2026). September's differ by version (after Holy Cross day, or after the third Sunday of September
+  // from 1960): those come from the title only.
+  const sundayBefore = (iso: string) => toUTC(iso) - new Date(toUTC(iso)).getUTCDay() * 86_400_000;
+  const advent4 = sundayBefore(`${year}-12-24`); // the fourth Sunday of Advent (24 Dec itself when a Sunday)
+  const fromAdvent3 = Math.round((toUTC(date) - (advent4 - 7 * 86_400_000)) / 86_400_000);
+  if ([-39, -37, -36, 52, 54, 55].includes(fromEaster) || [3, 5, 6].includes(fromAdvent3)) isEmberDay = true;
 
   const reasons: string[] = [];
   let fast = false;
@@ -131,7 +145,7 @@ export function fasting(date: string, isEmberDay: boolean): Fasting {
     abstinence,
     partial: fast && !abstinence,
     reasons,
-    note: holySaturday ? 'until noon' : undefined,
+    note: holySaturday ? (midnight ? 'until midnight' : 'until noon') : undefined,
     required: { fast: fast && now.fast, abstinence: abstinence && now.abstinence },
   };
 }

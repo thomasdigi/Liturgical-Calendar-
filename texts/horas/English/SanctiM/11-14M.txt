@@ -1,0 +1,16 @@
+[Special Prima]
+#Psalmi
+@SanctiM/11-02:Psalmi Prima_
+
+@Sancti/11-02:Oratio mortuorum2
+
+&special('#Martyrologium', 'English')
+_
+V. The just shall be in everlasting remembrance.
+R. They shall not fear the evil hearing.
+_
+$Oremus
+v. O God, the giver of pardon and lover of man's salvation, we beseech thy mercy: that thou grant the brethren of our congregation, who have passed out of this world, by the intercession of blessed Mary ever Virgin with all thy saints, to come to the fellowship of everlasting blessedness. Through Christ our Lord.
+R. Amen.
+
+&special('Conclusio', 'English')

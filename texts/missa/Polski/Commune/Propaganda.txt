@@ -1,0 +1,11 @@
+[Oratio]
+Boże, który chcesz, aby wszyscy ludzie byli zbawieni i doszli do poznania prawdy, poślij, prosimy, robotników na Twoje żniwo i daj im z całą ufnością głosić Twoje słowo, aby słowo Twoje szerzyło się i było wysławiane, a wszystkie narody poznały Ciebie, jedynego Boga prawdziwego, i Tego, którego posłałeś, Jezusa Chrystusa, Syna Twego, Pana naszego.
+$Qui tecum
+
+[Secreta]
+Obrońco nasz, Boże, wejrzyj i spójrz na oblicze Twego Pomazańca, który wydał samego siebie na okup za wszystkich; i spraw, aby od wschodu słońca aż do zachodu imię Twoje było wielbione wśród narodów, i aby na każdym miejscu składano i ofiarowano Twemu imieniu ofiarę czystą.
+$Per eundem
+
+[Postcommunio]
+Pokrzepieni darem naszego odkupienia, prosimy Cię, Panie, aby dzięki tej pomocy wiecznego zbawienia prawdziwa wiara zawsze się pomnażała.
+$Per Dominum

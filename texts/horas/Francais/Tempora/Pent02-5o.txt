@@ -1,0 +1,192 @@
+[Ant Vespera]
+Apprenez de moi, * car je suis doux et humble de cœur.;;109
+J'ai sanctifié * ce lieu, afin que mon nom y soit à jamais, et que mes yeux et mon cœur y demeurent tous les jours.;;110
+Et j'ai dit : * C'est donc en vain que j'ai justifié mon cœur et lavé mes mains parmi les innocents, et j'ai été frappé tout le jour.;;111
+Selon la multitude * des douleurs de mon cœur, vos consolations ont réjoui mon âme.;;115
+Mettez-moi * comme un sceau sur votre cœur, comme un sceau sur votre bras.;;129
+
+[Hymnus Vespera]
+@Tempora/Pent02-5:Hymnus Matutinum:1-25
+@:Doxology_
+
+[Doxology_]
+Honneur au Père et au Fils,
+Et au Saint-Esprit,
+À qui sont la puissance, la gloire
+Et le règne dans tous les siècles.
+Amen.
+
+[Invit]
+Le Christ qui a souffert pour nous, * Venez, adorons-le.
+
+[Hymnus Matutinum]
+@Tempora/Pent02-5:Hymnus Vespera:1-25
+Accordez-nous ceci, ô Christ, ô Père,
+Accordez-le, ô Saint-Esprit,
+À qui sont la puissance, la gloire
+Et le règne dans tous les siècles.
+Amen.
+
+[Ant Matutinum]
+Qu'est-ce que l'homme * pour que vous le traitiez si grandement, et que vous appliquiez votre cœur vers lui ?;;8
+La méditation * de mon cœur est toujours en votre présence.;;18
+Élevez-vous, * portes éternelles, et le Roi de gloire entrera.;;23
+Elles seront amenées * dans la joie et l'allégresse ; elles seront conduites dans le temple du Roi.;;44;
+Le Très-Haut * a sanctifié son tabernacle.;;45
+Comme de gens tous dans la joie, * ainsi est en vous la demeure.;;86
+Annoncez * de jour en jour son salut.;;96
+Adorez-le, * vous tous, ses Anges : Sion l'a entendu et s'est réjouie.;;97
+Toutes les extrémités * de la terre ont vu le salut de notre Dieu.;;107
+
+[Nocturn 1 Versum]
+V. Seigneur, vous nous donnerez la paix.
+R. Car toutes nos œuvres, c'est vous qui les avez faites pour nous.
+
+[Lectio1]
+Du Prophète Isaïe.
+!Is 12:1-6
+1 Et tu diras en ce jour-là : Je vous rendrai grâces, Seigneur, car vous étiez irrité contre moi ; votre colère s'est détournée, et vous m'avez consolé.
+2 Voici que Dieu est mon sauveur ; j'agirai avec confiance et je ne craindrai point : car le Seigneur est ma force et ma louange, et il est devenu mon salut.
+3 Vous puiserez avec joie les eaux aux sources du Sauveur.
+4 Et vous direz en ce jour-là : Louez le Seigneur et invoquez son nom ; faites connaître parmi les peuples ses œuvres ; souvenez-vous que son nom est élevé.
+5 Chantez le Seigneur, car il a fait des choses magnifiques ; annoncez-le par toute la terre.
+6 Tressaille et loue, demeure de Sion, car il est grand au milieu de toi, le Saint d'Israël.
+
+[Responsory1]
+@Tempora/Pent01-4:Responsory6
+
+[Lectio2]
+!Is 26:1-6
+1 En ce jour-là, ce cantique sera chanté dans la terre de Juda : Sion est la ville de notre force ; le Sauveur y sera mis comme mur et avant-mur.
+2 Ouvrez les portes, et qu'elle entre, la nation juste, qui garde la vérité.
+3 L'ancienne erreur s'en est allée : vous garderez la paix, la paix, parce que nous avons espéré en vous.
+4 Vous avez espéré dans le Seigneur pour les siècles éternels, dans le Seigneur Dieu fort à jamais.
+5 Car il abaissera ceux qui habitent sur les hauteurs ; il humiliera la ville élevée : il l'humiliera jusqu'à terre, il la jettera jusqu'à la poussière.
+6 Le pied la foulera, les pieds du pauvre, les pas des indigents.
+
+[Responsory2]
+R. Voici que nous l'avons vu sans apparence ni beauté : il n'y a plus en lui d'aspect ; c'est lui qui a porté nos péchés et qui souffre pour nous ; mais il a été blessé à cause de nos iniquités,
+* Et c'est par ses meurtrissures que nous avons été guéris.
+V. Vraiment c'est lui qui a pris nos langueurs, et lui-même a porté nos douleurs.
+R. Et c'est par ses meurtrissures que nous avons été guéris.
+
+[Lectio3]
+!Is 26:7-9
+7 Le sentier du juste est droit, droit est le chemin où marche le juste.
+8 Et dans le sentier de vos jugements, Seigneur, nous vous avons attendu : votre nom et votre souvenir sont le désir de l'âme.
+9 Mon âme vous a désiré pendant la nuit, et dès le matin, de mon esprit, au fond de mon cœur, je veillerai vers vous. Quand vous exercerez vos jugements sur la terre, les habitants du monde apprendront la justice.
+
+[Responsory3]
+@Tempora/Pent01-0:Responsory2
+
+[Lectio4]
+Du Sermon de saint Bernard, Abbé.
+!Sermon 3 sur la Passion.
+Puisque nous sommes venus une fois au Cœur très doux de Jésus, et qu'il est bon pour nous d'être ici, ne nous laissons pas facilement arracher de celui dont il est écrit : Ceux qui s'éloignent de vous seront inscrits sur la terre. Et ceux qui s'approchent ? Vous-même nous l'enseignez. Vous avez dit à ceux qui s'approchaient de vous : Réjouissez-vous, parce que vos noms sont écrits dans le ciel. Approchons-nous donc de vous, et nous tressaillirons et nous nous réjouirons en vous, nous souvenant de votre Cœur. Oh ! qu'il est bon et qu'il est doux d'habiter dans ce Cœur ! Bien plus, je donnerai tout, je changerai toutes les pensées et les affections de mon esprit, jetant toute ma pensée dans le Cœur du Seigneur Jésus, et lui me nourrira sans tromperie.
+
+[Responsory4]
+@Tempora/Pent01-4:Responsory7
+
+[Lectio5]
+Vers ce temple, vers ce Saint des saints, vers cette arche d'alliance, j'adorerai et je louerai le nom du Seigneur, disant avec David : J'ai trouvé mon cœur, pour prier mon Dieu. Et moi aussi, j'ai trouvé le Cœur de mon roi, de mon frère et de mon ami, le bon Jésus. Et je n'adorerais pas ? Ayant donc trouvé votre Cœur, qui est aussi le mien, très doux Jésus, je vous prierai, vous mon Dieu : admettez seulement mes prières dans le sanctuaire où vous exaucez, bien plus, attirez-moi tout entier dans votre Cœur. Ô Jésus, le plus beau de tous en beauté, lavez-moi davantage de mon iniquité et purifiez-moi de mon péché : afin que, purifié par vous, je puisse m'approcher de vous qui êtes très pur, et mériter d'habiter dans votre Cœur tous les jours de ma vie, et pouvoir à la fois voir et accomplir votre volonté !
+
+[Responsory5]
+@Tempora/Quad6-6:Responsory1
+
+[Lectio6]
+C'est pour cela, en effet, que votre côté a été percé, afin que l'entrée nous soit ouverte. C'est pour cela que votre Cœur a été blessé, afin qu'en lui et en vous nous puissions habiter, délivrés des troubles du dehors. Et il a été blessé aussi pour que, par la blessure visible, nous voyions la blessure invisible de l'amour. Comment cette ardeur pouvait-elle être mieux montrée, sinon en ce qu'il a permis que non seulement son corps, mais son Cœur même fût blessé par la lance ? La blessure de la chair montre donc la blessure de l'esprit. Qui n'aimerait ce Cœur si blessé ? Qui ne rendrait amour pour amour à celui qui aime tant ? Qui n'embrasserait un cœur si chaste ? Nous donc, tant que nous demeurons dans ce corps, autant que nous le pouvons, aimons, rendons amour pour amour, embrassons notre blessé, dont les vignerons impies ont percé les mains et les pieds, le côté et le Cœur ; et prions-le qu'il daigne lier de son amour et blesser de son trait notre cœur encore dur et impénitent. Afin que les fidèles honorent avec plus de dévotion et de ferveur, sous le symbole du très saint Cœur, cette charité du Christ qui a souffert, qui est mort pour la rédemption du genre humain et qui a institué en mémoire de sa mort le sacrement de son corps et de son sang, et qu'ils en recueillent plus abondamment les fruits, le Souverain Pontife Clément XIII permit à quelques Églises qui le demandaient de célébrer la fête de ce très saint Cœur ; et enfin le Souverain Pontife Pie IX l'étendit à l'Église universelle.
+
+[Responsory6]
+@Tempora/Pent01-0
+
+[Lectio7]
+Lecture du saint Évangile selon saint Jean.
+!Jn 19:31-37
+En ce temps-là, les Juifs, comme c'était la Préparation, afin que les corps ne demeurassent pas sur la croix pendant le sabbat (car ce jour de sabbat était un grand jour), demandèrent à Pilate qu'on leur rompît les jambes et qu'on les enlevât. Et le reste.
+_
+Homélie de saint Augustin, Évêque.
+!Traité 120 sur saint Jean.
+Un des soldats lui ouvrit le côté avec une lance, et aussitôt il en sortit du sang et de l'eau. L'Évangéliste a employé un mot attentif : il n'a pas dit : Il frappa son côté, ou il le blessa, ou quelque autre chose, mais : il l'ouvrit ; afin que là fût en quelque sorte ouverte la porte de la vie, d'où ont découlé les sacrements de l'Église, sans lesquels on n'entre pas dans la vie qui est la vraie vie. Ce sang qui a été répandu l'a été pour la rémission des péchés. Cette eau tempère la coupe du salut : elle donne à la fois le bain et le breuvage. C'est ce qu'annonçait la porte que Noé reçut l'ordre de faire au côté de l'arche, pour qu'y entrent les animaux qui ne devaient pas périr par le déluge, et en qui l'Église était figurée.
+
+[Responsory7]
+@Tempora/Pent01-4:Responsory8
+
+[Lectio8]
+De l'Homélie de saint Jean Chrysostome.
+!Homélie 84.
+Voyez-vous combien la vérité est puissante ? Par ce que font les Juifs, la prophétie s'accomplit : car une autre encore fut manifestée par là. Les soldats vinrent donc, et ils rompirent les jambes des autres, non celles du Christ ; mais, pour gagner la faveur des Juifs, ils lui ouvrirent le côté avec une lance, et ils outragent encore celui qui est mort. Ô volonté très mauvaise et très criminelle ! Ne vous troublez pas cependant, mon très cher frère : car ce qu'ils firent dans leur mauvaise intention s'accordait avec la vérité. Ainsi s'accomplit la prophétie qui dit : Ils verront celui qu'ils ont transpercé. Et non seulement cela, mais ce fut aussi une preuve pour ceux qui ne devaient pas croire, comme Thomas et ceux qui étaient avec lui. De plus, un mystère caché fut confirmé : car il en sortit du sang et de l'eau. Ce n'est pas par hasard ni sans raison que ces sources ont jailli, mais parce que l'Église a été constituée de l'un et de l'autre.
+
+[Responsory8]
+R. Il s'en est allé, notre Pasteur, la source d'eau vive, au passage duquel le soleil s'est obscurci :
+* Les portes de la mort et ses verrous, notre Sauveur les a brisés ensemble.
+V. Il a détruit les prisons de l'enfer, et renversé les puissances du démon.
+R. Les portes de la mort et ses verrous, notre Sauveur les a brisés ensemble.
+&Gloria
+R. Les portes de la mort et ses verrous, notre Sauveur les a brisés ensemble.
+
+[Lectio9]
+De l'Homélie de saint Bonaventure, Évêque.
+!Livre de l'Arbre de vie.
+Or, afin que du côté du Christ endormi fût formée l'Église, il fut permis par une disposition divine qu'un des soldats ouvrît et perçât de sa lance ce côté sacré, afin que, le sang coulant avec l'eau, fût répandu le prix de notre salut, qui, jaillissant de la source cachée du Cœur, donnerait aux sacrements de l'Église la vertu de conférer la vie de la grâce, et serait pour ceux qui vivent déjà dans le Christ le breuvage de la source vive, jaillissant jusqu'à la vie éternelle. Lève-toi donc, âme amie du Christ, ne cesse pas de veiller, approche là ta bouche, pour puiser les eaux aux sources du Sauveur.
+&teDeum
+
+[Ant Laudes]
+Apprenez de moi, * car je suis doux et humble de cœur.
+J'ai sanctifié * ce lieu, afin que mon nom y soit à jamais, et que mes yeux et mon cœur y demeurent tous les jours.
+Et j'ai dit : * C'est donc en vain que j'ai justifié mon cœur et lavé mes mains parmi les innocents, et j'ai été frappé tout le jour.
+Selon la multitude * des douleurs de mon cœur, vos consolations ont réjoui mon âme.
+Mettez-moi * comme un sceau sur votre cœur, comme un sceau sur votre bras.
+
+[Capitulum Laudes]
+!Is 12:2
+v. Voici que Dieu est mon Sauveur, j'agirai avec confiance et je ne craindrai point : car le Seigneur est ma force et ma louange, et il est devenu mon salut. Vous puiserez avec joie les eaux aux sources du Sauveur.
+$Deo gratias
+
+[Hymnus Laudes]
+@Tempora/Pent02-5:Hymnus Laudes:1-25
+@:Doxology_
+
+[Ant 2]
+Il a été blessé à cause de nos iniquités, * broyé à cause de nos crimes : le châtiment qui nous donne la paix est tombé sur lui, et par ses meurtrissures nous avons été guéris.
+
+[Lectio Prima]
+!Is 12:5
+v. Chantez le Seigneur, car il a fait des choses magnifiques ; annoncez-le par toute la terre. Tressaille et loue, demeure de Sion, car il est grand au milieu de toi, le Saint d'Israël.
+
+[Responsory Breve Tertia]
+R.br. Vraiment * C'est lui qui a pris nos langueurs.
+R. Vraiment * C'est lui qui a pris nos langueurs.
+V. Et lui-même a porté nos douleurs.
+R. C'est lui qui a pris nos langueurs.
+&Gloria
+R. Vraiment * C'est lui qui a pris nos langueurs.
+
+[Capitulum Sexta]
+!Is 12:4
+v. Vous direz en ce jour-là : Louez le Seigneur et invoquez son nom ; souvenez-vous que son nom est élevé.
+$Deo gratias
+
+[Responsory Breve Sexta]
+R.br. Il a mis * La paix sur tes frontières.
+R. Il a mis * La paix sur tes frontières.
+V. Et de la fleur du froment il te rassasie.
+R. La paix sur tes frontières.
+&Gloria
+R. Il a mis * La paix sur tes frontières.
+
+[Capitulum Nona]
+!Is 12:5
+v. Chantez le Seigneur, car il a fait des choses magnifiques ; annoncez-le par toute la terre. Tressaille et loue, demeure de Sion, car il est grand au milieu de toi, le Saint d'Israël.
+$Deo gratias
+
+[Responsory Breve Nona]
+R.br. Vous avez brisé, Seigneur, * Mes liens.
+R. Vous avez brisé, Seigneur, * Mes liens.
+V. Je vous sacrifierai une hostie de louange.
+R. Mes liens.
+&Gloria
+R. Vous avez brisé, Seigneur, * Mes liens.
+
+[Versum Nona]
+V. Le Seigneur sera nommé comme un signe éternel.
+R. Qui ne sera point effacé.

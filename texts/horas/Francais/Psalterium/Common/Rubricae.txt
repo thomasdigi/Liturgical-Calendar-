@@ -1,0 +1,5 @@
+[Credo secreto]
+/:On dit le « Credo » à voix basse jusqu'à « Carnis resurrectiónem ».:/
+
+[NonaAdjuncta]
+/:La neuvième leçon de l'Office est omise ou jointe à la huitième.:/

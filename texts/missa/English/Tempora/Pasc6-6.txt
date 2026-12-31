@@ -1,0 +1,59 @@
+[Prelude]
+!In choir, after None, the Priest and Ministers, vested in violet, go to the Altar, and having made the reverence, the Priest kisses it in the middle. Then the Prophecies are read without title, the candles of the Altar being put out until the beginning of the Mass, as on Holy Saturday. The Priest reads them in a low voice at the Altar, at the Epistle side.
+_
+_
+!!The first Prophecy
+@Tempora/Quad6-6:Proph_Gen22
+_`
+!Prayer
+$Oremus
+v. O God, who in the deed of Abraham Your servant gave to mankind an example of obedience: grant us both to break the perverseness of our will and to fulfil in all things the uprightness of Your commandments.
+$Per Dominum
+_
+_
+!!The second Prophecy
+@Tempora/Quad6-6:Proph_Exodi14
+_`
+!Prayer
+$Oremus
+O God, who by the light of the New Testament have made plain the miracles done in the first ages, so that the Red Sea was a figure of the sacred font, and the people delivered from the bondage of Egypt foreshowed the sacraments of the Christian people: grant that all nations, having obtained by the merit of faith the privilege of Israel, may be born again by partaking of Your Spirit.
+$Per Dominum eiusdem
+_
+_
+!!The third Prophecy
+@Tempora/Quad6-6:Proph_Deut31
+_`
+!Prayer
+$Oremus
+O God, the glory of the faithful and the life of the just, who by Moses Your servant taught us also by the singing of a sacred song: work in all nations the gift of Your mercy, granting blessedness and taking away terror; that what was proclaimed for punishment may be turned into an everlasting remedy.
+$Per Dominum
+_
+_
+!!The fourth Prophecy
+@Tempora/Quad6-6:Proph_Isa4
+_`
+!Prayer
+$Oremus
+Almighty and everlasting God, who through Your only-begotten Son have shown Yourself the husbandman of Your Church, mercifully tending in the same Christ, who is the true vine, every branch that bears fruit, that it may bring forth more fruit: let no thorns of sin prevail over Your faithful, whom You have brought like a vine out of Egypt through the font of baptism; that, guarded by the sanctification of Your Spirit, they may be enriched with an everlasting harvest.
+$Per eundem
+_
+_
+!!The fifth Prophecy
+@Tempora/Quad6-6:Proph_Baruch3
+_`
+!Prayer
+$Oremus
+O God, who by the mouth of the Prophets have commanded us to leave the things of time and to hasten to those of eternity: grant to Your servants that we may be able, by heavenly inspiration, to fulfil what we know You have commanded.
+$Per Dominum
+_
+_
+!!The sixth Prophecy
+@Tempora/Quad6-6:Proph_Ezech37
+_`
+!Prayer
+$Oremus
+O Lord, God of hosts, who restore what has fallen and keep what You have restored: increase the peoples to be renewed in the hallowing of Your name; that all who are washed in holy baptism may ever be guided by Your inspiration.
+$Per Dominum
+_
+_
+@Tempora/Quad6-6:Benedictio Fontis

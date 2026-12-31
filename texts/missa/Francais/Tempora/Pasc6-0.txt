@@ -1,0 +1,23 @@
+[Commemoratio Oratio]
+!Pour l’Octave de l’Ascension
+Accordez-nous, Dieu tout-puissant, à nous qui croyons qu’en ce jour votre Fils unique, notre Rédempteur, est monté aux cieux, de vivre, nous aussi, en esprit, dans les réalités célestes.
+$Per eundem
+
+[Lectio]
+Lecture de l’Épître de saint Pierre Apôtre.
+!1 Pet 4:7-11
+Bien-aimés, soyez prudents et veillez dans la prière. Mais surtout ayez un ardent amour les uns pour les autres ; car l’amour couvre une multitude de péchés. Exercez entre vous l’hospitalité sans murmurer. Que chacun mette au service des autres le don qu’il a reçu comme de bons dispensateurs de la grâce de Dieu, laquelle est variée. Si quelqu’un parle, que ce soit selon les paroles de Dieu ; si quelqu’un exerce un ministère, qu’il le fasse comme par la vertu que Dieu donne, afin qu’en toutes choses Dieu soit glorifié par Jésus-Christ, notre Seigneur.
+
+[Evangelium]
+Suite ++ du saint Évangile selon saint Jean.
+!Joannes 15:26-27; 16:1-4
+En ce temps-là, Jésus dit à ses disciples : « Lorsque le Consolateur que je vous enverrai d’auprès du Père, l’Esprit de vérité qui procède du Père, sera venu, il rendra témoignage de moi. Et vous aussi, vous me rendrez témoignage, parce que vous êtes avec moi dès le commencement. Je vous ai dit ces choses, afin que vous ne soyez pas scandalisés ; ils vous chasseront des synagogues ; et même l’heure vient où quiconque vous fera mourir, croira faire à Dieu un sacrifice agréable. Et ils agiront ainsi, parce qu’ils n’ont connu ni mon Père, ni moi. Mais je vous ai dit ces choses afin que, lorsque leur heure sera venue, vous vous souveniez que je vous l’ai dit. »
+
+[Commemoratio Secreta]
+!Pour l’Octave de l’Ascension
+Accueillez, Seigneur, les offrandes que nous vous présentons pour célébrer la glorieuse ascension de votre Fils, et accordez-nous, dans votre bonté, d’être délivrés des périls de la vie présente et de parvenir à la vie éternelle.
+
+[Commemoratio Postcommunio]
+!Pour l’Octave de l’Ascension
+Accordez-nous, Dieu tout-puissant et bon, de recueillir le fruit invisible des sacrements que nous recevons sous une forme visible.
+$Per Dominum

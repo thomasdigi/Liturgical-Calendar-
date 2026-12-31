@@ -42,7 +42,7 @@ export async function renderFeast() {
   if (!entry) {
     $('feast-title').textContent = '';
     $('feast-meta').textContent = '';
-    $('feast-body').innerHTML = `<p class="msg">${t('This feast’s page isn’t on this site yet. It appears after the site’s next rebuild.')}</p>`;
+    $('feast-body').innerHTML = `<p class="msg">${t(navigator.onLine ? 'This feast’s page isn’t on this site yet. It appears after the site’s next rebuild.' : 'You are offline, and this page hasn’t been saved on this device.')}</p>`;
     return;
   }
   const [title, rank, color] = entry;

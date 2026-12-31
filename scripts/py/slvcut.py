@@ -23,12 +23,12 @@ def furniture(l):
     return False
 
 HEADS = [
-    ('Introitus', r'Pristup'), ('Oratio', r'Molitva'), ('Lectio', r'Čtenje'), ('Graduale', r'Stepennaja'),
-    ('Tractus', r'Tegnenje|Potez'), ('Evangelium', r'Posledovanje\s+svetago|Poslědovanje\s+svetago'),
-    ('Offertorium', r'Prinos'), ('Secreta', r'Taj\s?na\s?ja'), ('Communio', r'Pričešćenje'),
-    ('Postcommunio', r'Popričešćenje|Po\s+pričešćenji'),
+    ('Introitus', r'P ?ristup'), ('Oratio', r'M ?olitva'), ('Lectio', r'[ČC]tenje(?= +(?:kn|kr|kh|Ep|[A-ZlI]))'), ('Graduale', r'Stepennaja'),
+    ('Tractus', r'Tegnenje|Potez|Vl[eě]komaja'), ('Evangelium', r'Pos[lIj]?[eě]dovanje\s+sv(?:etago|\.)|\S{0,3}[sS][lI][eě]dovanje\s+sv(?:etago|\.)|Muka\s+Gospoda\s+našego'),
+    ('Offertorium', r'P ?rinos'), ('Secreta', r'Taj\s?na\s?ja'), ('Communio', r'Pri[čć]e[šs][ćc]enje'),
+    ('Postcommunio', r'Popri[čć]e[šs][ćc]enje|Po\s+pričešćenji'),
 ]
-HEAD_RE = re.compile(r'^\s*(' + '|'.join(f'(?P<{k}>{p})' for k, p in HEADS) + r')\b(.*)$')
+HEAD_RE = re.compile(r'^\s*(' + '|'.join(f'(?P<{k}>{p})' for k, p in HEADS) + r')(?:\b|(?<=\.))(.*)$')
 
 # Join the region into one stream of (kind, text) with hyphenation repaired.
 text = []
@@ -38,7 +38,7 @@ for l in lines:
 joined = []
 text2 = []
 for l in text:
-    m = re.search(r'\s(Pos[lľ][eě]dovanje\s+svetago)', l)
+    m = re.search(r'\s(Pos[lľIj]?[eě]dovanje\s+sv(?:etago|\.)|\S{0,3}[sS][lI][eě]dovanje\s+sv(?:etago|\.)|Muka\s+Gospoda\s+našego|Vl[eě]komaja\s+Ps\.|Popri[čć]e[šs][ćc]enje\s)', l)
     if m and m.start() > 0 and not HEAD_RE.match(l):
         text2 += [l[:m.start()], l[m.start():].strip()]
     else: text2.append(l)

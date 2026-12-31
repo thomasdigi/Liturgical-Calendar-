@@ -30,7 +30,8 @@ const loadNames = () => (names ??= fetch('lives/names.json').then((r) => (r.ok ?
 const days = new Map();
 const loadDay = (md) => {
   if (!days.has(md)) {
-    days.set(md, fetch(`lives/${md}.json`).then((r) => (r.ok ? r.json() : []))
+    // Only the days that have a file (index.json's "#days"): no request for the others.
+    days.set(md, loadIndex().then((idx) => (idx['#days'] && !idx['#days'].split(',').includes(md) ? { ok: false } : fetch(`lives/${md}.json`))).then((r) => (r.ok ? r.json() : []))
       .then((list) => list.map((x, i) => Object.assign(x, { ref: `${md}#${i}` }))) // its place, for the saint's page
       .catch(() => { days.delete(md); return []; }));
   }

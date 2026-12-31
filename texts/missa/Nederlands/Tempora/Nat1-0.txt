@@ -1,0 +1,14 @@
+[Officium]
+Zondag onder het Octaaf van Kerstmis
+
+[Commemoratio Oratio] (nisi rubrica 1960)
+!Voor het Octaaf van Kerstmis:
+@Sancti/12-25m3:Oratio
+
+[Commemoratio Secreta] (nisi rubrica 1960)
+!Voor het Octaaf van Kerstmis:
+@Sancti/12-25m3:Secreta
+
+[Commemoratio Postcommunio] (nisi rubrica 1960)
+!Voor het Octaaf van Kerstmis:
+@Sancti/12-25m3:Postcommunio

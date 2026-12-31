@@ -1,0 +1,650 @@
+# General Rubrics of the Breviary and Missal (1960), nn. 1–137.
+# Our own translation from the Latin of the Missale Romanum, editio typica 1962 (pp. XI ff.).
+# Format: "## " a chapter, "### " and "#### " headings within it; a paragraph starts with its number;
+# each further line of a paragraph (a lettered item, a following clause) is a line of its own; a blank line ends it.
+
+## I. General norms
+
+1. The rubrics that follow concern the Roman rite.
+
+2. The word calendar covers both the calendar for the use of the universal Church and particular calendars.
+
+3. The general rubrics that follow hold for the Breviary as well as for the Missal. Exceptions to them are, however, made by particular rubrics, which occur here and there in the Breviary and Missal as revised according to these rubrics.
+
+## II. The liturgical day in general
+
+4. A liturgical day is a day sanctified by liturgical actions, above all by the eucharistic Sacrifice and by the public prayer of the Church, that is, the Divine Office; it runs from midnight to midnight.
+
+5. The celebration of a liturgical day runs of itself from Matins to Compline. There are, however, more solemn days whose Office begins with I Vespers on the preceding day.
+There is, lastly, a liturgical celebration that is not full, that is, a commemoration only, in the Office and Mass of the current liturgical day.
+
+6. On each day the Office is of the Sunday, or of the feria, or of the vigil, or of the feast, or of the octave, according to the calendar and the precedence of liturgical days.
+
+7. The precedence of liturgical days among themselves is determined solely by the table given for that purpose (n. 91).
+
+8. Liturgical days are of the first, second, third or fourth class.
+
+## III. Sundays
+
+9. By Sunday is understood the Lord's day, which falls at the beginning of each week.
+
+10. Sundays are of the I or II class.
+
+11. Sundays of the I class are:
+a) the I–IV Sundays of Advent;
+b) the I–IV Sundays of Lent;
+c) the I–II Sundays of the Passion;
+d) the Sunday of the Resurrection, or Easter Sunday;
+e) Low Sunday (dominica in albis);
+f) Whitsunday (Pentecost).
+Easter Sunday and Whitsunday are at the same time feasts of the I class with an octave.
+
+12. All other Sundays are of the II class.
+
+13. The Office of a Sunday begins with I Vespers on the preceding Saturday and ends after Compline of the Sunday.
+
+14. A Sunday is kept on its own day, according to the rubrics. The Office and Mass of an impeded Sunday are neither anticipated nor resumed.
+
+15. A Sunday of the I class, in occurrence, takes precedence over any feast whatever.
+The feast of the Immaculate Conception of the Blessed Virgin Mary, however, takes precedence over a Sunday of Advent on which it falls.
+As regards concurrence, the norm given in nn. 104–105 is to be kept.
+
+16. A Sunday of the II class, in occurrence, takes precedence over feasts of the II class.
+However:
+a) a feast of the Lord of the I or II class falling on a Sunday of the II class takes the place of that Sunday with all its rights and privileges; accordingly no commemoration is made of the Sunday;
+b) a Sunday of the II class gives way to the Commemoration of All the Faithful Departed.
+As regards concurrence, the norm given in nn. 104–105 is to be kept.
+
+17. A Sunday of itself excludes the perpetual assignment of feasts.
+Excepted are:
+a) the feast of the Most Holy Name of Jesus, to be kept on the Sunday falling between 2 and 5 January (otherwise on 2 January);
+b) the feast of the Holy Family of Jesus, Mary and Joseph, to be kept on the first Sunday after the Epiphany;
+c) the feast of the Most Holy Trinity, to be kept on the first Sunday after Pentecost;
+d) the feast of our Lord Jesus Christ the King, to be kept on the last Sunday of October;
+e) feasts of the Lord of the I class which in particular calendars are now assigned to a Sunday of the II class.
+These feasts take the place of the Sunday on which they fall, with all its rights and privileges; accordingly no commemoration is made of the Sunday.
+
+18. Sundays after the Epiphany which are impeded by the coming of Septuagesima are transferred to after the XXIII Sunday after Pentecost, in this order:
+a) if there are 25 Sundays after Pentecost, the XXIV will be the one entitled the VI Sunday after the Epiphany;
+b) if there are 26 Sundays, the XXIV will be the one entitled the V after the Epiphany, and the XXV the one entitled the VI;
+c) if there are 27 Sundays, the XXIV will be the one entitled the IV after the Epiphany, the XXV the one entitled the V, and the XXVI the one entitled the VI;
+d) if there are 28 Sundays, the XXIV will be the one entitled the III after the Epiphany, the XXV the one entitled the IV, the XXVI the one entitled the V, and the XXVII the one entitled the VI.
+In the last place, however, is always put the one that is the XXIV in order after Pentecost; the others, which sometimes cannot have a place, are left out if need be.
+
+19. The first Sunday of a month is understood to be the one that falls first in the month, that is, from the first to the seventh day of the month; the last Sunday, the one that comes nearest before the first day of the following month.
+Likewise, in reckoning the first Sunday of August, September, October and November, for the purpose of the Scripture lessons occurring, the first Sunday of the month is the one that falls from the first to the seventh day of the month.
+
+20. The I Sunday of Advent is the one that falls on 30 November or is nearest to it.
+
+## IV. Ferias
+
+21. By feria are understood the several days of the week other than Sunday.
+
+22. Ferias are of the first, second, third or fourth class.
+
+23. Ferias of the I class are:
+a) Ash Wednesday;
+b) all the ferias of Holy Week.
+These ferias take precedence over any feast whatever and admit no commemoration except one that is privileged.
+
+24. Ferias of the II class are:
+a) the ferias of Advent from 17 to 23 December;
+b) the Ember days of Advent, of Lent and of September.
+These ferias take precedence over particular feasts of the II class; if they are impeded, they must be commemorated.
+
+25. Ferias of the III class are:
+a) the ferias of Lent and Passiontide not named above, from the Thursday after Ashes up to and including the Saturday before the II Sunday of the Passion; these take precedence over feasts of the III class;
+b) the ferias of Advent up to and including 16 December, not named above; these give way to feasts of the III class.
+These ferias, if impeded, must be commemorated.
+
+26. All ferias not named in nn. 23–25 are ferias of the IV class; they are never commemorated.
+
+27. The Office of a feria begins with Matins and of itself ends after Compline; but the Office of a Saturday, except that of Holy Saturday, ends after None.
+
+## V. Vigils
+
+28. By vigil is understood a liturgical day which precedes a feast and serves as a preparation for it.
+The Vigil of Easter, however, since it is not a liturgical day, is kept in a manner of its own, as a night watch (pervigilium).
+
+29. Vigils are of the first, second or third class.
+
+30. Vigils of the I class are:
+a) the vigil of the Nativity of the Lord, which in occurrence takes the place of the IV Sunday of Advent; accordingly no commemoration is made of that Sunday;
+b) the vigil of Pentecost.
+These vigils take precedence over any feast whatever and admit no commemoration.
+
+31. Vigils of the II class are:
+a) the vigil of the Ascension of the Lord;
+b) the vigil of the Assumption of the Blessed Virgin Mary;
+c) the vigil of the Nativity of St John the Baptist;
+d) the vigil of Saints Peter and Paul, Apostles.
+These vigils take precedence over liturgical days of the III and IV class, and, if impeded, are commemorated according to the rubrics.
+
+32. The vigil of the III class is the vigil of St Lawrence.
+This vigil takes precedence over liturgical days of the IV class, and, if impeded, is commemorated according to the rubrics.
+
+33. A vigil of the II or III class is left out altogether if it falls on any Sunday or on a feast of the I class, or if the feast it precedes happens to be transferred to another day or reduced to a commemoration.
+
+34. The Office of a vigil begins with Matins and ends when the Office of the following feast begins.
+
+## VI. Feasts and the calendar
+
+### A) The nature and properties of feasts
+
+35. By feast is understood a liturgical day on which the public worship of the Church is directed in a special way to recalling the mysteries of the Lord, or to honouring the Blessed Virgin Mary, the Angels, the Saints or the Blessed.
+
+36. Feasts are of the first, second or third class.
+
+37. Feasts are kept in this way:
+a) feasts of the I class are counted among the more solemn days, whose Office begins with I Vespers on the preceding day;
+b) feasts of the II and III class have an Office which of itself runs from Matins to Compline of the day itself;
+c) feasts of the Lord of the II class, however, acquire I Vespers whenever, in occurrence, they take the place of a Sunday of the II class.
+
+38. Feasts are universal or particular; particular feasts are either proper or granted by indult.
+
+39. Universal feasts are those which the Holy See enters in the calendar of the universal Church.
+These feasts must be kept by all who follow the Roman rite, according to the rubrics.
+
+40. Particular feasts are those which, by law or by indult of the Holy See, are entered in particular calendars.
+These feasts must be kept, according to the rubrics, by all who are bound to that calendar, and they may not be removed from the calendar or changed in rank except by special indult of the Holy See.
+
+41. Particular feasts that are to be entered in the calendar by the law itself are the proper feasts:
+a) of each nation and region or province, ecclesiastical or civil (n. 42);
+b) of each diocese, or ecclesiastical territory over which a "local Ordinary" presides (n. 43);
+c) of each place, town or city (n. 44);
+d) of each church, or public or semi-public oratory that takes the place of a church (n. 45);
+e) of each Order or Congregation (n. 46).
+
+42. The proper feasts of each nation and region or province, ecclesiastical or civil, are:
+a) the feast of the principal Patron, duly constituted (I class);
+b) the feast of the secondary Patron, duly constituted (II class).
+
+43. The proper feasts of each diocese, or ecclesiastical territory over which a "local Ordinary" presides, are:
+a) the feast of the principal Patron, duly constituted (I class);
+b) the anniversary of the Dedication of the cathedral church (I class);
+c) the feast of the secondary Patron, duly constituted (II class);
+d) the feasts of the Saints and Blessed, duly entered in the Martyrology or its Appendix, who have a special connection with the diocese, such as their origin, a longer stay, or their death (II or III class, or a commemoration).
+
+44. The proper feasts of each place, town or city are:
+a) the feast of the principal Patron, duly constituted (I class);
+b) the feast of the secondary Patron, duly constituted (II class).
+
+45. The proper feasts of each church, or public or semi-public oratory that takes the place of a church, are:
+a) the anniversary of the Dedication, if they are consecrated (I class);
+b) the feast of the Title, if they are consecrated or at least solemnly blessed (I class);
+c) the feast of a Saint, duly entered in the Martyrology or its Appendix, whose body is kept there (II class);
+d) the feast of a Blessed, likewise duly entered in the Martyrology or its Appendix, whose body is kept there (III class).
+
+46. The proper feasts of each Order or Congregation are:
+a) the feast of the Title (I class);
+b) the feast of the Founder, if canonized (I class), or if beatified (II class);
+c) the feast of the principal Patron, duly constituted, of the whole Order or Congregation, in the whole Order or Congregation; or of the principal Patron, likewise duly constituted, of each religious province, in the several provinces (I class);
+d) the feast of the secondary Patron, as above (II class);
+e) the feasts of the Saints and Blessed who were members of that Order or Congregation (II or III class, or a commemoration).
+
+47. Particular feasts granted by indult are feasts which, by indult of the Holy See, are entered in particular calendars.
+
+### B) The calendar and the feasts to be entered in it
+
+48. A calendar is universal, or particular, that is, proper.
+
+49. The universal calendar is the calendar for the use of the universal Church, placed at the beginning of the Roman Breviary and Missal.
+
+50. A particular or proper calendar is diocesan or religious; it is made by inserting the particular feasts into the universal calendar.
+Such a perpetual particular calendar is to be drawn up by the local Ordinary, or by the supreme Moderator of the religious institute with the advice of his Chapter or general Council, respectively, and must be approved by the Sacred Congregation of Rites.
+
+51. Every diocese, and every other ecclesiastical territory over which a "local Ordinary" presides, has a diocesan calendar.
+
+52. In the diocesan calendar, besides the universal feasts, must be entered:
+a) the proper feasts (n. 42) and those granted by indult to the whole nation and region or province, ecclesiastical or civil;
+b) the proper feasts (n. 43) and those granted by indult to the whole diocese.
+
+53. On the basis of such a diocesan calendar are drawn up:
+a) the calendar of each place, by adding its proper feasts (n. 44) and those granted by indult;
+b) the calendar of each church or oratory, likewise by adding the proper feasts of the place (n. 44) and those granted by indult, and the feasts proper to that church (n. 45) and those granted by indult;
+c) the calendar of religious Congregations or Institutes of pontifical right which are not bound to the recitation of the Divine Office, and of Congregations of diocesan right, by adding the proper feasts of the place (n. 44) and those granted by indult, and also the others proper to them (nn. 45 and 46) and those granted by indult.
+
+54. A religious calendar is had by:
+a) regular Orders, and the Nuns and Sisters of the same Order, and also Tertiaries aggregated to it who live in community and take simple vows;
+b) religious Congregations or Institutes of either sex, of pontifical right and under the government of one superior general, if they are bound on any ground to the recitation of the Divine Office.
+
+55. In the religious calendar, besides the universal feasts, must be entered the feasts proper to that Order or Congregation (n. 46) and those granted to it by indult.
+
+56. On the basis of such a religious calendar are drawn up:
+a) the calendar of each religious province, by adding its proper feasts (n. 46) and those granted by indult;
+b) the calendar of each church or oratory, likewise by adding its proper feasts (n. 45) and those granted by indult, and also the others spoken of in the following number; this calendar is also called the calendar of the religious house.
+
+57. In each diocese and place, Religious, even those who follow a rite other than the Roman, are bound to keep, together with the diocesan clergy:
+a) the feast of the principal Patron of the nation, of the region or province, ecclesiastical or civil, of the diocese, and of the place, town or city (I class);
+b) the anniversary of the Dedication of the cathedral church (I class);
+c) other feasts actually kept as holidays, if there are any, in the same rank in which they are entered in the diocesan calendar.
+
+58. Religious, in keeping the feasts of Saints of their Order or Congregation, are bound to conform to the diocesan clergy as to the day and the more proper Office, wherever those Saints are honoured as principal Patrons (n. 57 a).
+Likewise, if feasts of Saints or Blessed of some Order or Congregation are kept by the clergy of some diocese or place in a higher rank or with a more proper Office, they may be kept there by the Religious of the same Order or Congregation in the same higher rank or with the more proper Office, provided that the same feasts are entered on the same day in both calendars.
+
+### C) The proper day of feasts
+
+59. Feasts already brought into the calendars are to be kept on the day on which they are now found entered in the calendars.
+
+60. In bringing in new universal feasts, the following is to be observed:
+a) feasts of Saints are ordinarily to be assigned to their heavenly birthday, that is, the day on which the Saint was born to eternal life; if that day is impeded for any reason, the feasts are to be assigned to a day to be determined by the Holy See, which will accordingly be held as a quasi-birthday;
+b) for other feasts, the day will be assigned by the Holy See.
+
+61. In bringing in new particular feasts, the following is to be observed:
+a) proper feasts of Saints or Blessed are ordinarily to be assigned to their heavenly birthday, unless it is impeded or the Holy See has disposed otherwise. Feasts proper to some place or church which are also entered, though in a lower rank, in the universal, diocesan or religious calendar, are however to be kept on the same day as in the universal, diocesan or religious calendar;
+b) if the heavenly birthday is unknown, the feasts are to be assigned, with the approval of the Holy See, to a day which in the perpetual diocesan or religious calendar is of the IV class;
+c) but if the heavenly birthday is perpetually impeded for the whole diocese or religious institute or the church concerned, the feasts in that particular calendar, if they are of the I or II class, are to be assigned to the nearest following day that is not of the I or II class; if they are of the III class, to the nearest day that is free of other feasts and Offices of equal or higher rank;
+d) particular feasts granted by indult are to be entered in the calendar on the day assigned by the Holy See in the grant.
+
+62. Saints or Blessed who, for whatever reason, are entered in the calendar under a single feast are always kept together, as given in the Breviary, whenever they are to be honoured in the same rank, even if one or some of them are more proper.
+Accordingly:
+a) if one or some of these Saints were to be honoured with a feast of the I class, the Office is of them alone, the companions being left out;
+b) if one or some of these Saints or Blessed were more proper and to be honoured in a higher rank, the whole Office is of the more proper ones, with a commemoration of the companions.
+
+## VII. Octaves
+
+### A) Octaves in general
+
+63. An octave is the celebration of the greatest feasts prolonged through eight consecutive days.
+
+64. Only the octaves of the Nativity of the Lord, of Easter and of Pentecost are kept; all others are excluded, whether in the universal calendar or in particular calendars.
+
+65. Octaves are of the I or II class.
+
+### B) Octaves of the I class
+
+66. The octaves of the I class are the octaves of Easter and Pentecost. The days within these octaves are of the I class.
+
+### C) The octave of the II class
+
+67. The octave of the II class is the octave of the Nativity of the Lord. The days within the octave are of the II class; the octave day, however, is of the I class.
+
+68. The octave of the Nativity of the Lord is arranged in a special way, namely:
+a) on 26 December the feast of St Stephen, Protomartyr (II class), is kept;
+b) on 27 December the feast of St John, Apostle and Evangelist (II class);
+c) on 28 December the feast of the Holy Innocents, Martyrs (II class);
+d) on 29 December a commemoration is made of St Thomas, Bishop and Martyr;
+e) on 31 December a commemoration is made of St Silvester I, Pope and Confessor;
+f) of particular feasts only those are admitted which are of the I class and in honour of Saints who are entered in the universal calendar on these days, even if only as a commemoration; the rest are transferred to after the octave.
+
+69. On the Sunday within the octave of the Nativity of the Lord, that is, the Sunday falling between 26 and 31 December, the Office is always of the Sunday, with a commemoration of any feast that may fall on it, according to the rubrics, unless the Sunday falls on a feast of the I class: in that case the Office is of the feast with a commemoration of the Sunday.
+
+70. Special norms for arranging the Office and Mass within the octave of the Nativity of the Lord are found in the rubrics of the Breviary and the Missal.
+
+## VIII. The seasons of the year
+
+### A) Advent
+
+71. The season of holy Advent runs from I Vespers of the I Sunday of Advent up to and including None of the vigil of the Nativity of the Lord.
+
+### B) Christmastide
+
+72. Christmastide runs from I Vespers of the Nativity of the Lord up to and including 13 January.
+This span of time contains:
+a) the season of the Nativity, which runs from I Vespers of the Nativity of the Lord up to and including None of 5 January;
+b) the season of the Epiphany, which runs from I Vespers of the Epiphany of the Lord up to and including 13 January.
+
+### C) Septuagesima
+
+73. The season of Septuagesima runs from I Vespers of Septuagesima Sunday until after Compline of the Tuesday of Quinquagesima week.
+
+### D) Lent
+
+74. Lent runs from Matins of Ash Wednesday up to the Mass of the Easter Vigil, exclusive.
+This span of time contains:
+a) the season of Lent proper, which runs from Matins of Ash Wednesday up to and including None of the Saturday before the I Sunday of the Passion;
+b) Passiontide, which runs from I Vespers of the I Sunday of the Passion up to the Mass of the Easter Vigil, exclusive.
+
+75. The week from the II Sunday of the Passion, or Palm Sunday, up to and including Holy Saturday is called Holy Week; its last three days are named the Sacred Triduum.
+
+### E) Paschaltide
+
+76. Paschaltide runs from the beginning of the Mass of the Easter Vigil up to and including None of the Saturday within the octave of Pentecost.
+This span of time contains:
+a) Eastertide, which runs from the beginning of the Mass of the Easter Vigil up to and including None of the vigil of the Ascension of the Lord;
+b) Ascensiontide, which runs from I Vespers of the Ascension of the Lord up to and including None of the vigil of Pentecost;
+c) the octave of Pentecost, which runs from the Mass of the vigil of Pentecost up to and including None of the following Saturday.
+
+### F) The season "through the year"
+
+77. The season "through the year" (per annum) runs from 14 January up to None of the Saturday before Septuagesima Sunday, and from I Vespers of the feast of the Most Holy Trinity, that is, of the I Sunday after Pentecost, up to and including None of the Saturday before the I Sunday of Advent.
+
+## IX. Saint Mary on Saturday
+
+78. On Saturdays on which the Office of a feria of the IV class occurs, the Office is of Saint Mary on Saturday.
+
+79. The Office of Saint Mary on Saturday begins with Matins and ends after None.
+
+## X. The Greater and Lesser Litanies
+
+### A) The Greater Litanies
+
+80. The Greater Litanies are assigned to 25 April; but if Easter Sunday or Easter Monday falls on that day, they are transferred to the following Tuesday.
+
+81. Nothing is done of the Greater Litanies in the Office, but only in the Mass. Their commemoration, however, is not to be counted as a commemoration "of the season".
+
+82. According to the conditions and customs of churches and places, of which the local Ordinary is the judge, a procession is held on this day in which the Litany of the Saints is said (but it is not doubled), with its prayers.
+
+83. If, however, the procession cannot be held, the local Ordinaries are to appoint special supplications in which the Litany of the Saints and the other prayers usually said in the procession are said.
+
+84. All who are bound to the recitation of the Divine Office but do not take part in the procession or in the other special supplications spoken of in the preceding number are bound to say on this day the Litany of the Saints with its prayers, in Latin.
+
+85. If, according to local custom, the Litany of the Saints with its prayers is said in the vernacular together with the faithful in the procession or in other special supplications, those who are bound to the recitation of the Divine Office and duly take part in these supplications are not bound to repeat these prayers in Latin.
+
+86. The Rogation Mass is as a rule to be said after the procession is over, according to what is laid down in nn. 346–347. It is fitting, however, that the Rogation Mass be said also after the special supplications that take the place of the procession, even if they are held in the evening.
+
+### B) The Lesser Litanies, or Rogations
+
+87. The Lesser Litanies, or Rogations, are of themselves assigned to the Monday, Tuesday and Wednesday before the feast of the Ascension of the Lord.
+Local Ordinaries, however, are given the faculty of transferring them to three other consecutive days more suitable to the differences of regions, or to custom or need.
+
+88. Nothing is done of the Lesser Litanies in the Office, but only in the Mass that is joined to the procession or to other special supplications.
+
+89. As regards the procession or other special supplications, and the Mass or commemoration, what is laid down above for the Greater Litanies is to be observed (nn. 81–83 and 86).
+
+90. On these days the Litany of the Saints with its prayers is said only in the procession or in other supplications (cf. n. 85). Accordingly, those who are bound to the recitation of the Divine Office but do not take part in the procession or other special supplications are not bound to say the Litany of the Saints with its prayers on these days.
+
+## XI. The precedence of liturgical days
+
+91. The precedence of liturgical days, all other titles or norms being abolished, is governed solely by the following
+
+### Table of liturgical days, arranged in order of precedence
+
+#### Liturgical days of the I class
+
+= 1. The feast of the Nativity of the Lord, the Sunday of the Resurrection and Whitsunday (I class with an octave).
+
+= 2. The Sacred Triduum.
+
+= 3. The feasts of the Epiphany and of the Ascension of the Lord, of the Most Holy Trinity, of Corpus Christi, of the Heart of Jesus and of Christ the King.
+
+= 4. The feasts of the Immaculate Conception and of the Assumption of the Blessed Virgin Mary.
+
+= 5. The vigil and the octave day of the Nativity of the Lord.
+
+= 6. The Sundays of Advent, Lent and Passiontide, and Low Sunday.
+
+= 7. The ferias of the I class not named above, namely Ash Wednesday and the Monday, Tuesday and Wednesday of Holy Week.
+
+= 8. The Commemoration of All the Faithful Departed, which, however, gives way to a Sunday on which it falls.
+
+= 9. The vigil of Pentecost.
+
+= 10. The days within the octaves of Easter and Pentecost.
+
+= 11. Feasts of the I class of the universal Church not named above.
+
+= 12. Proper feasts of the I class, namely:
+1) the feast of the principal Patron, duly constituted: a) of a nation, b) of a region or province, ecclesiastical or civil, c) of a diocese;
+2) the anniversary of the Dedication of the cathedral church;
+3) the feast of the principal Patron, duly constituted, of a place, town or city;
+4) the feast and the anniversary of the Dedication of one's own church, or of a public or semi-public oratory that takes the place of a church;
+5) the Title of one's own church;
+6) the feast of the Title of an Order or Congregation;
+7) the feast of the canonized Founder of an Order or Congregation;
+8) the feast of the principal Patron, duly constituted, of an Order or Congregation, and of a religious province.
+
+= 13. Feasts of the I class granted by indult, first the movable, then the fixed.
+
+#### Liturgical days of the II class
+
+= 14. Feasts of the Lord of the II class, first the movable, then the fixed.
+
+= 15. Sundays of the II class.
+
+= 16. Feasts of the II class of the universal Church which are not feasts of the Lord.
+
+= 17. The days within the octave of the Nativity of the Lord.
+
+= 18. Ferias of the II class, namely those of Advent from 17 to 23 December inclusive, and the Ember days of Advent, of Lent and of September.
+
+= 19. Proper feasts of the II class, namely:
+1) the feast of the secondary Patron, duly constituted: a) of a nation, b) of a region or province, ecclesiastical or civil, c) of a diocese, d) of a place, town or city;
+2) the feasts of the Saints or Blessed spoken of in n. 43 d;
+3) the feasts of Saints proper to a church (n. 45 c);
+4) the feast of the beatified Founder of an Order or Congregation (n. 46 b);
+5) the feast of the secondary Patron, duly constituted, of an Order or Congregation, and of a religious province (n. 46 d);
+6) the feasts of the Saints or Blessed spoken of in n. 46 e.
+
+= 20. Feasts of the II class granted by indult, first the movable, then the fixed.
+
+= 21. Vigils of the II class.
+
+#### Liturgical days of the III class
+
+= 22. The ferias of Lent and Passiontide, from the Thursday after Ashes up to and including the Saturday before the II Sunday of the Passion, except the Ember days.
+
+= 23. Feasts of the III class entered in particular calendars, and first the proper feasts, namely:
+1) the feasts of the Saints or Blessed spoken of in n. 43 d;
+2) the feasts of Blessed proper to a church (n. 45 d);
+3) the feasts of the Saints or Blessed spoken of in n. 46 e; then the feasts granted by indult, first the movable, then the fixed.
+
+= 24. Feasts of the III class entered in the calendar of the universal Church, first the movable, then the fixed.
+
+= 25. The ferias of Advent up to and including 16 December, except the Ember days.
+
+= 26. The vigil of the III class.
+
+#### Liturgical days of the IV class
+
+= 27. The Office of Saint Mary on Saturday.
+
+= 28. Ferias of the IV class.
+
+## XII. The occurrence of liturgical days
+
+92. Occurrence is the meeting of two or more Offices on one and the same day.
+Occurrence is called accidental when a movable liturgical day and a fixed liturgical day fall together only in certain years; perpetual, when two liturgical days fall together every year.
+
+93. The effect of occurrence is that the Office of the liturgical day of lower rank gives way to the Office of higher rank: this may be done by leaving out the less noble one, or by its commemoration, transference or reassignment, as is set out in the following numbers.
+
+94. A commemoration fixed to a day is not transferred or reassigned together with a feast that is to be transferred or reassigned, but is made on its own day or is left out, according to the rubrics.
+
+## XIII. The accidental occurrence of liturgical days and their transference
+
+95. The right of transference to another day, by reason of accidental occurrence with a liturgical day that holds a higher place in the table of precedence, belongs only to feasts of the I class. Other feasts, accidentally impeded by an Office of higher rank, are either commemorated or, in that year, left out altogether, according to the rubrics.
+If two feasts of the same Divine Person, or two feasts of the same Saint or Blessed, fall together, the Office is of the feast that holds the higher place in the table of precedence, and the other is left out.
+
+96. A feast of the I class impeded by a day that holds a higher place in the table of precedence is transferred to the nearest following day that is not of the I or II class.
+However:
+a) the feast of the Annunciation of the Blessed Virgin Mary, when it must be transferred to after Easter, is transferred, as to its proper seat, to the Monday after Low Sunday;
+b) the Commemoration of All the Faithful Departed, when it falls on a Sunday, is transferred, as to its proper seat, to the following Monday.
+
+97. If several feasts of the I class fall together on the same day, the feast that holds the higher place in the table of precedence is kept on that day, and the others are transferred in the order in which they are entered in that same table of precedence.
+
+98. Likewise, if several feasts of the I class happen to be transferred which fall on the following days, the order in which they are entered in the table of precedence is to be kept; where they are equal, the Office impeded first comes first.
+
+99. Transferred feasts are of the same rank as in their proper seat.
+
+## XIV. The perpetual occurrence of liturgical days and their reassignment
+
+100. The right of reassignment to another day, by reason of perpetual occurrence with a liturgical day that holds a higher place in the table of precedence, belongs to all feasts of the I and II class, and also to particular feasts of the III class falling outside Advent and Lent which are impeded in the whole diocese, or in the whole Order or Congregation, or in the church concerned.
+But feasts of the III class of the universal Church in some particular calendar, and feasts of the III class of a diocese or of an Order or Congregation that are perpetually impeded only in some churches, are perpetually either commemorated or left out altogether, according to the rubrics.
+
+101. Feasts to be reassigned, if they are of the I or II class, are to be assigned to the nearest following day that is not of the I or II class; if they are of the III class, to the nearest following day that is free of other Offices of equal or higher rank.
+
+102. The day to which perpetually impeded feasts have been reassigned is held as their proper day, on which the reassigned feast is kept in the same rank as in its proper seat.
+
+## XV. The concurrence of liturgical days
+
+103. Concurrence is the meeting of the Vespers of the current liturgical day with I Vespers of the following liturgical day.
+
+104. In concurrence the Vespers of the liturgical day of higher class are preferred, and the others are commemorated or not, according to the rubrics.
+
+105. But when the liturgical days whose Vespers concur are of the same class, the whole of II Vespers is said of the current Office, and a commemoration is made of the following one, according to the rubrics.
+
+## XVI. Commemorations
+
+106. What is laid down here about commemorations holds for the Mass as well as for the Office, whether in occurrence or in concurrence.
+
+107. Commemorations are either privileged or ordinary.
+
+108. Privileged commemorations are made at Lauds and Vespers and in all Masses; ordinary commemorations are made only at Lauds, in conventual Masses and in all low Masses.
+
+109. Privileged commemorations are the commemorations:
+a) of a Sunday;
+b) of a liturgical day of the I class;
+c) of the days within the octave of the Nativity of the Lord;
+d) of the Ember days of September;
+e) of the ferias of Advent, Lent and Passiontide;
+f) of the Greater Litanies, in the Mass.
+All other commemorations are ordinary commemorations.
+
+110. In the Office and Mass of St Peter a commemoration is always made of St Paul, and the reverse. This commemoration is called inseparable; and the two prayers are held to grow so closely into one that, in counting the number of prayers, they are reckoned as a single one.
+Accordingly:
+a) in the Office of St Peter or of St Paul, the prayer of the other Apostle is added at Lauds and Vespers, under a single conclusion, to the prayer of the day, without antiphon and versicle;
+b) in the Mass of St Peter or of St Paul, the prayer of the other Apostle is added, under a single conclusion, to the prayer of the day;
+c) but whenever the prayer of one Apostle is to be added by way of commemoration, the other is added to this prayer at once, before all other commemorations.
+
+111. Commemorations are admitted in this way:
+a) on liturgical days of the I class, and in sung Masses that are not conventual, no commemoration is admitted except one privileged commemoration;
+b) on Sundays of the II class only one commemoration is admitted, namely of a feast of the II class, which, however, is left out if a privileged commemoration is to be made;
+c) on other liturgical days of the II class only one commemoration is admitted, namely either one privileged or one ordinary commemoration;
+d) on liturgical days of the III and IV class only two commemorations are admitted.
+
+112. As regards commemorations and prayers, the following is also to be observed:
+a) the Office, Mass or commemoration of a feast or mystery of one Divine Person excludes a commemoration or prayer of another feast or mystery of the same Divine Person;
+b) the Office, Mass or commemoration of a Sunday excludes a commemoration or prayer of a feast or mystery of the Lord, and the reverse;
+c) the Office, Mass or commemoration of the season excludes another commemoration of the season;
+d) likewise the Office, Mass or commemoration of the Blessed Virgin Mary, or of some Saint or Blessed, excludes another commemoration or prayer in which the intercession of the same Blessed Virgin Mary, or Saint or Blessed, is asked; this does not hold, however, of the prayer of a Sunday or feria in which an invocation of the same Saint is made.
+
+113. The commemoration of the season is made in the first place. In admitting and arranging the other commemorations the order of the table of precedence is to be kept.
+
+114. Any commemoration that goes beyond the number laid down for each liturgical day is left out.
+
+## XVII. The conclusion of prayers
+
+115. The conclusion of prayers, in the Mass as well as in the Office, is this:
+a) if the prayer is addressed to the Father, it ends: Per Dóminum nostrum Iesum Christum, Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen;
+b) if the prayer is addressed to the Father, but the Son is mentioned at its beginning, it ends: Per eúndem Dóminum nostrum, etc., as above;
+c) if the prayer is addressed to the Father, but the Son is mentioned at its end, it ends: Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen;
+d) if the prayer is addressed to the Son, it ends: Qui vivis et regnas cum Deo Patre in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. Amen;
+e) if the Holy Spirit has been mentioned in the prayer, the conclusion says: … in unitáte eiúsdem Spíritus Sancti, etc.
+
+116. Other special conclusions, noted here and there in the liturgical books, are also to be kept.
+
+## XVIII. The colours of the vestments
+
+### A) The colours of the vestments in general
+
+117. The vestments of the altar, of the celebrant and of the ministers must be of the colour suited to the Office and Mass of the day, or to the other Mass to be celebrated, according to the use of the Roman Church, which is accustomed to use five colours: white, red, green, violet and black.
+Indults and lawful customs concerning the use of other colours, however, remain in force.
+But wherever in mission lands, by the proven and original tradition of the native people, the meaning of one or another liturgical colour of the Roman Church does not agree with the meaning natural to those peoples, the Episcopal Conference of that region, or of a larger territory if that is more fitting, is given the faculty of putting another, more suitable colour in the place of the unsuitable one; this is not to be done, however, without consulting the Sacred Congregation of Rites.
+
+118. As regards the colour of the vestments in low votive Masses of the IV class, what is set out in n. 323 is to be recalled.
+
+### B) White
+
+119. White is to be used in the Office and Mass of the season:
+a) from the feast of the Nativity of the Lord until the end of the season of the Epiphany;
+b) from the Mass of the Easter Vigil up to the Mass of the vigil of Pentecost, exclusive.
+
+120. White is used in the Office and Mass of feasts:
+a) of the Lord, except feasts of the mysteries and instruments of the Passion;
+b) of the Blessed Virgin Mary, also at the blessing and procession of candles on 2 February;
+c) of the holy Angels;
+d) of All Saints (1 November);
+e) of Saints who are not Martyrs;
+f) of St John, Apostle and Evangelist (27 December); of the Chair of St Peter (22 February); of the Conversion of St Paul (25 January); of the Nativity of St John the Baptist (24 June).
+
+121. White is required by the votive Masses:
+a) which correspond to the feasts spoken of in the preceding number;
+b) of our Lord Jesus Christ, the supreme and eternal Priest;
+c) of the coronation of the Supreme Pontiff, and of the anniversaries of the Supreme Pontiff and of the diocesan Bishop;
+d) "For a Bride and Bridegroom" (Pro Sponsis).
+
+122. Lastly, white is used on Thursday of Holy Week at the Mass of the Chrism and at the Mass of the Lord's Supper; and also by the deacon for the singing of the Easter Proclamation, and by the celebrant for the renewal of baptismal promises at the Easter Vigil.
+
+### C) Red
+
+123. Red is to be used in the Office and Mass of the season from the Mass of the vigil of Pentecost up to None of the following Saturday.
+
+124. Red is likewise used in the Office and Mass of the feasts:
+a) of the mysteries and instruments of the Passion of the Lord;
+b) of the holy Apostles and Evangelists, on their heavenly birthday, except the feast of St John (27 December);
+c) of the Commemoration of St Paul, Apostle (30 June);
+d) of the Commemoration of All Holy Supreme Pontiffs;
+e) of holy Martyrs, whose martyrdom, finding or translation is honoured;
+f) of the holy Relics.
+
+125. Red is required by the votive Masses:
+a) of the Passion of the Lord;
+b) of the Holy Spirit;
+c) of the Mysteries and Saints spoken of in the preceding number;
+d) for the election of a Supreme Pontiff.
+
+126. Lastly, red is used on the II Sunday of the Passion, or Palm Sunday, at the blessing and procession of palms.
+
+### D) Green
+
+127. Green is used in the Office and Mass of the season:
+a) from 14 January up to the Saturday before Septuagesima;
+b) from the Monday after the I Sunday after Pentecost up to the Saturday before Advent.
+Excepted are the Ember days of September, and vigils of the II and III class outside Paschaltide.
+
+### E) Violet
+
+128. Violet is used in the Office and Mass of the season:
+a) from the I Sunday of Advent up to and including the vigil of the Nativity of the Lord;
+b) from Septuagesima Sunday up to the Easter Vigil, except: the blessing and procession of palms on the II Sunday of the Passion; the Mass of the Chrism and the Mass of the Lord's Supper on Thursday of Holy Week; the Liturgical Action of Friday of the Passion and Death of the Lord up to the Communion, exclusive; and also the singing of the Easter Proclamation by the deacon and the renewal of baptismal promises by the celebrant at the Easter Vigil;
+c) on the Ember days of September;
+d) on vigils of the II and III class outside Paschaltide.
+
+129. The votive Masses which require violet are:
+a) For the spreading of the Faith;
+b) For the defence of the Church;
+c) For the unity of the Church;
+d) In time of war;
+e) For peace;
+f) To avert death from pestilence;
+g) For the forgiveness of sins;
+h) For pilgrims and travellers;
+i) For the sick;
+l) To ask the grace of a good death;
+m) For any need.
+
+130. Violet is also used:
+a) at the procession and Mass of the Greater and Lesser Litanies;
+b) at the blessing of ashes;
+c) at the Communion in the Liturgical Action of Friday of the Passion and Death of the Lord;
+d) in Masses of the Commemoration of All the Faithful Departed which are celebrated during the exposition of the Most Blessed Sacrament for the Forty Hours' Prayer.
+
+131. Rose-coloured vestments may be used on the III Sunday of Advent and the IV Sunday of Lent, but only in the Office and Mass of the Sunday.
+
+### F) Black
+
+132. Black is to be used:
+a) in the Liturgical Action of Friday of the Passion and Death of the Lord, up to the Communion, exclusive;
+b) in Offices and Masses of the dead, except the case spoken of above in n. 130 d.
+
+## XIX. The use and kind of vestments
+
+133. At Mass the celebrating priest always uses the planeta, or chasuble.
+
+134. A Bishop, and others who enjoy the use of Pontificals, put on the chasuble over the dalmatic and tunicle if they celebrate solemnly.
+Likewise the Bishop puts on the chasuble over the dalmatic and tunicle, even at low Mass:
+a) at the consecration of a Bishop;
+b) at the conferring of sacred Orders;
+c) at the blessing of an Abbot;
+d) at the blessing of an Abbess;
+e) at the blessing and consecration of Virgins;
+f) at the consecration of a church and an altar.
+However, the Bishop and the others spoken of above may for a reasonable cause refrain from wearing the tunicle and dalmatic under the chasuble.
+
+135. The cope is used:
+a) at the Office of Lauds and Vespers, when they are said solemnly;
+b) at blessings given at the altar;
+c) in processions;
+d) at the absolution over the body or over the tomb;
+e) at a pontifical Mass, by the assistant priest;
+f) at the "solemn prayers" in the Liturgical Action of Friday of the Passion and Death of the Lord;
+g) at the Easter Vigil.
+
+136. When the celebrant uses the cope he never uses the maniple; and if a cope cannot be had, at blessings given at the altar the priest stands in alb and stole, without chasuble and maniple.
+
+137. The dalmatic and tunicle are used by the deacon and subdeacon respectively when they serve the priest:
+a) at Mass;
+b) at blessings at the altar;
+c) in processions.
+However, when the celebrating priest stands without a cope, the ministers also stand without dalmatic and tunicle.
+Folded chasubles and the broad stole are no longer used.

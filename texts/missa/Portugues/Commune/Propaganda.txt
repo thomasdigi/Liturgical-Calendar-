@@ -1,0 +1,11 @@
+[Oratio]
+Ó Deus, que quereis que todos os homens se salvem e cheguem ao conhecimento da verdade: enviai, Vos pedimos, operários à vossa messe, e concedei-lhes anunciar com toda a confiança a vossa palavra; para que a vossa palavra corra e seja glorificada, e todos os povos Vos conheçam a Vós, único Deus verdadeiro, e Aquele que enviastes, Jesus Cristo, vosso Filho, Nosso Senhor.
+$Qui tecum
+
+[Secreta]
+Ó Deus, nosso protector, olhai e ponde os olhos na face do vosso Cristo, que Se deu a Si mesmo em redenção por todos; e fazei que, desde o nascer do sol até ao poente, o vosso nome seja engrandecido entre as nações, e em todo o lugar se sacrifique e se ofereça ao vosso nome uma oblação pura.
+$Per eundem
+
+[Postcommunio]
+Fortalecidos pelo dom da nossa redenção, Vos pedimos, Senhor, que, por este auxílio da salvação eterna, a verdadeira fé progrida sempre.
+$Per Dominum
