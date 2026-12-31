@@ -188,7 +188,7 @@ def build():
             elif x == NOTE_V1_HIST:
                 R(f'{LABEL[part][1]}: the antiphon is taken from the series of readings (historia) then begun at Matins, or from the weekday (not yet in this app).')
             elif x == 'O':
-                R(f'{LABEL[part][1]}: from 16 December the great “O” antiphon of the day (not yet in this app).')
+                R(f'{LABEL[part][1]}: from 16 December the “O” antiphon of the day: see “The O antiphons of Advent” in this menu.')
             elif x == 'magna':
                 R(f'{LABEL[part][1]}: Magna et mirabilia, as on the Fourth Sunday after Easter (the book).')
             else:
@@ -197,10 +197,53 @@ def build():
     return ['antiphonae-dominicales', {'la': 'Antiphonæ dominicales super Benedictus et Magnificat', 'en': 'Sunday antiphons on the Benedictus and the Magnificat'}, o]
 
 
+O_ANTS = [
+    ('O Sapientia, quæ ex ore Altissimi prodiisti, attingens a fine usque ad finem, fortiter suaviterque disponens omnia: veni ad docendum nos viam prudentiæ.',
+     'O Wisdom, who came forth from the mouth of the Most High, reaching from end to end, ordering all things mightily and sweetly: come and teach us the way of prudence.'),
+    ('O Adonay, et dux domus Israel, qui Moysi in igne flammæ rubi apparuisti, et in Syna legem dedisti: veni ad redimendum nos in brachio extento.',
+     'O Adonai, and leader of the house of Israel, who appeared to Moses in the fire of the burning bush, and gave him the law on Sinai: come and redeem us with an outstretched arm.'),
+    ('O radix Jesse, qui stas in signum populorum, super quem continebunt reges os suum, quem gentes deprecabuntur: veni ad liberandum nos, jam noli tardare.',
+     'O root of Jesse, who stand as a sign for the peoples, before whom kings shall keep silent, to whom the nations shall pray: come and set us free, delay no longer.'),
+    ('O clavis David, et sceptrum domus Israel, qui aperis et nemo claudit, claudis et nemo aperit: veni, et educ vinctum de domo carceris, sedentem in tenebris et umbra mortis.',
+     'O key of David, and sceptre of the house of Israel, who open and no one shuts, who shut and no one opens: come, and lead the captive out of the prison house, who sits in darkness and in the shadow of death.'),
+    ('O oriens, splendor lucis æternæ, et sol justitiæ: veni, et illumina sedentem in tenebris et umbra mortis.',
+     'O dawn from on high, brightness of the eternal light, and sun of justice: come, and give light to him who sits in darkness and in the shadow of death.'),
+    ('O rex gentium, et desideratus earum, lapisque angularis, qui facis utraque unum: veni, salva hominem quem de limo formasti.',
+     'O king of the nations, and their desire, and the corner-stone who make both one: come, save man, whom you formed from the clay.'),
+    ('O Emmanuel, rex et legifer noster, expectatio gentium et salvator earum: veni ad salvandum nos, Domine Deus noster.',
+     'O Emmanuel, our king and lawgiver, the hope of the nations and their saviour: come and save us, O Lord our God.'),
+    ('O virgo virginum, quomodo fiet istud? quia nec primam similem visa es, nec habere sequentem. Filiæ Hierusalem, quid me admiramini? divinum est mysterium hoc quod cernitis.',
+     'O virgin of virgins, how shall this be? for you were seen to have none like you before, nor shall you have any after. Daughters of Jerusalem, why do you wonder at me? what you behold is a divine mystery.'),
+]
+O_THOMA = ('O Thoma Didime, per Christum quem meruisti tangere, te precibus rogamus altisonis: succurre nobis miseris, ne damnemur cum impiis in adventu judicis.',
+           'O Thomas Didymus, by Christ whom you were found worthy to touch, we ask you with loud prayers: help us in our misery, that we be not condemned with the wicked at the coming of the judge.')
+
+
+def build_o():
+    o = []
+    R = lambda t: o.append({'rubric': {'en': t}})
+    P = lambda a, b: o.append({'prayer': {'la': a, 'en': b}})
+    H = lambda a, b: o.append({'h': {'la': a, 'en': b}})
+    R('The antiphons on the Magnificat at Vespers from 16 December (the seventeenth day before the Kalends of January) to the Vigil of Christmas, when the Office is of Advent. The first, O Sapientia, is always begun on 16 December; the others follow, one at each Vespers, begun by the senior persons in choir in turn, as the cantor wills (the book gives no fixed day for each: check). Each is begun before the Magnificat and said whole after it.')
+    R('Before the antiphon, the responsory Festina is said by a clerk of the second form (on a Saturday, the responsory of the Sunday’s historia, Qui venturus, instead). Then the hymn Conditor alme siderum and the versicle Rorate, as at Vespers of Advent.')
+    H('Responsorium', 'Responsory')
+    P('℟. Festina, ne tardaveris, Domine: * Et libera populum tuum.\n℣. Veni, Domine, et noli tardare: relaxa facinora plebi tuæ. * Et libera.\nGloria Patri, et Filio, et Spiritui Sancto.\n℟. Festina, ne tardaveris, Domine: et libera populum tuum.',
+      '℟. Make haste, delay not, O Lord: * And set free your people.\n℣. Come, O Lord, and do not delay: forgive the misdeeds of your people. * And set free.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\n℟. Make haste, delay not, O Lord: and set free your people.')
+    for i, (la, en) in enumerate(O_ANTS):
+        H(f'Antiphona {i + 1}', f'Antiphon {i + 1}')
+        P('Ant. ' + la, 'Ant. ' + en)
+    H('In festo S. Thomæ Apostoli (21 Dec.)', 'On the feast of St Thomas the Apostle (21 December)')
+    R('This antiphon alone is said on the Magnificat at both Vespers of St Thomas, with a memorial of Advent.')
+    P('Ant. ' + O_THOMA[0], 'Ant. ' + O_THOMA[1])
+    R('From the first O onwards there are no prayers with prostrations at Vespers (they are still said at Compline and the other Hours). At the first O the memorial of Our Lady has the antiphon Ave Maria, and there is no memorial of All Saints; at the other Vespers of Advent the memorial of Our Lady has Ne timeas (Beata es, Maria, if the first O falls on the Sunday), with the memorials of Our Lady and of All Saints as on other weekdays.')
+    return ['antiphonae-o', {'la': 'Antiphonæ O in Adventu', 'en': 'The O antiphons of Advent'}, o]
+
+
 if __name__ == '__main__':
     item = build()
     js = ('// Sarum Sunday antiphons on the Benedictus and the Magnificat, from the Proper of the Season of Procter and Wordsworth\'s Breviarium ad usum Sarum (fasc. I, 1882).\n'
           '// Generated by scripts/py/sarsun.py: edit that file, not this one.\n'
-          'export const SARUM_SUNDAYS = ' + json.dumps(item, ensure_ascii=False, indent=0) + ';\n')
+          'export const SARUM_SUNDAYS = ' + json.dumps(item, ensure_ascii=False, indent=0) + ';\n'
+          'export const SARUM_O = ' + json.dumps(build_o(), ensure_ascii=False, indent=0) + ';\n')
     open(ROOT + '/web/js/rites/sarum-sundays.js', 'w', encoding='utf-8').write(js)
     print(len(SUNDAYS), 'Sundays,', sum(1 for b in item[2] if 'prayer' in b), 'antiphons,', len(js), 'bytes')

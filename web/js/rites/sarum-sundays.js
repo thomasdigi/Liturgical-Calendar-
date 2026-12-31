@@ -139,7 +139,7 @@ export const SARUM_SUNDAYS = [
 },
 {
 "rubric": {
-"en": "At first Vespers (Saturday evening), on the Magnificat: from 16 December the great “O” antiphon of the day (not yet in this app)."
+"en": "At first Vespers (Saturday evening), on the Magnificat: from 16 December the “O” antiphon of the day: see “The O antiphons of Advent” in this menu."
 }
 },
 {
@@ -156,7 +156,7 @@ export const SARUM_SUNDAYS = [
 },
 {
 "rubric": {
-"en": "At second Vespers, on the Magnificat: from 16 December the great “O” antiphon of the day (not yet in this app)."
+"en": "At second Vespers, on the Magnificat: from 16 December the “O” antiphon of the day: see “The O antiphons of Advent” in this menu."
 }
 },
 {
@@ -1830,6 +1830,155 @@ export const SARUM_SUNDAYS = [
 "prayer": {
 "la": "Ant. Illi homines cum signum vidissent quod factum fuerat, glorificabant Deum, et dicebant: Quia hic est Salvator mundi.",
 "en": "Ant. When those men had seen the miracle that had been done, they glorified God and said: This is the Saviour of the world."
+}
+}
+]
+];
+export const SARUM_O = [
+"antiphonae-o",
+{
+"la": "Antiphonæ O in Adventu",
+"en": "The O antiphons of Advent"
+},
+[
+{
+"rubric": {
+"en": "The antiphons on the Magnificat at Vespers from 16 December (the seventeenth day before the Kalends of January) to the Vigil of Christmas, when the Office is of Advent. The first, O Sapientia, is always begun on 16 December; the others follow, one at each Vespers, begun by the senior persons in choir in turn, as the cantor wills (the book gives no fixed day for each: check). Each is begun before the Magnificat and said whole after it."
+}
+},
+{
+"rubric": {
+"en": "Before the antiphon, the responsory Festina is said by a clerk of the second form (on a Saturday, the responsory of the Sunday’s historia, Qui venturus, instead). Then the hymn Conditor alme siderum and the versicle Rorate, as at Vespers of Advent."
+}
+},
+{
+"h": {
+"la": "Responsorium",
+"en": "Responsory"
+}
+},
+{
+"prayer": {
+"la": "℟. Festina, ne tardaveris, Domine: * Et libera populum tuum.\n℣. Veni, Domine, et noli tardare: relaxa facinora plebi tuæ. * Et libera.\nGloria Patri, et Filio, et Spiritui Sancto.\n℟. Festina, ne tardaveris, Domine: et libera populum tuum.",
+"en": "℟. Make haste, delay not, O Lord: * And set free your people.\n℣. Come, O Lord, and do not delay: forgive the misdeeds of your people. * And set free.\nGlory be to the Father, and to the Son, and to the Holy Ghost.\n℟. Make haste, delay not, O Lord: and set free your people."
+}
+},
+{
+"h": {
+"la": "Antiphona 1",
+"en": "Antiphon 1"
+}
+},
+{
+"prayer": {
+"la": "Ant. O Sapientia, quæ ex ore Altissimi prodiisti, attingens a fine usque ad finem, fortiter suaviterque disponens omnia: veni ad docendum nos viam prudentiæ.",
+"en": "Ant. O Wisdom, who came forth from the mouth of the Most High, reaching from end to end, ordering all things mightily and sweetly: come and teach us the way of prudence."
+}
+},
+{
+"h": {
+"la": "Antiphona 2",
+"en": "Antiphon 2"
+}
+},
+{
+"prayer": {
+"la": "Ant. O Adonay, et dux domus Israel, qui Moysi in igne flammæ rubi apparuisti, et in Syna legem dedisti: veni ad redimendum nos in brachio extento.",
+"en": "Ant. O Adonai, and leader of the house of Israel, who appeared to Moses in the fire of the burning bush, and gave him the law on Sinai: come and redeem us with an outstretched arm."
+}
+},
+{
+"h": {
+"la": "Antiphona 3",
+"en": "Antiphon 3"
+}
+},
+{
+"prayer": {
+"la": "Ant. O radix Jesse, qui stas in signum populorum, super quem continebunt reges os suum, quem gentes deprecabuntur: veni ad liberandum nos, jam noli tardare.",
+"en": "Ant. O root of Jesse, who stand as a sign for the peoples, before whom kings shall keep silent, to whom the nations shall pray: come and set us free, delay no longer."
+}
+},
+{
+"h": {
+"la": "Antiphona 4",
+"en": "Antiphon 4"
+}
+},
+{
+"prayer": {
+"la": "Ant. O clavis David, et sceptrum domus Israel, qui aperis et nemo claudit, claudis et nemo aperit: veni, et educ vinctum de domo carceris, sedentem in tenebris et umbra mortis.",
+"en": "Ant. O key of David, and sceptre of the house of Israel, who open and no one shuts, who shut and no one opens: come, and lead the captive out of the prison house, who sits in darkness and in the shadow of death."
+}
+},
+{
+"h": {
+"la": "Antiphona 5",
+"en": "Antiphon 5"
+}
+},
+{
+"prayer": {
+"la": "Ant. O oriens, splendor lucis æternæ, et sol justitiæ: veni, et illumina sedentem in tenebris et umbra mortis.",
+"en": "Ant. O dawn from on high, brightness of the eternal light, and sun of justice: come, and give light to him who sits in darkness and in the shadow of death."
+}
+},
+{
+"h": {
+"la": "Antiphona 6",
+"en": "Antiphon 6"
+}
+},
+{
+"prayer": {
+"la": "Ant. O rex gentium, et desideratus earum, lapisque angularis, qui facis utraque unum: veni, salva hominem quem de limo formasti.",
+"en": "Ant. O king of the nations, and their desire, and the corner-stone who make both one: come, save man, whom you formed from the clay."
+}
+},
+{
+"h": {
+"la": "Antiphona 7",
+"en": "Antiphon 7"
+}
+},
+{
+"prayer": {
+"la": "Ant. O Emmanuel, rex et legifer noster, expectatio gentium et salvator earum: veni ad salvandum nos, Domine Deus noster.",
+"en": "Ant. O Emmanuel, our king and lawgiver, the hope of the nations and their saviour: come and save us, O Lord our God."
+}
+},
+{
+"h": {
+"la": "Antiphona 8",
+"en": "Antiphon 8"
+}
+},
+{
+"prayer": {
+"la": "Ant. O virgo virginum, quomodo fiet istud? quia nec primam similem visa es, nec habere sequentem. Filiæ Hierusalem, quid me admiramini? divinum est mysterium hoc quod cernitis.",
+"en": "Ant. O virgin of virgins, how shall this be? for you were seen to have none like you before, nor shall you have any after. Daughters of Jerusalem, why do you wonder at me? what you behold is a divine mystery."
+}
+},
+{
+"h": {
+"la": "In festo S. Thomæ Apostoli (21 Dec.)",
+"en": "On the feast of St Thomas the Apostle (21 December)"
+}
+},
+{
+"rubric": {
+"en": "This antiphon alone is said on the Magnificat at both Vespers of St Thomas, with a memorial of Advent."
+}
+},
+{
+"prayer": {
+"la": "Ant. O Thoma Didime, per Christum quem meruisti tangere, te precibus rogamus altisonis: succurre nobis miseris, ne damnemur cum impiis in adventu judicis.",
+"en": "Ant. O Thomas Didymus, by Christ whom you were found worthy to touch, we ask you with loud prayers: help us in our misery, that we be not condemned with the wicked at the coming of the judge."
+}
+},
+{
+"rubric": {
+"en": "From the first O onwards there are no prayers with prostrations at Vespers (they are still said at Compline and the other Hours). At the first O the memorial of Our Lady has the antiphon Ave Maria, and there is no memorial of All Saints; at the other Vespers of Advent the memorial of Our Lady has Ne timeas (Beata es, Maria, if the first O falls on the Sunday), with the memorials of Our Lady and of All Saints as on other weekdays."
 }
 }
 ]

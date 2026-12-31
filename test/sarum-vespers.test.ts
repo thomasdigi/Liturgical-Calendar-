@@ -4,7 +4,7 @@ import { SARUM_VESPERS } from '../web/js/rites/sarum-vespers.js';
 // @ts-ignore
 import { SARUM_HOURS } from '../web/js/rites/sarum-hours.js';
 // @ts-ignore
-import { SARUM_SUNDAYS } from '../web/js/rites/sarum-sundays.js';
+import { SARUM_SUNDAYS, SARUM_O } from '../web/js/rites/sarum-sundays.js';
 
 describe('Sarum Vespers of the week', () => {
   it('has the seven days, each with five psalms, a hymn and the Magnificat', () => {
@@ -46,5 +46,11 @@ describe('Sarum Vespers of the week', () => {
       expect(b.prayer.la, b.prayer.la).toMatch(/^Ant\. [A-ZÆ]/);
       expect(b.prayer.la + b.prayer.en).not.toMatch(/[|\\{}\[\]¬£■]|\s[,;:]/);
     }
+  });
+  it('has the nine O antiphons of Advent and O Thoma', () => {
+    const ants = SARUM_O[2].filter((b: any) => b.prayer && b.prayer.la.startsWith('Ant. O '));
+    expect(ants.length).toBe(9);
+    expect(ants[0].prayer.la).toMatch(/^Ant\. O Sapientia/);
+    expect(ants[8].prayer.la).toMatch(/^Ant\. O Thoma/);
   });
 });

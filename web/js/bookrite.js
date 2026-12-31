@@ -100,7 +100,8 @@ export function syncBookControls() {
 
 /* ---------- the text, as sections like the day's texts ---------- */
 
-const lines = (s) => esc(s).split('\n').map((l) => l.replace(/^(℣\.|℟\.)\s*/, '<span class="rubric">$1</span> ').replace(/✠/g, '<span class="rubric cross">✠</span>'));
+// ℣. ℟. Ant. and the Ambrosian Completorium labels are cues, not words to say: in red.
+const lines = (s) => esc(s).split('\n').map((l) => l.replace(/^(℣\.|℟\.|Ant\.|Completorium(?: I{1,3}| IV)?\.)\s*/, '<span class="rubric">$1</span> ').replace(/✠/g, '<span class="rubric cross">✠</span>'));
 
 /** The blocks of a part as sections: each heading starts one; prayers are its lines, Latin beside the translation. */
 function sections(list, L) {
