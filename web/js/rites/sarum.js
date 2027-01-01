@@ -10,7 +10,7 @@ import { SARUM_PROPER } from './sarum-proper.js';
 import { SARUM_VESPERS } from './sarum-vespers.js';
 import { SARUM_HOURS } from './sarum-hours.js';
 import { SARUM_MATINS } from './sarum-matins.js';
-import { SARUM_TEMPO, SARUM_SANCT } from './sarum-tempo.js';
+import { SARUM_TEMPO, SARUM_SANCT, SARUM_COMM } from './sarum-tempo.js';
 import { SARUM_SUNDAYS, SARUM_O } from './sarum-sundays.js';
 const R = (en) => ({ rubric: { en } });
 const P = (la, en) => ({ prayer: { la, en } });
@@ -583,4 +583,6 @@ export const SARUM_OFFICE = [
   ...SARUM_TEMPO,
   ['§', { la: 'Proprium Sanctorum', en: 'The Proper of the Saints' }],
   ...SARUM_SANCT,
+  ['§', { la: 'Commune Sanctorum et alia servitia', en: 'The Common of the Saints and other services' }],
+  ...SARUM_COMM,
 ];

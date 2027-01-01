@@ -39,3 +39,6 @@ export const SARUM_SANCT = [
   ['sar-sanct-lessons', {la: 'Lectiones Sanctorum ad Matutinas', en: 'Matins lessons of the saints (Latin)'}, L('sar-sanct-lessons')],
   ['sar-sanct-collects', {la: 'Orationes Sanctorum', en: 'Collects of the saints'}, L('sar-sanct-collects')],
 ];
+export const SARUM_COMM = [
+  ['sar-c-mortuorum', {"la": "Officium Mortuorum", "en": "The Office of the Dead"}, L('sar-c-mortuorum')],
+];

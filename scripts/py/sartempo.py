@@ -49,6 +49,30 @@ SOMON = [(12, 'December', 'December'), (1, 'Januarius', 'January'), (2, 'Februar
          (4, 'Aprilis', 'April'), (5, 'Maius', 'May'), (6, 'Junius', 'June'), (7, 'Julius', 'July'), (8, 'Augustus', 'August'),
          (9, 'September', 'September'), (10, 'October', 'October'), (11, 'November', 'November')]
 
+COMM = [
+    ('mortuorum', 'Officium Mortuorum', 'The Office of the Dead'),
+]
+
+def dsl(path):
+    """A service written line by line: H la || en (heading); P la || en (text; no English = not yet translated);
+    U English rubric; C a text given by its first words (joined into one rubric)."""
+    out = []
+    for L in open(path, encoding='utf-8'):
+        L = L.rstrip('\n')
+        if not L.strip() or L.startswith('#'): continue
+        k, t = L[0], L[2:].replace('\\n', '\n')
+        if k in 'HP':
+            la, en = t.split(' || ')
+            if k == 'H': out.append({'h': {'la': la, 'en': en}}); continue
+            assert la.count('\n') == en.count('\n') or not en, la[:60]
+            out.append({'prayer': {'la': la, 'en': en} if en.strip() else {'la': la, 'nt': True}})
+        elif k == 'U': out.append({'rubric': {'en': t}})
+        elif k == 'C':
+            if out and 'rubric' in out[-1] and out[-1]['rubric']['en'].startswith('Given by first words'): out[-1]['rubric']['en'] += ' ' + t
+            else: out.append({'rubric': {'en': 'Given by first words only (see the Psalter): ' + t}})
+        else: raise SystemExit(f'{path}: bad line: {L[:60]}')
+    return out
+
 def main():
     data = json.load(open(f'{ROOT}/scripts/py/sartempo-data.json', encoding='utf-8'))
     menu = []
@@ -98,11 +122,19 @@ def main():
     sanct = '\n'.join(somenu) + '\n'
     sanct += "  ['sar-sanct-lessons', {la: 'Lectiones Sanctorum ad Matutinas', en: 'Matins lessons of the saints (Latin)'}, L('sar-sanct-lessons')],\n"
     sanct += "  ['sar-sanct-collects', {la: 'Orationes Sanctorum', en: 'Collects of the saints'}, L('sar-sanct-collects')],"
+    # Other services of the Breviary (fasc. II): one file each, written as a short text (scripts/py/sarcomm/<id>.dsl).
+    comm = []
+    for cid, la, en in COMM:
+        body = dsl(f'{ROOT}/scripts/py/sarcomm/{cid}.dsl')
+        with open(f'{ROOT}/web/sarum/sar-c-{cid}.json', 'w', encoding='utf-8') as f:
+            json.dump(body, f, ensure_ascii=False, separators=(',', ':'))
+        comm.append(f"  ['sar-c-{cid}', {json.dumps({'la': la, 'en': en}, ensure_ascii=False)}, L('sar-c-{cid}')],")
     js = ('// The Matins lessons and responsories, and the Lauds and Vespers propers, of the Sarum Proper of the Season: see scripts/py/sartempo.py.\n'
           '// Each season is in web/sarum/<id>.json and is loaded when it is opened. Generated file: do not edit by hand.\n'
           "const L = (id) => () => fetch(`sarum/${id}.json`).then((r) => r.json());\n"
           'export const SARUM_TEMPO = [\n' + '\n'.join(menu) + '\n];\n'
-          'export const SARUM_SANCT = [\n' + sanct + '\n];\n')
+          'export const SARUM_SANCT = [\n' + sanct + '\n];\n'
+          'export const SARUM_COMM = [\n' + '\n'.join(comm) + '\n];\n')
     open(f'{ROOT}/web/js/rites/sarum-tempo.js', 'w', encoding='utf-8').write(js)
     print(len(data), 'seasons', sum(len(s['offices']) for s in data), 'offices;', sum(len(s['sections']) for s in lv), 'Lauds and Vespers sections')
 
