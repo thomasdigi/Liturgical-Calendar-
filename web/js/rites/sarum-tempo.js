@@ -36,7 +36,7 @@ export const SARUM_SANCT = [
   ['sar-so-09', {"la": "Officium Sanctorum: September", "en": "Office of the saints: September"}, L('sar-so-09')],
   ['sar-so-10', {"la": "Officium Sanctorum: October", "en": "Office of the saints: October"}, L('sar-so-10')],
   ['sar-so-11', {"la": "Officium Sanctorum: November", "en": "Office of the saints: November"}, L('sar-so-11')],
-  ['sar-sanct-lessons', {la: 'Lectiones Sanctorum ad Matutinas', en: 'Matins lessons of the saints (Latin)'}, L('sar-sanct-lessons')],
+  ['sar-sanct-lessons', {la: 'Lectiones Sanctorum ad Matutinas', en: 'Matins lessons of the saints'}, L('sar-sanct-lessons')],
   ['sar-sanct-collects', {la: 'Orationes Sanctorum', en: 'Collects of the saints'}, L('sar-sanct-collects')],
 ];
 export const SARUM_COMM = [

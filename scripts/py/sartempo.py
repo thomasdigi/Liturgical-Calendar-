@@ -29,8 +29,11 @@ LVNOTE = {'rubric': {'en': 'The proper antiphons, chapters, hymns, versicles and
                      'out. English: Divinum Officium where its Latin is the same text, Douay-Rheims for most chapters, our own '
                      'translation for the rest (hymns in plain prose).'}}
 SLNOTE = {'rubric': {'en': 'The Matins lessons of the Proper of the Saints, in the order of the book (St Andrew to St Saturninus), '
-                     'from the scan of the 1531 Breviary (Procter and Wordsworth, fasc. III, 1886), not yet proofread; Latin only '
-                     'for now (mostly the legends of the saints, which the Roman books do not have). The saint over each set of '
+                     'from the scan of the 1531 Breviary (Procter and Wordsworth, fasc. III, 1886) (mostly the legends of the saints, '
+                     'which the Roman books do not have). The same lessons, with their responsories, are in each month’s Office of the '
+                     'saints (Part menu); where a lesson there matched one here, its proofread Latin and its English are used here too. '
+                     'A lesson still in grey was divided differently there (joined to the next lesson): its English is in that month’s '
+                     'Office of the saints. The saint over each set of '
                      'lessons was read from the lessons themselves; where it says “check the name”, it is a guess from the order '
                      'of the book. Lessons the book gives by first words only, and the responsories, are not shown. Check numbers, '
                      'names and gaps against the page images.'}}
@@ -134,7 +137,7 @@ def main():
             json.dump([SONOTE] + so[str(m)], f, ensure_ascii=False, separators=(',', ':'))
         somenu.append(f"  ['{pid}', {json.dumps({'la': 'Officium Sanctorum: ' + la, 'en': 'Office of the saints: ' + en}, ensure_ascii=False)}, L('{pid}')],")
     sanct = '\n'.join(somenu) + '\n'
-    sanct += "  ['sar-sanct-lessons', {la: 'Lectiones Sanctorum ad Matutinas', en: 'Matins lessons of the saints (Latin)'}, L('sar-sanct-lessons')],\n"
+    sanct += "  ['sar-sanct-lessons', {la: 'Lectiones Sanctorum ad Matutinas', en: 'Matins lessons of the saints'}, L('sar-sanct-lessons')],\n"
     sanct += "  ['sar-sanct-collects', {la: 'Orationes Sanctorum', en: 'Collects of the saints'}, L('sar-sanct-collects')],"
     # Other services of the Breviary (fasc. II): one file each, written as a short text (scripts/py/sarcomm/<id>.dsl).
     comm = []
