@@ -51,3 +51,11 @@ carry on without repeating work. Make the inventory again with `node scripts/sar
 
 ## Renwick's Missal compared with the app's (Dickinson)
 - Tested: Advent (SM-01) and December saints (SM-09). Same prayers and chants. Differences: medieval spelling (e for ae, u for v, ti for ci); Latin rubrics written out; texts that Dickinson gives by first words only ("in Communi, col. 106") are written out in full; music. No different prayers found in the two samples.
+
+## 1 Jan 2027 (later): fasc. II finished, Office by date
+- Done: the Common of the Saints, the Lady service through the year, the added Offices, the Table of the division of feasts
+  (scripts/py/sarcomm/*.dsl); the date opens the Office's section (sarumOffice); 75 saints' titles cleaned; 872 of the
+  1,000 lessons in sarsanct-lessons.json now carry the proofread Latin and the English of the same lesson in sarso-data.json.
+- Plan stage 1 (§6A): all items done. Stage 2 (one joined-up Advent I Office): not built; all its texts are in the app
+  (sar-lv-adventus, sar-mat-adventus, the Psalter parts). Renwick's B-01 text (Latin) can give the order.
+- Next: proofreading (ROADMAP 44, 111, 122–125); the 128 lessons split differently from the saints' Office.
