@@ -55,6 +55,7 @@ COMM = [
     ('letania', 'Septem Psalmi Pœnitentiales et Letania', 'The seven penitential psalms and the Litany'),
     ('commune', 'Commune Sanctorum', 'The Common of the Saints'),
     ('mortuorum', 'Officium Mortuorum', 'The Office of the Dead'),
+    ('servitium','Servitium beatæ Mariæ','The service of Our Lady through the year'),
     ('benedictiones', 'Benedictiones ad Matutinas', 'The blessings before the Matins lessons'),
 ]
 
