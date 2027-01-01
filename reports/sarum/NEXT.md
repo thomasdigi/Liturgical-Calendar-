@@ -25,7 +25,7 @@ carry on without repeating work. Make the inventory again with `node scripts/sar
   experienceofworship.org.uk, archive.org).
 
 ## Next (Stage 1: the pilot items of plan §6A), in this order
-1. sar-0 block 1 ("tris,"): find the lost opening in Dickinson (archive.org missaleadusumin00cathgoog).
+1. DONE 1 Jan 2027: sar-0 block 1 ("tris,"). The Dickinson copy on archive.org has no Sunday blessing of water; the opening was restored from Henderson's Processional (1882) pp. 3–4 (corrections.jsonl). Dickinson's text: .work is not used; the OCR is fetched to the scratchpad from archive.org missaleadusumin00cathgoog_djvu.txt when needed.
 2. sar-80 block 1 ("accolitoalba", stray bullet) and sar-113 block 1 ("4n" twice, "meo").
 3. Cut sar-253, 259, 384, 415 at their inner headings (anchors, not new files).
 4. The Lady Masses sar-339–342, 350: follow the printed cross-references.
