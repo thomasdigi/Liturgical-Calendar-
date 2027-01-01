@@ -51,6 +51,7 @@ SOMON = [(12, 'December', 'December'), (1, 'Januarius', 'January'), (2, 'Februar
          (9, 'September', 'September'), (10, 'October', 'October'), (11, 'November', 'November')]
 
 COMM = [
+    ('completoria', 'Ordo Completorii per annum', 'Compline through the year (the twenty-two forms)'),
     ('letania', 'Septem Psalmi Pœnitentiales et Letania', 'The seven penitential psalms and the Litany'),
     ('mortuorum', 'Officium Mortuorum', 'The Office of the Dead'),
 ]
