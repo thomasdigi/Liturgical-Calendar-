@@ -388,3 +388,27 @@ export function sarumMass(isoDate) {
   }
   return { id: s.id, note: [...note, ...(lm && !lm[0] ? [lm[1]] : []), ...ownNote] };
 }
+
+/** The Sarum Office of a date: the section of the Office (Part menu) that holds the day, { id, note[] }.
+ *  A saint kept today: that month's Office of the saints; else the season's Matins lessons (sar-mat-*),
+ *  whose Lauds and Vespers are in the section of the same season (sar-lv-*). */
+export function sarumOffice(isoDate) {
+  const [y, m, d] = isoDate.split('-').map(Number), t = utc(y, m, d);
+  const mass = sarumMass(isoDate);
+  const own = saintOf(t), key = own?.[0] === mass.id ? own[2] : Object.keys(SAINTS).find((k) => SAINTS[k][0] === mass.id);
+  if (key) {
+    const name = own?.[0] === mass.id ? own[1] : SAINTS[key][1];
+    return { id: `sar-so-${key.slice(0, 2)}`, note: [`${name}: look for the Office in this month’s Office of the saints (Jump to), with the Common of the Saints where it sends you there.`, ...mass.note.slice(1)] };
+  }
+  const off = Math.round((t - easter(y)) / DAY), md = mmdd(t), adv = advent1(y);
+  const g = t >= adv && md < '12-25' ? ['adventus', 'Advent']
+    : md >= '12-25' || md <= '01-13' ? ['nativitas', 'Christmas to the octave of the Epiphany']
+    : off < -63 ? ['epiphania', 'the weeks after the octave of the Epiphany']
+    : off < -46 ? ['septuagesima', 'Septuagesima to Lent']
+    : off < -7 ? ['quadragesima', 'Lent']
+    : off < 0 ? ['hebdomada-sancta', 'Holy Week']
+    : off < 39 ? ['pascha', 'Eastertide']
+    : off <= 67 && off !== 63 ? ['ascensio', 'the Ascension to the octave of Corpus Christi']
+    : ['historiae', 'the season after Trinity'];
+  return { id: `sar-mat-${g[0]}`, note: [`The Matins lessons of ${g[1]}: look for the day in this section (Jump to). Its Lauds and Vespers are in “Laudes et Vesperæ” of the same season, and the psalms of the week under the Psalter Hours, in the Part menu.`] };
+}
