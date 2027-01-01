@@ -42,6 +42,7 @@ export const SARUM_SANCT = [
 export const SARUM_COMM = [
   ['sar-c-completoria', {"la": "Ordo Completorii per annum", "en": "Compline through the year (the twenty-two forms)"}, L('sar-c-completoria')],
   ['sar-c-letania', {"la": "Septem Psalmi Pœnitentiales et Letania", "en": "The seven penitential psalms and the Litany"}, L('sar-c-letania')],
+  ['sar-c-commune', {"la": "Commune Sanctorum", "en": "The Common of the Saints"}, L('sar-c-commune')],
   ['sar-c-mortuorum', {"la": "Officium Mortuorum", "en": "The Office of the Dead"}, L('sar-c-mortuorum')],
   ['sar-c-benedictiones', {"la": "Benedictiones ad Matutinas", "en": "The blessings before the Matins lessons"}, L('sar-c-benedictiones')],
 ];

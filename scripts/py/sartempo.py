@@ -53,6 +53,7 @@ SOMON = [(12, 'December', 'December'), (1, 'Januarius', 'January'), (2, 'Februar
 COMM = [
     ('completoria', 'Ordo Completorii per annum', 'Compline through the year (the twenty-two forms)'),
     ('letania', 'Septem Psalmi Pœnitentiales et Letania', 'The seven penitential psalms and the Litany'),
+    ('commune', 'Commune Sanctorum', 'The Common of the Saints'),
     ('mortuorum', 'Officium Mortuorum', 'The Office of the Dead'),
     ('benedictiones', 'Benedictiones ad Matutinas', 'The blessings before the Matins lessons'),
 ]
