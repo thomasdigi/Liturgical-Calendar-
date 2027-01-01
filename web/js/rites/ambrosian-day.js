@@ -34,7 +34,7 @@ const LENT = [ // weeks 1–6 of Lent, Sunday to Saturday (Friday: no Mass in Am
 ];
 const LENT_NAMES = ['Dominica I in Quadragesima', 'Dominica II in Quadragesima, de Samaritana', '', '', '', 'Dominica in Ramis Palmarum'];
 const LENT_WEEK = ['I', 'II', 'III', 'IV', 'V'];
-const EASTER_WEEK = ['amb-63', 'amb-64', 'amb-66', 'amb-68', 'amb-69', 'amb-71', 'amb-72'];
+const EASTER_WEEK = ['amb-63', 'amb-64', 'amb-66', 'amb-68', 'amb-69', 'amb-71', 'amb-71-2'];
 
 /** Rank of a calendar entry: 3 = first class or Solemnity of the Lord, 2 = second class, 1 = Solemn, 0 = Simple, -1 = commemoration. */
 function rankOf(r = '') {
@@ -87,7 +87,7 @@ function seasonOf(t) {
     if (id === 'FRI') return { id: null, lentFriday: true, priv: true };
     return { id, name: id ? null : sunday ? LENT_NAMES[w] : w < 5 ? `${['Feria II', 'Feria III', 'Feria IV', 'Feria V', '', 'Sabbato'][wd - 1]} hebd. ${LENT_WEEK[w]} in Quadragesima` : null, sunday, priv: true, lent: true, holyWeek: w === 5 };
   }
-  if (days >= 0 && days < 7) return { id: EASTER_WEEK[wd], priv: true, sunday, alt: { 1: 'amb-65', 2: 'amb-67', 4: 'amb-70' }[wd] };
+  if (days >= 0 && days < 7) return { id: EASTER_WEEK[wd], priv: true, sunday, alt: { 1: 'amb-65', 2: 'amb-67', 3: 'amb-68-1', 4: 'amb-70', 5: 'amb-71-1', 6: 'amb-72' }[wd] };
   if (days >= 7 && days < 38) {
     const id = ['amb-73', 'amb-74', 'amb-75', 'amb-76', 'amb-77'][Math.floor((days - 7) / 7)];
     return { id, sunday, feria: !sunday };

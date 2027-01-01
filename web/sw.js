@@ -102,6 +102,7 @@ const SHELL_FILES = [
   'js/rites/sarum-vespers.js',
   'js/rites/sarum-hours.js',
   'js/rites/sarum-matins.js',
+  'js/rites/sarum-tempo.js',
   'js/rites/sarum-sundays.js',
   'js/rites/sarum-day.js',
   'js/rites/ambrosian-full.js',
@@ -246,6 +247,10 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(networkFirst(request, DATA));
   } else if (/\/(data|lives)\//.test(path)) {
     event.respondWith(savedFirst(request, event));
+  } else if (/\/js\/rites\//.test(path)) {
+    // The rites' texts (Ambrosian, Sarum…): network first, so that a rite's files are never a mix of
+    // old and new saved copies (a new file asking for something an old one lacks stops the rite loading).
+    event.respondWith(networkFirst(request, SHELL));
   } else {
     // The app itself.
     event.respondWith(LOCAL ? networkFirst(request, SHELL) : savedFirst(request, event, SHELL));

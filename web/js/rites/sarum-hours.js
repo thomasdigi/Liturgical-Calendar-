@@ -700,7 +700,7 @@ export const SARUM_HOURS = [
 },
 {
 "rubric": {
-"en": "Then the prayer of the day: on a weekday the collect of the Sunday before, as in the Mass (Rite → Sarum → Mass). Then the memorials: of the Cross, of Our Lady and of All Saints (from the day after Trinity to Advent; from the octave of the Epiphany to the Purification and after it, of Our Lady and All Saints). The book gives these memorials after Monday Lauds (fasc. II, pp. 89–95; not yet in this app)."
+"en": "Then the prayer of the day: on a weekday the collect of the Sunday before, as in the Mass (Rite → Sarum → Mass). Then the memorials: of the Cross, of Our Lady and of All Saints (from the day after Trinity to Advent; from the octave of the Epiphany to the Purification and after it, of Our Lady and All Saints). The book gives these memorials after Monday Lauds (fasc. II, pp. 89–95: see “The common memorials” in this menu)."
 }
 }
 ]
@@ -1042,7 +1042,7 @@ export const SARUM_HOURS = [
 },
 {
 "rubric": {
-"en": "Then the prayer of the day: on a weekday the collect of the Sunday before, as in the Mass (Rite → Sarum → Mass). Then the memorials: of the Cross, of Our Lady and of All Saints (from the day after Trinity to Advent; from the octave of the Epiphany to the Purification and after it, of Our Lady and All Saints). The book gives these memorials after Monday Lauds (fasc. II, pp. 89–95; not yet in this app)."
+"en": "Then the prayer of the day: on a weekday the collect of the Sunday before, as in the Mass (Rite → Sarum → Mass). Then the memorials: of the Cross, of Our Lady and of All Saints (from the day after Trinity to Advent; from the octave of the Epiphany to the Purification and after it, of Our Lady and All Saints). The book gives these memorials after Monday Lauds (fasc. II, pp. 89–95: see “The common memorials” in this menu)."
 }
 }
 ]
@@ -1384,7 +1384,7 @@ export const SARUM_HOURS = [
 },
 {
 "rubric": {
-"en": "Then the prayer of the day: on a weekday the collect of the Sunday before, as in the Mass (Rite → Sarum → Mass). Then the memorials: of the Cross, of Our Lady and of All Saints (from the day after Trinity to Advent; from the octave of the Epiphany to the Purification and after it, of Our Lady and All Saints). The book gives these memorials after Monday Lauds (fasc. II, pp. 89–95; not yet in this app)."
+"en": "Then the prayer of the day: on a weekday the collect of the Sunday before, as in the Mass (Rite → Sarum → Mass). Then the memorials: of the Cross, of Our Lady and of All Saints (from the day after Trinity to Advent; from the octave of the Epiphany to the Purification and after it, of Our Lady and All Saints). The book gives these memorials after Monday Lauds (fasc. II, pp. 89–95: see “The common memorials” in this menu)."
 }
 }
 ]
@@ -1726,7 +1726,7 @@ export const SARUM_HOURS = [
 },
 {
 "rubric": {
-"en": "Then the prayer of the day: on a weekday the collect of the Sunday before, as in the Mass (Rite → Sarum → Mass). Then the memorials: of the Cross, of Our Lady and of All Saints (from the day after Trinity to Advent; from the octave of the Epiphany to the Purification and after it, of Our Lady and All Saints). The book gives these memorials after Monday Lauds (fasc. II, pp. 89–95; not yet in this app)."
+"en": "Then the prayer of the day: on a weekday the collect of the Sunday before, as in the Mass (Rite → Sarum → Mass). Then the memorials: of the Cross, of Our Lady and of All Saints (from the day after Trinity to Advent; from the octave of the Epiphany to the Purification and after it, of Our Lady and All Saints). The book gives these memorials after Monday Lauds (fasc. II, pp. 89–95: see “The common memorials” in this menu)."
 }
 }
 ]
@@ -2068,7 +2068,7 @@ export const SARUM_HOURS = [
 },
 {
 "rubric": {
-"en": "Then the prayer of the day: on a weekday the collect of the Sunday before, as in the Mass (Rite → Sarum → Mass). Then the memorials: of the Cross, of Our Lady and of All Saints (from the day after Trinity to Advent; from the octave of the Epiphany to the Purification and after it, of Our Lady and All Saints). The book gives these memorials after Monday Lauds (fasc. II, pp. 89–95; not yet in this app)."
+"en": "Then the prayer of the day: on a weekday the collect of the Sunday before, as in the Mass (Rite → Sarum → Mass). Then the memorials: of the Cross, of Our Lady and of All Saints (from the day after Trinity to Advent; from the octave of the Epiphany to the Purification and after it, of Our Lady and All Saints). The book gives these memorials after Monday Lauds (fasc. II, pp. 89–95: see “The common memorials” in this menu)."
 }
 }
 ]
@@ -2410,7 +2410,7 @@ export const SARUM_HOURS = [
 },
 {
 "rubric": {
-"en": "Then the prayer of the day: on a weekday the collect of the Sunday before, as in the Mass (Rite → Sarum → Mass). Then the memorials: of the Cross, of Our Lady and of All Saints (from the day after Trinity to Advent; from the octave of the Epiphany to the Purification and after it, of Our Lady and All Saints). The book gives these memorials after Monday Lauds (fasc. II, pp. 89–95; not yet in this app)."
+"en": "Then the prayer of the day: on a weekday the collect of the Sunday before, as in the Mass (Rite → Sarum → Mass). Then the memorials: of the Cross, of Our Lady and of All Saints (from the day after Trinity to Advent; from the octave of the Epiphany to the Purification and after it, of Our Lady and All Saints). The book gives these memorials after Monday Lauds (fasc. II, pp. 89–95: see “The common memorials” in this menu)."
 }
 }
 ]
@@ -2745,7 +2745,7 @@ export const SARUM_HOURS = [
 },
 {
 "rubric": {
-"en": "Then the Confiteor, Misereatur and the absolution, as at Compline (not yet given there in this app: check). Then:"
+"en": "Then the Confiteor, Misereatur and the absolution, as at Compline (Rite → Sarum → Office → Compline). Then:"
 }
 },
 {
@@ -3023,7 +3023,7 @@ export const SARUM_HOURS = [
 },
 {
 "rubric": {
-"en": "Then the Confiteor, Misereatur and the absolution, as at Compline (not yet given there in this app: check). Then:"
+"en": "Then the Confiteor, Misereatur and the absolution, as at Compline (Rite → Sarum → Office → Compline). Then:"
 }
 },
 {
@@ -3675,6 +3675,443 @@ export const SARUM_HOURS = [
 {
 "rubric": {
 "en": "Then (check: the end of the Hour is not printed here): Dominus vobiscum, Oremus, the prayer of the day (on a weekday the collect of the Sunday before, as in the Mass), Dominus vobiscum, Benedicamus Domino. On the weekdays when the chapter Pacem et veritatem is said at Prime, the Preces are said before the prayer, with prostrations."
+}
+}
+]
+],
+[
+"memoriae",
+{
+"la": "Memoriæ communes",
+"en": "The common memorials (after Lauds and Vespers)"
+},
+[
+{
+"rubric": {
+"en": "The common memorials said after the prayer at Lauds (the book: “ad Matutinas”) and at Vespers, as the Psalter gives them after Monday Lauds (fasc. II, pp. 89–95). Which are said depends on the season; on feasts and Sundays fewer or none (check the rubrics of the day). Our own English."
+}
+},
+{
+"h": {
+"la": "In Adventu",
+"en": "In Advent"
+}
+},
+{
+"rubric": {
+"en": "In Advent, when the Office is of the weekday. At Lauds, of Our Lady:"
+}
+},
+{
+"prayer": {
+"la": "Ant. Spiritus Sanctus in te descendet, Maria: ne timeas, habens in utero Filium Dei, alleluya.",
+"en": "Ant. The Holy Spirit shall come down upon you, Mary: do not fear, for you have in your womb the Son of God, alleluia."
+}
+},
+{
+"prayer": {
+"la": "℣. Egredietur virga de radice Jesse.\n℟. Et flos de radice ejus ascendet.",
+"en": "℣. There shall come forth a rod out of the root of Jesse.\n℟. And a flower shall rise up out of his root."
+}
+},
+{
+"prayer": {
+"la": "Oremus.\nDeus, qui de beatæ Mariæ Virginis utero Verbum tuum, Angelo nuntiante, carnem suscipere voluisti: præsta supplicibus tuis, ut qui vere eam Dei Genitricem credimus, ejus apud te intercessionibus adjuvemur. Per eundem Christum Dominum nostrum.\n℟. Amen.",
+"en": "Let us pray.\nO God, who willed that your Word should take flesh in the womb of the blessed Virgin Mary at the message of an Angel: grant to us your suppliants that we, who truly believe her to be the Mother of God, may be helped by her intercession with you. Through the same Christ our Lord.\n℟. Amen."
+}
+},
+{
+"rubric": {
+"en": "Of All Saints:"
+}
+},
+{
+"prayer": {
+"la": "Ant. Ecce Dominus veniet, et omnes sancti ejus cum eo: et erit in die illa lux magna, alleluya.",
+"en": "Ant. Behold, the Lord shall come, and all his saints with him: and in that day there shall be a great light, alleluia."
+}
+},
+{
+"prayer": {
+"la": "℣. Ecce apparebit Dominus super nubem candidam.\n℟. Et cum eo sanctorum millia.",
+"en": "℣. Behold, the Lord shall appear upon a white cloud.\n℟. And with him thousands of saints."
+}
+},
+{
+"prayer": {
+"la": "Oremus.\nConscientias nostras, quæsumus, Domine, visitando purifica: ut veniens Jesus Christus Filius tuus cum omnibus sanctis, paratam sibi in nobis inveniat mansionem. Qui tecum vivit et regnat.\n℟. Amen.",
+"en": "Let us pray.\nCleanse our consciences, O Lord, we beseech you, by your visitation: that Jesus Christ your Son, when he comes with all the saints, may find in us a dwelling prepared for himself. Who lives and reigns with you.\n℟. Amen."
+}
+},
+{
+"rubric": {
+"en": "At Vespers, of Our Lady (the versicle and prayer as at Lauds; then the memorial of All Saints as at Lauds):"
+}
+},
+{
+"prayer": {
+"la": "Ant. Ne timeas, Maria: invenisti gratiam apud Dominum: ecce concipies et paries filium, alleluya.",
+"en": "Ant. Do not fear, Mary: you have found grace with the Lord: behold, you shall conceive and bear a son, alleluia."
+}
+},
+{
+"h": {
+"la": "A Nativitate usque ad Purificationem",
+"en": "From Christmas to the Purification"
+}
+},
+{
+"rubric": {
+"en": "From the octave of St Stephen to the Purification the memorial of Our Lady is made every day, whatever the Office, at Vespers and at Lauds, except on the Vigil and the Day of the Epiphany. On feasts of nine lessons, within octaves and on octave days when the choir is ruled, and on Sundays at both Vespers, the antiphon at Vespers is:"
+}
+},
+{
+"prayer": {
+"la": "Ant. Quando natus es ineffabiliter ex Virgine, tunc impletæ sunt Scripturæ: sicut pluvia in vellus descendisti, ut salvum faceres genus humanum: te laudamus, Deus noster.",
+"en": "Ant. When you were born in a wondrous way of the Virgin, then the Scriptures were fulfilled: like rain upon the fleece you came down, to save mankind: we praise you, our God."
+}
+},
+{
+"rubric": {
+"en": "And at Lauds:"
+}
+},
+{
+"prayer": {
+"la": "Ant. Ecce Maria genuit nobis Salvatorem, quem Johannes videns exclamavit, dicens: Ecce Agnus Dei, ecce qui tollit peccata mundi, alleluya.",
+"en": "Ant. Behold, Mary has borne us the Saviour, whom John seeing cried out, saying: Behold the Lamb of God, behold him who takes away the sins of the world, alleluia."
+}
+},
+{
+"rubric": {
+"en": "On weekdays, and on feasts of three lessons when the choir is not ruled, the antiphon at Vespers is:"
+}
+},
+{
+"prayer": {
+"la": "Ant. Rubum quem viderat Moyses incombustum, conservatam agnovimus tuam laudabilem virginitatem: Dei Genitrix, intercede pro nobis.",
+"en": "Ant. In the bush that Moses saw unburnt we know your praiseworthy virginity preserved: Mother of God, intercede for us."
+}
+},
+{
+"rubric": {
+"en": "And at Lauds:"
+}
+},
+{
+"prayer": {
+"la": "Ant. Germinavit radix Jesse, orta est stella ex Jacob, Virgo peperit Salvatorem: te laudamus, Deus noster.",
+"en": "Ant. The root of Jesse has budded, a star has risen out of Jacob, the Virgin has borne the Saviour: we praise you, our God."
+}
+},
+{
+"rubric": {
+"en": "At Lauds the versicle is always:"
+}
+},
+{
+"prayer": {
+"la": "℣. Post partum, Virgo, inviolata permansisti.\n℟. Dei Genitrix, intercede pro nobis.",
+"en": "℣. After childbirth, O Virgin, you remained inviolate.\n℟. Mother of God, intercede for us."
+}
+},
+{
+"rubric": {
+"en": "At Vespers the versicle is (nothing more is said; the response is from the psalm, check):"
+}
+},
+{
+"prayer": {
+"la": "℣. Speciosus forma præ filiis hominum.\n℟. Diffusa est gratia in labiis tuis.",
+"en": "℣. You are beautiful above the sons of men.\n℟. Grace is poured out upon your lips."
+}
+},
+{
+"prayer": {
+"la": "Oremus.\nDeus, qui salutis æternæ, beatæ Mariæ virginitate fecunda, humano generi præmia præstitisti: tribue, quæsumus, ut ipsam pro nobis intercedere sentiamus, per quam meruimus auctorem vitæ suscipere, Dominum nostrum Jesum Christum Filium tuum.\n℟. Amen.",
+"en": "Let us pray.\nO God, who by the fruitful virginity of blessed Mary have bestowed on mankind the rewards of eternal salvation: grant, we beseech you, that we may feel her intercession for us, through whom we were found worthy to receive the author of life, our Lord Jesus Christ your Son.\n℟. Amen."
+}
+},
+{
+"rubric": {
+"en": "Then the memorial of All Saints on weekdays and on feasts when the choir is not ruled, at Vespers and at Lauds (as below)."
+}
+},
+{
+"h": {
+"la": "A Purificatione usque ad Quadragesimam",
+"en": "From the Purification to Lent"
+}
+},
+{
+"rubric": {
+"en": "After the Purification, at Lauds, of Our Lady (the prayer Concede, quæsumus, misericors Deus is not said at this memorial, only at the procession):"
+}
+},
+{
+"prayer": {
+"la": "Ant. Beata Mater et innupta Virgo, gloriosa Regina mundi, intercede pro nobis ad Dominum.",
+"en": "Ant. Blessed Mother and unwedded Virgin, glorious Queen of the world, intercede for us with the Lord."
+}
+},
+{
+"prayer": {
+"la": "℣. Post partum, Virgo, inviolata permansisti.\n℟. Dei Genitrix, intercede pro nobis.",
+"en": "℣. After childbirth, O Virgin, you remained inviolate.\n℟. Mother of God, intercede for us."
+}
+},
+{
+"prayer": {
+"la": "Oremus.\nFamulorum tuorum, quæsumus, Domine, delictis ignosce: ut qui tibi placere de actibus nostris non valemus, Genitricis Filii tui Domini Dei nostri intercessione salvemur. Per eundem Dominum nostrum.\n℟. Amen.",
+"en": "Let us pray.\nPardon, O Lord, we beseech you, the sins of your servants: that we, who cannot please you by our own deeds, may be saved by the intercession of the Mother of your Son, our Lord God. Through the same our Lord.\n℟. Amen."
+}
+},
+{
+"rubric": {
+"en": "Or this prayer:"
+}
+},
+{
+"prayer": {
+"la": "Oremus.\nOmnipotens sempiterne Deus, nos famulos tuos dextera tuæ potentiæ a cunctis protege periculis: et gloriosa beatæ Mariæ semper virginis intercessione, fac nos præsenti gaudere prosperitate et futura. Per Christum Dominum nostrum.\n℟. Amen.",
+"en": "Let us pray.\nAlmighty, everlasting God, protect us your servants from all dangers with the right hand of your power: and by the glorious intercession of blessed Mary ever virgin, make us rejoice in prosperity now and in the life to come. Through Christ our Lord.\n℟. Amen."
+}
+},
+{
+"rubric": {
+"en": "Of All Saints at Lauds as below. At Vespers the antiphons of Our Lady and of All Saints are those after the history Deus omnium (below), until Ash Wednesday."
+}
+},
+{
+"h": {
+"la": "A Deus omnium usque ad Adventum",
+"en": "From Trinity (Deus omnium) to Advent"
+}
+},
+{
+"rubric": {
+"en": "From the Monday after the history Deus omnium to Advent, on weekdays, on feasts of three lessons when the choir is not ruled, and within octaves when the choir is not ruled, three memorials are said: of the Cross, of Our Lady and of All Saints. On a feast of three lessons the memorial of that saint comes first; within the octave of the Relics, the memorial of the Relics comes first, then that of the Cross."
+}
+},
+{
+"rubric": {
+"en": "At Lauds, of the Cross:"
+}
+},
+{
+"prayer": {
+"la": "Ant. Nos autem gloriari oportet in cruce Domini nostri Jesu Christi.",
+"en": "Ant. But it befits us to glory in the cross of our Lord Jesus Christ."
+}
+},
+{
+"prayer": {
+"la": "℣. Omnis terra adoret te, Deus, et psallat tibi.\n℟. Psalmum dicat nomini tuo.",
+"en": "℣. Let all the earth adore you, O God, and sing to you.\n℟. Let it sing a psalm to your name."
+}
+},
+{
+"prayer": {
+"la": "Oremus.\nDeus, qui sanctam crucem ascendisti, et mundi tenebras illuminasti: tu corda et corpora nostra illuminare digneris, Salvator mundi. Qui cum Deo Patre.\n℟. Amen.",
+"en": "Let us pray.\nO God, who ascended the holy cross and enlightened the darkness of the world: deign to enlighten our hearts and bodies, Saviour of the world. Who with God the Father.\n℟. Amen."
+}
+},
+{
+"rubric": {
+"en": "Or this prayer:"
+}
+},
+{
+"prayer": {
+"la": "Oremus.\nPerpetua, quæsumus, Domine, pace custodi quos per lignum sanctæ crucis redimere dignatus es, Salvator mundi. Qui cum Deo Patre.\n℟. Amen.",
+"en": "Let us pray.\nKeep in lasting peace, O Lord, we beseech you, those whom you deigned to redeem by the wood of the holy cross, Saviour of the world. Who with God the Father.\n℟. Amen."
+}
+},
+{
+"rubric": {
+"en": "Or this prayer:"
+}
+},
+{
+"prayer": {
+"la": "Oremus.\nAdesto nobis, Domine Deus noster: et quos sanctæ crucis lætari facis honore, ejus quoque perpetuis defende subsidiis. Per Christum Dominum nostrum.\n℟. Amen.",
+"en": "Let us pray.\nBe with us, O Lord our God: and defend with its lasting help those whom you make to rejoice in the honour of the holy cross. Through Christ our Lord.\n℟. Amen."
+}
+},
+{
+"rubric": {
+"en": "Of Our Lady:"
+}
+},
+{
+"prayer": {
+"la": "Ant. Beata Mater et innupta Virgo, gloriosa Regina mundi, intercede pro nobis ad Dominum.",
+"en": "Ant. Blessed Mother and unwedded Virgin, glorious Queen of the world, intercede for us with the Lord."
+}
+},
+{
+"prayer": {
+"la": "℣. Post partum, Virgo, inviolata permansisti.\n℟. Dei Genitrix, intercede pro nobis.",
+"en": "℣. After childbirth, O Virgin, you remained inviolate.\n℟. Mother of God, intercede for us."
+}
+},
+{
+"prayer": {
+"la": "Oremus.\nFamulorum tuorum, quæsumus, Domine, delictis ignosce: ut qui tibi placere de actibus nostris non valemus, Genitricis Filii tui Domini Dei nostri intercessione salvemur. Per eundem Dominum nostrum.\n℟. Amen.",
+"en": "Let us pray.\nPardon, O Lord, we beseech you, the sins of your servants: that we, who cannot please you by our own deeds, may be saved by the intercession of the Mother of your Son, our Lord God. Through the same our Lord.\n℟. Amen."
+}
+},
+{
+"rubric": {
+"en": "Or this prayer:"
+}
+},
+{
+"prayer": {
+"la": "Oremus.\nOmnipotens sempiterne Deus, nos famulos tuos dextera tuæ potentiæ a cunctis protege periculis: et gloriosa beatæ Mariæ semper virginis intercessione, fac nos præsenti gaudere prosperitate et futura. Per Christum Dominum nostrum.\n℟. Amen.",
+"en": "Let us pray.\nAlmighty, everlasting God, protect us your servants from all dangers with the right hand of your power: and by the glorious intercession of blessed Mary ever virgin, make us rejoice in prosperity now and in the life to come. Through Christ our Lord.\n℟. Amen."
+}
+},
+{
+"rubric": {
+"en": "Of All Saints:"
+}
+},
+{
+"prayer": {
+"la": "Ant. Exultabunt sancti in gloria: lætabuntur in cubilibus suis.",
+"en": "Ant. The saints shall rejoice in glory: they shall be joyful in their beds."
+}
+},
+{
+"prayer": {
+"la": "℣. Mirabilis Deus in sanctis suis.\n℟. Et gloriosus in majestate sua.",
+"en": "℣. God is wonderful in his saints.\n℟. And glorious in his majesty."
+}
+},
+{
+"prayer": {
+"la": "Oremus.\nInfirmitatem nostram, quæsumus, Domine, propitius respice: et mala omnia quæ juste meremur, omnium sanctorum tuorum intercessione averte. Per Christum Dominum nostrum.\n℟. Amen.",
+"en": "Let us pray.\nLook mercifully, O Lord, we beseech you, on our weakness: and by the intercession of all your saints turn away from us all the evils that we justly deserve. Through Christ our Lord.\n℟. Amen."
+}
+},
+{
+"rubric": {
+"en": "Or this prayer:"
+}
+},
+{
+"prayer": {
+"la": "Oremus.\nOmnium sanctorum tuorum, quæsumus, Domine, intercessione placatus, et veniam nobis delictorum tribue, et remedia sempiterna concede. Per Christum Dominum nostrum.\n℟. Amen.",
+"en": "Let us pray.\nAppeased, O Lord, we beseech you, by the intercession of all your saints, grant us pardon of our sins and give us everlasting remedies. Through Christ our Lord.\n℟. Amen."
+}
+},
+{
+"rubric": {
+"en": "Or this prayer:"
+}
+},
+{
+"prayer": {
+"la": "Oremus.\nVide, Domine, infirmitates nostras: et, intercedentibus omnibus sanctis tuis, celeri nobis pietate succurre. Per Dominum nostrum.\n℟. Amen.",
+"en": "Let us pray.\nSee, O Lord, our weaknesses: and, all your saints interceding, come quickly to our help in your loving kindness. Through our Lord.\n℟. Amen."
+}
+},
+{
+"rubric": {
+"en": "Or this prayer:"
+}
+},
+{
+"prayer": {
+"la": "Oremus.\nTribue, quæsumus, Domine, omnes sanctos tuos jugiter orare pro nobis: et eos semper clementer audire digneris. Per Dominum nostrum.\n℟. Amen.",
+"en": "Let us pray.\nGrant, we beseech you, O Lord, that all your saints may pray for us without ceasing: and that you may always mercifully hear them. Through our Lord.\n℟. Amen."
+}
+},
+{
+"rubric": {
+"en": "At Vespers, of the Cross (or one of the other antiphons; the versicle and prayer as at Lauds):"
+}
+},
+{
+"prayer": {
+"la": "Ant. Salva nos, Christe Salvator, per virtutem sanctæ crucis: qui salvasti Petrum in mari, miserere nobis.",
+"en": "Ant. Save us, O Christ our Saviour, by the power of the holy cross: you who saved Peter on the sea, have mercy on us."
+}
+},
+{
+"prayer": {
+"la": "Ant. Per signum crucis de inimicis nostris libera nos, Deus noster.",
+"en": "Ant. By the sign of the cross deliver us from our enemies, O our God."
+}
+},
+{
+"prayer": {
+"la": "Ant. Adoramus te, Christe, et benedicimus tibi: quia per crucem tuam redemisti mundum.",
+"en": "Ant. We adore you, O Christ, and we bless you: because by your cross you have redeemed the world."
+}
+},
+{
+"rubric": {
+"en": "Of Our Lady (one of these antiphons, each with its versicle; the prayer as at Lauds):"
+}
+},
+{
+"prayer": {
+"la": "Ant. Sancta Maria Virgo, intercede pro toto mundo, quia genuisti regem orbis.\n℣. Sancta Dei Genitrix, Virgo semper Maria.\n℟. Intercede pro nobis ad Dominum Deum nostrum.",
+"en": "Ant. Holy Virgin Mary, intercede for the whole world, for you have borne the king of the world.\n℣. Holy Mother of God, Mary ever Virgin.\n℟. Intercede for us with the Lord our God."
+}
+},
+{
+"prayer": {
+"la": "Ant. Sancta Dei Genitrix, Virgo semper Maria, intercede pro nobis ad Dominum Deum nostrum.\n℣. Post partum, Virgo, inviolata permansisti.\n℟. Dei Genitrix, intercede pro nobis.",
+"en": "Ant. Holy Mother of God, Mary ever Virgin, intercede for us with the Lord our God.\n℣. After childbirth, O Virgin, you remained inviolate.\n℟. Mother of God, intercede for us."
+}
+},
+{
+"prayer": {
+"la": "Ant. In prole mater, in partu virgo: gaude et lætare, pia Mater Domini.\n℣. Sancta Dei Genitrix, Virgo semper Maria.\n℟. Intercede pro nobis ad Dominum Deum nostrum.",
+"en": "Ant. A mother in your child, a virgin in childbirth: rejoice and be glad, loving Mother of the Lord.\n℣. Holy Mother of God, Mary ever Virgin.\n℟. Intercede for us with the Lord our God."
+}
+},
+{
+"rubric": {
+"en": "Of All Saints (one of these antiphons; the prayer as at Lauds):"
+}
+},
+{
+"prayer": {
+"la": "Ant. Sancti Dei omnes, qui estis consortes supernorum civium, intercedite pro nobis.",
+"en": "Ant. All you saints of God, who share the life of the citizens on high, intercede for us."
+}
+},
+{
+"prayer": {
+"la": "Ant. Omnes electi Dei nostri, memoramini ante Deum: ut vestris precibus adjuti mereamur vobis adjungi.",
+"en": "Ant. All you chosen of our God, remember us before God: that, helped by your prayers, we may be worthy to be joined to you."
+}
+},
+{
+"prayer": {
+"la": "Ant. Sanctorum precibus cunctorum redde salutem corporis ac animæ, Christe, tuis famulis.",
+"en": "Ant. At the prayers of all the saints, O Christ, give back health of body and soul to your servants."
+}
+},
+{
+"prayer": {
+"la": "Ant. O quam gloriosum est regnum, in quo cum Christo gaudent omnes sancti: amicti stolis albis sequuntur Agnum quocumque ierit.",
+"en": "Ant. O how glorious is the kingdom in which all the saints rejoice with Christ: clothed in white robes they follow the Lamb wherever he goes."
+}
+},
+{
+"prayer": {
+"la": "℣. Lætamini in Domino et exultate, justi.\n℟. Et gloriamini, omnes recti corde.",
+"en": "℣. Be glad in the Lord and rejoice, you just.\n℟. And glory, all you right of heart."
+}
+},
+{
+"rubric": {
+"en": "Or the versicle Exultent justi in conspectu Dei. ℟. Et delectentur in lætitia (“Let the just rejoice before God. ℟. And be delighted with gladness”): it is said when Lætamini was the versicle at first Vespers. Likewise at Lauds, when Mirabilis Deus is the versicle after the hymn, the memorial of All Saints has ℣. Justorum animæ in manu Dei sunt. ℟. Et non tanget illos tormentum malitiæ (“The souls of the just are in the hand of God. ℟. And the torment of malice shall not touch them”). So through the whole year, except in Advent and in Eastertide."
 }
 }
 ]

@@ -408,7 +408,66 @@ export const SARUM_MATINS = [
 },
 {
 "rubric": {
-"en": "Then the Lord’s Prayer, the absolution, and three lessons with their responsories, from the Proper of the Sunday (fasc. I; not yet in this app)."
+"en": "The lessons and responsories below are those of the first week after the octave of the Epiphany (fasc. I, cols. ccccvii–ccccxxxiv), when the Epistle to the Romans is begun. In the following weeks the Epistles of Paul are read on in order; those weeks and the other seasons are not yet in this app. English of the lessons: Douay-Rheims where Divinum Officium has it, otherwise our own; of the responsories: Divinum Officium where the Roman Breviary has the same responsory, otherwise our own."
+}
+},
+{
+"rubric": {
+"en": "The Lord’s Prayer; the reader asks the blessing (Jube, domne, benedicere) and receives it before each lesson (the absolution and blessings are not printed here; check)."
+}
+},
+{
+"h": {
+"la": "Lectio i.",
+"en": "Lesson 1"
+}
+},
+{
+"prayer": {
+"la": "Paulus servus Christi Jesu vocatus apostolus, segregatus in evangelium Dei quod ante promiserat per prophetas suos in scripturis sanctis de Filio suo, qui factus est ei ex semine David secundum carnem, qui praedestinatus est Filius Dei in virtute secundum Spiritum sanctificationis ex resurrectione mortuorum Jesu Christi Domini nostri: per quem accepimus gratiam et apostolatum ad obediendum fidei in omnibus gentibus pro nomine ejus; in quibus estis et vos vocati Jesu Christi Domini nostri: omnibus qui sunt Romae dilectis Dei vocatis sanctis, gratia vobis et pax a Deo Patre et Domino nostro Jesu Christo.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "Paul, a servant of Jesus Christ, called to be an apostle, separated unto the gospel of God, Which he had promised before, by his prophets, in the holy scriptures, Concerning his Son, who was made to him of the seed of David, according to the flesh, Who was predestinated the Son of God in power, according to the spirit of sanctification, by the resurrection of our Lord Jesus Christ from the dead; By whom we have received grace and apostleship for obedience to the faith, in all nations, for his name; Among whom are you also the called of Jesus Christ: To all that are at Rome, the beloved of God, called to be saints. Grace to you, and peace from God our Father, and from the Lord Jesus Christ.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Domine, ne in ira tua arguas me, neque in furore tuo corripias me. Miserere mei, Domine, quoniam infirmus sum.\n℣. Timor et tremor venerunt super me, et contexerunt me tenebrae, et dixi.\n℟. Miserere mei, Domine, quoniam infirmus sum.",
+"en": "℟. O Lord, rebuke me not in thine anger, neither chasten me in thine hot displeasure. Have mercy upon me, O Lord, for I am weak.\n℣. Fearfulness and trembling are come upon me, and darkness hath overwhelmed me.\n℟. Have mercy upon me, O Lord, for I am weak."
+}
+},
+{
+"h": {
+"la": "Lectio ii.",
+"en": "Lesson 2"
+}
+},
+{
+"prayer": {
+"la": "Primum quidem gratias ago Deo meo per Jesum Christum pro omnibus vobis: quia fides vestra annunciatur in universo mundo. Testis enim michi est Deus cui servio in spiritu meo in evangelio Filii ejus, quod sine intermissione memoriam vestri facio semper in orationibus meis: obsecrans, si quo modo tandem aliquando prosperum iter habeam in voluntate Dei veniendi ad vos. Desidero enim videre vos, ut aliquid impartiar vobis gratiae spiritualis ad confirmandos vos, id est simul consolari in vobis, per eam quae invicem est fidem vestram atque meam.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "First I give thanks to my God, through Jesus Christ, for you all, because your faith is spoken of in the whole world. For God is my witness, whom I serve in my spirit in the gospel of his Son, that without ceasing I make a commemoration of you; Always in my prayers making request, if by any means now at length I may have a prosperous journey, by the will of God, to come unto you. For I long to see you, that I may impart unto you some spiritual grace, to strengthen you: That is to say, that I may be comforted together in you, by that which is common to us both, your faith and mine.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Deus qui sedes super thronum et judicas aequitatem: esto refugium pauperum in tribulatione. Quia tu solus laborem et dolorem consideras.\n℣. Tibi enim derelictus est pauper: pupillo tu eris adjutor.\n℟. Quia tu solus laborem et dolorem consideras.",
+"en": "℟. O God, Which satest in the throne judging right, be Thou a refuge for the poor, a refuge in times of trouble. For Thou alone beholdest mischief and spite.\n℣. The poor leaveth himself unto thee; Thou wilt be the helper of the fatherless.\n℟. For Thou alone beholdest mischief and spite."
+}
+},
+{
+"h": {
+"la": "Lectio iii.",
+"en": "Lesson 3"
+}
+},
+{
+"prayer": {
+"la": "Nolo autem vos ignorare, fratres, quia saepe proposui venire ad vos, et prohibitus sum usque adhuc: ut aliquem fructum habeam in vobis sicut et in ceteris gentibus. Grecis ac barbaris, sapientibus et insipientibus debitor sum: ita quod in me promptum est et vobis qui Romae estis evangelizare. Non enim erubesco evangelium. Virtus enim Dei est in salutem omni credenti: Judeo primum et Greco. Justicia enim Dei in eo revelatur ex fide in fidem: sicut scriptum est, Justus autem ex fide vivit.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "And I would not have you ignorant, brethren, that I have often purposed to come unto you, (and have been hindered hitherto,) that I might have some fruit among you also, even as among other Gentiles. To the Greeks and to the barbarians, to the wise and to the unwise, I am a debtor; So (as much as is in me) I am ready to preach the gospel to you also that are at Rome. For I am not ashamed of the gospel. For it is the power of God unto salvation to every one that believeth, to the Jew first, and to the Greek. For the justice of God is revealed therein, from faith unto faith, as it is written: The just man liveth by faith.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. A dextris est michi Dominus ne commovear. Propter hoc dilatatum est cor meum. Et exultavit lingua mea.\n℣. Conserva me, Domine, quoniam in te speravi, dixi Domino, Deus meus es tu.\n℟. Propter hoc dilatatum est cor meum. Et exultavit lingua mea.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Et exultavit lingua mea.",
+"en": "℟. The Lord is at my right hand, that I be not moved. Therefore my heart hath been glad, and my tongue hath rejoiced.\n℣. Preserve me, O Lord, for I have put my trust in thee; I have said to the Lord: Thou art my God.\n℟. Therefore my heart hath been glad, and my tongue hath rejoiced.\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost.\n℟. And my tongue hath rejoiced."
 }
 },
 {
@@ -554,7 +613,61 @@ export const SARUM_MATINS = [
 },
 {
 "rubric": {
-"en": "Then the Lord’s Prayer, the absolution, and three lessons with their responsories, from the Proper of the Sunday (fasc. I; not yet in this app)."
+"en": "The Lord’s Prayer; the reader asks the blessing (Jube, domne, benedicere) and receives it before each lesson (the absolution and blessings are not printed here; check)."
+}
+},
+{
+"h": {
+"la": "Lectio iiii.",
+"en": "Lesson 4"
+}
+},
+{
+"prayer": {
+"la": "Revelatur enim ira Dei de caelo super impietatem et omnem injusticiam hominum, eorum qui veritatem Dei in injusticia detinent: quia quod notum est Dei manifestum est in illis. Deus enim illis manifestavit. Invisibilia enim ipsius a creatura mundi per ea quae facta sunt intellecta conspiciuntur. Sempiterna quoque ejus virtus et divinitas, ita ut sint inexcusabiles, quia cum cognovissent Deum non sicut Deum glorificaverunt aut gratias egerunt: sed evanuerunt in cogitationibus suis, et obscuratum est insipiens cor eorum. Dicentes enim se esse sapientes stulti facti sunt. Et mutaverunt gloriam incorruptibilis Dei in similitudinem imaginis corruptibilis hominis, et volucrum, et quadrupedum et serpentium. Propter quod tradidit illos Deus in desideria cordis eorum, in immundiciam, ut contumeliis afficiant corpora sua in semetipsis: quia commutaverunt veritatem Dei in mendacium et coluerunt et servierunt creaturae potius quam Creatori, qui est benedictus in secula. Amen.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "For the wrath of God is revealed from heaven against all ungodliness and injustice of those men that detain the truth of God in injustice: Because that which is known of God is manifest in them. For God hath manifested it unto them. For the invisible things of him, from the creation of the world, are clearly seen, being understood by the things that are made: his eternal power also, and divinity: so that they are inexcusable. Because that, when they knew God, they have not glorified him as God, or given thanks; but became vain in their thoughts, and their foolish heart was darkened. For professing themselves to be wise, they became fools. And they changed the glory of the incorruptible God into the likeness of the image of a corruptible man, and of birds, and of fourfooted beasts, and of creeping things. Wherefore God gave them up to the desires of their heart, unto uncleanness, to dishonour their own bodies among themselves; who changed the truth of God into a lie, and worshipped and served the creature rather than the Creator, who is blessed for ever. Amen.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Notas michi fecisti, Domine, vias vitae, adimplebis me laeticia cum vultu tuo. Delectationes in dextera tua usque in finem.\n℣. Conserva me, Domine, quoniam in te speravi, dixi Domino, Deus meus es tu.\n℟. Delectationes in dextera tua usque in finem.",
+"en": "℟. Thou hast made known to me, O Lord, the ways of life; thou shalt fill me with joy with thy countenance. At thy right hand are delights even to the end.\n℣. Preserve me, O Lord, for I have put my trust in thee; I have said to the Lord: Thou art my God.\n℟. At thy right hand are delights even to the end."
+}
+},
+{
+"h": {
+"la": "Lectio v.",
+"en": "Lesson 5"
+}
+},
+{
+"prayer": {
+"la": "Tradidit Deus impios et injustos homines in passiones ignominiae. Nam feminae eorum immutaverunt naturalem usum in eum usum qui est contra naturam. Similiter autem et masculi relicto naturali usu feminae exarserunt in desideriis suis: invicem masculi in masculos turpitudinem operantes, et mercedem quam oportuit erroris sui in semetipsis recipientes. Et sicut non probaverunt Deum habere in noticia, tradidit illos Deus in reprobum sensum: ut faciant ea quae non conveniunt: repletos omni iniquitate, malicia, fornicatione, avaricia, nequitia, plenos invidia, homicidio, contentione, dolo, malignitate, susurrones, detractores, Deo odibiles, contumeliosos, superbos, elatos, inventores malorum, parentibus non obedientes, insipientes, incompositos, sine affectione, absque foedere, sine misericordia. Qui cum justiciam Dei cognovissent, non intellexerunt quoniam qui talia agunt digni sunt morte. Non solum qui ea faciunt, sed etiam qui consentiunt facientibus.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "God delivered up wicked and unjust men to shameful affections. For their women have changed the natural use into that use which is against nature. And in like manner the men also, leaving the natural use of the women, have burned in their lusts one towards another, men with men working that which is filthy, and receiving in themselves the recompense which was due to their error. And as they liked not to have God in their knowledge, God delivered them up to a reprobate sense, to do those things which are not fitting; being filled with all iniquity, malice, fornication, avarice, wickedness, full of envy, murder, contention, deceit, malignity; whisperers, detractors, hateful to God, insolent, proud, haughty, inventors of evil things, disobedient to parents, foolish, disorderly, without affection, without fidelity, without mercy. Who, having known the justice of God, did not understand that they who do such things are worthy of death: and not only they that do them, but they also that consent to them that do them.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Diligam te, Domine, virtus mea. Dominus firmamentum meum et refugium meum.\n℣. Laudans invocabo Dominum: et ab inimicis meis salvus ero.\n℟. Dominus firmamentum meum et refugium meum.",
+"en": "℟. I will love thee, O Lord, my strength. The Lord is my firmament and my refuge.\n℣. Praising I will call upon the Lord, and I shall be saved from my enemies.\n℟. The Lord is my firmament and my refuge."
+}
+},
+{
+"h": {
+"la": "Lectio vi.",
+"en": "Lesson 6"
+}
+},
+{
+"prayer": {
+"la": "Propter quod inexcusabilis es, O homo: omnis qui judicas. In quo enim judicas alterum, teipsum condemnas. Eadem enim agis quae judicas. Scimus enim quoniam judicium Dei est secundum veritatem in eos qui talia agunt. Existimas autem hoc, O homo qui judicas eos qui talia agunt et facis ea, quia tu effugies judicium Dei? An divitias bonitatis ejus, et patientiae, et longanimitatis contemnis, ignorans quoniam benignitas Dei ad poenitentiam te adducit? Secundum duriciam autem tuam et impoenitens cor thesaurizas tibi iram in die irae et revelationis justi judicii Dei, qui reddet unicuique juxta opera sua: his quidem qui secundum patientiam boni operis gloriam, et honorem, et incorruptionem quaerentibus vitam aeternam. His autem qui ex contentione, et qui non acquiescunt veritati, credunt autem iniquitati: ira et indignatio, tribulatio et angustia in omnem animam operantis malum, Judei primum, et Greci. Gloria autem, honor, et pax omni operanti bonum: Judeo primum, et Greco.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "Wherefore thou art inexcusable, O man, whosoever thou art that judgest. For wherein thou judgest another, thou condemnest thyself. For thou dost the same things which thou judgest. For we know that the judgment of God is, according to truth, against them that do such things. And thinkest thou this, O man, that judgest them who do such things, and dost the same, that thou shalt escape the judgment of God? Or despisest thou the riches of his goodness, and patience, and longsuffering? Knowest thou not, that the benignity of God leadeth thee to penance? But according to thy hardness and impenitent heart, thou treasurest up to thyself wrath, against the day of wrath, and revelation of the just judgment of God. Who will render to every man according to his works. To them indeed, who according to patience in good work, seek glory and honour and incorruption, eternal life: But to them that are contentious, and who obey not the truth, but give credit to iniquity, wrath and indignation. Tribulation and anguish upon every soul of man that worketh evil, of the Jew first, and also of the Greek. But glory, and honour, and peace to every one that worketh good, to the Jew first, and also to the Greek.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Domini est terra et plenitudo ejus. Orbis terrarum et universi Qui habitant in eo.\n℣. Ipse super maria fundavit eum: et super flumina praeparavit eum.\n℟. Orbis terrarum et universi Qui habitant in eo.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Qui habitant in eo.",
+"en": "℟. The earth is the Lord's, and the fulness thereof: The world, and they that dwell therein.\n℣. For He hath founded it upon the seas, and established it upon the floods.\n℟. The world, and they that dwell therein.\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost.\n℟. And they that dwell therein."
 }
 },
 {
@@ -700,7 +813,61 @@ export const SARUM_MATINS = [
 },
 {
 "rubric": {
-"en": "Then the Lord’s Prayer, the absolution, and three lessons with their responsories, from the Proper of the Sunday (fasc. I; not yet in this app)."
+"en": "The Lord’s Prayer; the reader asks the blessing (Jube, domne, benedicere) and receives it before each lesson (the absolution and blessings are not printed here; check)."
+}
+},
+{
+"h": {
+"la": "Lectio vii.",
+"en": "Lesson 7"
+}
+},
+{
+"prayer": {
+"la": "Secundum Lucam.\nCum factus esset Jesus annorum duodecim: ascendentibus illis Hierosolimam secundum consuetudinem diei festi: consummatisque diebus ut redirent remansit puer Jesus in Hierusalem, et non cognoverunt parentes ejus. Et reliqua.\nOmelia venerabilis Bedae presbiteri.\nQuod Dominus per omnes annos cum parentibus in pascha Hierosolymam venit, humanae nimirum est humilitatis indicium. Hominis namque est ad offerenda Deo sacrificiorum spiritualium vota concurrere, et auctorem suum orationibus lachrimisque sibi conciliare profusis. Fecit ergo Dominus inter homines homo natus, quod faciendum hominibus per angelos imperaverat Deus. Servavit ipse legem quam dedit, ut nobis qui puri homines sumus servandum per omnia quicquid Deus jubet ostenderet. Sequamur ergo iter humanae conversationis ejus si Deitatis gloriam delectamur intueri: si optamus videre eum, et habitare in domo aeterna in caelis omnibus diebus vitae nostrae: si juvat videre voluntatem Domini, et protegi a templo sancto ejus. Et ne ulla in aeternum malorum aura pulsemur, meminerimus praesentis ecclesiae domum necessariis precum mundarum frequentare muneribus.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "According to Luke.\nWhen Jesus was twelve years old, they going up to Jerusalem according to the custom of the feast, and having fulfilled the days, when they returned, the child Jesus remained in Jerusalem, and his parents knew it not. And the rest.\nHomily of the Venerable Bede, priest.\nThat the Lord came every year with his parents to Jerusalem at the Pasch is surely a sign of human humility. For it belongs to man to hasten to offer to God the vows of spiritual sacrifices, and to win the favour of his Maker with prayers and tears poured out. The Lord therefore, born a man among men, did what God through the angels had commanded men to do. He kept the law which he himself gave, to show us, who are mere men, that whatever God commands is to be kept in all things. Let us then follow the path of his life as man, if we delight to behold the glory of his Godhead: if we desire to see him and to dwell in the eternal house in heaven all the days of our life; if it pleases us to see the will of the Lord and to be protected by his holy temple. And that no breath of evil may ever strike us, let us remember to visit often the house of the Church here present with the needful gifts of pure prayers.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Ad te, Domine, levavi animam meam. Deus meus, in te confido, non erubescam.\n℣. Neque irrideant me inimici mei, etenim universi qui sustinent te confundentur.\n℟. Deus meus, in te confido, non erubescam.",
+"en": "℟. Unto thee, O Lord, do I lift up my soul. O my God, I trust in thee, let me not be ashamed.\n℣. O keep my soul and deliver me.\n℟. O my God, I trust in thee, let me not be ashamed."
+}
+},
+{
+"h": {
+"la": "Lectio viii.",
+"en": "Lesson 8"
+}
+},
+{
+"prayer": {
+"la": "Quod ipse duodennis in templo sedit in medio doctorum audiens et interrogans illos, humanae fragilitatis est indicium, immo etiam eximium discendae humilitatis exemplum. Dei quippe virtus et Dei sapientia aeternaque Divinitas loquitur, Ego sapientia habito in consilio: et eruditis intersum cogitationibus. Meum est consilium et aequitas: mea est prudentia, mea est fortitudo. Per me reges regnant: et conditores legum justa decernunt. Beatus autem homo qui audit me: et qui vigilat ad fores meas quotidie, et observat ad postes ostii mei. Ipsa homine induta ad erudiendos homines advenire dignata est, ut nimirum hominibus quamvis summo ingenio praeditis necessariam discendi verbi formam praerogaret: ne si qui discipuli veritatis fieri refugerent, magistri efficerentur erroris.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "That at twelve years old he sat in the temple in the midst of the doctors, hearing them and asking them questions, is a sign of human frailty, and indeed an excellent example of the humility of learning. For the power of God and the wisdom of God and the eternal Godhead speaks: I, wisdom, dwell in counsel, and am present in learned thoughts. Counsel and equity are mine, prudence is mine, strength is mine. By me kings reign, and lawgivers decree just things. Blessed is the man that heareth me, and that watcheth daily at my gates, and waiteth at the posts of my doors. This Wisdom, clothed in manhood, deigned to come to teach men, so that to men, however gifted with the highest intelligence, he might first give the needful pattern of learning the word: lest any who refused to become disciples of the truth should become masters of error.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Audi, Domine, vocem laudis tuae. Ut enarrem universa mirabilia tua.\n℣. Domine, dilexisti decorem domus tuae: et locum habitationis gloriae tuae.\n℟. Ut enarrem universa mirabilia tua.",
+"en": "℟. Hear, O Lord, the voice of thy praise: that I may tell of all thy wondrous works.\n℣. O Lord, I have loved the beauty of thy house, and the place where thy glory dwelleth.\n℟. That I may tell of all thy wondrous works."
+}
+},
+{
+"h": {
+"la": "Lectio ix.",
+"en": "Lesson 9"
+}
+},
+{
+"prayer": {
+"la": "Bene qui juvenis erat doctrinae subiturus officium, puerulus adhuc seniores audit et interrogat: ut videlicet provida dispensatione eorum compescat audaciam, qui non solum indocti sed etiam impubes ad docendum prorumpere magis quam ad discendum volunt submitti. Sequamur iter ejus humanitatis si nos mansio divinae delectat visionis: memores semper illius praecepti; Audi, fili mi, disciplinam patris tui, et ne dimittas legem matris tuae: ut addatur gratia capiti tuo, et torques collo tuo. Per auditum quippe disciplinae paternae, ac per observantiam maternae legis, gratia capiti nostro et collo torques additur: quia quanto quis divinis intentus fuerit auscultare praeceptis, quanto ea quae didicerit in unitate matris ecclesiae diligentius observare studuerit, tanto et nunc dignius ad honorem praedicandi, et in futuro sublimius ascendet ad beatitudinem cum Christo sine fine regnandi.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "Rightly does he who as a young man was to take up the office of teaching hear and question his elders while still a boy: that by a wise provision he might check the boldness of those who, not only unlearned but even beardless, would rather rush forward to teach than submit to learn. Let us follow the path of his humanity, if the dwelling of the divine vision delights us: ever mindful of that precept, Hear, my son, the instruction of thy father, and forsake not the law of thy mother, that grace may be added to thy head, and a chain to thy neck. For by hearing the father's instruction and by keeping the mother's law, grace is added to our head and a chain to our neck: for the more intently anyone has listened to the divine commands, and the more carefully he has striven to keep what he has learned in the unity of mother Church, the more worthily does he now rise to the honour of preaching, and the more highly will he rise hereafter to the blessedness of reigning with Christ without end.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Abscondi tanquam aurum peccata mea: et celavi in sinu meo iniquitatem meam. Miserere mei, Deus, secundum magnam misericordiam tuam.\n℣. Quoniam iniquitatem meam ego agnosco, et delictum meum contra me est semper: tibi soli peccavi.\n℟. Miserere mei, Deus, secundum magnam misericordiam tuam.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Miserere mei, Deus, secundum magnam misericordiam tuam.",
+"en": "℟. I have hidden my sins like gold, and concealed my iniquity in my bosom. Have mercy on me, O God, according to thy great mercy.\n℣. For I know my iniquity, and my sin is always before me: to thee only have I sinned.\n℟. Have mercy on me, O God, according to thy great mercy.\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost.\n℟. Have mercy on me, O God, according to thy great mercy."
 }
 },
 {
@@ -1125,7 +1292,66 @@ export const SARUM_MATINS = [
 },
 {
 "rubric": {
-"en": "Then the Lord’s Prayer, the absolution, and three lessons with their responsories of the weekday, from the Proper of the season (fasc. I; not yet in this app)."
+"en": "The lessons and responsories below are those of the first week after the octave of the Epiphany (fasc. I, cols. ccccvii–ccccxxxiv), when the Epistle to the Romans is begun. In the following weeks the Epistles of Paul are read on in order; those weeks and the other seasons are not yet in this app. English of the lessons: Douay-Rheims where Divinum Officium has it, otherwise our own; of the responsories: Divinum Officium where the Roman Breviary has the same responsory, otherwise our own."
+}
+},
+{
+"rubric": {
+"en": "The Lord’s Prayer; the reader asks the blessing (Jube, domne, benedicere) and receives it before each lesson (the absolution and blessings are not printed here; check)."
+}
+},
+{
+"h": {
+"la": "Lectio i.",
+"en": "Lesson 1"
+}
+},
+{
+"prayer": {
+"la": "Quicunque enim sine lege peccaverunt, sine lege peribunt. Et quicunque in lege peccaverunt, per legem judicabuntur. Non enim auditores legis justi sunt apud Deum, sed factores legis justificabuntur.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "For whosoever have sinned without the law, shall perish without the law; and whosoever have sinned in the law, shall be judged by the law. For not the hearers of the law are just before God, but the doers of the law shall be justified.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Quam magna multitudo dulcedinis tuae, Domine. Quam abscondisti timentibus te.\n℣. Perfecisti eis qui sperant in te: in conspectu filiorum hominum.\n℟. Quam abscondisti timentibus te.",
+"en": "℟. O how great is thy goodness, O Lord: Which Thou hast laid up for them that fear thee!\n℣. Which Thou, O Lord, hast wrought for them that trust in thee before the sons of men!\n℟. Which Thou hast laid up for them that fear thee!"
+}
+},
+{
+"h": {
+"la": "Lectio ii.",
+"en": "Lesson 2"
+}
+},
+{
+"prayer": {
+"la": "Cum enim gentes quae legem non habent naturaliter, ea quae legis sunt faciunt, ejusmodi legem non habentes: ipsi sibi sunt lex, qui ostendunt opus legis scriptum in cordibus suis, testimonium reddente illis conscientia ipsorum, et inter se invicem cogitationum accusantium, aut etiam defendentium, in die cum judicaverit Deus occulta hominum secundum evangelium meum, per Jesum Christum.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "For when the Gentiles, who have not the law, do by nature those things that are of the law, these, having not the law, are a law to themselves: who show the work of the law written in their hearts, their conscience bearing witness to them, and their thoughts between themselves accusing, or also defending one another, in the day when God shall judge the secrets of men, according to my gospel, by Jesus Christ.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Benedicam Dominum in omni tempore. Semper laus ejus in ore meo.\n℣. In Domino laudabitur anima mea, audiant mansueti et laetentur.\n℟. Semper laus ejus in ore meo.",
+"en": "℟. I will bless the Lord at all times. His praise shall continually be in my mouth.\n℣. My soul shall make her boast in the Lord; the humble shall hear thereof and be glad.\n℟. His praise shall continually be in my mouth."
+}
+},
+{
+"h": {
+"la": "Lectio iii.",
+"en": "Lesson 3"
+}
+},
+{
+"prayer": {
+"la": "Si autem tu Judeus cognominaris, et requiescis in lege, et gloriaris in Deo, et nosti voluntatem ejus, et probas utiliora instructus per legem: confidis teipsum esse ducem caecorum, lumen eorum qui in tenebris sunt, eruditorem insipientium, magistrum infantium, habentem formam scientiae et veritatis in lege. Qui ergo alium doces, teipsum non doces? Qui praedicas non furandum, furaris? Qui dicis non moechandum, moecharis? Qui abominaris ydola, sacrilegium facis? Qui in lege gloriaris, per praevaricationem legis Deum inhonoras? Nomen enim Dei per vos blasphematur inter gentes: sicut scriptum est. Circuncisio quidem prodest, si legem observes. Si autem praevaricator legis sis, circuncisio tua praeputium facta est.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "But if thou art called a Jew, and restest in the law, and makest thy boast of God, and knowest his will, and approvest the more profitable things, being instructed by the law, art confident that thou thyself art a guide of the blind, a light of them that are in darkness, an instructor of the foolish, a teacher of infants, having the form of knowledge and of truth in the law: thou therefore that teachest another, teachest not thyself? Thou that preachest that men should not steal, stealest? Thou that sayest men should not commit adultery, committest adultery? Thou that abhorrest idols, committest sacrilege? Thou that makest thy boast of the law, by transgression of the law dishonourest God? For the name of God through you is blasphemed among the Gentiles, as it is written. Circumcision profiteth indeed, if thou keep the law; but if thou be a transgressor of the law, thy circumcision is made uncircumcision.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Delectare in Domino. Et dabit tibi petitiones cordis tui.\n℣. Spera in Domino et fac bonitatem: et inhabita terram et pasceris in divitiis eius.\n℟. Et dabit tibi petitiones cordis tui.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Et dabit tibi petitiones cordis tui.",
+"en": "℟. Delight in the Lord, and he will give thee the requests of thy heart.\n℣. Trust in the Lord, and do good, and dwell in the land, and thou shalt be fed with its riches.\n℟. And he will give thee the requests of thy heart.\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost.\n℟. And he will give thee the requests of thy heart."
 }
 },
 {
@@ -1533,7 +1759,66 @@ export const SARUM_MATINS = [
 },
 {
 "rubric": {
-"en": "Then the Lord’s Prayer, the absolution, and three lessons with their responsories of the weekday, from the Proper of the season (fasc. I; not yet in this app)."
+"en": "The lessons and responsories below are those of the first week after the octave of the Epiphany (fasc. I, cols. ccccvii–ccccxxxiv), when the Epistle to the Romans is begun. In the following weeks the Epistles of Paul are read on in order; those weeks and the other seasons are not yet in this app. English of the lessons: Douay-Rheims where Divinum Officium has it, otherwise our own; of the responsories: Divinum Officium where the Roman Breviary has the same responsory, otherwise our own."
+}
+},
+{
+"rubric": {
+"en": "The Lord’s Prayer; the reader asks the blessing (Jube, domne, benedicere) and receives it before each lesson (the absolution and blessings are not printed here; check)."
+}
+},
+{
+"h": {
+"la": "Lectio i.",
+"en": "Lesson 1"
+}
+},
+{
+"prayer": {
+"la": "Si igitur praeputium justitias legis custodiat: nonne praeputium illius in circuncisionem reputabitur, et judicabit quod ex natura est praeputium, legem consummans, te qui per litteram et circuncisionem praevaricator legis es? Non enim qui in manifesto Judeus est, neque quae in manifesto in carne est circuncisio: sed qui in abscondito Judeus est, et circuncisio cordis in spiritu non littera: cujus laus non ex hominibus, sed ex Deo est.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "If then the uncircumcised keep the justices of the law, shall not his uncircumcision be counted for circumcision? And shall not that which by nature is uncircumcision, if it fulfil the law, judge thee, who by the letter and circumcision art a transgressor of the law? For it is not he who is a Jew outwardly, nor is that circumcision which is outwardly in the flesh: but he is a Jew who is one inwardly, and the circumcision is that of the heart, in the spirit, not in the letter: whose praise is not of men, but of God.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Auribus percipe, Domine, lachrymas meas, ne sileas a me: remitte michi. Quoniam incola ego sum apud te et peregrinus.\n℣. Dixi custodiam vias meas ut non delinquam in lingua mea.\n℟. Quoniam incola ego sum apud te et peregrinus.",
+"en": "℟. Give ear, O Lord, to my tears; be not silent to me: forgive me. For I am a sojourner with thee, and a stranger.\n℣. I said: I will take heed to my ways, that I sin not with my tongue.\n℟. For I am a sojourner with thee, and a stranger."
+}
+},
+{
+"h": {
+"la": "Lectio ii.",
+"en": "Lesson 2"
+}
+},
+{
+"prayer": {
+"la": "Quid ergo amplius est Judeo, aut quae utilitas circuncisionis? Multum per omnem modum. Primum quidem, quia credita sunt illis eloquia Dei. Quid enim si quidam eorum non crediderunt? Nunquid incredulitas illorum fidem Dei evacuavit? Absit. Est autem Deus verax, omnis autem homo mendax, sicut scriptum est, Ut justificeris in sermonibus tuis: et vincas cum judicaris.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "What advantage then hath the Jew, or what is the profit of circumcision? Much every way. First indeed, because the words of God were committed to them. For what if some of them have not believed? shall their unbelief make the faith of God without effect? God forbid. But God is true; and every man a liar, as it is written, That thou mayest be justified in thy words, and mayest overcome when thou art judged.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Statuit Dominus supra petram pedes meos: et direxit gressus meos Deus meus. Et immisit in os meum canticum novum.\n℣. Expectans expectavi Dominum: et respexit me.\n℟. Et immisit in os meum canticum novum.",
+"en": "℟. The Lord hath set my feet upon a rock, and my God hath directed my steps. And he hath put a new canticle into my mouth.\n℣. With expectation I have waited for the Lord, and he had regard to me.\n℟. And he hath put a new canticle into my mouth."
+}
+},
+{
+"h": {
+"la": "Lectio iii.",
+"en": "Lesson 3"
+}
+},
+{
+"prayer": {
+"la": "Si autem iniquitas nostra justiciam Dei commendat, quid dicemus? Nunquid iniquus Deus est qui infert iram? Secundum hominem dico. Absit. Alioquin, quomodo judicabit Deus hunc mundum? Si enim veritas Dei in meo mendacio abundavit in gloriam ipsius: quid adhuc et ego tanquam peccator judicor; et non sicut blasphemamur, et sicut aiunt quidam nos dicere, Faciamus mala ut veniant bona? Quorum damnatio justa est.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "But if our injustice commend the justice of God, what shall we say? Is God unjust, who executeth wrath? (I speak according to man.) God forbid: otherwise how shall God judge this world? For if the truth of God hath more abounded through my lie unto his glory, why am I also yet judged as a sinner? And not rather (as we are slandered, and as some affirm that we say) let us do evil, that there may come good? Whose damnation is just.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Ego dixi, Domine, miserere mei. Sana animam meam quia peccavi tibi.\n℣. Domine, ne in ira tua arguas me, neque in furore tuo corripias me.\n℟. Sana animam meam quia peccavi tibi.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Sana animam meam quia peccavi tibi.",
+"en": "℟. I said: Lord, be merciful unto me. Heal my soul, for I have sinned against thee.\n℣. Deliver me from all mine iniquities, O Lord.\n℟. Heal my soul, for I have sinned against thee.\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost.\n℟. Heal my soul, for I have sinned against thee."
 }
 },
 {
@@ -1941,7 +2226,66 @@ export const SARUM_MATINS = [
 },
 {
 "rubric": {
-"en": "Then the Lord’s Prayer, the absolution, and three lessons with their responsories of the weekday, from the Proper of the season (fasc. I; not yet in this app)."
+"en": "The lessons and responsories below are those of the first week after the octave of the Epiphany (fasc. I, cols. ccccvii–ccccxxxiv), when the Epistle to the Romans is begun. In the following weeks the Epistles of Paul are read on in order; those weeks and the other seasons are not yet in this app. English of the lessons: Douay-Rheims where Divinum Officium has it, otherwise our own; of the responsories: Divinum Officium where the Roman Breviary has the same responsory, otherwise our own."
+}
+},
+{
+"rubric": {
+"en": "The Lord’s Prayer; the reader asks the blessing (Jube, domne, benedicere) and receives it before each lesson (the absolution and blessings are not printed here; check)."
+}
+},
+{
+"h": {
+"la": "Lectio i.",
+"en": "Lesson 1"
+}
+},
+{
+"prayer": {
+"la": "Quid igitur? Praecellimus eos? Nequaquam. Causati enim sumus Judeos atque Grecos omnes sub peccato esse, sicut scriptum est: quia non est justus quisquam; non est intelligens; non est requirens Deum. Omnes declinaverunt simul inutiles facti sunt: non est qui faciat bonum, non est usque ad unum. Sepulchrum patens est guttur eorum, linguis suis dolose agebant: venenum aspidum sub labiis eorum. Quorum os maledictione et amaritudine plenum est: veloces pedes eorum ad effundendum sanguinem. Contritio et infelicitas in viis eorum, et viam pacis non cognoverunt: non est timor Dei ante oculos eorum.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "What then? Do we excel them? No, not so. For we have charged both Jews and Greeks that they are all under sin, as it is written: There is not any man just; there is none that understandeth; there is none that seeketh after God. All have turned out of the way, they are become unprofitable together: there is none that doth good, there is not so much as one. Their throat is an open sepulchre; with their tongues they have dealt deceitfully: the venom of asps is under their lips. Whose mouth is full of cursing and bitterness: their feet swift to shed blood. Destruction and misery are in their ways, and the way of peace they have not known: there is no fear of God before their eyes.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Ne perdideris me, Domine, cum iniquitatibus meis. Neque in finem iratus reserves mala mea.\n℣. Miserere mei, Deus, miserere mei: quoniam in te confidit anima mea.\n℟. Neque in finem iratus reserves mala mea.",
+"en": "℟. Destroy me not, O Lord, with my iniquities, nor, being angry for ever, reserve my evils.\n℣. Have mercy on me, O God, have mercy on me: for my soul trusteth in thee.\n℟. Nor, being angry for ever, reserve my evils."
+}
+},
+{
+"h": {
+"la": "Lectio ii.",
+"en": "Lesson 2"
+}
+},
+{
+"prayer": {
+"la": "Scimus autem quoniam quaecunque lex loquitur, his qui in lege sunt loquitur, ut omne os obstruatur, et fiat subditus omnis mundus Deo: quia ex operibus legis non justificabitur omnis caro coram illo. Per legem enim cognitio peccati. Nunc autem sine lege justicia Dei manifestata est: testificata a lege et prophetis.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "Now we know, that what things soever the law speaketh, it speaketh to them that are in the law; that every mouth may be stopped, and all the world may be made subject to God. Because by the works of the law no flesh shall be justified before him. For by the law is the knowledge of sin. But now without the law the justice of God is made manifest, being witnessed by the law and the prophets.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Paratum cor meum, Deus, paratum cor meum. Cantabo et psalmum dicam Domino.\n℣. Exurge gloria mea: exurge psalterium et cythara, exurgam diluculo.\n℟. Cantabo et psalmum dicam Domino.",
+"en": "℟. My heart is ready, O God, my heart is ready. I will sing and give praise to the Lord.\n℣. Awake up, my glory, awake, psaltery and harp! I will awake early.\n℟. I will sing and give praise to the Lord."
+}
+},
+{
+"h": {
+"la": "Lectio iii.",
+"en": "Lesson 3"
+}
+},
+{
+"prayer": {
+"la": "Justitia autem Dei est per fidem Jesu Christi in omnes et super omnes qui credunt in eum. Non enim est distinctio. Omnes enim peccaverunt, et egent gloria Dei: justificati gratis per gratiam ipsius, per redemptionem quae est in Christo Jesu, quem proposuit Deus propiciatorem per fidem in sanguine ipsius, ad ostensionem justiciae suae, propter remissionem praecedentium delictorum in sustentatione Dei ad ostensionem justitiae ejus in hoc tempore: ut sit ipse justus, et justificans eum qui ex fide est Jesu Christi.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "Even the justice of God, by faith of Jesus Christ, unto all and upon all them that believe in him: for there is no distinction: For all have sinned, and do need the glory of God. Being justified freely by his grace, through the redemption, that is in Christ Jesus, Whom God hath proposed to be a propitiation, through faith in his blood, to the shewing of his justice, for the remission of former sins, Through the forbearance of God, for the shewing of his justice in this time; that he himself may be just, and the justifier of him, who is of the faith of Jesus Christ.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Adjutor meus, tibi psallam, quia Deus susceptor meus es. Deus meus misericordia mea.\n℣. Eripe me de inimicis meis, Deus meus: et ab insurgentibus in me libera me.\n℟. Deus meus misericordia mea.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Deus meus misericordia mea.",
+"en": "℟. Unto thee, O my Strength, will I sing, for God is my defence, The God of my mercy.\n℣. I will be glad and rejoice in thee, I will sing praise to thy Name, O Thou Most High.\n℟. The God of my mercy.\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost.\n℟. The God of my mercy."
 }
 },
 {
@@ -2349,7 +2693,66 @@ export const SARUM_MATINS = [
 },
 {
 "rubric": {
-"en": "Then the Lord’s Prayer, the absolution, and three lessons with their responsories of the weekday, from the Proper of the season (fasc. I; not yet in this app)."
+"en": "The lessons and responsories below are those of the first week after the octave of the Epiphany (fasc. I, cols. ccccvii–ccccxxxiv), when the Epistle to the Romans is begun. In the following weeks the Epistles of Paul are read on in order; those weeks and the other seasons are not yet in this app. English of the lessons: Douay-Rheims where Divinum Officium has it, otherwise our own; of the responsories: Divinum Officium where the Roman Breviary has the same responsory, otherwise our own."
+}
+},
+{
+"rubric": {
+"en": "The Lord’s Prayer; the reader asks the blessing (Jube, domne, benedicere) and receives it before each lesson (the absolution and blessings are not printed here; check)."
+}
+},
+{
+"h": {
+"la": "Lectio i.",
+"en": "Lesson 1"
+}
+},
+{
+"prayer": {
+"la": "Ubi est ergo gloriatio tua? Exclusa est. Per quam legem? Factorum? Non: sed per legem fidei. Arbitramur enim justificari hominem per fidem, sine operibus legis. An Judeorum Deus tantum? Nonne et gentium? Immo et gentium. Quoniam quidem unus est Deus qui justificat circuncisionem ex fide: et praeputium per fidem.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "Where is then thy boasting? It is excluded. By what law? Of works? No, but by the law of faith. For we account a man to be justified by faith, without the works of the law. Is he the God of the Jews only? Is he not also of the Gentiles? Yes, of the Gentiles also. For it is one God, that justifieth circumcision by faith, and uncircumcision through faith.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Deus, in te speravi, Domine: non confundar in aeternum. In tua justitia libera me et eripe me.\n℣. Esto michi in Deum protectorem, et in locum munitum, ut salvum me facias.\n℟. In tua justitia libera me et eripe me.",
+"en": "℟. In thee, O Lord God, have I hoped, let me never be confounded. In thy justice deliver me, and rescue me.\n℣. Be thou unto me a God, a protector, and a place of strength, that thou mayest make me safe.\n℟. In thy justice deliver me, and rescue me."
+}
+},
+{
+"h": {
+"la": "Lectio ii.",
+"en": "Lesson 2"
+}
+},
+{
+"prayer": {
+"la": "Legem ergo destruimus per fidem? Absit: sed et legem statuimus. Quid ergo dicemus invenisse Abraham patrem nostrum secundum carnem? Si enim Abraham ex operibus legis justificatus est: habet gloriam, sed non apud Deum. Quid enim scriptura dicit? Credidit Abraham Deo: et reputatum est ei ad justitiam.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "Do we, then, destroy the law through faith? God forbid: but we establish the law. What shall we say then that Abraham hath found, who is our father according to the flesh. For if Abraham were justified by works, he hath whereof to glory, but not before God. For what saith the scripture? Abraham believed God, and it was reputed to him unto justice.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Repleatur os meum laude, ut hymnum dicam gloriae tuae: tota die magnificentiae tuae, noli me projicere in tempore senectutis. Cum defecerit virtus mea, Deus, ne derelinquas me.\n℣. Gaudebunt labia mea cum cantavero tibi: et anima mea quam redemisti.\n℟. Cum defecerit virtus mea, Deus, ne derelinquas me.",
+"en": "℟. Let my mouth be filled with praise, that I may sing thy glory, thy greatness all the day long: cast me not off in the time of old age. When my strength shall fail, O God, forsake me not.\n℣. My lips shall rejoice when I sing to thee, and my soul which thou hast redeemed.\n℟. When my strength shall fail, O God, forsake me not."
+}
+},
+{
+"h": {
+"la": "Lectio iii.",
+"en": "Lesson 3"
+}
+},
+{
+"prayer": {
+"la": "Ei autem qui operatur, merces non imputatur secundum gratiam: sed secundum debitum. Ei vero qui non operatur, credenti autem in eum qui justificat impium, reputatur fides ejus ad justitiam, secundum propositum gratiae Dei: sicut et David dicit beatitudinem hominis cui Deus accepto fert justitiam sine operibus, Beati quorum remissae sunt iniquitates: et quorum tecta sunt peccata. Beatus vir cui non imputavit Dominus peccatum. Beatitudo ergo haec in circuncisione tantum manet: an etiam in praeputio? Dicimus enim quia reputata est Abrahae fides ad justitiam. Quomodo ergo reputata est? In circuncisione an in praeputio? Non in circuncisione: sed in praeputio.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "Now to him that worketh, the reward is not reckoned according to grace, but according to debt. But to him that worketh not, yet believeth in him that justifieth the ungodly, his faith is reputed to justice, according to the purpose of the grace of God. As David also termeth the blessedness of a man, to whom God reputeth justice without works: Blessed are they whose iniquities are forgiven, and whose sins are covered. Blessed is the man to whom the Lord hath not imputed sin. This blessedness then, doth it remain in the circumcision only, or in the uncircumcision also? For we say that unto Abraham faith was reputed to justice. How then was it reputed? When he was in circumcision, or in uncircumcision? Not in circumcision, but in uncircumcision.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Gaudebunt labia mea dum cantavero tibi. Et anima mea quam redemisti, Domine.\n℣. Sed et lingua mea meditabitur justitiam tuam tota die laudem tuam.\n℟. Et anima mea quam redemisti, Domine.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Et anima mea quam redemisti, Domine.",
+"en": "℟. My lips shall rejoice when I sing to thee, and my soul, which thou hast redeemed, O Lord.\n℣. And my tongue also shall meditate on thy justice, thy praise all the day long.\n℟. And my soul, which thou hast redeemed, O Lord.\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost.\n℟. And my soul, which thou hast redeemed, O Lord."
 }
 },
 {
@@ -2757,7 +3160,66 @@ export const SARUM_MATINS = [
 },
 {
 "rubric": {
-"en": "Then the Lord’s Prayer, the absolution, and three lessons with their responsories of the weekday, from the Proper of the season (fasc. I; not yet in this app)."
+"en": "The lessons and responsories below are those of the first week after the octave of the Epiphany (fasc. I, cols. ccccvii–ccccxxxiv), when the Epistle to the Romans is begun. In the following weeks the Epistles of Paul are read on in order; those weeks and the other seasons are not yet in this app. English of the lessons: Douay-Rheims where Divinum Officium has it, otherwise our own; of the responsories: Divinum Officium where the Roman Breviary has the same responsory, otherwise our own."
+}
+},
+{
+"rubric": {
+"en": "The Lord’s Prayer; the reader asks the blessing (Jube, domne, benedicere) and receives it before each lesson (the absolution and blessings are not printed here; check)."
+}
+},
+{
+"h": {
+"la": "Lectio i.",
+"en": "Lesson 1"
+}
+},
+{
+"prayer": {
+"la": "Et signum accepit circuncisionis, signaculum justitiae fidei quae est in praeputio: ut sit pater omnium credentium per praeputium, ut reputetur et illis ad justiciam: et sit pater circuncisionis, non his tantum qui sunt ex circuncisione, sed et his qui sectantur vestigia fidei quae est in praeputio patris nostri Abrahae.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "And he received the sign of circumcision, a seal of the justice of the faith, which he had, being uncircumcised; that he might be the father of all them that believe, being uncircumcised, that unto them also it may be reputed to justice: And might be the father of circumcision; not to them only, that are of the circumcision, but to them also that follow the steps of the faithful, that is in the uncircumcision of our father Abraham.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Confitebor tibi, Domine Deus, in toto corde meo, et honorificabo nomen tuum in aeternum. Quia misericordia tua, Domine, magna est super me.\n℣. Et eripuisti animam meam ex inferno inferiori.\n℟. Quia misericordia tua, Domine, magna est super me.",
+"en": "℟. I will praise thee, O Lord my God, with all my heart, and I will glorify thy Name for evermore. For great is thy mercy, O Lord, toward me.\n℣. Thou art my God, and I will praise thee; Thou art my God, and I will exalt thee.\n℟. For great is thy mercy, O Lord, toward me."
+}
+},
+{
+"h": {
+"la": "Lectio ii.",
+"en": "Lesson 2"
+}
+},
+{
+"prayer": {
+"la": "Non enim per legem promissio Abrahae, aut semini ejus, ut heres esset mundi: sed per justitiam fidei. Si enim qui ex lege heredes sunt: exinanita est fides, abolita est promissio. Lex enim: iram operatur. Ubi enim non est lex: nec praevaricatio.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "For not through the law was the promise to Abraham, or to his seed, that he should be heir of the world; but through the justice of faith. For if they who are of the law be heirs, faith is made void, the promise is made of no effect. For the law worketh wrath. For where there is no law, neither is there transgression.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Misericordia tua, Domine, magna est super me. Et liberasti animam meam ex inferno inferiori.\n℣. Deus, iniqui insurrexerunt in me, et fortes quaesierunt animam meam.\n℟. Et liberasti animam meam ex inferno inferiori.",
+"en": "℟. Great, O Lord, is thy mercy toward me. And Thou hast delivered my soul from the lowest hell.\n℣. In the day of my trouble I called upon thee, for Thou hast heard me.\n℟. And Thou hast delivered my soul from the lowest hell."
+}
+},
+{
+"h": {
+"la": "Lectio iii.",
+"en": "Lesson 3"
+}
+},
+{
+"prayer": {
+"la": "Ideo ex fide: ut secundum gratiam firma sit promissio omni semini. Non ei qui ex lege est solum, sed et ei qui ex fide est Abrahae, qui est pater omnium nostrum: sicut scriptum est, quia patrem multarum gentium posui te ante Deum; cui credidisti, qui vivificat mortuos, et vocat ea quae non sunt tanquam ea quae sunt.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "Therefore is it of faith, that according to grace the promise might be firm to all the seed; not to that only which is of the law, but to that also which is of the faith of Abraham, who is the father of us all, As it is written: I have made thee a father of many nations, before God, whom he believed, who quickeneth the dead; and calleth those things that are not, as those that are.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Factus est michi Dominus in refugium. Et Deus meus in auxilium spei meae.\n℣. Deus ultionum Dominus, Deus ultionum libere egit.\n℟. Et Deus meus in auxilium spei meae.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Et Deus meus in auxilium spei meae.",
+"en": "℟. The Lord is become my refuge, and my God the help of my hope.\n℣. The Lord is the God to whom revenge belongeth: the God of revenge hath acted freely.\n℟. And my God the help of my hope.\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost.\n℟. And my God the help of my hope."
 }
 },
 {
@@ -3165,7 +3627,66 @@ export const SARUM_MATINS = [
 },
 {
 "rubric": {
-"en": "Then the Lord’s Prayer, the absolution, and three lessons with their responsories of the weekday, from the Proper of the season (fasc. I; not yet in this app)."
+"en": "The lessons and responsories below are those of the first week after the octave of the Epiphany (fasc. I, cols. ccccvii–ccccxxxiv), when the Epistle to the Romans is begun. In the following weeks the Epistles of Paul are read on in order; those weeks and the other seasons are not yet in this app. English of the lessons: Douay-Rheims where Divinum Officium has it, otherwise our own; of the responsories: Divinum Officium where the Roman Breviary has the same responsory, otherwise our own."
+}
+},
+{
+"rubric": {
+"en": "The Lord’s Prayer; the reader asks the blessing (Jube, domne, benedicere) and receives it before each lesson (the absolution and blessings are not printed here; check)."
+}
+},
+{
+"h": {
+"la": "Lectio i.",
+"en": "Lesson 1"
+}
+},
+{
+"prayer": {
+"la": "Qui contra spem in spem credidit ut fieret pater multarum gentium: secundum quod dictum est ei, Sic erit semen tuum, sicut stellae caeli et arena maris. Et non est infirmatus in fide, nec consideravit corpus suum emortuum, cum jam fere centum esset annorum: et emortuam vulvam Sarae.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "Who against hope believed in hope, that he might be made the father of many nations, according to that which was said to him: So shall thy seed be, as the stars of heaven and the sand of the sea. And he was not weak in faith, neither did he consider his own body now dead, whereas he was almost a hundred years old, nor the dead womb of Sara.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Misericordiam et judicium cantabo tibi, Domine. Psallam et intelligam in via immaculata quando venies ad me.\n℣. Perambulabam in innocentia cordis mei: in medio domus meae.\n℟. Psallam et intelligam in via immaculata quando venies ad me.",
+"en": "℟. Mercy and judgment I will sing to thee, O Lord: I will sing, and I will understand in the unspotted way, when thou shalt come to me.\n℣. I walked in the innocence of my heart, in the midst of my house.\n℟. I will sing, and I will understand in the unspotted way, when thou shalt come to me."
+}
+},
+{
+"h": {
+"la": "Lectio ii.",
+"en": "Lesson 2"
+}
+},
+{
+"prayer": {
+"la": "In repromissione etiam Dei non haesitavit diffidentia, sed confortatus est fide dans gloriam Deo: plenissime sciens quia quaecunque promisit Deus potens est et facere. Ideo et reputatum est illi ad justitiam. Non est autem scriptum tantum propter ipsum, quia reputatum est illi ad justitiam: sed et propter nos quibus reputabitur credentibus in eum, qui suscitavit Dominum nostrum Jesum Christum a mortuis, qui traditus est propter delicta nostra, et resurrexit propter justificationem nostram.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "In the promise also of God he staggered not by distrust, but was strengthened in faith, giving glory to God: most fully knowing that whatsoever he has promised, he is able also to perform. And therefore it was reputed to him unto justice. Now it is not written only for him, that it was reputed to him unto justice, but also for us, to whom it shall be reputed, if we believe in him who raised up Jesus Christ our Lord from the dead, who was delivered up for our sins, and rose again for our justification.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Domine, exaudi orationem meam, et clamor meus ad te veniat. Quia non spernis, Deus, preces pauperum.\n℣. De profundis clamavi ad te, Domine: Domine, exaudi vocem meam.\n℟. Quia non spernis, Deus, preces pauperum.",
+"en": "℟. Hear my prayer, O Lord, and let my crying come unto thee. For thou wilt not despise, O God, the prayer of the destitute\n℣. O let thine ears consider well the voice of my complaint\n℟. For thou wilt not despise, O God, the prayer of the destitute"
+}
+},
+{
+"h": {
+"la": "Lectio iii.",
+"en": "Lesson 3"
+}
+},
+{
+"prayer": {
+"la": "Justificati ergo ex fide pacem habeamus ad Deum per Dominum nostrum Jesum Christum: per quem accessum habemus per fidem in gratiam istam et in qua stamus, et gloriamur in spe gloriae filiorum Dei. Non solum autem, sed et gloriamur in tribulationibus: scientes quod tribulatio patientiam operatur, patientia autem probationem, probatio vero spem. Spes autem non confundit: quia charitas Dei diffusa est in cordibus nostris, per Spiritum Sanctum qui datus est nobis.\nTu autem, Domine, miserere nostri.\n℟. Deo gratias.",
+"en": "Being justified therefore by faith, let us have peace with God, through our Lord Jesus Christ: By whom also we have access through faith into this grace, wherein we stand, and glory in the hope of the glory of the sons of God. And not only so; but we glory also in tribulations, knowing that tribulation worketh patience; And patience trial; and trial hope; And hope confoundeth not: because the charity of God is poured forth in our hearts, by the Holy Ghost, who is given to us.\nBut thou, O Lord, have mercy on us.\n℟. Thanks be to God."
+}
+},
+{
+"prayer": {
+"la": "℟. Velociter exaudi me, Domine. Quia defecerunt sicut fumus dies mei.\n℣. Dies mei sicut umbra declinaverunt et ego sicut fenum arui.\n℟. Quia defecerunt sicut fumus dies mei.\n℣. Gloria Patri, et Filio, et Spiritui Sancto.\n℟. Quia defecerunt sicut fumus dies mei.",
+"en": "℟. Haste thee to hear me, O Lord. For my days are consumed away like smoke:\n℣. My days have declined like a shadow, and I am withered like grass.\n℟. For my days are consumed away like smoke:\n℣. Glory be to the Father, and to the Son, and to the Holy Ghost.\n℟. For my days are consumed away like smoke:"
 }
 },
 {

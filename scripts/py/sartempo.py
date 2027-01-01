@@ -1,0 +1,91 @@
+"""The Matins lessons and responsories of the Sarum Temporale (Advent to the Dedication), from Procter and
+Wordsworth's Breviarium ad usum Sarum, fasc. I (1882; archive.org scan text, not proofread).
+Reads scripts/py/sartempo-data.json (made once from the scan: lessons found by their numbers, responsories
+after them). English: scripture lessons from Douay-Rheims (the Vulgate verses that match the Latin), homilies
+and responsories from Divinum Officium where its Latin is the same text; the rest is our own translation.
+Also reads scripts/py/sarlv-data.json: the proper antiphons, chapters, hymns, versicles and collects of Lauds and
+Vespers, from the same scan (sections found by their headings, office names from the page heads). English: Divinum
+Officium where its Latin is the same text, Douay-Rheims wording for scripture, our own translation for the rest.
+And scripts/py/sarsanct-data.json and sarsanct-lessons.json: the collects and the Matins lessons (Latin) of the Proper of the Saints (fasc. III, 1886), in the book's order
+(St Andrew to St Saturninus), each under the saint it names; English as above.
+Writes web/sarum/sar-mat-<season>.json, sar-lv-<season>.json, sar-sanct-lessons.json and sar-sanct-collects.json (loaded when opened) and web/js/rites/sarum-tempo.js (the menu).
+Usage: python3 -I -B scripts/py/sartempo.py"""
+import json, os
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+NOTE = {'rubric': {'en': 'The lessons and responsories of Matins in the Proper of the Season, from the scan of the 1531 Breviary '
+                   '(Procter and Wordsworth, fasc. I, 1882), not yet proofread: check numbers, names and gaps against the book. '
+                   'Where an office shows only some lessons, the others were not found in the scan. English: Douay-Rheims for '
+                   'the scripture lessons (the matching verses: check where a lesson starts or ends inside a verse), Divinum '
+                   'Officium for homilies and responsories with the same Latin, our own translation for the rest. Where the scan '
+                   'was garbled, the Latin was mended from the Vulgate or the Father\'s own text: check against the page images. '
+                   'The psalms and the rest of Matins: see “In Dominicis diebus ad Matutinas” and the weekdays in this menu.'}}
+
+LVNOTE = {'rubric': {'en': 'The proper antiphons, chapters, hymns, versicles and collects of Lauds and Vespers in the Proper of '
+                     'the Season, from the scan of the 1531 Breviary (Procter and Wordsworth, fasc. I, 1882), not yet proofread. '
+                     'The office names come from the page heads of the book, so a heading can name the page rather than the day: '
+                     'check against the page images. Psalms, and texts the book gives by first words only, are listed in English '
+                     'notes: see the Psalter (“Ad Vesperas” and “Ad Laudes” in this menu) or the place named. Latin rubrics are left '
+                     'out. English: Divinum Officium where its Latin is the same text, Douay-Rheims for most chapters, our own '
+                     'translation for the rest (hymns in plain prose).'}}
+SLNOTE = {'rubric': {'en': 'The Matins lessons of the Proper of the Saints, in the order of the book (St Andrew to St Saturninus), '
+                     'from the scan of the 1531 Breviary (Procter and Wordsworth, fasc. III, 1886), not yet proofread; Latin only '
+                     'for now (mostly the legends of the saints, which the Roman books do not have). The saint over each set of '
+                     'lessons was read from the lessons themselves; where it says “check the name”, it is a guess from the order '
+                     'of the book. Lessons the book gives by first words only, and the responsories, are not shown. Check numbers, '
+                     'names and gaps against the page images.'}}
+SCNOTE = {'rubric': {'en': 'The collects of the Proper of the Saints, in the order of the book (from St Andrew, 30 November, to '
+                     'St Saturninus, 29 November), from the scan of the 1531 Breviary (Procter and Wordsworth, fasc. III, 1886), not '
+                     'yet proofread. The saint named under each collect was read from the collect itself: check against the page '
+                     'images. Feasts whose collect the book takes from the Common, or gives by first words only, are not listed. '
+                     'English: Divinum Officium where its Latin is the same prayer, our own translation for the rest.'}}
+def main():
+    data = json.load(open(f'{ROOT}/scripts/py/sartempo-data.json', encoding='utf-8'))
+    menu = []
+    for s in data:
+        body = [NOTE]
+        for o in s['offices']:
+            body.append({'h': {'la': o['la'], 'en': o['en']}})
+            body.extend(o['blocks'])
+        pid = f"sar-mat-{s['key']}"
+        with open(f'{ROOT}/web/sarum/{pid}.json', 'w', encoding='utf-8') as f:
+            json.dump(body, f, ensure_ascii=False, separators=(',', ':'))
+        menu.append(f"  ['{pid}', {json.dumps({'la': s['la'], 'en': s['en']}, ensure_ascii=False)}, L('{pid}')],")
+    lv = json.load(open(f'{ROOT}/scripts/py/sarlv-data.json', encoding='utf-8'))
+    for s in lv:
+        body = [LVNOTE]
+        for o in s['sections']:
+            body.append({'h': {'la': o['la'], 'en': o['en']}})
+            body.extend(o['blocks'])
+        pid = f"sar-lv-{s['key']}"
+        with open(f'{ROOT}/web/sarum/{pid}.json', 'w', encoding='utf-8') as f:
+            json.dump(body, f, ensure_ascii=False, separators=(',', ':'))
+        menu.append(f"  ['{pid}', {json.dumps({'la': s['la'], 'en': s['en']}, ensure_ascii=False)}, L('{pid}')],")
+    sc = json.load(open(f'{ROOT}/scripts/py/sarsanct-data.json', encoding='utf-8'))
+    body = [SCNOTE]
+    for o in sc:
+        body.append({'h': {'la': o['la_h'], 'en': o['en_h']}})
+        body.append({'prayer': {'la': 'Oratio. ' + o['la'], 'en': 'Collect. ' + o['en']}})
+    with open(f'{ROOT}/web/sarum/sar-sanct-collects.json', 'w', encoding='utf-8') as f:
+        json.dump(body, f, ensure_ascii=False, separators=(',', ':'))
+    sl = json.load(open(f'{ROOT}/scripts/py/sarsanct-lessons.json', encoding='utf-8'))
+    body = [SLNOTE]
+    R = ['', 'i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix']
+    for o in sl:
+        body.append({'h': {'la': o['la_h'], 'en': o['en_h']}})
+        for x in o['les']:
+            body.append({'h': {'la': f"Lectio {R[x['n']]}.", 'en': f"Lesson {x['n']}"}})
+            body.append({'prayer': {'la': x['la'], 'en': x['en']} if x['en'] else {'la': x['la'], 'nt': True}})
+    with open(f'{ROOT}/web/sarum/sar-sanct-lessons.json', 'w', encoding='utf-8') as f:
+        json.dump(body, f, ensure_ascii=False, separators=(',', ':'))
+    sanct = "  ['sar-sanct-lessons', {la: 'Lectiones Sanctorum ad Matutinas', en: 'Matins lessons of the saints (Latin)'}, L('sar-sanct-lessons')],\n"
+    sanct += "  ['sar-sanct-collects', {la: 'Orationes Sanctorum', en: 'Collects of the saints'}, L('sar-sanct-collects')],"
+    js = ('// The Matins lessons and responsories, and the Lauds and Vespers propers, of the Sarum Proper of the Season: see scripts/py/sartempo.py.\n'
+          '// Each season is in web/sarum/<id>.json and is loaded when it is opened. Generated file: do not edit by hand.\n'
+          "const L = (id) => () => fetch(`sarum/${id}.json`).then((r) => r.json());\n"
+          'export const SARUM_TEMPO = [\n' + '\n'.join(menu) + '\n];\n'
+          'export const SARUM_SANCT = [\n' + sanct + '\n];\n')
+    open(f'{ROOT}/web/js/rites/sarum-tempo.js', 'w', encoding='utf-8').write(js)
+    print(len(data), 'seasons', sum(len(s['offices']) for s in data), 'offices;', sum(len(s['sections']) for s in lv), 'Lauds and Vespers sections')
+
+if __name__ == '__main__':
+    main()

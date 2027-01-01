@@ -1,0 +1,32 @@
+# Sarum plan: progress and next step
+
+The plan is reports/sarum/PLAN.md (written by another assistant, Dec 2026), with its two lists
+plan-app-audit.csv and plan-sources.csv. This file says what is done, so a later session can
+carry on without repeating work. Make the inventory again with `node scripts/sarum-inventory.mjs`.
+
+## Source rules of this project (they come before the plan)
+- Latin may come from any source, Renwick's (sarum-chant.ca, McMaster) included.
+- English may come only from our own translation, Divinum Officium, Douay-Rheims or
+  public-domain books (Warren 1911–13, Procter & Wordsworth's Latin, Dickinson's Latin).
+- Renwick's English (scholarly and performing), the Experience of Worship booklets and other
+  modern English are for checking order and coverage only. Never copy their English.
+
+## Stage 0: baseline (1 Jan 2027) — done
+- Branch ccr-e654eeb0-cndvf1. The plan looked at main at 32b1155; this branch is well ahead of it.
+- reports/sarum/baseline.csv: 454 entries now (the plan listed 431). All 431 of the plan's entries are
+  still here. 23 are new since the plan: the season Matins lessons and responsories (sar-mat-*, 10),
+  the season Lauds and Vespers texts (sar-lv-*, 10), the saints' lessons and collects
+  (sar-sanct-lessons, sar-sanct-collects) and the memoriae. So the plan's step 2B ("the changing
+  Office of Time") is already partly done.
+- sar-73, 81, 109, 114 are exact copies of sar-72, 80, 108, 113 and nothing links to them. Kept, as the plan says.
+- The "Loading" the plan saw was a real bug: the Little Office files were left out of the published
+  site's bundle. Fixed 1 Jan 2027 (ROADMAP), with a test.
+- All the plan's main source sites answer from this container (sarum-chant.ca, macsphere.mcmaster.ca,
+  experienceofworship.org.uk, archive.org).
+
+## Next (Stage 1: the pilot items of plan §6A), in this order
+1. DONE 1 Jan 2027: sar-0 block 1 ("tris,"). The Dickinson copy on archive.org has no Sunday blessing of water; the opening was restored from Henderson's Processional (1882) pp. 3–4 (corrections.jsonl). Dickinson's text: .work is not used; the OCR is fetched to the scratchpad from archive.org missaleadusumin00cathgoog_djvu.txt when needed.
+2. DONE 1 Jan 2027: sar-80 block 1 and sar-113 blocks 1 and 3, checked against Dickinson (corrections.jsonl). "meo" was "nec": no negative was lost.
+3. Cut sar-253, 259, 384, 415 at their inner headings (anchors, not new files).
+4. The Lady Masses sar-339–342, 350: follow the printed cross-references.
+5. Then plan §7C stage 2: the Office of Advent I and its Monday, from P&W I and Renwick's Latin B-01.

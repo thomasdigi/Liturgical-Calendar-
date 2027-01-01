@@ -280,7 +280,7 @@ def lauds_feria(key, la, en, mis, dayps, deus, cant, laud, hymn, ben):
     h.P(*PRECES_FERIALES)
     h.R('Then Psalm 50, Miserere mei Deus, is said whole, without chant, with Gloria Patri and Sicut erat. When the psalm is finished the priest alone rises and goes to the step of the choir, and says these versicles:')
     h.P(*PRECES_END)
-    h.R('Then the prayer of the day: on a weekday the collect of the Sunday before, as in the Mass (Rite → Sarum → Mass). Then the memorials: of the Cross, of Our Lady and of All Saints (from the day after Trinity to Advent; from the octave of the Epiphany to the Purification and after it, of Our Lady and All Saints). The book gives these memorials after Monday Lauds (fasc. II, pp. 89–95; not yet in this app).')
+    h.R('Then the prayer of the day: on a weekday the collect of the Sunday before, as in the Mass (Rite → Sarum → Mass). Then the memorials: of the Cross, of Our Lady and of All Saints (from the day after Trinity to Advent; from the octave of the Epiphany to the Purification and after it, of Our Lady and All Saints). The book gives these memorials after Monday Lauds (fasc. II, pp. 89–95: see “The common memorials” in this menu).')
     return ['laudes-' + key, {'la': la, 'en': en}, h.o]
 
 
@@ -352,7 +352,7 @@ def prime(sunday):
         '℣. Bless the Lord, O my soul.\n℟. And let all that is within me bless his holy name.\n℣. Bless the Lord, O my soul.\n℟. And never forget all he has done for you.\n'
         '℣. Who forgives all your iniquities.\n℟. Who heals all your diseases.\n℣. Who redeems your life from destruction.\n℟. Who crowns you with mercy and compassion.\n'
         '℣. Who satisfies your desire with good things.\n℟. Your youth shall be renewed like the eagle’s.')
-    h.R('Then the Confiteor, Misereatur and the absolution, as at Compline (not yet given there in this app: check). Then:')
+    h.R('Then the Confiteor, Misereatur and the absolution, as at Compline (Rite → Sarum → Office → Compline). Then:')
     p = ('℣. Deus, tu conversus vivificabis nos.\n℟. Et plebs tua lætabitur in te.\n℣. Ostende nobis, Domine, misericordiam tuam.\n℟. Et salutare tuum da nobis.\n'
          '℣. Dignare, Domine, die isto.\n℟. Sine peccato nos custodire.\n℣. Miserere nostri, Domine.\n℟. Miserere nostri.\n'
          '℣. Fiat misericordia tua, Domine, super nos.\n℟. Quemadmodum speravimus in te.\n',
@@ -444,9 +444,108 @@ def little(key, la, en, hymn, parts, sun, fer, adv):
     h.R('Then (check: the end of the Hour is not printed here): Dominus vobiscum, Oremus, the prayer of the day (on a weekday the collect of the Sunday before, as in the Mass), Dominus vobiscum, Benedicamus Domino. On the weekdays when the chapter Pacem et veritatem is said at Prime, the Preces are said before the prayer, with prostrations.')
     return [key, {'la': la, 'en': en}, h.o]
 
+def M(h, ant, v, ors):
+    """One memorial: antiphon, versicle, prayer(s); each a (la, en) pair; ors: list of prayers (the first, or one of the others)."""
+    h.P('Ant. ' + ant[0], 'Ant. ' + ant[1])
+    h.P(v[0], v[1])
+    for k, o in enumerate(ors):
+        if k: h.R('Or this prayer:')
+        h.P('Oremus.\n' + o[0], 'Let us pray.\n' + o[1])
+
+
+V_JESSE = ('℣. Egredietur virga de radice Jesse.\n℟. Et flos de radice ejus ascendet.', '℣. There shall come forth a rod out of the root of Jesse.\n℟. And a flower shall rise up out of his root.')
+V_POST = ('℣. Post partum, Virgo, inviolata permansisti.\n℟. Dei Genitrix, intercede pro nobis.', '℣. After childbirth, O Virgin, you remained inviolate.\n℟. Mother of God, intercede for us.')
+V_MIRAB = ('℣. Mirabilis Deus in sanctis suis.\n℟. Et gloriosus in majestate sua.', '℣. God is wonderful in his saints.\n℟. And glorious in his majesty.')
+V_LAET = ('℣. Lætamini in Domino et exultate, justi.\n℟. Et gloriamini, omnes recti corde.', '℣. Be glad in the Lord and rejoice, you just.\n℟. And glory, all you right of heart.')
+V_CRUX = ('℣. Omnis terra adoret te, Deus, et psallat tibi.\n℟. Psalmum dicat nomini tuo.', '℣. Let all the earth adore you, O God, and sing to you.\n℟. Let it sing a psalm to your name.')
+O_ADV = ('Deus, qui de beatæ Mariæ Virginis utero Verbum tuum, Angelo nuntiante, carnem suscipere voluisti: præsta supplicibus tuis, ut qui vere eam Dei Genitricem credimus, ejus apud te intercessionibus adjuvemur. Per eundem Christum Dominum nostrum.\n℟. Amen.',
+         'O God, who willed that your Word should take flesh in the womb of the blessed Virgin Mary at the message of an Angel: grant to us your suppliants that we, who truly believe her to be the Mother of God, may be helped by her intercession with you. Through the same Christ our Lord.\n℟. Amen.')
+O_CONSC = ('Conscientias nostras, quæsumus, Domine, visitando purifica: ut veniens Jesus Christus Filius tuus cum omnibus sanctis, paratam sibi in nobis inveniat mansionem. Qui tecum vivit et regnat.\n℟. Amen.',
+           'Cleanse our consciences, O Lord, we beseech you, by your visitation: that Jesus Christ your Son, when he comes with all the saints, may find in us a dwelling prepared for himself. Who lives and reigns with you.\n℟. Amen.')
+O_SALUTIS = ('Deus, qui salutis æternæ, beatæ Mariæ virginitate fecunda, humano generi præmia præstitisti: tribue, quæsumus, ut ipsam pro nobis intercedere sentiamus, per quam meruimus auctorem vitæ suscipere, Dominum nostrum Jesum Christum Filium tuum.\n℟. Amen.',
+             'O God, who by the fruitful virginity of blessed Mary have bestowed on mankind the rewards of eternal salvation: grant, we beseech you, that we may feel her intercession for us, through whom we were found worthy to receive the author of life, our Lord Jesus Christ your Son.\n℟. Amen.')
+O_FAMUL = ('Famulorum tuorum, quæsumus, Domine, delictis ignosce: ut qui tibi placere de actibus nostris non valemus, Genitricis Filii tui Domini Dei nostri intercessione salvemur. Per eundem Dominum nostrum.\n℟. Amen.',
+           'Pardon, O Lord, we beseech you, the sins of your servants: that we, who cannot please you by our own deeds, may be saved by the intercession of the Mother of your Son, our Lord God. Through the same our Lord.\n℟. Amen.')
+O_OMNIP = ('Omnipotens sempiterne Deus, nos famulos tuos dextera tuæ potentiæ a cunctis protege periculis: et gloriosa beatæ Mariæ semper virginis intercessione, fac nos præsenti gaudere prosperitate et futura. Per Christum Dominum nostrum.\n℟. Amen.',
+           'Almighty, everlasting God, protect us your servants from all dangers with the right hand of your power: and by the glorious intercession of blessed Mary ever virgin, make us rejoice in prosperity now and in the life to come. Through Christ our Lord.\n℟. Amen.')
+O_SANCTI = [('Infirmitatem nostram, quæsumus, Domine, propitius respice: et mala omnia quæ juste meremur, omnium sanctorum tuorum intercessione averte. Per Christum Dominum nostrum.\n℟. Amen.',
+             'Look mercifully, O Lord, we beseech you, on our weakness: and by the intercession of all your saints turn away from us all the evils that we justly deserve. Through Christ our Lord.\n℟. Amen.'),
+            ('Omnium sanctorum tuorum, quæsumus, Domine, intercessione placatus, et veniam nobis delictorum tribue, et remedia sempiterna concede. Per Christum Dominum nostrum.\n℟. Amen.',
+             'Appeased, O Lord, we beseech you, by the intercession of all your saints, grant us pardon of our sins and give us everlasting remedies. Through Christ our Lord.\n℟. Amen.'),
+            ('Vide, Domine, infirmitates nostras: et, intercedentibus omnibus sanctis tuis, celeri nobis pietate succurre. Per Dominum nostrum.\n℟. Amen.',
+             'See, O Lord, our weaknesses: and, all your saints interceding, come quickly to our help in your loving kindness. Through our Lord.\n℟. Amen.'),
+            ('Tribue, quæsumus, Domine, omnes sanctos tuos jugiter orare pro nobis: et eos semper clementer audire digneris. Per Dominum nostrum.\n℟. Amen.',
+             'Grant, we beseech you, O Lord, that all your saints may pray for us without ceasing: and that you may always mercifully hear them. Through our Lord.\n℟. Amen.')]
+O_CRUX = [('Deus, qui sanctam crucem ascendisti, et mundi tenebras illuminasti: tu corda et corpora nostra illuminare digneris, Salvator mundi. Qui cum Deo Patre.\n℟. Amen.',
+           'O God, who ascended the holy cross and enlightened the darkness of the world: deign to enlighten our hearts and bodies, Saviour of the world. Who with God the Father.\n℟. Amen.'),
+          ('Perpetua, quæsumus, Domine, pace custodi quos per lignum sanctæ crucis redimere dignatus es, Salvator mundi. Qui cum Deo Patre.\n℟. Amen.',
+           'Keep in lasting peace, O Lord, we beseech you, those whom you deigned to redeem by the wood of the holy cross, Saviour of the world. Who with God the Father.\n℟. Amen.'),
+          ('Adesto nobis, Domine Deus noster: et quos sanctæ crucis lætari facis honore, ejus quoque perpetuis defende subsidiis. Per Christum Dominum nostrum.\n℟. Amen.',
+           'Be with us, O Lord our God: and defend with its lasting help those whom you make to rejoice in the honour of the holy cross. Through Christ our Lord.\n℟. Amen.')]
+
+
+def memorials():
+    h = Hour()
+    h.R('The common memorials said after the prayer at Lauds (the book: “ad Matutinas”) and at Vespers, as the Psalter gives them after Monday Lauds (fasc. II, pp. 89–95). Which are said depends on the season; on feasts and Sundays fewer or none (check the rubrics of the day). Our own English.')
+    h.H('In Adventu', 'In Advent')
+    h.R('In Advent, when the Office is of the weekday. At Lauds, of Our Lady:')
+    M(h, ('Spiritus Sanctus in te descendet, Maria: ne timeas, habens in utero Filium Dei, alleluya.', 'The Holy Spirit shall come down upon you, Mary: do not fear, for you have in your womb the Son of God, alleluia.'), V_JESSE, [O_ADV])
+    h.R('Of All Saints:')
+    M(h, ('Ecce Dominus veniet, et omnes sancti ejus cum eo: et erit in die illa lux magna, alleluya.', 'Behold, the Lord shall come, and all his saints with him: and in that day there shall be a great light, alleluia.'),
+      ('℣. Ecce apparebit Dominus super nubem candidam.\n℟. Et cum eo sanctorum millia.', '℣. Behold, the Lord shall appear upon a white cloud.\n℟. And with him thousands of saints.'), [O_CONSC])
+    h.R('At Vespers, of Our Lady (the versicle and prayer as at Lauds; then the memorial of All Saints as at Lauds):')
+    h.P('Ant. Ne timeas, Maria: invenisti gratiam apud Dominum: ecce concipies et paries filium, alleluya.', 'Ant. Do not fear, Mary: you have found grace with the Lord: behold, you shall conceive and bear a son, alleluia.')
+    h.H('A Nativitate usque ad Purificationem', 'From Christmas to the Purification')
+    h.R('From the octave of St Stephen to the Purification the memorial of Our Lady is made every day, whatever the Office, at Vespers and at Lauds, except on the Vigil and the Day of the Epiphany. On feasts of nine lessons, within octaves and on octave days when the choir is ruled, and on Sundays at both Vespers, the antiphon at Vespers is:')
+    h.P('Ant. Quando natus es ineffabiliter ex Virgine, tunc impletæ sunt Scripturæ: sicut pluvia in vellus descendisti, ut salvum faceres genus humanum: te laudamus, Deus noster.', 'Ant. When you were born in a wondrous way of the Virgin, then the Scriptures were fulfilled: like rain upon the fleece you came down, to save mankind: we praise you, our God.')
+    h.R('And at Lauds:')
+    h.P('Ant. Ecce Maria genuit nobis Salvatorem, quem Johannes videns exclamavit, dicens: Ecce Agnus Dei, ecce qui tollit peccata mundi, alleluya.', 'Ant. Behold, Mary has borne us the Saviour, whom John seeing cried out, saying: Behold the Lamb of God, behold him who takes away the sins of the world, alleluia.')
+    h.R('On weekdays, and on feasts of three lessons when the choir is not ruled, the antiphon at Vespers is:')
+    h.P('Ant. Rubum quem viderat Moyses incombustum, conservatam agnovimus tuam laudabilem virginitatem: Dei Genitrix, intercede pro nobis.', 'Ant. In the bush that Moses saw unburnt we know your praiseworthy virginity preserved: Mother of God, intercede for us.')
+    h.R('And at Lauds:')
+    h.P('Ant. Germinavit radix Jesse, orta est stella ex Jacob, Virgo peperit Salvatorem: te laudamus, Deus noster.', 'Ant. The root of Jesse has budded, a star has risen out of Jacob, the Virgin has borne the Saviour: we praise you, our God.')
+    h.R('At Lauds the versicle is always:')
+    h.P(*V_POST)
+    h.R('At Vespers the versicle is (nothing more is said; the response is from the psalm, check):')
+    h.P('℣. Speciosus forma præ filiis hominum.\n℟. Diffusa est gratia in labiis tuis.', '℣. You are beautiful above the sons of men.\n℟. Grace is poured out upon your lips.')
+    h.P('Oremus.\n' + O_SALUTIS[0], 'Let us pray.\n' + O_SALUTIS[1])
+    h.R('Then the memorial of All Saints on weekdays and on feasts when the choir is not ruled, at Vespers and at Lauds (as below).')
+    h.H('A Purificatione usque ad Quadragesimam', 'From the Purification to Lent')
+    h.R('After the Purification, at Lauds, of Our Lady (the prayer Concede, quæsumus, misericors Deus is not said at this memorial, only at the procession):')
+    M(h, ('Beata Mater et innupta Virgo, gloriosa Regina mundi, intercede pro nobis ad Dominum.', 'Blessed Mother and unwedded Virgin, glorious Queen of the world, intercede for us with the Lord.'), V_POST, [O_FAMUL, O_OMNIP])
+    h.R('Of All Saints at Lauds as below. At Vespers the antiphons of Our Lady and of All Saints are those after the history Deus omnium (below), until Ash Wednesday.')
+    h.H('A Deus omnium usque ad Adventum', 'From Trinity (Deus omnium) to Advent')
+    h.R('From the Monday after the history Deus omnium to Advent, on weekdays, on feasts of three lessons when the choir is not ruled, and within octaves when the choir is not ruled, three memorials are said: of the Cross, of Our Lady and of All Saints. On a feast of three lessons the memorial of that saint comes first; within the octave of the Relics, the memorial of the Relics comes first, then that of the Cross.')
+    h.R('At Lauds, of the Cross:')
+    M(h, ('Nos autem gloriari oportet in cruce Domini nostri Jesu Christi.', 'But it befits us to glory in the cross of our Lord Jesus Christ.'), V_CRUX, O_CRUX)
+    h.R('Of Our Lady:')
+    M(h, ('Beata Mater et innupta Virgo, gloriosa Regina mundi, intercede pro nobis ad Dominum.', 'Blessed Mother and unwedded Virgin, glorious Queen of the world, intercede for us with the Lord.'), V_POST, [O_FAMUL, O_OMNIP])
+    h.R('Of All Saints:')
+    M(h, ('Exultabunt sancti in gloria: lætabuntur in cubilibus suis.', 'The saints shall rejoice in glory: they shall be joyful in their beds.'), V_MIRAB, O_SANCTI)
+    h.R('At Vespers, of the Cross (or one of the other antiphons; the versicle and prayer as at Lauds):')
+    for la, en in (('Salva nos, Christe Salvator, per virtutem sanctæ crucis: qui salvasti Petrum in mari, miserere nobis.', 'Save us, O Christ our Saviour, by the power of the holy cross: you who saved Peter on the sea, have mercy on us.'),
+                   ('Per signum crucis de inimicis nostris libera nos, Deus noster.', 'By the sign of the cross deliver us from our enemies, O our God.'),
+                   ('Adoramus te, Christe, et benedicimus tibi: quia per crucem tuam redemisti mundum.', 'We adore you, O Christ, and we bless you: because by your cross you have redeemed the world.')):
+        h.P('Ant. ' + la, 'Ant. ' + en)
+    h.R('Of Our Lady (one of these antiphons, each with its versicle; the prayer as at Lauds):')
+    h.P('Ant. Sancta Maria Virgo, intercede pro toto mundo, quia genuisti regem orbis.\n℣. Sancta Dei Genitrix, Virgo semper Maria.\n℟. Intercede pro nobis ad Dominum Deum nostrum.',
+        'Ant. Holy Virgin Mary, intercede for the whole world, for you have borne the king of the world.\n℣. Holy Mother of God, Mary ever Virgin.\n℟. Intercede for us with the Lord our God.')
+    h.P('Ant. Sancta Dei Genitrix, Virgo semper Maria, intercede pro nobis ad Dominum Deum nostrum.\n' + V_POST[0], 'Ant. Holy Mother of God, Mary ever Virgin, intercede for us with the Lord our God.\n' + V_POST[1])
+    h.P('Ant. In prole mater, in partu virgo: gaude et lætare, pia Mater Domini.\n℣. Sancta Dei Genitrix, Virgo semper Maria.\n℟. Intercede pro nobis ad Dominum Deum nostrum.',
+        'Ant. A mother in your child, a virgin in childbirth: rejoice and be glad, loving Mother of the Lord.\n℣. Holy Mother of God, Mary ever Virgin.\n℟. Intercede for us with the Lord our God.')
+    h.R('Of All Saints (one of these antiphons; the prayer as at Lauds):')
+    for la, en in (('Sancti Dei omnes, qui estis consortes supernorum civium, intercedite pro nobis.', 'All you saints of God, who share the life of the citizens on high, intercede for us.'),
+                   ('Omnes electi Dei nostri, memoramini ante Deum: ut vestris precibus adjuti mereamur vobis adjungi.', 'All you chosen of our God, remember us before God: that, helped by your prayers, we may be worthy to be joined to you.'),
+                   ('Sanctorum precibus cunctorum redde salutem corporis ac animæ, Christe, tuis famulis.', 'At the prayers of all the saints, O Christ, give back health of body and soul to your servants.'),
+                   ('O quam gloriosum est regnum, in quo cum Christo gaudent omnes sancti: amicti stolis albis sequuntur Agnum quocumque ierit.', 'O how glorious is the kingdom in which all the saints rejoice with Christ: clothed in white robes they follow the Lamb wherever he goes.')):
+        h.P('Ant. ' + la, 'Ant. ' + en)
+    h.P(*V_LAET)
+    h.R('Or the versicle Exultent justi in conspectu Dei. ℟. Et delectentur in lætitia (“Let the just rejoice before God. ℟. And be delighted with gladness”): it is said when Lætamini was the versicle at first Vespers. Likewise at Lauds, when Mirabilis Deus is the versicle after the hymn, the memorial of All Saints has ℣. Justorum animæ in manu Dei sunt. ℟. Et non tanget illos tormentum malitiæ (“The souls of the just are in the hand of God. ℟. And the torment of malice shall not touch them”). So through the whole year, except in Advent and in Eastertide.')
+    return ['memoriae', {'la': 'Memoriæ communes', 'en': 'The common memorials (after Lauds and Vespers)'}, h.o]
+
 
 if __name__ == '__main__':
-    out = [lauds_sunday()] + [lauds_feria(*f) for f in FERIAS] + [prime(True), prime(False)] + [little(*x) for x in HOURS]
+    out = [lauds_sunday()] + [lauds_feria(*f) for f in FERIAS] + [prime(True), prime(False)] + [little(*x) for x in HOURS] + [memorials()]
     js = ('// Sarum Lauds of the week and the Little Hours, from the Psalter of Procter and Wordsworth\'s Breviarium ad usum Sarum (fasc. II, 1879).\n'
           '// Generated by scripts/py/sarhours.py: edit that file, not this one.\n'
           'export const SARUM_HOURS = ' + json.dumps(out, ensure_ascii=False, indent=0) + ';\n')

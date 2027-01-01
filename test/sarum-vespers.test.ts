@@ -7,6 +7,9 @@ import { SARUM_HOURS } from '../web/js/rites/sarum-hours.js';
 import { SARUM_MATINS } from '../web/js/rites/sarum-matins.js';
 // @ts-ignore
 import { SARUM_SUNDAYS, SARUM_O } from '../web/js/rites/sarum-sundays.js';
+// @ts-ignore
+import { SARUM_TEMPO, SARUM_SANCT } from '../web/js/rites/sarum-tempo.js';
+import { readFileSync } from 'node:fs';
 
 describe('Sarum Vespers of the week', () => {
   it('has the seven days, each with five psalms, a hymn and the Magnificat', () => {
@@ -26,9 +29,9 @@ describe('Sarum Vespers of the week', () => {
       }
   });
   it('has Lauds of the seven days and the Little Hours, Latin and English line for line', () => {
-    expect(SARUM_HOURS.map(([id]: [string]) => id)).toEqual(['laudes-dominica', 'laudes-feria2', 'laudes-feria3', 'laudes-feria4', 'laudes-feria5', 'laudes-feria6', 'laudes-sabbato', 'prima-dominica', 'prima-feria', 'tertia', 'sexta', 'nona']);
+    expect(SARUM_HOURS.map(([id]: [string]) => id)).toEqual(['laudes-dominica', 'laudes-feria2', 'laudes-feria3', 'laudes-feria4', 'laudes-feria5', 'laudes-feria6', 'laudes-sabbato', 'prima-dominica', 'prima-feria', 'tertia', 'sexta', 'nona', 'memoriae']);
     for (const [id, , blocks] of SARUM_HOURS) {
-      expect(blocks.some((b: any) => b.h?.la === 'Hymnus'), id).toBe(true);
+      if (id !== 'memoriae') expect(blocks.some((b: any) => b.h?.la === 'Hymnus'), id).toBe(true);
       for (const b of blocks.filter((x: any) => x.prayer)) {
         expect(b.prayer.la.split('\n').length, id + ' ' + b.prayer.la.slice(0, 30)).toBe(b.prayer.en.split('\n').length);
         expect(b.prayer.la + b.prayer.en, id).not.toMatch(/\*|::|\(\d+[a-z]?\)/);
@@ -67,11 +70,70 @@ describe('Sarum Matins of the week', () => {
       expect(heads, id).toContain('Invitatorium.');
       expect(heads, id).toContain('Hymnus.');
       if (id === 'matutinae-dominica') expect(heads).toContain('Canticum Ambrosii et Augustini.');
+      expect(heads.filter((h: string) => h.startsWith('Lectio')).length, id).toBe(id === 'matutinae-dominica' ? 9 : 3);
+      expect(blocks.filter((b: any) => b.prayer && b.prayer.la.startsWith('℟. ')).length, id).toBe(id === 'matutinae-dominica' ? 9 : 3);
       for (const b of blocks.filter((b: any) => b.prayer)) {
         expect(b.prayer.en, id).toBeTruthy();
         expect(b.prayer.la.split('\n').length, id + ': ' + b.prayer.la.slice(0, 30)).toBe(b.prayer.en.split('\n').length);
         expect(b.prayer.en, id).not.toMatch(/\/:|\s[*+^=_~]\s/);
       }
+    }
+  });
+});
+
+describe('Sarum Matins lessons of the Proper of the Season', () => {
+  it('has the ten seasons, each with offices, lessons and English for many of them', () => {
+    const seasons = ['adventus', 'nativitas', 'epiphania', 'septuagesima', 'quadragesima',
+      'hebdomada-sancta', 'pascha', 'ascensio', 'historiae', 'dedicatio'];
+    expect(SARUM_TEMPO.map(([id]: [string]) => id)).toEqual([...seasons.map((k) => `sar-mat-${k}`), ...seasons.map((k) => `sar-lv-${k}`)]);
+    let lessons = 0, english = 0;
+    for (const [id] of SARUM_TEMPO.filter(([id]: [string]) => id.startsWith('sar-mat-'))) {
+      const body = JSON.parse(readFileSync(`web/sarum/${id}.json`, 'utf8'));
+      const heads = body.filter((b: any) => b.h);
+      expect(heads.length, id).toBeGreaterThan(3);
+      for (const h of heads) expect(h.h.en, id).toBeTruthy();
+      body.forEach((b: any, i: number) => {
+        if (!b.h?.la?.startsWith('Lectio')) return;
+        lessons++;
+        const p = body[i + 1].prayer;
+        expect(p.la, id).toMatch(/Tu autem, Domine, miserere nostri\.\n℟\. Deo gratias\.$/);
+        if (p.en) english++;
+      });
+    }
+    expect(lessons).toBeGreaterThan(1000);
+    expect(english).toBeGreaterThan(500);
+  });
+});
+
+describe('Sarum Lauds and Vespers propers of the Proper of the Season', () => {
+  it('has sections in every season, with Latin and English of the same length', () => {
+    let prayers = 0;
+    for (const [id] of SARUM_TEMPO.filter(([id]: [string]) => id.startsWith('sar-lv-'))) {
+      const body = JSON.parse(readFileSync(`web/sarum/${id}.json`, 'utf8'));
+      expect(body.filter((b: any) => b.h).length, id).toBeGreaterThan(1);
+      for (const b of body) {
+        if (!b.prayer) continue;
+        prayers++;
+        expect(b.prayer.en, id).toBeTruthy();
+        expect(b.prayer.la.split('\n').length, id).toBe(b.prayer.en.split('\n').length);
+      }
+    }
+    expect(prayers).toBeGreaterThan(600);
+  });
+});
+
+describe('Sarum collects of the saints', () => {
+  it('has about two hundred collects, each under a saint, with English', () => {
+    expect(SARUM_SANCT.map(([id]: [string]) => id)).toEqual(['sar-sanct-lessons', 'sar-sanct-collects']);
+    const les = JSON.parse(readFileSync('web/sarum/sar-sanct-lessons.json', 'utf8'));
+    expect(les.filter((b: any) => b.prayer).length).toBeGreaterThan(900);
+    const body = JSON.parse(readFileSync('web/sarum/sar-sanct-collects.json', 'utf8'));
+    const pr = body.filter((b: any) => b.prayer);
+    expect(pr.length).toBeGreaterThan(190);
+    expect(body.filter((b: any) => b.h).length).toBe(pr.length);
+    for (const b of pr) {
+      expect(b.prayer.la).toMatch(/^Oratio\. .*(Per|Qui)\b/);
+      expect(b.prayer.en).toMatch(/^Collect\. ./);
     }
   });
 });

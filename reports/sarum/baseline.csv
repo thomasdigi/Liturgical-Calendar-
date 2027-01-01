@@ -1,0 +1,455 @@
+book,group,id,title,kind,blocks,digest
+Mass,,ordinarium,The Ordinary of the Mass,inline,186,c84f54c81d
+Mass,The Proper of the Season,sar-0,The blessing of salt and water; bread; processions,lazy json,14,9f024b5577
+Mass,The Proper of the Season,adventus-1,The first Sunday of Advent,inline,36,5a4c770de3
+Mass,The Proper of the Season,sar-2,The weekdays of the first week of Advent,lazy json,2,59387dec43
+Mass,The Proper of the Season,sar-3,Wednesday in the first week of Advent,lazy json,3,c3e1ade27e
+Mass,The Proper of the Season,sar-4,Friday in the first week of Advent,lazy json,6,247c20e9c0
+Mass,The Proper of the Season,adventus-2,The second Sunday of Advent,inline,29,f32b4d6ca5
+Mass,The Proper of the Season,sar-6,Wednesday in the second week of Advent,lazy json,2,4ec04b5c74
+Mass,The Proper of the Season,sar-7,Friday in the second week of Advent,lazy json,4,0000a013ea
+Mass,The Proper of the Season,adventus-3,The third Sunday of Advent,inline,29,06e2ce365e
+Mass,The Proper of the Season,sar-9,Ember Wednesday in Advent,lazy json,26,46af6a2fad
+Mass,The Proper of the Season,sar-10,Ember Friday in Advent,lazy json,20,5f5bf2de66
+Mass,The Proper of the Season,sar-11,Ember Saturday in Advent,lazy json,51,69419b0703
+Mass,The Proper of the Season,adventus-4,The fourth Sunday of Advent,inline,29,c557c56078
+Mass,The Proper of the Season,sar-13,Wednesday in the fourth week of Advent,lazy json,4,787365edd3
+Mass,The Proper of the Season,sar-14,Friday in the fourth week of Advent,lazy json,2,a6f81a1737
+Mass,The Proper of the Season,sar-15,Christmas Eve,lazy json,27,a714e97f52
+Mass,The Proper of the Season,sar-16,Christmas Day: the first Mass (at night),lazy json,31,503946e4b2
+Mass,The Proper of the Season,sar-17,Christmas Day: the second Mass (at dawn),lazy json,20,38bcf9a2ce
+Mass,The Proper of the Season,sar-18,Christmas Day: the third Mass (in the day),lazy json,22,7fdffd5f2d
+Mass,The Proper of the Season,sar-19,"St Stephen, the first martyr",lazy json,20,1f4af0f042
+Mass,The Proper of the Season,sar-20,St John the Evangelist,lazy json,24,ce0fc3ae1b
+Mass,The Proper of the Season,sar-21,The Holy Innocents,lazy json,21,5a8434adcc
+Mass,The Proper of the Season,sar-22,"St Thomas of Canterbury, martyr",lazy json,34,83bf7f2b2c
+Mass,The Proper of the Season,sar-23,St Silvester,lazy json,14,8a40c85b16
+Mass,The Proper of the Season,sar-24,The Circumcision of the Lord,lazy json,20,bc19366a2b
+Mass,The Proper of the Season,sar-25,The vigil of the Epiphany,lazy json,28,eca48198d6
+Mass,The Proper of the Season,sar-26,The Epiphany,lazy json,28,c43b5cf033
+Mass,The Proper of the Season,sar-27,The Sunday within the octave of the Epiphany,lazy json,5,34e894eec3
+Mass,The Proper of the Season,sar-28,The octave day of the Epiphany,lazy json,30,6e01e84a5f
+Mass,The Proper of the Season,sar-29,The first Sunday after the octave of the Epiphany,lazy json,22,25288e0a9c
+Mass,The Proper of the Season,sar-30,Wednesday in the first week after the octave of the Epiphany,lazy json,8,7a39f12982
+Mass,The Proper of the Season,sar-31,The second Sunday after the octave of the Epiphany,lazy json,30,2277e139e9
+Mass,The Proper of the Season,sar-32,The third Sunday after the octave of the Epiphany,lazy json,28,4fbdca1d16
+Mass,The Proper of the Season,sar-34,The fourth Sunday after the octave of the Epiphany,lazy json,22,7a74ed107b
+Mass,The Proper of the Season,sar-35,Friday in the fourth week after the octave of the Epiphany,lazy json,4,060d396374
+Mass,The Proper of the Season,sar-36,The fifth Sunday after the octave of the Epiphany,lazy json,18,98835a37c4
+Mass,The Proper of the Season,sar-37,Septuagesima Sunday,lazy json,28,d9f4e078ef
+Mass,The Proper of the Season,sar-38,Sexagesima Sunday,lazy json,26,d814d4cd88
+Mass,The Proper of the Season,sar-39,Quinquagesima Sunday,lazy json,52,69e7d1b4ed
+Mass,The Proper of the Season,sar-40,Ash Wednesday,lazy json,25,fe9794f847
+Mass,The Proper of the Season,sar-42,Thursday after Ash Wednesday,lazy json,24,ad77642042
+Mass,The Proper of the Season,sar-43,Friday after Ash Wednesday,lazy json,24,542543b94d
+Mass,The Proper of the Season,sar-44,Saturday after Ash Wednesday,lazy json,24,e0f2e872e0
+Mass,The Proper of the Season,sar-45,The first Sunday of Lent,lazy json,16,f25b02a337
+Mass,The Proper of the Season,sar-46,Monday in the first week of Lent,lazy json,30,ddd667c7af
+Mass,The Proper of the Season,sar-47,Tuesday in the first week of Lent,lazy json,26,5a16eace39
+Mass,The Proper of the Season,sar-48,Ember Wednesday in Lent,lazy json,32,c232a7dc48
+Mass,The Proper of the Season,sar-49,Thursday in the first week of Lent,lazy json,24,f22500ada5
+Mass,The Proper of the Season,sar-50,Ember Friday in Lent,lazy json,24,ce52cba803
+Mass,The Proper of the Season,sar-51,Ember Saturday in Lent,lazy json,56,b13326ec8f
+Mass,The Proper of the Season,sar-52,The second Sunday of Lent,lazy json,18,5b5e699a65
+Mass,The Proper of the Season,sar-53,Monday in the second week of Lent,lazy json,50,077f8388a3
+Mass,The Proper of the Season,sar-54,Wednesday in the second week of Lent,lazy json,22,2ef5f6bb34
+Mass,The Proper of the Season,sar-55,Thursday in the second week of Lent,lazy json,22,073451134e
+Mass,The Proper of the Season,sar-56,Friday in the second week of Lent,lazy json,26,d83671336c
+Mass,The Proper of the Season,sar-57,Saturday in the second week of Lent,lazy json,22,f92f770eac
+Mass,The Proper of the Season,sar-58,The third Sunday of Lent,lazy json,20,62193e91f2
+Mass,The Proper of the Season,sar-59,Monday in the third week of Lent,lazy json,24,b3129e4aac
+Mass,The Proper of the Season,sar-60,Tuesday in the third week of Lent,lazy json,26,13440ce5c7
+Mass,The Proper of the Season,sar-61,Wednesday in the third week of Lent,lazy json,26,36274209e4
+Mass,The Proper of the Season,sar-62,Thursday in the third week of Lent,lazy json,26,32a5ba4c0d
+Mass,The Proper of the Season,sar-63,Friday in the third week of Lent,lazy json,22,237d9b7091
+Mass,The Proper of the Season,sar-64,Saturday in the third week of Lent,lazy json,24,7c85e397df
+Mass,The Proper of the Season,sar-65,The fourth Sunday of Lent,lazy json,18,c8ffbb73f9
+Mass,The Proper of the Season,sar-66,Monday in the fourth week of Lent,lazy json,26,01a0d722ac
+Mass,The Proper of the Season,sar-67,Tuesday in the fourth week of Lent,lazy json,26,8156c91f6a
+Mass,The Proper of the Season,sar-68,Wednesday in the fourth week of Lent,lazy json,29,bb0affe8b6
+Mass,The Proper of the Season,sar-69,Thursday in the fourth week of Lent,lazy json,26,a29743e4d3
+Mass,The Proper of the Season,sar-70,Friday in the fourth week of Lent,lazy json,24,0891b67abb
+Mass,The Proper of the Season,sar-71,Saturday in the fourth week of Lent,lazy json,26,a280366d45
+Mass,The Proper of the Season,sar-72,Passion Sunday,lazy json,18,0d33d248fc
+Mass,The Proper of the Season,sar-74,Monday in Passion Week,lazy json,26,f936a45d02
+Mass,The Proper of the Season,sar-75,Tuesday in Passion Week,lazy json,24,fa8caa0f58
+Mass,The Proper of the Season,sar-76,Wednesday in Passion Week,lazy json,27,28363d8301
+Mass,The Proper of the Season,sar-77,Thursday in Passion Week,lazy json,26,0a48738d20
+Mass,The Proper of the Season,sar-78,Friday in Passion Week,lazy json,22,1904836609
+Mass,The Proper of the Season,sar-79,Saturday in Passion Week,lazy json,24,b6c54e9f2f
+Mass,The Proper of the Season,sar-80,Palm Sunday,lazy json,38,0405269ab5
+Mass,The Proper of the Season,sar-82,Monday in Holy Week,lazy json,28,34f14b3de6
+Mass,The Proper of the Season,sar-83,Tuesday in Holy Week,lazy json,24,b9d52ce2f8
+Mass,The Proper of the Season,sar-84,Wednesday in Holy Week,lazy json,32,9b1e1b77bd
+Mass,The Proper of the Season,sar-85,Maundy Thursday,lazy json,61,0a6afd37ea
+Mass,The Proper of the Season,sar-86,Good Friday,lazy json,42,add9d51381
+Mass,The Proper of the Season,sar-87,Holy Saturday: the Easter Vigil,lazy json,60,10ba270edf
+Mass,The Proper of the Season,sar-88,Easter Day,lazy json,25,8aa7b58665
+Mass,The Proper of the Season,sar-89,Easter Monday,lazy json,24,887a15ee06
+Mass,The Proper of the Season,sar-90,Easter Tuesday,lazy json,21,3206975418
+Mass,The Proper of the Season,sar-91,Easter Wednesday,lazy json,23,e5f594d50e
+Mass,The Proper of the Season,sar-92,Easter Thursday,lazy json,22,0c87415b6f
+Mass,The Proper of the Season,sar-93,Easter Friday,lazy json,26,cc1742c7bc
+Mass,The Proper of the Season,sar-94,Easter Saturday,lazy json,28,9b2c72068b
+Mass,The Proper of the Season,sar-95,The octave day of Easter (Low Sunday),lazy json,22,8ee4ba7bd8
+Mass,The Proper of the Season,sar-96,The first Sunday after the octave of Easter,lazy json,24,1f7450b95f
+Mass,The Proper of the Season,sar-97,Wednesday in the first week after the octave of Easter,lazy json,4,60ba4dc92d
+Mass,The Proper of the Season,sar-98,Friday in the first week after the octave of Easter,lazy json,25,eb20e03bff
+Mass,The Proper of the Season,sar-99,The second Sunday after the octave of Easter,lazy json,22,2817823b21
+Mass,The Proper of the Season,sar-100,Wednesday in the second week; the third Sunday after the octave of Easter,lazy json,23,acdac8596b
+Mass,The Proper of the Season,sar-101,Wednesday in the third week after the octave of Easter,lazy json,9,a31ed7d749
+Mass,The Proper of the Season,sar-102,The fourth Sunday after the octave of Easter,lazy json,24,fee01447be
+Mass,The Proper of the Season,sar-103,Wednesday in the fourth week after the octave of Easter,lazy json,4,9bd45a8da0
+Mass,The Proper of the Season,sar-104,Friday in the fourth week; the fifth Sunday after the octave of Easter,lazy json,25,763aa3006a
+Mass,The Proper of the Season,sar-105,Rogation Monday,lazy json,44,931e46e0a3
+Mass,The Proper of the Season,sar-106,The Ascension of the Lord,lazy json,28,91ef994684
+Mass,The Proper of the Season,sar-107,The Sunday within the octave of the Ascension,lazy json,24,6efcfa4eb4
+Mass,The Proper of the Season,sar-108,The vigil of Pentecost,lazy json,47,1652aec015
+Mass,The Proper of the Season,sar-110,Pentecost Sunday,lazy json,24,4e010c6a22
+Mass,The Proper of the Season,sar-111,Whit Monday,lazy json,26,3edd569fbd
+Mass,The Proper of the Season,sar-112,Whit Tuesday,lazy json,18,c69361af45
+Mass,The Proper of the Season,sar-113,Ember Wednesday in Whitsun week,lazy json,31,7c95c42ca0
+Mass,The Proper of the Season,sar-115,Whit Thursday,lazy json,22,b3ea4b1eb7
+Mass,The Proper of the Season,sar-116,Ember Friday in Whitsun week,lazy json,24,7230a8bd17
+Mass,The Proper of the Season,sar-117,Ember Saturday in Whitsun week,lazy json,53,27dacde5d3
+Mass,The Proper of the Season,sar-118,Trinity Sunday,lazy json,24,e7c403c994
+Mass,The Proper of the Season,sar-119,Corpus Christi; the first Sunday after Trinity,lazy json,40,712411adda
+Mass,The Proper of the Season,sar-120,Wednesday in the first week after Trinity,lazy json,4,18635ade51
+Mass,The Proper of the Season,sar-121,The second Sunday after Trinity,lazy json,25,3ed845c1aa
+Mass,The Proper of the Season,sar-122,The third Sunday after Trinity,lazy json,38,9889357661
+Mass,The Proper of the Season,sar-123,Wednesday in the third week; the fourth Sunday after Trinity,lazy json,4,872b475e52
+Mass,The Proper of the Season,sar-124,The fifth Sunday after Trinity,lazy json,26,b1bfd7735e
+Mass,The Proper of the Season,sar-125,The sixth Sunday after Trinity,lazy json,22,e052e53167
+Mass,The Proper of the Season,sar-126,Wednesday in the sixth week after Trinity,lazy json,4,d50759d228
+Mass,The Proper of the Season,sar-127,The seventh Sunday after Trinity,lazy json,26,13afaa61f4
+Mass,The Proper of the Season,sar-128,The eighth Sunday after Trinity,lazy json,26,2136a65030
+Mass,The Proper of the Season,sar-129,The ninth Sunday after Trinity,lazy json,26,551445864d
+Mass,The Proper of the Season,sar-130,The tenth Sunday after Trinity,lazy json,26,23a2bfae0f
+Mass,The Proper of the Season,sar-131,The eleventh Sunday after Trinity,lazy json,24,cfa002f8b3
+Mass,The Proper of the Season,sar-132,The twelfth Sunday after Trinity,lazy json,26,5c3a7f1b83
+Mass,The Proper of the Season,sar-133,The thirteenth Sunday after Trinity,lazy json,26,a1e403d087
+Mass,The Proper of the Season,sar-134,The fourteenth Sunday after Trinity,lazy json,27,20c9eb9de4
+Mass,The Proper of the Season,sar-135,The fifteenth Sunday after Trinity,lazy json,24,2fa51f1b35
+Mass,The Proper of the Season,sar-136,The sixteenth Sunday after Trinity,lazy json,22,82cba53b6b
+Mass,The Proper of the Season,sar-137,The seventeenth Sunday after Trinity,lazy json,22,f74597fcdf
+Mass,The Proper of the Season,sar-138,Wednesday in the seventeenth week after Trinity,lazy json,2,cbd93837bc
+Mass,The Proper of the Season,sar-139,The eighteenth Sunday after Trinity,lazy json,28,6bf015d3c9
+Mass,The Proper of the Season,sar-141,The nineteenth Sunday after Trinity,lazy json,25,c5472c7835
+Mass,The Proper of the Season,sar-142,The twentieth Sunday after Trinity,lazy json,22,553900aed7
+Mass,The Proper of the Season,sar-143,The twenty-first Sunday after Trinity,lazy json,24,03475095da
+Mass,The Proper of the Season,sar-144,Wednesday in the twenty-first week after Trinity,lazy json,5,7e339969d0
+Mass,The Proper of the Season,sar-145,The twenty-second Sunday after Trinity,lazy json,22,b677739347
+Mass,The Proper of the Season,sar-146,The twenty-third Sunday after Trinity,lazy json,26,1a319fe18b
+Mass,The Proper of the Season,sar-147,The twenty-fourth Sunday after Trinity,lazy json,28,0fac398a20
+Mass,The Proper of the Season,sar-148,The twenty-fifth Sunday after Trinity,lazy json,24,63ffe5cdaf
+Mass,The Proper of the Season,sar-149,Ember Wednesday in September,lazy json,28,acd08bb903
+Mass,The Proper of the Season,sar-150,Ember Friday in September,lazy json,16,e0b153cd0b
+Mass,The Proper of the Season,sar-151,Ember Saturday in September,lazy json,46,e993b85ab7
+Mass,The Proper of the Season,sar-152,The dedication of a church,lazy json,34,bc79ae2829
+Mass,The Proper of the Season,sar-153,The reconciliation of a church,lazy json,22,2136a62cae
+Mass,The Proper of the Saints,sar-154,The Proper of the Saints: rules,lazy json,2,a9067cf7d3
+Mass,The Proper of the Saints,sar-155,"The vigil of St Andrew, apostle",lazy json,30,2fa4dcd9eb
+Mass,The Proper of the Saints,sar-156,"St Andrew, apostle",lazy json,26,66ed8a7234
+Mass,The Proper of the Saints,sar-157,"St Osmund, bishop and confessor",lazy json,24,4c9dd1e066
+Mass,The Proper of the Saints,sar-158,"St Nicholas, bishop and confessor",lazy json,24,ea17e9a112
+Mass,The Proper of the Saints,sar-159,The octave day of St Andrew,lazy json,40,9f801e80dd
+Mass,The Proper of the Saints,sar-160,"St Lucy, virgin and martyr",lazy json,24,748c8f3b9d
+Mass,The Proper of the Saints,sar-161,"St Thomas, apostle",lazy json,26,542aec2ee0
+Mass,The Proper of the Saints,sar-162,"St Felix, bishop and martyr",lazy json,24,8c8cf03106
+Mass,The Proper of the Saints,sar-163,"St Maurus, abbot and confessor",lazy json,22,73c5255636
+Mass,The Proper of the Saints,sar-164,"St Marcellus, pope and martyr",lazy json,22,b38071437a
+Mass,The Proper of the Saints,sar-165,"St Sulpicius, bishop and confessor",lazy json,22,9768204f2c
+Mass,The Proper of the Saints,sar-166,"St Prisca, virgin and martyr",lazy json,24,8e694ca32a
+Mass,The Proper of the Saints,sar-167,"St Wulstan, bishop and confessor",lazy json,24,086696675f
+Mass,The Proper of the Saints,sar-168,"SS Fabian and Sebastian, martyrs",lazy json,22,418a38e15d
+Mass,The Proper of the Saints,sar-169,"St Agnes, virgin and martyr",lazy json,26,c3d778c3fa
+Mass,The Proper of the Saints,sar-170,"St Vincent, martyr",lazy json,48,1577d80153
+Mass,The Proper of the Saints,sar-171,"St Julian, bishop",lazy json,22,38e26e6fd1
+Mass,The Proper of the Saints,sar-172,"St Agnes, the second feast",lazy json,22,10a6c67b23
+Mass,The Proper of the Saints,sar-173,"St Bathild, queen",lazy json,22,9dc07cfcb3
+Mass,The Proper of the Saints,sar-174,"St Bridget, virgin",lazy json,20,c8fd0ae3b7
+Mass,The Proper of the Saints,sar-175,The Purification of the Blessed Virgin Mary,lazy json,20,dfda83db88
+Mass,The Proper of the Saints,sar-176,"St Blaise, bishop and martyr",lazy json,22,cacaf03763
+Mass,The Proper of the Saints,sar-177,"St Agatha, virgin and martyr",lazy json,22,fd6a68db2a
+Mass,The Proper of the Saints,sar-178,"SS Vedast and Amand, bishops",lazy json,22,5d8030607f
+Mass,The Proper of the Saints,sar-179,"St Scholastica, virgin",lazy json,22,c7adce9364
+Mass,The Proper of the Saints,sar-180,"St Valentine, bishop and martyr",lazy json,22,2e2be08f74
+Mass,The Proper of the Saints,sar-181,"St Juliana, virgin and martyr",lazy json,22,f5948dd2b8
+Mass,The Proper of the Saints,sar-182,The Chair of St Peter,lazy json,24,85cb03c5f7
+Mass,The Proper of the Saints,sar-183,"St Matthias, apostle",lazy json,22,2db4b8c35d
+Mass,The Proper of the Saints,sar-184,"St David, bishop and confessor",lazy json,20,5cf5bffde5
+Mass,The Proper of the Saints,sar-185,"St Chad, bishop and confessor",lazy json,22,3a702dd197
+Mass,The Proper of the Saints,sar-186,SS Perpetua and Felicity,lazy json,20,97751684e4
+Mass,The Proper of the Saints,sar-187,The next Mass (Introit Statuit; check which saint),lazy json,4,a3340976d1
+Mass,The Proper of the Saints,sar-188,"St Patrick, bishop and confessor",lazy json,20,91ea4cae43
+Mass,The Proper of the Saints,sar-189,"St Gregory, pope",lazy json,24,8a4c97a214
+Mass,The Proper of the Saints,sar-190,"St Edward, king and martyr",lazy json,20,2372ce665d
+Mass,The Proper of the Saints,sar-191,"St Cuthbert, bishop and confessor",lazy json,24,d23e20da43
+Mass,The Proper of the Saints,sar-192,"St Benedict, abbot",lazy json,24,1289b8161d
+Mass,The Proper of the Saints,sar-193,The Annunciation of the Blessed Virgin Mary,lazy json,28,fa527e5b4a
+Mass,The Proper of the Saints,sar-194,"St Richard, bishop",lazy json,42,1ddb77dbe2
+Mass,The Proper of the Saints,sar-195,"St Ambrose, bishop and doctor",lazy json,26,670c2604e6
+Mass,The Proper of the Saints,sar-196,"SS Tiburtius and Valerian, martyrs",lazy json,20,19354574ad
+Mass,The Proper of the Saints,sar-197,"St Alphege, bishop and martyr",lazy json,20,e23d628e25
+Mass,The Proper of the Saints,sar-198,"St George, martyr",lazy json,22,9f25f79a14
+Mass,The Proper of the Saints,sar-199,"St Mark, evangelist",lazy json,22,7c47fefbb4
+Mass,The Proper of the Saints,sar-200,"St Vitalis, martyr",lazy json,20,21cae15291
+Mass,The Proper of the Saints,sar-201,"SS Philip and James, apostles; the Finding of the Holy Cross",lazy json,48,5bcb4eb592
+Mass,The Proper of the Saints,sar-202,St John before the Latin Gate,lazy json,22,0184115d2b
+Mass,The Proper of the Saints,sar-203,"St John of Beverley, bishop and confessor",lazy json,6,c40db233ed
+Mass,The Proper of the Saints,sar-204,SS Gordian and Epimachus,lazy json,34,9932439103
+Mass,The Proper of the Saints,sar-205,"SS Nereus, Achilleus and Pancras",lazy json,18,18a28a4488
+Mass,The Proper of the Saints,sar-206,"St Dunstan, bishop and confessor",lazy json,30,bc9e188ae0
+Mass,The Proper of the Saints,sar-207,"St Aldhelm, bishop and confessor",lazy json,26,b25c28ed73
+Mass,The Proper of the Saints,sar-208,"St Augustine, apostle of the English",lazy json,22,dcf8279798
+Mass,The Proper of the Saints,sar-209,"St Germanus, bishop and confessor",lazy json,22,fc544543ad
+Mass,The Proper of the Saints,sar-210,"St Petronilla, virgin",lazy json,18,fbd51a8e2e
+Mass,The Proper of the Saints,sar-211,"St Nicomedes, martyr",lazy json,20,c90beee82b
+Mass,The Proper of the Saints,sar-212,"SS Marcellinus and Peter, martyrs",lazy json,22,c393b30738
+Mass,The Proper of the Saints,sar-213,St Boniface and his companions,lazy json,22,0dc8517839
+Mass,The Proper of the Saints,sar-214,"SS Medard and Gildard, bishops",lazy json,22,00d02f372b
+Mass,The Proper of the Saints,sar-215,"The translation of St Edmund, archbishop",lazy json,30,41660a5632
+Mass,The Proper of the Saints,sar-216,"St Barnabas, apostle",lazy json,24,3cad7c7e1f
+Mass,The Proper of the Saints,sar-217,"SS Basilides, Cyrinus, Nabor and Nazarius, martyrs",lazy json,22,700b2e00f1
+Mass,The Proper of the Saints,sar-218,"St Basil, bishop and confessor",lazy json,20,3ed06aefd2
+Mass,The Proper of the Saints,sar-219,"SS Vitus, Modestus and Crescentia",lazy json,22,28b6921c4d
+Mass,The Proper of the Saints,sar-220,The translation of St Richard,lazy json,30,3970ee57f3
+Mass,The Proper of the Saints,sar-221,SS Mark and Marcellian,lazy json,22,24578a2b91
+Mass,The Proper of the Saints,sar-222,SS Gervase and Protase,lazy json,20,f8aa421dd2
+Mass,The Proper of the Saints,sar-223,"The translation of St Edward, king and martyr",lazy json,22,f59cabcb13
+Mass,The Proper of the Saints,sar-224,"St Alban, the first martyr of England",lazy json,44,8da844586b
+Mass,The Proper of the Saints,sar-225,The vigil and feast of St John the Baptist,lazy json,24,55a4b52913
+Mass,The Proper of the Saints,sar-226,"SS John and Paul, martyrs",lazy json,24,18f581ab23
+Mass,The Proper of the Saints,sar-227,The vigil and feast of SS Peter and Paul; the Commemoration of St Paul,lazy json,81,05ffe424dd
+Mass,The Proper of the Saints,sar-228,The Visitation of the Blessed Virgin Mary; SS Processus and Martinian,lazy json,30,e6f0325529
+Mass,The Proper of the Saints,sar-229,Within the octave of SS Peter and Paul,lazy json,40,0b957c1fc6
+Mass,The Proper of the Saints,sar-230,The octave day of SS Peter and Paul,lazy json,24,63e60fcaa1
+Mass,The Proper of the Saints,sar-231,The translation of St Thomas of Canterbury,lazy json,24,aff95d6f9e
+Mass,The Proper of the Saints,sar-232,The feast of the Relics,lazy json,34,1b0c758a38
+Mass,The Proper of the Saints,sar-233,The Seven Brothers; the translation of St Benedict,lazy json,26,4251fe605c
+Mass,The Proper of the Saints,sar-234,The translation of St Swithun and his companions,lazy json,24,986b224e42
+Mass,The Proper of the Saints,sar-235,The translation of St Osmund,lazy json,24,79f7645807
+Mass,The Proper of the Saints,sar-236,"St Kenelm, king and martyr",lazy json,22,77edc69914
+Mass,The Proper of the Saints,sar-237,"St Arnulf, bishop and martyr",lazy json,20,90d8076194
+Mass,The Proper of the Saints,sar-238,"St Margaret, virgin and martyr",lazy json,24,7c8564efa8
+Mass,The Proper of the Saints,sar-239,"St Praxedes, virgin",lazy json,18,4af13037d9
+Mass,The Proper of the Saints,sar-240,St Mary Magdalene,lazy json,26,1ebe396cc9
+Mass,The Proper of the Saints,sar-241,"St Apollinaris, martyr",lazy json,18,82b5e7284a
+Mass,The Proper of the Saints,sar-242,"St James, apostle",lazy json,34,cf4c6192b2
+Mass,The Proper of the Saints,sar-243,"St Anne, mother of Mary",lazy json,24,836be7b406
+Mass,The Proper of the Saints,sar-244,The Seven Sleepers,lazy json,24,fe20084fa0
+Mass,The Proper of the Saints,sar-245,"St Samson, bishop",lazy json,46,5758b69b75
+Mass,The Proper of the Saints,sar-246,"SS Felix, Simplicius, Faustinus and Beatrice",lazy json,24,b5515ce9d9
+Mass,The Proper of the Saints,sar-247,"SS Abdon and Sennen, martyrs",lazy json,20,4692df7f2f
+Mass,The Proper of the Saints,sar-248,"St Germanus, bishop and confessor",lazy json,46,1996f5ecf2
+Mass,The Proper of the Saints,sar-249,"St Stephen, pope and martyr",lazy json,22,78588a4192
+Mass,The Proper of the Saints,sar-250,"The Finding of St Stephen, first martyr",lazy json,22,87524770ca
+Mass,The Proper of the Saints,sar-251,"St Oswald, king and martyr",lazy json,18,a81afda055
+Mass,The Proper of the Saints,sar-252,The Transfiguration of the Lord,lazy json,27,da25a67ca5
+Mass,The Proper of the Saints,sar-253,"SS Sixtus, Felicissimus and Agapitus; the feast of the Name of Jesus",lazy json,44,3e6c4cc766
+Mass,The Proper of the Saints,sar-254,"St Donatus, bishop and martyr",lazy json,20,5203155f18
+Mass,The Proper of the Saints,sar-255,"St Cyriacus and his companions, martyrs",lazy json,24,9867e5fe16
+Mass,The Proper of the Saints,sar-256,"The vigil and feast of St Laurence, martyr",lazy json,48,2d1cffeeb4
+Mass,The Proper of the Saints,sar-257,"St Tiburtius, martyr",lazy json,25,a5b3b8994f
+Mass,The Proper of the Saints,sar-258,St Hippolytus and his companions,lazy json,18,984efdc809
+Mass,The Proper of the Saints,sar-259,The vigil and feast of the Assumption of the Blessed Virgin Mary,lazy json,58,40e6ca5d22
+Mass,The Proper of the Saints,sar-260,The octave day of St Laurence; within the octave of the Assumption,lazy json,24,a714015bdd
+Mass,The Proper of the Saints,sar-261,"St Agapitus, martyr",lazy json,8,3c42bba783
+Mass,The Proper of the Saints,sar-262,"St Magnus, martyr; the octave day of the Assumption; St Bartholomew, apostle",lazy json,32,d826460018
+Mass,The Proper of the Saints,sar-263,"St Rufus, martyr",lazy json,20,e91088b749
+Mass,The Proper of the Saints,sar-264,"St Augustine, bishop and doctor",lazy json,46,224ac0bee0
+Mass,The Proper of the Saints,sar-265,The Beheading of St John the Baptist,lazy json,20,3d8b1affcd
+Mass,The Proper of the Saints,sar-266,"SS Felix and Adauctus, martyrs",lazy json,20,ba7c17289a
+Mass,The Proper of the Saints,sar-267,"St Cuthburga, virgin",lazy json,22,8ee998ef9d
+Mass,The Proper of the Saints,sar-268,"St Giles, abbot",lazy json,32,b84a27bc33
+Mass,The Proper of the Saints,sar-269,"The translation of St Cuthbert, bishop",lazy json,22,12f5b27253
+Mass,The Proper of the Saints,sar-270,"St Bertin, abbot",lazy json,22,2796cd198a
+Mass,The Proper of the Saints,sar-271,The Nativity of the Blessed Virgin Mary,lazy json,30,bc7dbac4a4
+Mass,The Proper of the Saints,sar-272,"St Gorgonius, martyr",lazy json,6,633de5b960
+Mass,The Proper of the Saints,sar-273,"SS Protus and Hyacinth, martyrs",lazy json,8,bb8aba361d
+Mass,The Proper of the Saints,sar-274,The Exaltation of the Holy Cross,lazy json,30,12d3e2126c
+Mass,The Proper of the Saints,sar-275,"St Edith, virgin",lazy json,30,dcb9b89f9e
+Mass,The Proper of the Saints,sar-276,"St Lambert, bishop and martyr",lazy json,18,f1e978ba9d
+Mass,The Proper of the Saints,sar-277,"The vigil and feast of St Matthew, apostle and evangelist",lazy json,24,c0debf4284
+Mass,The Proper of the Saints,sar-278,"St Laud, bishop and confessor",lazy json,24,42e2237e36
+Mass,The Proper of the Saints,sar-279,"St Maurice and his companions, martyrs",lazy json,24,a8d2c89359
+Mass,The Proper of the Saints,sar-280,"St Thecla, virgin and martyr",lazy json,22,8cd619da7d
+Mass,The Proper of the Saints,sar-281,"St Firmin, bishop and martyr",lazy json,20,8a3706a854
+Mass,The Proper of the Saints,sar-282,SS Cyprian and Justina,lazy json,20,8e5501fbf5
+Mass,The Proper of the Saints,sar-283,"SS Cosmas and Damian, martyrs",lazy json,22,6f2e8dff0f
+Mass,The Proper of the Saints,sar-284,St Michael the Archangel,lazy json,26,26e461db28
+Mass,The Proper of the Saints,sar-285,"St Jerome, priest and doctor",lazy json,24,cd5b886c9a
+Mass,The Proper of the Saints,sar-286,"SS Remigius, Germanus, Vedast and Bavo",lazy json,30,44f265593f
+Mass,The Proper of the Saints,sar-287,"St Leger, bishop and martyr",lazy json,22,75cf8c74db
+Mass,The Proper of the Saints,sar-288,"St Faith, virgin and martyr",lazy json,22,1ba98ecb8e
+Mass,The Proper of the Saints,sar-289,"SS Mark, Marcellus and Apuleius",lazy json,22,0c162ce15c
+Mass,The Proper of the Saints,sar-290,"St Denis and his companions, martyrs",lazy json,24,3033706cc2
+Mass,The Proper of the Saints,sar-291,"St Gereon and his companions, martyrs",lazy json,22,a9cc890983
+Mass,The Proper of the Saints,sar-292,"St Nicasius and his companions, martyrs",lazy json,22,cb95771953
+Mass,The Proper of the Saints,sar-293,"The translation of St Edward, king and confessor",lazy json,30,0af1f9fbb7
+Mass,The Proper of the Saints,sar-294,"St Callistus, pope and martyr",lazy json,20,3a21239591
+Mass,The Proper of the Saints,sar-295,"St Wulfram, bishop and confessor",lazy json,22,881d8f4936
+Mass,The Proper of the Saints,sar-296,St Michael on Mount Tumba,lazy json,24,4a6b62b096
+Mass,The Proper of the Saints,sar-297,"St Etheldreda, virgin",lazy json,26,a530357264
+Mass,The Proper of the Saints,sar-298,"St Luke, evangelist",lazy json,28,f05d967aa2
+Mass,The Proper of the Saints,sar-299,"St Frideswide, virgin",lazy json,24,ffa6d69bca
+Mass,The Proper of the Saints,sar-300,The Eleven Thousand Virgins and martyrs,lazy json,22,8d7e1bc844
+Mass,The Proper of the Saints,sar-301,"St Romanus, archbishop of Rouen",lazy json,24,2964ff2cd6
+Mass,The Proper of the Saints,sar-302,"SS Crispin and Crispinian, martyrs",lazy json,30,cb0763a554
+Mass,The Proper of the Saints,sar-303,"The vigil of SS Simon and Jude, apostles",lazy json,22,f7de0e23b9
+Mass,The Proper of the Saints,sar-304,"SS Simon and Jude, apostles",lazy json,36,b250dcfc0e
+Mass,The Proper of the Saints,sar-305,All Saints; All Souls,lazy json,42,f013455699
+Mass,The Proper of the Saints,sar-306,"St Eustace and his companions, martyrs",lazy json,8,4330aa6ce8
+Mass,The Proper of the Saints,sar-307,"St Winifred, virgin and martyr",lazy json,38,5806287ea2
+Mass,The Proper of the Saints,sar-308,"St Leonard, abbot",lazy json,24,3cf8be6506
+Mass,The Proper of the Saints,sar-309,The Four Crowned Martyrs,lazy json,20,e84196dd02
+Mass,The Proper of the Saints,sar-310,"St Theodore, martyr",lazy json,22,99bb82ae92
+Mass,The Proper of the Saints,sar-311,"St Martin, bishop and confessor",lazy json,36,f5d9e808c6
+Mass,The Proper of the Saints,sar-312,"St Brice, bishop and confessor",lazy json,22,1c9f50b07d
+Mass,The Proper of the Saints,sar-313,"St Malo, bishop and confessor",lazy json,26,ad0a36c294
+Mass,The Proper of the Saints,sar-314,"St Edmund, archbishop",lazy json,19,9cdfe93bdf
+Mass,The Proper of the Saints,sar-315,"St Hugh, bishop and confessor",lazy json,36,e440751f47
+Mass,The Proper of the Saints,sar-316,The octave day of St Martin,lazy json,24,9991d21de8
+Mass,The Proper of the Saints,sar-317,"St Edmund, king and martyr",lazy json,24,89dc8c297d
+Mass,The Proper of the Saints,sar-318,"St Cecilia, virgin and martyr",lazy json,24,d0e1c6755d
+Mass,The Proper of the Saints,sar-319,"St Clement, pope and martyr",lazy json,30,8bb31c50d4
+Mass,The Proper of the Saints,sar-320,"St Chrysogonus, martyr",lazy json,22,851a59ab8c
+Mass,The Proper of the Saints,sar-321,"St Katherine, virgin and martyr",lazy json,22,75e9616b7a
+Mass,The Proper of the Saints,sar-322,"St Linus, pope and martyr",lazy json,24,a15ff849e9
+Mass,The Proper of the Saints,sar-324,The vigil of one apostle or evangelist,lazy json,26,942cb44c16
+Mass,The Proper of the Saints,sar-325,The feast of one apostle,lazy json,22,89462257e7
+Mass,The Common of the Saints,sar-326,The Common of apostles and martyrs,lazy json,138,ac4c76fd4d
+Mass,The Common of the Saints,sar-327,For many martyrs,lazy json,134,f1ad5f74da
+Mass,The Common of the Saints,sar-328,For one confessor,lazy json,62,dfdba10e30
+Mass,The Common of the Saints,sar-329,For one confessor and doctor,lazy json,22,c73d0eb746
+Mass,The Common of the Saints,sar-330,For one confessor and abbot,lazy json,24,4b5e11f73c
+Mass,The Common of the Saints,sar-331,"The Common: many confessors, virgins and others",lazy json,178,40484f78da
+Mass,The Common of the Saints,sar-332,Mass of the Angels,lazy json,22,d50163a0b2
+Mass,The Common of the Saints,sar-333,The Mass “Salus populi”,lazy json,22,55f33afdf3
+Mass,The Common of the Saints,sar-334,The commemoration of the Holy Spirit,lazy json,30,2f96ba50e9
+Mass,The Common of the Saints,sar-335,The commemoration of the Body of Christ,lazy json,38,bf3aab5403
+Mass,The Common of the Saints,sar-336,Of the Holy Cross; of the Five Wounds,lazy json,8,1dbf23a52f
+Mass,The Common of the Saints,sar-337,The feast of the Crown of the Lord,lazy json,42,ea4605b1f5
+Mass,Votive Masses and prayers for various needs,sar-339,The daily Mass of Our Lady: the rules,lazy json,2,9006f53999
+Mass,Votive Masses and prayers for various needs,sar-340,The Mass of Our Lady in Advent,lazy json,6,2c6d11972a
+Mass,Votive Masses and prayers for various needs,sar-341,The daily Mass of Our Lady through the year,lazy json,31,9e742ca64d
+Mass,Votive Masses and prayers for various needs,sar-342,The Mass of Our Lady from Christmas to the Purification,lazy json,56,f5d2831393
+Mass,Votive Masses and prayers for various needs,sar-350,The Mass of Our Lady from the Purification to Advent,lazy json,49,de118ed94b
+Mass,Votive Masses and prayers for various needs,sar-351,Mass for peace,lazy json,22,9d0cbb55d7
+Mass,Votive Masses and prayers for various needs,sar-352,Mass for the king,lazy json,24,301a270606
+Mass,Votive Masses and prayers for various needs,sar-353,Mass to call upon the grace of the Holy Spirit,lazy json,40,19fa0e9710
+Mass,Votive Masses and prayers for various needs,sar-354,Mass to ask for the gift of the Holy Spirit,lazy json,21,b62f221eda
+Mass,Votive Masses and prayers for various needs,sar-355,Mass for sinners,lazy json,20,7097b976e2
+Mass,Votive Masses and prayers for various needs,sar-356,Mass for penitents,lazy json,24,e5d3119a53
+Mass,Votive Masses and prayers for various needs,sar-357,Mass for the gift of divine wisdom,lazy json,20,750fd37e88
+Mass,Votive Masses and prayers for various needs,sar-358,Mass in trouble of heart,lazy json,42,8ad541cfcf
+Mass,Votive Masses and prayers for various needs,sar-359,Mass for the welfare of a friend,lazy json,24,d31c8f0e1b
+Mass,Votive Masses and prayers for various needs,sar-360,Mass for fair weather,lazy json,20,5552d3027b
+Mass,Votive Masses and prayers for various needs,sar-361,Mass to ask for rain,lazy json,22,f8539ed1b2
+Mass,Votive Masses and prayers for various needs,sar-362,Mass in time of war,lazy json,22,b3ced79055
+Mass,Votive Masses and prayers for various needs,sar-363,Mass for one held in prison,lazy json,17,9f5aa1f9d9
+Mass,Votive Masses and prayers for various needs,sar-364,Mass against a plague among people,lazy json,22,7cbdf4dc68
+Mass,Votive Masses and prayers for various needs,sar-365,Against a plague among animals,lazy json,26,6c2d13616f
+Mass,Votive Masses and prayers for various needs,sar-366,For a friend,lazy json,6,89f0b954d7
+Mass,Votive Masses and prayers for various needs,sar-367,For a sick person near death,lazy json,6,23dabd8b32
+Mass,Votive Masses and prayers for various needs,sar-368,For travellers,lazy json,12,ad326cc8e7
+Mass,Votive Masses and prayers for various needs,sar-369,For the bishop,lazy json,8,62f1e4ba8d
+Mass,Votive Masses and prayers for various needs,sar-370,For prelates and those under them,lazy json,12,28aea00a17
+Mass,Votive Masses and prayers for various needs,sar-371,Against temptations of the flesh,lazy json,6,5225b8a23a
+Mass,Votive Masses and prayers for various needs,sar-372,Against evil thoughts,lazy json,6,a8bd69c975
+Mass,Votive Masses and prayers for various needs,sar-373,To ask for the gift of tears,lazy json,6,38bd5b3089
+Mass,Votive Masses and prayers for various needs,sar-374,Against storms,lazy json,6,39da49054f
+Mass,Votive Masses and prayers for various needs,sar-375,Against those who attack the Church,lazy json,6,a81b32e019
+Mass,Votive Masses and prayers for various needs,sar-376,For those at sea,lazy json,6,b627c581bf
+Mass,Votive Masses and prayers for various needs,sar-377,For benefactors and the welfare of the living,lazy json,10,f06fb843b5
+Mass,Votive Masses and prayers for various needs,sar-378,Against enemies,lazy json,20,e16a100d1f
+Mass,Votive Masses and prayers for various needs,sar-379,Against the heathen,lazy json,6,d7e115eacc
+Mass,Votive Masses and prayers for various needs,sar-380,For penitents,lazy json,8,9fcdc04636
+Mass,Votive Masses and prayers for various needs,sar-381,For the whole Church,lazy json,6,4658d8e361
+Mass,Votive Masses and prayers for various needs,sar-382,For peace,lazy json,6,ffa80b820e
+Mass,Votive Masses and prayers for various needs,sar-383,For the king and queen,lazy json,26,9e13e732b6
+Mass,Votive Masses and prayers for various needs,sar-384,Mass of the Trinity; the Order of Marriage and other rites,lazy json,95,c4107a0a00
+Mass,Votive Masses and prayers for various needs,sar-385,The service for pilgrims,lazy json,26,b9f9d4b5fb
+Mass,Masses for the dead,sar-386,Mass for the dead,lazy json,46,e00fe01b6e
+Mass,Masses for the dead,sar-387,For dead bishops,lazy json,6,1b426a33fb
+Mass,Masses for the dead,sar-388,For brothers and sisters,lazy json,6,497446156a
+Mass,Masses for the dead,sar-389,For dead benefactors,lazy json,6,8e49a70b60
+Mass,Masses for the dead,sar-390,For an abbot,lazy json,6,7758314dc8
+Mass,Masses for the dead,sar-391,For a priest,lazy json,6,da40979fbc
+Mass,Masses for the dead,sar-392,For a father and mother,lazy json,6,50385029e7
+Mass,Masses for the dead,sar-393,For any dead person,lazy json,6,3fb6fb8283
+Mass,Masses for the dead,sar-394,For a dead friend,lazy json,6,218d804c72
+Mass,Masses for the dead,sar-395,For one taken by sudden death,lazy json,6,ddb3bb905d
+Mass,Masses for the dead,sar-396,For men of the household,lazy json,6,6252a8137a
+Mass,Masses for the dead,sar-397,For women of the household,lazy json,6,705d90269f
+Mass,Masses for the dead,sar-398,For a dead woman,lazy json,6,4171e1cc53
+Mass,Masses for the dead,sar-399,For the thirty days (trental),lazy json,6,a3827efa3b
+Mass,Masses for the dead,sar-400,For benefactors,lazy json,6,b9323a5369
+Mass,Masses for the dead,sar-401,For those who rest in the cemetery (check title),lazy json,6,05fdaf8501
+Mass,Masses for the dead,sar-402,For those we are bound to pray for,lazy json,6,7f4847293d
+Mass,Masses for the dead,sar-403,For all the faithful departed,lazy json,42,ad785f841b
+Mass,Other votive Masses,sar-404,A sequence for the dead; Mass against a plague,lazy json,22,3997caabd8
+Mass,Other votive Masses,sar-405,Mass for travellers (of the Three Kings),lazy json,2,97c2619475
+Mass,Other votive Masses,sar-406,Mass of St Sebastian in time of plague,lazy json,32,494c6e5995
+Mass,Other votive Masses,sar-407,Mass of St Roch,lazy json,46,ce0cbc2999
+Mass,Other votive Masses,sar-408,Mass of St Erasmus,lazy json,26,2cf628d1db
+Mass,Other votive Masses,sar-409,"Mass of St Roch, confessor (another)",lazy json,43,cf5a0726ac
+Mass,Other votive Masses,sar-410,"Mass of St Anthony, confessor",lazy json,26,6246f5ef14
+Mass,Other votive Masses,sar-411,Mass of St Raphael the Archangel,lazy json,38,b4580faed6
+Mass,Other votive Masses,sar-413,St Gabriel the Archangel; the Presentation of the Blessed Virgin Mary,lazy json,72,0e7756f8bb
+Mass,Other votive Masses,sar-414,The Compassion of the Blessed Virgin Mary; St Armagil,lazy json,30,953c51608e
+Mass,Other votive Masses,sar-415,St Barbara; of the Passion of the Lord; the Kyrie chants,lazy json,42,4ed519c4b9
+Office,,matutinae-dominica,Sunday Matins,inline,152,8d021428d0
+Office,,matutinae-feria2,Monday Matins,inline,78,ea61360da6
+Office,,matutinae-feria3,Tuesday Matins,inline,78,91c8247e87
+Office,,matutinae-feria4,Wednesday Matins,inline,78,292cfdbe48
+Office,,matutinae-feria5,Thursday Matins,inline,78,d67000aef4
+Office,,matutinae-feria6,Friday Matins,inline,78,1774ca45a7
+Office,,matutinae-sabbato,Saturday Matins,inline,78,22e4b65d48
+Office,,laudes-dominica,Sunday Lauds,inline,61,9ff5e8a420
+Office,,laudes-feria2,Monday Lauds,inline,57,c50f45eb56
+Office,,laudes-feria3,Tuesday Lauds,inline,57,bba804506f
+Office,,laudes-feria4,Wednesday Lauds,inline,57,e80025dc27
+Office,,laudes-feria5,Thursday Lauds,inline,57,216738d77f
+Office,,laudes-feria6,Friday Lauds,inline,57,b140a343b5
+Office,,laudes-sabbato,Saturday Lauds,inline,57,49ad7b7e08
+Office,,prima-dominica,Prime on Sundays,inline,67,f289e5be3e
+Office,,prima-feria,Prime on weekdays,inline,48,05ceffe899
+Office,,tertia,Terce,inline,32,307f565390
+Office,,sexta,Sext,inline,32,fc82c0227f
+Office,,nona,None,inline,32,834891e788
+Office,,memoriae,The common memorials (after Lauds and Vespers),inline,76,27d5486ab1
+Office,,antiphonae-dominicales,Sunday antiphons on the Benedictus and the Magnificat,inline,310,51340722eb
+Office,,antiphonae-o,The O antiphons of Advent,inline,24,843b6bbdb5
+Office,,vesperae-dominica,Sunday Vespers,inline,45,6739585b02
+Office,,vesperae-feria2,Monday Vespers,inline,46,e33db8ba98
+Office,,vesperae-feria3,Tuesday Vespers,inline,46,01973df8b6
+Office,,vesperae-feria4,Wednesday Vespers,inline,46,416e194c82
+Office,,vesperae-feria5,Thursday Vespers,inline,46,6ba5e2eb11
+Office,,vesperae-feria6,Friday Vespers,inline,46,c424b668c5
+Office,,vesperae-sabbato,Saturday Vespers (the first Vespers of Sunday),inline,46,aab4d580a4
+Office,,completorium,Compline,inline,50,6ea94e8f77
+Office,The Proper of the Season,sar-mat-adventus,Matins lessons: Advent,lazy json,269,69a6a6736d
+Office,The Proper of the Season,sar-mat-nativitas,Matins lessons: Christmas to the octave of the Epiphany,lazy json,329,e5d344e97b
+Office,The Proper of the Season,sar-mat-epiphania,Matins lessons: after the octave of the Epiphany,lazy json,294,62e70f4ac8
+Office,The Proper of the Season,sar-mat-septuagesima,Matins lessons: Septuagesima to the first Sunday of Lent,lazy json,181,ad9bbc86d2
+Office,The Proper of the Season,sar-mat-quadragesima,Matins lessons: Lent,lazy json,326,2f8533a22a
+Office,The Proper of the Season,sar-mat-hebdomada-sancta,Matins lessons: Holy Week,lazy json,118,800f52b99e
+Office,The Proper of the Season,sar-mat-pascha,Matins lessons: Easter to the Ascension,lazy json,211,fd0048fa48
+Office,The Proper of the Season,sar-mat-ascensio,"Matins lessons: Ascension, Pentecost, Trinity, Corpus Christi",lazy json,238,5f26a0bbe9
+Office,The Proper of the Season,sar-mat-historiae,Matins lessons: after Trinity (the histories),lazy json,953,7f0c3340f8
+Office,The Proper of the Season,sar-mat-dedicatio,Matins lessons: the Dedication of a church,lazy json,99,8ef34b2a0c
+Office,The Proper of the Season,sar-lv-adventus,Lauds and Vespers: Advent,lazy json,264,584d269fd9
+Office,The Proper of the Season,sar-lv-nativitas,Lauds and Vespers: Christmas to the octave of the Epiphany,lazy json,238,33bcc2db78
+Office,The Proper of the Season,sar-lv-epiphania,Lauds and Vespers: after the octave of the Epiphany,lazy json,54,31e5d0dc2f
+Office,The Proper of the Season,sar-lv-septuagesima,Lauds and Vespers: Septuagesima to the first Sunday of Lent,lazy json,75,97d4e13842
+Office,The Proper of the Season,sar-lv-quadragesima,Lauds and Vespers: Lent,lazy json,208,622d6b5118
+Office,The Proper of the Season,sar-lv-hebdomada-sancta,Lauds and Vespers: Holy Week,lazy json,96,d436d171da
+Office,The Proper of the Season,sar-lv-pascha,Lauds and Vespers: Easter to the Ascension,lazy json,158,5333947ab7
+Office,The Proper of the Season,sar-lv-ascensio,"Lauds and Vespers: Ascension, Pentecost, Trinity, Corpus Christi",lazy json,170,ae8b19cadb
+Office,The Proper of the Season,sar-lv-historiae,Lauds and Vespers: after Trinity,lazy json,101,326bfdceca
+Office,The Proper of the Season,sar-lv-dedicatio,Lauds and Vespers: the Dedication of a church,lazy json,23,de6ef613cf
+Office,The Proper of the Saints,sar-sanct-lessons,Matins lessons of the saints (Latin),lazy json,2193,f31418d9f0
+Office,The Proper of the Saints,sar-sanct-collects,Collects of the saints,lazy json,405,74aef2168d
+Little Office,,matins,Matins,inline,51,53965f22c2
+Little Office,,lauds,Lauds,inline,235,15ae6b728e
