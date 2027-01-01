@@ -518,6 +518,7 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
 - 1 Jan 2027 — Sarum saints' Office: English for all of January's Matins readings (Wulstan, Sebastian, Agnes, Vincent, the Conversion of St Paul, Julian, Agnes's octave). Latin cleaned the same way; words the scan lost are supplied in [square brackets] and marked "check" in the English. 913 readings left, February to November.
 - 1 Jan 2027 — Sarum saints' Office: English for all of February's Matins readings (Brigid, Candlemas, Blaise, Agatha, Amand and Vedast, Scholastica, Valentine, Juliana, St Peter's Chair, Matthias). The source's own name spellings are kept in the Latin. 859 readings left, March to November.
 - 1 Jan 2027 — Sarum saints' Office: English for all of March's Matins readings (David, Chad, Perpetua and Felicity, Gregory, Edward king and martyr, Cuthbert, Benedict, the Annunciation). 799 readings left, April to November.
+- 1 Jan 2027 — Sarum saints' Office: English for all of April's Matins readings (Ambrose, Tiburtius and Valerian, George, Mark, Vitalis). 777 readings left, May to November.
 
 ## To check
 
