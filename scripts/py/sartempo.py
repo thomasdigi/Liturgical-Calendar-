@@ -54,6 +54,7 @@ COMM = [
     ('completoria', 'Ordo Completorii per annum', 'Compline through the year (the twenty-two forms)'),
     ('letania', 'Septem Psalmi Pœnitentiales et Letania', 'The seven penitential psalms and the Litany'),
     ('mortuorum', 'Officium Mortuorum', 'The Office of the Dead'),
+    ('benedictiones', 'Benedictiones ad Matutinas', 'The blessings before the Matins lessons'),
 ]
 
 def dsl(path):
