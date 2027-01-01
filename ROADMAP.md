@@ -509,6 +509,7 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
 - 1 Jan 2027 — **Fixed: the Office of Sarum, Ambrosian and the other rites with a Little Office stayed on "Loading" on the published site.** The rite loader named the Little Office files through a helper, so the site's bundler left them out and the browser got a 404. Each file is now named in full; a new test (test/rite-imports.test.ts) keeps it so. The built site was checked in a browser for all nine rites.
 - 1 Jan 2027 — **Sarum: the Sunday blessing of salt and water (sar-0) has its lost opening back.** The file began in the middle of a word ("…tris"). From Henderson's Processional (1882, pp. 3–4): the opening rubric, the exorcism of salt, the prayer Immensam clementiam, the exorcism of water and the first words of Deus qui ad salutem; scan errors in the rest corrected; English our own. This is the first item of the Sarum plan (reports/sarum/PLAN.md, progress in reports/sarum/NEXT.md).
 - 1 Jan 2027 — **Sarum: Palm Sunday (sar-80) and Pentecost Ember Wednesday (sar-113) opening rubrics corrected from Dickinson's Missal**, with new English; a footnote that had slipped into the Ember Wednesday Officium removed.
+- 1 Jan 2027 — The user lifted the rule "do not merge into main until the Ambrosian rite is finished"; HANDOFF updated. The Sarum plan (reports/sarum/PLAN.md) is now the main work.
 
 ## To check
 

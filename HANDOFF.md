@@ -34,7 +34,7 @@ Order: "## Progress log" (just before "## To check"), "## To check" (points 1-54
 - The user hates failed builds. Watch the build after each merge.
 
 ## Publishing (all via `gh api`; GraphQL does not work)
-1. Branch: `claude/liturgical-calendar-planning-nyrfzg`. Commit, then `git push -u origin <branch>`.
+1. Branch: `ccr-e654eeb0-cndvf1` (this session). Merging into main is allowed (user, 1 Jan 2027). Commit, then `git push -u origin <branch>`.
 2. Open the PR: `gh api repos/thomasdigi/liturgical-calendar-/pulls -X POST -f head=<branch> -f base=main -f title=... -f body="$B" --jq .number`
 3. Merge (retry in a loop): `gh api -X PUT repos/thomasdigi/liturgical-calendar-/pulls/$N/merge -f merge_method=merge --jq .merged`
 4. `git fetch origin main` and `git rev-parse origin/main`.
@@ -54,7 +54,7 @@ Order: "## Progress log" (just before "## To check"), "## To check" (points 1-54
 
 ## State of the work (15 Dec 2026)
 ### Ambrosian: about 89%
-The full plan, step by step, is in AMBROSIAN-PLAN.md (follow its order). From 21 Dec use its section "A cheaper way of working": scripts read and draft, images only for marked words, English matched from Divinum Officium first. Do not merge into main until the Ambrosian rite is finished.
+The full plan, step by step, is in AMBROSIAN-PLAN.md (follow its order). From 21 Dec use its section "A cheaper way of working": scripts read and draft, images only for marked words, English matched from Divinum Officium first.
 Done: all Vespers and Little Hours texts in English (own English in scripts/py/amben-own.json since 31 Dec), the whole Mass Proper (1954 Missal), Full Mass (the Ordinary with the day's parts, `web/js/rites/ambrosian-full.js`), the date picks the Mass on about 90% of days, Prime to None (Diurnum 1882), weekday Vespers, Christmas Vespers (Liber Vesperalis 1939), Compline.
 Missing:
 - Matins and Lauds: no source.
