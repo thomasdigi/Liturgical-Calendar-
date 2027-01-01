@@ -46,5 +46,6 @@ export const SARUM_COMM = [
   ['sar-c-mortuorum', {"la": "Officium Mortuorum", "en": "The Office of the Dead"}, L('sar-c-mortuorum')],
   ['sar-c-servitium', {"la": "Servitium beatæ Mariæ", "en": "The service of Our Lady through the year"}, L('sar-c-servitium')],
   ['sar-c-addita', {"la": "Officia addita", "en": "Added Offices: St Thomas, St Chad, the Image of the Saviour, the Presentation"}, L('sar-c-addita')],
+  ['sar-c-tabula', {"la": "Tabula de festorum divisione", "en": "The rules for ranking feasts (Table of the division of feasts)"}, L('sar-c-tabula')],
   ['sar-c-benedictiones', {"la": "Benedictiones ad Matutinas", "en": "The blessings before the Matins lessons"}, L('sar-c-benedictiones')],
 ];
