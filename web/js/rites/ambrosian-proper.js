@@ -491,6 +491,7 @@ export const AMB_PROPER = [
   ['amb-387', { la: "In Vigilia Nativitatis Domini: ad Vesperas", en: "Christmas Eve: the lessons at Vespers" }, L('amb-387')],
   ['amb-389', { la: "In Vigilia Epiphaniae: ad Vesperas", en: "The vigil of the Epiphany: the lessons at Vespers" }, L('amb-389')],
   ['amb-390', { la: "In Purificatione B. M. V.: benedictio candelarum et processio", en: "The Purification: blessing of candles and procession" }, L('amb-390')],
+  ['amb-391', { la: "Dominica in Ramis Palmarum: benedictio ramorum et processio", en: "Palm Sunday: blessing of branches and procession" }, L('amb-391')],
   ['amb-392', { la: "Feria V in Coena Domini: ritus", en: "Maundy Thursday: the rites" }, L('amb-392')],
   ['amb-393', { la: "Feria VI in Parasceve", en: "Good Friday" }, L('amb-393')],
   ['amb-394', { la: "Sabbato Sancto", en: "Holy Saturday" }, L('amb-394')],
