@@ -515,6 +515,7 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
 - 1 Jan 2027 — Sarum saints' Office: 737 scan errors mended from Renwick's Latin Sanctorale (each listed in reports/sarum/saints-office-mended.csv); Latin rubric tails and page headers cut; 23 first-word references made notes; English now 430 of 2,697 texts (Divinum Officium, the app's other Sarum English, own translation of December's antiphons, responsories, chapters, hymns and prayers). Renwick match 78%; 583 texts to check.
 - 1 Jan 2027 — Sarum saints' Office: English for all 344 responsories sung after the Matins readings (own translation; Douay for Scripture). Seven readings that the scan had run into a responsory are now their own blocks. 1,010 readings (about 146,000 Latin words) are still Latin only.
 - 1 Jan 2027 — Sarum saints' Office: English for all of December's Matins readings (St Andrew, St Nicholas, Andrew's octave, the Conception, St Lucy, St Thomas; own translation). The Latin of these readings was cleaned of scan junk and page notes at the same time; responsories that the scan had run into a reading are now their own blocks. 960 readings left, January to November.
+- 1 Jan 2027 — Sarum saints' Office: English for all of January's Matins readings (Wulstan, Sebastian, Agnes, Vincent, the Conversion of St Paul, Julian, Agnes's octave). Latin cleaned the same way; words the scan lost are supplied in [square brackets] and marked "check" in the English. 913 readings left, February to November.
 
 ## To check
 
