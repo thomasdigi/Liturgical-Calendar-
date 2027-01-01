@@ -40,10 +40,11 @@ SCNOTE = {'rubric': {'en': 'The collects of the Proper of the Saints, in the ord
                      'English: Divinum Officium where its Latin is the same prayer, our own translation for the rest.'}}
 SONOTE = {'rubric': {'en': 'The full Office of the saints for this month (antiphons, responsories, chapters, hymns, versicles, prayers and '
                      'lessons, hour by hour), from the scan of the 1531 Breviary (Procter and Wordsworth, fasc. III, 1886), not yet '
-                     'proofread. The saints are in the order of the book. Latin rubrics are left out; texts given by first words only '
+                     'fully proofread. The saints are in the order of the book. Latin rubrics are left out; texts given by first words only '
                      'are listed in English notes. English: Divinum Officium where its Latin is the same text; the rest is Latin only '
                      'for now. Checked against the Latin Sanctorale of the Sarum Rite project (W. Renwick, 2022): the texts not found '
-                     'there are listed in reports/sarum/saints-office-check.csv and need checking against the page images.'}}
+                     'there are listed in reports/sarum/saints-office-check.csv and need checking against the page images. Scan errors mended from that edition are listed in '
+                     'reports/sarum/saints-office-mended.csv.'}}
 SOMON = [(12, 'December', 'December'), (1, 'Januarius', 'January'), (2, 'Februarius', 'February'), (3, 'Martius', 'March'),
          (4, 'Aprilis', 'April'), (5, 'Maius', 'May'), (6, 'Junius', 'June'), (7, 'Julius', 'July'), (8, 'Augustus', 'August'),
          (9, 'September', 'September'), (10, 'October', 'October'), (11, 'November', 'November')]
