@@ -520,6 +520,7 @@ Put them in the Drive folder "Mass & Office". Latin books of any date; English o
 - 1 Jan 2027 — Sarum saints' Office: English for all of March's Matins readings (David, Chad, Perpetua and Felicity, Gregory, Edward king and martyr, Cuthbert, Benedict, the Annunciation). 799 readings left, April to November.
 - 1 Jan 2027 — Sarum saints' Office: English for all of April's Matins readings (Ambrose, Tiburtius and Valerian, George, Mark, Vitalis). 777 readings left, May to November.
 - 1 Jan 2027 — Sarum saints' Office: English for all of May's Matins readings (Philip and James, the Finding of the Cross, John before the Latin Gate, John of Beverley, Gordian, Nereus and Pancras, Dunstan, Aldhelm and Urban, Augustine of Canterbury, Germanus, Petronilla). 735 readings left, June to November.
+- 1 Jan 2027 — Sarum saints' Office: English for all of June's Matins readings (Marcellinus and Peter, Medard, Primus and Felician, Barnabas, Nazarius, Vitus, Cyricus and Julitta, Mark and Marcellian, Gervase and Protase, Alban, Etheldreda, the Nativity of John the Baptist and its octave, John and Paul, Leo, Peter and Paul). 655 readings left, July to November.
 
 ## To check
 
