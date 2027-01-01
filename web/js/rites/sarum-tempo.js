@@ -40,5 +40,6 @@ export const SARUM_SANCT = [
   ['sar-sanct-collects', {la: 'Orationes Sanctorum', en: 'Collects of the saints'}, L('sar-sanct-collects')],
 ];
 export const SARUM_COMM = [
+  ['sar-c-letania', {"la": "Septem Psalmi Pœnitentiales et Letania", "en": "The seven penitential psalms and the Litany"}, L('sar-c-letania')],
   ['sar-c-mortuorum', {"la": "Officium Mortuorum", "en": "The Office of the Dead"}, L('sar-c-mortuorum')],
 ];

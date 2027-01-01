@@ -10,7 +10,8 @@ And scripts/py/sarsanct-data.json and sarsanct-lessons.json: the collects and th
 (St Andrew to St Saturninus), each under the saint it names; English as above.
 Writes web/sarum/sar-mat-<season>.json, sar-lv-<season>.json, sar-sanct-lessons.json and sar-sanct-collects.json (loaded when opened) and web/js/rites/sarum-tempo.js (the menu).
 Usage: python3 -I -B scripts/py/sartempo.py"""
-import json, os
+import json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 NOTE = {'rubric': {'en': 'The lessons and responsories of Matins in the Proper of the Season, from the scan of the 1531 Breviary '
                    '(Procter and Wordsworth, fasc. I, 1882), not yet proofread: check numbers, names and gaps against the book. '
@@ -50,6 +51,7 @@ SOMON = [(12, 'December', 'December'), (1, 'Januarius', 'January'), (2, 'Februar
          (9, 'September', 'September'), (10, 'October', 'October'), (11, 'November', 'November')]
 
 COMM = [
+    ('letania', 'Septem Psalmi Pœnitentiales et Letania', 'The seven penitential psalms and the Litany'),
     ('mortuorum', 'Officium Mortuorum', 'The Office of the Dead'),
 ]
 
@@ -67,6 +69,12 @@ def dsl(path):
             assert la.count('\n') == en.count('\n') or not en, la[:60]
             out.append({'prayer': {'la': la, 'en': en} if en.strip() else {'la': la, 'nt': True}})
         elif k == 'U': out.append({'rubric': {'en': t}})
+        elif k == 'S':  # a psalm in full (Vulgate, Douay-Rheims): S 6 [title la || title en] ; 'S- 6' without Gloria Patri
+            from sarvesp import psalm, GLORIA
+            n, _, tt = t.lstrip('- ').partition(' ')
+            la, en = tt.split(' || ') if tt else (f'Psalmus {n}.', f'Psalm {n}')
+            out.append({'h': {'la': la, 'en': en}}); out.append({'prayer': dict(zip(('la', 'en'), psalm(int(n))))})
+            if not L.startswith('S-'): out.append({'prayer': dict(zip(('la', 'en'), GLORIA))})
         elif k == 'C':
             if out and 'rubric' in out[-1] and out[-1]['rubric']['en'].startswith('Given by first words'): out[-1]['rubric']['en'] += ' ' + t
             else: out.append({'rubric': {'en': 'Given by first words only (see the Psalter): ' + t}})
