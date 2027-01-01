@@ -75,7 +75,6 @@ export const AMB_PROPER = [
   ['amb-59', { la: "Feria IV in Authentica", en: "Wednesday of Holy Week" }, L('amb-59')],
   ['amb-60', { la: "Feria V in Coena Domini", en: "Maundy Thursday" }, L('amb-60')],
   ['amb-61', { la: "Sabbato Sancto: Missa ejusdem diei in Ecclesia hyemali, pro baptizatis", en: "Holy Saturday: the Mass of the same day in the winter church, for the newly baptised" }, L('amb-61')],
-  ['amb-62', { la: "Sabbato Sancto: Missa pro baptizatis (pars altera: Commemoratio pro defunctis, Confractorium, Transitorium)", en: "Holy Saturday: the Mass for the newly baptised (its second part: the Commemoration of the dead, the Confractorium and Transitorium)" }, L('amb-62')],
   ['amb-63', { la: "In die sancto Paschae", en: "Easter Day" }, L('amb-63')],
   ['amb-64', { la: "Feria II in Albis: Missa pro baptizatis", en: "Easter Monday: Mass for the baptised" }, L('amb-64')],
   ['amb-65', { la: "Feria II in Albis: Missa de Octava", en: "Easter Monday: Mass of the octave" }, L('amb-65')],
