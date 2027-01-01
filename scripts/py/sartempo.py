@@ -10,7 +10,8 @@ And scripts/py/sarsanct-data.json and sarsanct-lessons.json: the collects and th
 (St Andrew to St Saturninus), each under the saint it names; English as above.
 Writes web/sarum/sar-mat-<season>.json, sar-lv-<season>.json, sar-sanct-lessons.json and sar-sanct-collects.json (loaded when opened) and web/js/rites/sarum-tempo.js (the menu).
 Usage: python3 -I -B scripts/py/sartempo.py"""
-import json, os
+import json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 NOTE = {'rubric': {'en': 'The lessons and responsories of Matins in the Proper of the Season, from the scan of the 1531 Breviary '
                    '(Procter and Wordsworth, fasc. I, 1882), not yet proofread: check numbers, names and gaps against the book. '
@@ -28,8 +29,11 @@ LVNOTE = {'rubric': {'en': 'The proper antiphons, chapters, hymns, versicles and
                      'out. English: Divinum Officium where its Latin is the same text, Douay-Rheims for most chapters, our own '
                      'translation for the rest (hymns in plain prose).'}}
 SLNOTE = {'rubric': {'en': 'The Matins lessons of the Proper of the Saints, in the order of the book (St Andrew to St Saturninus), '
-                     'from the scan of the 1531 Breviary (Procter and Wordsworth, fasc. III, 1886), not yet proofread; Latin only '
-                     'for now (mostly the legends of the saints, which the Roman books do not have). The saint over each set of '
+                     'from the scan of the 1531 Breviary (Procter and Wordsworth, fasc. III, 1886) (mostly the legends of the saints, '
+                     'which the Roman books do not have). The same lessons, with their responsories, are in each month’s Office of the '
+                     'saints (Part menu); where a lesson there matched one here, its proofread Latin and its English are used here too. '
+                     'A lesson still in grey was divided differently there (joined to the next lesson): its English is in that month’s '
+                     'Office of the saints. The saint over each set of '
                      'lessons was read from the lessons themselves; where it says “check the name”, it is a guess from the order '
                      'of the book. Lessons the book gives by first words only, and the responsories, are not shown. Check numbers, '
                      'names and gaps against the page images.'}}
@@ -38,6 +42,54 @@ SCNOTE = {'rubric': {'en': 'The collects of the Proper of the Saints, in the ord
                      'yet proofread. The saint named under each collect was read from the collect itself: check against the page '
                      'images. Feasts whose collect the book takes from the Common, or gives by first words only, are not listed. '
                      'English: Divinum Officium where its Latin is the same prayer, our own translation for the rest.'}}
+SONOTE = {'rubric': {'en': 'The full Office of the saints for this month (antiphons, responsories, chapters, hymns, versicles, prayers and '
+                     'lessons, hour by hour), from the scan of the 1531 Breviary (Procter and Wordsworth, fasc. III, 1886), not yet '
+                     'fully proofread. The saints are in the order of the book. Latin rubrics are left out; texts given by first words only '
+                     'are listed in English notes. English: Divinum Officium where its Latin is the same text; the rest is Latin only '
+                     'for now. Checked against the Latin Sanctorale of the Sarum Rite project (W. Renwick, 2022): the texts not found '
+                     'there are listed in reports/sarum/saints-office-check.csv and need checking against the page images. Scan errors mended from that edition are listed in '
+                     'reports/sarum/saints-office-mended.csv.'}}
+SOMON = [(12, 'December', 'December'), (1, 'Januarius', 'January'), (2, 'Februarius', 'February'), (3, 'Martius', 'March'),
+         (4, 'Aprilis', 'April'), (5, 'Maius', 'May'), (6, 'Junius', 'June'), (7, 'Julius', 'July'), (8, 'Augustus', 'August'),
+         (9, 'September', 'September'), (10, 'October', 'October'), (11, 'November', 'November')]
+
+COMM = [
+    ('completoria', 'Ordo Completorii per annum', 'Compline through the year (the twenty-two forms)'),
+    ('letania', 'Septem Psalmi Pœnitentiales et Letania', 'The seven penitential psalms and the Litany'),
+    ('commune', 'Commune Sanctorum', 'The Common of the Saints'),
+    ('mortuorum', 'Officium Mortuorum', 'The Office of the Dead'),
+    ('servitium','Servitium beatæ Mariæ','The service of Our Lady through the year'),
+    ('addita','Officia addita','Added Offices: St Thomas, St Chad, the Image of the Saviour, the Presentation'),
+    ('tabula','Tabula de festorum divisione','The rules for ranking feasts (Table of the division of feasts)'),
+    ('benedictiones', 'Benedictiones ad Matutinas', 'The blessings before the Matins lessons'),
+]
+
+def dsl(path):
+    """A service written line by line: H la || en (heading); P la || en (text; no English = not yet translated);
+    U English rubric; C a text given by its first words (joined into one rubric)."""
+    out = []
+    for L in open(path, encoding='utf-8'):
+        L = L.rstrip('\n')
+        if not L.strip() or L.startswith('#'): continue
+        k, t = L[0], L[2:].replace('\\n', '\n')
+        if k in 'HP':
+            la, en = t.split(' || ')
+            if k == 'H': out.append({'h': {'la': la, 'en': en}}); continue
+            assert la.count('\n') == en.count('\n') or not en, la[:60]
+            out.append({'prayer': {'la': la, 'en': en} if en.strip() else {'la': la, 'nt': True}})
+        elif k == 'U': out.append({'rubric': {'en': t}})
+        elif k == 'S':  # a psalm in full (Vulgate, Douay-Rheims): S 6 [title la || title en] ; 'S- 6' without Gloria Patri
+            from sarvesp import psalm, GLORIA
+            n, _, tt = t.lstrip('- ').partition(' ')
+            la, en = tt.split(' || ') if tt else (f'Psalmus {n}.', f'Psalm {n}')
+            out.append({'h': {'la': la, 'en': en}}); out.append({'prayer': dict(zip(('la', 'en'), psalm(int(n))))})
+            if not L.startswith('S-'): out.append({'prayer': dict(zip(('la', 'en'), GLORIA))})
+        elif k == 'C':
+            if out and 'rubric' in out[-1] and out[-1]['rubric']['en'].startswith('Given by first words'): out[-1]['rubric']['en'] += ' ' + t
+            else: out.append({'rubric': {'en': 'Given by first words only (see the Psalter): ' + t}})
+        else: raise SystemExit(f'{path}: bad line: {L[:60]}')
+    return out
+
 def main():
     data = json.load(open(f'{ROOT}/scripts/py/sartempo-data.json', encoding='utf-8'))
     menu = []
@@ -77,13 +129,29 @@ def main():
             body.append({'prayer': {'la': x['la'], 'en': x['en']} if x['en'] else {'la': x['la'], 'nt': True}})
     with open(f'{ROOT}/web/sarum/sar-sanct-lessons.json', 'w', encoding='utf-8') as f:
         json.dump(body, f, ensure_ascii=False, separators=(',', ':'))
-    sanct = "  ['sar-sanct-lessons', {la: 'Lectiones Sanctorum ad Matutinas', en: 'Matins lessons of the saints (Latin)'}, L('sar-sanct-lessons')],\n"
+    so = json.load(open(f'{ROOT}/scripts/py/sarso-data.json', encoding='utf-8'))
+    somenu = []
+    for m, la, en in SOMON:
+        pid = f'sar-so-{m:02d}'
+        with open(f'{ROOT}/web/sarum/{pid}.json', 'w', encoding='utf-8') as f:
+            json.dump([SONOTE] + so[str(m)], f, ensure_ascii=False, separators=(',', ':'))
+        somenu.append(f"  ['{pid}', {json.dumps({'la': 'Officium Sanctorum: ' + la, 'en': 'Office of the saints: ' + en}, ensure_ascii=False)}, L('{pid}')],")
+    sanct = '\n'.join(somenu) + '\n'
+    sanct += "  ['sar-sanct-lessons', {la: 'Lectiones Sanctorum ad Matutinas', en: 'Matins lessons of the saints'}, L('sar-sanct-lessons')],\n"
     sanct += "  ['sar-sanct-collects', {la: 'Orationes Sanctorum', en: 'Collects of the saints'}, L('sar-sanct-collects')],"
+    # Other services of the Breviary (fasc. II): one file each, written as a short text (scripts/py/sarcomm/<id>.dsl).
+    comm = []
+    for cid, la, en in COMM:
+        body = dsl(f'{ROOT}/scripts/py/sarcomm/{cid}.dsl')
+        with open(f'{ROOT}/web/sarum/sar-c-{cid}.json', 'w', encoding='utf-8') as f:
+            json.dump(body, f, ensure_ascii=False, separators=(',', ':'))
+        comm.append(f"  ['sar-c-{cid}', {json.dumps({'la': la, 'en': en}, ensure_ascii=False)}, L('sar-c-{cid}')],")
     js = ('// The Matins lessons and responsories, and the Lauds and Vespers propers, of the Sarum Proper of the Season: see scripts/py/sartempo.py.\n'
           '// Each season is in web/sarum/<id>.json and is loaded when it is opened. Generated file: do not edit by hand.\n'
           "const L = (id) => () => fetch(`sarum/${id}.json`).then((r) => r.json());\n"
           'export const SARUM_TEMPO = [\n' + '\n'.join(menu) + '\n];\n'
-          'export const SARUM_SANCT = [\n' + sanct + '\n];\n')
+          'export const SARUM_SANCT = [\n' + sanct + '\n];\n'
+          'export const SARUM_COMM = [\n' + '\n'.join(comm) + '\n];\n')
     open(f'{ROOT}/web/js/rites/sarum-tempo.js', 'w', encoding='utf-8').write(js)
     print(len(data), 'seasons', sum(len(s['offices']) for s in data), 'offices;', sum(len(s['sections']) for s in lv), 'Lauds and Vespers sections')
 

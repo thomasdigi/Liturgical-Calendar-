@@ -24,6 +24,28 @@ export const SARUM_TEMPO = [
   ['sar-lv-dedicatio', {"la": "Laudes et Vesperæ: Dedicatio ecclesiæ", "en": "Lauds and Vespers: the Dedication of a church"}, L('sar-lv-dedicatio')],
 ];
 export const SARUM_SANCT = [
-  ['sar-sanct-lessons', {la: 'Lectiones Sanctorum ad Matutinas', en: 'Matins lessons of the saints (Latin)'}, L('sar-sanct-lessons')],
+  ['sar-so-12', {"la": "Officium Sanctorum: December", "en": "Office of the saints: December"}, L('sar-so-12')],
+  ['sar-so-01', {"la": "Officium Sanctorum: Januarius", "en": "Office of the saints: January"}, L('sar-so-01')],
+  ['sar-so-02', {"la": "Officium Sanctorum: Februarius", "en": "Office of the saints: February"}, L('sar-so-02')],
+  ['sar-so-03', {"la": "Officium Sanctorum: Martius", "en": "Office of the saints: March"}, L('sar-so-03')],
+  ['sar-so-04', {"la": "Officium Sanctorum: Aprilis", "en": "Office of the saints: April"}, L('sar-so-04')],
+  ['sar-so-05', {"la": "Officium Sanctorum: Maius", "en": "Office of the saints: May"}, L('sar-so-05')],
+  ['sar-so-06', {"la": "Officium Sanctorum: Junius", "en": "Office of the saints: June"}, L('sar-so-06')],
+  ['sar-so-07', {"la": "Officium Sanctorum: Julius", "en": "Office of the saints: July"}, L('sar-so-07')],
+  ['sar-so-08', {"la": "Officium Sanctorum: Augustus", "en": "Office of the saints: August"}, L('sar-so-08')],
+  ['sar-so-09', {"la": "Officium Sanctorum: September", "en": "Office of the saints: September"}, L('sar-so-09')],
+  ['sar-so-10', {"la": "Officium Sanctorum: October", "en": "Office of the saints: October"}, L('sar-so-10')],
+  ['sar-so-11', {"la": "Officium Sanctorum: November", "en": "Office of the saints: November"}, L('sar-so-11')],
+  ['sar-sanct-lessons', {la: 'Lectiones Sanctorum ad Matutinas', en: 'Matins lessons of the saints'}, L('sar-sanct-lessons')],
   ['sar-sanct-collects', {la: 'Orationes Sanctorum', en: 'Collects of the saints'}, L('sar-sanct-collects')],
+];
+export const SARUM_COMM = [
+  ['sar-c-completoria', {"la": "Ordo Completorii per annum", "en": "Compline through the year (the twenty-two forms)"}, L('sar-c-completoria')],
+  ['sar-c-letania', {"la": "Septem Psalmi Pœnitentiales et Letania", "en": "The seven penitential psalms and the Litany"}, L('sar-c-letania')],
+  ['sar-c-commune', {"la": "Commune Sanctorum", "en": "The Common of the Saints"}, L('sar-c-commune')],
+  ['sar-c-mortuorum', {"la": "Officium Mortuorum", "en": "The Office of the Dead"}, L('sar-c-mortuorum')],
+  ['sar-c-servitium', {"la": "Servitium beatæ Mariæ", "en": "The service of Our Lady through the year"}, L('sar-c-servitium')],
+  ['sar-c-addita', {"la": "Officia addita", "en": "Added Offices: St Thomas, St Chad, the Image of the Saviour, the Presentation"}, L('sar-c-addita')],
+  ['sar-c-tabula', {"la": "Tabula de festorum divisione", "en": "The rules for ranking feasts (Table of the division of feasts)"}, L('sar-c-tabula')],
+  ['sar-c-benedictiones', {"la": "Benedictiones ad Matutinas", "en": "The blessings before the Matins lessons"}, L('sar-c-benedictiones')],
 ];

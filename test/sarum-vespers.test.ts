@@ -124,7 +124,20 @@ describe('Sarum Lauds and Vespers propers of the Proper of the Season', () => {
 
 describe('Sarum collects of the saints', () => {
   it('has about two hundred collects, each under a saint, with English', () => {
-    expect(SARUM_SANCT.map(([id]: [string]) => id)).toEqual(['sar-sanct-lessons', 'sar-sanct-collects']);
+    const so = ['12', '01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11'].map((m) => `sar-so-${m}`);
+    expect(SARUM_SANCT.map(([id]: [string]) => id)).toEqual([...so, 'sar-sanct-lessons', 'sar-sanct-collects']);
+    // the full Office of the saints, month by month: hours, and every text in Latin (English where given, same lines)
+    let texts = 0;
+    for (const id of so) {
+      const b = JSON.parse(readFileSync(`web/sarum/${id}.json`, 'utf8'));
+      expect(b.some((x: any) => /Vesper|Matins/.test(x.h?.en ?? ''))).toBe(true);
+      for (const x of b.filter((y: any) => y.prayer)) {
+        texts++;
+        expect(x.prayer.la.length).toBeGreaterThan(3);
+        if (!x.prayer.nt) expect(x.prayer.en.split('\n').length).toBe(x.prayer.la.split('\n').length);
+      }
+    }
+    expect(texts).toBeGreaterThan(2500);
     const les = JSON.parse(readFileSync('web/sarum/sar-sanct-lessons.json', 'utf8'));
     expect(les.filter((b: any) => b.prayer).length).toBeGreaterThan(900);
     const body = JSON.parse(readFileSync('web/sarum/sar-sanct-collects.json', 'utf8'));

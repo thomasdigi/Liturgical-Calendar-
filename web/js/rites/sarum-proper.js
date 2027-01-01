@@ -340,7 +340,7 @@ export const SARUM_PROPER = [
   ['§', { la: "Missæ votivæ", en: "Votive Masses and prayers for various needs" }],
   ['sar-339', { la: "Ad Missam quotidianam beatæ Mariæ", en: "The daily Mass of Our Lady: the rules" }, L('sar-339')],
   ['sar-340', { la: "Missa beatæ Mariæ in Adventu", en: "The Mass of Our Lady in Advent" }, L('sar-340')],
-  ['sar-341', { la: "Missa quotidiana de sancta Maria per annum", en: "The daily Mass of Our Lady through the year" }, L('sar-341')],
+  ['sar-341', { la: "Missa beatæ Mariæ in Adventu (continuatio)", en: "The Mass of Our Lady in Advent (continued)" }, L('sar-341')],
   ['sar-342', { la: "Missa beatæ Mariæ a Nativitate Domini usque ad Purificationem", en: "The Mass of Our Lady from Christmas to the Purification" }, L('sar-342')],
   ['sar-350', { la: "Missa beatæ Mariæ a Purificatione usque ad Adventum", en: "The Mass of Our Lady from the Purification to Advent" }, L('sar-350')],
   ['sar-351', { la: "Missa pro pace", en: "Mass for peace" }, L('sar-351')],

@@ -2,7 +2,7 @@
 // rites, with the same controls: Mass or Office, the edition in the Version menu, the language,
 // Both / Latin / translation, the layout, the text size, reading mode and Jump to. For the Ambrosian
 // and Sarum Mass the date chooses the Mass (rites/ambrosian-day.js, rites/sarum-day.js); the Part menu
-// chooses another for that date. The Sarum Office has no calendar here yet: the Part menu chooses it.
+// chooses another for that date. The Sarum Office: the date chooses its section (rites/sarum-day.js, sarumOffice).
 // The texts are in web/js/rites/ (a part is [id, { la, en }, blocks]).
 import { $, esc, store } from './util.js';
 import { t } from './ui.js';
@@ -28,6 +28,7 @@ export const loadRites = async () => {
   await Promise.all([bookOn(), state.bookRite].filter(Boolean).map(idx.loadRite));
   RITES = idx.RITES;
   DAYMASS ??= { ambrosian: (await import('./rites/ambrosian-day.js')).ambrosianMass, sarum: (await import('./rites/sarum-day.js')).sarumMass };
+  DAYOFFICE ??= (await import('./rites/sarum-day.js')).sarumOffice;
   VESPERS ??= (await import('./rites/ambrosian-office.js')).ambrosianVespers;
   HOURSET ??= (await import('./rites/ambrosian-day.js')).ambrosianHoursSet;
   return RITES;
@@ -44,10 +45,10 @@ export function setPlace(patch) {
 /** Mass or Office: the Office only where the rite has it here. */
 const mode = () => (parvumOn() || (RITES?.[state.bookRite] && !RITES[state.bookRite].mass.length) || (state.view === 'office' && RITES?.[state.bookRite]?.office.length) ? 'office' : 'mass');
 
-let DAYMASS = null, VESPERS = null, HOURSET = null;
+let DAYMASS = null, DAYOFFICE = null, VESPERS = null, HOURSET = null;
 /** Does the date choose the text here? (the Ambrosian rite: the Mass by its calendar, Vespers by the weekday;
- *  the Use of Sarum: the Mass by its calendar) */
-const dated = (ed) => !ed?.undated && (state.bookRite === 'ambrosian' || (state.bookRite === 'sarum' && mode() === 'mass'));
+ *  the Use of Sarum: the Mass by its calendar, the Office's section by its day) */
+const dated = (ed) => !ed?.undated && (state.bookRite === 'ambrosian' || state.bookRite === 'sarum');
 
 /** The Full Mass (the Ordinary with the day's parts in it): the Ambrosian Mass, when chosen. */
 export const fullBook = () => state.bookRite === 'ambrosian' && mode() === 'mass' && state.massMode === 'full';
@@ -62,7 +63,8 @@ function current() {
   let plan = null, want = p.part;
   if (dated(ed) && p.date !== state.date) {
     if (m === 'mass' && DAYMASS) { plan = DAYMASS[state.bookRite](state.date); want = plan.id ?? ''; }
-    if (m === 'office' && VESPERS) {
+    if (m === 'office' && state.bookRite === 'sarum' && DAYOFFICE) { plan = DAYOFFICE(state.date); want = plan.id; }
+    else if (m === 'office' && VESPERS) {
       const v = VESPERS(state.date, (x) => parts.some(([id]) => id === x));
       want = v.id;
       if (v.note.length) plan = { id: v.id, note: v.note, orat: v.orat, comm: v.comm };
@@ -293,7 +295,7 @@ export async function renderBook() {
   body = await withUse(body, ed.parts);
   if (plan?.orat) body = await withOrat(body, plan.orat);
   if (plan?.comm) body = await withComm(body, plan.comm, ed.parts);
-  if (m === 'office' && dated(ed) && LITTLE.includes(part[0]) && VESPERS) {
+  if (m === 'office' && state.bookRite === 'ambrosian' && dated(ed) && LITTLE.includes(part[0]) && VESPERS) {
     const d = await dayPrayer(ed.parts.filter(([id]) => id !== '§'), part[0]);
     let at = body.findIndex((x) => x.h?.la === 'In Feriis');
     // A saint from the Common: the Common's short reading, responsory and chapter (web/ambrosian/hor-comm.json).
@@ -321,7 +323,7 @@ export async function renderBook() {
     // The Fridays of Lent: the Litanies after Terce.
     if (part[0] === 'tertia' && s?.litania) body = [...body, { h: { la: 'Litaniæ', en: 'The Litanies after Terce' } }, ...s.litania];
   }
-  if (m === 'office' && dated(ed) && HOURSET && BARE[HOURSET(state.date)]?.includes(part[0])) body = bare(body);
+  if (m === 'office' && state.bookRite === 'ambrosian' && dated(ed) && HOURSET && BARE[HOURSET(state.date)]?.includes(part[0])) body = bare(body);
   if (fullBook() && !['ordinarium', 'kalendarium', 'rubricae'].includes(part[0])) {
     const { fullMass } = await import('./rites/ambrosian-full.js');
     body = fullMass(RITES.ambrosian.mass[0].parts.find(([id]) => id === 'ordinarium')[2], body);
