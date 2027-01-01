@@ -56,6 +56,7 @@ COMM = [
     ('commune', 'Commune Sanctorum', 'The Common of the Saints'),
     ('mortuorum', 'Officium Mortuorum', 'The Office of the Dead'),
     ('servitium','Servitium beatæ Mariæ','The service of Our Lady through the year'),
+    ('addita','Officia addita','Added Offices: St Thomas, St Chad, the Image of the Saviour, the Presentation'),
     ('benedictiones', 'Benedictiones ad Matutinas', 'The blessings before the Matins lessons'),
 ]
 
