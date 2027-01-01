@@ -35,3 +35,19 @@ carry on without repeating work. Make the inventory again with `node scripts/sar
    - sar-414/415: St Armagil's Mass, interleaved by the scan with St Barbara's, gathered at the end of sar-414; sar-415 holds St Barbara's Mass whole.
 4. The Lady Masses sar-339–342, 350: follow the printed cross-references.
 5. Then plan §7C stage 2: the Office of Advent I and its Monday, from P&W I and Renwick's Latin B-01.
+
+
+## 1 Jan 2027: the full Office of the saints (done, first pass)
+- Source: archive.org breviariumadusum03cath_djvu.xml (word positions). Pages 157-716 are the Sanctorale.
+- Method (scripts were in the session scratchpad; rebuild from this description if needed):
+  1. Words to columns: the gutter is the emptiest vertical band between 30% and 70% of the page width; words to lines by vertical centre.
+  2. Footnotes: lines after a gap in the lower part of a column that start with a note mark, and lines below 92.5% of the page height.
+  3. Titles across both columns: a capital line on the left with a capital line or a date at the same height on the right; the page is read top band (left, right), title, bottom band.
+  4. Feasts split at the titles (and at capital lines inside a column); months fixed by the first feast of each month (Wulstan, Brigid, David, Richard, Philip and James, Nicomede, octave of St John Baptist, Stephen pope, Giles, Remigius, All Saints).
+  5. Items split at Ad Vesperas / Ad Matutinas / nocturns / Lauds / hours and at Ant., R., V., Capitulum, Hymnus, Oratio, Lectio, Invitatorium, Prosa; Latin rubrics dropped; short cues listed in an English note.
+  6. English from Divinum Officium (vendor horas Latin/English pairs) where the Latin is the same text.
+- Check against Renwick's Latin Sanctorale C-01..C-12 (macsphere.mcmaster.ca 11375/15874/151-162): 77% found; the rest in reports/sarum/saints-office-check.csv.
+- Next: proofread the 612; English (own translation, Douay for scripture); fix titles marked "check".
+
+## Renwick's Missal compared with the app's (Dickinson)
+- Tested: Advent (SM-01) and December saints (SM-09). Same prayers and chants. Differences: medieval spelling (e for ae, u for v, ti for ci); Latin rubrics written out; texts that Dickinson gives by first words only ("in Communi, col. 106") are written out in full; music. No different prayers found in the two samples.

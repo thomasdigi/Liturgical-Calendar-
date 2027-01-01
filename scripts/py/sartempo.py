@@ -38,6 +38,16 @@ SCNOTE = {'rubric': {'en': 'The collects of the Proper of the Saints, in the ord
                      'yet proofread. The saint named under each collect was read from the collect itself: check against the page '
                      'images. Feasts whose collect the book takes from the Common, or gives by first words only, are not listed. '
                      'English: Divinum Officium where its Latin is the same prayer, our own translation for the rest.'}}
+SONOTE = {'rubric': {'en': 'The full Office of the saints for this month (antiphons, responsories, chapters, hymns, versicles, prayers and '
+                     'lessons, hour by hour), from the scan of the 1531 Breviary (Procter and Wordsworth, fasc. III, 1886), not yet '
+                     'proofread. The saints are in the order of the book. Latin rubrics are left out; texts given by first words only '
+                     'are listed in English notes. English: Divinum Officium where its Latin is the same text; the rest is Latin only '
+                     'for now. Checked against the Latin Sanctorale of the Sarum Rite project (W. Renwick, 2022): the texts not found '
+                     'there are listed in reports/sarum/saints-office-check.csv and need checking against the page images.'}}
+SOMON = [(12, 'December', 'December'), (1, 'Januarius', 'January'), (2, 'Februarius', 'February'), (3, 'Martius', 'March'),
+         (4, 'Aprilis', 'April'), (5, 'Maius', 'May'), (6, 'Junius', 'June'), (7, 'Julius', 'July'), (8, 'Augustus', 'August'),
+         (9, 'September', 'September'), (10, 'October', 'October'), (11, 'November', 'November')]
+
 def main():
     data = json.load(open(f'{ROOT}/scripts/py/sartempo-data.json', encoding='utf-8'))
     menu = []
@@ -77,7 +87,15 @@ def main():
             body.append({'prayer': {'la': x['la'], 'en': x['en']} if x['en'] else {'la': x['la'], 'nt': True}})
     with open(f'{ROOT}/web/sarum/sar-sanct-lessons.json', 'w', encoding='utf-8') as f:
         json.dump(body, f, ensure_ascii=False, separators=(',', ':'))
-    sanct = "  ['sar-sanct-lessons', {la: 'Lectiones Sanctorum ad Matutinas', en: 'Matins lessons of the saints (Latin)'}, L('sar-sanct-lessons')],\n"
+    so = json.load(open(f'{ROOT}/scripts/py/sarso-data.json', encoding='utf-8'))
+    somenu = []
+    for m, la, en in SOMON:
+        pid = f'sar-so-{m:02d}'
+        with open(f'{ROOT}/web/sarum/{pid}.json', 'w', encoding='utf-8') as f:
+            json.dump([SONOTE] + so[str(m)], f, ensure_ascii=False, separators=(',', ':'))
+        somenu.append(f"  ['{pid}', {json.dumps({'la': 'Officium Sanctorum: ' + la, 'en': 'Office of the saints: ' + en}, ensure_ascii=False)}, L('{pid}')],")
+    sanct = '\n'.join(somenu) + '\n'
+    sanct += "  ['sar-sanct-lessons', {la: 'Lectiones Sanctorum ad Matutinas', en: 'Matins lessons of the saints (Latin)'}, L('sar-sanct-lessons')],\n"
     sanct += "  ['sar-sanct-collects', {la: 'Orationes Sanctorum', en: 'Collects of the saints'}, L('sar-sanct-collects')],"
     js = ('// The Matins lessons and responsories, and the Lauds and Vespers propers, of the Sarum Proper of the Season: see scripts/py/sartempo.py.\n'
           '// Each season is in web/sarum/<id>.json and is loaded when it is opened. Generated file: do not edit by hand.\n'
