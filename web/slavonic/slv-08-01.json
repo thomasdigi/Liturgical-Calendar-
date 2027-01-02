@@ -78,15 +78,6 @@
 "small": true
 },
 {
-"rubric": {
-"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
-"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
-"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
-"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
-"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
-}
-},
-{
 "prayer": {
 "la": "Postaviši je kneze po vsej zemji: pomenut ime tvoje, Gospodi. V otac tvoih město rodiše se tebe sinove: šego radi ljudje ispovědet se tebe. Alleluja, alleluja. ℣. Otreši božim povelenjem, Petre, zemalnije okovi: iže blaženim otvrzaješi nebeska cěsarstvja. Alleluja. kogo glago jete me biti? Otvěćav Simun Petr reče: Ti jesi Hrst Sin Boga živago. Otvěćav že Isus, reče jemu: Blažen jesi, Simune Bar-Ionin: jako pit i krv ne javi tebe, na Otac moj, iže jest na nebeseh. I az tebe glagolju, jako ti jesi Petr, i na sem kameni saziđu crkav moju, i vrata Adova ne udoblejut jej. I dam tebe ključe cěsarstvja nebesnago. I ježe ašće svežeši na zemli, budet svezano i na nebeseh: i ježe ašće razdrešiši na zemji, budet razdrešeno i na nebeseh. Věruju.",
 "lat": "Constítues eos príncipes super omnem terram: mémores erunt nóminis tui, Dómine. ℣. Pro pátribus tuis nati sunt tibi fílii: proptérea pópuli confitebúntur tibi. Allelúja, allelúja. ℣. Solve, jubénte Deo, terrárum, Petre, caténas: qui facis, ut páteant cœléstia regna beátis. Allelúja.",
@@ -106,15 +97,6 @@
 "pt": "Evangelho"
 },
 "small": true
-},
-{
-"rubric": {
-"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
-"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
-"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
-"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
-"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
-}
 },
 {
 "prayer": {
@@ -180,17 +162,8 @@
 "small": true
 },
 {
-"rubric": {
-"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
-"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
-"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
-"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
-"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
-}
-},
-{
 "prayer": {
-"la": "Fidélis servus et prudens, quem constítuit dóminus super famíliam suam: ut det illis in témpore trítici mensúram. (Allelúja.)",
+"la": "Věrni rab i mudri, jegože postavi gospodin nad čejadju svojeju: da dast im va vrěme pšenice meru.",
 "lat": "Fidélis servus et prudens, quem constítuit dóminus super famíliam suam: ut det illis in témpore trítici mensúram. (Allelúja.)",
 "en": "Fidélis servus et prudens, quem constítuit dóminus super famíliam suam: ut det illis in témpore trítici mensúram. (Allelúja.)",
 "fr": "Tu es Pierre, et sur cette pierre je bâtirai mon Église."

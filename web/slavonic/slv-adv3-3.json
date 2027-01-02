@@ -1,0 +1,204 @@
+[
+{
+"h": {
+"la": "Pristup",
+"en": "Introit",
+"lat": "Introitus",
+"de": "Introitus",
+"fr": "Introït",
+"es": "Introito",
+"pt": "Intróito"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Rosite nebesa s više, i oblaci dažđite pravednago: otvrzi se zemlja i prozebni Spasitelja. Nebesa povědajut slavu božju: tvar že ruku jego vazvěšćajet tvrd. ℣. Slava Otcu, i Sinu, i Duhu Svetomu. ℟. Jakože bě iskoni, i nině, i vsegda, i va věki věkov. Amen. Rosite nebesa s više, i oblaci dažđite pravednago: otvrzi se zemlja i prozebni Spasitelja.",
+"lat": "Roráte, cœli, désuper, et nubes pluant justum: aperiátur terra, et gérminet Salvatórem Cœli enárrant glóriam Dei: et ópera mánuum ejus annúntiat firmaméntum. ℣. Glória Patri, et Fílio, et Spirítui Sancto. ℟. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Roráte, cœli, désuper, et nubes pluant justum: aperiátur terra, et gérminet Salvatórem",
+"en": "Drop down dew, you heavens, from above, and let the clouds rain the just: let the earth be opened and bud forth a Saviour. The heavens declare the glory of God, and the firmament proclaims His handiwork. ℣. Glory be to the Father, and to the Son, and to the Holy Ghost. ℟. As it was in the beginning, is now, and ever shall be, world without end. Amen. Drop down dew, you heavens, from above, and let the clouds rain the just: let the earth be opened and bud forth a Saviour.",
+"fr": "Cieux, répandez d’en-haut votre rosée, et que les nuées fassent pleuvoir le Juste ; que la terre s’ouvre, et qu’ele fasse germer le Sauveur. Les cieux racontent la gloire de Dieu, et le firmament annonce les œuvres de ses mains. ℣. Gloire au Père et au Fils, et au Saint-Esprit. ℟. Comme il était au commencement, maintenant et toujours,~ et dans les siècles des siècles. Ainsi soit-il. Cieux, répandez d’en-haut votre rosée, et que les nuées fassent pleuvoir le Juste ; que la terre s’ouvre, et qu’ele fasse germer le Sauveur.",
+"es": "Oh cielos, derramad desde arriba vuestro rocio, y lluevan las nubes al Justo: ábrase la tierra y brote al Salvador. Los cielos publican la gloria de Dios y el firmamento anuncia la grandeza de las obras de sus manos. ℣. Gloria al Padre, al Hijo, y al Espíritu Santo. ℟. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén. Oh cielos, derramad desde arriba vuestro rocio, y lluevan las nubes al Justo: ábrase la tierra y brote al Salvador.",
+"pt": "Ó céus, derramai dessas alturas o vosso orvalho: e que as nuvens chovam o Justo! Abra-se a terra e floresça o Salvador! Os céus proclamam a glória de Deus: e o firmamento anuncia as obras das suas mãos. ℣. Glória ao Pai, e ao Filho e ao Espírito Santo. ℟. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amen. Ó céus, derramai dessas alturas o vosso orvalho: e que as nuvens chovam o Justo! Abra-se a terra e floresça o Salvador!"
+}
+},
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Podaj, molim te, vsemogi Bože: da gredući prazdnik otkupjenja našego, i v sem životě nam pomoći prinesal bi, i věčnago blaženstvja dari ušćedril bl. Gospodem našim.",
+"lat": "Præsta, quǽsumus, omnípotens Deus: ut redemptiónis nostræ ventúra sollémnitas et præséntis nobis vitæ subsídia cónferat, et ætérnæ beatitúdinis prǽmia largiátur. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Grant us, we beseech You, almighty God, that the coming feast of our redemption may bring us both help for our present life, and the reward of everlasting happiness. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"de": "Verleihe uns, wir bitten dich, allmächtiger Gott, die Gnade, daß das kommende Fest, an dem wir unserer Erlösung gedenken, uns für dieses gegenwärtige Leben Hilfe bringe und der ewigen Seligkeit Glück verschaffe. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Faites, Dieu tout-puissant, que les proches solennités de notre rédemption nous procurent un soutien dans la vie présente, et nous octroient la récompense de l’éternelle béatitude. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Te suplicamos, Dios todopoderoso, nos concedas que la solemnidad venidera de nuestra redención, nos confiera los consuelos de la vida presente y nos conceda el premio de la eterna bienaventuranza. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Fazei, ó Deus omnipotente, Vos imploramos, que as próximas solenidades da nossa redenção nos alcancem os auxílios para a vida presente e a recompensa da bem-aventurança eterna. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Čtenje",
+"en": "Epistle",
+"lat": "Lectio",
+"de": "Lesung",
+"fr": "Épître",
+"es": "Epístola",
+"pt": "Epístola"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Čtenje Isaije Proroka\nV oni dni: Glagola Gospod k Ahazu, reki: Prosi sebe znamenje ot Gospoda Boga svojego v glubinu nizu, ili na visotu vispr. I reče Ahaz: Ne vsprošu, i ne iskušu Gospoda. I reče: Slišite ubo, dome Davidov: Jeda vam malo jest trud dajati člověkom, jako truđlivi jeste i Bogu mojemu? Šego radi sam Gospod dast vam znamenje. Se deva začnet, i porodit sina, i narečet se ime jemu Emmanuel. Maslo i med jasti vačnet, da uvěst otvreći zloje, a izbrati dobroje.",
+"lat": "Lectio Isaíæ Prophétæ\nIn diébus illis: Locútus est Dóminus ad Achaz, dicens: Pete tibi signum a Dómino, Deo tuo, in profúndum inférni, sive in excélsum supra. Et dixit Achaz: Non petam et non tentábo Dóminum. Et dixit: Audíte ergo, domus David: Numquid parum vobis est, moléstos esse homínibus, quia molesti estis et Deo meo? Propter hoc dabit Dóminus ipse vobis signum. Ecce, Virgo concípiet et páriet fílium, et vocábitur nomen ejus Emmánuel. Butýrum et mel cómedet, ut sciat reprobare malum et elígere bonum.",
+"en": "Lesson from the book of Isaias\nIn those days, the Lord spoke to Achaz: Ask for a sign from the Lord, your God; let it be deep as the nether world, or high as the sky! But Achaz answered, I will not ask! I will not tempt the Lord! Then he said, Listen, O house of David! Is it not enough for you to weary men, must you also weary my God? Therefore the Lord Himself will give you this sign: the virgin shall be with child, and bear a Son, and shall name Him Emmanuel. He shall be living on curds and honey by the time He learns to reject the bad and choose the good.",
+"de": "Lesung aus dem Propheten Isaias\nIn jenen Tagen sprach der Herr zu Achaz: Fordere dir ein Zeichen vom Herrn, deinem Gott, es sei drunten in der Tiefe oder droben in der Höhe. Achaz aber sprach: Ich will keines fordern und den Herrn nicht versuchen. Da sprach er: So höret denn, ihr vom Hause David: Ist es euch zu wenig, Menschen lästig zu fallen, daß ihr auch meinem Gott lästig fallt? Darum wird der Herr selbst euch ein Zeichen geben: Siehe, die Jungfrau wird empfangen und einen Sohn gebären, und sein Name wird Emmanuel genannt werden. Butter und Honig wird er essen, damit er das Böse verwerfen und das Gute erwählen lerne.",
+"fr": "Lecture du Prophète Isaïe.\nEn ces jours-là, le Seigneur parla à Achaz en disant : « Demande un signe au Seigneur ton Dieu, demande-le dans les profondeurs de l’enfer, ou dans les hauteurs du ciel. » Mais Achaz dit : « Je ne le demanderai pas, je ne tenterai pas le Seigneur. » Et Isaïe dit : « Écoutez, maison de David : Est-ce trop peu pour vous de fatiguer les hommes, que vous fatiguiez aussi mon Dieu ? C’est pourquoi le Seigneur lui-même vous donnera un signe : Voici que la Vierge a conçu, et elle enfante un fils, et on lui donne le nom d’Emmanuel. Il mangera de la crème et du miel, jusqu’à ce qu’il sache rejeter le mal et choisir le bien. »",
+"es": "Lección del profeta Isaías\nEl Señor volvió a hablar a Ajaz y le dijo: «Pide un signo al Señor, tu Dios: en lo hondo del abismo o en lo alto del cielo». Respondió Ajaz: «No lo pido, no quiero tentar al Señor». Entonces dijo Isaías: «Escucha, casa de David: ¿no os basta cansar a los hombres, que cansáis incluso a mi Dios? Pues el Señor, por su cuenta, os dará un signo. Mirad: la virgen está encinta y da a luz un hijo, y le pondrá por nombre Emmanuel. Comerá requesón con miel, para que aprenda a  rechazar el mal y a escoger el bien.",
+"pt": "Lição do Profeta Isaías.\nNaqueles dias, falou o Senhor a Acaz e disse-lhe: «Pedi ao Senhor, vosso Deus, um prodígio nas profundezas do inferno ou nas alturas do céu». Acaz respondeu: «Não pedirei tal cousa e não tentarei o Senhor». E Isaías disse: «Escutai, então, casa de David: Porventura vos não basta que fatigueis a paciência dos homens, senão que queirais fatigar a do meu Deus? Eis porque o Senhor vos dará um sinal: «Uma virgem conceberá e dará à luz um filho, e o seu nome será Emanuel: Ele comerá manteiga e mel, para que saiba condenar o mal e escolher o bem»."
+}
+},
+{
+"h": {
+"la": "Stepennaja",
+"en": "Gradual",
+"lat": "Graduale",
+"de": "Graduale",
+"fr": "Graduel",
+"es": "Gradual",
+"pt": "Gradual"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Bliz jest Gospod vsěm prizivajućim-i, vsěm prizivajućim-i v istině. ℣. Hvalu gospodnju vzglagoljut usta moja: i da blagoslovit vsaka pit ime sveto jego.",
+"lat": "Prope est Dóminus ómnibus invocántibus eum: ómnibus qui ínvocant eum in veritáte. ℣. Laudem Dómini loquétur os meum: et benedícat omnis caro nomen sanctum ejus.",
+"en": "The Lord is near to all who call upon Him, to all who call upon Him in truth. ℣. May my mouth speak the praise of the Lord, and may all flesh bless His holy name.",
+"fr": "Le Seigneur est proche de tous ceux qui l’invoquent, de tous ceux qui l’invoquent en vérité. ℣. Ma bouche annoncera la louange du Seigneur ; que toute chair bénisse son saint Nom.",
+"es": "El Señor esta cerca de los que le invocan; de los que le imploran con sinceridad. ℣. Mi boca publique las alabanzas del Señor; y toda carne bendiga su nombre.",
+"pt": "O Senhor está perto de todos aqueles que o invocam: de todos que com verdade o invocam. ℣. Que minha boca publique os louvores do Senhor: e que toda a carne bendiga seu santo Nome."
+}
+},
+{
+"h": {
+"la": "Evanǵelije",
+"en": "Gospel",
+"lat": "Evangelium",
+"de": "Evangelium",
+"fr": "Évangile",
+"es": "Evangelio",
+"pt": "Evangelho"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Poslědovanje svetago Evanǵelija ot Luki.\nV ono vrěme: Poslan bist Angel Gavriel ot Boga v grad Galilějsk, jemuže ime Nazaret, k Deve obručeně mužu, jemuže ime běaše Iosip, ot domu Davidova, i ime Deve Marija. I všad k nej Angel, reče: Raduj se, blagoděti plna: Gospod s toboju: blagoslovlena ti v ženah. Jaže slišavši, smete se o slovesi jego, i pomišjaše kakovo bilo bi se celovanje. I reče jej Angel: Ne boj se, Marije, obrěte bo blagodět u Boga: se začneši v čreve, i porodiši sina, i narečeši ime jemu Isus. Sa budet veli, i Sin Višnago narečet se, i dast jemu Gospod Bog prěstol Davida otca jego: i vcesarit se v domu Jakovji va věk, i cesarstvu jego ne budet konca. Reče že Marija k Angelu: Kako budet se, ide muža ne znaju. I otvěćav Angel reče jej: Duh Sveti najdet na te, i sila Višnago osěnit te. Těmže i ježe rodit se iz tebe Sveto, narečet se Sin boži. I se Elisavta užika tvoja, i ta začet sina v starost svoju, i se mesec šesti jest jej, naricajemej neplodvi: jako ne iznemožet ot Boga vsak glagol. Reče že Marija: Se raba gospodna, budi mi po slovesi tvojemu.",
+"lat": "Sequéntia ++ sancti Evangélii secundum Lucam\nIn illo tempore: Missus est Angelus Gábriel a Deo in civitatem Galilǽæ, cui nomen Názareth, ad Vírginem desponsátam viro, cui nomen erat Joseph, de domo David, et nomen Vírginis María. Et ingréssus Angelus ad eam, dixit: Ave, grátia plena; Dóminus tecum: benedícta tu in muliéribus. Quæ cum audísset, turbáta est in sermóne ejus: et cogitábat, qualis esset ista salutátio. Et ait Angelus ei: Ne tímeas, María, invenísti enim grátiam apud Deum: ecce, concípies in útero, et páries fílium, et vocábis nomen ejus Jesum. Hic erit magnus, et Fílius Altíssimi vocábitur, et dabit illi Dóminus Deus sedem David, patris ejus: et regnábit in domo Jacob in ætérnum, et regni ejus non erit finis. Dixit autem María ad Angelum: Quómodo fiet istud, quóniam virum non cognósco? Et respóndens Angelus, dixit ei: Spíritus Sanctus supervéniet in te, et virtus Altíssimi obumbrábit tibi. Ideóque et quod nascétur ex te Sanctum, vocábitur Fílius Dei. Et ecce, Elísabeth, cognáta tua, et ipsa concépit fílium in senectúte sua: et hic mensis sextus est illi, quæ vocátur stérilis: quia non erit impossíbile apud Deum omne verbum. Dixit autem María: Ecce ancílla Dómini, fiat mihi secúndum verbum tuum.",
+"en": "Continuation + of the Holy Gospel according to Luke\nAt that time, the angel Gabriel was sent from God to a town of Galilee called Nazareth, to a virgin betrothed to a man named Joseph, of the house of David, and the virgin’s name was Mary. And when the angel had come to her, he said, Hail, full of grace, the Lord is with you. Blessed are you among women. When she had heard him she was troubled at his word, and kept pondering what manner of greeting this might be. And the angel said to her, Do not be afraid, Mary, for you have found grace with God. Behold, you shall conceive in your womb and shall bring forth a son; and you shall call His name Jesus. He shall be great, and shall be called the Son of the most High; and the Lord God will give Him the throne of David His father, and He shall be king over the house of Jacob forever; and of His kingdom there shall be no end. But Mary said to the angel, How shall this happen, since I do not know man? And the angel answered and said to her, The Holy Spirit shall come upon you, and the power of the Most High shall overshadow you, and therefore the Holy One to be born shall be called the Son of God. And, behold, Elizabeth your kinswoman also has conceived a son in her old age, and she who was called barren is now in her sixth month; for nothing shall be impossible with God. But Mary said: Behold the handmaid of the Lord; be it done to me according to your word.",
+"de": "Aus dem heiligen Evangelium nach Lukas\nIn jener Zeit wurde der Engel Gabriel von Gott in eine Stadt in Galiläa gesandt, die Nazareth heißt, zu einer Jungfrau, die verlobt war mit einem Manne namens Joseph aus dem Hause David, und der Name der Jungfrau war Maria. Und der Engel trat bei ihr ein und sprach: Gegrüßet seist du, voll der Gnade, der Herr ist mit dir; du bist gebenedeit unter den Frauen. Als sie das hörte, erschrak sie über seine Rede und dachte nach, was das für ein Gruß sei. Und der Engel sprach zu ihr: Fürchte dich nicht, Maria, denn du hast Gnade gefunden bei Gott. Siehe, du wirst empfangen in deinem Schoße und einen Sohn gebären, und du sollst ihm den Namen Jesus geben. Dieser wird groß sein und Sohn des Allerhöchsten genannt werden, und Gott der Herr wird ihm den Thron seines Vaters David geben, und er wird herrschen im Hause Jakobs ewiglich, und seines Reiches wird kein Ende sein. Maria aber sprach zu dem Engel: Wie wird dies geschehen, da ich keinen Mann erkenne? Und der Engel antwortete und sprach zu ihr: Der Heilige Geist wird über dich kommen, und die Kraft des Allerhöchsten wird dich überschatten; darum wird auch das Heilige, das aus dir geboren wird, Sohn Gottes genannt werden. Und siehe, Elisabeth, deine Verwandte, auch sie hat in ihrem Alter einen Sohn empfangen, und dies ist der sechste Monat für sie, die unfruchtbar genannt wird; denn bei Gott ist kein Ding unmöglich. Maria aber sprach: Siehe, ich bin die Magd des Herrn; mir geschehe nach deinem Worte.",
+"fr": "Suite ++ du saint Évangile selon saint Luc.\nEn ce temps-là, l’ange Gabriel fut envoyé par Dieu dans une ville de Galilée appelée Nazareth, à une vierge qui était fiancée à un homme de la maison de David, nommé Joseph ; et le nom de la vierge était Marie. Étant entré où elle était, il lui dit : « Je te salue, pleine de grâce ! Le Seigneur est avec toi ; tu es bénie entre les femmes. » Mais à cette parole elle fut fort troublée, et elle se demandait ce que pouvait être cette salutation. L’ange lui dit : « Ne crains point, Marie, car tu as trouvé grâce devant Dieu. Voici que tu vas concevoir et enfanter un fils, et tu lui donneras le nom de Jésus. Il sera grand et sera appelé fils du Très-Haut ; le Seigneur Dieu lui donnera le trône de David son père ; il régnera éternellement sur la maison de Jacob, et son règne n’aura point de fin. » Marie dit à l’ange : « Comment cela sera-t-il, puisque je ne connais point d’homme ? » L’ange lui répondit : « L’Esprit-Saint viendra sur toi, et la vertu du Très-Haut te couvrira de son ombre. C’est pourquoi l’être saint qui naîtra sera appelé Fils de Dieu. Et voici qu’Élisabeth, ta parente, a conçu, elle aussi, un fils dans sa vieillesse, et ce mois-ci est le sixième pour elle, que l’on appelait stérile, car rien ne sera impossible pour Dieu. » Marie dit alors : « Voici la servante du Seigneur : qu’il me soit fait selon ta parole ! » Et l’ange la quitta.",
+"es": "Continuación + del Santo Evangelio según San Lucas\nEn aquel tiempo, en el mes sexto, el ángel Gabriel fue enviado por Dios a una ciudad de Galilea llamada Nazaret, a una virgen desposada con un hombre llamado José, de la casa de David; el nombre de la virgen era María. El ángel, entrando en su presencia, dijo: «Alégrate, llena de gracia, el Señor está contigo».  Ella se turbó grandemente ante estas palabras y se preguntaba qué saludo era aquel. El ángel le dijo: «No temas, María, porque has encontrado gracia ante Dios. Concebirás en tu vientre y darás a luz un hijo, y le pondrás por nombre Jesús. Será grande, se llamará Hijo del Altísimo, el Señor Dios le dará el trono de David, su padre; reinará sobre la casa de Jacob para siempre, y su reino no tendrá fin». Y María dijo al ángel: «¿Cómo será eso, pues no conozco varón?». El ángel le contestó: «El Espíritu Santo vendrá sobre ti, y la fuerza del Altísimo te cubrirá con su sombra; por eso el Santo que va a nacer será llamado Hijo de Dios. También tu pariente Isabel ha concebido un hijo en su vejez, y ya está de seis meses la que llamaban estéril, porque para Dios nada hay imposible». María contestó: «He aquí la esclava del Señor; hágase en mí según tu palabra».",
+"pt": "Continuação ++ do santo Evangelho segundo S. Lucas.\nNaquele tempo, foi mandado por Deus o Anjo Gabriel a uma cidade da Galileia, chamada Nazaré, a uma Virgem, desposada com um varão, cujo nome era José, da casa de David; e o nome da Virgem era Maria. Entrando o Anjo onde ela estava, disse: «Eu te saúdo, cheia de graça: o Senhor é contigo: bendita és tu entre todas as mulheres». Ouvindo ela isto, perturbou-se; e pensava na significação desta saudação. Então, disse-lhe o Anjo: «Não temas, Maria, porquanto alcançaste graça diante do Senhor: eis que conceberás no teu seio e darás à luz um Filho; e o seu nome será Jesus. Ele será grande e será chamado Filho do Altíssimo; o Senhor Deus lhe dará o trono de David, seu pai; reinará eternamente na casa de Jacob; e o seu reino não terá fim. Porém, Maria disse ao Anjo: «Como acontecerá isso, se não conheço varão?», O Anjo, respondendo, disse-lhe: «O Espírito Santo descerá sobre ti, e a virtude do Altíssimo te tocará com sua sombra. Por isso o Santo, que nascer de ti, será chamado Filho de Deus. E eis que Isabel, tua parenta, concebeu um filho na sua velhice: este é o sexto mês daquela que é chamada estéril: porque nada é impossível a Deus». Então disse Maria: «Eis aqui a escrava do Senhor, faça-se em mim segundo a tua palavra»."
+}
+},
+{
+"h": {
+"la": "Prinos",
+"en": "Offertory",
+"lat": "Offertorium",
+"de": "Offertorium",
+"fr": "Offertoire",
+"es": "Ofertorio",
+"pt": "Ofertório"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Ukrepite se, i juže ne bojte se: se bo Bog naš vzdast sud: sam pridet i spaset ni.",
+"lat": "Confortámini, et jam nolite timére: ecce enim, Deus noster retríbuet judícium: ipse véniet, et salvos nos fáciet.",
+"en": "Be strong, fear no longer! For, behold, our God will bring judgment. He Himself will come to save us.",
+"fr": "Fortifiez-vous, et désormais ne craignez point ; car voici que notre Dieu va exercer le jugement. Il va venir et nous sauver.",
+"es": "Ea, buen ánimo, y no temáis: mirad a vuestro dios que viene a ejecutar una justa venganza: el mismo vendrá y os salvara.",
+"pt": "Confortai-vos, e já não receeis: eis o nosso Deus, que vem a julgar cada um de nós: Ele próprio virá e nos salvará."
+}
+},
+{
+"h": {
+"la": "Tajnaja",
+"en": "Secret",
+"lat": "Secreta",
+"de": "Stillgebet",
+"fr": "Secrète",
+"es": "Secreta",
+"pt": "Secreta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Prijetna tebe budete, molim te, Gospodi, naša pošćenja: jaže i očišćajuća ni tvojeje blagoděti da stvoret dostojni, i k věčnim obećanjem da privedut. Gospodem našim.",
+"lat": "Acépta tibi sint, quǽsumus, Dómine, nostra jejúnia: quæ et expiándo nos tua grátia dignos effíciant, et ad sempiterna promíssa perdúcant. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "May our fasting, we beseech You, O Lord, be acceptable to You, and by its purifying power make us worthy of Your grace and bring us to the eternal bliss You have promised us. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Que nos jeûnes, Seigneur, vous soient agréables ; que par leur vertu d’expiation ils nous rendent dignes de votre grâce et nous conduisent aux biens éternels que vous nous avez promis. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Te pedimos, Señor, que te sean gratos nuestros ayunos: los cuales, expiándonos, nos hagan dignos de tu gracia y de las promesas eternas. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Sejam-nos propícios os nossos jejuns, Senhor, Vos suplicamos, para que, expiando por eles as nossas faltas, nos tornemos dignos da vossa graça, e sejamos conduzidos à felicidade eterna, que nos prometestes. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Pričešćenje",
+"en": "Communion",
+"lat": "Communio",
+"de": "Kommunion",
+"fr": "Communion",
+"es": "Comunión",
+"pt": "Comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Se deva začnet, i porodit sina, i narečet se ime jemu Emmanuel.",
+"lat": "Ecce, Virgo concípiet et páriet fílium: et vocábitur nomen ejus Emmánuel.",
+"en": "Behold, the virgin shall be with child and bear a Son, and shall name Him Emmanuel.",
+"de": "Siehe, die Jungfrau wird empfangen und einen Sohn gebären, und sein Name wird Emmanuel genannt werden.",
+"fr": "Voici que la Vierge concevra, elle enfantera un fils, et on l’appellera Emmanuel.",
+"es": "Sabed que una Virgen concebirá y dará a luz un Hijo, y su nombre será Emmanuel.",
+"pt": "Eis que a Virgem conceberá e dará à luz um Filho, cujo nome será Emanuel."
+}
+},
+{
+"h": {
+"la": "Popričešćenje",
+"en": "Postcommunion",
+"lat": "Postcommunio",
+"de": "Schlussgebet",
+"fr": "Postcommunion",
+"es": "Poscomunión",
+"pt": "Pós-comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Spasenja tvojego, Gospodi, darom nasitivše se, priležno molim: da, jegože veselim se vkušenjem, obnovim se prospenjem. Gospodem našim.",
+"lat": "Salutáris tui, Dómine, munere satiáti, súpplices deprecámur: ut, cujus lætámur gustu, renovémur efféctu. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Refreshed by the sacramental gift of Your salvation, we humbly beseech You, O Lord, that enjoying its savor we may be made new by its action. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Rassasiés du sacrement qui nous apporte votre salut, nous demandons humblement, Seigneur, qu’heureux de le recevoir, nous soyons transformés par le renouveau qu’il opère. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Satisfechos, Señor, con el don de tu salvación, te rogamos humildemente que quienes nos alegramos de haberle recibido y nos renovemos por efecto de él. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Saciados com vossos salutares dons, Senhor, Vos suplicamos que, assim como nos alegramos com sua recepção, assim sejamos restabelecidos com seus efeitos. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+}
+]

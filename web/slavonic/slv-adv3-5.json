@@ -1,0 +1,202 @@
+[
+{
+"h": {
+"la": "Pristup",
+"en": "Introit",
+"lat": "Introitus",
+"de": "Introitus",
+"fr": "Introït",
+"es": "Introito",
+"pt": "Intróito"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Bliz jesi ti, Gospodi, i vsi putje tvoi istina: isprva poznah o svedenjih tvoih, jako va věk ti jesi. Blaženi neporočni v puti: hodeće v zakoně gospodni. ℣. Slava Otcu, i Sinu, i Duhu Svetomu. ℟. Jakože bě iskoni, i nině, i vsegda, i va věki věkov. Amen. Bliz jesi ti, Gospodi, i vsi putje tvoi istina: isprva poznah o svedenjih tvoih, jako va věk ti jesi.",
+"lat": "Prope es tu, Dómine, et omnes viæ tuæ véritas: inítio cognóvi de testimóniis tuis, quia in ætérnum tu es. Beati immaculáti in via: qui ámbulant in lege Dómini. ℣. Glória Patri, et Fílio, et Spirítui Sancto. ℟. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Prope es tu, Dómine, et omnes viæ tuæ véritas: inítio cognóvi de testimóniis tuis, quia in ætérnum tu es.",
+"en": "You, O Lord, are near, and all Your ways are truth. Of old I know from Your decrees that You are forever. Happy are they whose way is blameless, who walk in the law of the Lord. ℣. Glory be to the Father, and to the Son, and to the Holy Ghost. ℟. As it was in the beginning, is now, and ever shall be, world without end. Amen. You, O Lord, are near, and all Your ways are truth. Of old I know from Your decrees that You are forever.",
+"fr": "Vous êtes proche, Seigneur, et toutes vos voies sont vérité ; je connais vos commandements depuis le début, car à jamais vous êtes. Heureux ceux qui sont sans tache dans le chemin, qui marchent dans la loi du Seigneur. ℣. Gloire au Père et au Fils, et au Saint-Esprit. ℟. Comme il était au commencement, maintenant et toujours,~ et dans les siècles des siècles. Ainsi soit-il. Vous êtes proche, Seigneur, et toutes vos voies sont vérité ; je connais vos commandements depuis le début, car à jamais vous êtes.",
+"es": "Cerca estas, Señor, y todos tus designios son verdad; ya de antiguo conozco tus preceptos, porque eres eterno. Dichosos los de inmaculadas costumbres, que siguen la ley del Señor. ℣. Gloria al Padre, al Hijo, y al Espíritu Santo. ℟. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén. Cerca estas, Señor, y todos tus designios son verdad; ya de antiguo conozco tus preceptos, porque eres eterno.",
+"pt": "Senhor, estais próximo: e todos vossos ensinos são verdadeiros. Desde o princípio que conheço os vossos ensinos, porque os ensinastes desde sempre. Bem-aventurados os que procedem sem mácula em seus caminhos: e os que caminham na lei do Senhor. ℣. Glória ao Pai, e ao Filho e ao Espírito Santo. ℟. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amen. Senhor, estais próximo: e todos vossos ensinos são verdadeiros. Desde o princípio que conheço os vossos ensinos, porque os ensinastes desde sempre."
+}
+},
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Vzbudi, prosim, Gospodi, silu svoju, i pridi: da si, iže na tvoju milost upvajut, pospešno ot vsěh protivnih izbavet se: Iže živeši",
+"lat": "Excita, quǽsumus, Dómine, poténtiam tuam, et veni: ut hi, qui in tua pietáte confídunt, ab omni cítius adversitáte liberéntur: Qui vivis et regnas cum Deo Patre, in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Put forth Your power, O Lord, we beseech You, and come; that those who trust in Your goodness may soon be delivered from all harm. Who livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end. ℟. Amen",
+"de": "Laß wirksam werden, wir bitten dich, o Herr, deine Macht und komme: damit diejenigen, die auf deine Milde vertrauen, eiligst aus aller Gefahr befreit werden. Who livest and reignest with God the Father, in the unity of the Holy Spirit, God, world without end. ℟. Amen",
+"fr": "Réveillez votre puissance, Seigneur, et venez ; afin que ceux qui se confient en votre bonté soient libérés bientôt de toute adversité. Vous qui, étant Dieu, vivez et régnez avec Dieu le Père, dans l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Te suplicamos, Señor, que hagas ostentación de tu poder y vengas, a fin de que aquellos que confían en tu piedad sean liberados de toda adversidad. Tú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos. ℟. Amén.",
+"pt": "Mostrai o vosso poder, Senhor, Vos suplicamos, e vinde, a fim de que aqueles que confiam na vossa bondade sejam bem depressa livres de toda a adversidade: Vós que, sendo Deus, viveis e reinais com Deus Pai na unidade do Espírito Santo, por todos os séculos dos séculos. ℟. Amen"
+}
+},
+{
+"h": {
+"la": "Čtenje",
+"en": "Epistle",
+"lat": "Lectio",
+"de": "Lesung",
+"fr": "Épître",
+"es": "Epístola",
+"pt": "Epístola"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Čtenje Isaije Proroka.\nSe glagolet Gospod Bog: Izidet žezal iz korene Jeseova, i cvet ot korene jego vzidet. I počijet na nem duh gospodari: duh prěmudrosti i razuma, duh saveta i krěposti, duh vedenja i milosti, i naplnit-i duh straha gospodna. Ne po viđenju očiju suditi vačnet, ni po slišanju ušiju obličit: na suditi vačnet v pravdu nišćim, i obličit pravostju o krotceh zemje: i porazit zemlju žezlom ust svoih, i duhom ustnu svojeju ubijet nečistivago. I budet pravda pojas boku jego: i věra prepojasanje čreslu jego.",
+"lat": "Léctio Isaíæ Prophétæ\nHæc dicit Dóminus Deus: Egrediétur virga de radíce Jesse, et flos de radíce ejus ascéndet. Et requiéscet super eum spíritus Dómini: spíritus sapiéntiæ et intelléctus, spíritus consílii et fortitúdinis, spíritus sciéntiæ et pietátis; et replébit eum spíritus timóris Dómini. Non secundum visiónem oculórum judicábit: neque secúndum audítum áurium árguet: sed judicábit in justítia páuperes, et árguet in æquitáte pro mansuétis terræ: et percútiet terram virga oris sui, et spíritu labiórum suórum interfíciet ímpium. Et erit justítia cíngulum lumbórum ejus: et fides cinctórium renum ejus.",
+"en": "Lesson from the book of Isaias\nThus says the Lord God: A shoot shall sprout from the stump of Jesse, and from his roots a bud shall blossom. The spirit of the Lord shall rest upon Him: a spirit of wisdom and of understanding, a spirit of knowledge and of piety, and His delight shall be the fear of the Lord. Not by appearance shall He judge, nor by hearsay shall He decide, but He shall judge the poor with justice, and decide aright for the land’s afflicted. He shall strike the ruthless with the rod of His mouth, and with the breath of His lips He shall slay the wicked. Justice shall be the band around His waist, and faithfulness a belt upon His hips.",
+"fr": "Lecture du Prophète Isaïe.\nVoici ce que dit le Seigneur : « Un rameau sortira du tronc de Jessé, et de ses racines croîtra un rejeton. Sur lui reposera l’Esprit du Seigneur, esprit de sagesse et d’intelligence, esprit de conseil et de force, esprit de connaissance et de piété, et l’esprit de crainte du Seigneur le remplira. Il ne jugera point sur ce qui paraîtra à ses yeux, et il ne prononcera point sur ce qui frappera ses oreilles. Mais il jugera les petits avec justice, et prononcera selon le droit pour les humbles de la terre. Il frappera la terre de la verge de sa bouche, et par le souffle de ses lèvres il fera mourir l’impie. La justice ceindra ses flancs, et la fidélité sera la ceinture de ses reins. »",
+"es": "Lección del profeta Isaías\nAsí dice el Señor, Dios: Pero brotará un renuevo del tronco de Jesé, y de su raíz florecerá un vástago. Sobre él se posará el espíritu del Señor: espíritu de sabiduría y entendimiento, espíritu de consejo y fortaleza, espíritu de ciencia y temor del Señor. Lo inspirará el temor del Señor. No juzgará por apariencias ni sentenciará de oídas; juzgará a los pobres con justicia,  sentenciará con rectitud a los sencillos de la tierra; pero golpeará al violento con la vara de su boca, y con el soplo de sus labios hará morir al malvado. La justicia será ceñidor de su cintura, y la lealtad, cinturón de sus caderas.",
+"pt": "Lição do Profeta Isaías.\nIsto diz o Senhor Deus: Sairá uma vara do tronco de Jessé e uma flor brotará da sua raiz. E o espírito do Senhor repousará sobre ele: espírito de sabedoria e de inteligência; espírito de conselho e de fortaleza; espírito de ciência e de piedade; e enchê-lo-á o espírito do temor do Senhor. Não julgará segundo o que os olhos vêem, nem segundo o que os ouvidos ouvem; mas julgará com justiça os pobres e se pronunciará com rectidão para com os humildes da terra. Com a vara da sua boca baterá na terra: e matará o ímpio com um sopro dos seus lábios. A justiça será o cinto de suas entranhas e a fé o cinturão dos seus rins."
+}
+},
+{
+"h": {
+"la": "Stepennaja",
+"en": "Gradual",
+"lat": "Graduale",
+"de": "Graduale",
+"fr": "Graduel",
+"es": "Gradual",
+"pt": "Gradual"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Javi nam, Gospodi, milost tvoju: i spasenje tvoje daj nam. ℣. Blagoslovil jesi, Gospodi, zemlju tvoju: vazvratil jesi, plěn Jakovaj.",
+"lat": "Osténde nobis, Dómine, misericórdiam tuam: et salutáre tuum da nobis. ℣. Benedixísti, Dómine, terram tuam: avertísti captivitátem Jacob.",
+"en": "Show us, O Lord, Your kindness, and grant us Your salvation. ℣. You have favored, O Lord, Your land; You have restored the well-being of Jacob.",
+"fr": "Montrez-nous, Seigneur, votre miséricorde, et donnez-nous votre salut. ℣. Vous avez béni votre terre, Seigneur, vous avez détourné la captivité de Jacob.",
+"es": "Muéstranos, Señor, tu misericordia, y danos tu salud. ℣. Oh Señor, tú has derramado la bendición sobre tu tierra: tú has libertado del cautiverio a Jacob.",
+"pt": "Mostrai-nos, Senhor, a vossa misericórdia; e dai-nos a vossa salvação. ℣. Abençoastes, Senhor, a vossa terra; afastastes o cativeiro de Jacob."
+}
+},
+{
+"h": {
+"la": "Evanǵelije",
+"en": "Gospel",
+"lat": "Evangelium",
+"de": "Evangelium",
+"fr": "Évangile",
+"es": "Evangelio",
+"pt": "Evangelho"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Poslědovanje svetago Evanǵelija ot Luki.\nV ono vrěme: Vstavši Marija, ide v pogorje s tašćanjem, v grad ljudin: i vnide v dom Zahariin, i celova Elisavtu. I bist, jako usliša Elisavta celovanje Mariino, vzigra se mladěnac radošćami v čreve jeje: i isplni se Duhom Svetim Elisavta: i vzapi glasom veljem, i reče: Blagoslovjena ti v ženah, i blagoslovjen plod črěva tvojego. I ot kudu se mně, da pridet mati Gospoda mojego ka mně? Se bo, jako bist glas celovanja tvojego v ušiju mojeju, vzigra se mladěnac radošćami v čreve mojem. I blažena, jaže věrova, jako svršet se v tebe, jaže ti rečena sut ot Gospoda. I reče Marija: Veličit duša moja Gospoda: i vzradova se duh moj o Bozě spase mojem.",
+"lat": "Sequéntia ++ sancti Evangélii secúndum Lucam\nIn illo témpore: Exsúrgens María ábiit in montána cum festinatióne in civitátem Juda: et intrávit in domum Zacharíæ et salutávit Elísabeth. Et factum est, ut audivit salutatiónem Maríæ Elísabeth, exsultávit infans in útero ejus: et repléta est Spíritu Sancto Elísabeth, et exclamávit voce magna et dixit: Benedícta tu inter mulíeres, et benedíctus fructus ventris tui. Et unde hoc mihi, ut véniat Mater Dómini mei ad me? Ecce enim, ut facta est vox salutatiónis tuæ in áuribus meis, exsultávit in gáudio infans in útero meo. Et beáta, quæ credidísti, quóniam perficiéntur ea, quæ dicta sunt tibi a Dómino. Et ait María: Magníficat ánima mea Dóminum: et exsultávit spíritus meus in Deo, salutári meo.",
+"en": "Continuation + of the Holy Gospel according to Luke\nAt that time, Mary arose and went with haste into the hill country, to a town of Juda. And she entered the house of Zachary and saluted Elizabeth. And it came to pass, when Elizabeth heard the greeting of Mary, that the babe in her womb leapt. And Elizabeth was filled with the Holy Spirit, and cried out with a loud voice, saying, Blessed are you among women and blessed is the fruit of your womb! And how have I deserved that the Mother of my Lord should come to me? For behold, the moment that the sound of your greeting came to my ears, the babe in my womb leapt for joy. And blessed is she who has believed, because the things promised her by the Lord shall be accomplished. And Mary said, My soul magnifies the Lord, and my spirit rejoices in God my Saviour.",
+"fr": "Suite ++ du saint Évangile selon saint Luc.\nEn ce temps-là, Marie se leva et partit en hâte vers la montagne, en une ville de Juda. Et elle entra dans la maison de Zacharie, et salua Élisabeth. Et il arriva que, quand Élisabeth entendit la salutation de Marie, l’enfant tressaillit dans son sein, et elle fut remplie du Saint-Esprit. Elle s’écria à haute voix, disant : « Vous êtes bénie entre les femmes, et le fruit de vos entrailles est béni. Et d’où m’est-il donné que la mère de mon Seigneur vienne à moi ? Car votre voix, lorsque vous m’avez saluée, n’a pas plus tôt frappé mes oreilles, que l’enfant a tressailli de joie dans mon sein. Heureuse celle qui a cru ! Car elles seront accomplies les choses qui lui ont été dites de la part du Seigneur ! » Et Marie dit : « Mon âme glorifie le Seigneur, et mon esprit exulte en Dieu mon sauveur. »",
+"es": "Lectura + del Santo Evangelio según san Lucas\nEn aquellos mismos días, María se levantó y se puso en camino de prisa hacia la montaña, a una ciudad de Judá; entró en casa de Zacarías y saludó a Isabel. Aconteció que, en cuanto Isabel oyó el saludo de María, saltó la criatura en su vientre. Se llenó Isabel de Espíritu Santo y, levantando la voz, exclamó: «¡Bendita tú entre las mujeres, y bendito el fruto de tu vientre! ¿Quién soy yo para que me visite la madre de mi Señor? Pues, en cuanto tu saludo llegó a mis oídos, la criatura saltó de alegría en mi vientre. Bienaventurada la que ha creído, porque lo que le ha dicho el Señor se cumplirá». María dijo: «Proclama mi alma la grandeza del Señor, se alegra mi espíritu en Dios, mi salvador».",
+"pt": "Continuação ++ do santo Evangelho segundo S. Lucas.\nNaquele tempo, levantando-se Maria, foi apressadamente às montanhas de uma cidade de Judá, onde entrou em casa de Zacarias e saudou Isabel. E aconteceu que, logo que Isabel ouviu a saudação de Maria, saltou a criança no seu seio, e Isabel ficou cheia de Espírito Santo, exclamando em voz alta e dizendo: «Bendita sois vós entre todas as mulheres e bendito é o fruto do vosso ventre. Donde me vem a mim que a Mãe do meu Senhor venha até mim? Pois, desde que a voz da vossa saudação chegou a meus ouvidos, o meu filho exultou de alegria no meu seio! Bem-aventurada sois, porque acreditastes que se hão-de cumprir as cousas que vos foram ditas da parte do Senhor». Maria disse, então: «Minha alma glorifica ao Senhor: e o meu espírito se alegra em Deus, meu Salvador»."
+}
+},
+{
+"h": {
+"la": "Prinos",
+"en": "Offertory",
+"lat": "Offertorium",
+"de": "Offertorium",
+"fr": "Offertoire",
+"es": "Ofertorio",
+"pt": "Ofertório"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Bože, ti obrać se oživiši ni, i ljudje tvoi vazveselet se o tebe: javi nam, Gospodi, milost tvoju, i spasenje tvoje daj nam.",
+"lat": "Deus, tu convérsus vivificábis nos, et plebs tua lætábitur in te: osténde nobis, Dómine, misericórdiam tuam, et salutáre tuum da nobis.",
+"en": "Will You not, O God, give us life; and shall not Your people rejoice in You? Show us, O Lord, Your kindness, and grant us Your salvation.",
+"de": "O Gott, du wirst dich wenden und uns beleben, und dein Volk wird sich in dir freuen; zeige uns, o Herr, deine Barmherzigkeit und schenke uns dein Heil.",
+"fr": "C’est vous, Seigneur, qui nous rendrez la vie, et votre peuple se réjouira en vous. Montrez-nous, Seigneur, votre miséricorde, et donnez-nous votre salut.",
+"es": "Oh Dios, volviendo tú nos darás la vida; y tu pueblo se regocijara en ti: muéstranos, Señor, tu misericordia, danos tu salud.",
+"pt": "Ó Deus, volvei para nós vossos olhares e dar-nos-eis a vida: então o vosso povo rejubilará em Vós. Mostrai-nos, Senhor, a vossa misericórdia: e dai-nos a vossa salvação."
+}
+},
+{
+"h": {
+"la": "Tajnaja",
+"en": "Secret",
+"lat": "Secreta",
+"de": "Stillgebet",
+"fr": "Secrète",
+"es": "Secreta",
+"pt": "Secreta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Dari naše, prosim, Gospodi, i mojenja prijem: i nebesnimi tajnami ni očisti, i milostivo usliši. Gospodem našim.",
+"lat": "Munéribus nostris, quaesumus, Dómine, precibúsque suscéptis: et caeléstibus nos munda mystériis, et cleménter exáudi. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Having received, we beseech thee, O Lord, our gifts and prayers, cleanse us by these heavenly mysteries, and mercifully hear us. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Seigneur, qui accueillez nos dons et nos prières, purifiez-nous par ces mystères célestes, et exaucez-nous avec bonté. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Suplicámoste, Señor, que, pues acogiste favorablemente nuestros dones y súplicas, purifiques nuestras almas con los misterios celestiales y nos escuches con agrado. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Senhor, depois de haverdes recebido as nossas ofertas e as nossas orações, Vos suplicamos, purificai-nos com vossos celestiais mystérios e ouvi-nos clementemente. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Pričešćenje",
+"en": "Communion",
+"lat": "Communio",
+"de": "Kommunion",
+"fr": "Communion",
+"es": "Comunión",
+"pt": "Comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Se Gospod pridet, i vsi svetii jego s nim: i budet v dan on svet veli.",
+"lat": "Ecce, Dóminus véniet et omnes Sancti ejus cum eo: et erit in die illa lux magna.",
+"en": "Behold, the Lord shall come, and all His holy ones with Him: and there shall be in that day a great light.",
+"fr": "Voici que le Seigneur va venir, et tous ses saints avec lui ; et il y aura en ce jour-là une grande lumière.",
+"es": "He aquí que vendrá el Señor, y todos sus santos con el; y habrá en aquel día una gran luz.",
+"pt": "Eis que o Senhor vem, e com Ele virão todos os Santos; e nesse dia raiará uma luz brilhantíssima."
+}
+},
+{
+"h": {
+"la": "Popričešćenje",
+"en": "Postcommunion",
+"lat": "Postcommunio",
+"de": "Schlussgebet",
+"fr": "Postcommunion",
+"es": "Poscomunión",
+"pt": "Pós-comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Svetaja žrtva tvojeje svetbi. Gospodi, da ni obnovit: i očistivši ot vethosti, v sdruženje spasitejnago tainstvja da stvorit preiti. Gospodem našim.",
+"lat": "Tui nos, Dómine, sacraménti libátio sancta restáuret: et a vetustáte purgátos, in mystérii salutáris fáciat transíre consórtium. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "May the devout reception of Your sacrament, O Lord, give us new strength, purge us of our old selves and let us come to share in the mystery of salvation. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Que le saint repas où se consomme votre sacrement renouvelle nos forces, Seigneur ; et qu’effaçant en nous l’antique déchéance, il nous donne part au mystère du salut. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Fortifíquenos, oh Señor, la santa libación de tu sacramento: y purificados de nuestros antiguos pecados, haz que podamos unirnos al misterio de la salvación. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Senhor, que a nossa comparticipação neste divino mystério nos restaure; e que, depois de nos haver purificado do «homem velho», nos conduza ao gozo das alegrias da salvação. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+}
+]

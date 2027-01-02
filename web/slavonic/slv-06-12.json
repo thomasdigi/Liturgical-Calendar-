@@ -34,17 +34,8 @@
 "small": true
 },
 {
-"rubric": {
-"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
-"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
-"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
-"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
-"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
-}
-},
-{
 "prayer": {
-"la": "Beátus servus, quem, cum vénerit dóminus, invénerit vigilántem: amen, dico vobis, super ómnia bona sua constítuet eum. (Allelúja.)",
+"la": "Blažen rab, jegože prišad gospodin obrećet bdeća: amen glagoglju vam, nad vsěm imenjem svoim postavit-i.",
 "lat": "Beátus servus, quem, cum vénerit dóminus, invénerit vigilántem: amen, dico vobis, super ómnia bona sua constítuet eum. (Allelúja.)",
 "en": "Blessed is that servant whom his master, when he comes, shall find watching. Amen I say to you, he will set him over all his goods. (Alleluia.)",
 "fr": "Heureux le serviteur que son maître, à son arrivée, trouvera veillant : en vérité je vous le dis, il l’établira sur tous ses biens. (Alléluia.)",

@@ -12,15 +12,6 @@
 "small": true
 },
 {
-"rubric": {
-"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
-"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
-"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
-"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
-"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
-}
-},
-{
 "prayer": {
 "la": "\nk Timotěju. rzljubjeni: Vdovice čti, ježe istinno sut vdovice. Ašće li že kaja vdovica imat čed ili vnučet, da učit se prěđe dom svoj stroiti, i vzaim davati roditelem: se bo jest blagougodno prěd Bogom. A jaže jest istinno vdovica, i ujedinena, da upvajet na Boga, i prěbivajet v pro4B0 Prazdnici Maja (5. 6.)",
 "lat": "Léctio Epístolæ beáti Pauli Apóstoli ad Timótheum\nCaríssime: Víduas honóra, quæ vere víduæ sunt. Si qua autem vídua fílios aut nepótes habet, discat primum domum suam régere, et mútuam vicem réddere paréntibus: hoc enim accéptum est coram Deo. Quæ autem vere vídua est et desoláta, speret in Deum, et instet obsecratiónibus et oratiónibus nocte ac die. Nam quæ in delíciis est, vivens mórtua est. Et hoc prǽcipe, ut irreprehensíbiles sint. Si quis autem suórum, et máxime domesticórum curam non habet, fidem negávit, et est infidéli detérior. Vídua eligátur non minus sexagínta annórum, quæ fúerit uníus viri uxor, in opéribus bonis testimónium habens, si fílios educávit, si hospítio recépit, si sanctórum pedes lavit, si tribulatiónem patiéntibus subministrávit, si omne opus bonum subsecúta est.",
@@ -43,17 +34,8 @@
 "small": true
 },
 {
-"rubric": {
-"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
-"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
-"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
-"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
-"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
-}
-},
-{
 "prayer": {
-"la": "Sequéntia ++ sancti Evangélii secúndum Lucam\nIn illo témpore: Ibat Jesus in civitátem, quæ vocátur Naim: et ibant cum eo discípuli ejus et turba copiósa. Cum autem appropinquáret portæ civitátis, ecce, defúnctus efferebátur fílius únicus matris suæ: et hæc vídua erat, et turba civitátis multa cum illa. Quam cum vidísset Dóminus, misericórdia motus super eam, dixit illi: Noli flere. Et accéssit et tétigit lóculum. - Hi autem, qui portábant, stetérunt - Et ait: Adoléscens, tibi dico, surge. Et resédit, qui erat mórtuus, et cœpit loqui. Et dedit illum matri suæ. Accépit autem omnes timor: et magnificábant Deum, dicéntes: Quia Prophéta magnus surréxit in nobis: et quia Deus visitávit plebem suam.",
+"la": "Poslědovanje svetago Evanǵelija ot Luki.\nV ono vrěme: Ideaše Isus v grad naricajemi Naim: i s riim idealni učenici jego, i narod mnog. Jako že približi se k vratom grada, se iznošahu umrša sina jedinočeda materi jego: i ta bě vdova: i narod ot grada mnog s rieju. Videv ju Gospod, milosrdovav ju, reče jej: Ne plači se. I pristupi, i kosnu se v odr. (Nosećii že stase). I reče: Junoše, tebe glagolju, vstani. I sěde mrtvi, i načet glagolati. I dast-i materi jego. Prijet že strah vse, i slavjahu Boga, glagoljuće: Jako Prorok veli vsta v nas: i jako Bog posěti Ijudij svoih.",
 "lat": "Sequéntia ++ sancti Evangélii secúndum Lucam\nIn illo témpore: Ibat Jesus in civitátem, quæ vocátur Naim: et ibant cum eo discípuli ejus et turba copiósa. Cum autem appropinquáret portæ civitátis, ecce, defúnctus efferebátur fílius únicus matris suæ: et hæc vídua erat, et turba civitátis multa cum illa. Quam cum vidísset Dóminus, misericórdia motus super eam, dixit illi: Noli flere. Et accéssit et tétigit lóculum. - Hi autem, qui portábant, stetérunt - Et ait: Adoléscens, tibi dico, surge. Et resédit, qui erat mórtuus, et cœpit loqui. Et dedit illum matri suæ. Accépit autem omnes timor: et magnificábant Deum, dicéntes: Quia Prophéta magnus surréxit in nobis: et quia Deus visitávit plebem suam.",
 "en": "Continuation of the Holy Gospel according to Luke\nAt that time, Jesus went into a city called Naim; and His disciples and a large crowd went with Him. And as He drew near the gate of the town, behold, a dead man was being carried out, the only son of his mother, and she was a widow; and a large gathering from the town was with her. And the Lord, seeing her, had compassion on her, and said to her, Do not weep. And He went up and touched the stretcher; and the bearers stood still. And He said, Young man, I say to you, arise. And he who was dead, sat up, and began to speak. And He gave him to his mother. But fear seized upon all, and they began to glorify God, saying, A great prophet has risen among us, and God has visited His people.",
 "de": "Aus dem heiligen Evangelium nach Lukas\nIn jener Zeit ging Jesus in eine Stadt, die Naim heißt, und seine Jünger und viel Volk gingen mit ihm. Als er sich aber dem Stadttore näherte, siehe, da trug man einen Toten heraus, den einzigen Sohn seiner Mutter, und diese war eine Witwe; und viel Volk aus der Stadt war mit ihr. Als der Herr sie sah, wurde er von Mitleid über sie gerührt und sprach zu ihr: Weine nicht! Und er trat hinzu und rührte die Bahre an; die Träger aber standen still. Und er sprach: Jüngling, ich sage dir, steh auf! Da richtete sich der Tote auf und fing an zu reden; und er gab ihn seiner Mutter. Es ergriff aber alle Furcht, und sie priesen Gott und sprachen: Ein großer Prophet ist unter uns aufgestanden, und Gott hat sein Volk heimgesucht.",

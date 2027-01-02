@@ -1,0 +1,202 @@
+[
+{
+"h": {
+"la": "Pristup",
+"en": "Introit",
+"lat": "Introitus",
+"de": "Introitus",
+"fr": "Introït",
+"es": "Introito",
+"pt": "Intróito"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Priđi, i javi nam lice tvoje, Gospodi, sědej na Heruvimeh: i spaseni budem. Pasej Izraela vanmi: vodej jako ovce Iosipa. ℣. Slava Otcu, i Sinu, i Duhu Svetomu. ℟. Jakože bě iskoni, i nině, i vsegda, i va věki věkov. Amen. Priđi, i javi nam lice tvoje, Gospodi, sědej na Heruvimeh: i spaseni budem.",
+"lat": "Veni, et osténde nobis fáciem tuam, Dómine, qui sedes super Chérubim: et salvi érimus. Qui regis Israël, inténde: qui dedúcis, velut ovem, Joseph. ℣. Glória Patri, et Fílio, et Spirítui Sancto. ℟. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Veni, et osténde nobis fáciem tuam, Dómine, qui sedes super Chérubim: et salvi érimus.",
+"en": "Come, O Lord, from Your throne upon the Cherubim; if Your face shine upon us, then we shall be safe. O Shepherd of Israel, hearken, O Guide of the flock of Joseph! ℣. Glory be to the Father, and to the Son, and to the Holy Ghost. ℟. As it was in the beginning, is now, and ever shall be, world without end. Amen. Come, O Lord, from Your throne upon the Cherubim; if Your face shine upon us, then we shall be safe.",
+"fr": "Venez, et montrez-nous votre face, Seigneur, vous qui siégez sur les Chérubins, et nous serons sauvés. Vous qui guidez Israël, soyez attentif ; vous qui conduisez Joseph comme une brebis. ℣. Gloire au Père et au Fils, et au Saint-Esprit. ℟. Comme il était au commencement, maintenant et toujours,~ et dans les siècles des siècles. Ainsi soit-il. Venez, et montrez-nous votre face, Seigneur, vous qui siégez sur les Chérubins, et nous serons sauvés.",
+"es": "Ven y muéstranos tu rostro, oh Señor, tú que estas sentado sobre los Querubines, y seremos salvos. Pastor de Israel, presta tu oído; tú que conduces a José como una oveja. ℣. Gloria al Padre, al Hijo, y al Espíritu Santo. ℟. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén. Ven y muéstranos tu rostro, oh Señor, tú que estas sentado sobre los Querubines, y seremos salvos.",
+"pt": "Vinde, mostrai-nos a vossa face, ó Senhor, que Vos sentais acima dos Querubins; e seremos salvos. Ó Vós, que governais Israel e conduzis José, como um pastor conduz uma ovelha, dignai-Vos ouvir-nos. ℣. Glória ao Pai, e ao Filho e ao Espírito Santo. ℟. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amen. Vinde, mostrai-nos a vossa face, ó Senhor, que Vos sentais acima dos Querubins; e seremos salvos."
+}
+},
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Bože, iže smotriši, jako našeju krivostju mučim se: podaj milostivo; da tvoim posećenjem utešili se bihom: Iže živeši.",
+"lat": "Deus, qui cónspicis, quia ex nostra pravitáte afflígimur: concéde propítius; ut ex tua visitatióne consolémur: Qui vivis et regnas cum Deo Patre, in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "O God, You Who see how we are troubled by our evil tendencies, mercifully grant that we may find consolation in Your coming. Who livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end. ℟. Amen",
+"de": "O Gott, der du siehst, wie wir infolge unserer Verkehrtheit im Elend stecken: gewähre uns gütigst die Gnade, daß wir von deinem Besuch bei uns einen Trost haben. Who livest and reignest with God the Father, in the unity of the Holy Spirit, God, world without end. ℟. Amen",
+"fr": "Ô Dieu, qui voyez l’affliction que nous vaut notre perversité, donnez nous de trouver la consolation dans la grâce de votre venue. Vous qui, étant Dieu, vivez et régnez avec Dieu le Père, dans l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Oh Dios, que conoces que nuestra aflicción proviene de nuestras maldades; concédenos propicio: que con tu venida quedemos consolados. Tú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos. ℟. Amén.",
+"pt": "Ó Deus, vede que estamos aflitos com o peso da nossa fraqueza; concedei-nos propício que sejamos consolados com vossa visita: Vós que, sendo Deus, viveis e reinais com Deus Pai na unidade do Espírito Santo, por todos os séculos dos séculos. ℟. Amen"
+}
+},
+{
+"h": {
+"la": "Čtenje",
+"en": "Epistle",
+"lat": "Lectio",
+"de": "Lesung",
+"fr": "Épître",
+"es": "Epístola",
+"pt": "Epístola"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Čtenje Epistolije bl. Pavla Apostola k Tesalonikom. 2.\nBratje: Molim vi prišastvjem Gospoda našego Isu-Hrsta, i našim sabranjem v hem: da ne skoro podvizali se biste ot uma vašego, ni užasali se biste, ni duhom, ni slovom, ni kriigami jako nami poslanimi, aki bliz suću dnevi gospodnju. Da ni ktože vas ne prelastit ni kimže obrazom: jako ašće prěđe ne pridet otstupjenje, i otkrijet se člověk bezakonja, sin pogibelni, protivjajej se, i prevznosej se nad vsakoje, ježe glagojet se Bog, ili ježe čtet se, jako sěsti jemu v crkvi božji skazajućumu se jako bil bi Bog. Ne pominajete li, jako jegda ošće beh va vas, si glagolah vam? I nině, čto držit-i, věste, jako javiti se jemu podobajet va svoje vrěme. Dějet bo juže tajnu bezakonja: tačju, da držej nině, držit, do-ndeže potrebjen budet. I tagda javit še bezakonnik ta, jegože Gospod Isus ubijet duhom ust svoih, i razorit prosvećenjem prišastvja svojego.",
+"lat": "Léctio Epístolæ beáti Pauli Apóstoli ad Thessalonicénses\nFratres: Rogámus vos per advéntum Dómini nostri Jesu Christi, et nostræ congregatiónis in ipsum: ut non cito moveámini a vestro sensu, neque terreámini, neque per spíritum, neque per sermónem, neque per epístolam tamquam per nos missam, quasi instet dies Dómini. Ne quis vos sedúcat ullo modo: quóniam nisi vénerit discéssio primum, et revelátus fuerit homo peccáti, fílius perditiónis, qui adversátur, et extóllitur supra omne, quod dícitur Deus aut quod cólitur, ita ut in templo Dei sédeat osténdens se, tamquam sit Deus. Non retinétis, quod, cum adhuc essem apud vos, hæc dicébam vobis? Et nunc quid detíneat, scitis, ut revelétur in suo témpore. Nam mystérium jam operátur iniquitátis: tantum ut, qui tenet nunc, téneat, donec de médio fiat. Et tunc revelábitur ille iníquus, quem Dóminus Jesus interfíciet spíritu oris sui, et déstruet illustratióne advéntus sui.",
+"en": "Lesson from the second letter of St. Paul the Apostle to the Thessalonians\nWe beseech you, brethren, by the coming of our Lord Jesus Christ and our being gathered together unto Him, not to be hastily shaken from your right mind, nor terrified, whether by spirit, or by utterance, or by letter attributed to us, as though the day of the Lord were near at hand. Let no one deceive you in any way, for the day of the Lord will not come unless the apostasy comes first, and the man of sin is revealed, the son of perdition, who opposes and is exalted above all that is called God, or that is worshipped, so that he sits in the temple of God and gives himself out as if he were God. Do you not remember that when I was still with you, I used to tell you these things? And now you know what restrains him, that he may be revealed in his proper time. For the mystery of iniquity is already at work; provided only that he who is at present restraining it, does still restrain, until he is gotten out of the way. And then the wicked one will be revealed, whom the Lord Jesus will slay with the breath of His mouth and will destroy with the brightness of His coming.",
+"fr": "Lecture de l’Épître de saint Paul Apôtre aux Thessaloniciens.\nFrères, nous vous prions, par l’avènement de Notre Seigneur Jésus-Christ et de notre réunion avec Lui, de ne pas vous laisser ébranler facilement dans vos sentiments, ni alarmer, soit par quelque esprit, soit par quelque parole ou lettre supposées venir de nous, comme si le jour du Seigneur était imminent. Que personne ne vous égare d’aucune manière ; car auparavant viendra l’apostasie, et se manifestera l’homme de péché, le fils de la perdition, l’adversaire qui s’élève contre tout ce qui est appelé Dieu ou honoré d’un culte, jusqu’à s’asseoir dans le sanctuaire de Dieu, et à se présenter comme s’il était Dieu. Ne vous souvenez-vous pas que je vous disais ces choses, lorsque j’étais encore chez vous ? Et maintenant vous savez ce qui le retient, pour qu’il se manifeste en son temps. Car le mystère d’iniquité s’opère déjà, mais seulement jusqu’à ce que celui qui le retient encore paraisse au grand jour. Et alors se découvrira l’impie, que le Seigneur Jésus exterminera par le souffle de sa bouche, et anéantira par l’éclat de son avènement.",
+"es": "Lectura de la epístola de San Pablo a los Tesalonicenses\nA propósito de la venida de nuestro Señor Jesucristo y de nuestra reunión con él, os rogamos, hermanos, que no perdáis fácilmente la cabeza ni os alarméis por alguna revelación, rumor o supuesta carta nuestra, como si el día del Señor estuviera encima. Que nadie en modo alguno os engañe. Primero tiene que llegar la apostasía y manifestarse el hombre de la impiedad, el hijo de la perdición, el que se enfrenta y se pone por encima de todo lo que se llama Dios o es objeto de culto, hasta instalarse en el templo de Dios, proclamándose él mismo Dios. ¿No recordáis que, estando aún con vosotros, os hablaba de esto? Sabéis lo que ahora lo retiene, para que se manifieste a su debido tiempo. Porque el misterio de la iniquidad está ya en acción; apenas se quite de en medio el que por el momento lo retiene, entonces se manifestará el impío, a quien el Señor Jesús destruirá con el soplo de su boca y aniquilará con su venida majestuosa.",
+"pt": "Lição da Ep.ª do B. Ap.º Paulo aos Tessalonicenses.\nMeus irmãos: Vos rogamos, pelo advento de Nosso Senhor Jesus Cristo e pela nossa união com Ele, que não mudeis facilmente o vosso bom modo de sentir, ou vos amedronteis, nem pelo espírito, nem por discurso, nem por epístola, como se fosse por nós mandada, que faça supor que o dia do Senhor esteja próximo. Ninguém vos seduza de algum modo que seja; porque este dia não virá enquanto não venha primeiro a apostasia e se manifeste o homem do pecado, o filho da perdição, que deverá morrer miseravelmente, o qual, opondo-se a Deus, como inimigo que é d’Ele, se levantará contra tudo o que se chama Deus ou tem carácter religioso, até se sentar no templo de Deus, fazendo-se passar por Deus. Não vos lembrais de que, estando ainda convosco, vos dizia estas cousas? E, agora, bem sabeis o que o detém, para que somente em seu tempo se manifeste. Porquanto, o mystério da iniquidade já se está operando, esperando somente, para aparecer, que aquilo que o deteve até agora, desapareça. Então se manifestará aquele ímpio que o Senhor Jesus exterminará com o sopro da sua boca e ofuscará com o esplendor do seu advento."
+}
+},
+{
+"h": {
+"la": "Stepennaja",
+"en": "Gradual",
+"lat": "Graduale",
+"de": "Graduale",
+"fr": "Graduel",
+"es": "Gradual",
+"pt": "Gradual"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Pasej Izraeja, vanmi: vodej jako ovce Iosipa. Sědej na Heruvimeh, javi se prěd Epremom, Venijaminom, i Manasijem. ℣. Vzbudi, Gospodi, silu tvoju, i pridi: da ni spaseši.",
+"lat": "Qui regis Israël, inténde: qui dedúcis, velut ovem, Joseph. ℣. Qui sedes super Chérubim, appáre coram Ephraim, Bénjamin, et Manásse. ℣. Excita, Dómine, poténtiam tuam, et veni: ut salvos fácias nos.",
+"en": "O Shepherd of Israel, hearken, O Guide of the flock of Joseph! ℣. From Your throne upon the Cherubim, shine forth before Ephraim, Benjamin and Manasse. ℣. Rouse Your power, O Lord, and come to save us.",
+"fr": "Vous qui guidez Israël, soyez attentif ; vous qui conduisez Joseph comme une brebis. ℣. Vous qui siégez sur les Chérubins, apparaissez devant Éphraïm, Benjamin et Manassé. ℣. Réveillez, Seigneur, votre puissance, et venez, afin de nous sauver.",
+"es": "Pastor de Israel, presta tu oído; tu que conduces a José como una oveja. ℣. Tú que estas sentado sobre los querubines, manifiéstate delante de Efraím, de Benjamín y de Manasés. ℣. Ostenta tu poder y ven a salvarnos.",
+"pt": "Ouvi, ó vós, que governais Israel; ó vós, que conduzis José, como um pastor conduz uma ovelha. ℣. Que tendes um trono acima dos Querubins: manifestai-Vos ante Efraim, Benjamim e Manassés. ℣. Mostrai, Senhor, o vosso poder: e vinde, para que sejamos salvos."
+}
+},
+{
+"h": {
+"la": "Evanǵelije",
+"en": "Gospel",
+"lat": "Evangelium",
+"de": "Evangelium",
+"fr": "Évangile",
+"es": "Evangelio",
+"pt": "Evangelho"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Poslědovanje svetago Evanǵelija ot Luki.\nV petoje na desete lěto vladičastvja Tiverija Kesara, obladajuću Pontskomu Pilatu ljudejeju, i četvrto vlastvujuću Galilejeju Irudu, Pilipu že bratu jego četvrto vlastvujuću Iturijeju i Trahonitskoju stranoju, i Lusanii četvrto vlastvujuću Avilinijeju, pri arhijerěju Anne i Kajape: bist slovo gospodrie k Ivanu, sinu Zahariinu, v pustirii. I priđe va vsju stranu lordansku propovedaje kršćenje pokajanja v ostavjenje grěhov, jakože jest pisano v kriigah sloves isaije proroka: Glas vapijućago v pustirii: Ugotovajte put gospodari; pravi tvorite staze jego: vsaki dol isplnit se: i vsaka gora, i hlm smerit se: i budut kriva v pravaja, i ostraja v puti gladki: i uzrit vsaka pit spasenje božje.",
+"lat": "Sequéntia ++ sancti Evangélii secundum Lucam\nAnno quintodécimo impérii Tibérii Cǽsaris, procuránte Póntio Piláto Judǽam, tetrárcha autem Galilǽæ Heróde, Philíppo autem fratre ejus tetrárcha Iturǽæ et Trachonítidis regionis, et Lysánia Abilínæ tetrárcha, sub princípibus sacerdotum Anna et Cáipha: factum est verbum Domini super Joannem, Zacharíæ filium, in deserto. Et venit in omnem regiónem Jordánis, prǽdicans baptísmum pæniténtiæ in remissiónem peccatórum, sicut scriptum est in libro sermónum Isaíæ Prophétæ: Vox clamántis in desérto: Paráte viam Dómini: rectas fácite sémitas ejus: omnis vallis implébitur: et omnis mons et collis humiliábitur: et erunt prava in dirécta, et áspera in vias planas: et vidébit omnis caro salutáre Dei.",
+"en": "Continuation + of the Holy Gospel according to Luke\nNow in the fifteenth year of the reign of Tiberius Caesar, when Pontius Pilate was procurator of Judea, and Herod tetrarch of Galilee, and Philip his brother tetrarch of the district of Abilene, during the high priesthood of Annas and Caiphas, the word of God came to John, the son of Zachary, in the desert. And he went into all the region about the Jordan, preaching a baptism of repentance for the forgiveness of sins, as it is written in the book of the words of Isaias the prophet. The voice of one crying in the desert, ‘Make ready the way of the Lord, make straight His paths. Every valley shall be filled, and every mountain and hill shall be brought low, and the crooked ways shall be made straight, and the rough ways smooth; and all mankind shall see the salvation of God.’",
+"de": "Aus dem heiligen Evangelium nach Lukas\nIm fünfzehnten Jahre der Regierung des Kaisers Tiberius, als Pontius Pilatus Statthalter von Judäa war, Herodes Vierfürst von Galiläa, sein Bruder Philippus Vierfürst von Ituräa und der Landschaft Trachonitis und Lysanias Vierfürst von Abilene, unter den Hohenpriestern Annas und Kaiphas, erging das Wort Gottes an Johannes, den Sohn des Zacharias, in der Wüste. Und er kam in die ganze Gegend am Jordan und predigte die Taufe der Buße zur Vergebung der Sünden, wie geschrieben steht im Buche der Reden des Propheten Isaias: Stimme eines Rufenden in der Wüste: Bereitet den Weg des Herrn, machet gerade seine Pfade! Jedes Tal soll ausgefüllt und jeder Berg und Hügel abgetragen werden; was krumm ist, soll gerade, und was uneben ist, soll ebener Weg werden; und alles Fleisch wird das Heil Gottes schauen.",
+"fr": "Suite ++ du saint Évangile selon saint Luc.\nLa quinzième année du règne de Tibère César, Ponce Pilate étant gouverneur de la Judée ; Hérode, tétrarque de la Galilée ; Philippe, son frère, tétrarque de l’Iturée et du pays de la Trachonitide, et Lysanias, tétrarque de l’Abilène ; au temps des grands prêtres Anne et Caïphe, la parole de Dieu fut sur Jean, fils de Zacharie, dans le désert. Et il vint dans toute la région du Jourdain, prêchant un baptême de repentir pour la rémission des péchés, ainsi qu’il est écrit au livre des oracles du prophète Isaïe : Voix de celui qui crie dans le désert : Préparez le chemin du Seigneur, aplanissez ses sentiers. Toute vallée sera comblée, toute montagne et colline seront abaissées ; les chemins tortueux deviendront droits, et les raboteux unis. Et toute chair verra le salut de Dieu.",
+"es": "Continuación + del Santo Evangelio según San Lucas\nEn el año decimoquinto del imperio del emperador Tiberio, siendo Poncio Pilato gobernador de Judea, y Herodes tetrarca de Galilea, y su hermano Filipo tetrarca de Iturea y Traconítide, y Lisanio tetrarca de Abilene, bajo el sumo sacerdocio de Anás y Caifás, vino la palabra de Dios sobre Juan, hijo de Zacarías, en el desierto. Y recorrió toda la comarca del Jordán, predicando un bautismo de conversión para perdón de los pecados, como está escrito en el libro de los oráculos del profeta Isaías: «Voz del que grita en el desierto: Preparad el camino del Señor, allanad sus senderos; los valles serán rellenados, los montes y colinas serán rebajados; lo torcido será enderezado, lo escabroso será camino llano. Y toda carne verá la salvación de Dios».",
+"pt": "Continuação ++ do santo Evangelho segundo S. Lucas.\nNo ano décimo quinto do império de Tibério César sendo Pôncio Pilatos governador da Judeia, Herodes tetrarca da Galileia, Filipe, seu irmão, tetrarca da Itureia e da região de Traconites, e Lisânias tetrarca da Abilínia, e sendo pontífices Anás e Caifás: fez-se ouvir a palavra do Senhor, que foi dirigida no deserto a João, filho de Zacarias, o qual percorreu toda a região vizinha do Jordão, pregando o baptismo de penitência para a remissão dos pecados, segundo o que está escrito no livro das profecias do Profeta Isaías: «A voz do que clama no deserto: Preparai o caminho do Senhor; endireitai as suas veredas: toda a planície será elevada e todas as montanhas e colinas serão arrasadas: os caminhos tortuosos serão endireitados e os ásperos aplanados; e toda a carne humana verá a salvação de Deus»."
+}
+},
+{
+"h": {
+"la": "Prinos",
+"en": "Offertory",
+"lat": "Offertorium",
+"de": "Offertorium",
+"fr": "Offertoire",
+"es": "Ofertorio",
+"pt": "Ofertório"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Raduj se velmi, dći Sionova, propovedaj dći Jerusolim ja: se Cěsar tvoj priđe k tebe svet i spasitelj.",
+"lat": "Exsúlta satis, fília Sion, prǽdica, fília Jerúsalem: ecce, Rex tuus venit tibi sanctus et Salvátor.",
+"en": "Rejoice heartily, O daughter of Sion, shout for joy, O daughter of Jerusalem! See, your King shall come to you, a just Saviour is He.",
+"fr": "Tressaille d’allégresse, fille de Sion ; pousse des cris de joie, fille de Jérusalem : voici que ton Roi vient à toi, Saint et Sauveur.",
+"es": "Oh hija de Sion, regocíjate en gran manera, salta de júbilo, hija de Jerusalén: he aquí que a ti vendrá tú Rey, el Justo, el Salvador.",
+"pt": "Exulta de alegria, filha de Sião; rejubila, filha de Jerusalém: eis que vem a ti o teu Rei o Santo e Salvador."
+}
+},
+{
+"h": {
+"la": "Tajnaja",
+"en": "Secret",
+"lat": "Secreta",
+"de": "Stillgebet",
+"fr": "Secrète",
+"es": "Secreta",
+"pt": "Secreta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Žrtvam nastojećim, molim te, Gospodi, umilostivjen vanmi: da prospejut i umilenju našemu i spasenju. Gospodem našim.",
+"lat": "Sacrifíciis præséntibus, quǽsumus, Dómine, placátus inténde: ut et devotióni nostræ profíciant et salúti. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Look with favor, we beseech You, O Lord, upon the offerings here before You, that they may be beneficial for our devotion and for our salvation. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Jetez, Seigneur, un regard bienveillant sur ce sacrifice, afin que notre dévotion s’en trouve accrue, et notre salut mieux assuré. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Te pedimos, Señor, que mires benigno nuestros sacrificios presentes, a fin de que provechen a nuestra devoción y a nuestra salvación. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Senhor, dignai-Vos aceitar benignamente estas ofertas, a fim de que sirvam para aumentar a nossa devoção e alcançar-nos a salvação. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Pričešćenje",
+"en": "Communion",
+"lat": "Communio",
+"de": "Kommunion",
+"fr": "Communion",
+"es": "Comunión",
+"pt": "Comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Vzradova se jako ispolin teći put: ot načetka nebese ishod jego: i sretenje jego do konca jego.",
+"lat": "Exsultávit ut gigas ad curréndam viam: a summo cœlo egréssio ejus, et occúrsus ejus usque ad summum ejus.",
+"en": "He has rejoiced as a giant to run the way: at one end of the heavens He comes forth, and His course is to their other end.",
+"fr": "Il se fait une joie, tel un géant, de courir sa carrière ; il part d’une extrémité des cieux, et sa course le mène à l’autre extrémité.",
+"es": "Salta como gigante a corres su carrera: sale de una extremidad del cielo, y corre hasta la otra extremidad del mismo.",
+"pt": "Lançou-se em seu caminho, como um gigante, partindo de uma extremidade do céu e terminando a sua carreira na outra."
+}
+},
+{
+"h": {
+"la": "Popričešćenje",
+"en": "Postcommunion",
+"lat": "Postcommunio",
+"de": "Schlussgebet",
+"fr": "Postcommunion",
+"es": "Poscomunión",
+"pt": "Pós-comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Molim te, Gospodi Bože naš: da svetosvetije tajni, ježe za ograđenje obnovjenja našego podat jesi; i nastojećeju nam celboju biti stvoriši, i budućeju. Gospodem našim.",
+"lat": "Quǽsumus, Dómine, Deus noster: ut sacrosáncta mystéria, quæ pro reparatiónis nostræ munímine contulísti; et præsens nobis remédium esse fácias et futúrum. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "We beseech You, O Lord our God, that the sacrament You have given as the bulwark of our atonement may be made a saving remedy for us in this life and in the life to come. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Puissions-nous, Seigneur notre Dieu, trouver dans les saints mystères que vous avez établis pour affermir l’œuvre de notre rédemption, un remède à nos maux présents et à venir. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Te suplicamos, oh Señor, Dios nuestro que los sacrosantos misterios que en apoyo de nuestra reparación instituiste, nos sirvan de remedio de los males presentes y futuros. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Senhor, nosso Deus, Vos rogamos que estes sacrossantos mystérios, que nos concedestes para nossa reparação, sejam o nosso remédio para o presente e para o futuro. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+}
+]
