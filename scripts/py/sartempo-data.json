@@ -915,14 +915,14 @@
 }
 },
 {
-"h": {
-"la": "Lectio iiii.",
-"en": "Lesson 4"
+"rubric": {
+"en": "The middle lessons are from a sermon of Saint Augustine (so the book: sermon 30 “de Tempore”), on the Unity of the Trinity and the Incarnation of the Lord."
 }
 },
 {
-"rubric": {
-"en": "The middle lessons are from a sermon of Saint Augustine (so the book: sermon 30 “de Tempore”), on the Unity of the Trinity and the Incarnation of the Lord."
+"h": {
+"la": "Lectio iiii.",
+"en": "Lesson 4"
 }
 },
 {
