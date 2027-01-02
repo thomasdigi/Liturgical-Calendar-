@@ -403,6 +403,7 @@ export function sarumOffice(isoDate) {
     return { id: `sar-so-${key === '11-30' ? '12' : key.slice(0, 2)}`, seek: { name }, note: [`${name}: the page opens at this saint's Office in the month's Office of the saints where its heading is found (else look for it with Jump to), with the Common of the Saints where it sends you there.`, ...mass.note.slice(1)] };
   }
   const off = Math.round((t - easter(y)) / DAY), md = mmdd(t), adv = advent1(y);
+  if (t === adv) return { id: 'sar-c-adventus1', note: ['The first Sunday of Advent: the whole Office in order, from First Vespers on Saturday evening to Compline on Sunday.'] };
   const g = t >= adv && md < '12-25' ? ['adventus', 'Advent']
     : md >= '12-25' || md <= '01-13' ? ['nativitas', 'Christmas to the octave of the Epiphany']
     : off < -63 ? ['epiphania', 'the weeks after the octave of the Epiphany']

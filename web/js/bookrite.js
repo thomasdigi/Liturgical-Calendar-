@@ -191,6 +191,30 @@ async function withUse(body, parts, inner = false) {
   return [...body.slice(0, at), { rubric: { en: `The Mass from the Common follows (N.: the saint’s name)${own.some((b) => b.h) ? ', with this day’s own parts in their places' : ''}:` } }, ...out];
 }
 
+/** A service put together from other parts (the Sarum Office of a day: scripts/py/sarcomm/*.dsl, T lines): each
+ *  {take: {id, from, to}} becomes that part's blocks from the one that starts with `from` up to the one that starts
+ *  with `to` (not included; empty: to the end). A block's text is its heading, its Latin or its rubric. */
+async function withTake(body, parts) {
+  if (!body.some((b) => b.take)) return body;
+  const got = new Map(), text = (b) => b.h?.la ?? b.prayer?.la ?? b.rubric?.en ?? '';
+  const load = (id) => {
+    if (!got.has(id)) {
+      const p = parts.find(([pid]) => pid === id);
+      got.set(id, Promise.resolve(typeof p?.[2] === 'function' ? p[2]() : p?.[2] ?? []).catch(() => []));
+    }
+    return got.get(id);
+  };
+  const out = [];
+  for (const b of body) {
+    if (!b.take) { out.push(b); continue; }
+    const src = await load(b.take.id), i = src.findIndex((x) => text(x).startsWith(b.take.from));
+    if (i < 0) { out.push({ rubric: { en: `(${b.take.from}…: not found in this copy; check.)` } }); continue; }
+    const j = b.take.to ? src.findIndex((x, k) => k > i && text(x).startsWith(b.take.to)) : src.length;
+    out.push(...src.slice(i, j < 0 ? i + 1 : j));
+  }
+  return out;
+}
+
 /** A commemoration at Vespers, before the Conclusion: the saint's own first prayer (vesp-orat.json), else the first
  *  prayer of their Common, with N. for the name (check: the book's Psallenda and verse of the commemoration are not
  *  shown). */
@@ -294,6 +318,7 @@ export async function renderBook() {
     ? await part[2]().catch(() => [{ rubric: { en: 'This text could not be loaded. Check your connection.' } }]) : part[2];
   if (plan?.from) body = body.slice(plan.from);
   body = await withUse(body, ed.parts);
+  body = await withTake(body, ed.parts);
   if (plan?.orat) body = await withOrat(body, plan.orat);
   if (plan?.comm) body = await withComm(body, plan.comm, ed.parts);
   if (m === 'office' && state.bookRite === 'ambrosian' && dated(ed) && LITTLE.includes(part[0]) && VESPERS) {

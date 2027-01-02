@@ -62,11 +62,12 @@ COMM = [
     ('addita','Officia addita','Added Offices: St Thomas, St Chad, the Image of the Saviour, the Presentation'),
     ('tabula','Tabula de festorum divisione','The rules for ranking feasts (Table of the division of feasts)'),
     ('benedictiones', 'Benedictiones ad Matutinas', 'The blessings before the Matins lessons'),
+    ('adventus1', 'Dominica prima Adventus: totum Officium', 'The first Sunday of Advent: the whole Office in order'),
 ]
 
 def dsl(path):
     """A service written line by line: H la || en (heading); P la || en (text; no English = not yet translated);
-    U English rubric; C a text given by its first words (joined into one rubric)."""
+    U English rubric; C a text given by its first words (joined into one rubric); S a psalm; T a passage of another part."""
     out = []
     for L in open(path, encoding='utf-8'):
         L = L.rstrip('\n')
@@ -84,6 +85,9 @@ def dsl(path):
             la, en = tt.split(' || ') if tt else (f'Psalmus {n}.', f'Psalm {n}')
             out.append({'h': {'la': la, 'en': en}}); out.append({'prayer': dict(zip(('la', 'en'), psalm(int(n))))})
             if not L.startswith('S-'): out.append({'prayer': dict(zip(('la', 'en'), GLORIA))})
+        elif k == 'T':  # a passage taken from another part when the page opens: T id | from | to (first words; to: not included, empty = to the end)
+            pid, fr, to = [x.strip() for x in t.split('|')]
+            out.append({'take': {'id': pid, 'from': fr, 'to': to}})
         elif k == 'C':
             if out and 'rubric' in out[-1] and out[-1]['rubric']['en'].startswith('Given by first words'): out[-1]['rubric']['en'] += ' ' + t
             else: out.append({'rubric': {'en': 'Given by first words only (see the Psalter): ' + t}})
