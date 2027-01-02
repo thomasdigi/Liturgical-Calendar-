@@ -1,0 +1,209 @@
+[
+{
+"h": {
+"la": "Pristup",
+"en": "Introit",
+"lat": "Introitus",
+"de": "Introitus",
+"fr": "Introït",
+"es": "Introito",
+"pt": "Intróito"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Ot Tsliši, Gospodi, glas moj, imže L' vazvah k tebe, alleluja: tebe reče srdce moje, vziskah lica tvojego, lica tvojego, Gospodi, vzišću: ne otvrati lica tvojego ot mene, alleluja, alleluja. Gospod prosvećenje moje, i spasenje moje, kogo se uboju? ℣. Slava Otcu, i Sinu, i Duhu Svetomu. ℟. Jakože bě iskoni, i nině, i vsegda, i va věki věkov. Amen. Ot Tsliši, Gospodi, glas moj, imže L' vazvah k tebe, alleluja: tebe reče srdce moje, vziskah lica tvojego, lica tvojego, Gospodi, vzišću: ne otvrati lica tvojego ot mene, alleluja, alleluja.",
+"lat": "Exáudi, Dómine, vocem meam, qua clamávi ad te, allelúja: tibi dixit cor meum, quæsívi vultum tuum, vultum tuum, Dómine, requíram: ne avértas fáciem tuam a me, allelúja, allelúja. Dóminus illuminátio mea et salus mea: quem timébo? ℣. Glória Patri, et Fílio, et Spirítui Sancto. ℟. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Exáudi, Dómine, vocem meam, qua clamávi ad te, allelúja: tibi dixit cor meum, quæsívi vultum tuum, vultum tuum, Dómine, requíram: ne avértas fáciem tuam a me, allelúja, allelúja.",
+"en": "Hear, O Lord, the sound of my call, alleluia; to You my heart speaks; Your glance I seek; Your presence, O Lord, I seek. Hide not Your face from me, alleluia, alleluia. The Lord is my light and my salvation; whom should I fear? ℣. Glory be to the Father, and to the Son, and to the Holy Ghost. ℟. As it was in the beginning, is now, and ever shall be, world without end. Amen. Hear, O Lord, the sound of my call, alleluia; to You my heart speaks; Your glance I seek; Your presence, O Lord, I seek. Hide not Your face from me, alleluia, alleluia.",
+"de": "Höre, o Herr, meine Stimme, mit der ich zu dir rufe, alleluja; zu dir spricht mein Herz: Ich suche dein Antlitz; dein Antlitz, o Herr, will ich suchen; wende dein Angesicht nicht von mir ab, alleluja, alleluja. Der Herr ist mein Licht und mein Heil; wen sollte ich fürchten? ℣. Ehre sei dem Vater, und dem Sohne und dem Heiligen Geiste. ℟. Wie es war im Anfang, so auch jetzt und allezeit, und in Ewigkeit. Amen. Höre, o Herr, meine Stimme, mit der ich zu dir rufe, alleluja; zu dir spricht mein Herz: Ich suche dein Antlitz; dein Antlitz, o Herr, will ich suchen; wende dein Angesicht nicht von mir ab, alleluja, alleluja.",
+"fr": "Écoutez, Seigneur, ma voix quand je crie vers vous, alléluia. Mon cœur vous a dit : Je cherche votre visage. Je recherche votre visage, Seigneur ; ne détournez pas de moi votre visage, alléluia, alléluia. Le Seigneur est ma lumière et mon salut, qui craindrai-je ? ℣. Gloire au Père et au Fils, et au Saint-Esprit. ℟. Comme il était au commencement, maintenant et toujours,~ et dans les siècles des siècles. Ainsi soit-il. Écoutez, Seigneur, ma voix quand je crie vers vous, alléluia. Mon cœur vous a dit : Je cherche votre visage. Je recherche votre visage, Seigneur ; ne détournez pas de moi votre visage, alléluia, alléluia.",
+"es": "Oye, Señor, mi voz, que te implora, aleluya; mi corazón te dijo: busqué tu rostro; tu rostro, Señor, buscaré; no apartes de mí tu cara, aleluya, aleluya. El Señor es mi luz y mi salvación, ¿a quién temeré? ℣. Gloria al Padre, al Hijo, y al Espíritu Santo. ℟. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén. Oye, Señor, mi voz, que te implora, aleluya; mi corazón te dijo: busqué tu rostro; tu rostro, Señor, buscaré; no apartes de mí tu cara, aleluya, aleluya.",
+"pt": "Ouvi, Senhor, a minha voz: ouvi o clamor com que Vos imploro, aleluia, aleluia! Meu coração dirigiu-Vos estas palavras: Procurei a vossa presença, Senhor; não cessarei de procurar a vossa presença; não afasteis, pois, de mim a vossa face, aleluia, aleluia. Ó Senhor é a minha luz e a minha salvação. A quem, pois, temerei? ℣. Glória ao Pai, e ao Filho e ao Espírito Santo. ℟. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amen. Ouvi, Senhor, a minha voz: ouvi o clamor com que Vos imploro, aleluia, aleluia! Meu coração dirigiu-Vos estas palavras: Procurei a vossa presença, Senhor; não cessarei de procurar a vossa presença; não afasteis, pois, de mim a vossa face, aleluia, aleluia."
+}
+},
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "mfsemogi věčni Bože, stvori ni tebe vsegda i umijenu držati volju; i veličastvju tvojemu čistim srdcem rabotati. Gospodem našim.",
+"lat": "Omnípotens sempitérne Deus: fac nos tibi semper et devótam gérere voluntátem; et majestáti tuæ sincéro corde servíre. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Almighty and eternal God, give us a will ever dedicated to You, and a true heart to serve Your majesty. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"de": "Allmächtiger, ewiger Gott, laß uns dir allezeit einen ergebenen Willen entgegenbringen und deiner Majestät mit aufrichtigem Herzen dienen. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Dieu éternel et tout-puissant, faites que nous apportions toujours à vous suivre une volonté fidèle, et que nous nous attachions à votre service avec un cœur sincère. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Oh Dios omnipotente y sempiterno, haz que esté siempre nuestra voluntad sometida a la tuya, y que sirvamos a tu majestad con un corazón sincero. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Omnipotente e eterno Deus, permiti que a nossa vontade seja sempre fervorosa para convosco e que sirvamos a vossa majestade com sinceridade de coração. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Čtenje",
+"en": "Epistle",
+"lat": "Lectio",
+"de": "Lesung",
+"fr": "Épître",
+"es": "Epístola",
+"pt": "Epístola"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Čtenje Epistolije bl. Petra Apostola,\ni Petr. 4, 7-n rzljubjenii: Budete mudri, i bdite V v molitvah. Prěđe že vsego, zajemnu ljubav vsegda imuće v sebe: zarie ljubi pokrivajet množastvo grěh. Strannoljubci među soboju bez rapta: jedin každo, jakože prijet blagodět, drug drugu sju služeće, jako dobri stroitele različnej blagoděti božji. Ašće kto glagojet, jako slovesa božja: ašće kto služit, jako ot sili, juže podavajet Bog: da o vsěm proslavit se Bog Isu-Hrstom Gospodem našim.",
+"lat": "Léctio Epístolæ beáti Petri Apóstoli\nCaríssimi: Estóte prudéntes et vigiláte in oratiónibus. Ante ómnia autem mútuam in vobismetípsis caritátem contínuam habéntes: quia cáritas óperit multitúdinem peccatórum. Hospitáles ínvicem sine murmuratióne: unusquísque, sicut accépit grátiam, in altérutrum illam administrántes, sicut boni dispensatóres multifórmis grátiæ Dei. Si quis lóquitur, quasi sermónes Dei: si quis minístrat, tamquam ex virtúte, quam adminístrat Deus: ut in ómnibus honorificétur Deus per Jesum Christum, Dóminum nostrum.",
+"en": "Lesson from the first letter of St. Peter the Apostle\nBeloved: Be prudent and watchful in prayers. But above all things have a constant mutual charity among yourselves: for charity covers a multitude of sins. Be hospitable to one another without murmuring. According to the gift that each has received, minister it to one another as good stewards of the manifold grace of God. If anyone speaks, let it be as with words of God. If anyone ministers, let it be as from the strength that God furnishes; that in all things God may be honored through Jesus Christ our Lord.",
+"de": "Lesung aus dem ersten Brief des heiligen Apostels Petrus\nGeliebteste! Seid besonnen und wachsam im Gebete. Vor allem aber habet beständige Liebe zueinander; denn die Liebe deckt eine Menge von Sünden zu. Seid gastfreundlich gegeneinander ohne Murren. Dienet einander, ein jeder mit der Gnadengabe, die er empfangen hat, als gute Verwalter der mannigfaltigen Gnade Gottes. Wenn jemand redet, so rede er als Worte Gottes; wenn jemand dient, so diene er aus der Kraft, die Gott verleiht, damit in allem Gott verherrlicht werde durch Jesus Christus, unsern Herrn.",
+"fr": "Lecture de l’Épître de saint Pierre Apôtre.\nBien-aimés, soyez prudents et veillez dans la prière. Mais surtout ayez un ardent amour les uns pour les autres ; car l’amour couvre une multitude de péchés. Exercez entre vous l’hospitalité sans murmurer. Que chacun mette au service des autres le don qu’il a reçu comme de bons dispensateurs de la grâce de Dieu, laquelle est variée. Si quelqu’un parle, que ce soit selon les paroles de Dieu ; si quelqu’un exerce un ministère, qu’il le fasse comme par la vertu que Dieu donne, afin qu’en toutes choses Dieu soit glorifié par Jésus-Christ, notre Seigneur.",
+"es": "Lección de la carta del Apóstol San Pedro\nCarísimos: sed prudentes y velad orando. Pero, ante todo, amaos siempre unos a otros, porque la caridad hace desaparecer una multitud de pecados. Practicad la hospitalidad unos con otros, sin murmuración. Cada cual, según la gracia que ha recibido, comuníquela a los demás, como buenos dispensadores de la gracia de Dios, que es de múltiples formas. Si alguno habla, sean sus palabras como de Dios; si ejerce un ministerio, sea como por virtud recibida de Dios, para que en todas las cosas sea Dios honrado por Jesucristo Señor nuestro.",
+"pt": "Lição da Ep.ª do B. Ap.º Pedro.\nCaríssimos: Sede prudentes e vigiai na oração. Porém, primeiro do que tudo, sede ardentemente caritativos uns para com os outros, pois a caridade apaga uma multidão de pecados. Hospedai-vos uns aos outros sem murmuração. Que cada um seja caritativo para com o próximo, segundo a abundância dos dons, que recebeu, como dispensadores da multiforme graça de Deus. Se alguém falar, que o faça com palavras de Deus; se alguém exercer um ministério, que o faça pela virtude que Deus lhe dá, a fim de que Deus seja glorificado em tudo por Nosso Senhor Jesus Cristo."
+}
+},
+{
+"h": {
+"la": "Stepennaja",
+"en": "Gradual",
+"lat": "Graduale",
+"de": "Graduale",
+"fr": "Graduel",
+"es": "Gradual",
+"pt": "Gradual"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Alleluja, alleluja. ℣. Vcěsari se Gospod nad vsěmi Jeziki: Bog sědit na prestole svetějem svojem, alleluja. ℣. Ne ostavlju vas sirih: idu i prihodu k vam, i radovati se vačnet srdce vaše, alleluja.",
+"lat": "Allelúja, allelúja. ℣. Regnávit Dóminus super omnes gentes: Deus sedet super sedem sanctam suam. Allelúja. ℣. Non vos relínquam órphanos: vado, et vénio ad vos, et gaudébit cor vestrum. Allelúja.",
+"en": "Alleluia, alleluia. ℣. The Lord reigns over all the nations, God sits upon His holy throne. Alleluia. ℣. I will not leave you orphans; I go away and I come to you, and your heart shall rejoice. Alleluia.",
+"de": "Alleluja, alleluja. ℣. Der Herr herrscht über alle Völker; Gott sitzt auf seinem heiligen Throne. Alleluja. ℣. Ich will euch nicht als Waisen zurücklassen; ich gehe und komme wieder zu euch, und euer Herz wird sich freuen. Alleluja.",
+"fr": "Allelúja, allelúja ℣. Le Seigneur règne sur tous les peuples ; Dieu trône sur son trône saint. Alléluia. ℣. Je ne vous laisserai pas orphelins ; je m’en vais puis je reviendrai vers vous, et votre cœur se réjouira. Alléluia.",
+"es": "Aleluya, aleluya. ℣. Reina el Señor sobre todas las naciones; Dios está sentado en su santo trono. Aleluya. ℣. No os dejaré huérfanos; voy y vengo a vosotros, y vuestro corazón se regocijará. Aleluya.",
+"pt": "Aleluia, aleluia. ℣. O Senhor reina em todos Os povos: Deus está sentado sobre o seu trono Sagrado, aleluia. ℣. Não vos deixarei órfãos: vou, e voltarei para vós e o vosso coração alegrar-se-á. Aleluia."
+}
+},
+{
+"h": {
+"la": "Evanǵelije",
+"en": "Gospel",
+"lat": "Evangelium",
+"de": "Evangelium",
+"fr": "Évangile",
+"es": "Evangelio",
+"pt": "Evangelho"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Poslědovanje svetago Evanǵelija ot Ivana.\nV ono vrěme: Reče Isus učenikom V svoim: Jegda pridet Paraklit, jegože az pošlju vam ot Otca, Duh istinni, iže ot Otca ishodit, ta zasvedejstvujet o mně: i vi zasvedetejstvujete; jako ot začela sa mnoju jeste. Se glagolah vam, da ne sblaznite se. Ot sanmišć iždenut vi: na pridet godina, da vsak, iže ubijet vi, mnit se službu prinositi Bogu. I se stvoret vam, jako ne poznaše ni Otca, ni mene. Na se glagolah vam: đa jegda pridet godina ih, pomenete jako az rěh vam. Věruju.",
+"lat": "Sequéntia ++ sancti Evangélii secúndum Joánnem\nIn illo témpore: Dixit Jesus discípulis suis: Cum vénerit Paráclitus, quem ego mittam vobis a Patre, Spíritum veritátis, qui a Patre procédit, ille testimónium perhibébit de me: et vos testimónium perhibébitis, quia ab inítio mecum estis. Hæc locútus sum vobis, ut non scandalizémini. Absque synagógis fácient vos: sed venit hora, ut omnis, qui intérficit vos, arbitrétur obséquium se præstáre Deo. Et hæc fácient vobis, quia non novérunt Patrem neque me. Sed hæc locútus sum vobis: ut, cum vénerit hora eórum, reminiscámini, quia ego dixi vobis.",
+"en": "Continuation + of the Holy Gospel according to John\nAt that time, Jesus said to His disciples: When the Advocate has come, Whom I will send you from the Father, the Spirit of truth Who proceeds from the Father, He will bear witness concerning Me. And you also will bear witness, because from the beginning you are with Me. These things I have spoken to you that you may not be scandalized. They will expel you from the synagogues. Yes, the hour is coming for everyone who kills you to think he is offering worship to God. And these things they will do because they have not known the Father nor Me. But these things I have spoken to you, that when the time for them has come you may remember that I told you.",
+"de": "Aus dem heiligen Evangelium nach Johannes\nIn jener Zeit sprach Jesus zu seinen Jüngern: Wenn der Tröster kommt, den ich euch vom Vater senden werde, der Geist der Wahrheit, der vom Vater ausgeht, so wird er Zeugnis von mir geben; und auch ihr werdet Zeugnis geben, weil ihr von Anfang an bei mir seid. Dies habe ich euch gesagt, damit ihr nicht Ärgernis nehmet. Sie werden euch aus den Synagogen ausstoßen; ja, es kommt die Stunde, da jeder, der euch tötet, meinen wird, Gott einen Dienst zu erweisen. Und das werden sie euch tun, weil sie weder den Vater noch mich kennen. Ich habe euch aber dies gesagt, damit ihr, wenn ihre Stunde kommt, daran denket, daß ich es euch gesagt habe.",
+"fr": "Suite ++ du saint Évangile selon saint Jean.\nEn ce temps-là, Jésus dit à ses disciples : « Lorsque le Consolateur que je vous enverrai d’auprès du Père, l’Esprit de vérité qui procède du Père, sera venu, il rendra témoignage de moi. Et vous aussi, vous me rendrez témoignage, parce que vous êtes avec moi dès le commencement. Je vous ai dit ces choses, afin que vous ne soyez pas scandalisés ; ils vous chasseront des synagogues ; et même l’heure vient où quiconque vous fera mourir, croira faire à Dieu un sacrifice agréable. Et ils agiront ainsi, parce qu’ils n’ont connu ni mon Père, ni moi. Mais je vous ai dit ces choses afin que, lorsque leur heure sera venue, vous vous souveniez que je vous l’ai dit. »",
+"es": "Continuación + del Santo Evangelio según San Juan\nEn aquel tiempo: Dijo Jesús a sus discípulos: Cuando venga el Consolador, que os enviaré del Padre, el Espíritu de verdad, que del Padre procede, él dará testimonio de mí; y vosotros también le daréis, porque estáis conmigo desde el principio. Esto os he dicho para que no os escandalicéis. Os expulsarán de las sinagogas, y llega la hora en que cualquiera que os dé muerte pensará hacer un servicio a Dios. Y obrarán así, por no conocer ni al Padre ni a mí. Os digo esto, para que cuando venga la hora os acordéis de que ya os lo tenía anunciado.",
+"pt": "Continuação ++ do Santo Evangelho segundo S. João.\nNaquele tempo, disse Jesus aos seus discípulos: «Quando vier o Paráclito, que vos enviarei da parte do Pai Espírito da verdade, que procede do Pai Ele dará testemunho de mim, e também vós dareis testemunho de mim, porque estais comigo desde o princípio. Digo-vos estas coisas para que vos não escandalizeis. Expulsar-vos-ão das sinagogas, e até se aproxima a hora em que qualquer que vos matar cuidará que presta homenagem a Deus. Procederão assim, porque não conhecem nem o Pai, nem a mim. Digo-Vos estas coisas para que, quando chegar a hora, vos lembreis de que vo-las disse."
+}
+},
+{
+"h": {
+"la": "Prinos",
+"en": "Offertory",
+"lat": "Offertorium",
+"de": "Offertorium",
+"fr": "Offertoire",
+"es": "Ofertorio",
+"pt": "Ofertório"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Vzide Bog va vskliknovenji, i Gospod v glase trubne, alleluja.",
+"lat": "Ascéndit Deus in jubilatióne, et Dóminus in voce tubæ, allelúja.",
+"en": "God mounts His throne amid shouts of joy; the Lord, amid trumpet blasts. Alleluia.",
+"de": "Gott ist emporgestiegen unter Jubel, und der Herr beim Schall der Posaune, alleluja.",
+"fr": "Dieu est monté dans la jubilation ; le Seigneur au son de la trompette, alléluia.",
+"es": "Subió Dios en medio de voces de júbilo, y el Señor al son de trompeta, aleluya.",
+"pt": "Deus elevou-se por entre aclamações de júbilo; o Senhor elevou-se ao som da trombeta, aleluia."
+}
+},
+{
+"h": {
+"la": "Tajnaja",
+"en": "Secret",
+"lat": "Secreta",
+"de": "Stillgebet",
+"fr": "Secrète",
+"es": "Secreta",
+"pt": "Secreta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Žrtvi neskvrnnije ni, Gospodi, da očistet: i mislem našim višrieje blagoděti da dadet krěpost. Gospodem našim.",
+"lat": "Sacrifícia nos, Dómine, immaculáta puríficent: et méntibus nostris supérnæ grátiæ dent vigórem. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "May this pure sacrifice cleanse us, O Lord, and impart to our minds the strength of heavenly grace. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"de": "Die makellosen Opfer, o Herr, mögen uns reinigen und unseren Herzen die Kraft der himmlischen Gnade verleihen. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Que ce sacrifice sans tache nous purifie, Seigneur, et donne à nos âmes la vigueur de la grâce d’en haut. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Purifíquenos, Señor, este sacrificio inmaculado, y dé a nuestras almas el vigor de la gracia celestial. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Senhor, que estes sacrifícios imaculados nos purifiquem e que comuniquem às nossas almas o vigor da graça celestial. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Pričešćenje",
+"en": "Communion",
+"lat": "Communio",
+"de": "Kommunion",
+"fr": "Communion",
+"es": "Comunión",
+"pt": "Comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "lv. 17, 12-13 i 15 Otče, jegda beh s nimi, az sbljudah je, ježe dal jesi mně, alleluja: nině že k tebe gredu: ne molju, da vazmeši je ot mira, na da sbljudeši je ot neprijazni, alleluja, alleluja.",
+"lat": " Pater, cum essem cum eis, ego servábam eos, quos dedísti mihi, allelúja: nunc autem ad te vénio: non rogo, ut tollas eos de mundo, sed ut serves eos a malo, allelúja, allelúja.",
+"en": "Father, while I was with them, I kept them whom You have given Me, alleluia; but now I am coming to You; I do not pray that You take them out of the world, but that You keep them from evil, alleluia, alleluia.",
+"de": "Vater, als ich bei ihnen war, habe ich die bewahrt, die du mir gegeben hast, alleluja; jetzt aber komme ich zu dir; ich bitte nicht, daß du sie aus der Welt nehmest, sondern daß du sie vor dem Bösen bewahrest, alleluja, alleluja.",
+"fr": "Père, quand j’étais avec eux, je gardais ceux que tu m’as donnés, alléluia ; mais maintenant je viens vers toi. Je ne prie pas pour que tu les enlèves du monde, mais pour que tu les gardes du mal, alléluia, alléluia.",
+"es": "Padre, mientras estaba con ellos, yo guardaba los que me habías dado, aleluya; mas ahora vengo a ti; no te pido los saques del mundo, sino que los libres del mal, aleluya, aleluya.",
+"pt": "Pai, quando estava com eles, guardei aqueles que me entregastes, aleluia; mas agora, que venho a Vós, não Vos peço que os tireis do mundo, mas que os livreis do mal, aleluia, aleluia."
+}
+},
+{
+"h": {
+"la": "Popričešćenje",
+"en": "Postcommunion",
+"lat": "Postcommunio",
+"de": "Schlussgebet",
+"fr": "Postcommunion",
+"es": "Poscomunión",
+"pt": "Pós-comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "tv raplnivše se, Gospodi, dari svetimi: daj prosim; da v dejanji blagodetnem vinu prebivajem. Gospodem našim.",
+"lat": "Repléti, Dómine, munéribus sacris: da, quǽsumus; ut in gratiárum semper actióne maneámus. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "We who have been filled with heavenly gifts beseech You, O Lord, grant us to continue giving thanks to You. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"de": "Erfüllt mit heiligen Gaben, verleihe uns, o Herr, wir bitten dich, daß wir allezeit in der Danksagung verharren. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Après nous avoir comblés de vos dons sacrés, accordez-nous, Seigneur, de vivre en perpétuelle action de graĉes. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Colmados, Señor, de tus sagrados dones, haz que permanezcamos siempre en acción de gracias. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Havendo sido saciados com estes dons sacratíssimos, fazei, Senhor, Vos suplicamos, que por este motivo Vos rendamos contínuas acções de graças. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+}
+]

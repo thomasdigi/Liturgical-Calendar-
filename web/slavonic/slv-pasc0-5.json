@@ -1,0 +1,223 @@
+[
+{
+"h": {
+"la": "Pristup",
+"en": "Introit",
+"lat": "Introitus",
+"de": "Introitus",
+"fr": "Introït",
+"es": "Introito",
+"pt": "Intróito"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Nastavi je Gospod na upvanje, alleluja: i vragi ih pokri more, alleluja, alleluja, alleluja. Vnemjite, ljudje moi, zakon moj: priklonite uho vaše v glagoli ust moih. ℣. Slava Otcu, i Sinu, i Duhu Svetomu. ℟. Jakože bě iskoni, i nině, i vsegda, i va věki věkov. Amen. Nastavi je Gospod na upvanje, alleluja: i vragi ih pokri more, alleluja, alleluja, alleluja.",
+"lat": "Edúxit eos Dóminus in spe, allelúja: et inimícos eórum opéruit mare, allelúja, allelúja, allelúja. Atténdite, pópule meus, legem meam: inclináte aurem vestram in verba oris mei. ℣. Glória Patri, et Fílio, et Spirítui Sancto. ℟. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Edúxit eos Dóminus in spe, allelúja: et inimícos eórum opéruit mare, allelúja, allelúja, allelúja.",
+"en": "And he brought them out in hope, and they feared not: and the sea overwhelmed their enemies, allelúja, allelúja, allelúja. Attend, O my people, to my law: incline your ears to the words of my mouth. ℣. Glory be to the Father, and to the Son, and to the Holy Ghost. ℟. As it was in the beginning, is now, and ever shall be, world without end. Amen. And he brought them out in hope, and they feared not: and the sea overwhelmed their enemies, allelúja, allelúja, allelúja.",
+"fr": "Le Seigneur les a faits sortir dans l’espérance, alléluia, et la mer a recouvert leurs ennemis, alléluia, alléluia, alléluia. Ô mon peuple, prêtez attention à ma loi, inclinez votre oreille vers les paroles de ma bouche. ℣. Gloire au Père et au Fils, et au Saint-Esprit. ℟. Comme il était au commencement, maintenant et toujours,~ et dans les siècles des siècles. Ainsi soit-il. Le Seigneur les a faits sortir dans l’espérance, alléluia, et la mer a recouvert leurs ennemis, alléluia, alléluia, alléluia.",
+"es": "Los sacó el Señor con esperanza, aleluya; y a sus enemigos los cubrió el mar, aleluya, aleluya, aleluya. Escucha, pueblo mío, mi ley; inclina tu oído a las palabras de mi boca. ℣. Gloria al Padre, al Hijo, y al Espíritu Santo. ℟. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén. Los sacó el Señor con esperanza, aleluya; y a sus enemigos los cubrió el mar, aleluya, aleluya, aleluya.",
+"pt": "O Senhor conduziu-os cheios de esperança, aleluia: enquanto que aos seus inimigos submergiu-os no mar, aleluia, aleluia, aleluia. Atende à minha lei, ó meu povo: escuta as palavras da minha boca. ℣. Glória ao Pai, e ao Filho e ao Espírito Santo. ℟. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amen. O Senhor conduziu-os cheios de esperança, aleluia: enquanto que aos seus inimigos submergiu-os no mar, aleluia, aleluia, aleluia."
+}
+},
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Podaj, molim te, vsemogi Bože, da iže Pashovnije prazdniki častne sdejahom, temi k radostem věčnim priti utegli bihom. Gospodem našim.",
+"lat": "Omnípotens sempitérne Deus, qui paschále sacraméntum in reconciliatiónis humánæ fœ́dere contulísti: da méntibus nostris; ut, quod professióne celebrámus, imitémur efféctu. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Almighty and eternal God, in the Easter sacrament thou instituted the covenant, whereby thou forgavest mankind; grant to our souls, that what we outwardly profess we may show forth in our deeds. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Dieu éternel et tout-puissant, qui, par l’institution du mystère pascal, avez scellé le pacte de votre réconciliation avec les hommes, accordez-nous de réaliser en nos vies ce que professe notre célébration. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "¡Oh Dios omnipotente y eterno!, que has sellado el pacto de la reconciliación humana por medio del misterio pascual; danos también que imitemos con obras lo que profesamos y celebramos. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Deus omnipotente e eterno, que por meio do sacramento pascal estabelecestes uma aliança de reconciliação com a humanidade, concedei às nossas almas a graça de imitarem em suas acções o que confessam durante esta festa. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Čtenje",
+"en": "Epistle",
+"lat": "Lectio",
+"de": "Lesung",
+"fr": "Épître",
+"es": "Epístola",
+"pt": "Epístola"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Čtenje Epistolije bl. Petra Apostola\nVzljubjenii: Hrst jedinoju za grěhi naše umre, pravednik za nepravedniki, da prineset ni Bogu, umrćvjen ubo pltju, oživ že duhom. O nemže i duhom sućim v tamnici prišad propoveda: iže neverni běahu někogda, jegdaždahu božja dlgotrpja v dni Noevi, jegda delaše se kovčeg; v riemže malo, si reč osam duš spašeno bist vodoju. Ježe i vas nině podobna obraza spasajet kršćenje: ne pltskih skvrn otmetanje, na svesti blagije vprošenje u Boga vskrsenjem Isu-Hrsta Gospoda našego, iže jest o desnuju Boga.",
+"lat": "Léctio Epístolæ beáti Petri Apóstoli\nCaríssimi: Christus semel pro peccátis nostris mórtuus est, justus pro injústis, ut nos offérret Deo, mortificátus quidem carne, vivificátus autem spíritu. In quo et his, qui in cárcere erant, spirítibus véniens prædicávit: qui incréduli fúerant aliquándo, quando exspectábant Dei patiéntiam in diébus Noë, cum fabricarétur arca, in qua pauci, id est octo ánimæ salvæ factæ sunt per aquam. Quod et vos nunc símilis formæ salvos facit baptísma: non carnis deposítio sórdium, sed consciéntiæ bonæ interrogátio in Deum per resurrectiónem Jesu Christi, Dómini nostri, qui est in dextera Dei.",
+"en": "Lesson from the first letter of St. Peter the Apostle\nBeloved: Christ also died once for our sins, the just for the unjust: that he might offer us to God, being put to death indeed in the flesh, but enlivened in the spirit. In which also coming he preached to those spirits that were in prison: Which had been some time incredulous, when they waited for the patience of God in the days of Noe, when the ark was a building: wherein a few, that is, eight souls, were saved by water. Whereunto baptism being of the like form, now saveth you also: not the putting away of the filth of the flesh, but the examination of a good conscience towards God by the resurrection of Jesus Christ. Who is on the right hand of God, swallowing down death, that we might be made heirs of life everlasting: being gone into heaven, the angels and powers and virtues being made subject to him.",
+"fr": "Lecture de l’Épître de saint Pierre Apôtre.\nBien-aimés, le Christ a souffert une fois la mort pour nos péchés, lui juste pour des injustes, afin de nous ramener à Dieu, ayant été mis à mort selon la chair, mais rendu à la vie selon l’esprit. C’est aussi dans cet esprit qu’Il est allé prêcher aux esprits en prison, rebelles autrefois, lorsqu’aux jours de Noé la longanimité de Dieu temporisait, pendant que se construisait l’arche, dans laquelle un petit nombre, savoir huit personnes, furent sauvées à travers l’eau. C’est elle qui aujourd’hui vous sauve, vous aussi, par son antitype le baptême, non pas cette ablution qui ôte les souillures du corps, mais celle qui est la demande faite à Dieu d’une bonne conscience, par la résurrection de Jésus-Christ, qui est à la droite de Dieu.",
+"es": "Lectura de la Epístola del Apóstol San Pedro\nAmadísimos: Cristo murió una vez por nuestros pecados, el justo por los injustos, a fin de reconciliarnos con Dios; pues, muerto en su carne, fue vuelto a la vida según el espíritu. Por este espíritu fue también a predicar a los espíritus encarcelados, a los rebeldes de los tiempos pasados, en que contemporizó la bondad divina, en los días de Noé, al fabricarse el arca; en la cual pocas personas, es decir, ocho, se salvaron por agua. Lo cual era figura del bautismo, que de una manera semejante os salva; no quitando las manchas del cuerpo, sino pidiendo a Dios una buena conciencia, por la resurrección de Jesucristo, Señor nuestro, el cual está a la diestra de Dios.",
+"pt": "Lição da Ep.ª do B. Ap.º Pedro.\nCaríssimos: Cristo morreu uma só vez pelos nossos pecados: Ele, o justo, pelos injustos, a fim de nos oferecer a Deus, depois de haver sido morto na carne, mas voltou à vida pelo Espírito, Foi também com este espírito que pregou aos espíritos, que estavam na prisão, e que outrora haviam sido incrédulos, quando nos dias de Noé esperavam a paciência de Deus, enquanto se construía a arca, na qual poucas pessoas, isto é, somente oito, foram salvas das águas. Isto era a figura do Baptismo, pelo qual deveis ser salvos. Este Baptismo não consiste na purificação das manchas da carne, mas na promessa que fazeis quando vos perguntam se quereis guardar em Deus a vossa consciência pura a qual salvação vos é dada pela ressurreição de Nosso Senhor Jesus Cristo, que está à dextra de Deus."
+}
+},
+{
+"h": {
+"la": "Stepennaja",
+"en": "Gradual",
+"lat": "Graduale",
+"de": "Graduale",
+"fr": "Graduel",
+"es": "Gradual",
+"pt": "Gradual"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Se dan, iže stvori Gospod: vzraduim se i vazveselim se va-nj. Blagoslovjen gredi va ime gospodne: Bog Gospod i prosvate se nam. Alleluja, alleluja. ℣. Rcěte v narodeh, jako Gospod vcěsari se ot drěva.",
+"lat": "Hæc dies, quam fecit Dóminus: exsultémus et lætémur in ea. ℣. Benedíctus, qui venit in nómine Dómini: Deus Dóminus, et illúxit nobis. Allelúja, allelúja. Dícite in géntibus: quia Dóminus regnávit a ligno.",
+"en": "This is the day which the Lord hath made: let us be glad and rejoice therein. Blessed be he that cometh in the name of the Lord. The Lord is God, and he hath shone upon us. Allelúja, allelúja. Say ye among the Gentiles, the Lord hath reigned from a tree.",
+"fr": "Allelúja, allelúja. Voici le jour que fit le Seigneur : exultons et réjouissons-nous. ℣. Béni soit celui qui vient au nom du Seigneur ; Dieu est Seigneur, et il nous a illuminés. Alléluia, alléluia. Dites parmi les peuples que le Seigneur a régné par le bois.",
+"es": "Este es el día que ha hecho el Señor; alegrémonos y gocémonos en él. ℣. Bendito sea el que viene en el nombre del Señor; el Señor es Dios, y nos ha iluminado. Aleluya, aleluya. Decid a las naciones que reina el Señor desde el madero.",
+"pt": "Aleluia, aleluia Eis o dia que o Senhor fez: exultemos e alegremo-nos nele. Bendito seja Aquele que vem em nome do Senhor: o Senhor e Deus fez resplandecer sobre nós a sua luz. Aleluia, aleluia. Dizei aos povos: o Senhor reinou pelo madeiro."
+}
+},
+{
+"h": {
+"la": "Poslědovnica",
+"en": "Sequence",
+"lat": "Sequentia",
+"de": "Sequenz",
+"fr": "Séquence",
+"es": "Secuencia",
+"pt": "Sequência"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Poslědnica žrtve Pashovnej pohvali žrtvujte Hrstijane. Agnac iskupi ovce: Hrst nepovinni s Otcem, pomiril jest paki nas grešniki. Smrt i život braniju borjasta se čudnoju: vođ života umer, carstvujet živ. Rci nam, o Marije, čto na puti vide? Viděh grob Hrsta živuća, i slavu viděh vaskrsnuvša. Angelski svědoki, ubrusac i rizi. Vskrse Hrst upvanje moje: predvarit vi v Galilei. Věm vsi Hrsta vaskrsnuvša ot mrtvih v istinu: Carju, pobědniče, ni pomiluj. Amen. Alleluja.",
+"lat": "Víctimæ pascháli laudes ímmolent Christiáni. Agnus rédemit oves: Christus ínnocens Patri reconciliávit peccatóres. Mors et vita duéllo conflixére mirándo: dux vitæ mórtuus regnat vivus. Dic nobis, María, quid vidísti in via? Sepúlcrum Christi vivéntis et glóriam vidi resurgéntis. Angélicos testes, sudárium et vestes. Surréxit Christus, spes mea: præcédet vos in Galilǽam. Scimus Christum surrexísse a mórtuis vere: tu nobis, victor Rex, miserére. Amen. Allelúja.",
+"en": "Christians! to the Paschal Victim offer your thankful praises. The Lamb the sheep redeemeth: Christ, who only is sinless, reconcileth sinners to the Father. Death and life contended in that conflict stupendous: the Prince of Life, who died, deathless reigneth. Speak, Mary, declaring what thou sawest wayfaring. “The tomb of Christ who now liveth: and likewise the glory of the Risen. Bright Angels attesting, the shroud and napkin resting. Yea, Christ my hope is arisen: to Galilee He goeth before you.” We know that Christ is risen, henceforth ever living: Have mercy, Victor King, pardon giving. Amen. Alleluia.",
+"de": "Dem österlichen Opferlamme bringet Lob, ihr Christen, dar. Das Lamm erlöste die Schafe: Christus, der Schuldlose, versöhnte die Sünder mit dem Vater. Tod und Leben kämpften in wunderbarem Zweikampf: der Fürst des Lebens, der starb, herrscht lebend. Sag uns, Maria, was hast du gesehen auf dem Wege? Das Grab des lebenden Christus sah ich und die Herrlichkeit des Auferstandenen. Engel als Zeugen, das Schweißtuch und die Linnen. Erstanden ist Christus, meine Hoffnung: er wird euch vorangehen nach Galiläa. Wir wissen, Christus ist wahrhaft auferstanden von den Toten: du, Sieger, König, erbarme dich unser. Amen. Alleluja.",
+"fr": "Gloire à la Victime pascale, c’est le chant des cœurs chrétiens. L’Agneau a racheté les brebis : le Christ innocent a réconcilié les pécheurs avec le Père. La mort et la vie se sont affronté en un duel gigantesque : le Chef de la vie, mort, règne vivant. Dis-nous, ô Marie-Madeleine, qu’as-tu vu sur le chemin ? Le tombeau du Christ vivant, et j’ai vu la gloire du Ressuscité. Les anges-témoins, le suaire et les vêtements. Le Christ, mon espérance, est ressuscité, Il vous précède en Galilée. Nous le savons : le Christ est vraiment ressuscité des morts. Ô Roi victorieux, ayez pitié de nous. Amen. Alléluia.",
+"es": "A la Víctima pascual entonen alabanzas los cristianos. Redimió el Cordero a las ovejas; Cristo, inocente, reconcilió con su Padre a los pecadores. La muerte y la vida lucharon un duelo admirable; el Señor de la vida reina vivo después de muerto. Dinos, María, ¿qué has visto en el camino? Vi el sepulcro de Cristo vivo y la gloria del Resucitado. Vi ángeles como testigos, vi el sudario y los vestidos. ¡Resucitó Cristo, mi esperanza! Precederá a sus discípulos en Galilea. ¡Sabemos que Cristo ha resucitado verdaderamente de entre los muertos! Tú, ¡oh Rey triunfador!, apiádate de nosotros. Amén. Aleluya.",
+"pt": "Venham os cristãos oferecer louvores à Vítima Pascal! O Cordeiro remiu as ovelhas; Cristo inocente reconciliou os pecadores com o Pai. A morte e a vida travaram combate estupendo: o autor da vida morreu, mas Ele vive e reina. Diz-nos, ó Maria, o que viste no caminho? Vi o sepulcro de Cristo, que está vivo; vi a glória de Cristo ressuscitado. Vi presentes os Anjos, o sudário e as vestes. Ressuscitou Cristo, minha esperança, que precederá na Galileia os discípulos. Sabemos que Cristo ressuscitou dos mortos, verdadeiramente. Ó Rei vencedor, tende piedade de nós. Amen. Aleluia."
+}
+},
+{
+"h": {
+"la": "Evanǵelije",
+"en": "Gospel",
+"lat": "Evangelium",
+"de": "Evangelium",
+"fr": "Évangile",
+"es": "Evangelio",
+"pt": "Evangelho"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Poslědovanje svetago Evanǵelija ot Matěja.\nV ono vrěme: Jedini na desete učenik idu v Galileju, na goru, jamože bě povelěl im Isus. I videvše-i, pokloniše se jemu: jeteri že usumneše se. I pristupaj Isus glagola im, reki: Dana mi jest vsaka vlast na nebesi i na zemji. Sadše ubo naučite vse Jeziki: krsteće je va ime Otca,i Sina, i Svetago Duha: učeće je bljusti vsa jeliko zapovedah vam: i se az s vami jesam vse dni do skončanja věka. Věru ju.",
+"lat": "Sequéntia ++ sancti Evangélii secúndum Matthǽum\nIn illo témpore: Undecim discípuli abiérunt in Galilǽam, in montem, ubi constitúerat illis Jesus. Et vidéntes eum adoravérunt: quidam autem dubitavérunt. Et accédens Jesus locútus est eis, dicens: Data est mihi omnis potéstas in cœlo, et in terra. Eúntes ergo, docéte omnes gentes, baptizántes eos in nómine Patris, et Fílii, et Spíritus Sancti: docéntes eos serváre ómnia, quæcúmque mandávi vobis. Et ecce, ego vobíscum sum ómnibus diébus usque ad consummatiónem sǽculi.",
+"en": "Continuation + of the Holy Gospel according to Matthew\nIn that time:  the eleven disciples went into Galilee, unto the mountain where Jesus had appointed them. And seeing Him they adored: but some doubted. And Jesus coming, spoke to them, saying: All power is given to me in heaven and in earth. Going therefore, teach ye all nations; baptizing them in the name of the Father, and of the Son, and of the Holy Ghost. Teaching them to observe all things whatsoever I have commanded you: and behold I am with you all days, even to the consummation of the world.",
+"fr": "Suite ++ du saint Évangile selon saint Matthieu.\nEn ce temps-là, les onze disciples s’en allèrent en Galilée, sur la montagne que Jésus leur avait désignée. En le voyant, ils se prosternèrent ; mais il y en eut qui doutèrent. Et Jésus s’approchant leur parla ainsi : « Toute puissance m’a été donnée dans le ciel et sur la terre. Allez donc, enseignez toutes les nations, les baptisant au nom du Père, du Fils et du Saint-Esprit, leur apprenant à observer tout ce que je vous ai commandé. Et moi, je suis avec vous toujours jusqu’à la fin du monde. »",
+"es": "Continuación + del Santo Evangelio según San Mateo\nEn aquel tiempo: Los once discípulos partieron para Galilea, al monte que Jesús les había señalado. Y allí, al verle, le adoraron, aun los que en un principio dudaron. Entonces acercóse Jesús y les habló, diciendo: Se me ha dado toda potestad en el cielo y en la tierra; id, pues, y enseñad a todas las naciones, bautizándolas en el nombre del Padre, y del Hijo, y del Espíritu Santo, enseñándoles a observar todo cuanto os he mandado. Y sabed que yo estaré con vosotros hasta la consumación de los siglos.",
+"pt": "Continuação ++ do santo Evangelho segundo S. Mateus\nNaquele tempo, partiram os Onze discípulos para a Galileia, dirigindo-se ao monte onde o Senhor os havia mandado ir. E, vendo eles Jesus, logo O adoraram; ficando, contudo, alguns deles na dúvida. Entretanto, Jesus foi-se aproximando e falou-lhes, dizendo: «Todo o poder me foi dado no céu e na terra. Ide, pois, ensinai todos os povos e baptizai-os em nome do Pai, e do Filho, e do Espírito Santo, ensinando-os a observar tudo o que vos ordenei. Eu permanecerei convosco todos os dias até à consumação dos séculos»."
+}
+},
+{
+"h": {
+"la": "Prinos",
+"en": "Offertory",
+"lat": "Offertorium",
+"de": "Offertorium",
+"fr": "Offertoire",
+"es": "Ofertorio",
+"pt": "Ofertório"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "lsh. 12, 14 Budet vam sa dan pametiv, alleluja: i prazdnik čisti vačnete častan Gospodevi v rodeh vaših: zakonan večan dan, alleluja, alleluja, alleluja.",
+"lat": "Erit vobis hæc dies memoriális, allelúja: et diem festum celebrábitis solémnem Dómino in progénies vestras: legítimum sempitérnum diem, allelúja, allelúja, allelúja.",
+"en": "And this day shall be for a memorial to you: and you shall keep it a feast to the Lord in your generations with an everlasting observance, allelúja, allelúja, allelúja.",
+"fr": "Ce jour sera pour vous un mémorial, alléluia ; et vous célébrerez d’âge en âge un jour de fête solennel pour le Seigneur, prescription perpétuelle, alléluia, alléluia.",
+"es": "Este día será para vosotros memorable, aleluya; y le celebraréis como fiesta solemne del Señor de generación en generación; será una institución perpetua, aleluya, aleluya, aleluya.",
+"pt": "Este dia ficar-vos-á memorável, aleluia: celebrá-lo-eis de geração em geração com uma festa solene em honra do Senhor: e ficará uma instituição perpétua, aleluia, aleluia, aleluia."
+}
+},
+{
+"h": {
+"la": "Tajnaja",
+"en": "Secret",
+"lat": "Secreta",
+"de": "Stillgebet",
+"fr": "Secrète",
+"es": "Secreta",
+"pt": "Secreta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "podaj, molim te, Gospodi, nam vsegda šimi Pashovnimi tajnami veseliti se: da vsegdašrieje dejanje našego obnovjenja budet nam već věčnago veselja. Gospodem našim.",
+"lat": "Hóstias, quǽsumus, Dómine, placátus assúme: quas et pro renatórum expiatióne peccáti deférimus, et pro acceleratióne cœléstis auxílii. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "In thy forgiving mercy, O Lord we pray, accept the sacrifice which we offer, to atone for the sins of those who are born anew and to hasten the giving of thy heavenly help. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Daignez, Seigneur, accueillir favorablement ce sacrifice que nous vous offrons pour expier les péchés de ceux qui viennent de naître à une vie nouvelle, et pour hâter les secours du ciel. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Te rogamos, Señor, recibas aplacado las ofrendas que te ofrecemos para la expiación del pecado de los regenerados, y para acelerar el auxilio celestial. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Vos suplicamos, Senhor, recebei benigno as hóstias, que Vos oferecemos; e que elas sirvam de expiação dos pecados dos recém-nascidos e para alcançarmos o socorro celestial. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Pričešćenje",
+"en": "Communion",
+"lat": "Communio",
+"de": "Kommunion",
+"fr": "Communion",
+"es": "Comunión",
+"pt": "Comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Dana mi jest vsaka vlast na nebesi i na zemji, alleluja: šadše naučite vse Jeziki, krsteće je va ime Otca, i Sina, i Svetago Duha, alleluja, alleluja.",
+"lat": "Data est mihi omnis potéstas in cœlo et in terra, allelúja: eúntes, docéte omnes gentes, baptizántes eos in nómine Patris, et Fílii, et Spíritus Sancti, allelúja, allelúja.",
+"en": "All power is given to me in heaven and in earth. Going therefore, teach ye all nations; baptizing them in the name of the Father, and of the Son, and of the Holy Ghost, allelúja, allelúja.",
+"fr": "Tout pouvoir m’a été donné au ciel et sur la terre, alléluia. Allez enseigner toutes les nations, les baptisant au Nom du Père, et du Fils, et du Saint-Esprit, alléluia, alléluia.",
+"es": "Se me ha dado todo poder en los cielos y en la tierra, aleluya. Id y enseñad a todas las gentes, bautizándolas en el nombre del Padre, y del Hijo, y del Espíritu Santo, aleluya, aleluya.",
+"pt": "Todo o poder me foi dado no céu e na terra, aleluia: ide, pois, ensinai todos os povos e baptizai-os em nome do Pai, e do Filho, e do Espírito Santo, aleluia, aleluia."
+}
+},
+{
+"h": {
+"la": "Popričešćenje",
+"en": "Postcommunion",
+"lat": "Postcommunio",
+"de": "Schlussgebet",
+"fr": "Postcommunion",
+"es": "Poscomunión",
+"pt": "Pós-comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "iskuplenja našego darom okrepjeni, molim te, Gospodi, da seju pomoćju věčnago spasenja, vsegda resnotivna věra prospějet. Gospodem našim.",
+"lat": "Réspice, quǽsumus, Dómine, pópulum tuum: et, quem ætérnis dignátus es renováre mystériis, a temporálibus culpis dignánter absólve. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "O Lord, we beseech thee, behold thy people, and as thou hast decided to quicken them with the mysteries of eternity, mercifully free them from the sins committed in time. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Jetez les yeux sur votre peuple, Seigneur, et puisque vous avez daigné le renouveler par des mystères éternels, veuillez l’absoudre des fautes commises en cette vie temporelle. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Te pedimos, Señor, mires a tu pueblo; y al que te has dignado renovar por medio de misterios eternos, dígnate desligarlo de las culpas cometidas en la vida. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Olhai para o vosso povo, Senhor; e, assim como Vos dignastes renová-lo com os mystérios eternos, assim também Vos digneis absolvê-lo das ofensas cometidas neste mundo. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+}
+]

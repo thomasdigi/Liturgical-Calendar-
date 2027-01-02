@@ -49,7 +49,7 @@ Order: "## Progress log" (just before "## To check"), "## To check" (points 1-54
 - Sarum: `web/js/rites/sarum*.js`; the calendar is `sarum-day.js` (date → Mass).
 - Little Offices of Our Lady (nine): `web/js/rites/parvum-*.js`. Built by `scripts/py/lobvm.py <big.tex>` (the .tex of lobvm.com's Big Book), which then runs `scripts/py/parvumen.py`. Do not rebuild from the .tex without need: parvumen.py works on the files as they are and is safe to run again. parvumen.py holds LATIN_FIX (misprints, per office), PREFIXES (season labels before antiphons) and the Sarum suffrages note; the English table is `scripts/py/parvum-en.tsv` (a row starting with "=" replaces a match). Since 31 Dec every line of all nine has English (test/parvum.test.ts checks it).
 - Liber Vesperalis 1939 on archive.org: `liber-vesperalis-ambrosiano_202603`; page images `https://archive.org/download/liber-vesperalis-ambrosiano_202603/page/nN.jpg`, book page P is image n(P+14). Its scan text is good for hymns and prayers, broken into syllables for chant: read chant from the images.
-- Slavonic: `web/js/rites/slavonic*.js`, Masses in `web/slavonic/slv-*.json`, the word list for the day page in `web/slavonic/dict.json` (4114 texts), matching in `web/js/slavonic-day.js`.
+- Slavonic: `web/js/rites/slavonic*.js`, Masses in `web/slavonic/slv-*.json`, the word list for the day page in `web/slavonic/dict.json` (about 4800 texts), matching in `web/js/slavonic-day.js`.
 - The scripts that built the Commons, votive and Dead Masses (15 Dec) are kept in `scripts/py/` (slvcut.py cuts the OCR, domatch.py matches to DO files, dotext.py reads DO, slvbuild.py builds the JSON, word list and menu, slvfix2.py fixes lost first letters; commap/votmap/defmap.json are the matches). The OCR is the djvu text of archive.org `rimski_misal_staroslavenski_1927` (Commons: lines 78594–82246; Our Lady and votive: 82246–86917; Dead: 88116–88905). The older scripts are gone. To redo them: OCR of Vajs's 1927 Missal (archive.org scan), find each Mass by its date heading ("V dan 29 Sektebra") or by the Epistle and Gospel references, cut the sections (Introit, Collect, Epistle, Gradual, Gospel, Offertory, Secret, Communion, Postcommunion), and match each to the Divinum Officium Latin of the same part.
 
 ## State of the work (15 Dec 2026)
@@ -64,12 +64,11 @@ Missing:
 - The Office of the Dead (Drive file 1_l_mpaShcq0Qf10CiNuzacQHWtK1ApLY, 67 MB: too big for the Drive tool; needs splitting under 10 MB).
 - The Calendarium ambrosianum 1950 in the Drive is images only (id 13KvhutThLwWSo7otVhWh8sJPZWEVK-oQ).
 
-### Slavonic: about 60%
-Done: the Ordinary, the Prefaces, 318 Masses (Sundays and main feasts, 168 saints (114 added on 2 Jan 2027; scripts in scripts/py/slvsaints), the Commons, the Masses of Our Lady, 23 votive Masses (St Joseph and the Passion added on 2 Jan 2027), the Masses for the dead, and since 28 Dec every Lent weekday from Ash Thursday to Holy Wednesday, with the prayer over the people). The day page shows Slavonic where it exists (saints of the Commons included) and Latin where it does not.
+### Slavonic: about 65%
+Done: the Ordinary, the Prefaces, 318 Masses (Sundays and main feasts, 168 saints (114 added on 2 Jan 2027; scripts in scripts/py/slvsaints), the Commons, the Masses of Our Lady, 23 votive Masses (St Joseph and the Passion added on 2 Jan 2027), the Masses for the dead, and since 28 Dec every Lent weekday from Ash Thursday to Holy Wednesday, with the prayer over the people; since 2 Jan 2027 also Easter week, Whit week, the Ember days of Pentecost and September, the Rogation Mass and Vigil of the Ascension, Trinity and the Sundays still missing; Graduals are matched line by line). 346 Mass files, about 4800 texts in dict.json. The day page shows Slavonic where it exists (saints of the Commons included) and Latin where it does not.
 Missing:
 - About 280 saints' own prayers (the day page now covers many of these days through the Commons).
-- The extra readings of the Ember days and of the two Wednesdays with two lessons (Lent IV, Holy Week); on the day page the Holy Week Passions stay in Latin (DO has the short 1955 form, the Missal the full one).
-- The votive Masses of St Joseph and of the Passion.
+- The Advent Ember days, the extra lessons of the September Ember Saturday, and of the two Wednesdays with two lessons (Lent IV, Holy Week); on the day page the Holy Week Passions stay in Latin (DO has the short 1955 form, the Missal the full one).
 - Tools: scripts/py/slvassign.py now puts back parts the scan text put under the wrong day (by Bible reference, the book's order and a word list learned from the Masses already made). Use it between slvcut.py and slvbuild.py.
 - The whole Office: no readable source (the 1683 Glagolitic Breviary on archive.org has no usable scan text).
 - Glagolitic and Cyrillic: the script switch exists but is not turned on.

@@ -1,0 +1,223 @@
+[
+{
+"h": {
+"la": "Pristup",
+"en": "Introit",
+"lat": "Introitus",
+"de": "Introitus",
+"fr": "Introït",
+"es": "Introito",
+"pt": "Intróito"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Napite je ot tuka pšenična, alleluja: i ot kamene meda nasiti je, alleluja. Radujte se Bogu pomoćniku našemu: vsklikněte Bogu Jakovlju. ℣. Slava Otcu, i Sinu, i Duhu Svetomu. ℟. Jakože bě iskoni, i nině, i vsegda, i va věki věkov. Amen. Napite je ot tuka pšenična, alleluja: i ot kamene meda nasiti je, alleluja.",
+"lat": "Cibávit eos ex ádipe fruménti, allelúja: et de petra, melle saturávit eos, allelúja, allelúja. Exsultáte Deo, adjutóri nostro: jubiláte Deo Jacob. ℣. Glória Patri, et Fílio, et Spirítui Sancto. ℟. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Cibávit eos ex ádipe fruménti, allelúja: et de petra, melle saturávit eos, allelúja, allelúja.",
+"en": "He fed them with the best of wheat, alleluia: and filled them with honey from the rock, alleluia, alleluia. Sing joyfully to God our strength; acclaim the God of Jacob. ℣. Glory be to the Father, and to the Son, and to the Holy Ghost. ℟. As it was in the beginning, is now, and ever shall be, world without end. Amen. He fed them with the best of wheat, alleluia: and filled them with honey from the rock, alleluia, alleluia.",
+"fr": "Il les a nourris de la graisse du froment, alléluia ; et du rocher, il les a rassasiés de miel, alléluia, alléluia. Exultez pour Dieu, notre secours ; jubilez pour le Dieu de Jacob. ℣. Gloire au Père et au Fils, et au Saint-Esprit. ℟. Comme il était au commencement, maintenant et toujours,~ et dans les siècles des siècles. Ainsi soit-il. Il les a nourris de la graisse du froment, alléluia ; et du rocher, il les a rassasiés de miel, alléluia, alléluia.",
+"es": "Los sustentó con flor de trigo, aleluya; y los sació con miel de la roca, aleluya, aleluya. Regocijaos alabando a Dios, nuestro protector; cantad al Dios de Jacob. ℣. Gloria al Padre, al Hijo, y al Espíritu Santo. ℟. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén. Los sustentó con flor de trigo, aleluya; y los sació con miel de la roca, aleluya, aleluya.",
+"pt": "Alimentou-os Deus com o pão mais puro, aleluia: e saciou-os com o mel que fez brotar de uma rocha, aleluia, aleluia. Louvai alegremente o Senhor, que é o nosso sustentáculo; aclamai com hinos de alegria o Deus de Jacob. ℣. Glória ao Pai, e ao Filho e ao Espírito Santo. ℟. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amen. Alimentou-os Deus com o pão mais puro, aleluia: e saciou-os com o mel que fez brotar de uma rocha, aleluia, aleluia."
+}
+},
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Bože, iže Apostolom svoim Duh 'Sveti dal jesi: podaj ljudem svoim blagočastivago prošenja svršenje; da, imže dal jesi věru, šćedriši im i mir. Gospodem našim.",
+"lat": "Deus, qui Apóstolis tuis Sanctum dedísti Spíritum: concéde plebi tuæ piæ petitiónis efféctum; ut, quibus dedísti fidem, largiáris et pacem. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte ejúsdem Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "O God, You Who gave the Holy Spirit to Your apostles, grant that the devout prayers of Your people may be effective and, as You have given us faith, also grant us peace. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the same Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Ô Dieu, qui avez donné le Saint-Esprit à vos Apôtres, accordez à votre peuple ce qu’il demande avec ferveur, et après la grâce de la foi, octroyez-lui aussi le don de la paix. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du même Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "¡Oh Dios!, que diste a tus apóstoles el Espíritu Santo, concede a tu pueblo alcanzar lo que pide; y a los que diste la fe, dales también la paz. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del mismo Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Ó Deus, que enviastes o Espírito Santo aos vossos Apóstolos, atendei às pias orações do vosso povo, a fim de que àqueles a quem já destes a fé concedais também a paz. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do mesmo Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Čtenje",
+"en": "Epistle",
+"lat": "Lectio",
+"de": "Lesung",
+"fr": "Épître",
+"es": "Epístola",
+"pt": "Epístola"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Čtenje Dejanij Apostolskih.\nV oni dni: Otvrz Petr usta svoja, reče: Muži bratje, nam povelě Gospod propovědati ljudem, i svedetejstvovati, jako ta jest, iže postavjen jest ot Boga sudja živim i mrtvim. O sem vsi proroci svedetejstvujut, otdanje grěhov prijeti imenem jego vsěm věrujućim va-ri. Ošće glagoljuću Petru slovesa si, napade Duh Sveti na vse slišećeje slovo. I užasoše se ot obrezanja vernii, iže s Petrom prišli běahu: jako i v Jeziceh dar Duha Svetago izlija se. Slišahu bo je glagoljuće jeziki, i veličaj uče Boga. Togda otvěća Petr: Jeda vodi kto vzbraniti možet, da ne krstet se si, iže Duh Sveti priješe, jakože i mi? I povelě krstiti se im va ime Gospoda Isu-Hrsta.",
+"lat": "Léctio Actuum Apostolórum\nIn diébus illis: Apériens Petrus os suum, dixit: Viri fratres, nobis præcépit Dóminus prædicáre pópulo: et testificári, quia ipse est, qui constitútus est a Deo judex vivórum et mortuórum. Huic omnes Prophétæ testimónium pérhibent, remissiónem peccatórum accípere per nomen ejus omnes, qui credunt in eum. Adhuc loquénte Petro verba hæc, cecidit Spíritus Sanctus super omnes, qui audiébant verbum. Et obstupuérunt ex circumcisióne fidéles, qui vénerant cum Petro: quia et in natiónes grátia Spíritus Sancti effúsa est. Audiébant enim illos loquéntes linguis et magnificántes Deum. Tunc respóndit Petrus: Numquid aquam quis prohibére potest, ut non baptizéntur hi, qui Spíritum Sanctum accepérunt sicut et nos? Et jussit eos baptizári in nómine Dómini Jesu Christi.",
+"en": "Lesson from the Acts of the Apostles\nIn those days, Peter opening his mouth, said, Men, brethren, the Lord charged us to preach to the people and to testify that He it is Who has been appointed by God to be judge of the living and of the dead. To Him all the prophets bear witness, that through His Name all who believe in Him may receive forgiveness of sins. While Peter was still speaking these words, the Holy Spirit came upon all who were listening to his message. And the faithful of the circumcision, who had come with Peter, were amazed, because on the Gentiles also the grace of the Holy Spirit had been poured forth; for they heard them speaking in tongues and magnifying God. Then Peter answered, Can anyone refuse the water to baptize these, seeing that they have received the Holy Spirit just as we did? And he ordered them to be baptized in the Name of Jesus Christ.",
+"fr": "Lecture des Actes des Apôtres.\nEn ces jours-là, Pierre, ouvrant la bouche, dit : « Frères, le Seigneur nous a commandé de prêcher au peuple et d’attester que c’est lui que Dieu a constitué juge des vivants et des morts. À lui tous les prophètes rendent ce témoignage, que quiconque croit en lui reçoit par son nom rémission des péchés. » Pierre disait encore ces mots, lorsque l’Esprit Saint descendit sur tous ceux qui écoutaient la parole. Et tous les croyants de la circoncision qui avaient accompagné Pierre furent stupéfaits de ce que le don du Saint-Esprit se fût répandu aussi sur les Gentils. Car ils les entendaient parler en langues et glorifier Dieu. Alors Pierre prit la parole : « Quelqu’un peut-il refuser l’eau pour baptiser ces gens qui ont reçu l’Esprit Saint aussi bien que nous ? » Et il commanda de les baptiser au nom du Seigneur Jésus-Christ.",
+"es": "Lectura de los Hechos de los Apóstoles\nEn aquellos días: Abrió Pedro su boca y dijo: Varones hermanos, el Señor nos mandó predicar al pueblo y testificar que él es el que está por Dios constituido juez de vivos y de muertos. Del mismo testifican todos los profetas que todo el que cree en él, recibe en virtud de su nombre la remisión de los pecados. Estando aún diciendo Pedro estas palabras, descendió el Espíritu Santo sobre todos los que oían el sermón. Y se espantaron los fieles que eran de la circuncisión, que habían venido con Pedro, de que también sobre los gentiles se derramase el don del Espíritu Santo. Porque les oían hablar varias lenguas y publicar las grandezas de Dios. Entonces respondió Pedro: ¿Quién puede negar el agua del bautismo a los que, como nosotros, han recibido también el Espíritu Santo? Y mandó bautizarlos en el nombre del Señor Jesucristo.",
+"pt": "Lição dos Actos dos Apóstolos.\nNaqueles dias, Pedro, tomando a palavra, disse: «Varões, meus irmãos, o Senhor mandou-nos pregar ao povo e testemunhar que foi Ele quem Deus instituiu Juiz dos vivos e dos mortos. Todos os Profetas afirmam a seu respeito que aqueles que acreditarem n’Ele receberão a remissão dos pecados pelo poder do seu nome». Eis que, enquanto Pedro falava, desceu o Espírito Santo sobre aqueles que escutavam as suas palavras. E os fiéis circundados, que tinham vindo com Pedro, admiraram-se de que a graça do Espírito Santo descesse também sobre os pagãos, pois ouviram-nos falar diversas línguas e dar glória a Deus. Então, disse Pedro: «Acaso poder-se-á recusar e Baptismo àqueles que, como vós, receberam o Espírito Santo?». E mandou que fossem baptizados no nome do Nosso Senhor Jesus Cristo."
+}
+},
+{
+"h": {
+"la": "Stepennaja",
+"en": "Gradual",
+"lat": "Graduale",
+"de": "Graduale",
+"fr": "Graduel",
+"es": "Gradual",
+"pt": "Gradual"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Alleluja, alleluja. ℣. Glagolahu Apostoli različnimi jeziki veličja božja, alleluja. (Sde prekloni kolěno) ℣. Pridi, Sveti Duše, naplni srdca svoih věrnih: i svojeje Ijubve ogari v nih vžezi.",
+"lat": "Allelúja, allelúja. Loquebántur váriis linguis Apóstoli magnália Dei. Allelúja. (Hic genuflectitur) ℣. Veni, Sancte Spiritus, reple tuorum corda fidélium: et tui amóris in eis ignem accénde.",
+"en": "Alleluia, alleluia. ℣. The Apostles spoke in foreign tongues the wonderful works of God. Alleluia. ~(Kneel.) ℣. Come, O Holy Spirit, fill the hearts of Your faithful, and kindle in them the fire of Your love.",
+"fr": "Allelúja, allelúja Les Apôtres racontaient en diverses langues les merveilles de Dieu. Alléluia. (Hic genuflectitur) ℣. Venez, Esprit Saint, remplissez les cœurs de vos fidèles, et allumez en eux le feu de votre amour.",
+"es": "Aleluya, aleluya. ℣. Hablaban los apóstoles en varias lenguas las maravillas de Dios. Aleluya. (De rodillas.) ℣. Ven, Espíritu Santo, llena el corazón de tus fieles, enciende en ellos la llama de tu amor.",
+"pt": "Aleluia, aleluia. ℣. Os Apóstolos publicavam em diversas línguas as maravilhas de Deus. Aleluia. (Geuflecte-se) ℣. Vinde, ó Espírito Santo; enchei os corações dos vossos fiéis e acendei neles o fogo do vosso amor."
+}
+},
+{
+"h": {
+"la": "Poslědovnica",
+"en": "Sequence",
+"lat": "Sequentia",
+"de": "Sequenz",
+"fr": "Séquence",
+"es": "Secuencia",
+"pt": "Sequência"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Pridi, Duše presveti, i s nebese nam pošji luču světa svojego. Pridi, Otče ubogim: pridi, darov datelju: pridi, srdcem světlosti. Tešitelju predobri, dušam goste presladki, sladko prohlađenije. V trude pokoitelju, v znoi prohladitelju, v plači utešitelju. O světe preblaženi, vnutrnaja naplni srdac svoim vernikom. Bez tvojeje milosti, ničeso něst v človece, ničesože bezgrěšna. Omij čto jest nečisto, svlaži čto jest osušno, iscěli že ranavo. Prigni čto jest žestoko, razdmi čto jest studeno, vodi čto jest besputno. Podaj vernikom svoim, na tebe upvajućim, svetih darov sedmero. Daruj mazdu krěposti, daj ishod spasenija, daj věčnije radosti. Amen. Alleluja.",
+"lat": "Veni, Sancte Spíritus, et emítte cǽlitus lucis tuæ rádium. Veni, pater páuperum; veni, dator múnerum; veni, lumen córdium. Consolátor óptime, dulcis hospes ánimæ, dulce refrigérium. In labóre réquies, in æstu tempéries, in fletu solácium. O lux beatíssima, reple cordis íntima tuórum fidélium. Sine tuo númine nihil est in hómine, nihil est innóxium. Lava quod est sórdidum, riga quod est áridum, sana quod est sáucium. Flecte quod est rígidum, fove quod est frígidum, rege quod est dévium. Da tuis fidélibus, in te confidéntibus, sacrum septenárium. Da virtútis méritum, da salútis éxitum, da perénne gáudium. Amen. Allelúja.",
+"en": "Holy Spirit! Lord of light! From Thy clear celestial height, Thy pure, beaming radiance give: Come, Thou, Father of the poor! Come, with treasures which endure! Come, Thou light of all that live! Thou of all consolers best, Visiting the troubled breast, Dost refreshing peace bestow: Thou in toil art comfort sweet; Pleasant coolness in the heat; Solace in the midst of woe. Light immortal! Light divine! Visit Thou these hearts of Thine, And our inmost being fill. If Thou take Thy grace away, Nothing pure in man will stay; All his good is turn’d to ill. Heal our wounds - our strength renew; On our dryness pour Thy dew; Wash the stains of guilt away: Bend the stubborn heart and will; Melt the frozen, warm the chill; Guide the steps that go astray. Thou, on those who evermore Thee confess and Thee adore, In Thy sevenfold gifts descend. Give them comfort when they die; Give them life with Thee on high; Give them joys which never end. Amen. Alleluia.",
+"de": "Komm, o Geist der Heiligkeit, aus des Himmels Herrlichkeit sende deines Lichtes Strahl. Vater aller Armen du, aller Gaben Geber du, Licht, das jedes Herz erhellt. Höchster Tröster in der Zeit, Gast, der Herz und Sinn erfreut, köstlich Labsal in der Not. In der Unrast schenkst du Ruh, hauchst in Hitze Kühlung zu, spendest Trost, wenn Tränen fließen. O du Licht der Seligkeit, mach dir unser Herz bereit, dring in unsre Seelen ein. Ohne dein lebendig Wehn kann im Menschen nichts bestehn, nichts ist heil und ohne Schuld. Wasche, was beflecket ist, tränke, was verdorret ist, heile, was verwundet ist. Beuge, was verhärtet ist, wärme, was erkaltet ist, lenke, was da irregeht. Gib den Gläubigen, die dir vertrauen, deine Gaben hier, deine Siebengaben-Zier. Gib Verdienst der Tugend hier, gib ein selig Ende mir, gib die ewge Freude mir. Amen. Alleluja.",
+"fr": "Venez, Esprit Saint, Et du haut du ciel envoyez Un rayon de votre lumière. Venez, Père des pauvres, Venez apporter vos dons, Venez, lumière des cœurs. Souverain Consolateur, Doux hôte de l’âme, Doux rafraîchissement. Repos dans le travail, Fraîcheur dans l’ardeur, Consolation dans les larmes. Ô bienheureuse Lumière, Remplissez l’intime du cœur De vos fidèles. Sans votre ordre Il n’est rien dans l’homme, Rien qui ne soit sans tache. Lavez ce qui est sale, Irriguez ce qui est sec, Guérissez ce qui est blessé. Incurvez ce qui est raide, Réchauffez ce qui est froid, Conduisez ce qui s’est égaré. Donnez à vos fidèles, Eux qui s’en remettent à Vous, Vos sept dons. Donnez le mérite de la vertu, Donnez à la fin le salut, Donnez la joie éternelle. Amen. Alléluia.",
+"es": "Venid, Espíritu Santo, y enviad desde el cielo un rayo de vuestra luz. Venid, Padre de los pobres; venid, dador de todo don; venid, luz de los corazones. Vos sois el mejor Consolador, el dulce huésped del alma y su dulce refrigerio. Sois descanso en el trabajo, alivio en la aflicción y consuelo en el llanto. ¡Oh felicísima luz, llenad lo más íntimo del alma de vuestros fieles! Sin vuestra inspiración no hay nada en el hombre; nada bueno y recto. Lavad lo que está manchado, regad lo que está árido, curad lo que está enfermo. Doblegad lo que es rígido, enfervorizad lo que está frío, dirigid lo que está descarriado. Dad a vuestros fieles, que en vos confían, vuestros siete dones. Dadles el mérito de la virtud, dadles el buen éxito de la salvación, dadles el gozo eterno. Amén. Aleluya.",
+"pt": "Vinde, ó Espírito Santo, e enviai do céu um raio da vossa divina luz. Vinde, ó pai dos pobres; vinde, distribuidor de todos os dons; vinde, luz dos corações. Consolador supremo, doce hóspede da alma, suave refrigério! No trabalho sois repouso; sois calma no ardor; e consolação no pranto. Ó luz felicíssima, enchei até ao íntimo os corações dos vossos fiéis. Sem a vossa assistência nada há bom no homem, nada há que seja puro. Lavai, pois, o que está manchado; regai o que está seco; curai o que está enfermo. Abrandai o que é duro; aquecei o que está frio; guiai o que anda errado. Concedei aos fiéis, que em Vós confiam, os sete dons sagrados. Dai-lhes o mérito da virtude; dai-lhes um fim feliz; dai-lhes o gozo eterno. Amen. Aleluia."
+}
+},
+{
+"h": {
+"la": "Evanǵelije",
+"en": "Gospel",
+"lat": "Evangelium",
+"de": "Evangelium",
+"fr": "Évangile",
+"es": "Evangelio",
+"pt": "Evangelho"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Poslědovanje svetago Evanǵelija ot Ivana.\nV ono vrěme:Reče IsusNikodimu: Tako Bog vzljubi mir, jako Sina svojego jedinočedago dast: da vsak verujej va-n ne pogibnet, na da imat život věčni. Ne posla bo Bog Sina svojego v mir, da sudit miru, na da spaset se mir im. Verujej va-n, ne sudit se: a ne verujej, juže osuđen jest: jako ne verujet va ime jedinočedago Sina božja. Se že jest sud: jako svet priđe v mir, i vzljubiše člověci pače trnu, neže svet: beše bo děla ih zla. Vsak bo delajej zlo, nenavidit sveta, i ne prihodit k svetu, da ne obličet se děla jego: a tvorej istinu, prihodit k svetu, da javet se děla jego, jako o Bozě sut sdelana. Věruju.",
+"lat": "Sequéntia ++ sancti Evangélii secúndum Joánnem\nIn illo témpore: Dixit Jesus Nicodémo: Sic Deus diléxit mundum, ut Fílium suum unigénitum daret: ut omnis, qui credit in eum, non péreat, sed hábeat vitam ætérnam. Non enim misit Deus Fílium suum in mundum, ut júdicet mundum, sed ut salvétur mundus per ipsum. Qui credit in eum, non judicátur; qui autem non credit, jam judicátus est: quia non credit in nómine unigéniti Fílii Dei. Hoc est autem judícium: quia lux venit in mundum, et dilexérunt hómines magis ténebras quam lucem: erant enim eórum mala ópera. Omnis enim, qui male agit, odit lucem, et non venit ad lucem, ut non arguántur ópera ejus: qui autem facit veritátem, venit ad lucem, ut manifesténtur ópera ejus, quia in Deo sunt facta.",
+"en": "Continuation + of the Holy Gospel according to John\nAt that time, Jesus said to Nicodemus: God so loved the world that He gave His only-begotten Son, that those who believe in Him may not perish, but may have life everlasting. For God did not send His Son into the world in order to judge the world, but that the world might be saved through Him. He who believes in Him is not judged; but he who does not believe in Him is already judged, because he does not believe in the Name of the only-begotten Son of God. Now this is the judgment: The light has come into the world, yet men have loved the darkness rather than the light, for their works were evil. For everyone who does evil hates the light, and does not come to the light, that his deeds may not be exposed. But he who does the truth comes to the light that his deeds may be made manifest, for they have been performed in God.",
+"fr": "Suite ++ du saint Évangile selon saint Jean.\nEn ce temps-là, Jésus dit à Nicodème : « Dieu a tant aimé le monde qu’il a donné son Fils unique, afin que quiconque croit en lui ne périsse point mais ait la vie éternelle. Car Dieu n’a pas envoyé le Fils dans le monde pour juger le monde, mais pour que le monde soit sauvé par lui. Mais celui qui ne croit pas est déjà jugé, parce qu’il n’a pas cru au nom du Fils unique de Dieu. Or, voici quel est le jugement : c’est que la lumière est venue dans le monde, et que les hommes ont préféré les ténèbres à la lumière, parce que leurs œuvres étaient mauvaises. Car quiconque fait le mal, hait la lumière, de peur que ses œuvres ne soient blâmées. Mais celui qui accomplit la vérité vient à la lumière, de sorte que ses œuvres soient manifestées, parce qu’elles sont faites en Dieu. »",
+"es": "Lectura + del Santo Evangelio según san Juan\nEn aquel tiempo: Dijo Jesús a Nicodemo: Tanto ama Dios al mundo, que ha dado a su Hijo unigénito, para que todo el que crea en él no se pierda, sino alcance la vida eterna. Pues no envió Dios a su Hijo al mundo para juzgar al mundo, sino para que se salve el mundo por él. Quien en él cree, no se condena; mas el que no cree, ya está condenado, porque no cree en el nombre del unigénito Hijo de Dios. Este juicio consiste en que ha venido la luz al mundo, y los hombres han amado más las tinieblas que la luz, porque sus obras son malas. Pues quien obra mal, aborrece la luz, y no se arrima a ella, para que no sean censuradas sus obras. Mas el que obra verdad, viene a la luz, para que sus obras sean vistas, pues son hechas en Dios.",
+"pt": "Continuação ++ do santo Evangelho segundo S. João.\nNaquele tempo, disse Jesus a Nicodemos: «Deus amou de tal modo o mundo que deu o seu Filho Unigénito, para que todo aquele que acreditar n’Ele não pereça, mas alcance a vida eterna. Porquanto Deus não mandou o seu Filho ao Inundo para condenar o mundo, mas para o salvar por seu intermédio. Aquele que crê n’Elc não é condenado; mas aquele que não crê já está condenado, porque não acreditou no nome do Filho Unigénito de Deus. Eis qual a causa da condenação: é que a luz veio ao mundo, mas os homens amaram mais as trevas do que a luz; e as suas obras foram más. Todo o que procede mal detesta a luz e não aparece à luz, para que suas obras não sejam censuradas. Mas aquele que procede com rectidão aparece à luz, para que se saiba que suas obras são praticadas em nome de Deus»."
+}
+},
+{
+"h": {
+"la": "Prinos",
+"en": "Offertory",
+"lat": "Offertorium",
+"de": "Offertorium",
+"fr": "Offertoire",
+"es": "Ofertorio",
+"pt": "Ofertório"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Vzgrme s nebese Gospod, i Višrii dast glas svoj: i javiše se istočnici vod, alleluja.",
+"lat": "Intónuit de cœlo Dóminus, et Altíssimus dedit vocem suam: et apparuérunt fontes aquárum, allelúja.",
+"en": "The Lord thundered from heaven, the Most High gave forth His voice; and the fountains of waters appeared, alleluia.",
+"fr": "Du ciel, le Seigneur a fait retentir un bruit de tonnerre, et le Très-Haut a fait entendre sa voix ; et des sources d’eau vive sont apparues, alléluia.",
+"es": "Tronó el Señor desde el cielo y el Altísimo hizo oír su voz, y aparecieron las fuentes de las aguas, aleluya.",
+"pt": "Lá do céu o Senhor trovejou: e o Altíssimo fez ouvir a sua voz: então irromperam as fontes das águas, aleluia."
+}
+},
+{
+"h": {
+"la": "Tajnaja",
+"en": "Secret",
+"lat": "Secreta",
+"de": "Stillgebet",
+"fr": "Secrète",
+"es": "Secreta",
+"pt": "Secreta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Milostivo, Gospodi, molim te, sje dari osveti: i prijem prinos duhovnije žrtvi, sameh nas svrši tebe dar věčni. Gospodem našim.",
+"lat": "Propítius, Dómine, quǽsumus, hæc dona sanctífica: et, hóstiæ spiritális oblatióne suscépta, nosmetípsos tibi pérfice munus ætérnum. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Graciously hallow these gifts, we beseech You, O Lord, and accepting the offering of the spiritual sacrifice, make us also an eternal offering to You. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Dans votre bonté, Seigneur, sanctifiez ces dons, et après avoir accueilli l’offrande de la céleste victime, achevez de nous transformer nous-mêmes en offrande éternelle à votre gloire. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Te suplicamos, Señor, santifiques propicio estos dones; y aceptada la ofrenda de esta hostia espiritual, haz que nosotros mismos seamos para ti un don eterno. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Dignai-Vos, Senhor, Vos rogamos, santificar estas ofertas, e, recebendo a oblação desta hóstia espiritual, fazei que nos tornemos em um dom eterno a Vós oferecido. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do mesmo Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Pričešćenje",
+"en": "Communion",
+"lat": "Communio",
+"de": "Kommunion",
+"fr": "Communion",
+"es": "Comunión",
+"pt": "Comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Duh Sveti naučit vi, alleluja: ježe koliždo reku vam, alleluja, alleluja.",
+"lat": "Spíritus Sanctus docébit vos, allelúja: quæcúmque díxero vobis, allelúja, allelúja.",
+"en": "The Holy Spirit will teach you, alleluia: whatever I have said to you, alleluia, alleluia.",
+"fr": "L’Esprit Saint vous enseignera, alléluia, tout ce que je vous ai dit, alléluia, alléluia.",
+"es": "El Espíritu Santo os enseñará, aleluya, cuantas cosas os tengo dichas, aleluya, aleluya.",
+"pt": "O Espírito Santo vos inspirará, aleluia, tudo o que vos tenho ensinado, aleluia, aleluia."
+}
+},
+{
+"h": {
+"la": "Popričešćenje",
+"en": "Postcommunion",
+"lat": "Postcommunio",
+"de": "Schlussgebet",
+"fr": "Postcommunion",
+"es": "Poscomunión",
+"pt": "Pós-comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Oliz budi, molim te, Gospodi, ljudem svoim: i ježe tajna m nebeskim naučit jesi, ot vražje jarosti zašćiti. Gospodem našim.",
+"lat": "Adésto, quǽsumus, Dómine, pópulo tuo: et, quem mystériis cœléstibus imbuísti, ab hóstium furóre defénde. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Be near to Your people, we beseech You, O Lord, and defend against the fury of the enemy those whom You have penetrated with Your heavenly sacrament. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Venez en aide, Seigneur, à votre peuple ; après l’avoir enrichi des divins mystères, défendez-le contre la rage de ses ennemis. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Te suplicamos, Señor, mires benigno a tu pueblo, y defiendas del furor de los enemigos a quienes has alimentado con los misterios celestiales. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Assisti ao vosso povo, Senhor, Vos suplicamos, e, havendo-o sustentado com os mystérios celestiais, defendei-o contra o furor dos inimigos. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do mesmo Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+}
+]
