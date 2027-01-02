@@ -1,0 +1,46 @@
+[
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Svetago Brunona Ispovědnika tvojego, molim te, Gospodi, hodatajstvom da pomožem se: da, iže težko grešeće veličastvje tvoje prognevahom, togo utežanji i molitvami prošćenje svoih grěhov postignem. Gospodem našim.",
+"lat": "Sancti Brunónis Confessóris tui, quǽsumus, Dómine, intercessiónibus adjuvémur: ut, qui majestátem tuam gráviter delinquéndo offéndimus, ejus méritis et précibus, nostrórum delictórum véniam consequámur. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "May we be aided by the intercession of St. Bruno, Your Confessor, we beseech You, O Lord; that we, who have grievously offended Your Majesty by sin, may, by his merits and prayers, obtain forgiveness for our offenses. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Que l’intercession de votre Confesseur saint Bruno nous soit en aide, nous vous en prions, Seigneur, afin que ses mérites et ses prières nous obtiennent le pardon des péchés, par lesquels nous avons gravement offensé votre majesté. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Rogámoste, Señor, que nos auxilie la intercesión de tu santo Confesor Bruno; para que cuantos gravemente hemos ofendido a tu majestad con nuestras culpas, por sus méritos y súplicas, consigamos el perdón de nuestros pecados. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Que a intercessão do vosso Santo Confessor Bruno nos auxilie, Senhor, Vos rogamos, a fim de que, havendo ofendido gravemente a vossa majestade, obtenhamos o perdão dos nossos pecados pelos méritos e preces do mesmo santo. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Popričešćenje",
+"en": "Postcommunion",
+"lat": "Postcommunio",
+"de": "Schlussgebet",
+"fr": "Postcommunion",
+"es": "Poscomunión",
+"pt": "Pós-comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Molim te vsemogi Bože: da, iže nebeska pitenja prijehom, hodatajuću blaženomu Brunonu Ispovedniku tvojemu, šimi protivu vsěm protivnostem ogradili se bihom. Gospodem našim.",
+"lat": "Quǽsumus, omnípotens Deus: ut, qui cœléstia aliménta percépimus, intercedénte beáto N. Confessóre tuo, per hæc contra ómnia advérsa muniámur. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "We pray You, almighty God, that we who have received heavenly nourishment may thereby, through the intercession of blessed N., Your Confessor, be sustained against all harm and danger. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Nous vous en supplions, ô Dieu tout-puissant, faites qu’ayant reçu un aliment tout céleste et que le bienheureux Bruno votre Confesseur, intercédant pour nous, nous soyons grâce à ses secours munis contre toutes les adversités. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Te suplicamos, oh Dios omnipotente, que este celestial alimento que hemos recibido, nos defienda, por la intercesión de tu santo confesor N., contra todas las fuerzas del enemigo. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Ó Deus omnipotente, Vos imploramos, havendo nós recebido o alimento celestial, fazei que, por intercessão do B. Confessor N. sejamos fortificados contra todas as adversidades. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+}
+]

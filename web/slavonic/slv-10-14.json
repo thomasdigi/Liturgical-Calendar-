@@ -1,0 +1,86 @@
+[
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Bože, iže ni smotriši po slabosti - našej iznemagajuće: k Ijubvi svojej milostivo ni obrazi Svetih svoih obnovi. Gospodem našim.",
+"lat": "Deus, qui nos cónspicis ex nostra infirmitáte defícere: ad amórem tuum nos misericórditer per Sanctórum tuórum exémpla restáura. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "O God, Who behold how we fail in our weakness, mercifully restore us to Your love through the examples of Your Saints. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Ô Dieu, qui nous voyez défaillir dans notre faiblesse, ramenez-nous avec miséricorde à votre amour grâce aux exemples de vos saints. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Oh Dios, que nos ves desfallecer por causa de nuestra flaqueza, afiánzanos misericordiosamente en tu amor mediante los ejemplos de tus santos. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Ó Deus, que nos vedes desfalecer por causa da nossa fraqueza, dignai-Vos pela vossa misericórdia restaurar-nos no vosso amor, segundo os exemplos dos vossos Santos. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Tajnaja",
+"en": "Secret",
+"lat": "Secreta",
+"de": "Stillgebet",
+"fr": "Secrète",
+"es": "Secreta",
+"pt": "Secreta"
+},
+"small": true
+},
+{
+"rubric": {
+"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
+"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
+"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
+"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
+"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
+}
+},
+{
+"prayer": {
+"la": "Mýstica nobis, Dómine, prosit oblátio: quæ nos et a reátibus nostris expédiat, et perpétua salvatióne confírmet. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"lat": "Mýstica nobis, Dómine, prosit oblátio: quæ nos et a reátibus nostris expédiat, et perpétua salvatióne confírmet. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "May this sacrificial offering help to cleanse us of our sins, O Lord, and to assure us of Your everlasting salvation. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Que cette oblation mystique nous soit utile, Seigneur, qu’elle nous délivre de nos fautes et nous affermisse continuellement dans la voie du salut. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Séanos, Señor, provechosa esta oblación mística y, libres de nuestras culpas, confírmenos en el camino de la salvación eterna. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Que esta mística oblação nos aproveite, Senhor; e que nos livre das nossas faltas e nos assegure a salvação eterna. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Popričešćenje",
+"en": "Postcommunion",
+"lat": "Postcommunio",
+"de": "Schlussgebet",
+"fr": "Postcommunion",
+"es": "Poscomunión",
+"pt": "Pós-comunhão"
+},
+"small": true
+},
+{
+"rubric": {
+"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
+"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
+"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
+"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
+"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
+}
+},
+{
+"prayer": {
+"la": "Quǽsumus, omnípotens Deus: ut reátus nostros múnera sacráta puríficent, et recte vivéndi nobis operéntur efféctum. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"lat": "Quǽsumus, omnípotens Deus: ut reátus nostros múnera sacráta puríficent, et recte vivéndi nobis operéntur efféctum. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "We beseech You, almighty God, that these consecrated gifts may cleanse us of our sins and by their effect make us lead holy lives. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Nous vous en prions, Dieu tout-puissant : que ces dons sacrés nous purifient de nos fautes, et qu’ils nous fassent mener une vie sainte. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Te suplicamos, oh Dios omnipotente, que purifiquen los dones sagrados nuestras culpas, y obren en nosotros el efecto de una santa vida. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Dignai-Vos permitir, ó Deus omnipotente, que estes dons nos purifiquem das nossas faltas e que, produzindo em nós os seus efeitos, nos façam viver santamente. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+}
+]

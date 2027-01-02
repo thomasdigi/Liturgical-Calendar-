@@ -1,0 +1,65 @@
+[
+{
+"h": {
+"la": "Čtenje",
+"en": "Epistle",
+"lat": "Lectio",
+"de": "Lesung",
+"fr": "Épître",
+"es": "Epístola",
+"pt": "Epístola"
+},
+"small": true
+},
+{
+"rubric": {
+"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
+"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
+"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
+"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
+"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
+}
+},
+{
+"prayer": {
+"la": "\nk Timotěju. rzljubjeni: Vdovice čti, ježe istinno sut vdovice. Ašće li že kaja vdovica imat čed ili vnučet, da učit se prěđe dom svoj stroiti, i vzaim davati roditelem: se bo jest blagougodno prěd Bogom. A jaže jest istinno vdovica, i ujedinena, da upvajet na Boga, i prěbivajet v pro4B0 Prazdnici Maja (5. 6.)",
+"lat": "Léctio Epístolæ beáti Pauli Apóstoli ad Timótheum\nCaríssime: Víduas honóra, quæ vere víduæ sunt. Si qua autem vídua fílios aut nepótes habet, discat primum domum suam régere, et mútuam vicem réddere paréntibus: hoc enim accéptum est coram Deo. Quæ autem vere vídua est et desoláta, speret in Deum, et instet obsecratiónibus et oratiónibus nocte ac die. Nam quæ in delíciis est, vivens mórtua est. Et hoc prǽcipe, ut irreprehensíbiles sint. Si quis autem suórum, et máxime domesticórum curam non habet, fidem negávit, et est infidéli detérior. Vídua eligátur non minus sexagínta annórum, quæ fúerit uníus viri uxor, in opéribus bonis testimónium habens, si fílios educávit, si hospítio recépit, si sanctórum pedes lavit, si tribulatiónem patiéntibus subministrávit, si omne opus bonum subsecúta est.",
+"en": "Lesson from the first letter of St Paul the Apostle to Timothy\nDearly beloved: Honor widows, that are widows indeed. But if any widow have children or grandchildren, let her learn first to govern her own house, and to make a return of duty to her parents: for this is acceptable before God. But she that is a widow indeed and desolate, let her trust in God, and continue in prayers and supplications night and day. For she that liveth in pleasures, is dead while she is living. And this give in charge, that they may be blameless. But if any man have not care of his own, and especially of those of his house, he hath denied the faith, and is worse than an infidel. Let a widow be chosen of no less than threescore years of age, who hath been the wife of one husband, having testimony for her good words, if she have brought up children, if she have received to harbor, if she have washed the saints’ feet, if she have ministered to them that suffer tribulation, if she have diligently followed every good work.",
+"fr": "Lecture du Bienheureux Paul apôtres à Timothée.\nHonore les veuves qui sont réellement des veuves. Que si une veuve a des enfants ou des petits-enfants, qu’ils apprennent d’abord à agir avec piété envers leur propre famille et à payer de retour leurs parents, car cela est agréable à Dieu. Celle qui est réellement une veuve et une isolée a mis son espoir en Dieu, et elle persévère nuit et jour dans les supplications et les prières. Celle qui vit dans les plaisirs, (bien que) vivante, est morte. Donne-leur aussi ces avis, afin qu’elles soient sans reproche. Que si quelqu’un n’a pas soin des siens, surtout de ceux de sa famille, il a renié la foi et il est pire qu’un incroyant. Une veuve, pour être inscrite sur le rôle doit être âgée de soixante ans au moins, avoir été mariée une seule fois, être réputée pour ses bonnes œuvres, comme ayant élevé des enfants, exercé l’hospitalité, lavé les pieds des saints, assisté les malheureux, pratiqué toute bonne œuvre.",
+"es": "De la primera Epístola del Apóstol San Pablo a Timoteo\nCarísimo: Honra a las viudas que en verdad lo sean. Si una viuda tiene hijos o nietos, aprenda primero a gobernar su propia casa y a corresponder a sus padres, porque esto es acepto delante de Dios. La que es verdaderamente viuda y desamparada, espere en Dios e insista en las súplicas y oraciones noche y día. La que vive en deleites, viviendo está muerta. Y manda esto, para que sean irreprensibles. Si alguno no tiene cuidado de los suyos, y mayormente de los de su casa, ha negado la fe y es peor que un infiel. Sea elegida viuda no menor de sesenta años, que haya sido mujer de un solo marido, teniendo testimonio en buenas obras, si educó hijos, si hospedó, si lavó los pies de los santos, si socorrió a los atribulados, si siguió toda obra buena.",
+"pt": "Lição da Ep.º do B. Ap.º Paulo a Timóteo.\nCaríssimos: Honrai as, viúvas que são verdadeiramente viúvas. Se alguma viúva tem filhos ou netos, ensine-os, primeiramente, a governar a sua casa e a retribuir a seus pais conforme o que havia recebido deles; porque tal é a vontade de Deus. Aquela viúva, que é verdadeiramente viúva e vive só, espere em Deus e persevere noite e dia em suas súplicas e preces. Porém, aquela viúva que vive nas delícias, não está viva, mas sim morta. Fazei-lhes, pois, saber isto, a fim de que sejam irrepreensíveis. Se alguém se não interessa pelos seus, e principalmente pelos de sua casa, nega a fé e é pior do que um infiel. Que a viúva, que for escolhida, não tenha menos de sessenta anos, nem haja tido mais do que um marido, e que tenha reputação de ter praticado boas obras; que tenha educado os seus filhos; praticado a hospitalidade; lavado os pés aos santos; socorrido os aflitos; e, enfim, praticado toda a espécie de boas obras."
+}
+},
+{
+"h": {
+"la": "Evanǵelije",
+"en": "Gospel",
+"lat": "Evangelium",
+"de": "Evangelium",
+"fr": "Évangile",
+"es": "Evangelio",
+"pt": "Evangelho"
+},
+"small": true
+},
+{
+"rubric": {
+"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
+"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
+"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
+"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
+"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
+}
+},
+{
+"prayer": {
+"la": "Sequéntia ++ sancti Evangélii secúndum Lucam\nIn illo témpore: Ibat Jesus in civitátem, quæ vocátur Naim: et ibant cum eo discípuli ejus et turba copiósa. Cum autem appropinquáret portæ civitátis, ecce, defúnctus efferebátur fílius únicus matris suæ: et hæc vídua erat, et turba civitátis multa cum illa. Quam cum vidísset Dóminus, misericórdia motus super eam, dixit illi: Noli flere. Et accéssit et tétigit lóculum. - Hi autem, qui portábant, stetérunt - Et ait: Adoléscens, tibi dico, surge. Et resédit, qui erat mórtuus, et cœpit loqui. Et dedit illum matri suæ. Accépit autem omnes timor: et magnificábant Deum, dicéntes: Quia Prophéta magnus surréxit in nobis: et quia Deus visitávit plebem suam.",
+"lat": "Sequéntia ++ sancti Evangélii secúndum Lucam\nIn illo témpore: Ibat Jesus in civitátem, quæ vocátur Naim: et ibant cum eo discípuli ejus et turba copiósa. Cum autem appropinquáret portæ civitátis, ecce, defúnctus efferebátur fílius únicus matris suæ: et hæc vídua erat, et turba civitátis multa cum illa. Quam cum vidísset Dóminus, misericórdia motus super eam, dixit illi: Noli flere. Et accéssit et tétigit lóculum. - Hi autem, qui portábant, stetérunt - Et ait: Adoléscens, tibi dico, surge. Et resédit, qui erat mórtuus, et cœpit loqui. Et dedit illum matri suæ. Accépit autem omnes timor: et magnificábant Deum, dicéntes: Quia Prophéta magnus surréxit in nobis: et quia Deus visitávit plebem suam.",
+"en": "Continuation of the Holy Gospel according to Luke\nAt that time, Jesus went into a city called Naim; and His disciples and a large crowd went with Him. And as He drew near the gate of the town, behold, a dead man was being carried out, the only son of his mother, and she was a widow; and a large gathering from the town was with her. And the Lord, seeing her, had compassion on her, and said to her, Do not weep. And He went up and touched the stretcher; and the bearers stood still. And He said, Young man, I say to you, arise. And he who was dead, sat up, and began to speak. And He gave him to his mother. But fear seized upon all, and they began to glorify God, saying, A great prophet has risen among us, and God has visited His people.",
+"de": "Aus dem heiligen Evangelium nach Lukas\nIn jener Zeit ging Jesus in eine Stadt, die Naim heißt, und seine Jünger und viel Volk gingen mit ihm. Als er sich aber dem Stadttore näherte, siehe, da trug man einen Toten heraus, den einzigen Sohn seiner Mutter, und diese war eine Witwe; und viel Volk aus der Stadt war mit ihr. Als der Herr sie sah, wurde er von Mitleid über sie gerührt und sprach zu ihr: Weine nicht! Und er trat hinzu und rührte die Bahre an; die Träger aber standen still. Und er sprach: Jüngling, ich sage dir, steh auf! Da richtete sich der Tote auf und fing an zu reden; und er gab ihn seiner Mutter. Es ergriff aber alle Furcht, und sie priesen Gott und sprachen: Ein großer Prophet ist unter uns aufgestanden, und Gott hat sein Volk heimgesucht.",
+"fr": "Suite ++ du saint Évangile selon saint Luc.\nEn ce temps-là, Jésus se rendait dans une ville appelée Naïm ; et ses disciples allaient avec lui, ainsi qu’une foule nombreuse. Et comme il approchait de la porte de la ville, voici qu’on emportait un mort, fils unique de sa mère, et celle-ci était veuve ; et il y avait avec elle beaucoup de personnes de la ville. Lorsque le Seigneur l’eut vue, touché de compassion pour elle, il lui dit : Ne pleure point. Puis il s’approcha, et toucha le cercueil. Ceux qui le portaient s’arrêtèrent. Et il dit : Jeune homme, je te l’ordonne, lève-toi. Et le mort se mit sur son séant, et commença à parler. Et Jésus le rendit à sa mère. Tous furent saisis de crainte, et ils glorifiaient Dieu, en disant : Un grand prophète a surgi parmi nous, et Dieu a visité son peuple.",
+"es": "Continuación del santo Evangelio según san Lucas\nSucedió después que iba Jesús camino de la ciudad llamada Naím, y con él iban sus discípulos y mucho gentío. Y cuando estaba cerca de la puerta de la ciudad, he aquí que sacaban a enterrar a un difunto, hijo único de su madre, la cual era viuda; e iba con ella gran acompañamiento de personas de la ciudad. Así que la vio el Señor, movido a compasión, le dijo: No llores. Y se arrimó y tocó el féretro. (Y los que lo llevaban, se pararon). Dijo entonces: Mancebo, yo te lo mando, levántate. Y luego se incorporó el difunto, y comenzó a hablar. Y Jesús lo entregó a su madre. Con esto quedaron todos penetrados de temor, y glorificaban a Dios, diciendo: Un gran profeta ha aparecido entre nosotros, y Dios ha visitado a su pueblo.",
+"pt": "Continuação ++ do santo Evangelho segundo S. Lucas.\nNaquele tempo, caminhava Jesus para uma cidade chamada Naim, acompanhado por seus discípulos e muito povo. Chegando à porta da cidade, encontrou um cadáver, filho único de uma viúva, o qual ia acompanhado por muitas pessoas da cidade. Vendo o Senhor a viúva, compadeceu-se dela e disse-lhe: «Não chores». E, aproximando-se, tocou no esquife (pois aqueles que o levavam tinham parado), dizendo: «Adolescente, eu te mando: levanta-te!». E no mesmo instante levantou-se o morto e começou a falar. Então Jesus entregou-o a sua mãe. Pelo que todos os assistentes ficaram atemorizados e glorificavam o Senhor, dizendo: «Um grande Profeta se levantou no meio de nós; Deus visitou o seu povo»."
+}
+}
+]

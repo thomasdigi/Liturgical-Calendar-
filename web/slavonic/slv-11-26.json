@@ -1,0 +1,68 @@
+[
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Vsemilostivi Bože, iže svetago Sil vestra Avata, blagočastno poučivša se v otvrstč grobe o sujete šego věka, prizvati v pustinju i izrednimi utežanji žitja ukrasiti izvolil jesi: priležno te molim; da jego podražanjem zemajnaja uničižše věčnim tvoim sdruženjem nasladim se. Gospodem našim.",
+"lat": "Clementíssime Deus, qui sanctum Silvéstrum Abbátem, sǽculi hujus vanitátem in apérto túmulo pie meditántem, ad erémum vocáre et præcláris vitæ méritis decoráre dignátus es: te súpplices exorámus; ut, ejus exémplo terréna despiciéntes, tui consórtio perfruámur ætérno. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Most merciful God, Who when the holy Abbot Sylvester was devoutly meditating upon the vanity of this world beside an open grave, graciously willed to call him into the desert and enrich him with unusual merits, we humbly pray that, following his example, despising the things of earth, we may thoroughly enjoy Your everlasting presence. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Dieu très clément, qui avez appelé à la solitude le bienheureux Abbé Sylvestre, tandis qu’il méditait devant un tombeau ouvert la vanité de ce monde, et qui avez daigné l’orner des mérites d’une vie très sainte ; nous vous supplions de faire que, méprisant à son exemple les .biens de la terre, nous jouissions du bonheur de votre éternelle compagnie. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Clementísimo Dios, que te dignaste llamar al desierto a San Silvestre, Abad, mientras meditaba piadosamente sobre la vanidad del mundo ante un sepulcro abierto y te dignaste adornarle con los méritos de una santa vida; te suplicamos humildemente que despreciando nosotros con su ejemplo las cosas terrenas, gocemos de tu compañía en la eternidad. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Ó clementíssimo Deus, que Vos dignastes chamar à solidão o Santo Abade Silvestre quando meditava piedosamente em um túmulo aberto sobre a vaidade deste mundo, assim como o ornastes com os méritos de uma vida preclara, humildemente Vos suplicamos que, imitando o seu exemplo, desprezemos os bens terrenos, a fim de gozarmos eternamente a vossa companhia. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Tajnaja",
+"en": "Secret",
+"lat": "Secreta",
+"de": "Stillgebet",
+"fr": "Secrète",
+"es": "Secreta",
+"pt": "Secreta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Molim te, Gospodi: da blagočastno prinoseće sje dari tvojemu božastvenomu veličastvju; blagim ugotovjenjem uma i čistotoju srdca, podražatele bivše blaženomu Silvestru Avatu, tělo i krv Sina tvojego sveto prijeti utegnem: Iže s t.oboju živet.",
+"lat": "Quǽsumus, Dómine: ut, dum hæc múnera divínæ majestáti tuæ reverénter offérimus; pia mentis præparatióne et cordis puritáte, beáti Silvéstri Abbátis imitatóres effécti, Corpus et Sánguinem Fílii tui sancte percípere mereámur: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "We beseech You, O Lord, that while offering these sacrificial gifts to Your Divine Majesty, we may become like the blessed Abbot Sylvester by devout preparation of mind and purity of heart, and so be found worthy to receive in a holy manner the Body and Blood of Your Son. Who livest and reignest with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen",
+"fr": "Nous vous demandons, Seigneur, qu’en offrant respectueusement ces dons à votre divine majesté, nous devenions par la pieuse préparation de l’âme et la pureté du cœur les imitateurs du bienheureux Abbé Sylvestre et méritions de recevoir saintement le Corps et le Sang de votre Fils. Qui, étant Dieu, vit et règne avec vous dans l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Te rogamos, Señor, que al ofrecer reverentes a tu majestad estos dones, podamos tener, como san Silvestre, el alma bien preparada y el corazón puro, para que merezcamos recibir santamente el cuerpo y la sangre de tu Hijo: Que vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Senhor, Vos suplicamos, permiti que, oferecendo reverentemente à vossa divina majestade estes dons, nos tornemos imitadores do B. Abade Silvestre pela piedosa disposição da alma e pela pureza de coração, a fim de que mereçamos receber santamente o Corpo e o Sangue de vosso Filho. Que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, por todos os séculos dos séculos. ℟. Amen"
+}
+},
+{
+"h": {
+"la": "Popričešćenje",
+"en": "Postcommunion",
+"lat": "Postcommunio",
+"de": "Schlussgebet",
+"fr": "Postcommunion",
+"es": "Poscomunión",
+"pt": "Pós-comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Nasićenim nebesnim brašnom po daj, molim te, Gospodi: tako držati se stop svetago Silvestra A vata; da obilnu mazdu v cesarstve slavi tvojeje sa svetimi imeli bihom. Gospodem našim.",
+"lat": "Divína dape reféctis tríbue, quǽsumus, Dómine: sancti Silvéstri Abbátis vestígiis ita inhærére; ut copiósam mercédem in regno glóriæ tuæ cum Sanctis habeámus. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "We pray You, O Lord, grant that we who have renewed our strength at the heavenly banquet may closely follow in the footsteps of the holy Abbot Sylvester, that we may have an abundant reward with the Saints in the Kingdom of Your glory. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Nourris au divin banquet, nous vous en supplions. Seigneur, accordez-nous de marcher sur les traces du saint abbé Sylvestre de telle sorte que nous ayons, avec vos saints, dans le royaume de votre gloire, la récompense abondante. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Concede, te suplicamos, Señor, a los que acabas de alimentar con el manjar celestial, que de tal manera sigamos las huellas de san Silvestre, abad, que tengamos, con los santos, una abundante recompensa en el reino de tu gloria. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Havendo comparticipado do divino banquete, concedei-nos, Senhor, Vos suplicamos, que sigamos de tal sorte os passos do Santo Abade Silvestre que tenhamos com vossos Santos copiosa recompensa no reino da vossa glória. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+}
+]

@@ -1,0 +1,46 @@
+[
+{
+"h": {
+"la": "Tajnaja",
+"en": "Secret",
+"lat": "Secreta",
+"de": "Stillgebet",
+"fr": "Secrète",
+"es": "Secreta",
+"pt": "Secreta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Bliz budi, Gospodi, prošenjem našim, jaže v pamet Svetih tvoih prinosim: da, iže ne imam upvanja v pravednost našu, těh, iže tebe ugodiše, utežanji pomožem se. Gospodem našim.",
+"lat": "Adésto, Dómine, supplicatiónibus nostris, quas in Sanctórum tuórum commemoratióne deférimus: ut, qui nostræ justítiæ fidúciam non habémus, eórum, qui tibi placuérunt, méritis adjuvémur. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Be mindful, O Lord, of our humble prayers in this commemoration of Your Saints, that we who have no confidence in our own righteousness may be aided by the merits of those who have been pleasing to You. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Prêtez attention, Seigneur, aux supplications que nous vous adressons en faisant mémoire de vos saints, afin que nous, qui n’avons point de confiance en notre propre justice, nous soyons aidés par les mérites de ceux qui vous ont plu. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Atiende, Señor, a las súplicas que en la conmemoración de tus santos te dirigimos; y, como no confiamos en nuestra justicia, ayúdennos los méritos de los que supieron agradarte. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Deixai-Vos aplacar com os dons que Vos oferecemos, Senhor, e, por intercessão dos vossos santos Mártires Faustino e Jovita, preservai-nos de todos os perigos. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Popričešćenje",
+"en": "Postcommunion",
+"lat": "Postcommunio",
+"de": "Schlussgebet",
+"fr": "Postcommunion",
+"es": "Poscomunión",
+"pt": "Pós-comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Molim te, Gospodi, spasitejnimi nasitivše se tajnami: da, ihže prazdnik slavim, těh molitvami pomožem se. Gospodem našim.",
+"lat": "Quǽsumus, Dómine, salutáribus repléti mystériis: ut, quorum sollémnia celebrámus, eórum oratiónibus adjuvémur. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Refreshed by the sacrament of salvation, we beseech You, O Lord, that we may be aided by the prayers of those whose festival we celebrate. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Rassasiés par la participation à ces mystères de salut, nous vous demandons, Seigneur, d’être aidés grâce aux prières de ceux dont nous célébrons la solennité. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Alimentados, Señor, con los misterios de salvación, te suplicamos nos ayuden las oraciones de aquéllos cuya solemnidad celebramos. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Que esta comunhão nos purifique dos nossos crimes, Senhor, e que por intercessão dos vossos santos Mártires Faustino e Jovita nos faça participantes do remédio celestial. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+}
+]

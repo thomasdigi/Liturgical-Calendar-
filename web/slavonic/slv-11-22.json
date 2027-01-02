@@ -1,0 +1,148 @@
+[
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Bože, iže ni obhodnim prazdnikom blaženije Cecilije Děvi i Mučenice tvojeje veseliši: daj, da juže čtem činom, i blagago žitja posledujem jej obrazom. Gospodem našim.",
+"lat": "Deus, qui nos ánnua beátæ Cæcíliæ Vírginis et Mártyris tuæ sollemnitáte lætíficas: da, ut, quam venerámur offício, étiam piæ conversatiónis sequámur exémplo. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "O God, Who gladden us by the annual feast of blessed Cecilia, Your Virgin and Martyr, grant, we beseech You, that we may by virtuous conduct follow her whom we venerate in this sacred rite. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Ô Dieu, qui nous réjouissez par la solennité annuelle de la bienheureuse Cécile, votre Vierge et Martyre, daignez nous faire la grâce d’imiter par une vie sainte, les exemples de celle à qui nous rendons aujourd’hui nos hommages. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Oh Dios, que nos alegras con la solemnidad anual de tu virgen y mártir santa Cecilia; haz que, además de honrarla con nuestros cultos, sigamos los ejemplos de su santa vida. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Ó Deus, que nos alegrais com a solenidade anual da B. Cecília, vossa Virgem e Mártir, dignai-Vos permitir que, honrando-a com estes cultos, imitemos também os exemplos da sua piedosa vida. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Čtenje",
+"en": "Epistle",
+"lat": "Lectio",
+"de": "Lesung",
+"fr": "Épître",
+"es": "Epístola",
+"pt": "Epístola"
+},
+"small": true
+},
+{
+"rubric": {
+"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
+"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
+"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
+"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
+"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
+}
+},
+{
+"prayer": {
+"la": "Léctio libri Sapiéntiæ\nDómine, Deus meus, exaltásti super terram habitatiónem meam, et pro morte defluénte deprecáta sum. Invocávi Dóminum, Patrem Dómini mei, ut non derelínquat me in die tribulatiónis meæ, et in témpore superbórum sine adjutório. Laudábo nomen tuum assídue, et collaudábo illud in confessióne, et exaudíta est orátio mea. Et liberásti me de perditióne, et eripuísti me de témpore iníquo. Proptérea confitébor et laudem dicam tibi, Dómine, Deus noster.",
+"lat": "Léctio libri Sapiéntiæ\nDómine, Deus meus, exaltásti super terram habitatiónem meam, et pro morte defluénte deprecáta sum. Invocávi Dóminum, Patrem Dómini mei, ut non derelínquat me in die tribulatiónis meæ, et in témpore superbórum sine adjutório. Laudábo nomen tuum assídue, et collaudábo illud in confessióne, et exaudíta est orátio mea. Et liberásti me de perditióne, et eripuísti me de témpore iníquo. Proptérea confitébor et laudem dicam tibi, Dómine, Deus noster.",
+"en": "Lesson from the book of Ecclesiasticus\nO Lord, my God, You have exalted my dwelling place upon the earth, and I have prayed for death to pass away. I called upon the Lord, the Father of my Lord, that He would not abandon me in the day of my trouble, and in the time of the proud without help. I will ever praise Your name, and will praise it with thanksgiving; and my prayer was heard. And You saved me from destruction, and delivered me from the evil time. For this reason I thank You and I praise You, O Lord, our God.",
+"fr": "Lecture de livre de la Sagesse.\nSeigneur mon Dieu, vous m’avez élevé une demeure sur la terre. Je vous ai supplié quand la mort approchait. J’ai invoqué le Seigneur, père de mon Seigneur, pour qu’il ne m’abandonne pas au jour de ma détresse, sans défense au temps des superbes. Je célébrerai sans cesse votre nom, je le glorifierai dans mes louanges, parce que ma prière a été exaucée et que vous m’avez sauvée de la ruine et délivrée des jours mauvais. C’est pourquoi je vous glorifierai et chanterai vos louanges, ô Seigneur notre Dieu.",
+"es": "Del Libro del Eclesiástico\nSeñor Dios mío, tú me has levantado una morada sobre la tierra; yo te he suplicado cuando la muerte se aproximaba. He invocado al Señor, Padre de mi Señor, para que no me desamparase en el tiempo de la tribulación, sin ayuda en el tiempo de los soberbios. Celebraré sin cesar tu nombre y lo glorificaré en mis alabanzas; mi oración ha sido escuchada y me has salvado de la ruina y me has librado de los días malos. Por eso te glorificaré y cantaré alabanzas, Señor y Dios nuestro.",
+"pt": "Lição do Livro da Sabedoria.\nSenhor, meu Deus, elevastes a minha morada acima da terra. Roguei-Vos que me livrásseis da morte, que me ameaça. Supliquei ao Senhor, Pai do meu Senhor, que me não abandone sem socorro no dia da minha aflição e durante o poderio dos soberbos. Louvarei incessantemente o vosso nome e glorificá-lo-ei na minha acção de graças, porque ouvistes a minha oração, livrastes-me da perdição e arrancastes-me da ocasião iníqua! Eis porque Vos glorificarei, cantando louvores em vossa honra, ó Senhor, nosso Deus."
+}
+},
+{
+"h": {
+"la": "Stepennaja",
+"en": "Gradual",
+"lat": "Graduale",
+"de": "Graduale",
+"fr": "Graduel",
+"es": "Gradual",
+"pt": "Gradual"
+},
+"small": true
+},
+{
+"rubric": {
+"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
+"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
+"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
+"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
+"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
+}
+},
+{
+"prayer": {
+"la": "Audi, fília, et vide, et inclína aurem tuam: quia concupívit Rex spéciem tuam. Spécie tua et pulchritúdine tua inténde, próspere procéde et regna. Allelúja, allelúja. Quinque prudéntes vírgines accepérunt óleum in vasis suis cum lampádibus: média autem nocte clamor factus est: Ecce, sponsus venit: exíte óbviam Christo Dómino. Allelúja.",
+"lat": "Audi, fília, et vide, et inclína aurem tuam: quia concupívit Rex spéciem tuam. Spécie tua et pulchritúdine tua inténde, próspere procéde et regna. Allelúja, allelúja. Quinque prudéntes vírgines accepérunt óleum in vasis suis cum lampádibus: média autem nocte clamor factus est: Ecce, sponsus venit: exíte óbviam Christo Dómino. Allelúja.",
+"en": "Hear, O daughter, and see; turn your ear; for the King shall desire your beauty. In your splendor and your beauty ride on triumphant, and reign. Alleluia, alleluia. The five wise virgins took oil in their vessels with the lamps: and at midnight a cry arose, Behold the bridegroom is coming, go forth to meet Christ our Lord. Alleluia.",
+"fr": "Écoutez, ma fille, voyez et prêtez l’oreille, car le roi s’est épris de votre beauté. V.Ps 44:5 Avec votre gloire et votre majesté, avancez, marchez victorieusement et régnez. Alléluia, alléluia. Cinq vierges sages prirent de l’huile dans leurs vases avec leurs lampes ; mais au milieu de la nuit, un cri se fit entendre : Voici l’époux qui vient ; allez au-devant du Christ votre Seigneur. Alléluia.",
+"es": "Oye hija, presta atención, inclina tu oído; porque el rey se ha prendado de tu belleza, camina, se feliz, reina. Aleluya, aleluya. Cinco vírgenes prudentes tomaron, con las lámparas, aceite en sus vasos; a media noche se oyó este clamor: He aquí que viene el esposo; salid al encuentro de Cristo Señor. (Aleluya.)",
+"pt": "Escutai, ó minha filha, vede e inclinai o vosso ouvido; o Rei está cheio de amor por vós, por causa da vossa beleza! ℣. Com a vossa glória e com vossa formosura caminhai, triunfai e reinai. Aleluia, aleluia. As cinco virgens prudentes tomaram óleo em seus vasos para suas lâmpadas. No meio da noite uma voz soou: eis que chega o esposo: ide ao encontro de Cristo, Senhor. Aleluia."
+}
+},
+{
+"h": {
+"la": "Tajnaja",
+"en": "Secret",
+"lat": "Secreta",
+"de": "Stillgebet",
+"fr": "Secrète",
+"es": "Secreta",
+"pt": "Secreta"
+},
+"small": true
+},
+{
+"rubric": {
+"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
+"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
+"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
+"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
+"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
+}
+},
+{
+"prayer": {
+"la": "Hæc hóstia, Dómine, placatiónis et laudis, quǽsumus: ut, intercedénte beáta Cæcília Vírgine et Mártyre tua, nos propitiatióne tua dignos semper effíciat. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"lat": "Hæc hóstia, Dómine, placatiónis et laudis, quǽsumus: ut, intercedénte beáta Cæcília Vírgine et Mártyre tua, nos propitiatióne tua dignos semper effíciat. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "May this sacrifice of atonement and praise, we beseech You, O Lord, by the intercession of blessed Cecilia, Your Virgin and Martyr, always make us worthy of your forgiveness. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Nous vous en supplions, Seigneur, faites que votre bienheureuse Vierge et Martyre Cécile intercédant pour nous, cette hostie de propitiation et de louange nous rende toujours dignes de votre miséricorde. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Te rogamos, Señor, que este sacrificio de expiación y alabanza, por la intercesión de tu virgen y martir santa Cecilia, nos haga siempre dignos de tu misericordia. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Que esta hóstia de propiciação e de louvor, Senhor, Vos rogamos, nos torne sempre dignos da vossa misericórdia, pela intercessão da B. Cecília, vossa Virgem e Mártir. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Popričešćenje",
+"en": "Postcommunion",
+"lat": "Postcommunio",
+"de": "Schlussgebet",
+"fr": "Postcommunion",
+"es": "Poscomunión",
+"pt": "Pós-comunhão"
+},
+"small": true
+},
+{
+"rubric": {
+"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
+"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
+"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
+"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
+"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
+}
+},
+{
+"prayer": {
+"la": "Satiásti, Dómine, famíliam tuam munéribus sacris: ejus, quǽsumus, semper interventióne nos réfove, cujus sollémnia celebrámus. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"lat": "Satiásti, Dómine, famíliam tuam munéribus sacris: ejus, quǽsumus, semper interventióne nos réfove, cujus sollémnia celebrámus. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Thou hast fed thy servants, O Lord, with the holy gifts; comfort us ever we pray, by her intercession whose festival we celebrate. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Vous avez, Seigneur, nourri votre famille de dons sacrés ; ranimez-nous toujours, s’il vous plaît, grâce à l’intervention de la sainte dont nous célébrons la fête. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Señor, que has saciado a tu familia con los sagrados dones, te suplicamos renueves sin cesar nuestras fuerzas, por la intercesión de aquélla cuya solemnidad celebramos. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Saciastes, Senhor, a vossa família com vossos sacratíssimos dons; e dignai-Vos favorecer-nos sempre, Vos imploramos, pela intercessão daquela cuja festa celebramos. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+}
+]

@@ -1,0 +1,57 @@
+[
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Bože, iže blaženomu Ivanu, ljubavju tvojeju raspajenu,među plameni nepovređenu hoditi dal jesi, i črěz nego novim isčedjem Crkav svoju uplodil jesi: podaj, hodatajućimi jego utežanji; da ognem ljubve tvojeje zlosti naše iscelet se, i věčnije cělbi nam proizidut. Gospodem našim.",
+"lat": "Deus, qui beátum Joánnem, tuo amóre succénsum, inter flammas innóxium incédere fecísti, et per eum Ecclésiam tuam nova prole fœcundásti: præsta, ipsíus suffragántibus méritis; ut igne caritátis tuæ vitia nostra curéntur, et remédia nobis ætérna provéniant. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "O God, Who caused blessed John when burning with love for You, to walk unharmed through the midst of flames, and through him enriched Your Church with a new religious family; grant that through the help of his merits, our sins may be burned away by the fire of Your love, and eternal remedies may come to us. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"de": "O Gott, der du den in Liebe zu dir brennenden heiligen Johannes unversehrt durch die Flammen hast hindurchgehen lassen, und der du durch ihn deine Kirche mit einer neuartigen Schar von Söhnen befruchtet hast, verleihe uns auf Grund seiner Verdienste die Gnade, daß durch das Feuer der Liebe zu dir unsere Gebrechen geheilt und uns Heilmittel für die Ewigkeit gewährt werden. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Ô Dieu, qui, après avoir embrasé l’âme du bienheureux Jean du feu de votre amour, l’avez fait marcher au milieu des flammes sans qu’il en reçût aucune atteinte, et qui, par lui, avez enrichi votre Église d’une nouvelle famille, faites, s’il vous plaît, que, grâce à ses mérites, nous soyons purifiés de nos vices dans le feu de votre charité, et pourvus des remèdes qui conduisent à l’éternité. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Oh Dios, que al bienaventurado Juan, inflamado en tu amor, le preservaste ileso entre las llamas, y por él dotaste a tu Iglesia de una nueva familia; concédenos que gracias a sus méritos, seamos purificados de nuestros vicios en el fuego de tu caridad y provistos de los remedios que conducen a la eternidad. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Ó Deus, que, depois de abrasardes a alma do B. João no vosso amor, o fizestes passar incólume por entre as chamas, e que por meio dele enriquecestes a Igreja com uma nova prole, concedei-nos pelos seus méritos que com o fogo da vossa caridade sejamos curados de nossos vícios e providos dos remédios eternos. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Evanǵelije",
+"en": "Gospel",
+"lat": "Evangelium",
+"de": "Evangelium",
+"fr": "Évangile",
+"es": "Evangelio",
+"pt": "Evangelho"
+},
+"small": true
+},
+{
+"rubric": {
+"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
+"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
+"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
+"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
+"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
+}
+},
+{
+"prayer": {
+"la": "Sequéntia ++ sancti Evangélii secúndum Matthǽum\nIn illo témpore: Accessérunt ad Jesum pharisǽi: et interrogávit eum unus ex eis legis doctor, tentans eum: Magíster, quod est mandátum magnum in lege? Ait illi Jesus: Díliges Dóminum, Deum tuum, ex toto corde tuo et in tota ánima tua et in tota mente tua. Hoc est máximum et primum mandátum. Secúndum autem símile est huic: Díliges próximum tuum sicut teípsum. In his duóbus mandátis univérsa lex pendet et prophétæ. Congregátis autem pharisǽis, interrogávit eos Jesus, dicens: Quid vobis vidétur de Christo? cujus fílius est? Dicunt ei: David. Ait illis: Quómodo ergo David in spíritu vocat eum Dóminum, dicens: Dixit Dóminus Dómino meo, sede a dextris meis, donec ponam inimícos tuos scabéllum pedum tuórum? Si ergo David vocat eum Dóminum, quómodo fílius ejus est? Et nemo poterat ei respóndere verbum: neque ausus fuit quisquam ex illa die eum ámplius interrogáre.",
+"lat": "Sequéntia ++ sancti Evangélii secúndum Matthǽum\nIn illo témpore: Accessérunt ad Jesum pharisǽi: et interrogávit eum unus ex eis legis doctor, tentans eum: Magíster, quod est mandátum magnum in lege? Ait illi Jesus: Díliges Dóminum, Deum tuum, ex toto corde tuo et in tota ánima tua et in tota mente tua. Hoc est máximum et primum mandátum. Secúndum autem símile est huic: Díliges próximum tuum sicut teípsum. In his duóbus mandátis univérsa lex pendet et prophétæ. Congregátis autem pharisǽis, interrogávit eos Jesus, dicens: Quid vobis vidétur de Christo? cujus fílius est? Dicunt ei: David. Ait illis: Quómodo ergo David in spíritu vocat eum Dóminum, dicens: Dixit Dóminus Dómino meo, sede a dextris meis, donec ponam inimícos tuos scabéllum pedum tuórum? Si ergo David vocat eum Dóminum, quómodo fílius ejus est? Et nemo poterat ei respóndere verbum: neque ausus fuit quisquam ex illa die eum ámplius interrogáre.",
+"en": "Continuation + of the Holy Gospel according to Matthew\nAt that time, the Pharisees came to Jesus and one of them, a doctor of the Law, putting Him to the test, asked Him, Master, which is the greatest commandment in the Law? Jesus said to him, ‘You shall love the Lord your God with your whole heart and with your whole soul, and your whole mind.’ This is the greatest and first commandment. And the second is like it, ‘You shall love your neighbor as yourself.’ On these two commandments depend the whole Law and the Prophets. Now while the Pharisees were gathered together, Jesus questioned them, saying, What do you think of the Christ? Whose son is He? They said to Him, David’s. He said to them, How then does David in the Spirit call Him Lord, saying, ‘The Lord said to my Lord: Sit at My right hand, till I make Your enemies Your footstool’? If David, therefore, calls Him ‘Lord.’ how is He his son? And no one could answer Him a word; neither did anyone dare from that day forth to ask Him any more questions.",
+"de": "Aus dem heiligen Evangelium nach Matthäus\nIn jener Zeit traten die Pharisäer zu Jesus, und einer von ihnen, ein Gesetzeslehrer, fragte ihn, um ihn zu versuchen: Meister, welches ist das größte Gebot im Gesetze? Jesus sprach zu ihm: Du sollst den Herrn, deinen Gott, lieben aus deinem ganzen Herzen, aus deiner ganzen Seele und aus deinem ganzen Gemüte. Das ist das größte und erste Gebot. Das zweite aber ist ihm gleich: Du sollst deinen Nächsten lieben wie dich selbst. An diesen zwei Geboten hängt das ganze Gesetz und die Propheten. Als nun die Pharisäer versammelt waren, fragte sie Jesus: Was dünkt euch von Christus? Wessen Sohn ist er? Sie sprachen zu ihm: Davids. Er sprach zu ihnen: Wie nennt ihn dann David im Geiste seinen Herrn, da er sagt: Es sprach der Herr zu meinem Herrn: Setze dich zu meiner Rechten, bis ich deine Feinde zum Schemel deiner Füße mache? Wenn nun David ihn Herr nennt, wie ist er dann sein Sohn? Und niemand konnte ihm ein Wort erwidern, und keiner wagte es von jenem Tage an, ihn noch etwas zu fragen.",
+"fr": "Suite ++ du saint Évangile selon saint Matthieu.\nEn ce temps-là, les pharisiens s’approchèrent de Jésus, et l’un d’eux, docteur de la loi, lui demanda pour le tenter : Maître, quel est le plus grand commandement de la loi ? Jésus lui dit : Tu aimeras le Seigneur ton Dieu de tout ton cœur, et de toute ton âme, et de tout ton esprit. C’est là le plus grand et le premier commandement. Mais le second lui est semblable : Tu aimeras ton prochain comme toi-même. Dans ces deux commandements sont renfermés la loi et les prophètes. Les pharisiens étant rassemblés, Jésus les interrogea, en disant : Que vous semble du Christ ? De qui est-il fils ? Ils lui répondirent de David. Il leur dit : Comment donc David 1’appelle-t-il en esprit son Seigneur, en disant : Le Seigneur a dit à mon Seigneur : Assieds-toi à ma droite, jusqu’à ce que j’aie fait de tes ennemis l’escabeau de tes pieds ? Si donc David l’appelle son Seigneur, comment est-il son fils ? Et personne ne pouvait rien lui répondre, et, depuis ce jour, nul n’osa plus lui proposer des questions.",
+"es": "Lectura ++ del Santo Evangelio según San Mateo\nEn aquel tiempo: Llegáronse a Jesús los Fariseos, y le preguntó uno de ellos que era doctor de la Ley, tentándole: «Maestro, ¿cuál es el mandamiento más grande de la ley?». Jesús le dijo: «“Amarás al Señor tu Dios, de todo tu corazón, y de toda tu alma, y de todo tu entendimiento”. Este mandamiento es el mayor, y el primer mandamiento. El segundo semejante a éste: “Amarás a tu prójimo como a ti mismo”. De estos dos mandamientos depende toda la Ley y los Profetas». Y en otra ocasión, reunidos los Fariseos, preguntóles Jesús: «¿Qué pensáis del Cristo? ¿De quién es hijo?». Dícenle: «de David». Replicóles: «Pues ¿cómo David, en espíritu, le llama Señor, diciendo: “Dijo el Señor a mi Señor, siéntate a mi derecha, hasta que ponga tus enemigos por peana de tus pies”? Pues si David le llama Señor, ¿cómo es su hijo?». Y ninguno le pudo responder palabra: ni nadie desde aquel día se atrevió a hacerle más preguntas.",
+"pt": "Continuação ++ do santo Evangelho segundo S. Mateus.\nNaquele tempo, aproximaram-se de Jesus os fariseus. Um deles, que era doutor da Lei, perguntou-lhe para o tentar: «Mestre, qual é o principal mandamento da Lei?». Jesus respondeu-lhe: «Amarás ao Senhor, teu Deus, com todo o coração, com toda a tua alma e com todo o entendimento». Este é o maior e o principal mandamento. Porém, eis o segundo, que é semelhante: «Amarás ao teu próximo como a ti mesmo». Estes dois mandamentos encerram toda a Lei e os Profetas. E, como os fariseus estivessem reunidos, perguntou-lhes Jesus, dizendo: «Que pensais vós de Cristo? De quem é Ele Filho?». Eles responderam: «De David». E Jesus replicou: «Como é, então, que David (que havia sido inspirado pelo Espírito) lhe chama seu Senhor, quando diz: «O Senhor diz ao meu Senhor: assenta-te à minha dextra até que reduza os teus inimigos a escabelo dos teu pés»? Se, pois David o trata como Senhor, como é Ele seu Filho?». E ninguém pode responder-Lhe uma palavra, nem, desde aquele dia em diante, ninguém mais ousou interrogá-l’O."
+}
+}
+]

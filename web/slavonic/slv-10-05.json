@@ -1,0 +1,78 @@
+[
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Bože, iže nam podaješi svetih Mučenik svoih Placida i Družini jego rođstvo častiti: daj nam va večnem blaženstve o družbe ih radovati se. Gospodem našim.",
+"lat": "Deus, qui nos concédis sanctórum Mártyrum tuórum N. et N. natalítia cólere: da nobis in ætérna beatitúdine de eórum societáte gaudére. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "O God, Who permits us to celebrate the anniversary of the death of Your holy Martyrs, N. and N., grant that we may enjoy their companionship in everlasting happiness. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"de": "O Gott, der du uns das Glück gewährst, deiner heiligen Martyrer N. und N. Eingang zum Leben zu feiern, verleihe uns die Gnade, daß wir uns in der ewigen Glückseligkeit an deren Gemeinschaft erfreuen. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Ô Dieu qui nous faites la grâce d’honorer la naissance au ciel de vos Saints Martyrs Placide et ses Compagnons, accordez-nous de jouir de leur société dans l’éternité bienheureuse. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Oh Dios!, que nos concedes celebrar el nacimiento para el cielo de tus santos mártires N. y N.; haz que en la bienaventuranza eterna gocemos de su compañía. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Ó Deus, que nos permitistes a graça de celebrarmos o nascimento no céu dos vossos Santos Mártires N. e N., concedei-nos ainda a graça de gozarmos na sua companhia a bem-aventurança eterna. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Tajnaja",
+"en": "Secret",
+"lat": "Secreta",
+"de": "Stillgebet",
+"fr": "Secrète",
+"es": "Secreta",
+"pt": "Secreta"
+},
+"small": true
+},
+{
+"rubric": {
+"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
+"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
+"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
+"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
+"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
+}
+},
+{
+"prayer": {
+"la": "Adésto, Dómine, supplicatiónibus nostris, quas in Sanctórum tuórum commemoratióne deférimus: ut, qui nostræ justítiæ fidúciam non habémus, eórum, qui tibi placuérunt, méritis adjuvémur. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"lat": "Adésto, Dómine, supplicatiónibus nostris, quas in Sanctórum tuórum commemoratióne deférimus: ut, qui nostræ justítiæ fidúciam non habémus, eórum, qui tibi placuérunt, méritis adjuvémur. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Be mindful, O Lord, of our humble prayers in this commemoration of Your Saints, that we who have no confidence in our own righteousness may be aided by the merits of those who have been pleasing to You. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Soyez favorable, Seigneur, aux supplications que nous vous présentons en commémorant vos saints : afin que, n’ayant pas confiance en notre justice, nous soyons aidés par les mérites de ceux qui vous ont plu. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Atiende, Señor, a las súplicas que en la conmemoración de tus santos te dirigimos; y, como no confiamos en nuestra justicia, ayúdennos los méritos de los que supieron agradarte. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Atendei, Senhor, às súplicas que Vos dirigimos em memória dos vossos Santos, a fim de que nós, que não temos confiança na nossa própria justiça, sejamos auxiliados pelos méritos daqueles que Vos agradaram nesta vida. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Popričešćenje",
+"en": "Postcommunion",
+"lat": "Postcommunio",
+"de": "Schlussgebet",
+"fr": "Postcommunion",
+"es": "Poscomunión",
+"pt": "Pós-comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Podaj nam, molim te, Gospodi, hodatajstvom svetih Mučenik svoih Placida i Družini jego; da, ježe usti osezajem, čistoju misiju vmestim. Gospodem našim.",
+"lat": "Præsta nobis, quǽsumus, Dómine: intercedéntibus sanctis Martýribus tuis N. et N.; ut, quod ore contíngimus, pura mente capiámus. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Grant, we beseech You, O almighty and merciful God, that through the intercession of Your holy Martyrs, N. et N. what we take into our mouths we may eat with pure heart. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Nous vous en prions, Seigneur, par l’intercession de vos saints martyrs N. et N. : accordez-nous de recevoir d’une âme pure ce que nous touchons de notre bouche. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Te suplicamos, Señor, por la intercesión de tus santos mártires N. y N., que recibamos con alma pura el divino manjar que nuestros labios han tomado. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Senhor, por intercessão dos vossos santos Mártires N. e N., dignai-Vos conceder-nos a graça de guardarmos com o coração sempre puro o que a nossa boca agora recebeu. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+}
+]

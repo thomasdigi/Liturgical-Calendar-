@@ -1,0 +1,209 @@
+[
+{
+"h": {
+"la": "Pristup",
+"en": "Introit",
+"lat": "Introitus",
+"de": "Introitus",
+"fr": "Introït",
+"es": "Introito",
+"pt": "Intróito"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Postavi jemu Gospod zavět mira, i knezem stvori-i: da budet jemu jerejstva dostoinstvo va věk. Pomeni, Gospodi, Davida, i vsju krotost jego. ℣. Slava Otcu, i Sinu, i Duhu Svetomu. ℟. Jakože bě iskoni, i nině, i vsegda, i va věki věkov. Amen. Postavi jemu Gospod zavět mira, i knezem stvori-i: da budet jemu jerejstva dostoinstvo va věk.",
+"lat": "Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.) Meménto, Dómine, David: et omnis mansuetúdinis ejus. ℣. Glória Patri, et Fílio, et Spirítui Sancto. ℟. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)",
+"en": "The Lord made a covenant of friendship with him, and made him a prince; that he should possess the dignity of priesthood forever. (Alleluia, alleluia.) Remember, O Lord, David and all his meekness. ℣. Glory be to the Father, and to the Son, and to the Holy Ghost. ℟. As it was in the beginning, is now, and ever shall be, world without end. Amen. The Lord made a covenant of friendship with him, and made him a prince; that he should possess the dignity of priesthood forever. (Alleluia, alleluia.)",
+"fr": "Le Seigneur fit avec lui une alliance de paix et l’établit prince, afin que la dignité sacerdotale lui appartînt toujours. Souvenez-vous, Seigneur, de David et de toute sa douceur. ℣. Gloire au Père et au Fils, et au Saint-Esprit. ℟. Comme il était au commencement, maintenant et toujours,~ et dans les siècles des siècles. Ainsi soit-il. Le Seigneur fit avec lui une alliance de paix et l’établit prince, afin que la dignité sacerdotale lui appartînt toujours.",
+"es": "El Señor estableció con él una alianza de paz y lo constituyó jefe de su pueblo, para que por siempre poseyera la dignidad sacerdotal. Tenle, Señor, en cuenta a David todas sus aflicciones. ℣. Gloria al Padre, al Hijo, y al Espíritu Santo. ℟. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén. El Señor estableció con él una alianza de paz y lo constituyó jefe de su pueblo, para que por siempre poseyera la dignidad sacerdotal.",
+"pt": "Deus estabeleceu com ele aliança de paz e tornou-o príncipe, para que possuísse eternamente a dignidade sacerdotal. (Alléluia, alléluia.) Lembrai-vos de David, ó Senhor, e da sua grande mansidão. ℣. Glória ao Pai, e ao Filho e ao Espírito Santo. ℟. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amen. Deus estabeleceu com ele aliança de paz e tornou-o príncipe, para que possuísse eternamente a dignidade sacerdotal. (Alléluia, alléluia.)"
+}
+},
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Bože, iže smotriši, jako ni jedinoju našeju siloju postoim: podaj milostivo; da, hodatajstvom blaženago Martina, Ispovědnika tvojego i Arhijerěja, protivu vsěm protivnostem ogradili se bihom. Gospodem našim.",
+"lat": "Deus, qui cónspicis, quia ex nulla nostra virtúte subsístimus: concéde propítius; ut, intercessióne beáti Martíni Confessóris tui atque Pontíficis, contra ómnia advérsa muniámur. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "O God, Who see that we cannot survive by any power of our own, mercifully grant that, by the intercession of blessed Martin, Your Confessor and Bishop, we may be made safe from all harm. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Ô Dieu, qui voyez que nous ne saurions nullement subsister par nos propres forces ; faites, dans votre bonté, que l’intercession du bienheureux Martin, votre Pontife et Confesseur, nous fortifie contre tous les maux. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Tú sabes, Señor, que no podemos subsistir por nuestras propias fuerzas; concédenos, por intercesión de San Martín, tu obispo, ser defendidos de todo mal. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Ó Deus, que bem conheceis que não é pelo nosso poder que subsistimos, concedei-nos propício que, pela intercessão do B. Martinho, vosso Confessor e Pontífice, sejamos protegidos contra todas as adversidades. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Čtenje",
+"en": "Epistle",
+"lat": "Lectio",
+"de": "Lesung",
+"fr": "Épître",
+"es": "Epístola",
+"pt": "Epístola"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "\n> 3-20 e jerěj veliki, iže va dni svoje ugodi Bogu, i obrěte se pravedan: i va vrěme gneva bist v primirenje. Ne obrěte se podoban jemu, iže shrani zakon Višnago. Šego radi kietvoju stvori-i Gospod rasti v ljudeh svoih. Blagoslovjenje vsěh Jezik dast jemu, i zavět svoj utvrdi na glavě jego. Pozna jego v blagoslovjenjih: shrani jemu milost svoju: i obrěte blagodat prěd očima gospodriima. Vazveliči-i prěd cěsari: i dast jemu věnac slavi. Postavi jemu zavět věčni, i dast jemu jerejstvo velje, i ublaži-i va slavě. Služiti jerejstvom, i iměti hvalu va ime jego, i vzdajati jemu tamjan dostojan va vonju blagouhanja.",
+"lat": "Léctio libri Sapiéntiæ\nEcce sacérdos magnus, qui in diébus suis plácuit Deo, et invéntus est justus: et in témpore iracúndiæ factus est reconciliátio. Non est invéntus símilis illi, qui conservávit legem Excélsi. Ideo jurejurándo fecit illum Dóminus créscere in plebem suam. Benedictiónem ómnium géntium dedit illi, et testaméntum suum confirmávit super caput ejus. Agnóvit eum in benedictiónibus suis: conservávit illi misericórdiam suam: et invénit grátiam coram óculis Dómini. Magnificávit eum in conspéctu regum: et dedit illi corónam glóriæ. Státuit illi testaméntum ætérnum, et dedit illi sacerdótium magnum: et beatificávit illum in glória. Fungi sacerdótio, et habére laudem in nómine ipsíus, et offérre illi incénsum dignum in odórem suavitátis.",
+"en": "Lesson from the book of Ecclesiasticus\nBehold, a great priest, who in his days pleased God, and was found just;  and in the time of wrath he was made a reconciliation.  There was not  found the like to him, who kept the law of the Most High. Therefore, by an oath, the Lord made him to increase among his people. He gave him the blessing of all nations, and confirmed His covenant upon his head. He acknowledged him in His blessings; He preserved for him His mercy; and he found grace before the eyes of the Lord. He glorified him in the sight of kings, and gave him a crown of glory. He made an everlasting covenant with him, and gave him a great priesthood; and made him blessed in glory. To execute the office of the priesthood, and to have praise in His name, and to offer Him a worthy incense for an odor of sweetness.",
+"fr": "Lecture du livre de la Sagesse\nVoici le grand pontife, qui pendant les jours de sa vie fut agréable à Dieu, et est devenu, au temps de sa colère, la réconciliation des hommes. Nul ne l’a égalé dans l’observation des lois du Très-Haut. C’est pourquoi le Seigneur a jure de le rendre père de son peuple. Le Seigneur a béni en lui toutes les nations et a confirmé en lui son alliance. Il a versé sur lui ses bénédictions ; il lui a continué sa miséricorde ; et cet homme a trouve grâce aux yeux du Seigneur. Celui-là l’a rendu grand devant les rois, et il lui a donné une couronne de gloire. Il a fait avec lui une alliance éternelle ; il lui a donné le suprême sacerdoce, et il l’a rendu heureux dans la gloire, pour exercer le sacerdoce, louer son nom et lui offrir dignement un encens d’agréable odeur.",
+"es": "Lectura del libro del Eclesiástico\nHe aquí al gran sacerdote que agradó a Dios en los días de su vida; fue hallado justo, y en el tiempo de la ira vino a ser nuestra reconciliación. No tuvo semejante en la observancia de la ley del Altísimo. Por eso juró el Señor engrandecerle a la cabeza de su pueblo. Ha bendecido en él a todas las naciones y ha confirmado su alianza con él. Ha derramado sobre él sus bendiciones, ha conservado para él su misericordia y ha hallado gracia a los ojos del Señor. Lo ha glorificado ante los reyes y le ha dado una corona de gloria. Ha cerrado con él una alianza eterna, le ha dado el sacerdocio supremo y le ha llenado de felicidad en la gloria, para que desempeñe el sacerdocio, y tenga alabanza en su nombre, y le ofrezca incienso digno en olor de suavidad.",
+"pt": "Lição do Livro da Sabedoria.\nEis o grande sacerdote, que nos dias da sua vida agradou a Deus e foi julgado justo; e no tempo da ira se tornou a reconciliação dos homens. Ninguém o igualou na observância das leis do Altíssimo. Eis porque o Senhor jurou que o tornaria grande no meio do seu povo. O Senhor abençoou nele todos os povos; e com ele ratificou a sua aliança. O Senhor deu-lhe as suas bênçãos e continuou a dispensar-lhe a sua misericórdia, vendo-se bem que este homem achou graça aos olhos do Senhor, que, por isso mesmo, o engrandeceu diante dos reis e lhe deu uma coroa de glória. Estabeleceu com ele uma aliança eterna, elevou-o ao sumo sacerdócio, e tornou-o feliz na glória para exercer o sacerdócio, louvar o seu nome e oferecer-lhe dignamente incenso de odor agradável."
+}
+},
+{
+"h": {
+"la": "Stepennaja",
+"en": "Gradual",
+"lat": "Graduale",
+"de": "Graduale",
+"fr": "Graduel",
+"es": "Gradual",
+"pt": "Gradual"
+},
+"small": true
+},
+{
+"rubric": {
+"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
+"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
+"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
+"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
+"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
+}
+},
+{
+"prayer": {
+"la": "Se jerěj veliki, iže va dni svoje ugodi Bogu. ℣. oNe obrěte se podoban jemu, iže shranil bi zakon Višnago. Alleluja, alleluja. % Blažen muž, sveti Martin, v gradě Turone, episkop, poči: jegože priješe Angeli i Arhangeli, Prěstoli, Gospodstvja i Sili. Alleluja, 1 Na obětnih Misah ℣. P. mimopusti Stepennuju, i v město jeje rci: Alleluja, alleluja. Blažen muž, sveti Martin, v gradě Turone episkop, poči: jegože priješe Angeli i Arhangeli, Prěstoli, Gospodstvja i Sili. Alleluja. ℣. Sa jest jerěj, jegože venča Gospod. Alleluja.",
+"lat": "Ecce sacérdos magnus, qui in diébus suis plácuit Deo. Non est invéntus símilis illi, qui conserváret legem Excélsi. Allelúja, allelúja. ℣. Beátus vir, sanctus Martínus, urbis Turónis Epíscopus, requiévit: quem suscéperunt Angeli atque Archángeli, Throni, Dominatiónes et Virtútes. Allelúja.",
+"en": "Behold a great priest, who in his days pleased God. ℣. There was not found the like to him, who kept the law of the Most High. Alleluia, alleluia. ℣. The blessed man, St. Martin, Bishop of the city of Tours, has gone to rest; and the Angels, Archangels, Thrones, Dominations and Powers have received him. Alleluia.",
+"fr": "Voici le grand Pontife qui dans les jours de sa vie a plu à Dieu. Nul ne lui a été trouvé semblable, lui qui a conservé la loi du Très-Haut. Alléluia, alléluia. ℣. Cet homme bienheureux, saint Martin, Évêque de Tours, est entré dans son repos : et les Anges, les Archanges, les Trônes, les Dominations et les Vertus l’ont accueilli. Alléluia.",
+"es": "He aquí el gran sacerdote que agradó a Dios en los días de su vida. ℣. No tuvo semejante en la observancia de la ley del Altísimo. Aleluya, aleluya. ℣. El bienaventurado san Martín, obispo de Tours, a su muerte, fue recibido por los ángeles, los arcángeles, los tronos, las dominaciones y las virtudes. Aleluya.",
+"pt": "Eis o grande sacerdote que nos dias da sua vida agradou a Deus. Ninguém o igualou na observância das leis do Altíssimo. Aleluia, aleluia. ℣. O bem-aventurado varão Martinho, Bispo de Tours, dormiu no Senhor: e os Anjos, os Arcanjos, os Tronos, as Dominações e as Virtudes o acolheram. Aleluia."
+}
+},
+{
+"h": {
+"la": "Evanǵelije",
+"en": "Gospel",
+"lat": "Evangelium",
+"de": "Evangelium",
+"fr": "Évangile",
+"es": "Evangelio",
+"pt": "Evangelho"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "\nV ono vrěme: Reče Isus učenikom svoim: Ni ktože vžigajet svetilnika, i va skrove polagajet, ni pod spudoni: na na svećnice, da vhodećii svet videt. Svetilnik tělu tvojemu jest oko tvoje. Ašće oko tvoje prosto budet, vse tělo tvoje svetio budet; ašće li že lukavo budet, i tělo tvoje tamno budet. Bljudi ubo, da ne svet, iže v tebe jest, trna budet. Ašće li ubo vse tělo tvoje svetio budet, ne imi česti jeteri tamni, budet svetio vse, i jakože svetilnik blistanjem prosvetit te.",
+"lat": "Sequéntia ++ sancti Evangélii secúndum Lucam\nIn illo témpore: Dixit Jesus discípulis suis: Nemo lucérnam accéndit, et in abscóndito ponit, neque sub módio: sed supra candelábrum, ut, qui ingrediúntur, lumen vídeant. Lucérna córporis tui est óculus tuus. ¶ Si óculus tuus fúerit simplex, totum corpus tuum lúcidum erit: si autem nequam fúerit, étiam corpus tuum tenebrósum erit. Vide ergo, ne lumen, quod in te est, ténebræ sint. Si ergo corpus tuum totum lúcidum fúerit, non habens áliquam partem tenebrárum, erit lúcidum totum, et sicut lucérna fulgóris illuminábit te.",
+"en": "Continuation + of the Holy Gospel according to Luke\nAt that time, Jesus said to His disciples, No one lights a lamp and puts it in a cellar or even under the measure, but upon the lamp-stand, that they who enter in may see the light. The lamp of your body is your eye. If your eye be sound, your whole body will be full of light. But if it be evil, your body also will be full of darkness. Take care, therefore, that the light that is in you is not darkness. If, then, your whole body is full of light, having no part in darkness, it will all be illumined, as when a bright lamp illumines you.",
+"fr": "Suite ++ du saint Évangile selon Saint Luc\nEn ce temps-là, Jésus dit à ses disciples : Personne n’allume une lampe pour la mettre dans un lieu caché, ou sous le boisseau ; mais on la met sur le candélabre, afin que ceux qui entrent voient la lumière. La lampe de ton corps, c’est ton œil. Si ton œil est simple, tout ton corps sera lumineux ; mais s’il est mauvais, ton corps sera aussi ténébreux. Prends donc garde que la lumière qui est en toi ne soit ténèbres. Si donc tout ton corps est éclairé, n’ayant aucune partie ténébreuse, il sera tout lumineux, et tu seras éclairé comme par une lampe brillante.",
+"es": "Continuación + del Santo Evangelio según San Lucas\nEn aquel tiempo, dijo Jesús a sus discípulos: Nadie enciende una lámpara y la pone en lugar oculto, ni bajo el celemín, sino sobre el candelero, para que los que entran, vean la luz. La lámpara de tu cuerpo es tu ojo. Si tu ojo está sano, todo tu cuerpo estará iluminado; pero si está enfermo, también tu cuerpo quedará en tinieblas. Mira, pues, no sea que la luz que hay en ti sea obscuridad. Si, pues, todo tu cuerpo está iluminado, sin mezcla alguna de tinieblas, todo él estará iluminado, como cuando la lámpara te ilumina con sus rayos.",
+"pt": "Continuação ++ do santo Evangelho segundo S. Lucas.\nNaquele tempo, disse Jesus aos seus discípulos: «Ninguém acende uma lâmpada para a colocar num lugar oculto ou sob um alqueire; mas coloca-a sobre o candelabro, para que aqueles que entrarem vejam a luz. A lâmpada do teu corpo é o teu olho. Se o teu olho for simples, todo teu corpo será luminoso; mas se ele for mau, também o teu corpo será tenebroso. Tem, pois, cuidado de que a luz, que está em ti, não se torne em trevas. Se, portanto, todo teu corpo for luminoso sem parte alguma nas trevas, será ele brilhante, como quando uma lâmpada te ilumina com seu brilho»."
+}
+},
+{
+"h": {
+"la": "Prinos",
+"en": "Offertory",
+"lat": "Offertorium",
+"de": "Offertorium",
+"fr": "Offertoire",
+"es": "Ofertorio",
+"pt": "Ofertório"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Istina moja, i milost moja s nim: i va ime moje vzneset se rog jego.",
+"lat": "Véritas mea et misericórdia mea cum ipso: et in nómine meo exaltábitur cornu ejus. (Allelúja.)",
+"en": "My faithfulness and My kindness shall be with him, and through My name shall his horn be exalted. (Alleluia.)",
+"fr": "Ma vérité et ma miséricorde seront avec lui et par mon nom s’élèvera sa puissance.",
+"es": "Mi lealtad y mi gracia estarán con él y en mi nombre será grande su poder.",
+"pt": "A minha fidelidade e a minha misericórdia estarão com ele; e o seu poder elevar-se-á pelo meu nome."
+}
+},
+{
+"h": {
+"la": "Tajnaja",
+"en": "Secret",
+"lat": "Secreta",
+"de": "Stillgebet",
+"fr": "Secrète",
+"es": "Secreta",
+"pt": "Secreta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Daj, milosrdi Bože, da se spasitejnoje prinošenje i ot vlašćih ni krivih neprěstanno izbavit, i ot vsěh protivnostij zašćitit. Gospodem našim.",
+"lat": "Sanctífica, quǽsumus, Dómine Deus, hæc múnera, quæ in sollemnitáte sancti Antístitis tui Martíni offérimus: ut per ea vita nostra inter advérsa et próspera ubíque dirigátur. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Sanctify, we beseech You, O Lord God, the gifts we offer on the feast of Your holy Bishop, Martin, that through them our life, whether in fortune or misfortune, may always be directed aright. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Rendez saints, nous vous en supplions, Seigneur Dieu, les présents que nous vous offrons en la solennité de votre saint Évêque Martin, afin que par le moyen de ces dons consacrés, notre vie, qui se poursuit entre des adversités et des prospérités, soit partout dirigée droit vers son but. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Te suplicamos, Señor Dios, santifiques los presentes que te ofrecemos en la solemnidad de tu santo obispo Martín: para que por ellos sea dirigida nuestra vida en todas partes, entre adversidades y prosperidades. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Ó Senhor e Deus, santificai, Vos rogamos, estes dons que Vos oferecemos na solenidade do Santo Bispo Martinho, vosso Mártir, a fim de que, graças a eles, a nossa vida se regule segundo a vossa vontade, tanto nas adversidades, como nas prosperidades. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Pričešćenje",
+"en": "Communion",
+"lat": "Communio",
+"de": "Kommunion",
+"fr": "Communion",
+"es": "Comunión",
+"pt": "Comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Blažen rab, jegože prišad gospodin obrećet bdeća: amen glagolju vam, nad vsěm imenjem svoim postavit-i.",
+"lat": "Beátus servus, quem, cum vénerit dóminus, invénerit vigilántem: amen, dico vobis, super ómnia bona sua constítuet eum. (Allelúja.)",
+"en": "Blessed is that servant whom his master, when he comes, shall find watching. Amen I say to you, he will set him over all his goods. (Alleluia.)",
+"fr": "Heureux le serviteur que le maître, à son arrivée, trouvera veillant ; en vérité, je vous le dis, il l’établira sur tous ses biens.",
+"es": "Dichoso el siervo a quien cuando venga su Señor lo halle velando; en verdad os digo que le encomendará el gobierno de todos sus bienes. (Alleluia.)",
+"pt": "Bem-aventurado o servo que, quando o Senhor vier, encontrar vigilante. Em verdade vos digo que o encarregará de administrar todos seus bens."
+}
+},
+{
+"h": {
+"la": "Popričešćenje",
+"en": "Postcommunion",
+"lat": "Postcommunio",
+"de": "Schlussgebet",
+"fr": "Postcommunion",
+"es": "Poscomunión",
+"pt": "Pós-comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "podaj, molim te, Gospodi Bože naš: da, ihže prazdnikom obetni sut svetbi, těh hodatajstvom nam budut spasitejni. Gospodem. I budi Vspominanje Sv. Meni.",
+"lat": "Præsta, quǽsumus, Dómine, Deus noster: ut, quorum festivitáte votíva sunt sacraménta, eórum intercessióne salutária nobis reddántur. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Grant, we beseech You, O Lord our God, that this sacrifice may be beneficial for our salvation, by the intercession of those on whose feast-day it is offered. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Faites, nous vous le demandons, Seigneur, notre Dieu, que ces mystères nous soient rendus salutaires par l’intercession de ceux en la solennité desquels ils sont célébrés. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Concédenos, Señor, Dios nuestro, que este sacrificio sea provechoso para nuestra salvación, por la intercesión de aquél en cuya festividad se ofrece. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Fazei, Senhor, nosso Deus, que nos sejam salutares estes sacrossantos sacramentos, pela intercessão daqueles em cuja festa Vo-los apresentamos. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+}
+]

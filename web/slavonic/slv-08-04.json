@@ -1,0 +1,177 @@
+[
+{
+"h": {
+"la": "Pristup",
+"en": "Introit",
+"lat": "Introitus",
+"de": "Introitus",
+"fr": "Introït",
+"es": "Introito",
+"pt": "Intróito"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Usta pravednago poučet se prěmudrosti, i jezik jego vzglagojet sud: zakon Boga jego v srdci jego. Ne revnuj lukavim, ni zaviđ tvorećim bezakonje. ℣. Slava Otcu, i Sinu, i Duhu Svetomu. ℟. Jakože bě iskoni, i nině, i vsegda, i va věki věkov. Amen. Usta pravednago poučet se prěmudrosti, i jezik jego vzglagojet sud: zakon Boga jego v srdci jego.",
+"lat": "Os justi meditábitur sapiéntiam, et lingua ejus loquétur judícium: lex Dei ejus in corde ipsíus. (Allelúja, allelúja.) Noli æmulári in malignántibus: neque zeláveris faciéntes iniquitátem. ℣. Glória Patri, et Fílio, et Spirítui Sancto. ℟. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Os justi meditábitur sapiéntiam, et lingua ejus loquétur judícium: lex Dei ejus in corde ipsíus. (Allelúja, allelúja.)",
+"en": "Os justi meditábitur sapiéntiam, et lingua ejus loquétur judícium: lex Dei ejus in corde ipsíus. (Allelúja, allelúja.) Noli æmulári in malignántibus: neque zeláveris faciéntes iniquitátem. ℣. Glory be to the Father, and to the Son, and to the Holy Ghost. ℟. As it was in the beginning, is now, and ever shall be, world without end. Amen. Os justi meditábitur sapiéntiam, et lingua ejus loquétur judícium: lex Dei ejus in corde ipsíus. (Allelúja, allelúja.)",
+"fr": "La bouche du juste méditera la sagesse et sa langue proférera l’équité : la loi de son Dieu est dans son cœur. Ne porte pas envie au méchant : et ne sois pas jaloux de ceux qui commettent l’iniquité. ℣. Gloire au Père et au Fils, et au Saint-Esprit. ℟. Comme il était au commencement, maintenant et toujours,~ et dans les siècles des siècles. Ainsi soit-il. La bouche du juste méditera la sagesse et sa langue proférera l’équité : la loi de son Dieu est dans son cœur.",
+"pt": "A boca do justo fala com sabedoria e a sua língua proclama a justiça. A lei do seu Deus estará no seu coração. Não vos irriteis contra os maus, nem tenhais inveja daqueles que cometem iniquidades. ℣. Glória ao Pai, e ao Filho e ao Espírito Santo. ℟. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amen. A boca do justo fala com sabedoria e a sua língua proclama a justiça. A lei do seu Deus estará no seu coração."
+}
+},
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Bože, iže Crkav svoju izvolel jesi prosvětiti utežanji i učenji blaženago Dominika Ispovědnika svojego: podaj; da jego hodatajstvom ne lišit se vremennih pomoćij, i vsegda prospevajet duhovnimi vzrašćenji. Gospodem našim.",
+"lat": "Deus, qui Ecclésiam tuam beáti Domínici Confessóris tui illumináre dignátus es méritis et doctrínis: concéde; ut ejus intercessióne temporalibus non destituátur auxíliis, et spirituálibus semper profíciat increméntis. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "O God, Who graciously enlightened Your Church by the good works and teaching of St. Dominic, Your Confessor, grant by his intercession, that she may never be deprived of temporal helps and may ever advance in spiritual growth. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Dieu, vous avez daigné éclairer votre Église par les mérites et les leçons du bienheureux Dominique, votre Confesseur : faites que, par son intercession, elle ne soit pas privée des secours temporels, et qu’elle fasse toujours de nouveaux progrès dans les voies spirituelles. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Oh Dios, que te has dignado iluminar a tu Iglesia con los méritos y las enseñanzas de tu santo confesor Domingo; concede, por su intercesión, que jamás se vea privada de los auxilios temporales, y que extienda sin cesar sus conquistas espirituales. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Ó Deus, que Vos dignastes iluminar a vossa Igreja com os méritos e as lições do B. Domingos, vosso Confessor, concedei-nos pela sua intercessão que ela não seja privada dos auxílios temporais e que sempre tomem incremento os seus bens espirituais. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Čtenje",
+"en": "Epistle",
+"lat": "Lectio",
+"de": "Lesung",
+"fr": "Épître",
+"es": "Epístola",
+"pt": "Epístola"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "\nVzljubjeni: Svedokuju prěd Bo gom i Isu-Hrstom, iže imat suditi živim i mrtvim, prišastvjem jego, i cesarstvjem jego: propovedaj slovo, nastoj blagovremenno, bezvremenno: oblici, umoli, pokaraj sa vsakim trpenjem i naukom. Budet bo vrěme, jegda zdravago učenja ne vsposlušajut, na po svoim pohotenjem sberut sebe učitele,češemi sluhi, i ot istini ubo sluh otvratet, k basnem že obratet se. Ti že bdi, o vsěh truđaj se, dělo stvori blagovestnika, službu svoju naplni.Trezav budi. Az bo juže žren bivaju, i vrěme ošastvja mojego nastoit. Dobru bran brah, tečenje svrših, věru shranih. V ostalom ugotovan mně jest věnac pravdi, iže vzdast mně Gospod v dan on pravedni sudji: ne le mně samomu, na i tem iže Ijubet prišastvje jego.",
+"lat": "Léctio Epístolæ beáti Pauli Apóstoli ad Timótheum\nCaríssime: Testíficor coram Deo, et Jesu Christo, qui judicatúrus est vivos et mórtuos, per advéntum ipsíus et regnum ejus: prædica verbum, insta opportúne, importúne: árgue, óbsecra, íncrepa in omni patiéntia, et doctrína. Erit enim tempus, cum sanam doctrínam non sustinébunt, sed ad sua desidéria coacervábunt sibi magístros, pruriéntes áuribus, et a veritáte quidem audítum avértent, ad fábulas autem converténtur. Tu vero vígila, in ómnibus labóra, opus fac Evangelístæ, ministérium tuum ímple. Sóbrius esto. Ego enim jam délibor, et tempus resolutiónis meæ instat. Bonum certámen certávi, cursum consummávi, fidem servávi. In réliquo repósita est mihi coróna justítiæ, quam reddet mihi Dóminus in illa die, justus judex: non solum autem mihi, sed et iis, qui díligunt advéntum ejus.",
+"en": "Lesson from the second letter of St. Paul the Apostle to Timothy\nBeloved: I charge you, in the sight of God and Christ Jesus, Who will judge the living and the dead by His coming and by His kingdom, preach the word, be urgent in season, out of season; reprove, entreat, rebuke with all patience and teaching. For there will come a time when they will not endure the sound doctrine; but having itching ears, will heap up to themselves teachers according to their own lusts, and they will turn away their hearing from the truth and turn aside rather to fables. But be watchful in all things, bear with tribulation patiently, work as a preacher of the Gospel, fulfill your ministry. As for me, I am already being poured out in sacrifice, and the time of my deliverance is at hand. I have fought the good fight, I have finished the course, I have kept the faith. For the rest, there is laid up for me a crown of justice, which the Lord, the just Judge, will give to me in that day; yet not to me only, but also to those who love His coming.",
+"fr": "Lecture de l’Épître de saint Paul Apôtre à Timothée.\nMon bien-aimé : je t’adjure, devant Dieu et Jésus-Christ, qui doit juger les vivants et les morts, par son avènement et par son règne, prêche la parole, insiste à temps et à contretemps, reprends, supplie, menace, en toute patience et toujours en instruisant. Car il viendra un temps où les hommes ne supporteront plus la saine doctrine ; mais ils amasseront autour d’eux des docteurs selon leurs désirs ; et éprouvant aux oreilles une vive démangeaison, ils détourneront l’ouïe de la vérité, et ils la tourneront vers des fables. Mais toi, sois vigilant, travaille constamment, fais l’œuvre d’un évangéliste, acquitte-toi pleinement de ton ministère ; sois sobre. Car pour moi, je vais être immolé, et le temps de ma dissolution approche, j’ai combattu le bon combat, j’ai achève ma course, j’ai gardé la foi. Reste la couronne de justice qui m’est réservée, que le Seigneur, le juste juge, me rendra en ce jour-là ; et non seulement à moi, mais aussi à ceux qui aiment son avènement.",
+"es": "Lectura de la carta del Apóstol San Pablo a Timoteo\nTe conjuro ante Dios y Jesucristo, que ha de juzgar a vivos y muertos y por su aparición y su reino: predica la Palabra, insiste a tiempo y destiempo; reprende, amenaza, exhorta siempre con paciencia y afán de enseñar. Porque vendrá tiempo en que los hombres no soportarán la sana doctrina, sino que a merced de sus pasiones y sintiendo la comezón en sus oídos, se tomarán maestros a granel y desviarán sus oídos de la verdad para volverse a las fábulas. Pero tú, sé en todo circunspecto; soporta el sufrimiento; haz obra de predicador del Evangelio; cumple con tu ministerio. Sé sobrio. Pues yo estoy ya ofrecido en sacrificio y se acerca el tiempo de mi muerte. He luchado la buena lucha; he concluido la carrera; he guardado la fidelidad. Ya no me queda sino recibir la corona de justicia que me dará el Señor en aquel día, el justo juez, y no sólo a mí, sino también a los que hayan esperado su manifestación con amor.",
+"pt": "Lição da Ep.ª do B. Ap.º Paulo a Timóteo.\nCaríssimo: Conjuro-te diante de Deus e de Jesus Cristo, que há-de julgar vivos e mortos na sua vinda e no seu reino, a que pregues a palavra; instes oportuna e inoportunamente; repreendas; supliques; e ameaces com toda a paciência e doutrina; pois virá tempo em que não suportarão a sã doutrina, mas, indo ao sabor dos seus desejos, procurarão para si muitos mestres, que lhes preguem o que os ouvidos gostam de escutar, e fechem os ouvidos à verdade, para os abrirem às fábulas. Tu, porém, vigia, trabalha em tudo, cumpre o ministério de evangelista e desempenha o teu ministério. Sê sóbrio. Pois quanto a mim sou como uma vítima já aspergida para o sacrifício. O tempo da minha morte já se aproxima. Pelejei o bom combate; acabei a vida; permaneci na fé. Não me falta mais do que esperar a coroa da justiça, que me está reservada, a qual o Senhor, como justo juiz, me dará no grande dia: e não somente a mim, mas também àqueles que amam a sua vinda."
+}
+},
+{
+"h": {
+"la": "Stepennaja",
+"en": "Gradual",
+"lat": "Graduale",
+"de": "Graduale",
+"fr": "Graduel",
+"es": "Gradual",
+"pt": "Gradual"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Pravednik jako pinik procvatet: jako cedr Livanski umnožit se v domu gospodrii. Vazvešćati jutrom milost tvoju, i istinu tvoju noćju. Alleluja, alleluja. ℣. Pravednik prozebnet jako krin, i procvatet va věki prěd Gospodem. Alleluja.",
+"lat": "Justus ut palma florébit: sicut cedrus Líbani multiplicábitur in domo Dómini. Ad annuntiándum mane misericórdiam tuam, et veritátem tuam per noctem. Allelúja, allelúja. Justus germinábit sicut lílium: et florébit in ætérnum ante Dóminum. Allelúja.",
+"en": "The just man shall flourish like the palm tree, like a cedar of Lebanon shall he grow in the house of the Lord. ℣. To proclaim Your kindness at dawn and Your faithfulness throughout the night. Alleluia, alleluia. ℣. The just shall blossom like the lily; and flourish forever before the Lord. Alleluia.",
+"fr": "Le juste fleurira comme le palmier : et il se multipliera comme le cèdre du Liban dans la maison du Seigneur. Pour annoncer le matin votre miséricorde et votre vérité durant la nuit. Alléluia, alléluia. Le juste fleurira comme le palmier : et il se multipliera comme le cèdre du Liban dans la maison du Seigneur. Alléluia.",
+"es": "El justo crece como la palma; cual cedro del Líbano se eleva en la casa del Señor. ℣. Para anunciar desde la mañana tu misericordia, y tu verdad hasta la noche. Aleluya, aleluya. ℣. El justo crece como el lirio; y florece eternamente ante el Señor. Aleluya.",
+"pt": "℣. O justo florescerá, como a palmeira, e crescerá, como o cedro do Líbano, na casa do Senhor. ℣. Para publicar de manhã a vossa misericórdia; e de noite a vossa verdade. Aleluia, aleluia. O justo germinará, como o lírio, e florescerá eternamente na presença do Senhor. Aleluia."
+}
+},
+{
+"h": {
+"la": "Prinos",
+"en": "Offertory",
+"lat": "Offertorium",
+"de": "Offertorium",
+"fr": "Offertoire",
+"es": "Ofertorio",
+"pt": "Ofertório"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Istina moja, i milost moja s nim: i va ime moje vzneset se rog jego.",
+"lat": "Véritas mea et misericórdia mea cum ipso: et in nómine meo exaltábitur cornu ejus. (Allelúja.)",
+"en": "My faithfulness and My kindness shall be with him, and through My name shall his horn be exalted. (Alleluia.)",
+"fr": "Ma vérité et ma miséricorde seront avec lui : et par mon nom s’élèvera sa puissance.",
+"es": "Mi lealtad y mi gracia son con el justo; y en mi nombre se hará grande su poderío. (Alleluia.)",
+"pt": "A minha verdade e a minha misericórdia estarão com ele, e, por virtude do meu nome, será exaltado o seu poder. (T. P. Aleluia.)"
+}
+},
+{
+"h": {
+"la": "Tajnaja",
+"en": "Secret",
+"lat": "Secreta",
+"de": "Stillgebet",
+"fr": "Secrète",
+"es": "Secreta",
+"pt": "Secreta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Dari tebe, Gospodi, narečenije osveti: i utežanji blaženago Dominika Ispovědnika tvojego nam da prospejut v iscelenje. Gospodem našim.",
+"lat": "Múnera tibi, Dómine, dicáta sanctífica: ut, méritis beáti Domínici Confessóris tui, nobis profíciant ad medélam. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Sanctify, O Lord, the gifts dedicated to You, that by the merits of St. Dominic, Your Confessor, they may obtain a healing remedy for us. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Rendez saints, ô Seigneur, les dons qui vous sont dédiés, afin que, par les mérites du bienheureux Dominique, votre Confesseur, ils nous servent de remède spirituels. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Santifica, Señor, los presentes que te hemos dedicado, para que por los méritos de tu santo confesor Domingo, ayuden a la curación de nuestras almas. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Santificai, Senhor, os dons que Vos são apresentados, a fim de que, pelos méritos do B. Domingos, vosso Confessor, sirvam de remédio, às nossas almas. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Pričešćenje",
+"en": "Communion",
+"lat": "Communio",
+"de": "Kommunion",
+"fr": "Communion",
+"es": "Comunión",
+"pt": "Comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Věrni rab i mudri, jegože postavi gospodin nad čejadju svojeju da dast im va vrěme pšenice meru.",
+"lat": "Fidélis servus et prudens, quem constítuit dóminus super famíliam suam: ut det illis in témpore trítici mensúram. (Allelúja.)",
+"en": "The faithful and prudent servant whom the master will set over his household to give them their ration of grain in due time. (Allelúja.)",
+"fr": "Voici le dispensateur fidèle et prudent que le Maître a établi sur ses serviteurs : pour leur donner au temps fixé, leur mesure de blé.",
+"es": "Fue siervo fiel y prudente, puesto por su amo sobre su familia, para distribuir a  cada uno, a su tiempo, la ración de trigo. (Alleluia.)",
+"pt": "O servo fiel e prudente é destinado pelo Senhor para distribuir oportunamente a cada um na sua família a sua medida de trigo."
+}
+},
+{
+"h": {
+"la": "Popričešćenje",
+"en": "Postcommunion",
+"lat": "Postcommunio",
+"de": "Schlussgebet",
+"fr": "Postcommunion",
+"es": "Poscomunión",
+"pt": "Pós-comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Podaj, molim te, vsemogi Bože: da, iže bremenem grěh naših pognetajem se, blaženago Dominika Ispovědnika tvojego zašćićenjem vazdvignem se. Gospodem našim.",
+"lat": "Concéde, quǽsumus, omnípotens Deus: ut, qui peccatórum nostrórum póndere prémimur, beáti Domínici Confessóris tui patrocínio sublevémur. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Grant, we beseech You, almighty God, that we who are heavy laden by the weight of our sins may be sustained by the spiritual help of St. Dominic, Your Confessor. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Accordez-nous, nous vous le demandons, ô Dieu tout-puissant : qu’alors que nous nous sentons accablés sous le poids de nos péchés, nous soyons soulagés par le patronage du bienheureux Dominique, votre Confesseur. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Te suplicamos, oh, Dios omnipotente, nos concedas que, cuantos nos vemos agobiados bajo el peso de nuestros pecados, hallemos alivio en la protección de tu santo confesor Domingo. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Concedei-nos, Deus omnipotente. Vos rogamos, que, estando oprimidos sob o peso dos nossos pecados, sejamos livres deles, pelo patrocínio do B. Domingos, vosso Confessor. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+}
+]
