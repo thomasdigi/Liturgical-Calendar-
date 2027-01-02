@@ -1,0 +1,78 @@
+[
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Blaženuju Mučeniku tvojeju Prota i Jacinta častno ispovedanje ni, Gospodi, da krepit: i vsegda blagočastivo hodatajstvo da šćitit. Gospodem našim.",
+"lat": "Beatórum Mártyrum tuórum Proti et Hyacínthi nos, Dómine, fóveat pretiósa conféssio: et pia júgiter intercéssio tueátur. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "May the precious witness of Your blessed Martyrs, Protus and Hyacinth, comfort us, O Lord, and may their kind intercession continually protect us. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"de": "Deiner heiligen Martyrer Protus und Hyazinthus kostbares Bekenntnis des Glaubens lass uns, o Herr, angenehm und segensreich werden: und ihre fromme Fürbitte möge uns ständig vor Schaden bewahren. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Faites, Seigneur, que le magnifique témoignage de vos bienheureux Martyrs Prote et Hyacinthe nous encourage et nous anime, et que leur pieuse intercession nous protège toujours. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Señor, que la preciosa confesión de tus Santos Mártires Proto y Jacinto nos asista, y que su piadosa intercesión nos proteja siempre. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Que a preciosa confissão da fé dos vossos B. B. Mártires Proto e Jacinto nos anime, e que eles nos protejam incessantemente com os méritos da sua piedosa intercessão. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Tajnaja",
+"en": "Secret",
+"lat": "Secreta",
+"de": "Stillgebet",
+"fr": "Secrète",
+"es": "Secreta",
+"pt": "Secreta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Na pamet svetuju Mučeniku tvojeju Prota i Jacinta dari tebe, Gospodi, dlžnije vzdajem: podaj, molim te; da nam cělbu věčnago spasenja sdelajut. Gospodem našim.",
+"lat": "Pro sanctórum Mártyrum tuórum Proti et Hyacínthi commemoratióne, múnera tibi, Dómine, quæ debémus, exsólvimus: præsta, quǽsumus; ut remédium nobis perpétuæ salútis operéntur. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "O Lord, in memory of Your holy Martyrs, Protus and Hyacinth, we pay our debt to You through these offerings; grant, we beseech You, that they may procure for us the remedy of eternal salvation. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Nous accomplissons nos obligations, Seigneur, en vous offrant ces biens que nous vous devons pour commémorer vos saints Martyrs Prote et Hyacinthe : accordez-nous, nous vous en prions, qu’ils opèrent en nous comme un remède pour le salut éternel. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "En memoria de tus Santos Mártires Proto y Jacinto, te ofrecemos, Señor, estos presentes que te son debidos: haz, Señor, te lo pedimos, que obren en nosotros como un remedio y nos sirvan para alcanzar la salvación eterna. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Vos oferecemos, Senhor, em memória dos vossos Santos Mártires Proto e Jacinto, estas oblatas, que Vos são devidas, e permiti, Vos rogamos, que nos curem e proporcionem o remédio da salvação. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Popričešćenje",
+"en": "Postcommunion",
+"lat": "Postcommunio",
+"de": "Schlussgebet",
+"fr": "Postcommunion",
+"es": "Poscomunión",
+"pt": "Pós-comunhão"
+},
+"small": true
+},
+{
+"rubric": {
+"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
+"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
+"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
+"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
+"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
+}
+},
+{
+"prayer": {
+"la": "Ut percépta nos, Dómine, tua sancta puríficent: beatórum Mártyrum tuórum Proti et Hyacínthi, quǽsumus, ímploret orátio. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"lat": "Ut percépta nos, Dómine, tua sancta puríficent: beatórum Mártyrum tuórum Proti et Hyacínthi, quǽsumus, ímploret orátio. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Through the prayer of Your blessed Martyrs, Protus and Hyacinth, may the reception of the holy sacrament purify us, O Lord. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Pour que vos saints mystères reçus nous purifient, nous vous le demandons, Seigneur : que la prière de vos bienheureux Martyrs Prote et Hyacinthe parvienne à vous. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "¡Señor! que los santos Misterios, que acabamos de recibir, nos purifiquen; te lo pedimos por la intercesión de tus Santos Mártires Proto y Jacinto. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Vos pedimos, Senhor, fazei que os mystérios agora recebidos nos alcancem, pelas preces dos vossos B. B. Mártires Proto e Jacinto, a graça de sermos purificados. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+}
+]

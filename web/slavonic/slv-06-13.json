@@ -1,0 +1,68 @@
+[
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Crkav tvoju, Bože, obetni prazdnik blaženago Antona Ispovědnika tvojego da veselit: da duhovnimi vsegda zašćitit se pomoćmi, i radosti věčnije užiti spodobit se. Gospodem našim.",
+"lat": "Ecclésiam tuam, Deus, beáti Antónii Confessóris tui  sollémnitas votiva lætíficet: ut spirituálibus semper muniátur auxíliis et gáudiis pérfrui mereátur ætérnis. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen. Ecclésiam tuam, Deus, beáti Antónii Confessóris tui atque Doctóris sollémnitas votiva lætíficet: ut spirituálibus semper muniátur auxíliis et gáudiis pérfrui mereátur ætérnis. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "May the solemn feast of blessed Anthony, Your Confessor , make Your Church rejoice, O God, so that, ever sustained by spiritual help, she may deserve to reap everlasting joy. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen. May the solemn feast of blessed Anthony, Your Confessor and Doctor, make Your Church rejoice, O God, so that, ever sustained by spiritual help, she may deserve to reap everlasting joy. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Que la solennité annuelle de votre Confesseur, le bienheureux Antoine, réjouisse votre Église, ô Dieu, afin qu’elle soit toujours munie des secours spirituels et qu’elle mérite de goûter les joies éternelles. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il. Que la solennité annuelle de votre Confesseur et Docteur, le bienheureux Antoine, réjouisse votre Église, ô Dieu, afin qu’elle soit toujours munie des secours spirituels et qu’elle mérite de goûter les joies éternelles. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Alégrese, ¡oh Dios!, tu Iglesia con la solemnidad que celebramos de tu santo confesor Antonio; a fin de que se vea siempre robustecida con los auxilios espirituales, y merezca disfrutar de los goces eternos. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén. Alégrese, ¡oh Dios!, tu Iglesia con la solemnidad que celebramos de tu santo confesor y doctor Antonio; a fin de que se vea siempre robustecida con los auxilios espirituales, y merezca disfrutar de los goces eternos. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Que a festa anual do B. António, vosso Confessor, alegre a vossa Igreja, Senhor, a fim de que, fortalecida sempre com os auxílios espirituais, mereça desfrutar os gozos eternos. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen. Que a festa anual do B. António, vosso Confessor e Doutor, alegre a vossa Igreja, Senhor, a fim de que, fortalecida sempre com os auxílios espirituais, mereça desfrutar os gozos eternos. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Tajnaja",
+"en": "Secret",
+"lat": "Secreta",
+"de": "Stillgebet",
+"fr": "Secrète",
+"es": "Secreta",
+"pt": "Secreta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Nastojeći prinos budi, Gospodi, spasitejan ljudem tvoim: ihže radi izvoli sebe Otcu svojemu živu žrtvu prinesti. Iže s těmđe Bogom Otcem i Duhom svetim živeši.",
+"lat": "Præsens oblátio fiat, Dómine, pópulo tuo salutáris: pro quo dignátus es Patri tuo te vivéntem hóstiam immoláre: Qui cum eódem Deo Patre et Spíritu Sancto vivis et regnas Deus, per ómnia sǽcula sæculórum.",
+"en": "May the offering here before You, O Lord, bring safety to Your people, for whom You mercifully offered Yourself a living victim to the Father, Who, with the same God the Father and the Holy Spirit, live and reign, God forever and ever.",
+"fr": "Que l’oblation présente, soit, ô Seigneur, salutaire à votre peuple pour lequel, hostie vivante, vous avez daigné vous immoler à votre Père. Vous qui, étant Dieu, vivez et régnez avec le même Dieu le Père et l’Esprit-Saint, dans tous les siècles des siècles.",
+"es": "Sea, Señor, la presente oblación saludable a tu pueblo, por el cual te has dignado ofrecerte a tu Padre como víctima viva. Tú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos. ℟. Amén.",
+"pt": "Fazei, Senhor, que a presente oblação seja salutar ao vosso povo, pelo qual Vos dignastes imolar-Vos ao vosso Pai, como hóstia viva."
+}
+},
+{
+"h": {
+"la": "Popričešćenje",
+"en": "Postcommunion",
+"lat": "Postcommunio",
+"de": "Schlussgebet",
+"fr": "Postcommunion",
+"es": "Poscomunión",
+"pt": "Pós-comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Božastvenih, Gospodi, dar nasićeni: prosim; da blaženago Antona lspovednika tvojego utežanji i hodatajstvom spasitejnije žrtvi učujem svršenje. Gospodem našim.",
+"lat": "Divínis, Dómine, munéribus satiáti: quǽsumus; ut, beáti Antónii Confessóris tui  méritis et intercessióne, salutáris sacrifícii sentiámus efféctum. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen. Divínis, Dómine, munéribus satiáti: quǽsumus; ut, beáti Antónii Confessóris tui atque Doctóris méritis et intercessióne, salutáris sacrifícii sentiámus efféctum. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Refreshed by divine gifts, we beseech You, O Lord, that through the merits and intercession of blessed Anthony, Your Confessor, we may experience the effect of the saving sacrifice. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen. Refreshed by divine gifts, we beseech You, O Lord, that through the merits and intercession of blessed Anthony, Your Confessor and Doctor, we may experience the effect of the saving sacrifice. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "L’âme rassasiée grâce à vos dons divins, nous vous supplions, Seigneur, par les mérites et l’intercession du bienheureux Antoine, votre Confesseur, de nous faire ressentir les effets salutaires de ce sacrifice. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il. L’âme rassasiée grâce à vos dons divins, nous vous supplions, Seigneur, par les mérites et l’intercession du bienheureux Antoine, votre Confesseur et Docteur, de nous faire ressentir les effets salutaires de ce sacrifice. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Saciados, Señor, con los dones divinos, te suplicamos que, por los méritos e intercesión de tu santo confesor Antonio, sintamos los saludables efectos de este sacrificio. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén. Saciados, Señor, con los dones divinos, te suplicamos que, por los méritos e intercesión de tu santo confesor y doctor Antonio, sintamos los saludables efectos de este sacrificio. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Saciados com os divinos dons, Vos suplicamos, Senhor, que pela intercessão e méritos do B. António, vosso Confessor e Doutor, sintamos o efeito deste salutar sacrifício. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen. Saciados com os divinos dons, Vos suplicamos, Senhor, que pela intercessão e méritos do B. António, vosso Confessor e Doutor, sintamos o efeito deste salutar sacrifício. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+}
+]
