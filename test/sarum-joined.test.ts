@@ -1,6 +1,8 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+// @ts-expect-error plain JavaScript module, no types
 import { SARUM_OFFICE } from '../web/js/rites/sarum.js';
+// @ts-expect-error plain JavaScript module, no types
 import { sarumOffice } from '../web/js/rites/sarum-day.js';
 
 // The Sarum Office of a whole day (scripts/py/sarcomm/adventus1.dsl): every passage it takes from another part
