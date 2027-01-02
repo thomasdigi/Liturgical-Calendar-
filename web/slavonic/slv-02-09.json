@@ -1,0 +1,77 @@
+[
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Bože, iže blaženago Kurila Ispovědnika svojego i Arhijerěja nepobedima pobornika božastvenomu materstvu preblaženije Děvi Marije stvorit jesi: podaj, jemu hodatajuću; da, iže ju istinno Bogorodicu věrujem, maternim tojeđe zašćićenjem spaseni budem. Těmđe Gospodem.",
+"lat": "Deus, qui beátum Cyríllum Confessórem tuum atque Pontíficem divínæ maternitátis beatíssimæ Vírginis Maríæ assertórem invíctum effecísti: concéde, ipso intercedénte; ut, qui vere eam Genetrícem Dei crédimus, matérna eíusdem protectióne salvémur. Per eúndem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "O God, Who made Cyril, Your Confessor and Bishop, an unconquerable champion of the most Blessed Virgin Mary’s divine motherhood, grant that we who believe that she is truly the Mother of God may be saved by her motherly protection. Through the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Ô Dieu, qui avez fait du bienheureux Cyrille, Confesseur et Pontife, le défenseur invincible de la divine maternité de la bienheureuse Vierge Marie, accordez, qu’intercédant pour nous, il nous obtienne, à nous qui la croyons vraiment Mère de Dieu, d’être sauvés par sa protection maternelle. Par le même Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du même Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Oh Dios, que hiciste al bienaventurado Cirilo, tu Confesor y Pontífice, invicto defensor de la divina maternidad de la Santísima Virgen María: concédenos por su intercesión, que cuantos la creemos verdaderamente Madre de Dios, nos salvemos por su maternal protección. Por el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Ó Deus, que tornastes o B. Cirilo, vosso Confessor e Pontífice, defensor invencível da divina maternidade da S. S. Virgem Maria, a nós, que acreditamos que ela é verdadeiramente Mãe de Deus, concedei por sua intercessão que sejamos salvos pela sua maternal protecção. Pelo mesmo Jesus Cristo vosso Filho, Nosso Senhor que convosco vive e reina na unidade do Espírito Santo, ~ por todos os séculos dos séculos."
+}
+},
+{
+"h": {
+"la": "Tajnaja",
+"en": "Secret",
+"lat": "Secreta",
+"de": "Stillgebet",
+"fr": "Secrète",
+"es": "Secreta",
+"pt": "Secreta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Na dari naše, vsemogi Bože, blag prizri: i, hodatajuću blaženomu Kurilu, podaj; da jedinočedago tvojego Isu-Hrsta Gospoda našego va tvojej slavě tebě jedinověčna, v srdcih naših dostojno prijeti utegnem: Iže s toboju živet.",
+"lat": "Múnera nostra, omnípotens Deus, benígnus réspice: et, intercedénte beáto Cyríllo, præsta; ut unigénitum tuum Jesum Christum, Dóminum nostrum in tua tecum glória coætérnum, in córdibus nostris digne suscípere mereámur: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Look graciously, almighty God, upon our gifts and, through the intercession of blessed Cyril, grant that we may receive worthily into our hearts, Your only-begotten Son, Jesus Christ, our Lord, Who is with You co-eternal in Your glory. Who livest and reignest with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen",
+"fr": "Dans votre bonté, jetez un regard sur nos dons, ô Dieu tout-puissant et par l’intercession du bienheureux Cyrille, faites que nous méritions de recevoir dignement dans nos cœurs notre Seigneur Jésus-Christ, votre Fils unique, qui est co-éternel avec vous dans votre gloire. Qui, étant Dieu, vit et règne avec vous dans l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Mira benigno, ¡oh Dios omnipotente!, nuestras ofrendas; y haz que, por intercesión de san Cirilo, merezcamos recibir dignamente en nuestros corazones a tu unigénito Jesucristo, Señor nuestro, coeterno contigo en tu gloria. Que vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Deus omnipotente, olhai benigno para os nossos dons; e por intercessão do B. Cirilo, concedei-nos que possamos receber dignamente nos nossos corações a Nosso Senhor Jesus Cristo, vosso Filho Unigénito, que é coeterno convosco na glória. Que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, por todos os séculos dos séculos. ℟. Amen"
+}
+},
+{
+"h": {
+"la": "Popričešćenje",
+"en": "Postcommunion",
+"lat": "Postcommunio",
+"de": "Schlussgebet",
+"fr": "Postcommunion",
+"es": "Poscomunión",
+"pt": "Pós-comunhão"
+},
+"small": true
+},
+{
+"rubric": {
+"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
+"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
+"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
+"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
+"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
+}
+},
+{
+"prayer": {
+"la": "Divínis, Dómine, refécti mystériis, te súpplices deprecámur: ut, exémplis et méritis beáti Cyrílli Pontíficis adjúti, sanctíssimæ Genetríci Unigéniti tui digne famulári valeámus: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus per ómnia sǽcula sæculórum. ℟. Amen.",
+"lat": "Divínis, Dómine, refécti mystériis, te súpplices deprecámur: ut, exémplis et méritis beáti Cyrílli Pontíficis adjúti, sanctíssimæ Genetríci Unigéniti tui digne famulári valeámus: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Strengthened by the Blessed Sacrament, we humbly beseech You, O Lord, that, helped by the example and merits of the blessed Bishop Cyril, we may be worthy servants of the most holy Mother of Your only-begotten Son. Who livest and reignest with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen",
+"fr": "Nourris de vos divins mystères, nous vous prions humblement, Seigneur, de faire qu’aidés par les exemples et les mérites du bienheureux Cyrille, votre Pontife, nus puissions dignement servir la très sainte Mère de votre Fils unique. Qui, étant Dieu, vit et règne avec vous dans l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Alimentados, Señor, con los divinos misterios, humildemente te suplicamos que, con la ayuda de los ejemplos y méritos de tu obispo san Cirilo, podamos servir dignamente a la santísima Madre de tu Unigénito. Que vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Fortalecidos, Senhor, com os divinos mystérios, Vos imploramos instantemente que, auxiliados com os exemplos e méritos do B. Pontífice Cirilo, possamos servir dignamente a S. S. Mãe do vosso Filho Unigénito. Que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, por todos os séculos dos séculos. ℟. Amen"
+}
+}
+]

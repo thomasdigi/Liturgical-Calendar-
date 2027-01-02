@@ -1,0 +1,68 @@
+[
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Bože, iže Crkvi svojej v tlkovanje svetih Pisanij blaženago Jeronima Ispovědnika svojego, Naučiteja veličajšago, provideti izvolil jesi: podaj, molim te; da hodatajućimi jego utežanji, to ježe vkup usti i dělom nauči, toboju pomagajućem, isplniti vzmogli bihom. Gospodem našim.",
+"lat": "Deus, qui Ecclésiæ tuæ in exponéndis sacris Scriptúris beátum Hierónymum, Confessórem tuum, Doctórem máximum providére dignátus es: præsta, quǽsumus; ut, ejus suffragántibus méritis, quod ore simul et ópere dócuit, te adjuvánte, exercére valeámus. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "O God, Who graciously gave Your Church blessed Jerome, Your Confessor and peerless teacher, to explain the Holy Scriptures, grant, we beseech You, that, with the help of his merits and by Your assistance, we may be able to put into practice what he has taught us by his life and works. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Ô Dieu, qui avez ménagé à votre Église pour expliquer les saintes Écritures, un éminent Docteur dans la personne du bienheureux Jérôme, votre Confesseur, faites nous vous en prions, que, secondés par ses mérites, nous puissions, votre grâce aidant, pratiquer ce qu’il a enseigné tout à la fois au moyen de la parole et de l’action. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Oh Dios, que te dignaste proveer a tu Iglesia, de S. Jerónimo tu confesor y Doctor máximo en la exposición de las SS. Escrituras; suplicámoste nos concedas, que con el valimiento de sus méritos, lo que enseñó de palabra y con las obras, con vuestra ayuda, lo podamos nosotros poner por obra. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Ó Deus, que Vos dignastes dar à vossa Igreja o bem-aventurado Jerónimo, vosso Confessor, como Doutor máximo na exposição das Sagradas Escrituras: concedei-nos, Vos pedimos, que, pelo auxílio dos seus méritos, possamos com a vossa ajuda praticar o que ele ensinou pela palavra e pelo exemplo. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Tajnaja",
+"en": "Secret",
+"lat": "Secreta",
+"de": "Stillgebet",
+"fr": "Secrète",
+"es": "Secreta",
+"pt": "Secreta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Dari nebesnimi, daj nam, molim te Gospodi, svobodnoju misiju tebe rabotati: da danja, jaže prinosim, hodatajuću blaženomu Jeronimu Ispovedniku tvojemu, i cělbu nam sdelajut, i slavu. Gospodem našim.",
+"lat": "Donis cœléstibus da nobis, quǽsumus, Dómine, líbera tibi mente servíre: ut múnera, quæ deférimus, interveniénte beáto Hierónymo Confessóre tuo, et medélam nobis operéntur et glóriam. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "By Your heavenly gifts, grant us, O Lord, we pray, to serve You with a free mind, so that the offerings we present, may, by the intercession of blessed Jerome, Your Confessor, lead us to heavenly glory. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Par ces dons célestes, donnez-nous, s’il vous plaît, Seigneur, de vous servir l’âme libre, afin que les offrandes que nous vous présentons nous procurent, par l’intercession du bienheureux Jérôme votre Confesseur, la guérison et la gloire. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Pedímoste, Señor, que por virtud de las ofrendas celestiales nos concedas te sirvamos con libertad de espíritu, a fin de que los dones que presentamos, con la intervención de tu confesor S. Jerónimo, nos confieran la salud y la gloria. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Concedei-nos, Senhor, Vos pedimos, pelos dons celestes, servir-Vos com espírito livre, para que as ofertas que trazemos, pela intercessão do bem-aventurado Jerónimo, vosso Confessor, nos obtenham remédio e glória. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Popričešćenje",
+"en": "Postcommunion",
+"lat": "Postcommunio",
+"de": "Schlussgebet",
+"fr": "Postcommunion",
+"es": "Poscomunión",
+"pt": "Pós-comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Isplneni brašnom nebesnim, molim te, Gospodi: da, hodatajuću blaženomu Jeronimu Ispovědniku tvojemu, blagodět milosrdja tvojego postignuti utegnem. Gospodem našim.",
+"lat": "Repleti alimónia cœlésti, quǽsumus, Dómine: ut, interveniénte beáto Hierónymo Confessóre tuo, misericórdiæ tuæ grátiam cónsequi mereámur. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Filled with heavenly food, we beseech You, O Lord, that by the intercession of blessed Jerome, Your Confessor, we may be found worthy to obtain the favor of Your mercy. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Nourris de l’aliment céleste, nous vous prions, Seigneur, par l’intercession du bienheureux Jérôme votre Confesseur, de nous faire mériter d’obtenir la grâce de votre miséricorde. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Llenos del manjar celestial rogámoste, Señor, que por la intervención de tu confesor S. Jerónimo, merezcamos conseguir la gracia de tu misericordia. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Saciados com o alimento celeste, Vos pedimos, Senhor, que, pela intercessão do bem-aventurado Jerónimo, vosso Confessor, mereçamos alcançar a graça da vossa misericórdia. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+}
+]

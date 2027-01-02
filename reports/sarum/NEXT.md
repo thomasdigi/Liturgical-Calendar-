@@ -59,3 +59,10 @@ carry on without repeating work. Make the inventory again with `node scripts/sar
 - Plan stage 1 (§6A): all items done. Stage 2 (one joined-up Advent I Office): not built; all its texts are in the app
   (sar-lv-adventus, sar-mat-adventus, the Psalter parts). Renwick's B-01 text (Latin) can give the order.
 - Next: proofreading (ROADMAP 44, 111, 122–125); the 128 lessons split differently from the saints' Office.
+
+## 2 Jan 2027: stage 2 begun
+- Done: the first Sunday of Advent as one Office in order (scripts/py/sarcomm/adventus1.dsl → web/sarum/sar-c-adventus1.json; opened by the date). New texts from P&W fasc. I cols. xvii–xlvi (scan text: archive.org breviariumadusum01cath, read in the scratchpad as sarbrev/b1.txt, lines 8420–11200). `T id | from | to` lines take passages from other parts when the page opens (withTake in web/js/bookrite.js); test/sarum-joined.test.ts checks them.
+- Also: the date opens each season's Matins section at the day's heading and a saint's day at the saint's title (sarumSeek); 20 season titles and 9 saints' titles mended (ROADMAP 130).
+- Done later the same day: the Monday (sarcomm/adventus1f2.dsl), and the three missing responsories of Advent I.
+- Next: the missing responsories of ROADMAP 132; the Tuesday done too (sarcomm/adventus1f3.dsl); then Wednesday (scan line ~12240: invitatory changes on Wednesdays and Fridays) and the rest of Advent the same way.
+

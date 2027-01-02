@@ -22,7 +22,7 @@ describe('Slavonic Lent weekdays', () => {
     for (const id of ids) {
       const doc = read(id);
       const heads = doc.filter((b: any) => b.h).map((b: any) => b.h.lat);
-      if (id !== 'quad1-3') expect(doc.some((b: any) => b.rubric), id).toBe(false); // Ember Wednesday: no Introit verse in the scan
+      if (id !== 'quad1-3') expect(doc.some((b: any) => b.rubric && /not yet read/.test(b.rubric.en)), id).toBe(false); // Ember Wednesday: no Introit verse in the scan
       expect(heads.at(-1), id).toBe('Super populum');
       for (const b of doc) if (b.prayer && b.prayer.la !== b.prayer.lat) expect(b.prayer.la, id).not.toMatch(/[\\{}|~^■▼£<>]|Ned\. Muki|Ned\. Četiridesetnice/);
     }

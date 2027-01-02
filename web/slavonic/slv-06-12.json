@@ -1,0 +1,54 @@
+[
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Bože, tvorče mira, i ljubitelju prijazni, iže blaženago Ivana Ispovědnika svojego divnoju blagodětju primiriti nesaglasnije ukrasil jesi: jego utežanii i hodatajstvom podaj; da v tvojej Ijubvi utvrđeni, ni kimiže napastmi ot tebe ne otlučim se. Gospodem našim.",
+"lat": "Deus, auctor pacis et amátor caritátis, qui beátum Joánnem Confessórem tuum mirífica dissidéntes componéndi grátia decorásti: ejus méritis et intercessióne concéde; ut, in tua caritáte firmáti, nullis a te tentatiónibus separémur. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "O God, author of peace and lover of charity, Who endowed blessed John, Your Confessor, with a wondrous grace for reconciling enemies; grant by his merits and intercession, that, being ourselves firmly rooted in Your charity, we may not be separated from You by any temptations. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Ô Dieu, auteur de la paix, et amant de la charité, vous avez orné le bienheureux Jean, votre Confesseur, d’un merveilleux don du ciel pour apaiser les différends : accordez-nous, par ses mérites et son intercession, d’être tellement affermis dans votre amour, que nous ne soyons plus séparés de vous par aucune tentation. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "¡Oh Dios!, autor de la paz y amante de la mutua caridad; tú que has adornado a tu santo confesor Juan con el don maravilloso de reconciliar a los enemistados, concédenos por sus méritos e intercesión que, firmes en tu amor, jamás tentación alguna nos separe de ti. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Ó Deus, autor da paz e amante da caridade, que dotastes o B. João, vosso Confessor, com a admirável graça de compor as discórdias, concedei-nos por seus méritos e intercessão que estejamos de tal modo consolidados na vossa caridade que nenhuma tentação nos possa separar de Vós. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Pričešćenje",
+"en": "Communion",
+"lat": "Communio",
+"de": "Kommunion",
+"fr": "Communion",
+"es": "Comunión",
+"pt": "Comunhão"
+},
+"small": true
+},
+{
+"rubric": {
+"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
+"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
+"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
+"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
+"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
+}
+},
+{
+"prayer": {
+"la": "Beátus servus, quem, cum vénerit dóminus, invénerit vigilántem: amen, dico vobis, super ómnia bona sua constítuet eum. (Allelúja.)",
+"lat": "Beátus servus, quem, cum vénerit dóminus, invénerit vigilántem: amen, dico vobis, super ómnia bona sua constítuet eum. (Allelúja.)",
+"en": "Blessed is that servant whom his master, when he comes, shall find watching. Amen I say to you, he will set him over all his goods. (Alleluia.)",
+"fr": "Heureux le serviteur que son maître, à son arrivée, trouvera veillant : en vérité je vous le dis, il l’établira sur tous ses biens. (Alléluia.)",
+"es": "Dichoso el siervo a quien cuando venga su Señor lo halle velando; en verdad os digo que le encomendará el gobierno de todos sus bienes. (Alleluia.)"
+}
+}
+]

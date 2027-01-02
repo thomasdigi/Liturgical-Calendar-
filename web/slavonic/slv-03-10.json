@@ -1,0 +1,209 @@
+[
+{
+"h": {
+"la": "Pristup",
+"en": "Introit",
+"lat": "Introitus",
+"de": "Introitus",
+"fr": "Introït",
+"es": "Introito",
+"pt": "Intróito"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Vazvaše pravednii, i Gospod usliša je: i ot vsěh skrbij ih izbavi je. Blagoslovlju Gospoda na vsako vrěme: vinu hvala jego v ustěh moih. ℣. Slava Otcu, i Sinu, i Duhu Svetomu. ℟. Jakože bě iskoni, i nině, i vsegda, i va věki věkov. Amen. Vazvaše pravednii, i Gospod usliša je: i ot vsěh skrbij ih izbavi je.",
+"lat": "Clamavérunt justi, et Dóminus exaudívit eos: et ex ómnibus tribulatiónibus eórum liberávit eos. Benedícam Dóminum in omni témpore: semper laus ejus in ore meo. ℣. Glória Patri, et Fílio, et Spirítui Sancto. ℟. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Clamavérunt justi, et Dóminus exaudívit eos: et ex ómnibus tribulatiónibus eórum liberávit eos.",
+"en": "When the just cry out, the Lord hears them, and from all their distress He rescues them. I will bless the Lord at all times; His praise shall be ever in my mouth. ℣. Glory be to the Father, and to the Son, and to the Holy Ghost. ℟. As it was in the beginning, is now, and ever shall be, world without end. Amen. When the just cry out, the Lord hears them, and from all their distress He rescues them.",
+"fr": "Les justes ont crié, et le Seigneur les a exaucés : et il les a libérés de toutes leurs tribulations. Je bénirai le Seigneur en tout temps ; toujours sa louange sera à ma bouche. ℣. Gloire au Père et au Fils, et au Saint-Esprit. ℟. Comme il était au commencement, maintenant et toujours,~ et dans les siècles des siècles. Ainsi soit-il. Les justes ont crié, et le Seigneur les a exaucés : et il les a libérés de toutes leurs tribulations.",
+"es": "Clamaron los justos y el Señor los oyó; y los libró de todas las tribulaciones. Bendeciré al Señor en todo tiempo; su alabanza estará siempre en mi boca. ℣. Gloria al Padre, al Hijo, y al Espíritu Santo. ℟. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén. Clamaron los justos y el Señor los oyó; y los libró de todas las tribulaciones.",
+"pt": "Os justos clamaram por Deus; então o Senhor ouviu-os e livrou-os de todas as tribulações. Bendirei o Senhor em todo o tempo; o seu louvor estará sempre na minha boca. ℣. Glória ao Pai, e ao Filho e ao Espírito Santo. ℟. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amen. Os justos clamaram por Deus; então o Senhor ouviu-os e livrou-os de todas as tribulações."
+}
+},
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Podaj, molim te, vsemogi Bože: da, iže slavnije Mučeniki krěpki v ih ispovědanji poznahom, milostivi u tebe v našem hodatajstve učujem. Gospodem našim.",
+"lat": "Præsta, quǽsumus, omnípotens Deus: ut, qui gloriósos Mártyres fortes in sua confessióne cognóvimus, pios apud te in nostra intercessióne sentiámus. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Grant, we beseech You, almighty God, that we who know how courageously Your holy Martyrs have confessed the faith, may experience their goodness as they intercede for us with You. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Faites, nous vous en prions, Dieu tout-puissant, que connaissant le courage que les glorieux Martyrs ont déployé dans la confession de leur foi, nous ressentions les effets de leur charitable intercession auprès de vous. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "A los gloriosos mártires, cuya intrepidez en la confesión de su fe hemos conocido, sintámoslos también, Dios omnipotente, ardorosos en su intercesión por nosotros cerca de ti. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Concedei-nos, Vos pedimos, ó Deus omnipotente, que, reconhecendo nós a fortaleza com que estes Santos Mártires confessaram a fé, sintamos também em nosso favor a caridade da sua intercessão junto de Vós. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Čtenje",
+"en": "Epistle",
+"lat": "Lectio",
+"de": "Lesung",
+"fr": "Épître",
+"es": "Epístola",
+"pt": "Epístola"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "\nBratje: Svetii věroju pobediše cěsarstvja, sdejaše pravdu, ulučiše obetovanja, zatku usta Ivom, ugasiše silu ogannu, ubežaše ostrja mača, vzmogu ot nemoći, biše krepci v brani, obratiše v begstvo plki tuđih: priješe ženi ot vskrsenja mrtvije svoje: oni že rastezani biše, ne prijemljuće izbavlenja, da lučšeje obrećut vskrsenje: druzi že ruganjem i ranami iskušajemi, ošće že i uzami, i tamnicami: kamenjem pobijeni biše, pretreni biše, iskušeni biše, useknovenjem mača umreše: obidoše v milotah, v kozjah kožah, lišeni, skrbeće, ozlobjeni: ihže ne bě dostojan mir: v pustinah skitajuće se, v gorah i va vrtapeh, i v propasteh zemnih. I si vsi svedetejstvom věri iskušeni, obreteni sut o Hrste Isuse Gospodě našem.",
+"lat": "Léctio Epístolæ beáti Pauli Apóstoli ad Hebrǽos\nFratres: Sancti per fidem vicérunt regna, operáti sunt justítiam, adépti sunt repromissiónes, obturavérunt ora leónum, exstinxérunt ímpetum ignis, effugérunt áciem gládii, convaluérunt de infirmitáte, fortes facti sunt in bello, castra vertérunt exterórum: accepérunt mulíeres de resurrectióne mórtuos suos: álii autem disténti sunt, non suscipiéntes redemptiónem, ut meliórem invenírent resurrectiónem: alii vero ludíbria et vérbera expérti, ínsuper et víncula et cárceres: lapidáti sunt, secti sunt, tentáti sunt, in occisióne gládii mórtui sunt: circuiérunt in melótis, in péllibus caprínis, egéntes, angustiáti, afflicti: quibus dignus non erat mundus: in solitudínibus errantes, in móntibus et spelúncis et in cavérnis terræ. Et hi omnes testimónio fídei probáti, invénti sunt in Christo Jesu, Dómino nostro.",
+"en": "Lesson from the letter of St. Paul the Apostle to the Hebrews\nBrethren: The Saints by faith conquered kingdoms, wrought justice, obtained promises, stopped the mouths of lions, quenched the violence of fire, escaped the edge of the sword, recovered strength from weakness, became valiant in battle, put to flight armies of aliens. Women had their dead restored to them by resurrection. Others were tortured, refusing to accept release, that they might find a better resurrection. Others had experience of mockery and stripes, yes, even of chains and prisons. They were stoned, they were sawed asunder, they were tempted, they were put to death by the sword. They went about in sheepskins and goatskins, destitute, distressed, afflicted - of whom the world was not worthy - wandering in deserts, mountains, caves and holes in the earth. And all these, approved by the testimony of faith, were found in Christ Jesus our Lord.",
+"fr": "Lecture de l’Épître de saint Paul Apôtre aux Hébreux.\nMes Frères : les Saints, par la foi, ont conquis des royaumes, exercé la justice, obtenu l’effet des promesses, fermé la gueule des lions, éteint la violence du feu, échappé au tranchant de l’épée, triomphé de la maladie, déployé leur vaillance à la guerre, mis en fuite des armées ennemis ; par eux des femmes ont recouvré leurs morts ressuscités. Les uns ont péri dans les tortures, refusant la délivrance afin d’obtenir une meilleure résurrection ; d’autres ont souffert les moqueries et les verges ; de plus, les chaînes et les cachots ; ils ont été lapidés, sciés, éprouvés ; ils sont morts par le tranchant de l’épée ; ils ont erré çà et là, couverts de peaux de brebis et de chèvres, dénués de tout, persécutés, maltraités, eux dont le monde n’était pas digne ; Ils ont été errants dans les déserts et les montagnes, dans les cavernes et dans les antres de la terre. Et tous ceux-là ont obtenu un bon témoignage à cause de leur foi en Jésus-Christ, Notre-Seigneur.",
+"es": "Lectura de la carta del Apóstol san Pablo a los Hebreos",
+"pt": "Lição da Epístola do B. Ap.º Paulo aos Hebreus.\nMeus irmãos: Pela Fé os santos conquistaram os reinos, praticaram a justiça, alcançaram a realização das promessas, fecharam a boca dos leões, apagaram as chamas do fogo, escaparam ao fio das espadas, convalesceram de suas enfermidades, foram fortes nas batalhas e puseram em debandada as forças inimigas. Pela Fé as mulheres receberam, já ressuscitados, os seus mortos, outros aceitaram a tortura sem desejarem livrar-se, a fim de alcançarem uma ressurreição melhor; e outros ainda foram escarnecidos e açoitados e até algemados e presos. Pela Fé muitos foram apedrejados, serrados, tentados, passados à espada, decapitados, levaram vida errante, vestidos com peles de ovelhas e de cabras, despojados de tudo, perseguidos e maltratados. Pela Fé houve homens (de quem o mundo não era digno) que andaram errantes nos desertos e nas montanhas e escondidos nas Covas e nas cavernas da terra. Todos foram provados para testemunho da sua Fé em Nosso Senhor Jesus Cristo."
+}
+},
+{
+"h": {
+"la": "Stepennaja",
+"en": "Gradual",
+"lat": "Graduale",
+"de": "Graduale",
+"fr": "Graduel",
+"es": "Gradual",
+"pt": "Gradual"
+},
+"small": true
+},
+{
+"rubric": {
+"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
+"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
+"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
+"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
+"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
+}
+},
+{
+"prayer": {
+"la": "Se kol dobro i kol krasno žiti bratji v kup! Jako murro na glavě, shodećeje na bradu, bradu Aaronju.",
+"lat": "Ecce, quam bonum et quam jucúndum, habitáre fratres in unum! ℣. Sicut unguéntum in cápite, quod descéndit in barbam, barbam Aaron. Qui séminant in lácrimis, in gáudio metent. ℣. Eúntes ibant et fiébant, mitténtes sémina sua. ℣. Veniéntes autem vénient cum exsultatióne, portántes manípulos suos.",
+"en": "Behold, how good it is, and how pleasant, where brethren dwell as one! ℣. It is as when the precious ointment upon the head runs down over the beard, the beard of Aaron. Those that sow in tears shall reap rejoicing. ℣. Although they go forth weeping, carrying the seed to be sown. ℣. They shall come back rejoicing, carrying their sheaves.",
+"fr": "Voyez comme il est bon et agréable pour des frères d’habiter ensemble ! ℣. C’est comme le parfum répandu sur la tête, qui descend sur la barbe, la barbe d’Aaron. Ceux qui sèment dans les larmes moissonneront dans l’allégresse. ℣. Ils allaient et venaient en pleurant, tandis qu’ils jetaient leurs semences. ℣. Mais ils reviendront avec allégresse chargés de leurs gerbes.",
+"es": "Mirad cuán bueno es, y cuán delicioso vivir unidos los hermanos. ℣. Es como óleo finísimo sobre la cabeza, que desciende sobre la barba, la barba de Aarón. Los que siembran con lágrimas cosecharán con alegría. ℣. Irá, es cierto, llorando, el que lleva el zurrón de la semilla. ℣. Mas volverá radiante de contento trayendo sus gavillas.",
+"pt": "Oh! como é bom e suave que os irmãos habitem juntos! ℣. É como o perfume suave espalhado na cabeça de Aarão, e que corre pela barba: pela barba de Aarão. Aqueles que semeiam com lágrimas ceifarão com júbilo. ℣. Iam, caminhavam e lançavam a semente à terra, chorando. ℣. Porém, quando voltavam, exultavam de alegria, trazendo os seus molhos de trigo."
+}
+},
+{
+"h": {
+"la": "Evanǵelije",
+"en": "Gospel",
+"lat": "Evangelium",
+"de": "Evangelium",
+"fr": "Évangile",
+"es": "Evangelio",
+"pt": "Evangelho"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "\nV ono vrěme: Sašad Isus s gori sta na ravne meste, i narod učenik jego, i množastvo mnogo ljudij ot vseje ljuděje, i Jerusolima, i pomorja, i Turska, i Sidonska, iže prišli běahu poslušat jego, i iscělit se ot nedug svoih.I strađućii ot duh nečist celeahu se. I vas narod iskaše prikasati se jem: jako sila ishođaše iz nego i cejaše vse. I ta vazved oči na učeniki svoje, glagolaše: Blaženi nišćii: jako vaše jest cěsarstvo božje. Blaženi lačućii nině: jako vi nasitite se. Blaženi plačućii se nině: jako vi vsmejete se. Blaženi budete, jegda vznenavidet vas člověci, i razlučet vi, i ponoset, i iždenut ime vaše jako zlo, Sina člověčaskago radi. Vzradujte se v ta dan, i vzigrajte: se bo mazda vaša mnoga jest na nebesi.",
+"lat": "Sequéntia ++ sancti Evangélii secúndum Lucam\nIn illo témpore: Descéndens Jesus de monte, stetit in loco campéstri, et turba discipulórum ejus, et multitúdo copiósa plebis ab omni Judǽa, et Jerúsalem, et marítima, et Tyri, et Sidónis, qui vénerant, ut audírent eum et sanaréntur a languóribus suis. Et, qui vexabántur a spirítibus immúndis, curabántur. Et omnis turba quærébat eum tángere: quia virtus de illo exíbat, et sanábat omnes. Et ipse, elevátis oculis in discípulos suos, dicébat: Beáti, páuperes: quia vestrum est regnum Dei. Beáti, qui nunc esurítis: quia saturabímini. Beáti, qui nunc fletis: quia ridébitis. Beáti éritis, cum vos óderint hómines, et cum separáverint vos et exprobréverint, et ejécerint nomen vestrum tamquam malum, propter Fílium hóminis. Gaudéte in illa die et exsultáte: ecce enim, merces vestra multa est in cœlo.",
+"en": "Continuation + of the Holy Gospel according to Luke\nAt that time, Jesus coming down from the mountain, took His stand on a level stretch, with a crowd of His disciples, and a great multitude of people from all Judea and Jerusalem, and the sea coast of Tyre and Sidon, who came to listen to Him and to be healed of their diseases. And those who were troubled with unclean spirits were cured. And all the crowd were trying to touch Him, for power went forth from Him and healed all. And He lifted up His eyes to His disciples, and said, Blessed are you poor, for yours is the kingdom of God. Blessed are you who hunger now, for you shall be satisfied. Blessed are you who weep now, for you shall laugh. Blessed shall you be when men hate you, and when they shut you out, and reproach you, and reject your name as evil, because of the Son of Man. Rejoice on that day and exult, for behold your reward is great in heaven.",
+"fr": "Suite ++ du saint Évangile selon saint Luc.\nEn ce temps-là, Jésus descendant de la montagne s’arrêta dans la plaine avec la troupe de ses disciples et une grande multitude de peuple de toute la Judée, et de Jérusalem, et de la contrée maritime, et de Tyr, et de Sidon ; ils étaient venus pour l’entendre et pour être guéris de leurs maladies. Et ceux qui étaient tourmentés par des esprits impurs étaient guéris. Et toute la foule cherchait à le toucher, parce qu’une vertu sortait de lui et les guérissait tous. Et lui, levant les yeux sur ses disciples, disait : Bienheureux, vous qui êtes pauvres, parce que le royaume de Dieu est à vous. Bienheureux, vous qui avez faim maintenant, parce que vous serez rassasiés. Bienheureux, vous qui pleurez maintenant, parce que vous rirez. Bienheureux serez-vous lorsque les hommes vous haïront, et vous repousseront, et vous outrageront, et lorsqu’ils rejetteront votre nom comme infâme, à cause du Fils de l’homme. Réjouissez-vous en ce jour-là et soyez dans l’allégresse, parce que votre récompense est grande dans le ciel.",
+"es": "Continuación + del Santo Evangelio según San Lucas\nEn aquel tiempo: Bajando Jesús del monte, detúvose en el llano, y con él numeroso grupo de sus discípulos, y gran tropel de gentes de toda la Judea, de Jerusalén, y del litoral de Tiro y de Sidón, venidas para oírle y ser curadas de sus dolencias. También se curaban los que eran vejados de espíritus inmundos. Y toda la turba procuraba tocarle, porque salía de él una virtud que sanaba a todos. Levantando él, entonces, los ojos hacia sus discípulos, dijo: Bienaventurados los pobres, porque vuestro es el reino de Dios. Bienaventurados los que ahora tenéis hambre, porque seréis saciados. Bienaventurados los que ahora lloráis, porque reiréis. Bienaventurados seréis cuando os odien los hombres y decreten vuestra expulsión y os insulten y proscriban vuestro nombre como infame por causa del Hijo del hombre. Alegraos en ese día, y saltad de gozo, porque vuestro premio será grande en el cielo.",
+"pt": "Continuação ++ do santo Evangelho segundo S. Lucas.\nNaquele tempo, descendo Jesus da montanha, parou em uma planície com a turba dos seus discípulos e grande multidão de povo de toda a Judeia, de Jerusalém, das margens do mar, de Tiro e de Sidónia, que tinha vindo para ouvi-l’O e ser curado de suas enfermidades. E os que estavam possessos de espíritos imundos ficavam sãos. Toda a multidão procurava tocá-l’O, porque saía d’Ele uma virtude que curava a todos. Levantando, então, Jesus os olhos para os seus discípulos, disse: «Bem-aventurados vós, pobres, porque o reino dos céus é vosso; bem-aventurados vós, famintos, porque sereis fartos; bem-aventurados vós, que agora chorais, porque depois rireis; bem-aventurados vós, quando sois odiados e injuriados e quando os homens se aborrecem e rejeitam o vosso nome, como se fora mau, por causa do Filho do homem. Alegrai-vos e rejubilai, pois uma grande recompensa vos está reservada no céu»."
+}
+},
+{
+"h": {
+"la": "Prinos",
+"en": "Offertory",
+"lat": "Offertorium",
+"de": "Offertorium",
+"fr": "Offertoire",
+"es": "Ofertorio",
+"pt": "Ofertório"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Veselite se o Gospodě, i radujte se, pravednii: i slavite se, vsi pravi srdcem.",
+"lat": "Lætámini in Dómino et exsultáte, justi: et gloriámini, omnes recti corde.",
+"en": "Be glad in the Lord, and rejoice, you just; exult, all you upright of heart.",
+"fr": "Justes, réjouissez-vous dans le Seigneur, et soyez dans l’allégresse ; et glorifiez-vous en lui vous tous qui avez le cœur droit.",
+"es": "Regocijaos, justos, en el Señor, y saltad de gozo; alborozaos todos los rectos de corazón.",
+"pt": "Alegrai-vos no Senhor, ó justos! Exultai de júbilo! Todos aqueles que possuem o coração recto serão glorificados."
+}
+},
+{
+"h": {
+"la": "Tajnaja",
+"en": "Secret",
+"lat": "Secreta",
+"de": "Stillgebet",
+"fr": "Secrète",
+"es": "Secreta",
+"pt": "Secreta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Prizri, Gospodi, na mojenja i prinosi svoih věrnih, da i tebe ugodna budut za prazdnik Svetih tvoih, i nam podadet pomoć tvojego pomilovanja. I budi Vspominanje Ferije, jako gorě.",
+"lat": "Preces, Dómine, tuórum réspice oblationésque fidélium: ut et tibi gratæ sint pro tuórum festivitáte Sanctórum, et nobis cónferant tuæ propitiatiónis auxílium. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Look with favor, O Lord, upon the prayers and offerings of Your faithful, that they may be pleasing to You for the feast of Your Saints and may bring us the help of Your mercy. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Prenez en considération, nous vous en supplions, Seigneur, nos prières et les offrandes de vos fidèles ; qu’elles vous soient agréables en cette fête de vos Saints et qu’elles nous obtiennent du secours de votre bonté propice. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Mira, Señor, las preces y ofrendas de tus fieles, para que te sean gratas en la festividad de tus santos, y atraigan sobre nosotros los auxilios de tu misericordia. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Dignai-Vos olhar benigno, Senhor, para as preces e ofertas dos vossos fiéis; e fazei que na festa dos vossos Santos Vos sejam agradáveis e nos alcancem o socorro da vossa misericórdia. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Pričešćenje",
+"en": "Communion",
+"lat": "Communio",
+"de": "Kommunion",
+"fr": "Communion",
+"es": "Comunión",
+"pt": "Comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Iže ašće stvorit volju Otca mojego, iže jest na nebeseh: ta brat moj, i sestra, i mati jest, glagojet Gospod.",
+"lat": "Quicúmque fécerit voluntátem Patris mei, qui in cœlis est: ipse meus frater et soror et mater est, dicit Dóminus.",
+"en": "Whoever does the will of My Father in heaven, he is My brother and sister and mother, says the Lord.",
+"fr": "Quiconque aura fait la volonté de mon Père qui est dans les cieux, celui-là est pour moi frère, sœur et mère, dit le Seigneur.",
+"es": "El que hace la voluntad de mi Padre, que está en los cielos, ese es mi hermano, mi hermana y mi madre; lo dice el Señor.",
+"pt": "Aquele que faz a vontade de meu Pai, que está nos céus, é para mim, meu irmão, minha irmã e minha mãe: diz o Senhor."
+}
+},
+{
+"h": {
+"la": "Popričešćenje",
+"en": "Postcommunion",
+"lat": "Postcommunio",
+"de": "Schlussgebet",
+"fr": "Postcommunion",
+"es": "Poscomunión",
+"pt": "Pós-comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Umilostivlen, Gospodi, hodatajstvom Svetih svoih: podaj, molim te; da, ježe slavim vremennim dejanjem, věčnim spasenjem vsprimem. Gospodem našim.",
+"lat": "Sanctórum tuórum, Dómine, intercessióne placátus: præsta, quǽsumus; ut, quæ temporáli celebrámus actióne, perpétua salvatióne capiámus. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Be appeased by the prayers of Your Saints, O Lord, and grant, we beseech You, that the rites we perform in this life may avail for our eternal salvation. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Apaisé par l’intercession de vos Saints, faites, nous vous en prions, Seigneur, que ce que nous célébrons par une action temporelle, nous le possédions en étant sauvés pour toujours. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Aplacado, Señor, por la intercesión de tus santos, haz que saquemos de la actual celebración frutos de salvación eterna. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Aplacado, Senhor, com a intercessão dos vossos Santos, permiti, Vos imploramos, que alcancemos a salvação eterna com a celebração desta acção temporal. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+}
+]

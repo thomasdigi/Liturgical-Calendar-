@@ -48,4 +48,7 @@ export const SARUM_COMM = [
   ['sar-c-addita', {"la": "Officia addita", "en": "Added Offices: St Thomas, St Chad, the Image of the Saviour, the Presentation"}, L('sar-c-addita')],
   ['sar-c-tabula', {"la": "Tabula de festorum divisione", "en": "The rules for ranking feasts (Table of the division of feasts)"}, L('sar-c-tabula')],
   ['sar-c-benedictiones', {"la": "Benedictiones ad Matutinas", "en": "The blessings before the Matins lessons"}, L('sar-c-benedictiones')],
+  ['sar-c-adventus1', {"la": "Dominica prima Adventus: totum Officium", "en": "The first Sunday of Advent: the whole Office in order"}, L('sar-c-adventus1')],
+  ['sar-c-adventus1f2', {"la": "Feria ii. hebdomadæ i. Adventus: totum Officium", "en": "Monday of the first week of Advent: the whole Office in order"}, L('sar-c-adventus1f2')],
+  ['sar-c-adventus1f3', {"la": "Feria iii. hebdomadæ i. Adventus: totum Officium", "en": "Tuesday of the first week of Advent: the whole Office in order"}, L('sar-c-adventus1f3')],
 ];

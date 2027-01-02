@@ -29,6 +29,7 @@ export const loadRites = async () => {
   RITES = idx.RITES;
   DAYMASS ??= { ambrosian: (await import('./rites/ambrosian-day.js')).ambrosianMass, sarum: (await import('./rites/sarum-day.js')).sarumMass };
   DAYOFFICE ??= (await import('./rites/sarum-day.js')).sarumOffice;
+  SEEK ??= (await import('./rites/sarum-day.js')).sarumSeek;
   VESPERS ??= (await import('./rites/ambrosian-office.js')).ambrosianVespers;
   HOURSET ??= (await import('./rites/ambrosian-day.js')).ambrosianHoursSet;
   return RITES;
@@ -45,7 +46,7 @@ export function setPlace(patch) {
 /** Mass or Office: the Office only where the rite has it here. */
 const mode = () => (parvumOn() || (RITES?.[state.bookRite] && !RITES[state.bookRite].mass.length) || (state.view === 'office' && RITES?.[state.bookRite]?.office.length) ? 'office' : 'mass');
 
-let DAYMASS = null, DAYOFFICE = null, VESPERS = null, HOURSET = null;
+let DAYMASS = null, DAYOFFICE = null, SEEK = null, VESPERS = null, HOURSET = null;
 /** Does the date choose the text here? (the Ambrosian rite: the Mass by its calendar, Vespers by the weekday;
  *  the Use of Sarum: the Mass by its calendar, the Office's section by its day) */
 const dated = (ed) => !ed?.undated && (state.bookRite === 'ambrosian' || state.bookRite === 'sarum');
@@ -114,7 +115,7 @@ function sections(list, L) {
     const paired = s.la.length > 1 && s.la.length === s.vn.length;
     const col = (a, odd) => (paired ? a.map((x, n) => `<div class="ln" style="--r:${2 * n + odd}">${x}</div>`).join('') : a.join('<br>'));
     const head = s.h ? `<h3><span class="la">${esc(s.h.la)}</span>${s.h.vn && s.h.vn !== s.h.la ? `<span class="vn"> · ${esc(s.h.vn)}</span>` : ''}</h3>` : '';
-    const jump = s.h ? ` data-jump="${esc(s.h.la)}"` : '';
+    const jump = s.h ? ` data-jump="${esc(s.h.la)}" data-en="${esc(s.h.en)}"` : '';
     out.push(s.la.length || s.vn.length
       ? `<section id="b${out.length}"${jump}${paired ? ' class="paired"' : ''}>${head}<div class="col la" lang="la">${col(s.la, 2)}</div><div class="col vn" lang="${L.htmlLang}">${col(s.vn, 3)}</div></section>`
       : `<section class="marker" id="b${out.length}"${jump}>${head}</section>`);
@@ -124,7 +125,7 @@ function sections(list, L) {
   for (const b of list) {
     if (b.slot) continue; // a place for the day's text in the Full Mass (rites/ambrosian-full.js)
     if (b.brk) { close(); continue; } // the Ordinary goes on after the day's text, under no heading
-    if (b.h) { close(); s = { h: { la: b.h.la, vn: vnOf(b.h) }, la: [], vn: [] }; continue; }
+    if (b.h) { close(); s = { h: { la: b.h.la, vn: vnOf(b.h), en: b.h.en ?? '' }, la: [], vn: [] }; continue; }
     s ??= { h: null, la: [], vn: [] };
     if (b.prayer) {
       // The Slavonic Mass: a part with no translation in the language chosen shows its Latin (lat), in grey.
@@ -188,6 +189,34 @@ async function withUse(body, parts, inner = false) {
   out.push(...after);
   if (inner) return out; // the borrowed Common's own pointer and rubric are not shown twice
   return [...body.slice(0, at), { rubric: { en: `The Mass from the Common follows (N.: the saint’s name)${own.some((b) => b.h) ? ', with this day’s own parts in their places' : ''}:` } }, ...out];
+}
+
+/** A service put together from other parts (the Sarum Office of a day: scripts/py/sarcomm/*.dsl, T lines): each
+ *  {take: {id, from, to}} becomes that part's blocks from the one that starts with `from` up to the one that starts
+ *  with `to` (not included; empty: to the end); `from` may be "anchor >> first words". A block's text is its heading,
+ *  its Latin or its rubric. */
+async function withTake(body, parts) {
+  if (!body.some((b) => b.take)) return body;
+  const got = new Map(), text = (b) => b.h?.la ?? b.prayer?.la ?? b.rubric?.en ?? '';
+  const load = (id) => {
+    if (!got.has(id)) {
+      const p = parts.find(([pid]) => pid === id);
+      got.set(id, Promise.resolve(typeof p?.[2] === 'function' ? p[2]() : p?.[2] ?? []).catch(() => []));
+    }
+    return got.get(id);
+  };
+  const out = [];
+  for (const b of body) {
+    if (!b.take) { out.push(b); continue; }
+    // "anchor >> first words": the first block with those words after the anchor (a day's own Lectio ii.).
+    const [anchor, from] = b.take.from.includes(' >> ') ? b.take.from.split(' >> ') : ['', b.take.from];
+    const src = await load(b.take.id), a = anchor ? src.findIndex((x) => text(x).startsWith(anchor)) : 0;
+    const i = a < 0 ? -1 : src.findIndex((x, k) => k >= a && text(x).startsWith(from));
+    if (i < 0) { out.push({ rubric: { en: `(${b.take.from}…: not found in this copy; check.)` } }); continue; }
+    const j = b.take.to ? src.findIndex((x, k) => k > i && text(x).startsWith(b.take.to)) : src.length;
+    out.push(...src.slice(i, j < 0 ? i + 1 : j));
+  }
+  return out;
 }
 
 /** A commemoration at Vespers, before the Conclusion: the saint's own first prayer (vesp-orat.json), else the first
@@ -293,6 +322,7 @@ export async function renderBook() {
     ? await part[2]().catch(() => [{ rubric: { en: 'This text could not be loaded. Check your connection.' } }]) : part[2];
   if (plan?.from) body = body.slice(plan.from);
   body = await withUse(body, ed.parts);
+  body = await withTake(body, ed.parts);
   if (plan?.orat) body = await withOrat(body, plan.orat);
   if (plan?.comm) body = await withComm(body, plan.comm, ed.parts);
   if (m === 'office' && state.bookRite === 'ambrosian' && dated(ed) && LITTLE.includes(part[0]) && VESPERS) {
@@ -342,4 +372,8 @@ export async function renderBook() {
   const jumps = [...$('text').querySelectorAll('section[data-jump]')].map((el) => [el.id, el.dataset.jump]);
   $('jump').innerHTML = `<option value="">${t('Jump to…')}</option>${jumps.map(([id, l]) => `<option value="${id}">${esc(l)}</option>`).join('')}`;
   $('jump').disabled = jumps.length < 2;
+  // The Sarum Office: the date opens the season's section at the day's own heading.
+  const en = [...$('text').querySelectorAll('section[data-jump]')].map((el) => el.dataset.en);
+  const at = plan?.seek && SEEK ? SEEK(jumps.map(([, l]) => l), plan.seek, en) : -1;
+  if (at >= 0) document.getElementById(jumps[at][0])?.scrollIntoView({ block: 'start' });
 }

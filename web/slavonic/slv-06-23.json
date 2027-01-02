@@ -1,0 +1,211 @@
+[
+{
+"h": {
+"la": "Pristup",
+"en": "Introit",
+"lat": "Introitus",
+"de": "Introitus",
+"fr": "Introït",
+"es": "Introito",
+"pt": "Intróito"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Se boj se, Zaharije, uslišana bist molitva tvoja: i žena tvoja Elisavta rodit tebe sina, i narečeši ime jemu Ivan: i budet veli prěd Gospodem: i Duhom Svetim naplnit se ošće iz črěva matere svojeje: i množi o rođstve jego vzradujut se. Gospodi, siloju tvojeju vazveselit se cěsar: i o spasenji tvojem vzradujet se zělo. ℣. Slava Otcu, i Sinu, i Duhu Svetomu. ℟. Jakože bě iskoni, i nině, i vsegda, i va věki věkov. Amen. Se boj se, Zaharije, uslišana bist molitva tvoja: i žena tvoja Elisavta rodit tebe sina, i narečeši ime jemu Ivan: i budet veli prěd Gospodem: i Duhom Svetim naplnit se ošće iz črěva matere svojeje: i množi o rođstve jego vzradujut se.",
+"lat": "Ne tímeas, Zacharía, exaudíta est orátio tua: et Elísabeth uxor tua páriet tibi fílium, et vocábis nomen ejus Joánnem: et erit magnus coram Dómino: et Spíritu Sancto replébitur adhuc ex útero matris suæ: et multi in nativitáte ejus gaudébunt. Dómine, in virtúte tua lætábitur rex: et super salutáre tuum exsultábit veheménter. ℣. Glória Patri, et Fílio, et Spirítui Sancto. ℟. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Ne tímeas, Zacharía, exaudíta est orátio tua: et Elísabeth uxor tua páriet tibi fílium, et vocábis nomen ejus Joánnem: et erit magnus coram Dómino: et Spíritu Sancto replébitur adhuc ex útero matris suæ: et multi in nativitáte ejus gaudébunt.",
+"en": "Do not be afraid, Zachary, your prayer has been heard, and your wife Elizabeth shall bear you a son, and you shall call his name John; and he shall be great before the Lord, and shall be filled with the Holy Spirit even from his mother’s womb; and many will rejoice at his birth. O Lord, in Your strength the king is glad; in Your victory how greatly he rejoices. ℣. Glory be to the Father, and to the Son, and to the Holy Ghost. ℟. As it was in the beginning, is now, and ever shall be, world without end. Amen. Do not be afraid, Zachary, your prayer has been heard, and your wife Elizabeth shall bear you a son, and you shall call his name John; and he shall be great before the Lord, and shall be filled with the Holy Spirit even from his mother’s womb; and many will rejoice at his birth.",
+"fr": "Ne crains point, Zacharie : car ta prière a été exaucée et ta femme Élisabeth enfantera un fils, auquel tu donneras le nom de Jean : il sera grand devant le Seigneur : et il sera rempli du Saint-Esprit dès le sein de sa mère : et beaucoup se réjouiront de sa naissance. Seigneur, le roi se réjouira dans votre force : et il tressaillira d’une vive allégresse, parce que vous l’aurez sauvé. ℣. Gloire au Père et au Fils, et au Saint-Esprit. ℟. Comme il était au commencement, maintenant et toujours,~ et dans les siècles des siècles. Ainsi soit-il. Ne crains point, Zacharie : car ta prière a été exaucée et ta femme Élisabeth enfantera un fils, auquel tu donneras le nom de Jean : il sera grand devant le Seigneur : et il sera rempli du Saint-Esprit dès le sein de sa mère : et beaucoup se réjouiront de sa naissance.",
+"es": "No temas, Zacarías, porque tu petición ha sido oída, y tu mujer Isabel te dará a luz un hijo, y lo llamarás Juan: será grande delante del Señor; y estará lleno del Espíritu Santo desde el vientre de su madre y muchos se regocijarán por su nacimiento. Señor, en tu fuerza se alegra el rey, y se llena de júbilo por tu salvación. ℣. Gloria al Padre, al Hijo, y al Espíritu Santo. ℟. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén. No temas, Zacarías, porque tu petición ha sido oída, y tu mujer Isabel te dará a luz un hijo, y lo llamarás Juan: será grande delante del Señor; y estará lleno del Espíritu Santo desde el vientre de su madre y muchos se regocijarán por su nacimiento.",
+"pt": "Não temas, Zacarias, pois a tua oração foi ouvida: Isabel, tua esposa, dará à luz um filho, a quem darás o nome de João. Ele será grande diante de Deus e cheio do Espírito Santo desde o seio de sua mãe. Muitos se regozijarão com seu nascimento. Senhor, alegrar-se-á o Rei com seu poder: e exultará com viva alegria, esperando a vossa salvação. ℣. Glória ao Pai, e ao Filho e ao Espírito Santo. ℟. Como era no princípio, agora e sempre, e por todos os séculos dos séculos. Amen. Não temas, Zacarias, pois a tua oração foi ouvida: Isabel, tua esposa, dará à luz um filho, a quem darás o nome de João. Ele será grande diante de Deus e cheio do Espírito Santo desde o seio de sua mãe. Muitos se regozijarão com seu nascimento."
+}
+},
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Podaj, molim te, vsemogi Bože, da čelad tvoja putem spasenja hodila bi: i, blaženago Ivana Predteče učenjem poslědujući, k tomu, jegože predreče, bespečalna da pridet, Gospodu našemu Isu-Hrstu Sinu tvojemu: Iže s toboju.",
+"lat": "Præsta, quǽsumus, omnípotens Deus: ut família tua per viam salútis incédat; et, beáti Joánnis Præcursóris hortaménta sectándo ad eum, quem prædíxit, secúra pervéniat, Dóminum nostrum Jesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Grant, we beseech You, almighty God, that Your household may walk in the way of salvation and, by following the counsels of blessed John the Herald, safely come to our Lord Jesus Christ, Your Son, Whom he foretold. Who livest and reignest with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen",
+"fr": "Præsta, quǽsumus, omnipotens Deus: ut familia tua per viam salútis incedat; et, beáti Joánnis Præcursóris hortaménta sectándo ad eum, quem prædíxit, secura perveniat, Dóminum nostrum Jesum Christum, Fílium tuum: Qui, étant Dieu, vit et règne avec vous dans l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Oh Dios omnipotente, haz, te rogamos, que tu pueblo vaya por la senda de la salvación, y que, siguiendo los consejos de tu Precursor San Juan, llegue seguro a Aquel a quién él anunció, Jesucristo, tu Hijo. Que vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Ó Deus omnipotente, Vos suplicamos, permiti que a vossa família caminhe sempre pela via da salvação, a fim de que, sendo fiel aos ensinos do B. João, o Precursor, consiga encontrar Aquele que ele anunciou: Que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, por todos os séculos dos séculos. ℟. Amen"
+}
+},
+{
+"h": {
+"la": "Čtenje",
+"en": "Epistle",
+"lat": "Lectio",
+"de": "Lesung",
+"fr": "Épître",
+"es": "Epístola",
+"pt": "Epístola"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "\nV oni dni: Bist slovo gospodrie ka mně, glagoje: Prěđe neže te sazdah v čreve poznah te: i prěđe neže izide ot ložesne, osvetih te, i proroka v Jeziceh postavih te. I rěh: A a a, Gospodi Bože: se, ne umeju glagolati, jako otroče az jesam. I reče Gospod ka mně: Ne mozi reći: Otroče jesam: jako ka vsěm, jamože te poslju, ideši: i vsa, jaže povelju tebe, glagolati vačneši. Ne boj se ot lica ih: jako s toboju az jesam, da izbavlju te, glagojet Gospod. I posla Gospod ruku svoju, i kosnu usta moja: i reče Gospod ka mně: Se dah slovesa moja v usta tvoja: se postavih te danas nad Jeziki, i nad cesarstvi, da istrgneši, i razoriši, i rastočiši, i razdrušiši, i saziđeši, i nasadiši: glagolet Gospod vsemogi.",
+"lat": "Léctio Jeremíæ Prophétæ\nIn diébus illis: Factum est verbum Dómini ad me, dicens: Priúsquam te formárem in útero, novi te: et ántequam exíres de vulva, sanctificári te, et prophétam in géntibus dedi te. Et dixi: A a a, Dómine Deus: ecce, néscio loqui, quia puer ego sum. Et dixit Dóminus ad me: Noli dícere: Puer sum; quóniam ad ómnia, quæ mittam te, ibis: et univérsa, quæcúmque mandávero tibi, lóqueris. Ne tímeas a fácie eórum: quia tecum ego sum, ut éruam te, dicit Dóminus. Et misit Dóminus manum suam, et tétigit os meum: et dixit Dóminus ad me: Ecce, dedi verba mea in ore tuo; ecce, constítui te hódie super gentes et super regna, ut evéllas, et déstruas et dispérdas et díssipes et ædífices et plantes: dicit Dóminus omnípotens.",
+"en": "Lesson from the book of Jeremias\nIn those days, the word of the Lord came to me thus: Before I formed you in the womb I knew you, before you were born I dedicated you, a prophet to the nations I appointed you. Ah, Lord God! I said, I know not how to speak; I am too young. But the Lord answered me, Say not, ‘I am too young.’ To whomever I send you, you shall go; whatever I command you, you shall speak. Have no fear before them, because I am with you to deliver you, says the Lord. Then the Lord extended His hand and touched my mouth, saying, See, I place My words in your mouth! This day I set you over nations and over kingdoms, to root up and to tear down, to destroy and to demolish, to build and to plant, says the Lord almighty.",
+"fr": "Lecture du Prophète Jérémie.\nEn ces jours-là, le Seigneur m’adressa là parole et me dit : Avant que je t’eusse formé dans les entrailles de ta mère, je t’ai connu ; avant que tu fusses sorti de son sein, je t’ai sanctifié, et je t’ai établi prophète parmi les nations. Je répondis Ah, ah, ah, Seigneur Dieu, je ne sais point parler, car je suis un enfant. Et le Seigneur me dit : Ne dis pas : Je suis un enfant ; car tu iras partout où je t’enverrai, et tu diras tout ce que je te commanderai. Ne les crains pas, car je suis avec toi pour te délivrer, dit le Seigneur. Alors le Seigneur étendit sa main et toucha ma bouche, et le Seigneur me dit : Voici que je mets mes paroles dans ta bouche ; voici que je t’établis aujourd’hui sur les nations et sur les royaumes, pour que tu arraches et que tu détruises, et pour que tu perdes, et pour que tu dissipes, et pour que tu bâtisses, et pour que tu plantes. Ainsi parle le Seigneur tout-puissant.",
+"es": "Lectura del profeta Jeremías\nEn aquellos días: El Señor me dirigió la palabra: «Antes de formarte en el vientre, te elegí; antes de que salieras del seno materno, te consagré: te constituí profeta de las naciones». Yo repuse: «¡Ay, Señor, Dios mío! Mira que no sé hablar, que solo soy un niño». El Señor me contestó: «No digas que eres un niño, pues irás adonde yo te envíe y dirás lo que yo te ordene. No les tengas miedo, que yo estoy contigo para librarte —oráculo del Señor—». El Señor extendió la mano, tocó mi boca y el Señor me dijo: «Voy a poner mis palabras en tu boca. Desde hoy te doy poder sobre pueblos y reinos para arrancar y arrasar, para destruir y demoler, para reedificar y plantar»: dice el Señor Omnipotente.",
+"pt": "Lição do Profeta Jeremias.\nNaquele dias, foi-me dirigida a palavra do Senhor, dizendo-me: «Antes de te formar no seio de tua mãe, já te conhecia; e antes de saíres dele, já te santificara e consagrara Profeta entre os povos». E eu disse: «Ah! ah! ah! Senhor Deus, não sei falar, pois sou menino!». Então o Senhor disse: «Não digas «sou menino»; pois tu irás junto de todos aqueles a quem te mandar, e dirás tudo quanto te ordenar. Não temas, pois, quando estiveres na presença deles, porque estarei contigo para te livrar», diz o Senhor. Depois o Senhor estendeu a sua mão e tocou com ela na minha boca. E o Senhor disse-me: «Eis que pus as minhas palavras na tua boca; e te estabeleci hoje sobre os povos e os reinos, para arrancares e destruíres, para plantares e edificares», diz o Senhor omnipotente."
+}
+},
+{
+"h": {
+"la": "Stepennaja",
+"en": "Gradual",
+"lat": "Graduale",
+"de": "Graduale",
+"fr": "Graduel",
+"es": "Gradual",
+"pt": "Gradual"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Bist člověk poslan ot Boga, jemuže bě ime Ivan. ℣. Sa priđe, da svědětelstvujet o světě, ugotovati Gospodevi ljudi svršeni.",
+"lat": "Fuit homo missus a Deo, cui nomen erat Joánnes. ℣. Hic venit, ut testimónium perhibéret de lúmine, paráre Dómino plebem perféctam.",
+"en": "There was a man, one sent from God, whose name was John. ℣. This man came to bear witness concerning the light, to prepare for the Lord a perfect people.",
+"fr": "Il y eut un homme envoyé de Dieu, dont le nom était Jean. ℣. Il vint pour rendre témoignage à la lumière et préparer au Seigneur un peuple parfait.",
+"es": "Hubo un hombre enviado por Dios, su nombre era Juan. ℣. Este vino para dar testimonio de la luz y para preparar un pueblo perfecto para el Señor.",
+"pt": "Foi enviado por Deus um homem que se chamava João. ℣. Ele veio para dar testemunho da luz e preparar um povo perfeito para o Senhor."
+}
+},
+{
+"h": {
+"la": "Evanǵelije",
+"en": "Gospel",
+"lat": "Evangelium",
+"de": "Evangelium",
+"fr": "Évangile",
+"es": "Evangelio",
+"pt": "Evangelho"
+},
+"small": true
+},
+{
+"rubric": {
+"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
+"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
+"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
+"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
+"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
+}
+},
+{
+"prayer": {
+"la": "Initium ++ sancti Evangélii secúndum Lucam\nFuit in diébus Heródis, regis Judææ, sacérdos quidam nómine Zacharías, de vice Abía, et uxor illíus de filiábus Aaron, et nomen ejus Elísabeth. Erant autem justi ambo ante Deum, incedéntes in ómnibus mandátis et justificatiónibus Dómini sine queréla, et non erat illis fílius, eo quod esset Elísabeth stérilis, et ambo processíssent in diébus suis. Factum est autem, cum sacerdótio fungerétur in órdine vicis suæ ante Deum, secúndum consuetúdinem sacerdótii, sorte éxiit, ut incénsum póneret, ingréssus in templum Dómini: et omnis multitúdo pópuli erat orans foris hora incénsi. Appáruit autem illi Angelus Dómini, stans a dextris altáris incénsi. Et Zacharias turbátus est, videns, et timor írruit super eum. Ait autem ad illum Angelus: Ne tímeas, Zacharía, quóniam exaudíta est deprecátio tua: et uxor tua Elísabeth páriet tibi fílium, et vocábis nomen ejus Joánnem: et erit gáudium tibi et exsultátio, et multi in nativitáte ejus gaudébunt: erit enim magnus coram Dómino: et vinum, et síceram non bibet, et Spíritu Sancto replébitur adhuc ex útero matris suæ: et multos filiórum Israël convértet ad Dóminum, Deum ipsórum: et ipse præcédet ante illum in spíritu et virtúte Elíæ: ut convértat corda patrum in fílios, et incrédulos ad prudéntiam justórum, paráre Dómino plebem perféctam.",
+"lat": "Initium ++ sancti Evangélii secúndum Lucam\nFuit in diébus Heródis, regis Judææ, sacérdos quidam nómine Zacharías, de vice Abía, et uxor illíus de filiábus Aaron, et nomen ejus Elísabeth. Erant autem justi ambo ante Deum, incedéntes in ómnibus mandátis et justificatiónibus Dómini sine queréla, et non erat illis fílius, eo quod esset Elísabeth stérilis, et ambo processíssent in diébus suis. Factum est autem, cum sacerdótio fungerétur in órdine vicis suæ ante Deum, secúndum consuetúdinem sacerdótii, sorte éxiit, ut incénsum póneret, ingréssus in templum Dómini: et omnis multitúdo pópuli erat orans foris hora incénsi. Appáruit autem illi Angelus Dómini, stans a dextris altáris incénsi. Et Zacharias turbátus est, videns, et timor írruit super eum. Ait autem ad illum Angelus: Ne tímeas, Zacharía, quóniam exaudíta est deprecátio tua: et uxor tua Elísabeth páriet tibi fílium, et vocábis nomen ejus Joánnem: et erit gáudium tibi et exsultátio, et multi in nativitáte ejus gaudébunt: erit enim magnus coram Dómino: et vinum, et síceram non bibet, et Spíritu Sancto replébitur adhuc ex útero matris suæ: et multos filiórum Israël convértet ad Dóminum, Deum ipsórum: et ipse præcédet ante illum in spíritu et virtúte Elíæ: ut convértat corda patrum in fílios, et incrédulos ad prudéntiam justórum, paráre Dómino plebem perféctam.",
+"en": "Continuation + of the Holy Gospel according to Luke\nIn the days of Herod, king of Judea, there was a certain priest named Zachary, of the course of Abia; and his wife was of the daughters of Aaron, and her name was Elizabeth. Both were just before God, walking blamelessly in all the commandments and ordinances of the Lord. But they had no son, for Elizabeth was barren, and they were both advanced in years. Now it came to pass, while he was officiating in the order of his course as priest before God, according to the custom of the priest’s office, that he was chosen by lot to enter the temple of the Lord to burn incense. And the whole multitude of the people were praying outside at the hour of incense. And there appeared to him an angel of the Lord, standing at the right of the altar of incense. And Zachary, seeing him, was troubled, and fear fell upon him. But the angel said to him, Do not be afraid, Zachary, for your petition has been heard, and your wife Elizabeth shall bear you a son and you shall call his name John. And you shall have joy and gladness, and many will rejoice at his birth. For he shall be great before the Lord; he shall drink no wine or strong drink, and shall be filled with the Holy Spirit even from his mother’s womb. And he shall bring back to the Lord their God many of the children of Israel, and he shall himself go before Him in the spirit and power of Elias, to turn the hearts of fathers to their children and the incredulous to the wisdom of the just; to prepare for the Lord a perfect people.",
+"fr": "Commencement ++ du saint Évangile selon saint Luc.\nAux jours d’Hérode, roi de Judée, il y avait un prêtre nommé Zacharie, de la classe d’Abia ; et sa femme était d’entre les filles d’Aaron, et s’appelait Élisabeth. Ils étaient tous deux justes devant Dieu marchant sans reproche dans tous les commandements et tous les préceptes du Seigneur. Et ils n’avaient pas d’enfant, parce qu’Élisabeth était stérile, et qu’ils étaient tous deux avancés en âge. Or il arriva, lorsqu’il accomplissait devant Dieu les fonctions du sacerdoce selon le rang de sa classe, qu’il lui échut par le sort, d’après la coutume établie entre les prêtres, d’entrer dans le temple du Seigneur pour y offrir l’encens. Et toute la multitude du peuple était dehors, en prière, à l’heure de l’encens. Et un ange du Seigneur lui apparut, se tenant debout à la droite de l’autel de l’encens. Zacharie fut troublé en le voyant, et la frayeur le saisit. Mais l’ange lui dit : Ne crains point, Zacharie, car ta prière a été exaucée, et ta femme Élisabeth t’enfantera un fils, auquel tu donneras le nom de Jean. II sera pour toi un sujet de joie et d’allégresse et beaucoup se réjouiront de sa naissance, car il sera grand devant le Seigneur. Il ne boira pas de vin ni de liqueur enivrante, et il sera rempli du Saint-Esprit dès le sein de sa mère ; et il convertira un grand nombre des enfants d’Israël au Seigneur ton Dieu. Et il marchera devant lui dans l’esprit et la vertu d’Élie, pour ramener les cœurs des pères vers leurs enfants, et les incrédules à la prudence des justes, de manière à préparer au Seigneur un peuple parfait.",
+"es": "Inicio + del santo Evangelio según San Lucas\nEn los días de Herodes, rey de Judea, había un sacerdote de nombre Zacarías, del turno de Abías, casado con una descendiente de Aarón, cuyo nombre era Isabel. Los dos eran justos ante Dios, y caminaban sin falta según los mandamientos y leyes del Señor. No tenían hijos, porque Isabel era estéril, y los dos eran de edad avanzada. Una vez que oficiaba delante de Dios con el grupo de su turno, según la costumbre de los sacerdotes, le tocó en suerte a él entrar en el santuario del Señor a ofrecer el incienso; la muchedumbre del pueblo estaba fuera rezando durante la ofrenda del incienso. Y se le apareció el ángel del Señor, de pie a la derecha del altar del incienso. Al verlo, Zacarías se sobresaltó y quedó sobrecogido de temor. Pero el ángel le dijo: «No temas, Zacarías, porque tu ruego ha sido escuchado: tu mujer Isabel te dará un hijo, y le pondrás por nombre Juan. Te llenarás de alegría y gozo, y muchos se alegrarán de su nacimiento. Pues será grande a los ojos del Señor: no beberá vino ni licor; estará lleno del Espíritu Santo ya en el vientre materno, y convertirá muchos hijos de Israel al Señor, su Dios. Irá delante del Señor, con el espíritu y poder de Elías, para convertir los corazones de los padres hacia los hijos, y a los desobedientes, a la sensatez de los justos, para preparar al Señor un pueblo bien dispuesto».",
+"pt": "Início ++ do santo Evangelho segundo S. Lucas.\nNo tempo em que Herodes reinava na Judeia, havia um sacerdote chamado Zacarias, da classe de Abias. Sua mulher era filha de Aarão e chamava-se Isabel. Ambos eram justos diante de Deus, cumprindo irrepreensivelmente todos os mandamentos e preceitos do Senhor. Não tinham filhos (pois Isabel era estéril); e ambos já estavam em idade avançada. Ora aconteceu que, enquanto Zacarias desempenhava as funções do seu ministério diante de Deus, na altura da sua classe, segundo o costume entre os sacerdotes, foi escolhido pela sorte para entrar no santuário do Senhor e oferecer aí o incenso. E quando era a hora própria do incenso, toda a multidão do povo estava fora em oração. Então, um Anjo do Senhor apareceu-lhe, estando de pé e à direita do altar do incenso. Logo que Zacarias o viu, ficou perturbado e cheio de temor. Mas o Anjo disse-lhe: «Não temas, Zacarias; pois a tua oração foi ouvida: tua mulher dará à luz um filho, ao qual chamarás João, e será para ti motivo de júbilo e de alegria, regozijando-se muitos com seu nascimento, pois será grande diante do Senhor; não beberá vinho, nem cidra e será cheio do Espírito Santo desde o seio de sua mãe. Ele converterá ao Senhor, seu Deus, muitos filhos de Israel e caminhará adiante d’Ele com o espírito e o poder de Elias para chamar os corações dos pais aos filhos e os rebeldes à prudência dos justos, e assim preparar para o Senhor um povo perfeito»."
+}
+},
+{
+"h": {
+"la": "Prinos",
+"en": "Offertory",
+"lat": "Offertorium",
+"de": "Offertorium",
+"fr": "Offertoire",
+"es": "Ofertorio",
+"pt": "Ofertório"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Slavoju i častju věnčal-i jesi: i postavil-i jesi nad děli ruku svojeju, Gospodi.",
+"lat": "Glória et honore coronásti eum: et constituísti eum super ópera mánuum tuárum, Dómine.",
+"en": "You crowned him with glory and honor. You have given him rule over the works of Your hands, O Lord.",
+"de": "Du hast ihn ein wenig geringer gemacht als die Engel, Su hast ihn mit Herrlichkeit und Ehre gekrönt und ihn über die Werke Deiner Hände gesetzt.",
+"fr": "Vous l’avez couronné de gloire et d’honneur, et vous l’avez établi sur les ouvrages de vos mains, Seigneur.",
+"es": "Lo coronaste de gloria y honor y lo constituiste sobre las obras de tus manos, Señor.",
+"pt": "Vós o coroastes, Senhor, com glória e com honras e lhe concedestes o domínio sobre as obras das vossas mãos."
+}
+},
+{
+"h": {
+"la": "Tajnaja",
+"en": "Secret",
+"lat": "Secreta",
+"de": "Stillgebet",
+"fr": "Secrète",
+"es": "Secreta",
+"pt": "Secreta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Dari, Gospodi, prineseni osveti: i, hodatajuću blaženomu Ivanu Krstitelju, šimi ni ot skvrn grěh naših očisti. Gospodem našim.",
+"lat": "Múnera, Dómine, obláta sanctífica: et, intercedénte beáto Joánne Baptista, nos per hæc a peccatórum nostrórum máculis emúnda. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Sanctify, O Lord, the gifts offered to You, and, by the intercession of Blessed John the Baptist, purify us by them from the stains of our sins. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Rendez saints, ô Seigneur, les dons qui vous sont offerts, et en égard à eux ainsi qu’à l’intercession du bienheureux Jean-Baptiste, purifiez-nous des taches de nos péchés. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Santifica, Señor, las ofrendas, y por ellas y por la intercesión de san Juan Bautista, límpianos de las manchas de nuestras culpas. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Santificai, Senhor os dons que Vos são oferecidos e pela intercessão do B. João Baptista fazei que nos purifiquem das manchas dos nossos pecados. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Pričešćenje",
+"en": "Communion",
+"lat": "Communio",
+"de": "Kommunion",
+"fr": "Communion",
+"es": "Comunión",
+"pt": "Comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Velja jest slava jego o spasenji tvojem: slavu i vellepotu vzložiši na-ri, Gospodi.",
+"lat": "Magna est glória ejus in salutári tuo: glóriam et magnum decórem impónes super eum, Dómine.",
+"en": "Great is his glory in Your victory; majesty and splendor You conferred upon him, O Lord.",
+"de": "Seine Herrlichkeit ist groß in deinem Heil; Herrlichkeit und große Schönheit sollst du auf ihn legen.",
+"fr": "Sa gloire est grande, grâce à votre salut, vous le couvrirez de gloire et d’un honneur immense, Seigneur.",
+"es": "Grande es su gloria en tu salvación: lo adornas con la gloria y gran decoro, Señor.",
+"pt": "Grande é, Senhor, a sua glória, graças à vossa protecção. Vós o rodeastes de glória e de magnificência."
+}
+},
+{
+"h": {
+"la": "Popričešćenje",
+"en": "Postcommunion",
+"lat": "Postcommunio",
+"de": "Schlussgebet",
+"fr": "Postcommunion",
+"es": "Poscomunión",
+"pt": "Pós-comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Blaženago Ivana Krstitelja, Gospodi, častnaja molitva da ni provedet: i, jegože greduća predreče, nam umilostivjena da isprosit, Gospoda našego Isu-Hrsta Sina tvojego: Iže s toboju.",
+"lat": "Beáti Joánnis Baptístæ nos, Dómine, præclára comitétur orátio: et, quem ventúrum esse prædíxit, poscat nobis fore placátum, Dóminum nostrum Jesum Christum, Fílium tuum: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "May the powerful prayer of blessed John the Baptist go with us, O Lord, and may he plead with our Lord Jesus Christ, Your Son, Whose coming he foretold, to be merciful unto us. Who livest and reignest with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen",
+"fr": "Que la prière puissante du Bienheureux Jean-Baptiste, ô Seigneur, s’unisse à la nôtre et qu’elle demande qu’il nous soit favorable, celui dont il a prédit la venue, notre Seigneur Jésus-Christ votre Fils, qui avec vous… Qui, étant Dieu, vit et règne avec vous dans l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Que la gloriosa oración de San Juan Bautista, acompañe, Señor, la nuestra, y aplaque a Aquel a quien anunció, Jesucristo, nuestro Señor, tu Hijo. Que vive y reina en unión del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Fazei, Senhor, que a insigne Oração do B. João Baptista acompanhe a nossa e que implore em nosso favor a misericórdia d’Aquele que ele profetizou: Que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, por todos os séculos dos séculos. ℟. Amen"
+}
+}
+]

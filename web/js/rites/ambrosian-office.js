@@ -13,7 +13,7 @@
 // of the Lord in this part of the book (Holy Cross, Visitation, Transfiguration, Exaltation of the Cross).
 // The other saints (Kalendarium Ambrosianum, ambrosian-kal.js) take their Common (pp. 443–500) on a weekday with no
 // Vespers of its own: the Common is chosen from the saint's title, and their proper parts are not here yet.
-import { easter, ambrosianMass } from './ambrosian-day.js';
+import { easter, ambrosianMass, josephDay } from './ambrosian-day.js';
 import { AMB_DAYS } from './ambrosian-days.js';
 import { KALENDAR_AMB_1954 } from './ambrosian-kal.js';
 
@@ -264,13 +264,3 @@ function keptAtMass(u, key) {
   return Array.isArray(want) ? m.id === want[0] && m.from === want[1] : m.id === want && !m.from;
 }
 
-/** The day St Joseph is kept: 19 March, or the Monday after when it is a Sunday from Septuagesima on, or the
- *  Monday after Low Sunday (the Tuesday, if the Annunciation is moved there too) when it falls in Holy Week. */
-function josephDay(y) {
-  const E = easter(y), t = utc(y, 3, 19), wd = new Date(t).getUTCDay();
-  if (t >= E - 7 * DAY && t <= E + 7 * DAY) {
-    const ann = utc(y, 3, 25);
-    return E + (ann >= E - 7 * DAY && ann <= E + 7 * DAY ? 9 : 8) * DAY;
-  }
-  return wd === 0 && t >= E - 63 * DAY ? t + DAY : t;
-}

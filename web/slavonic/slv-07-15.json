@@ -1,0 +1,54 @@
+[
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Bože, iže današni dan blaženago Enrika Ispovědnika svojego s visoti zemnago vladičastvja na cěsarstvo večnoje prenesal jesi: tebe priležno molim; da, jakože jemu, predvariv-i obiljem blagoděti svojeje, mirskaja vabjenja premoći dal jesi, tako stvoriši ni, jego podražanjem, šego mira laskanjem ukloniti se, i k tebe čistimi misalmi priti. Gospodem našim.",
+"lat": "Deus, qui hodiérna die beátum Henrícum Confessórem tuum e terréni cúlmine impérii ad regnum ætérnum transtulísti: te súpplices exorámus; ut, sicut illum, grátiæ tuæ ubertáte prævéntum, illécebras sǽculi superáre fecísti, ita nos fácias, ejus imitatióne, mundi hujus blandiménta vitáre, et ad te puris méntibus perveníre. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "O God, Who on this day took St. Henry, Your Confessor, to the everlasting kingdom from the throne of an earthly empire; we humbly beseech You, that as You enabled him, protected by the abundance of Your grace, to overcome the temptations of the world, so grant that we, in emulation of him, may shun the allurements of this world and come to You with pure hearts. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Ô Dieu, en ce jour, vous avez fait passer le bienheureux Henri, votre Confesseur, du sommet de l’empire de la terre au royaume du ciel : nous vous demandons en suppliant que, comme en le prévenant par l’abondance de votre grâce, vous l’avez fait triompher des attraits du siècle, vous nous fassiez aussi, à son imitation, éviter les séductions du monde et parvenir jusqu’à vous avec des cœurs purs. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Oh Dios, que en este día has hecho pasar a tu confesor san Enrique de las cimas del imperio de la tierra al reino eterno; te suplicamos que, así como a él por la abundancia de gracia, le has concedido sobreponerse a las delicias del siglo, así hagas que, a imitación suya, evitemos nosotros los halagos de esta vida, y lleguemos a ti, con el alma pura. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Ó Deus que neste dia fizestes passar o nosso confessor S. Henrique de um trono da terra ao reino dos céus, nós Vos pedimos humildemente, que, como preservando-o pela abundância de nossa graça Vós o fizestes triunfar dos atractivos do século, assim também fazei-nos, à sua imitação, evitar as seduções do mundo e chegar até a Vós com os corações puros. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Pričešćenje",
+"en": "Communion",
+"lat": "Communio",
+"de": "Kommunion",
+"fr": "Communion",
+"es": "Comunión",
+"pt": "Comunhão"
+},
+"small": true
+},
+{
+"rubric": {
+"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
+"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
+"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
+"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
+"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
+}
+},
+{
+"prayer": {
+"la": "Beátus servus, quem, cum vénerit dóminus, invénerit vigilántem: amen, dico vobis, super ómnia bona sua constítuet eum. (Allelúja.)",
+"lat": "Beátus servus, quem, cum vénerit dóminus, invénerit vigilántem: amen, dico vobis, super ómnia bona sua constítuet eum. (Allelúja.)",
+"en": "Blessed is that servant whom his master, when he comes, shall find watching. Amen I say to you, he will set him over all his goods. (Alleluia.)",
+"fr": "Heureux le serviteur que son maître, à son arrivée, trouvera veillant : en vérité je vous le dis, il l’établira sur tous ses biens. (Alléluia.)",
+"es": "Dichoso el siervo a quien cuando venga su Señor lo halle velando; en verdad os digo que le encomendará el gobierno de todos sus bienes. (Alleluia.)"
+}
+}
+]

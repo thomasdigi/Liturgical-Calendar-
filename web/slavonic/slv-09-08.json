@@ -1,0 +1,167 @@
+[
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Rabom svoim, molim te, Gospodi, nebesnije blagoděti dar ušćedri: da, imže blaženije Děvi rođenje bist spasenju začelo, Rođstva jeje obetni prazdnik mira podast vzrašćenje. Gospodem našim.",
+"lat": "Fámulis tuis, quǽsumus, Dómine, cœléstis grátiæ munus impertíre: ut, quibus beátæ Vírginis partus éxstitit salútis exórdium; Nativitátis ejus votíva sollémnitas pacis tríbuat increméntum. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Bestow upon Your servants, we beseech You, O Lord, the gift of heavenly grace, that, as the child-bearing of the Blessed Virgin stood for the beginning of our salvation, so may the solemn feast of her Nativity bring about an increase of peace. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"de": "Gewähre deinen Dienern, wir bitten dich, o Herr, als Geschenk die himmlische Gnade, damit, gleichwie die selige Jungfrau auf Grund der Geburt ihres Kindes die Einleitung zur Erlösung gewesen ist, so auch das uns willkommene Fest ihrer Geburt uns Zuwachs an Frieden bringe. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Seigneur, nous vous prions d’accorder à vos serviteurs le don de la grâce céleste ; et, comme l’enfantement de la bienheureuse Vierge a été le principe de leur salut, qu’ainsi la pieuse solennité de sa Nativité leur procure un accroissement de paix. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Suplicámoste, Señor, concedas a tus siervos el don de la gracia celestial, a fin de que la fiesta de la Natividad de la Sma. Virgen María, de aumento de paz a aquellos para quienes su parto fué el principio de la salvación. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Senhor, Vos suplicamos, concedei aos vossos servos o dom da graça celestial; e, como o parto da B. Virgem foi o início da salvação, permiti que a piedosa solenidade da Natividade lhes proporcione aumento de paz. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Čtenje",
+"en": "Epistle",
+"lat": "Lectio",
+"de": "Lesung",
+"fr": "Épître",
+"es": "Epístola",
+"pt": "Epístola"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "\njospod steža me v začelo putij svoih, prěđe daže ni čtože ne stvori ot iskoni. Ot věka osnovana jesam, i ot drevnih, prěđe daže zemla ne bist. Ne ošće běahu bezdni, i az juže beh začeta: ni ošće istočnici vodnii istekli běahu: ni ošće gori težkim bremenem postavleni běahu: prěđe hlm az rađah se: ošće ne stvoril běaše zemle, ni rek, ni stožaj vsejenije zem|e. Jegda gotovaše nebesa, tu beh: jegda resnim zakonom i okrišjem oblagaše bezdni; jegda vzduhi utvrđevaše vispr, i meraše istočniki vodni je: jegda okruževaše morju konce jego, i zakon polagaše vodam, da bi ne prešli krai svoih: jegda postavlaše osnovan ja zemji. S nim beh vsa slagajući: i naslađah se po vse dni, igrajući se prěd nim va vsakoje vrěme: igrajući se va vselenej zemje: i raskoši moje biti sa sini človečaskimi. Nině ubo, čeda, poslušajte me: blaženi hranećii puti moje. Slišite naučenje, i budete mudri, i ne otvrzete jego. Blažen člověk, iže slišit me, i iže bdit na prazeh moih vse dni, i hranit podboje vrat moih. Iže me obrećet, obrećet život i počrpet spasenje ot Gospoda.",
+"lat": "Léctio libri Sapiéntiæ\nDóminus possedit me in inítio viárum suárum, ántequam quidquam fáceret a princípio. Ab ætérno ordináta sum, et ex antíquis, ántequam terra fíeret. Nondum erant abýssi, et ego jam concépta eram: necdum fontes aquárum erúperant: necdum montes gravi mole constíterant: ante colles ego parturiébar: adhuc terram non fécerat et flúmina et cárdines orbis terræ. Quando præparábat cœlos, áderam: quando certa lege et gyro vallábat abýssos: quando æthera firmábat sursum et librábat fontes aquárum: quando circúmdabat mari términum suum et legem ponébat aquis, ne transírent fines suos: quando appendébat fundaménta terræ. Cum eo eram cuncta compónens: et delectábar per síngulos dies, ludens coram eo omni témpore: ludens in orbe terrárum: et delíciæ meæ esse cum filiis hóminum. Nunc ergo, filii, audíte me: Beáti, qui custódiunt vias meas. Audíte disciplínam, et estóte sapiéntes, et nolíte abjícere eam. Beátus homo, qui audit me et qui vígilat ad fores meas cotídie, et obsérvat ad postes óstii mei. Qui me invénerit, invéniet vitam et háuriet salútem a Dómino.",
+"en": "Lesson from the book of Proverbs\nThe Lord begot me, the firstborn of His ways, the forerunner of His prodigies of long ago; from of old I was poured forth, at the first, before the earth. When there were not depths I was brought forth, when there were not fountains or springs of water; before the mountains were settled into place, before the hills, I was brought forth; while as yet the earth and the fields were not made, nor the first clods of the world. When He established the heavens I was there, when He marked out the vault over the face of the deep; when He made firm the skies above, and poised the fountains of waters; when He set for the sea its limit, so that the waters should not transgress His command; when He fixed fast the foundations of the earth, then was I beside Him as His craftsman, and I was His delight day by day, playing before Him all the while, playing on the surface of His earth and I found delight in the sons of men. So now, O children, listen to me; happy those who keep my ways. Hear instruction, and be wise, and refuse it not. Happy the man who obeys me, watching daily at my gates, waiting at my doorsteps; for he who finds me finds life, and wins favor from the Lord.",
+"fr": "Lecture du livre de la Sagesse.\nLe Seigneur m’a possédée au commencement de ses voies, avant de faire quoi que ce soit, dès le principe. J’ai été établie dès l’éternité, et dès les temps anciens, avant que la terre fût créée. Les abîmes n’étaient pas encore, et déjà j’étais conçue ; les sources des eaux n’avaient pas encore jailli ; les montagnes ne s’étaient pas encore dressées avec leur pesante masse ; j’étais enfantée avant les collines. Il n’avait pas encore fait la terre, ni les fleuves, ni les bases du globe terrestre. Lorsqu’il préparait les cieux, j’étais là ; lorsqu’il environnait les abîmes de leurs bornes, par une loi inviolable ; lorsqu’il affermissait l’air dans les régions supérieures, et qu’il équilibrait les sources des eaux ; lorsqu’il entourait la mer de ses limites, et qu’il imposait une loi aux eaux, pour qu’elles ne franchissent point leurs bornes, lorsqu’il posait les fondements de la terre, j’étais avec lui, réglant toutes choses, et j’étais chaque jour dans les délices, me jouant sans cesse devant lui, me jouant sur le globe de la terre, et mes délices sont d’être avec les enfants des hommes. Maintenant donc, mes fils, écoutez-moi : Heureux ceux qui gardent mes voies. Ecoutez mes instructions et soyez sages, et ne les rejetez pas. Heureux l’homme qui m’écoute, et qui veille tous les jours à ma porte, et qui se tient à la porte de ma maison. Celui qui me trouvera, trouvera la vie, et puisera le salut dans le Seigneur.",
+"es": "Lectura del libro de los Proverbios\nEl Señor me poseyó desde el principio de sus obras desde el comienzo antes que criase cosa alguna. Desde la eternidad tengo el principado de todas las cosas y desde antiguo antes que la tierra fuese hecha. Aún no existían los abismos, y yo estaba ya concebida: aún no habían brotado las fuentes de las aguas: aún no estaban asentados los montes sobre su pesada masa: aún no había collados, cuando yo había ya nacido: aún no había hecho Él la tierra, ni los ríos, ni los polos de la redonda tierra. Cuando Él preparaba los cielos, estaba yo presente: cuando con ley cierta amurallaba los abismos dentro de sus riberas: cuando afirmaba en lo alto la región etérea, y domaba a las fuentes de las aguas: cuando circunscribía al mar en su término, y ponía ley a las aguas para que no pasasen sus límites: cuando asentaba los cimientos de la tierra, con Él estaba yo concertándolo todo: y me deleitaba cada día regocijándome en su presencia en todo tiempo; holgándome en el globo de la tierra, y mis delicias eran estar con los hijos de los hombres. Ahora, pues, hijos, oídme: Dichoso el hombre que me oye y que vela a mis puertas cada día, y está de acecho en los postigos de mi puerta. Quien me hallare, hallará la vida y alcanzará del Señor la salvación.",
+"pt": "Lição do Livro da Sabedoria.\nO Senhor possuiu-me desde o princípio das suas vias e ainda antes de criar qualquer cousa, no Princípio, antes da origem da terra. Quando fui concebida, ainda não existiam os abysmos; ainda as fontes não brotavam águas; nem as montanhas se erguiam sobre as suas pesadas massas; nem existiam as colinas. Já eu tinha sido dada à luz, e ainda Ele não havia criado nem a terra, nem os rios, nem os primeiros elementos do globo terrestre! Quando Ele preparava os céus, já eu lá estava; quando Ele cercava os abysmos, sujeitando-os a uma lei certa; quando Ele segurava as nuvens no alto; quando regulava as fontes das águas; quando fixava ao mar os seus limites para que as águas não invadissem a terra; quando lançava as bases da terra: já eu estava lá com Ele, regulando todas estas cousas, regozijando-me em cada dia, gozando continuamente a sua companhia, alegrando-me no globo da terra e deliciando-me em estar com os filhos dos homens. E agora, meus filhos, escutai-me: Bem-aventurados aqueles que transitam pelas minhas vias. Atendei às instruções, para que sejais prudentes. Não as rejeiteis. Bem-aventurado o homem que me escuta; que vigia continuamente às minhas portas; e que está sempre pronto à sua entrada. Aquele que me tiver achado, terá achado a vida e gozará a salvação do Senhor."
+}
+},
+{
+"h": {
+"la": "Stepennaja",
+"en": "Gradual",
+"lat": "Graduale",
+"de": "Graduale",
+"fr": "Graduel",
+"es": "Gradual",
+"pt": "Gradual"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Blagoslovjena i častna jesi, Děvo Marije: jaže bez poroka čistoti, obrěte se mati Spasitelja. ℣. Děvo Bogorodice, jegože vas mir ne objemlet, va tvojej se utrobě zatvori, biv člověk.",
+"lat": "Benedícta et venerábilis es, Virgo María: quæ sine tactu pudóris invénta es Mater Salvatóris. ℣. Virgo, Dei Génetrix, quem totus non capit orbis, in tua se clausit víscera factus homo. Allelúja, allelúja. ℣. Felix es, sacra Virgo María, et omni laude digníssima: quia ex te ortus est sol justítiæ, Christus, Deus noster. Allelúja.",
+"en": "Blessed and venerable are you, O Virgin Mary, who, without spot to your maidenhood, were made the Mother of the Saviour. ℣. O Virgin, Mother of God, He Whom the whole world cannot contain, enclosed Himself in your womb, becoming Man. Alleluia, alleluia. ℣. Happy are you, O Holy Virgin Mary, and most worthy of all high praise; for out of you has risen the sun of justice, Christ our God. Alleluia.",
+"fr": "Vous êtes bénie et digne de vénération, Vierge Marie, qui avez été mère du Sauveur, sans que votre pureté ait subi d’atteinte. ℣. Vierge, Mère de Dieu, Celui que tout l’univers ne peut contenir, s’est enfermé dans votre sein en se faisant homme. Alléluia, alléluia. ℣. Vous êtes heureuse, sainte Vierge Marie, et tout à fait digne de louange, car de vous est sorti le soleil de justice, le Christ notre Dieu. Alléluia.",
+"es": "Bendita y venerable eres, Virgen María; que sin menoscabo de tu virginidad, eres Madre del Salvador. ℣. Virgen Madre de Dios, el que no cabe en todo el orbe, se ha encerrado haciéndose hombre en tu seno. Aleluya, aleluya. ℣. Feliz y digan de toda alabanza eres tú, Virgen Sagrada María, pues de ti nació el sol de justicia, Cristo, Dios nuestro. Aleluya.",
+"pt": "Bendita e venerável sois, ó Virgem Maria, que fostes Mãe do Salvador sem a vossa pureza sofrer a mais leve mancha. ℣. Ó Virgem, Mãe de Deus, Aquele a quem todo o universo é incapaz de conter, esteve encerrado no vosso seio, quando se fez homem. Aleluia, aleluia. ℣. Bem-aventurada sois, ó santa Virgem Maria: e digna de todos os louvores, pois de vós nasceu o sol da justiça, Cristo, nosso Deus. Aleluia."
+}
+},
+{
+"h": {
+"la": "Evanǵelije",
+"en": "Gospel",
+"lat": "Evangelium",
+"de": "Evangelium",
+"fr": "Évangile",
+"es": "Evangelio",
+"pt": "Evangelho"
+},
+"small": true
+},
+{
+"rubric": {
+"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
+"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
+"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
+"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
+"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
+}
+},
+{
+"prayer": {
+"la": "Initium ++ sancti Evangélii secúndum Matthǽum\nLiber generatiónis Jesu Christi, fílii David, fílii Abraham. Abraham génuit Isaac. Isaac autem génuit Jacob. Jacob autem génuit Judam et fratres ejus. Judas autem génuit Phares et Zaram de Thamar. Phares autem génuit Esron. Esron autem génuit Aram. Aram autem génuit Amínadab. Amínadab autem génuit Naásson. Naásson autem génuit Salmon. Salmon autem génuit Booz de Rahab. Booz autem génuit Obed ex Ruth. Obed autem génuit Jesse. Jesse autem génuit David regem. David autem rex génuit Salomónem ex ea, quæ fuit Uriæ. Sálomon autem génuit Róboam. Róboam autem génuit Abíam. Abías autem génuit Asa. Asa autem génuit Jósaphat. Jósaphat autem génuit Joram. Joram autem génuit Ozíam. Ozías autem génuit Jóatham. Jóatham autem génuit Achaz. Achaz autem génuit Ezechíam. Ezechías autem génuit Manássen. Manásses autem génuit Amon. Amon autem génuit Josíam. Josías autem génuit Jechoníam et fratres ejus in transmigratióne Babylónis. Et post transmigratiónem Babylónis: Jechonías génuit Saláthiel. Saláthiel autem génuit Zoróbabel. Zoróbabel autem génuit Abiud. Abiud autem génuit Elíacim. Elíacim autem génuit Azor. Azor autem génuit Sadoc. Sadoc autem génuit Achim. Achim autem génuit Eliud. Eliud autem génuit Eleázar. Eleázar autem génuit Mathan. Mathan autem génuit Jacob. Jacob autem génuit Joseph, virum Maríæ, de qua natus est Jesus, qui vocátur Christus.",
+"lat": "Initium ++ sancti Evangélii secúndum Matthǽum\nLiber generatiónis Jesu Christi, fílii David, fílii Abraham. Abraham génuit Isaac. Isaac autem génuit Jacob. Jacob autem génuit Judam et fratres ejus. Judas autem génuit Phares et Zaram de Thamar. Phares autem génuit Esron. Esron autem génuit Aram. Aram autem génuit Amínadab. Amínadab autem génuit Naásson. Naásson autem génuit Salmon. Salmon autem génuit Booz de Rahab. Booz autem génuit Obed ex Ruth. Obed autem génuit Jesse. Jesse autem génuit David regem. David autem rex génuit Salomónem ex ea, quæ fuit Uriæ. Sálomon autem génuit Róboam. Róboam autem génuit Abíam. Abías autem génuit Asa. Asa autem génuit Jósaphat. Jósaphat autem génuit Joram. Joram autem génuit Ozíam. Ozías autem génuit Jóatham. Jóatham autem génuit Achaz. Achaz autem génuit Ezechíam. Ezechías autem génuit Manássen. Manásses autem génuit Amon. Amon autem génuit Josíam. Josías autem génuit Jechoníam et fratres ejus in transmigratióne Babylónis. Et post transmigratiónem Babylónis: Jechonías génuit Saláthiel. Saláthiel autem génuit Zoróbabel. Zoróbabel autem génuit Abiud. Abiud autem génuit Elíacim. Elíacim autem génuit Azor. Azor autem génuit Sadoc. Sadoc autem génuit Achim. Achim autem génuit Eliud. Eliud autem génuit Eleázar. Eleázar autem génuit Mathan. Mathan autem génuit Jacob. Jacob autem génuit Joseph, virum Maríæ, de qua natus est Jesus, qui vocátur Christus.",
+"en": "Continuation + of the Holy Gospel according to Matthew\nThe book of the origins of Jesus Christ, the Son of David, the son of Abraham. Abraham begot Isaac, Isaac begot Jacob, Jacob begot Judas and his brethren. Judas begot Phares and Zara of Thamar, Phares begot Esron, Esron begot Aram. And Aram begot Aminadab, Aminadab begot Naasson, Naasson begot Salmon. Salmon begot Booz of Rahab. Booz begot Obed of Ruth, Obed begot Jesse, Jesse begot David the king. And David the king begot Solomon of the former wife of Urias. Solomon begot Roboam, Roboam begot Abia, Abia begot Asa. And Asa begot Josaphat, Josaphat begot Joram, Joram begot Ozias. And Ozias begot Joatham, Joatham begot Achaz, Achaz begot Ezechias. And Ezechias begot Manasses, Manasses begot Amon, Amon begot Josias. And Josias begot Jechonias and his brethren at the time of the carrying away to Babylon. And after the carrying away to Babylon Jechonias begot Salathiel, Salathiel begot Zorobabel. And Zorobabel begot Abiud, Abiud begot Eliachim, Eliachim begot Azor. And Azor begot Sadoc, Sadoc begot Achim, Achim, begot Eliud. And Eliud begot Eleazar, Eleazar begot Matthan, Matthan begot Jacob. And Jacob begot Joseph, the husband of Mary, and of her was born Jesus Who is called Christ.",
+"fr": "Commencement ++ du saint Évangile selon saint Matthieu.\nGénéalogie de Jésus-Christ, fils de David, fils d’Abraham. Abraham engendra Isaac ; Isaac engendra Jacob ; Jacob engendra Juda et ses frères ; Juda, de Thamar, engendra Pharès et Zara ; Phares engendra Esrom ; Esrom engendra Aram ; Aram engendra Aminadab ; Aminadab engendra Naasson ; Naasson engendra Salmon ; Salmon, de Rahab, engendra Booz ; Booz, de Ruth, engendra Obed ; Obed engendra Jessé ; Jessé engendra le roi David. David engendra Salomon de la femme d’Urie ; Salomon engendra Roboam ; Roboam engendra Abia ; Abia engendra Asa ; Asa engendra Josaphat ; Josaphat engendra Joram ; Joram engendra Ozias ; Ozias engendra Joatham ; Joatham engendra Achaz ; Achaz engendra Ezéchias ; Ezéchias engendra Manassé ; Manassé engendra Amon ; Amon engendra Josias ; Josias engendra Jéchonias et ses frères, au temps de la déportation à Babylone. Après la déportation à Babylone, Jéchonias engendra Salathiel ; Salatheil engendra Zorobabel ; Zorobabel engendra Abioud ; Abioud engendra Eliacim ; Eliacim engendra Azor ; Azor engendra Sadoc ; Sadoc engendra Achim ; Achim engendra Elioud ; Elioud engendra Eléazar ; Eléazar engendra Matthan ; Matthan engendra Jacob ; Jacob engendra Joseph l’époux de Marie, de laquelle est né Jésus, qu’on appelle Christ.",
+"es": "Lectura ++ del Santo Evangelio según San Mateo\nGenealogía de Jesucristo, hijo de David, hijo de Abrahán, Abrahán engendró a Isaac. Isaac engendró a Jacob, Jacob engendró a Judas y a sus hermanos. Judas engendró de Tamar a Fares y a Zaran. Fares engendró a Esrón. Esrón engendró a Arán. Arán engendró a Aminadab. Aminadab engendró a Naasón. Naasón engendró a Salmón. Salmón engendró de Raaab a Booz. Booz engendró de Rut a Obed. Obed engendró a Jesé. Jesé engendró al rey David. El rey David engendró a Salomón, de la que fué mujer de Urías. Salomón engendró a Roboán, Roboán engendró a Abías. Abías engendró a Asá. Asá engendró a Josafat. Josafat engendró a Jorán. Jorán engendró a Ozías, Ozías engendró a Joatán. Joatán engendró a Acaz. Acaz engendró a Ezequías. Ezequías engendró a Manasés, Manasés engendró a Amón, Amón engendró a Josías. Josías engendró a Jeconías y a sus hermanos cuando la deportación de los judíos a Babilonia. Y después de la deportación a Babilonia, Jeconías engendró a Salatiel. Salatiel engendró a Zorobabel. Zorobabel engendró a Abiud. Abiud engendró a Eliaquín, Eliaquín engendró a Azor. Azor engendró a Sadoc. Sadoc engendró a Aquín. Aquín engendró a Eliud. Eliud engendró a Eleazar. Eleazar engendró a Matán. Matán engendró a Jacob. Jacob engendró a José el esposo de María, de la cual nació Jesús, a quien llamamos el Cristo.",
+"pt": "Início ++ do santo Evangelho segundo S. Mateus.\nLivro da geração de Jesus Cristo, filho de David, filho de Abraão. Abraão gerou Isaque. Isaque gerou Jacob. Jacob gerou Judas e seus irmãos. Judas gerou Fares e Zarão de Tamar. Fares gerou Esron. Esron gerou Aarão. Aarão gerou Aminadabe. Aminadabe gerou Naássão. Naássão gerou Salmão. Salmão gerou Booz de Raabe. Booz gerou Obede de Rute. Obede gerou Jesse. Jesse gerou o Rei David. David gerou Salomão daquela que fora mulher de Urias. Salomão gerou Roboão. Roboão gerou Abias. Abias gerou Asa. Asa gerou Josafá. Josafá gerou Jorão. Jorão gerou Ozias. Ozias gerou Joatão. Joatão gerou Acás. Acás gerou Ezequias. Ezequias gerou Manasses. Manasses gerou Amão. Amão gerou Josias. Josias gerou Jeconias e os seus irmãos, na deportação da Babilónia. E depois da deportação da Babilónia Jeconias gerou Salátiel. Salátiel gerou Zoróbabel. Zoróbabel gerou Abiude. Abiude gerou Eliacim. Eliacim gerou Azor. Azor gerou Sadoc. Sadoc gerou Aquim. Aquim gerou Éliude. Éliude gerou Eleazar. Eleazar gerou Matam. Matam gerou Jacob. E Jacob gerou José, esposo de Maria, da qual nasceu Jesus, que é chamado Cristo."
+}
+},
+{
+"h": {
+"la": "Prinos",
+"en": "Offertory",
+"lat": "Offertorium",
+"de": "Offertorium",
+"fr": "Offertoire",
+"es": "Ofertorio",
+"pt": "Ofertório"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Blažena jesi, Děvo Marije, jaže nosila jesi sazdateja vsěh: rodila jesi stvoršago te, i va věki prebivaješi devoju.",
+"lat": "Beáta es, Virgo María, quæ ómnium portásti Creatórem: genuísti qui te fecit, et in ætérnum pérmanes Virgo. (Allelúja.)",
+"en": "Blessed art thou, O Virgin Mary, who didst bear the Creator of all things, thou didst bring forth Him who made thee, and remainest a virgin forever. (Alleluia.)",
+"de": "Selig bist du, Jungfrau Maria, die du den Schöpfer aller Dinge getragen hast; du hast geboren, der dich erschaffen hat, und bleibst Jungfrau in Ewigkeit. (Alleluja.)",
+"fr": "Vous êtes bienheureuse, Vierge Marie, qui avez porté le Créateur de toutes choses ; vous avez enfanté celui qui vous a créée, et vous demeurez à jamais Vierge.",
+"es": "Santa eres tú, Virgen María, que llevaste en tu seno al Creador: engendraste a la que te creó y permaneces Virgen para siempre. (Aleluya.)",
+"pt": "Bem-aventurada sois, ó Virgem Maria, pois trouxestes no vosso seio o Criador de todas as cousas. Gerastes Aquele que vos criou: e permaneceis eternamente Virgem."
+}
+},
+{
+"h": {
+"la": "Tajnaja",
+"en": "Secret",
+"lat": "Secreta",
+"de": "Stillgebet",
+"fr": "Secrète",
+"es": "Secreta",
+"pt": "Secreta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Jedinočedago tvojego, Gospodi, nam pomozi človekoljubje: da, iže rod se ot Děvi, maternju celost ne umali, na osveti, v prazdnik jeje Rođstva, ot naših nečistot svlek ni, prinošenje naše tebe stvorit prijetno Isu-Hrst Gospod naš: Iže s toboju.",
+"lat": "Unigéniti tui, Dómine, nobis succúrrat humánitas: ut, qui natus de Vírgine, matris integritátem non mínuit, sed sacrávit; in Nativitátis ejus sollémniis, nostris nos piáculis éxuens, oblatiónem nostram tibi fáciat accéptam Jesus Christus, Dóminus noster: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "May the humanity of Your only-begotten Son help us, O Lord, as He, Who, born of a virgin did not lessen but consecrated the purity of His mother, so, on the festival of her Nativity may Jesus Christ, our Lord, free us from our sins and render our sacrifice acceptable to You. Who livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end. ℟. Amen",
+"fr": "Qu’elle nous porte secours, Seigneur, la bonté de votre Fils unique, qui né d’une Vierge, n’a point altéré l’intégrité de sa mere mais l’a consacrée, afin que nous purifiant de nos fautes en la solennité de sa Nativité, il vous rende notre oblation agréable, lui Jésus-Christ Notre-Seigneur : Qui, étant Dieu, vit et règne avec vous dans l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Socórranos, Señor, la humanidad de tu Unigénito, a fin de que, ya que nacido de una Virgen no mermó la integridad de su Madre, sino que la hizo más santa; purificándonos de nuestras culpas en la solemnidad de su Natividad, hágate aceptable nuestra oblación Jesucristo nuestro Señor. Tú que vives y reinas con el Padre en la unidad del Espíritu Santo y eres Dios por los siglos de los siglos. ℟. Amén.",
+"pt": "Que a humanidade do vosso Filho Unigénito, Senhor, nos socorra; e, assim como Ele, nascendo de uma Virgem, não alterou a pureza de sua mãe mas antes a consagrou, assim também, neste dia solene da sua Natividade, desonerando-nos Nosso Senhor Jesus Cristo das nossas faltas, Vos torne agradável à nossa oferta. Vós que, sendo Deus, viveis e reinais com Deus Pai na unidade do Espírito Santo, por todos os séculos dos séculos. ℟. Amen"
+}
+},
+{
+"h": {
+"la": "Popričešćenje",
+"en": "Postcommunion",
+"lat": "Postcommunio",
+"de": "Schlussgebet",
+"fr": "Postcommunion",
+"es": "Poscomunión",
+"pt": "Pós-comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Prijehom, Gospodi, tržastva obhodnago obětnije svetbi: podaj, molim te; da nam i vrěmennago života podadet cělbi, i věčnago. Gospodem našim.",
+"lat": "Súmpsimus, Dómine, celebritátis ánnuæ votíva sacraménta: præsta, quǽsumus; ut et temporális vitæ nobis remédia prǽbeant et ætérnæ. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "O Lord, in celebration of this yearly feast, we have partaken of the sacrament: grant, we beseech You, that it may give us help for life on earth and for life everlasting. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Nous avons reçu, Seigneur, les choses saintes qui vous sont offertes en cette solennité annuelle, faites, nous vous en supplions, qu’elles nous donnent les remèdes spirituels utiles à la vie temporelle et conduisant à la vie éternelle. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Habiendo recibido, los sacramentos en la celebración de esta solemnidad anual; haz, Señor, que sean remedio para vida presente y futura. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Recebemos, Senhor, os mystérios que Vos são apresentados nesta festa anual; e dignai-Vos permitir, Vos suplicamos, que nos sirvam de remédio durante o tempo presente e na eternidade. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+}
+]

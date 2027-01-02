@@ -1,0 +1,64 @@
+[
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Bože, iže črěz preslavnuju Mater Sina svojego, izbaviti hotej verniki Hrstovi ot vlasti poganskije, novim isčedjem Crkav svoju umnožiti izvolel jesi: podaj, molim te; da. juže blagočastno počitajem nastavnicu tolikago děla, toje utežanji i hodatajstvom takođe ot vsěh grěh i ot dijavolskago plena izbavim se. Těmđe Gospodem.",
+"lat": "Deus, qui per gloriosíssimam Fílii tui Matrem, ad liberandos Christi fidéles a potestáte paganórum, nova Ecclésiam tuam prole amplificáre dignátus es: præsta, quǽsumus; ut, quam pie venerámur tanti óperis institutrícem, ejus páriter méritis et intercessióne, a peccátis ómnibus et captivitáte dæmonis liberémur. Per eúndem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "O God, Who for the deliverance of Christians from the power of the pagans, graciously willed to enrich Your Church by a new religious offspring through the most glorious Mother of Your Son; grant, we beseech You, that by the merits and intercession of her whom we piously venerate as the founder of so great a work, we may be delivered from all our sins and from the captivity of the devil. Through the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Ô Dieu, qui, par la très glorieuse Mère de votre Fils, avez daigné enrichir votre Église d’une nouvelle famille destinée à délivrer les fidèles du Christ de la puissance des païens, faites, nous vous prions, que, vénérant avec piété l’inspiratrice d’une si grande œuvre, nous soyons, grâce à ses mérites et son intercession, délivrés de nos péchés et de la captivité du démon. Par le même Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du même Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Oh Dios, que por medio de la gloriosísima Madre de tu Hijo te dignaste dotar a tu Iglesia con una nueva familia que librase a los fieles cristianos del poder de los sarracenos; suplicámoste nos concedas que nos libremos de todos los pecados y de la cautividad del demonio, por los méritos e intercesión de aquella a la que devotamente veneramos como a una fundadora de tan grande Obra. Por el mismo Señor Nuestro Jesucristo, tu Hijo, que vive y reina en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Ó Deus, que pela gloriosíssima Mãe do vosso Filho Vos dignastes aumentar a vossa Igreja com uma nova família, destinada a libertar os fiéis de Cristo do poder dos pagãos, concedei-nos, Vos rogamos, que, venerando piedosamente a inspiradora de uma tão notável instituição, sejamos, graças aos seus méritos e intercessão, livres de todos os pecados e do cativeiro do demónio. Pelo mesmo Jesus Cristo vosso Filho, Nosso Senhor que convosco vive e reina na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+},
+{
+"h": {
+"la": "Tajnaja",
+"en": "Secret",
+"lat": "Secreta",
+"de": "Stillgebet",
+"fr": "Secrète",
+"es": "Secreta",
+"pt": "Secreta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Tvoim, Gospodi, pomilovanjem, i blaženije Marije vsegda Děvi hodatajstvom, se prinošenje da uspějet nam k věčnomu i nastojećumu blagopolučju i miru. Gospodem našim.",
+"lat": "Tua, Dómine, propitiatióne, et beátæ Maríæ semper Vírginis intercessióne, ad perpétuam atque præséntem hæc oblátio nobis profíciat prosperitátem et pacem. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Tua, Dómine, propitiatióne, et beátæ Maríæ semper Vírginis intercessióne, ad perpétuam atque præséntem hæc oblátio nobis profíciat prosperitátem et pacem. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "En nous étant propice, Seigneur, et grâce à l’intercession de la bienheureuse Marie toujours Vierge, faites que cette oblation nous procure pour l’éternité et pour la vie présente le bonheur et la paix. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il."
+}
+},
+{
+"h": {
+"la": "Popričešćenje",
+"en": "Postcommunion",
+"lat": "Postcommunio",
+"de": "Schlussgebet",
+"fr": "Postcommunion",
+"es": "Poscomunión",
+"pt": "Pós-comunhão"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Prijemše, Gospodi, pomoći našego spasenja: podaj, molim te, blaženije Marije vsegda Děvi zastupjenjem nam vezde zašćititi se; v rieježe častvovanji si prinehom tvojemu veličastvju. Gospodem našim.",
+"lat": "Sumptis, Dómine, salútis nostræ subsídiis: da, quǽsumus, beátæ Maríæ semper Vírginis patrocíniis nos ubíque prótegi; in cujus veneratióne hæc tuæ obtúlimus majestáti. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "Sumptis, Dómine, salútis nostræ subsídiis: da, quǽsumus, beátæ Maríæ semper Vírginis patrocíniis nos ubíque prótegi; in cujus veneratióne hæc tuæ obtúlimus majestáti. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Nous venons, Seigneur, de recevoir de puissants secours pour notre salut ; daignez faire, nous vous en supplions, que nous soyons en tous lieux couverts de la protection de la bienheureuse Marie toujours Vierge, en l’honneur de qui nous avons offert ce sacrifice à votre Majesté. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il."
+}
+}
+]

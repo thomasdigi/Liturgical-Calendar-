@@ -1,0 +1,43 @@
+[
+{
+"h": {
+"la": "Pristup",
+"en": "Introit",
+"lat": "Introitus",
+"de": "Introitus",
+"fr": "Introït",
+"es": "Introito",
+"pt": "Intróito"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Postavi jemu, Gospod, zavět mira, i knezem stvori-i: da budet jemu jerejstva dostojanstvo va věk. (V. P. Alleluja, alleluja). Pomeni, Gospodi, Davida, i vsju krotost jego. ℣. Slava Otcu, i Sinu, i Duhu Svetomu. ℟. Jakože bě iskoni, i nině, i vsegda, i va věki věkov. Amen. Postavi jemu, Gospod, zavět mira, i knezem stvori-i: da budet jemu jerejstva dostojanstvo va věk. (V. P. Alleluja, alleluja).",
+"lat": "Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.) Meménto, Dómine, David: et omnis mansuetúdinis ejus. ℣. Glória Patri, et Fílio, et Spirítui Sancto. ℟. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)",
+"en": "Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.) Meménto, Dómine, David: et omnis mansuetúdinis ejus. ℣. Glory be to the Father, and to the Son, and to the Holy Ghost. ℟. As it was in the beginning, is now, and ever shall be, world without end. Amen. Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum: ut sit illi sacerdótii dígnitas in ætérnum. (Allelúja, allelúja.)"
+}
+},
+{
+"h": {
+"la": "Molitva",
+"en": "Collect",
+"lat": "Oratio",
+"de": "Tagesgebet",
+"fr": "Collecte",
+"es": "Colecta",
+"pt": "Coleta"
+},
+"small": true
+},
+{
+"prayer": {
+"la": "Bože krěposti na te upvajućih, iže 1 blaženago Grgura, Ispovědnika svojego i Arhijerěja, da zašćitit svobodu crkvenuju, siloju tvrdostojanja ukrěpil jesi: daj nam, jego obrazom i hodatajstvom, vse protivnosti krepko premoći. Gospodem našim.",
+"lat": "Deus, in te sperántium fortitúdo, qui beátum Gregórium Confessórem tuum atque Pontíficem, pro tuénda Ecclésiæ libertáte, virtúte constántiæ roborásti: da nobis, ejus exémplo et intercessióne, ómnia adversántia fórtiter superáre. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+"en": "O God, the strength of those who trust in You, Who fortified blessed Gregory, Your Confessor and Pontiff, with the virtue of firmness to protect the freedom of the Church, grant us, by his example and intercession, bravely to overcome all evil. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end. ℟. Amen.",
+"fr": "Ô Dieu, qui êtes la force de ceux qui espèrent en vous, et qui avez donné au bienheureux Grégoire, votre Confesseur et Pontife, la vertu de force et de constance, accordez-nous, à son exemple et grâce à son intercession, de surmonter avec courage toutes les adversités. Par notre Seigneur Jésus-Christ, votre Fils, qui, étant Dieu, vit et règne avec vous, en l’unité du Saint-Esprit, dans tous les siècles des siècles. ℟. Ainsi soit-il.",
+"es": "Oh Dios, fortaleza de los que en ti esperan, que has robustecido con indomable firmeza a tu santo confesor y pontífice Gregorio, para que defendiese la libertad de la Iglesia; concédenos, con su ejemplo e intercesión, vencer valerosamente todas las dificultades. Por nuestro Señor Jesucristo, tu Hijo, que vive y reina contigo en la unidad del Espíritu Santo, Dios, por todos los siglos de los siglos. ℟. Amén.",
+"pt": "Ó Deus, fortaleza daqueles que esperam em Vós, concedestes ao B. Gregório, vosso Confessor e Pontífice, a virtude da constância para defender a liberdade da Igreja, permiti que, imitando o seu exemplo e pela sua intercessão, vençamos com coragem todas as adversidade. Por Nosso Senhor Jesus Cristo, vosso Filho que, sendo Deus, vive e reina convosco na unidade do Espírito Santo, ~ por todos os séculos dos séculos. ℟. Amen."
+}
+}
+]

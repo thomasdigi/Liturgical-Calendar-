@@ -398,17 +398,66 @@ export function sarumOffice(isoDate) {
   const own = saintOf(t), key = own?.[0] === mass.id ? own[2] : Object.keys(SAINTS).find((k) => SAINTS[k][0] === mass.id);
   if (key) {
     const name = own?.[0] === mass.id ? own[1] : SAINTS[key][1];
-    return { id: `sar-so-${key.slice(0, 2)}`, note: [`${name}: look for the Office in this month’s Office of the saints (Jump to), with the Common of the Saints where it sends you there.`, ...mass.note.slice(1)] };
+    if (name === 'All Souls') return { id: 'sar-c-mortuorum', note: ['All Souls: the Office of the Dead.', ...mass.note.slice(1)] };
+    // The book's year of the saints starts with St Andrew: his feast is in December's part.
+    return { id: `sar-so-${key === '11-30' ? '12' : key.slice(0, 2)}`, seek: { name }, note: [`${name}: the page opens at this saint's Office in the month's Office of the saints where its heading is found (else look for it with Jump to), with the Common of the Saints where it sends you there.`, ...mass.note.slice(1)] };
   }
   const off = Math.round((t - easter(y)) / DAY), md = mmdd(t), adv = advent1(y);
+  if (t === adv) return { id: 'sar-c-adventus1', note: ['The first Sunday of Advent: the whole Office in order, from First Vespers on Saturday evening to Compline on Sunday.'] };
+  if (t === adv + DAY) return { id: 'sar-c-adventus1f2', note: ['Monday of the first week of Advent: the whole Office in order, from Matins to Compline.'] };
+  if (t === adv + 2 * DAY) return { id: 'sar-c-adventus1f3', note: ['Tuesday of the first week of Advent: the whole Office in order, from Matins to Compline.'] };
   const g = t >= adv && md < '12-25' ? ['adventus', 'Advent']
     : md >= '12-25' || md <= '01-13' ? ['nativitas', 'Christmas to the octave of the Epiphany']
     : off < -63 ? ['epiphania', 'the weeks after the octave of the Epiphany']
-    : off < -46 ? ['septuagesima', 'Septuagesima to Lent']
+    : off < -42 ? ['septuagesima', 'Septuagesima to Lent'] // Ash Wednesday to Saturday are in this section of the book
     : off < -7 ? ['quadragesima', 'Lent']
     : off < 0 ? ['hebdomada-sancta', 'Holy Week']
     : off < 39 ? ['pascha', 'Eastertide']
     : off <= 67 && off !== 63 ? ['ascensio', 'the Ascension to the octave of Corpus Christi']
     : ['historiae', 'the season after Trinity'];
-  return { id: `sar-mat-${g[0]}`, note: [`The Matins lessons of ${g[1]}: look for the day in this section (Jump to). Its Lauds and Vespers are in “Laudes et Vesperæ” of the same season, and the psalms of the week under the Psalter Hours, in the Part menu.`] };
+  const wd = weekday(t), wk = (from) => Math.floor((t - from) / DAY / 7) + 1;
+  const e1 = utc(y, 1, 14) + ((7 - weekday(utc(y, 1, 14))) % 7) * DAY; // the first Sunday after the octave of the Epiphany
+  const w = { adventus: wk(adv), epiphania: wk(e1), septuagesima: wk(easter(y) - 63 * DAY), quadragesima: wk(easter(y) - 42 * DAY),
+    'hebdomada-sancta': 1, pascha: Math.floor(off / 7) }[g[0]];
+  return { id: `sar-mat-${g[0]}`, seek: w === undefined ? null : { w, wd },
+    note: [`The Matins lessons of ${g[1]}: the page opens at the day where the book's headings show it (else look for it with Jump to). Its Lauds and Vespers are in “Laudes et Vesperæ” of the same season, and the psalms of the week under the Psalter Hours, in the Part menu.`] };
+}
+
+/** The book's day headings in a season's section, read as [week, weekday]: the week from its number (or word), else
+ *  counted by the Sundays; the weekday from Dominica, Feria ii–vi or Sabbato (a heading of the week with no day: -1).
+ *  Returns the index of the heading for seek = { w, wd }: that day's first, else the nearest day before it in that week. */
+const NUM = { i: 1, prima: 1, ii: 2, secunda: 2, iii: 3, tertia: 3, iv: 4, iiii: 4, quarta: 4, v: 5, quinta: 5, vi: 6, sexta: 6 };
+export function sarumSeek(labels, seek, en = []) {
+  if (seek.name) return saintSeek(en, seek.name);
+  let week = 0, prevSun = false, best = -1, near = -1, first = -1;
+  labels.forEach((raw, i) => {
+    const h = raw.toLowerCase().replace(/\bi v\b/g, 'iv').replace(/æ/g, 'ae');
+    if (/^(lectio|ant|r\.|cap|hymn|oratio|psalm|ad matutinas de|servitium)/.test(h)) return;
+    const f = [...h.matchAll(/\bferi(?:a|is) (ii|iii|iiii|iv|v|vi|secunda|tertia|quarta|quinta|sexta)\b/g)].pop(); // "Feriis iv. et v.: Feria quinta": the last
+    const d = (/\bdominica\b/.test(h) && !/infra|vigil/.test(h)) || /^duplex festum/.test(h) ? 0 : f ? NUM[f[1]] - 1 : /\bsabbato\b/.test(h) ? 6 : /^(h?ebdomada|per ferias|peu ferias|jejunii)/.test(h) ? -1 : null;
+    if (d === null) return;
+    const n = h.match(/\b(?:dominica|h?ebdomad(?:a|ae)|ebdomam)(?: in)? (i|ii|iii|iv|v|prima|secunda|tertia|quarta|quinta)\b/);
+    if (n) week = NUM[n[1]];
+    else if (/sexagesim/.test(h)) week = 2;
+    else if (/quinquagesim|cinerum|capite jejunii|^jejunii/.test(h)) week = 3;
+    else if (/in passione/.test(h)) week = 5;
+    else if (d === 0 && !prevSun && !/^duplex/.test(h)) week++; // Easter Day is week 0
+    prevSun = d === 0;
+    if (week !== seek.w) return;
+    if (first < 0) first = i;
+    if (d === seek.wd && (best < 0 || /quatuor temporum/.test(h))) best = i; // the first (Advent I's nine lessons before the week's), but the Ember day's own
+    else if (best < 0 && d <= seek.wd && (d >= 0 || seek.wd > 0)) near = i;
+  });
+  return best >= 0 ? best : near >= 0 ? near : first;
+}
+
+/** A saint's heading in the month's Office of the saints, by the English name (its most telling word: "St Agnes, the
+ *  second feast" → agnes): the eve, the octave or the translation only when the name says so. */
+const COMMON_WORDS = new Set(['st', 'ss', 'the', 'of', 'and', 'day', 'octave', 'vigil', 'eve', 'feast', 'second', 'translation', 'his', 'companions', 'bishop', 'martyr', 'virgin', 'apostle', 'king', 'pope', 'abbot']);
+function saintSeek(en, name) {
+  const n = name.toLowerCase(), words = n.replace(/[^a-z ]/g, ' ').split(/\s+/).filter((w) => w.length > 2 && !COMMON_WORDS.has(w));
+  const kind = (s) => (/\b(eve|vigil)\b/.test(s) ? 'eve' : /within the octave/.test(s) ? 'in' : /\boctave\b/.test(s) ? 'oct' : /\bsecond feast\b/.test(s) ? '2' : /\btranslation\b/.test(s) ? 'tr' : '');
+  const want = kind(n);
+  const hits = en.map((e, i) => [e.toLowerCase(), i]).filter(([e]) => words.some((w) => e.includes(w)));
+  return (hits.find(([e]) => kind(e) === want) ?? hits.find(([e]) => !kind(e)) ?? (want ? null : hits[0]) ?? [, -1])[1]; // a feast with no title of its own: its eve (First Vespers)
 }
