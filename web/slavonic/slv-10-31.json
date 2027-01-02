@@ -119,17 +119,8 @@
 "small": true
 },
 {
-"rubric": {
-"en": "The Slavonic of this part is not yet read from the Missal: the Latin is shown.",
-"de": "Der slawische Text dieses Teils ist noch nicht aus dem Missale gelesen: der lateinische steht hier.",
-"fr": "Le texte slavon de cette partie n’est pas encore lu dans le Missel : le latin est donné.",
-"es": "El texto eslavo de esta parte aún no se ha leído del Misal: se da el latín.",
-"pt": "O texto eslavo desta parte ainda não foi lido do Missal: dá-se o latim."
-}
-},
-{
 "prayer": {
-"la": "Vzradujut se prepodobnii va slavě, vazveselet se na ložih svoih: vznošenja božja v grtani ih.",
+"la": "Vzradujut se prěpodobnii va slavě, vazveselet se na ložih svoih: vznošenja božja v grtani ih.",
 "lat": "Exsultábunt Sancti in glória, lætabúntur in cubílibus suis: exaltatiónes Dei in fáucibus eórum, allelúja. Exsultábunt Sancti in glória, lætabúntur in cubílibus suis: exaltatiónes Dei in fáucibus eórum.",
 "en": "The saints shall rejoice in glory: they shall be joyful in their beds. The high praise of God shall be in their mouth: and two-edged swords in their hands:",
 "fr": " Les Saints tressailliront dans la gloire, ils se réjouiront sur leurs couches. Les louanges de Dieu seront dans leur bouche.",
