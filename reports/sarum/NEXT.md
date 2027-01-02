@@ -63,5 +63,6 @@ carry on without repeating work. Make the inventory again with `node scripts/sar
 ## 2 Jan 2027: stage 2 begun
 - Done: the first Sunday of Advent as one Office in order (scripts/py/sarcomm/adventus1.dsl → web/sarum/sar-c-adventus1.json; opened by the date). New texts from P&W fasc. I cols. xvii–xlvi (scan text: archive.org breviariumadusum01cath, read in the scratchpad as sarbrev/b1.txt, lines 8420–11200). `T id | from | to` lines take passages from other parts when the page opens (withTake in web/js/bookrite.js); test/sarum-joined.test.ts checks them.
 - Also: the date opens each season's Matins section at the day's heading and a saint's day at the saint's title (sarumSeek); 20 season titles and 9 saints' titles mended (ROADMAP 130).
-- Next: the Monday of Advent I (P&W fasc. I, scan lines 11100–11920: Matins of the feria, Lauds, Hours); then the other Sundays of Advent the same way.
+- Done later the same day: the Monday (sarcomm/adventus1f2.dsl), and the three missing responsories of Advent I.
+- Next: the missing responsories of ROADMAP 132; then the other days of Advent the same way (Tuesday: scan line 12011 on).
 

@@ -15,13 +15,15 @@ const part = (id: string): any[] => {
   return existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : [];
 };
 
-describe('Sarum Office of the first Sunday of Advent', () => {
-  const body = JSON.parse(readFileSync('web/sarum/sar-c-adventus1.json', 'utf8'));
+describe('Sarum Office of the first Sunday of Advent and its Monday', () => {
+  const body = ['adventus1', 'adventus1f2'].flatMap((id) => JSON.parse(readFileSync(`web/sarum/sar-c-${id}.json`, 'utf8')));
   it('finds every passage it takes', () => {
     const takes = body.filter((b: any) => b.take);
     expect(takes.length).toBeGreaterThan(30);
     for (const { take } of takes) {
-      const src = part(take.id), i = src.findIndex((x) => text(x).startsWith(take.from));
+      const [anchor, from] = take.from.includes(' >> ') ? take.from.split(' >> ') : ['', take.from];
+      const src = part(take.id), a = anchor ? src.findIndex((x) => text(x).startsWith(anchor)) : 0;
+      const i = a < 0 ? -1 : src.findIndex((x, k) => k >= a && text(x).startsWith(from));
       expect(i, `${take.id}: ${take.from}`).toBeGreaterThanOrEqual(0);
       if (take.to) expect(src.findIndex((x, k) => k > i && text(x).startsWith(take.to)), `${take.id}: ${take.to}`).toBeGreaterThan(i);
     }
@@ -29,5 +31,6 @@ describe('Sarum Office of the first Sunday of Advent', () => {
   it('is opened by the date', () => {
     expect(sarumOffice('2027-11-28').id).toBe('sar-c-adventus1');
     expect(sarumOffice('2028-12-03').id).toBe('sar-c-adventus1');
+    expect(sarumOffice('2029-12-03').id).toBe('sar-c-adventus1f2'); // 2027: the Vigil of St Andrew
   });
 });

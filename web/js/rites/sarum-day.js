@@ -404,6 +404,7 @@ export function sarumOffice(isoDate) {
   }
   const off = Math.round((t - easter(y)) / DAY), md = mmdd(t), adv = advent1(y);
   if (t === adv) return { id: 'sar-c-adventus1', note: ['The first Sunday of Advent: the whole Office in order, from First Vespers on Saturday evening to Compline on Sunday.'] };
+  if (t === adv + DAY) return { id: 'sar-c-adventus1f2', note: ['Monday of the first week of Advent: the whole Office in order, from Matins to Compline.'] };
   const g = t >= adv && md < '12-25' ? ['adventus', 'Advent']
     : md >= '12-25' || md <= '01-13' ? ['nativitas', 'Christmas to the octave of the Epiphany']
     : off < -63 ? ['epiphania', 'the weeks after the octave of the Epiphany']

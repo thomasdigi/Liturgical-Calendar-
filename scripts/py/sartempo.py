@@ -63,6 +63,7 @@ COMM = [
     ('tabula','Tabula de festorum divisione','The rules for ranking feasts (Table of the division of feasts)'),
     ('benedictiones', 'Benedictiones ad Matutinas', 'The blessings before the Matins lessons'),
     ('adventus1', 'Dominica prima Adventus: totum Officium', 'The first Sunday of Advent: the whole Office in order'),
+    ('adventus1f2', 'Feria ii. hebdomadæ i. Adventus: totum Officium', 'Monday of the first week of Advent: the whole Office in order'),
 ]
 
 def dsl(path):

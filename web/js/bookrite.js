@@ -193,7 +193,8 @@ async function withUse(body, parts, inner = false) {
 
 /** A service put together from other parts (the Sarum Office of a day: scripts/py/sarcomm/*.dsl, T lines): each
  *  {take: {id, from, to}} becomes that part's blocks from the one that starts with `from` up to the one that starts
- *  with `to` (not included; empty: to the end). A block's text is its heading, its Latin or its rubric. */
+ *  with `to` (not included; empty: to the end); `from` may be "anchor >> first words". A block's text is its heading,
+ *  its Latin or its rubric. */
 async function withTake(body, parts) {
   if (!body.some((b) => b.take)) return body;
   const got = new Map(), text = (b) => b.h?.la ?? b.prayer?.la ?? b.rubric?.en ?? '';
@@ -207,7 +208,10 @@ async function withTake(body, parts) {
   const out = [];
   for (const b of body) {
     if (!b.take) { out.push(b); continue; }
-    const src = await load(b.take.id), i = src.findIndex((x) => text(x).startsWith(b.take.from));
+    // "anchor >> first words": the first block with those words after the anchor (a day's own Lectio ii.).
+    const [anchor, from] = b.take.from.includes(' >> ') ? b.take.from.split(' >> ') : ['', b.take.from];
+    const src = await load(b.take.id), a = anchor ? src.findIndex((x) => text(x).startsWith(anchor)) : 0;
+    const i = a < 0 ? -1 : src.findIndex((x, k) => k >= a && text(x).startsWith(from));
     if (i < 0) { out.push({ rubric: { en: `(${b.take.from}…: not found in this copy; check.)` } }); continue; }
     const j = b.take.to ? src.findIndex((x, k) => k > i && text(x).startsWith(b.take.to)) : src.length;
     out.push(...src.slice(i, j < 0 ? i + 1 : j));
