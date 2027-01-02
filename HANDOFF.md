@@ -65,7 +65,7 @@ Missing:
 - The Calendarium ambrosianum 1950 in the Drive is images only (id 13KvhutThLwWSo7otVhWh8sJPZWEVK-oQ).
 
 ### Slavonic: about 60%
-Done: the Ordinary, the Prefaces, 316 Masses (Sundays and main feasts, 168 saints (114 added on 2 Jan 2027; scripts in scripts/py/slvsaints), the Commons, the Masses of Our Lady, 21 votive Masses, the Masses for the dead, and since 28 Dec every Lent weekday from Ash Thursday to Holy Wednesday, with the prayer over the people). The day page shows Slavonic where it exists (saints of the Commons included) and Latin where it does not.
+Done: the Ordinary, the Prefaces, 318 Masses (Sundays and main feasts, 168 saints (114 added on 2 Jan 2027; scripts in scripts/py/slvsaints), the Commons, the Masses of Our Lady, 23 votive Masses (St Joseph and the Passion added on 2 Jan 2027), the Masses for the dead, and since 28 Dec every Lent weekday from Ash Thursday to Holy Wednesday, with the prayer over the people). The day page shows Slavonic where it exists (saints of the Commons included) and Latin where it does not.
 Missing:
 - About 280 saints' own prayers (the day page now covers many of these days through the Commons).
 - The extra readings of the Ember days and of the two Wednesdays with two lessons (Lent IV, Holy Week); on the day page the Holy Week Passions stay in Latin (DO has the short 1955 form, the Missal the full one).
