@@ -5,3 +5,7 @@ $Per eumdem
 [Postcommunio]
 May this holy communion, we beseech You, O Lord, gladden us: that by it, through the prayers of blessed Thomas, Your Confessor and Doctor, our virtues may be strengthened within, and the works of holy action may grow without.
 $Per Dominum
+
+[Versum 0]
+V. Pray for us, blessed Thomas.
+R. That we may be made worthy of the promises of Christ.

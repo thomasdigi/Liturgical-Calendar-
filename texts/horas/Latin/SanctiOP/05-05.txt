@@ -3,7 +3,11 @@ Deus, qui ad conteréndos Ecclesiæ tuæ hostes, et ad divínum cultum reparánd
 $Per Dominum
 
 [Name]
-@Sancti/05-05:Name
+Pium
+
+[Versum 0]
+V. Ora pro nobis, beáte Pie.
+R. Ut digni efficiámur promissiónibus Christi.
 
 [Introitus]
 !Eccli 47:6

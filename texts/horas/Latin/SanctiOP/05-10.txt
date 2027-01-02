@@ -3,7 +3,11 @@ Sancti Antoníni, Dómine, Confessóris tui atque Pontíficis méritis adjuvému
 $Per Dominum
 
 [Name]
-@Sancti/05-10:Name
+Antoníni
+
+[Versum 0]
+V. Ora pro nobis, beáte Antoníne.
+R. Ut digni efficiámur promissiónibus Christi.
 
 [Graduale]
 !Ps 88:21-23

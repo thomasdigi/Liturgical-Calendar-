@@ -172,7 +172,15 @@ for (const f of readdirSync(resolve(HORAS, 'CommuneOP')).filter((x) => /^C[\w-]+
   // A reference to the Roman Common that has the text itself (each language then reads its own).
   for (const name of MASS) {
     const at = !op.s.has(name) && owner(`Commune/${code}`, name);
-    if (at) add.push(block(name, `@${at}:${name}`));
+    // A Roman text that is itself a reference to a Mass file the Breviary lacks (C10b's Lesson and
+    // Gospel, "@Sancti/12-25m2"): written out, from the Missal, in Latin and English, since the
+    // Office too reads it (the Gospel at Prime) and cannot follow that reference.
+    const ref = at ? /^@((?:Sancti|Tempora)\/[^:\s]+)$/.exec((sections(resolve(HORAS, `${at}.txt`)).s.get(name) ?? [])[0]?.trim() ?? '') : null;
+    if (ref && !existsSync(resolve(HORAS, `${ref[1]}.txt`))) {
+      add.push(block(name, sections(resolve(MISSA, `${ref[1]}.txt`)).s.get(name) ?? []));
+      const en = sections(resolve(WWW, 'missa/English', `${ref[1]}.txt`)).s.get(name);
+      if (en) write(`horas/English/CommuneOP/${f}`, [out.get(`horas/English/CommuneOP/${f}`) ?? '', block(name, en)].join('\n'));
+    } else if (at) add.push(block(name, `@${at}:${name}`));
   }
   if (add.length) write(`horas/Latin/CommuneOP/${f}`, add.join('\n'));
 }
@@ -321,7 +329,11 @@ for (const lang of readdirSync(DM)) for (const dir of ['SanctiOP', 'TemporaOP'])
       // one LocalTexts.pm puts there for ours): ours would be the whole day, so it starts from the
       // Roman day's file ("@Tempora/Pent22-0"), as Divinum Officium reads it without ours.
       const own = resolve(WWW, 'horas/Latin', dir, f);
-      const base = /m\d\.txt$/.test(f) || !existsSync(own) || !statSync(own).size ? `@${dir.replace(/OP$/, '')}/${f.slice(0, -4)}` : '';
+      // (Never a reference to a Roman file that is not in this folder: in the Breviary, the
+      // Christmas and All Souls Masses have none, and the Office, following "@Sancti/12-25m2" to
+      // read a Gospel at Prime, found nothing, "Sancti/12-25m2:Evangelium is missing!".)
+      const roman = resolve(WWW, kind, 'Latin', dir.replace(/OP$/, ''), f);
+      const base = existsSync(roman) && (/m\d\.txt$/.test(f) || !existsSync(own) || !statSync(own).size) ? `@${dir.replace(/OP$/, '')}/${f.slice(0, -4)}` : '';
       write(rel, merge(base && !prev.startsWith('@') ? `${base}\n\n${prev}`.trimEnd() : prev, add));
     }
   }

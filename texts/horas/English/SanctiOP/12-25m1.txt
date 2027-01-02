@@ -1,5 +1,3 @@
-@Sancti/12-25m1
-
 [Lectio]
 Lesson from the book of Isaias the Prophet
 !Isa 9:2; 9:6-7

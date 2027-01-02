@@ -8,7 +8,11 @@ CredoDa
 @Sancti/03-07:Lectio
 
 [Name]
-@Sancti/03-07:Name
+Thomæ
+
+[Versum 0]
+V. Ora pro nobis, beáte Thoma.
+R. Ut digni efficiámur promissiónibus Christi.
 
 [Secreta]
 Passiónis Fílii tui, Dómine, memóriam recenséntes, depóscimus: ut, quod tibi in beáti Thomæ Confessóris tui atque Doctoris sollemnitáte deférimus, sacrifícium sit accéptum.

@@ -30,3 +30,7 @@ A faithful and wise steward, whom his lord setteth over his family, to give them
 [Postcommunio]
 Refreshed with this life-giving food, we give You thanks, O Lord, and pray: that what we have received for the glory of Your holy Bishop Antoninus may, by his prayers, be our help against the assaults of the enemy.
 $Per Dominum
+
+[Versum 0]
+V. Pray for us, blessed Antoninus.
+R. That we may be made worthy of the promises of Christ.

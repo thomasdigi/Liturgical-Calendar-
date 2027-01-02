@@ -50,3 +50,7 @@ Thou hast made my arms like a brazen bow: and thou hast girded me with strength 
 [Postcommunio]
 O Lord God, graciously pour forth the spirit of justice and fortitude upon Your faithful, whom You deigned to defend from the assaults of all their enemies by the zeal and constancy of blessed Pius, Your Confessor and Bishop.
 $Per Dominum
+
+[Versum 0]
+V. Pray for us, blessed Pius.
+R. That we may be made worthy of the promises of Christ.
