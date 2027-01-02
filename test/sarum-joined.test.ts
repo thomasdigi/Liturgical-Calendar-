@@ -16,7 +16,7 @@ const part = (id: string): any[] => {
 };
 
 describe('Sarum Office of the first Sunday of Advent and its Monday', () => {
-  const body = ['adventus1', 'adventus1f2', 'adventus1f3', 'adventus1f4', 'adventus1f5', 'adventus1f6'].flatMap((id) => JSON.parse(readFileSync(`web/sarum/sar-c-${id}.json`, 'utf8')));
+  const body = ['adventus1', 'adventus1f2', 'adventus1f3', 'adventus1f4', 'adventus1f5', 'adventus1f6', 'adventus2'].flatMap((id) => JSON.parse(readFileSync(`web/sarum/sar-c-${id}.json`, 'utf8')));
   it('finds every passage it takes', () => {
     const takes = body.filter((b: any) => b.take);
     expect(takes.length).toBeGreaterThan(30);
@@ -34,6 +34,7 @@ describe('Sarum Office of the first Sunday of Advent and its Monday', () => {
     expect(sarumOffice('2029-12-03').id).toBe('sar-c-adventus1f2'); // 2027: the Vigil of St Andrew
     expect(sarumOffice('2027-11-30').id).not.toBe('sar-c-adventus1f3'); // St Andrew
     expect(sarumOffice('2030-12-03').id).toBe('sar-c-adventus1f3');
+    expect(sarumOffice('2027-12-05').id).toBe('sar-c-adventus2');
     for (const [d, n] of [['2027-12-01', 4], ['2027-12-02', 5], ['2027-12-03', 6]]) expect(sarumOffice(d).id).toBe(`sar-c-adventus1f${n}`);
   });
 });

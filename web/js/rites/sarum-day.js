@@ -409,6 +409,7 @@ export function sarumOffice(isoDate) {
     : md > '09-08' && md < '09-15' ? 'Within the octave of the Nativity of Our Lady' : '';
   if (ladyDay) return { id: `sar-so-${md.slice(0, 2)}`, seek: { name: ladyDay }, note: [`${ladyDay}: the page opens at its Office in the month's Office of the saints where its heading is found (else look for it with Jump to).`, ...mass.note.slice(1)] };
   if (t === adv) return { id: 'sar-c-adventus1', note: ['The first Sunday of Advent: the whole Office in order, from First Vespers on Saturday evening to Compline on Sunday.'] };
+  if (t === adv + 7 * DAY) return { id: 'sar-c-adventus2', note: ['The second Sunday of Advent: the whole Office in order, from First Vespers on Saturday evening to Compline on Sunday.'] };
   const wk1 = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'];
   if (t > adv && t <= adv + 5 * DAY) {
     const n = Math.round((t - adv) / DAY);

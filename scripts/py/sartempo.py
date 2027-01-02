@@ -68,6 +68,7 @@ COMM = [
     ('adventus1f4', 'Feria iv. hebdomadæ i. Adventus: totum Officium', 'Wednesday of the first week of Advent: the whole Office in order'),
     ('adventus1f5', 'Feria v. hebdomadæ i. Adventus: totum Officium', 'Thursday of the first week of Advent: the whole Office in order'),
     ('adventus1f6', 'Feria vi. hebdomadæ i. Adventus: totum Officium', 'Friday of the first week of Advent: the whole Office in order'),
+    ('adventus2', 'Dominica secunda Adventus: totum Officium', 'The second Sunday of Advent: the whole Office in order'),
 ]
 
 def dsl(path):
