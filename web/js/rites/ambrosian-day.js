@@ -48,12 +48,39 @@ function rankOf(r = '') {
 
 /** The saint of a date, if the calendar has one with a Mass here: { id, from, name, rank, rest }. */
 function saintOf(t) {
-  const d = mmdd(t), f = KAL[d] ?? [];
+  const y = new Date(t).getUTCFullYear();
+  let d = mmdd(t), moved = null;
+  // St Joseph and the Annunciation, moved from a Sunday or from Holy Week and Easter week (Missal 1954, pp. 591, 595).
+  for (const [md, day] of [['0319', josephDay(y)], ['0325', annunciationDay(y)]]) {
+    if (d === md && t !== day) moved = `${new Date(day).getUTCDate()} ${['March', 'April'][new Date(day).getUTCMonth() - 2]}`;
+    else if (t === day && d !== md) d = md;
+  }
+  const f = (KAL[d] ?? []).filter(([n]) => !(moved && /JOSEPH|ANNUNCIATIO/.test(n)));
   const main = f.find(([n, r]) => rankOf(r) >= 0 && !/^(Vigilia seq|De Octava|Octava)/.test(n));
   const rest = f.filter((x) => x !== main && rankOf(x[1]) < 0).map(([n]) => n);
-  if (!main) return { rest };
+  if (!main) return { rest, moved };
   const m = AMB_DAYS[d];
-  return { id: Array.isArray(m) ? m[0] : m ?? null, from: Array.isArray(m) ? m[1] : 0, name: main[0], rank: rankOf(main[1]), rest };
+  return { id: Array.isArray(m) ? m[0] : m ?? null, from: Array.isArray(m) ? m[1] : 0, name: main[0], rank: rankOf(main[1]), rest, moved };
+}
+
+/** The day the Annunciation is kept: 25 March; the Monday after when that is a Sunday of Lent; the Monday after
+ *  Low Sunday when it falls from Palm Sunday to Low Sunday (Missal 1954, p. 595; Liber Vesperalis, p. 259). */
+export function annunciationDay(y) {
+  const E = easter(y), t = utc(y, 3, 25);
+  if (t >= E - 7 * DAY && t <= E + 7 * DAY) return E + 8 * DAY;
+  return new Date(t).getUTCDay() === 0 ? t + DAY : t;
+}
+
+/** The day St Joseph is kept: 19 March, or the Monday after when it is a Sunday from Septuagesima on, or the
+ *  Monday after Low Sunday (the Tuesday, if the Annunciation is moved there too) when it falls in Holy Week
+ *  (Missal 1954, p. 591). */
+export function josephDay(y) {
+  const E = easter(y), t = utc(y, 3, 19), wd = new Date(t).getUTCDay();
+  if (t >= E - 7 * DAY && t <= E + 7 * DAY) {
+    const ann = utc(y, 3, 25);
+    return E + (ann >= E - 7 * DAY && ann <= E + 7 * DAY ? 9 : 8) * DAY;
+  }
+  return wd === 0 && t >= E - 63 * DAY ? t + DAY : t;
 }
 
 /** The season's Mass of a date: { id, name?, priv (no saints except the first class), sunday }. */
@@ -173,6 +200,7 @@ export function ambrosianMass(iso) {
   const [y, m, d] = iso.split('-').map(Number), t = utc(y, m, d);
   const s = seasonOf(t), sa = saintOf(t), note = [];
   const commem = (names) => names.length && note.push(`Commemoration: ${names.join('; ').replace(/\.$/, '')}.`);
+  if (sa.moved) note.push(`${mmdd(t) === '0319' ? 'St Joseph' : 'The Annunciation'} is moved this year to ${sa.moved} (Missal 1954).`);
   if (s.lentFriday) {
     if (sa.id && sa.rank >= 3 && !s.holyWeek) { commem(sa.rest); return { id: sa.id, from: sa.from, note }; }
     const lost = sa.name && sa.rank >= 0 && !s.holyWeek ? [`${sa.name} falls on this Friday and is not kept today (check: moved to another day?).`] : [];
