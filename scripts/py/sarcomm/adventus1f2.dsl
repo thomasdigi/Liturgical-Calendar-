@@ -21,7 +21,7 @@ T sar-mat-adventus | ℟. Aspiciebam | Lectio iii.
 T sar-mat-adventus | Feria ii. ebdomadae i. adventus >> Lectio ii. | Lectio iii.
 T sar-mat-adventus | ℟. Missus est Gabriel | Lectio iiii.
 T sar-mat-adventus | Feria ii. ebdomadae i. adventus >> Lectio iii. | Feria iii ebdomada i. adventus
-U (Check: the third responsory is not legible in the scan; by the order of the week it is the Sunday's fourth, Ave Maria, given here.) Te Deum is not said.
+U (Check: the third responsory is not legible in the scan; by the order of the week it is the Sunday's fourth, Ave Maria, given here: Tuesday's cues, the fifth to the seventh, agree.) Te Deum is not said.
 T sar-mat-adventus | ℟. Ave Maria, gratia plena | Lectio v.
 H In Laudibus || Lauds
 T laudes-feria2 | ℣. Deus, in adjutorium | Capitulum. j. Corin. xvj.
