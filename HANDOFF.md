@@ -64,7 +64,7 @@ Missing:
 - The Office of the Dead (Drive file 1_l_mpaShcq0Qf10CiNuzacQHWtK1ApLY, 67 MB: too big for the Drive tool; needs splitting under 10 MB).
 - The Calendarium ambrosianum 1950 in the Drive is images only (id 13KvhutThLwWSo7otVhWh8sJPZWEVK-oQ).
 
-### Slavonic: about 65%
+### Slavonic: about 70%
 Done: the Ordinary, the Prefaces, 318 Masses (Sundays and main feasts, 168 saints (114 added on 2 Jan 2027; scripts in scripts/py/slvsaints), the Commons, the Masses of Our Lady, 23 votive Masses (St Joseph and the Passion added on 2 Jan 2027), the Masses for the dead, and since 28 Dec every Lent weekday from Ash Thursday to Holy Wednesday, with the prayer over the people; since 2 Jan 2027 also Easter week, Whit week, the Ember days of Pentecost and September, the Rogation Mass and Vigil of the Ascension, Trinity and the Sundays still missing, the Advent Ember days, Candlemas with its blessing, much of Palm Sunday and Good Friday; Graduals are matched line by line). 350 Mass files, about 5000 texts in dict.json. The day page shows Slavonic where it exists (saints of the Commons included) and Latin where it does not.
 Missing:
 - About 280 saints' own prayers (the day page now covers many of these days through the Commons).
