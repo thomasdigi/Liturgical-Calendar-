@@ -791,7 +791,7 @@
 ]
 },
 {
-"la": "Feriis v. et -vi. ebdomada ii. adventus: Feria vi",
+"la": "Feriis v. et vi. ebdomada ii. adventus: Feria vi",
 "en": "Friday week 2 — Advent",
 "blocks": [
 {
@@ -1403,7 +1403,7 @@
 ]
 },
 {
-"la": "Feria ii. ebdomada iv. adventus. l",
+"la": "Feria ii. ebdomada iv. adventus",
 "en": "Monday week 4 — Advent",
 "blocks": [
 {
@@ -2166,8 +2166,8 @@
 ]
 },
 {
-"la": "In die sancti thom e martyris",
-"en": "In die sancti thom e martyris",
+"la": "In die sancti thomæ martyris",
+"en": "St Thomas the Martyr",
 "blocks": [
 {
 "h": {
@@ -2903,8 +2903,8 @@
 ]
 },
 {
-"la": "In vigilia epyphaxizc",
-"en": "In vigilia epyphaxizc",
+"la": "In vigilia epyphaniæ",
+"en": "The Vigil of the Epiphany",
 "blocks": [
 {
 "h": {
@@ -2945,8 +2945,8 @@
 ]
 },
 {
-"la": "Dominica in vigil i a epyphaniæ",
-"en": "Sunday — the Epiphany",
+"la": "Dominica in vigilia epyphaniæ",
+"en": "Sunday — the Vigil of the Epiphany",
 "blocks": [
 {
 "h": {
@@ -3161,7 +3161,7 @@
 ]
 },
 {
-"la": "Per octavas epyphaniæ e",
+"la": "Per octavas epyphaniæ",
 "en": "The Epiphany octave",
 "blocks": [
 {
@@ -3473,7 +3473,7 @@
 ]
 },
 {
-"la": "In octavas epyphakle",
+"la": "In octavas epyphaniæ",
 "en": "Octave",
 "blocks": [
 {
@@ -4044,7 +4044,7 @@
 ]
 },
 {
-"la": "Feria iv. ebdomada i. post octavas epyphaniæ.e",
+"la": "Feria iv. ebdomada i. post octavas epyphaniæ",
 "en": "Wednesday week 1 — after the Epiphany octave",
 "blocks": [
 {
@@ -4164,7 +4164,7 @@
 ]
 },
 {
-"la": "Feria vi. post octavas epyphaniæ e",
+"la": "Feria vi. post octavas epyphaniæ",
 "en": "Friday — after the Epiphany octave",
 "blocks": [
 {
@@ -4980,8 +4980,8 @@
 ]
 },
 {
-"la": "Ebdomada i v. post octavas epyphaniæ: Feria iii",
-"en": "Tuesday week 1 — after the Epiphany octave",
+"la": "Ebdomada iv. post octavas epyphaniæ: Feria iii",
+"en": "Tuesday week 4 — after the Epiphany octave",
 "blocks": [
 {
 "h": {
@@ -5010,8 +5010,8 @@
 ]
 },
 {
-"la": "Ebdomada i v. post octavas epyphaniæ",
-"en": "Week 1 — after the Epiphany octave",
+"la": "Ebdomada iv. post octavas epyphaniæ",
+"en": "Week 4 — after the Epiphany octave",
 "blocks": [
 {
 "h": {
@@ -5617,7 +5617,7 @@
 ]
 },
 {
-"la": "Peu ferias septuagesimæ",
+"la": "Per ferias septuagesimæ",
 "en": "Septuagesima",
 "blocks": [
 {
@@ -5659,7 +5659,7 @@
 ]
 },
 {
-"la": "Peu ferias septuagesimæ",
+"la": "Per ferias septuagesimæ",
 "en": "Septuagesima",
 "blocks": [
 {
@@ -7454,7 +7454,7 @@
 ]
 },
 {
-"la": "Ebdomada quadbagesimie",
+"la": "Ebdomada quadragesimæ",
 "en": "Week",
 "blocks": [
 {
@@ -7730,7 +7730,7 @@
 ]
 },
 {
-"la": "Ebdomada iv. quadbagesimie: Feria secunda",
+"la": "Ebdomada iv. quadragesimæ: Feria secunda",
 "en": "Monday week 4",
 "blocks": [
 {
@@ -8649,7 +8649,7 @@
 ]
 },
 {
-"la": "Feria iv. ebdomam sanctæ",
+"la": "Feria iv. ebdomadæ sanctæ",
 "en": "Wednesday",
 "blocks": [
 {
@@ -9322,8 +9322,8 @@
 ]
 },
 {
-"la": "Sabbato y. post paschæ",
-"en": "Saturday — after Easter",
+"la": "Feria v. post paschæ",
+"en": "Thursday — after Easter",
 "blocks": [
 {
 "h": {
@@ -9748,7 +9748,7 @@
 ]
 },
 {
-"la": "Ebdomada if. post octavas paschæ",
+"la": "Ebdomada ii. post octavas paschæ",
 "en": "Week — after Easter octave",
 "blocks": [
 {
@@ -9790,7 +9790,7 @@
 ]
 },
 {
-"la": "Ebdomada if. post octavas paschæ",
+"la": "Ebdomada ii. post octavas paschæ",
 "en": "Week — after Easter octave",
 "blocks": [
 {
@@ -10721,7 +10721,7 @@
 ]
 },
 {
-"la": "Sabbato in vigilia dpenthecostes",
+"la": "Sabbato in vigilia penthecostes",
 "en": "Saturday — Pentecost",
 "blocks": [
 {

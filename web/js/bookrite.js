@@ -29,6 +29,7 @@ export const loadRites = async () => {
   RITES = idx.RITES;
   DAYMASS ??= { ambrosian: (await import('./rites/ambrosian-day.js')).ambrosianMass, sarum: (await import('./rites/sarum-day.js')).sarumMass };
   DAYOFFICE ??= (await import('./rites/sarum-day.js')).sarumOffice;
+  SEEK ??= (await import('./rites/sarum-day.js')).sarumSeek;
   VESPERS ??= (await import('./rites/ambrosian-office.js')).ambrosianVespers;
   HOURSET ??= (await import('./rites/ambrosian-day.js')).ambrosianHoursSet;
   return RITES;
@@ -45,7 +46,7 @@ export function setPlace(patch) {
 /** Mass or Office: the Office only where the rite has it here. */
 const mode = () => (parvumOn() || (RITES?.[state.bookRite] && !RITES[state.bookRite].mass.length) || (state.view === 'office' && RITES?.[state.bookRite]?.office.length) ? 'office' : 'mass');
 
-let DAYMASS = null, DAYOFFICE = null, VESPERS = null, HOURSET = null;
+let DAYMASS = null, DAYOFFICE = null, SEEK = null, VESPERS = null, HOURSET = null;
 /** Does the date choose the text here? (the Ambrosian rite: the Mass by its calendar, Vespers by the weekday;
  *  the Use of Sarum: the Mass by its calendar, the Office's section by its day) */
 const dated = (ed) => !ed?.undated && (state.bookRite === 'ambrosian' || state.bookRite === 'sarum');
@@ -114,7 +115,7 @@ function sections(list, L) {
     const paired = s.la.length > 1 && s.la.length === s.vn.length;
     const col = (a, odd) => (paired ? a.map((x, n) => `<div class="ln" style="--r:${2 * n + odd}">${x}</div>`).join('') : a.join('<br>'));
     const head = s.h ? `<h3><span class="la">${esc(s.h.la)}</span>${s.h.vn && s.h.vn !== s.h.la ? `<span class="vn"> · ${esc(s.h.vn)}</span>` : ''}</h3>` : '';
-    const jump = s.h ? ` data-jump="${esc(s.h.la)}"` : '';
+    const jump = s.h ? ` data-jump="${esc(s.h.la)}" data-en="${esc(s.h.en)}"` : '';
     out.push(s.la.length || s.vn.length
       ? `<section id="b${out.length}"${jump}${paired ? ' class="paired"' : ''}>${head}<div class="col la" lang="la">${col(s.la, 2)}</div><div class="col vn" lang="${L.htmlLang}">${col(s.vn, 3)}</div></section>`
       : `<section class="marker" id="b${out.length}"${jump}>${head}</section>`);
@@ -124,7 +125,7 @@ function sections(list, L) {
   for (const b of list) {
     if (b.slot) continue; // a place for the day's text in the Full Mass (rites/ambrosian-full.js)
     if (b.brk) { close(); continue; } // the Ordinary goes on after the day's text, under no heading
-    if (b.h) { close(); s = { h: { la: b.h.la, vn: vnOf(b.h) }, la: [], vn: [] }; continue; }
+    if (b.h) { close(); s = { h: { la: b.h.la, vn: vnOf(b.h), en: b.h.en ?? '' }, la: [], vn: [] }; continue; }
     s ??= { h: null, la: [], vn: [] };
     if (b.prayer) {
       // The Slavonic Mass: a part with no translation in the language chosen shows its Latin (lat), in grey.
@@ -342,4 +343,8 @@ export async function renderBook() {
   const jumps = [...$('text').querySelectorAll('section[data-jump]')].map((el) => [el.id, el.dataset.jump]);
   $('jump').innerHTML = `<option value="">${t('Jump to…')}</option>${jumps.map(([id, l]) => `<option value="${id}">${esc(l)}</option>`).join('')}`;
   $('jump').disabled = jumps.length < 2;
+  // The Sarum Office: the date opens the season's section at the day's own heading.
+  const en = [...$('text').querySelectorAll('section[data-jump]')].map((el) => el.dataset.en);
+  const at = plan?.seek && SEEK ? SEEK(jumps.map(([, l]) => l), plan.seek, en) : -1;
+  if (at >= 0) document.getElementById(jumps[at][0])?.scrollIntoView({ block: 'start' });
 }
