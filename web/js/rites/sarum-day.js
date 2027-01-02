@@ -403,9 +403,17 @@ export function sarumOffice(isoDate) {
     return { id: `sar-so-${key === '11-30' ? '12' : key.slice(0, 2)}`, seek: { name }, note: [`${name}: the page opens at this saint's Office in the month's Office of the saints where its heading is found (else look for it with Jump to), with the Common of the Saints where it sends you there.`, ...mass.note.slice(1)] };
   }
   const off = Math.round((t - easter(y)) / DAY), md = mmdd(t), adv = advent1(y);
+  // Our Lady's days whose Mass is a Lady Mass (no saint's Mass above): the Conception, and the octave of her Nativity.
+  const ladyDay = md === '12-08' ? 'The Conception of Our Lady' : md === '09-15' ? 'The Nativity of Our Lady' // the book gives its octave day no heading of its own: the feast (check)
+   
+    : md > '09-08' && md < '09-15' ? 'Within the octave of the Nativity of Our Lady' : '';
+  if (ladyDay) return { id: `sar-so-${md.slice(0, 2)}`, seek: { name: ladyDay }, note: [`${ladyDay}: the page opens at its Office in the month's Office of the saints where its heading is found (else look for it with Jump to).`, ...mass.note.slice(1)] };
   if (t === adv) return { id: 'sar-c-adventus1', note: ['The first Sunday of Advent: the whole Office in order, from First Vespers on Saturday evening to Compline on Sunday.'] };
-  if (t === adv + DAY) return { id: 'sar-c-adventus1f2', note: ['Monday of the first week of Advent: the whole Office in order, from Matins to Compline.'] };
-  if (t === adv + 2 * DAY) return { id: 'sar-c-adventus1f3', note: ['Tuesday of the first week of Advent: the whole Office in order, from Matins to Compline.'] };
+  const wk1 = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'];
+  if (t > adv && t <= adv + 5 * DAY) {
+    const n = Math.round((t - adv) / DAY);
+    return { id: `sar-c-adventus1f${n + 1}`, note: [`${wk1[n - 1]} of the first week of Advent: the whole Office in order, from Matins to Compline.`] };
+  }
   const g = t >= adv && md < '12-25' ? ['adventus', 'Advent']
     : md >= '12-25' || md <= '01-13' ? ['nativitas', 'Christmas to the octave of the Epiphany']
     : off < -63 ? ['epiphania', 'the weeks after the octave of the Epiphany']

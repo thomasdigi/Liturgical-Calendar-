@@ -51,4 +51,7 @@ export const SARUM_COMM = [
   ['sar-c-adventus1', {"la": "Dominica prima Adventus: totum Officium", "en": "The first Sunday of Advent: the whole Office in order"}, L('sar-c-adventus1')],
   ['sar-c-adventus1f2', {"la": "Feria ii. hebdomadæ i. Adventus: totum Officium", "en": "Monday of the first week of Advent: the whole Office in order"}, L('sar-c-adventus1f2')],
   ['sar-c-adventus1f3', {"la": "Feria iii. hebdomadæ i. Adventus: totum Officium", "en": "Tuesday of the first week of Advent: the whole Office in order"}, L('sar-c-adventus1f3')],
+  ['sar-c-adventus1f4', {"la": "Feria iv. hebdomadæ i. Adventus: totum Officium", "en": "Wednesday of the first week of Advent: the whole Office in order"}, L('sar-c-adventus1f4')],
+  ['sar-c-adventus1f5', {"la": "Feria v. hebdomadæ i. Adventus: totum Officium", "en": "Thursday of the first week of Advent: the whole Office in order"}, L('sar-c-adventus1f5')],
+  ['sar-c-adventus1f6', {"la": "Feria vi. hebdomadæ i. Adventus: totum Officium", "en": "Friday of the first week of Advent: the whole Office in order"}, L('sar-c-adventus1f6')],
 ];
