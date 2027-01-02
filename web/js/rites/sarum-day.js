@@ -411,9 +411,9 @@ export function sarumOffice(isoDate) {
   if (t === adv) return { id: 'sar-c-adventus1', note: ['The first Sunday of Advent: the whole Office in order, from First Vespers on Saturday evening to Compline on Sunday.'] };
   if (t === adv + 7 * DAY) return { id: 'sar-c-adventus2', note: ['The second Sunday of Advent: the whole Office in order, from First Vespers on Saturday evening to Compline on Sunday.'] };
   const wk1 = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'];
-  if (t > adv && t <= adv + 5 * DAY) {
-    const n = Math.round((t - adv) / DAY);
-    return { id: `sar-c-adventus1f${n + 1}`, note: [`${wk1[n - 1]} of the first week of Advent: the whole Office in order, from Matins to Compline.`] };
+  for (const [w, nth] of [[1, 'first'], [2, 'second']]) {
+    const n = Math.round((t - adv) / DAY) - 7 * (w - 1);
+    if (n >= 1 && n <= 5) return { id: `sar-c-adventus${w}f${n + 1}`, note: [`${wk1[n - 1]} of the ${nth} week of Advent: the whole Office in order, from Matins to Compline.`] };
   }
   const g = t >= adv && md < '12-25' ? ['adventus', 'Advent']
     : md >= '12-25' || md <= '01-13' ? ['nativitas', 'Christmas to the octave of the Epiphany']
